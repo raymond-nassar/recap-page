@@ -26007,9 +26007,10 @@ async function runLongCollectionNavigation(page, t) {
     // Avengers Disassembled tie-ins and the two Dark Reign and Siege lists (#1626) join the era, and
     // the one before Civil War moves each variant one place later. Fantastic Four by Jonathan Hickman
     // (#1685) makes it 67, after every variant. Decimation (5.3.0) joins before Civil War and moves
-    // each variant one place later again, and Fear Itself makes it 69, after every variant.
+    // each variant one place later again, and Fear Itself makes it 69, after every variant. Hercules
+    // before Chaos War (5.4.0) makes it 70, after every variant.
     receipt('LC03', 'independent cards and exact chronology', expectedEvent, eventIds, {
-      cards69: eventIds.length === 69, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
+      cards70: eventIds.length === 70, fullOrder: isDeepStrictEqual(eventIds, expectedEvent),
       variantsExact: eventIds[11] === 'list:civil-war' && eventIds[12] === 'list:civil-war-essential' && eventIds[14] === 'list:civil-war-avengers',
       crossEra3: UX10_LONG.stops.filter((stop) => stop.year === 2004).every((stop) => eventIds.includes(`list:${stop.stepId}`)),
       linksAndActionKeysRetained: isDeepStrictEqual(linksBefore, linksAfter),
@@ -26019,9 +26020,10 @@ async function runLongCollectionNavigation(page, t) {
     // The Krakoa phase lists (#1619) add two to Fresh Start and three to the current era; the Modern
     // Timeline additions add three more to Fresh Start and nineteen to the current era, and the six
     // owner-selected Critic's Picks lists add six more to the current era. Weapon X, Hulk: Future
-    // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era.
+    // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era. The 5.4.0 event
+    // lead-ups add four to Fresh Start (Thor, both Venom lists and Skrulls) and Eternals to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 19, 'king-in-black'], ['current', 50, 'avengers-armageddon'],
+      ['fresh-start', 23, 'king-in-black'], ['current', 51, 'avengers-armageddon'],
       ['early-modern', 21, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
@@ -26039,11 +26041,12 @@ async function runLongCollectionNavigation(page, t) {
     }
     // Avengers vs. X-Men, Age of Ultron, Infinity and Original Sin (5.3.0) take Marvel NOW from 11 to
     // 15 cards, past the twelve at which an era gains the jump form, so the Silver Age carries the
-    // small exclusion now and Marvel NOW keeps its variants check.
+    // small exclusion now and Marvel NOW keeps its variants check. The Before Infinity, Road to Time
+    // Runs Out and Uncanny Avengers lead-ups (5.4.0) make it 18.
     await ageReady('marvel-now');
     const marvelNow = await ageVector('marvel-now');
-    receipt('LC04', 'Marvel NOW retains variants', 15, marvelNow, {
-      count15: marvelNow.length === 15, bothHickmanVariants: marvelNow.includes('list:hickman-minimal') && marvelNow.includes('list:hickman-full'),
+    receipt('LC04', 'Marvel NOW retains variants', 18, marvelNow, {
+      count18: marvelNow.length === 18, bothHickmanVariants: marvelNow.includes('list:hickman-minimal') && marvelNow.includes('list:hickman-full'),
       order: isDeepStrictEqual(marvelNow, ux10AgeCards('marvel-now').map(({ id }) => id)),
       form: Boolean(await page.$('#age-marvel-now-navigation form')),
     });

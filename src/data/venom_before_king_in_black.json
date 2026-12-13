@@ -1,0 +1,827 @@
+{
+  "id": "venom-before-king-in-black",
+  "name": "Venom before King in Black",
+  "description": "Eddie Brock tries to protect his son after Absolute Carnage. Follow the lead-up to King in Black, including Silver Surfer: Black and Thor (2020).",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/king-in-black/",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's King in Black and Venom guides",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T05:44:35.054Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 25,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 77219,
+      "title": "Web of Venom: Wraith (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/77219/web_of_venom_wraith_2020_1",
+      "seriesId": 27667,
+      "seriesName": "Web of Venom: Wraith (2020)",
+      "onSale": "2020-09-09T00:00:00+0000",
+      "mu": "2020-12-14T00:00:00+0000",
+      "digitalId": 54664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5f59433fcf26d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Guiu Vilanova",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76950,
+      "title": "Venom Annual (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/76950/venom_annual_2019_1",
+      "seriesId": 27602,
+      "seriesName": "Venom Annual (2019)",
+      "onSale": "2019-07-31T00:00:00+0000",
+      "mu": "2020-02-03T00:00:00+0000",
+      "digitalId": 51904,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5d3880e63d049",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Simone DI Meo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Ibanez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Woo Dae Shim",
+          "role": "penciler"
+        },
+        {
+          "name": "Emily Lerner",
+          "role": "writer"
+        },
+        {
+          "name": "Ryan Cady",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77218,
+      "title": "Web of Venom: The Good Son (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/77218/web_of_venom_the_good_son_2020_1",
+      "seriesId": 27666,
+      "seriesName": "Web of Venom: The Good Son (2020)",
+      "onSale": "2020-01-22T00:00:00+0000",
+      "mu": "2020-07-27T00:00:00+0000",
+      "digitalId": 53607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5e1c8c7f75703",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Juan Gedeon",
+          "role": "penciler"
+        },
+        {
+          "name": "Philip Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77174,
+      "title": "Venom (2018) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/77174/venom_2018_21",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-12-26T00:00:00+0000",
+      "mu": "2020-06-29T00:00:00+0000",
+      "digitalId": 53305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5df907c12a5f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77175,
+      "title": "Venom (2018) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/77175/venom_2018_22",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-01-08T00:00:00+0000",
+      "mu": "2020-01-08T00:00:00+0000",
+      "digitalId": 53604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5e0a65f02d524",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77176,
+      "title": "Venom (2018) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/77176/venom_2018_23",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-02-12T00:00:00+0000",
+      "mu": "2020-08-17T00:00:00+0000",
+      "digitalId": 54019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5e28a42f5fe01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77177,
+      "title": "Venom (2018) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/77177/venom_2018_24",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-09-14T00:00:00+0000",
+      "digitalId": 54354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5e5835b67d2d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77178,
+      "title": "Venom (2018) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/77178/venom_2018_25",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-05-27T00:00:00+0000",
+      "mu": "2020-10-05T00:00:00+0000",
+      "digitalId": 54663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5e8653cc71ba6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85661,
+      "title": "Free Comic Book Day: Spider-Man/Venom (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/85661/free_comic_book_day_spider-manvenom_2020_1",
+      "seriesId": 30154,
+      "seriesName": "Free Comic Book Day: Spider-Man/Venom (2020)",
+      "onSale": "2020-07-22T00:00:00+0000",
+      "mu": "2020-08-05T00:00:00+0000",
+      "digitalId": 54260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5f282a661283a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77179,
+      "title": "Venom (2018) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/77179/venom_2018_26",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-07-15T00:00:00+0000",
+      "mu": "2020-07-15T00:00:00+0000",
+      "digitalId": 54940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5f0d38097c556",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77180,
+      "title": "Venom (2018) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/77180/venom_2018_27",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-08-12T00:00:00+0000",
+      "mu": "2020-11-16T00:00:00+0000",
+      "digitalId": 55135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5f2c34775da49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77181,
+      "title": "Venom (2018) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/77181/venom_2018_28",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-09-23T00:00:00+0000",
+      "mu": "2020-12-28T00:00:00+0000",
+      "digitalId": 55136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5f5942f05f5bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 80615,
+      "title": "Venom (2018) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/80615/venom_2018_29",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-10-21T00:00:00+0000",
+      "mu": "2020-10-21T00:00:00+0000",
+      "digitalId": 55570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5f3ee0f9847d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 80616,
+      "title": "Venom (2018) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/80616/venom_2018_30",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2020-11-18T00:00:00+0000",
+      "mu": "2021-02-22T00:00:00+0000",
+      "digitalId": 55711,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/601af6eb475ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74840,
+      "title": "Silver Surfer: Black (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74840/silver_surfer_black_2019_1",
+      "seriesId": 26930,
+      "seriesName": "Silver Surfer: Black (2019)",
+      "onSale": "2019-06-12T00:00:00+0000",
+      "mu": "2019-12-16T00:00:00+0000",
+      "digitalId": 51728,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/80/5cf6d5584e794",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74841,
+      "title": "Silver Surfer: Black (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/74841/silver_surfer_black_2019_2",
+      "seriesId": 26930,
+      "seriesName": "Silver Surfer: Black (2019)",
+      "onSale": "2019-07-17T00:00:00+0000",
+      "mu": "2020-01-20T00:00:00+0000",
+      "digitalId": 51932,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5d25ef5c15933",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74842,
+      "title": "Silver Surfer: Black (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/74842/silver_surfer_black_2019_3",
+      "seriesId": 26930,
+      "seriesName": "Silver Surfer: Black (2019)",
+      "onSale": "2019-08-14T00:00:00+0000",
+      "mu": "2020-02-17T00:00:00+0000",
+      "digitalId": 52354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5d4c2bee9a25e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74843,
+      "title": "Silver Surfer: Black (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/74843/silver_surfer_black_2019_4",
+      "seriesId": 26930,
+      "seriesName": "Silver Surfer: Black (2019)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52539,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5d700ec6de479",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74844,
+      "title": "Silver Surfer: Black (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/74844/silver_surfer_black_2019_5",
+      "seriesId": 26930,
+      "seriesName": "Silver Surfer: Black (2019)",
+      "onSale": "2019-10-30T00:00:00+0000",
+      "mu": "2020-05-04T00:00:00+0000",
+      "digitalId": 52707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5daf69a954d52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78627,
+      "title": "Thor (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/78627/thor_2020_1",
+      "seriesId": 28031,
+      "seriesName": "Thor (2020 - 2023)",
+      "onSale": "2020-01-01T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5e00da382a27d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78628,
+      "title": "Thor (2020) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/78628/thor_2020_2",
+      "seriesId": 28031,
+      "seriesName": "Thor (2020 - 2023)",
+      "onSale": "2020-01-29T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/5e28905e7597c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78629,
+      "title": "Thor (2020) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/78629/thor_2020_3",
+      "seriesId": 28031,
+      "seriesName": "Thor (2020 - 2023)",
+      "onSale": "2020-02-12T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 54017,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/5e3b35788688f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78630,
+      "title": "Thor (2020) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/78630/thor_2020_4",
+      "seriesId": 28031,
+      "seriesName": "Thor (2020 - 2023)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 54351,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5e5835cd50309",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78631,
+      "title": "Thor (2020) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/78631/thor_2020_5",
+      "seriesId": 28031,
+      "seriesName": "Thor (2020 - 2023)",
+      "onSale": "2020-06-24T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54661,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5e86534691b2c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78632,
+      "title": "Thor (2020) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/78632/thor_2020_6",
+      "seriesId": 28031,
+      "seriesName": "Thor (2020 - 2023)",
+      "onSale": "2020-08-19T00:00:00+0000",
+      "mu": "2020-11-23T00:00:00+0000",
+      "digitalId": 54938,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5f2c34257946a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nic Klein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

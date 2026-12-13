@@ -145,6 +145,10 @@ export function beforePublishedCorrectionOrders(orders) {
 
 // The catalog card from before item F: only the fields a pinned plan moves may differ.
 const MOVED = ['count', 'placeholderCount', 'ownerConfirmedIdentityCount', 'collections', 'updatedAt'];
+// A curated guide registered after item F can sit wholly inside a signed guide, which lists it in
+// contains. That link belongs to the later guide, so the replay drops it and nothing else.
+const laterGuideIds = new Set(JSON.parse(readFileSync(
+  new URL('../fixtures/curated-guide-additions.json', import.meta.url), 'utf8')).guides.map(({ id }) => id));
 let beforeCatalog;
 export function beforePublishedCorrectionCatalogEntry(current) {
   if (!SIGNED.has(current.id)) return current;
@@ -160,6 +164,9 @@ export function beforePublishedCorrectionCatalogEntry(current) {
   if (JSON.stringify(entry) === JSON.stringify(previous)) return entry;
   assert.equal(entry.count, plan.approved.count, `${entry.id}: card count is not the signed item F result`);
   const inverse = { ...entry };
+  if (Array.isArray(entry.contains)) {
+    inverse.contains = entry.contains.filter((id) => !laterGuideIds.has(id) || previous.contains?.includes(id));
+  }
   for (const key of MOVED) {
     if (Object.hasOwn(previous, key)) inverse[key] = previous[key];
     else delete inverse[key];

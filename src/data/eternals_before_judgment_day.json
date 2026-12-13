@@ -1,0 +1,356 @@
+{
+  "id": "eternals-before-judgment-day",
+  "name": "Eternals before Judgment Day",
+  "description": "The Eternals confront the cost of immortality as Thanos returns. Follow their story before Judgment Day brings them into conflict with mutantkind.",
+  "source": "https://www.comicbookherald.com/marvels-eternals-reading-order/",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Eternals guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T05:44:35.054Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 12,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 85560,
+      "title": "Eternals (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/85560/eternals_2021_1",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-01-06T00:00:00+0000",
+      "mu": "2021-04-12T00:00:00+0000",
+      "digitalId": 55684,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5ff32d1410ec8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85561,
+      "title": "Eternals (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/85561/eternals_2021_2",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-02-10T00:00:00+0000",
+      "mu": "2021-05-17T00:00:00+0000",
+      "digitalId": 55796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/6019700b57bf2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85562,
+      "title": "Eternals (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/85562/eternals_2021_3",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-03-10T00:00:00+0000",
+      "mu": "2021-06-14T00:00:00+0000",
+      "digitalId": 56398,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/603d21e7dcf2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85563,
+      "title": "Eternals (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/85563/eternals_2021_4",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-04-21T00:00:00+0000",
+      "mu": "2021-07-26T00:00:00+0000",
+      "digitalId": 56498,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/607717f17bfc6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85564,
+      "title": "Eternals (2021) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/85564/eternals_2021_5",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-06-30T00:00:00+0000",
+      "mu": "2021-10-04T00:00:00+0000",
+      "digitalId": 56881,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/609ed77e70cbf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85565,
+      "title": "Eternals (2021) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/85565/eternals_2021_6",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-07-28T00:00:00+0000",
+      "mu": "2021-11-01T00:00:00+0000",
+      "digitalId": 57043,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/60fad327c7f79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93038,
+      "title": "Eternals: Thanos Rises (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/93038/eternals_thanos_rises_2021_1",
+      "seriesId": 31813,
+      "seriesName": "Eternals: Thanos Rises (2021)",
+      "onSale": "2021-09-15T00:00:00+0000",
+      "mu": "2021-12-20T00:00:00+0000",
+      "digitalId": 57657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/614260a7f08e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "cover artist"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95677,
+      "title": "Eternals: Celestia (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/95677/eternals_celestia_2021_1",
+      "seriesId": 32835,
+      "seriesName": "Eternals: Celestia (2021)",
+      "onSale": "2021-10-06T00:00:00+0000",
+      "mu": "2022-01-10T00:00:00+0000",
+      "digitalId": 57781,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/614b3fd4015d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85566,
+      "title": "Eternals (2021) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/85566/eternals_2021_7",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-11-10T00:00:00+0000",
+      "mu": "2022-02-14T00:00:00+0000",
+      "digitalId": 57899,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/6169eeacc4e45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85567,
+      "title": "Eternals (2021) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/85567/eternals_2021_8",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2021-12-15T00:00:00+0000",
+      "mu": "2022-03-21T00:00:00+0000",
+      "digitalId": 58175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/61ae1ed89b020",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 85568,
+      "title": "Eternals (2021) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/85568/eternals_2021_9",
+      "seriesId": 30146,
+      "seriesName": "Eternals (2021 - Present)",
+      "onSale": "2022-01-19T00:00:00+0000",
+      "mu": "2022-04-25T00:00:00+0000",
+      "digitalId": 58520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/61cf4038e3c24",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guiu Vilanova",
+          "role": "cover artist"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95678,
+      "title": "Eternals: The Heretic (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/95678/eternals_the_heretic_2022_1",
+      "seriesId": 32836,
+      "seriesName": "Eternals: The Heretic (2022)",
+      "onSale": "2022-03-16T00:00:00+0000",
+      "mu": "2022-06-20T00:00:00+0000",
+      "digitalId": 58628,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/6227c9ec3ae59",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrea Sorrentino",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

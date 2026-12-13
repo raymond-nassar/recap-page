@@ -57,7 +57,11 @@ import {
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { deriveSectionalPartMappings } from '../scripts/lib/cbh-sectional-parts.mjs';
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
-import { selectPreparationGuides } from '../scripts/prepare-cbh-batch.mjs';
+import {
+  buildPreparedGuideMapping,
+  selectPreparationGuides,
+} from '../scripts/prepare-cbh-batch.mjs';
+import { resolveMapping } from '../scripts/resolve-cbh-order.mjs';
 import { issueIdsFromValue } from '../scripts/lib/cbh-overlap.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -2554,4 +2558,60 @@ test('Decimation backup authoring carries the reviewed credits and note through 
   assert.equal(normalized.readingNote, mapping.sourceExpansion.note);
   const checklist = await readFile(path.join(options.ordersDir, 'decimation.md'), 'utf8');
   for (const index of mapping.sourceExpansion.indexes) assert.ok(checklist.includes(index.url));
+});
+
+// Siege was the first packet whose only resolution is exact-issue, and on #1626 its generated
+// mapping failed approval twice until the resolutions and the row's selectionNote were copied in by
+// hand. Regenerating offline from its approved candidate metadata must now pass unaided.
+test('generated mappings keep every packet gap resolution and each row selection note', async () => {
+  const [siege] = await selectPreparationGuides(['siege-tie-ins']);
+  const packet = await readJson(path.join(root, 'scripts', 'data', 'cbh-packets', 'siege-tie-ins.json'));
+  const approved = await readJson(path.join(mappingsDir, 'siege-tie-ins.json'));
+  const seriesById = new Map();
+  for (const candidate of approved.candidateMetadata) {
+    const body = seriesById.get(candidate.seriesId)
+      ?? { series_id: candidate.seriesId, series_name: candidate.apiSeriesName, items: [] };
+    body.items.push({
+      id: candidate.id,
+      title: candidate.issueTitle,
+      issueNumber: candidate.issueNumber,
+      seriesId: candidate.seriesId,
+      detailUrl: candidate.detailUrl,
+      onSaleDate: candidate.onSaleDate,
+    });
+    seriesById.set(candidate.seriesId, body);
+  }
+  const generated = await resolveMapping(buildPreparedGuideMapping(siege, seriesById));
+  assert.deepEqual(packet.sourceGapResolutions.map((entry) => entry.resolutionKind), ['exact-issue']);
+  assert.deepEqual(generated.sourceGapResolutions, packet.sourceGapResolutions);
+  const noted = packet.rows.findIndex((row) => row.selectionNote != null);
+  assert.ok(noted >= 0);
+  assert.equal(generated.rows[noted].selectionNote, packet.rows[noted].selectionNote);
+  assert.doesNotThrow(() => assertMappingMatchesPacketOccurrences(packet, generated));
+
+  const withoutResolutions = structuredClone(generated);
+  delete withoutResolutions.sourceGapResolutions;
+  assert.throws(
+    () => assertMappingMatchesPacketOccurrences(packet, withoutResolutions),
+    /source position evidence differs/,
+  );
+  const changedNote = structuredClone(generated);
+  changedNote.rows[noted].selectionNote = 'A different note.';
+  assert.throws(
+    () => assertMappingMatchesPacketOccurrences(packet, changedNote),
+    /mapping selectionNote differs/,
+  );
+
+  const [serviceOnly, unresolved] = await selectPreparationGuides([
+    'carnage-best-of',
+    'abomination-reading-order',
+  ]);
+  assert.ok(serviceOnly.sourceGapResolutions.length > 0);
+  assert.ok(serviceOnly.sourceGapResolutions.every((entry) => entry.resolutionKind === 'exact-service-issue'));
+  assert.deepEqual(
+    buildPreparedGuideMapping(serviceOnly, new Map()).sourceGapResolutions,
+    serviceOnly.sourceGapResolutions,
+  );
+  assert.equal(Object.hasOwn(unresolved, 'sourceGapResolutions'), false);
+  assert.equal(Object.hasOwn(buildPreparedGuideMapping(unresolved, new Map()), 'sourceGapResolutions'), false);
 });
