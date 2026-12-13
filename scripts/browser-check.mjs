@@ -6388,7 +6388,8 @@ const SCENARIOS = [
         JSON.stringify(timeline));
       t.check("the Doom to Armageddon era shows the approved order without Hell's Angel",
         JSON.stringify(timeline.latestEra.cards) === JSON.stringify([
-          'list:captain-america-2025-our-secret-wars', 'list:one-world-under-doom',
+          'list:captain-america-2025-our-secret-wars', 'list:doctor-doom-before-one-world-under-doom',
+          'list:one-world-under-doom',
           'list:x-manhunt', 'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
         ])
         && !timeline.hellsAngel,
@@ -25856,8 +25857,9 @@ async function runLongCollectionNavigation(page, t) {
     // owner-selected Critic's Picks lists add six more to the current era. Weapon X, Hulk: Future
     // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era. The 5.4.0 event
     // lead-ups add four to Fresh Start (Thor, both Venom lists and Skrulls) and Eternals to the current era.
+    // The eleven 2020s lead-ups (5.4.0) add Krakoa before X of Swords to Fresh Start and ten to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 23, 'king-in-black'], ['current', 51, 'avengers-armageddon'],
+      ['fresh-start', 24, 'king-in-black'], ['current', 61, 'avengers-armageddon'],
       ['early-modern', 21, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
