@@ -6038,7 +6038,9 @@ try {
           body: '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300"><rect width="200" height="300" fill="#73579b"/><path d="M0 300L200 0" stroke="#fff" stroke-width="8"/></svg>',
         });
       }
-      if ((seriesReadability || noteReadability || categoryReadability || universesOnly || marvelAgesTarget || catalogReadability || readingComposition || spotlightControls || alignment || selectionBar || saveNotice || homeContinue || progressGlance || issuePoster || storyTypesOnly) && new URL(request.url()).origin !== origin) {
+      if ((seriesReadability || noteReadability || categoryReadability || universesOnly || marvelAgesTarget || catalogReadability || readingComposition || spotlightControls || alignment || selectionBar || saveNotice || homeContinue || progressGlance || issuePoster || storyTypesOnly) && new URL(request.url()).origin !== origin
+        // A stylesheet's data: mask is drawn in place and never leaves the device.
+        && new URL(request.url()).protocol !== 'data:') {
         failures.push(`Unexpected external request: ${request.url()}`);
         return request.abort();
       }

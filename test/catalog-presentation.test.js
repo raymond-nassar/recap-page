@@ -218,7 +218,7 @@ test('one 2007 bridge chooser previews and adds or opens individual parts, never
   assert.equal(previewSecond.href, '#/preview/bridge-part-2');
   previewFirst.onclick({ button: 0, ctrlKey: true, preventDefault: () => assert.fail('native gesture intercepted') });
   previewFirst.onclick({ button: 0, preventDefault() {} });
-  assert.equal(text(add), '+ Add to library');
+  assert.equal(text(add), 'Add to library');
   add.onclick({ currentTarget: add });
   assert.equal(open.href, '#/read/saved-part-2');
   open.onclick({ button: 0, preventDefault() {} });

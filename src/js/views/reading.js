@@ -1411,7 +1411,7 @@ export function createReadingView({
       // reading data cannot be read.
       disabled: isStateBlocked(),
       onclick: () => rateIssue(item, { focusTarget: control }),
-    }, [el('span', { 'aria-hidden': 'true', text: rating === null ? '☆' : '★' }), label]);
+    }, [createIcon('star', 'gi'), label]);
   }
 
   async function editIssueNote(item, isCurrent = () => true) {

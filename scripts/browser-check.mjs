@@ -6322,7 +6322,7 @@ const SCENARIOS = [
             act: 'preview',
           },
           {
-            text: '+ Add to library',
+            text: 'Add to library',
             name: 'Add to library: Setup to Modern Timeline',
             act: 'import',
           },
@@ -6697,7 +6697,7 @@ const SCENARIOS = [
           result.count === representatives[index].count
             && result.first === representatives[index].first
             && result.description === representatives[index].description
-            && result.add === '+ Add to library'
+            && result.add === 'Add to library'
             && result.savedCount === representatives[index].count
         )),
         JSON.stringify(representativeResults));
@@ -21000,7 +21000,7 @@ async function responsiveCard(page) {
     title: 'Avengers/Defenders War',
     description: firstSentence(RESPONSIVE_TITLE.description),
     credit: 'Source: Comic Book Reading Orders',
-    options: ['+ Add to library'],
+    options: ['Add to library'],
   };
   const qualified = title.text === expected.title
     && anatomy.display.description === expected.description
@@ -21230,7 +21230,7 @@ SCENARIOS.push(responsiveOwner({
     const expected = {
       description: firstSentence(RESPONSIVE_TITLE.description),
       credit: 'Source: Comic Book Reading Orders',
-      options: ['+ Add to library'],
+      options: ['Add to library'],
     };
     const qualified = title.text === 'Avengers/Defenders War'
       && JSON.stringify(display) === JSON.stringify(expected);

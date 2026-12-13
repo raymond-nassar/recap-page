@@ -43,6 +43,7 @@ function harness(t, { loadOrder = async () => order, onAdd, onAddCopy, onClose }
   const calls = { added: 0, copied: 0, closed: [], failures: [], focusedIssues: [], opened: [], restored: [] };
   const view = createPreviewView({
     captureFocus: (container) => ({ container }),
+    createIcon: (name) => ({ icon: name }),
     el: (_tag, props, children) => node(props, children),
     elements: () => nodes,
     getState: () => state,
@@ -129,7 +130,7 @@ test('a failed Preview Add retains its focus recovery without requesting a repai
   h.document.activeElement = h.document.body;
   await h.pressAdd();
   assert.equal(h.calls.restored.length, 1);
-  assert.equal(h.nodes.add.children[0].children[0], '+ Add to library');
+  assert.deepEqual(h.nodes.add.children[0].children, [{ icon: 'plus' }, 'Add to library']);
   await h.close();
   assert.equal(h.calls.closed[0].options.changed, false);
 });
@@ -371,7 +372,7 @@ test('a newer Preview invalidates an older close completion, and an Add leaves n
   const oldCurrent = h.calls.closed[0].options.isCurrent;
   await h.view.open({ ...list, id: 'other', file: 'other.json' });
   assert.equal(oldCurrent(), false);
-  assert.equal(h.nodes.add.children[0].children[0], '+ Add to library');
+  assert.deepEqual(h.nodes.add.children[0].children, [{ icon: 'plus' }, 'Add to library']);
 });
 
 function mainClose(context) {

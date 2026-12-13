@@ -952,7 +952,7 @@ export const phoneSearchReflow = {
           && rows.every((row) => row.scroll <= row.width + 1 && row.inside), { viewport, rows });
         checked(t, `${label} ${size}: saved Open and unsaved Add retain their names and Open stays whole`,
           saved?.action === 'Open →' && saved.name?.startsWith('Open')
-          && saved.lines === 1 && unsaved?.action === '+ Add to library'
+          && saved.lines === 1 && unsaved?.action === 'Add to library'
           && unsaved.name?.startsWith('Add to library:'), { saved, unsaved });
         if (size === 'largest') {
           await capturePhoneContent(page, profile, theme, `search-reflow-${size}`,

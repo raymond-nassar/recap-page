@@ -13,12 +13,13 @@ import {
   storyYear,
   updatedLabel,
 } from '../../lib/catalog.js';
-const CATALOG_ADD = '+ Add to library';
+const CATALOG_ADD = 'Add to library';
 const CRITIC_LABEL = "Critic's pick";
 const OWN_SITE = 'Recap Page';
 
 export function createCatalogPresentation({
   el,
+  createIcon = null,
   elements,
   hueOf,
   isInLibrary,
@@ -70,7 +71,7 @@ export function createCatalogPresentation({
       'aria-label': labelledName(CATALOG_ADD, list.name),
       dataset: { key: list.id, act: 'import' },
       onclick: (event) => onAdd(list, event.currentTarget, reportTarget),
-    }, CATALOG_ADD);
+    }, addContent(CATALOG_ADD, createIcon));
   }
 
   // Readers want the description and how many comics a guide covers. The gap and hand-check counts
@@ -701,6 +702,12 @@ export function homeButton(el, createIcon = null) {
 
 export function visitButton(el, list, createIcon = null) {
   return (list && sourceButton(el, list, createIcon)) || homeButton(el, createIcon);
+}
+
+// The plus is the sprite's, drawn before the label; the label alone names the button.
+export function addContent(label, createIcon) {
+  const glyph = createIcon?.('plus', 'gi catalog-add-glyph');
+  return glyph ? [glyph, label] : label;
 }
 
 // The glyph marks the one button that leaves the app. It is decorative: the accessible name already

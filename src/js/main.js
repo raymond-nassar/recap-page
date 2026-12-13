@@ -4372,6 +4372,7 @@ function rememberPathStop(list, act) {
 }
 
 const catalogPresentation = createCatalogPresentation({
+  createIcon: uiIcon,
   onFollowSectional: (id, sectionalOpener) => navigateToGuidePreview(id, { sectionalOpener }),
   el,
   elements: { query: $ },

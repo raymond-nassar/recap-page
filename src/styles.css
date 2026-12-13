@@ -2021,17 +2021,30 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
   border-radius: var(--radius-pill); padding: var(--space-1) var(--space-4); font-size: var(--t-caption); font-weight: 600;
   flex: none; white-space: nowrap;
 }
-.pill-held::before { content: "✓ "; content: "✓ " / ""; }
 
 .notice { border-radius: var(--radius-md); padding: var(--space-4) var(--space-5); font-size: var(--t-body); margin: 0; border: var(--stroke-1) solid var(--line); }
 .notice-ok { color: var(--teal); border-color: rgb(var(--teal-line) / 25.098%); background: rgb(var(--teal-line) / 5.882%); }
 .notice-warn { color: var(--amber); border-color: rgb(var(--amber-line) / 25.098%); background: rgb(var(--amber-line) / 5.882%); }
 .notice-error { color: var(--red-fg-2); border-color: rgb(var(--red-line) / 33.333%); background: rgb(var(--red-line) / 7.059%); }
 .notice-busy { color: var(--muted); }
-.notice-ok::before { content: "✓"; content: "✓" / ""; margin-right: var(--space-4); }
-.notice-warn::before { content: "▲"; content: "▲" / ""; margin-right: var(--space-4); }
-.notice-error::before { content: "×"; content: "×" / ""; margin-right: var(--space-4); }
-.notice-busy::before { content: "•"; content: "•" / ""; margin-right: var(--space-4); }
+/* A notice's mark and the held chip's tick are the sprite's own drawings. A sprite symbol cannot be a
+   CSS image (measured in Edge: a mask naming one paints nothing), so each is inlined as a mask in the
+   sprite's stroke, and test/portable-icons.test.js holds every path to its symbol. Text glyphs drew in
+   a different weight and baseline on each platform beside the line icons everywhere else. */
+.notice-ok, .pill-held { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 12 5 5L20 6'/%3E%3C/svg%3E"); }
+.notice-warn { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.5 2.5 20h19ZM12 10v4M12 17v.01'/%3E%3C/svg%3E"); }
+.notice-error { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E"); }
+.notice-busy { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='3.5' fill='currentColor'/%3E%3C/svg%3E"); }
+/* One line tall with the mark centred in it, so the mark sits on the first line of a wrapped message
+   whether it flows inline or is placed beside a notice's text. */
+:is(.notice-ok, .notice-warn, .notice-error, .notice-busy, .pill-held)::before {
+  content: ""; display: inline-block; inline-size: 1em; block-size: 1lh; vertical-align: top;
+  margin-right: var(--space-4); background-color: currentColor; mask: var(--mark) center / 1em no-repeat;
+}
+.pill-held::before { margin-right: var(--space-2); }
+@media (forced-colors: active) {
+  :is(.notice-ok, .notice-warn, .notice-error, .notice-busy, .pill-held)::before { forced-color-adjust: none; background-color: CanvasText; }
+}
 
 /* A notice that carries an action, such as the undo offered after a list is deleted. The
    button is sized to the 44px target minimum rather than the notice's own type scale,
@@ -3257,6 +3270,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 }
 .btn:is(.list-source-link, .list-home-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
 .list-visit-glyph { width: 1em; flex: none; }
+.rrate .gi, .catalog-add-glyph { width: 1em; flex: none; }
+.rrate.is-rated .gi { fill: currentColor; }
 
 /* An inset edge adds held-input feedback without moving a target or replacing its focus ring.
    Keep native tap highlights and selection. */

@@ -41,7 +41,10 @@ this table, so reusing a glyph for something else fails it.
 | universes | Universes | The Universes card and Search shortcut, both `#/universes` |
 | arrow-left | Back | The integrated history control before a view heading |
 | arrow-right | Goes to the linked page | The destination arrow on category cards and Find a starting point (`#/new-to-comics`) |
-| external | Opens in your browser | The Visit button that leads to a list's source website or the project home page |
+| external | Opens in your browser | The Visit button that leads to a list's source website or the project home page, and Comic page |
+| plus | Adds to your library | Add to library on catalog cards and in Preview |
+| warning | Needs attention | The mark before a warning notice, drawn by the stylesheet |
+| close | Did not work | The mark before an error notice, drawn by the stylesheet |
 | thumb-up | Enjoyed | Rating a completed Reading List |
 | thumb-down | Did not enjoy | Rating a completed Reading List |
 | star | Rating | Your ratings, `#/library-rated`, Rate this comic, and the rating dialog's five stars |

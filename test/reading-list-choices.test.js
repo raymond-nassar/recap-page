@@ -291,7 +291,7 @@ test('Preview inspects one named list even when supplied a logical sibling group
   const loaded = [];
   const state = createEmptyState();
   const view = createPreviewView({
-    captureFocus: () => null, el, elements: () => nodes, isInLibrary: () => null,
+    captureFocus: () => null, createIcon: () => null, el, elements: () => nodes, isInLibrary: () => null,
     getState: () => state,
     issueFocusAnchor: () => node(),
     loadOrder: async (file) => { loaded.push(file); return { items: [{ issueId: 1, title: 'One' }] }; },

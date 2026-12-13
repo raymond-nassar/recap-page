@@ -626,7 +626,7 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
         ] : []),
         ['heading', preview], ['button', preview], ['StaticText', description], ['StaticText', metadata],
         ...(creditsOnlyOwnSite(entry.list) ? [] : [[entry.compactSource ? 'link' : 'StaticText', sourceName]]),
-        ['button', labelledName('+ Add to library', entry.list.name)],
+        ['button', labelledName('Add to library', entry.list.name)],
       ];
       const positions = expected.map(([role, text]) => meaningful.findIndex((node) => node.role === role
         && (text === 'YOU ARE HERE' ? node.name.toUpperCase() === text : node.name === text)));
