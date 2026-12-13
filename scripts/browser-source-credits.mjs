@@ -80,18 +80,25 @@ export const sourceCredits = {
       }
       const card = `#${surface}-results [data-story="list:${id}"]`;
       await page.waitForSelector(card, { visible: true });
-      const source = await page.$eval(`${card} .result-source`, (node) => ({
-        text: node.textContent,
-        href: node.querySelector('a')?.href,
-        visible: node.querySelector('a')?.checkVisibility(),
-        disclosed: Boolean(node.querySelector('details')),
-      }));
-      t.check(`${surface}: concise source is visible without expanding, with the snapshot left to Preview`,
-        source.visible && !source.disclosed && source.href === (expectedUrl ?? list.source)
-        && source.text === `Source: ${site}`, JSON.stringify(source));
-      await page.focus(`${card} .result-source a`);
-      t.check(`${surface}: source is keyboard reachable`,
-        await page.evaluate(() => document.activeElement.matches('.result-source a')));
+      if (site === 'Recap Page') {
+        // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." The card carries none, and
+        // the Preview below still links the source.
+        t.check(`${surface}: a Recap Page source leaves the card without a credit`,
+          await page.$eval(card, (node) => !node.querySelector('.result-source') && !node.textContent.includes('Source: Recap Page')));
+      } else {
+        const source = await page.$eval(`${card} .result-source`, (node) => ({
+          text: node.textContent,
+          href: node.querySelector('a')?.href,
+          visible: node.querySelector('a')?.checkVisibility(),
+          disclosed: Boolean(node.querySelector('details')),
+        }));
+        t.check(`${surface}: concise source is visible without expanding, with the snapshot left to Preview`,
+          source.visible && !source.disclosed && source.href === (expectedUrl ?? list.source)
+          && source.text === `Source: ${site}`, JSON.stringify(source));
+        await page.focus(`${card} .result-source a`);
+        t.check(`${surface}: source is keyboard reachable`,
+          await page.evaluate(() => document.activeElement.matches('.result-source a')));
+      }
       await page.$eval(`${card} [data-act="preview"]`, (button) => button.click());
       await page.waitForSelector('#preview[open]');
       const preview = await page.$eval('#preview-source', (node) => ({

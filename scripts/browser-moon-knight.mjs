@@ -152,6 +152,7 @@ export const moonKnightActualData = {
           title: node.querySelector('.catalog-card-title')?.textContent.trim(),
           text: node.textContent,
           credit: node.querySelector('a[href="https://github.com/raymond-nassar/recap-page/issues/685"]')?.href,
+          creditLine: Boolean(node.querySelector('.result-source')),
           path: Boolean(node.querySelector('details')),
           action: node.querySelector('[data-act="import"]')?.getAttribute('aria-label'),
           count: document.querySelectorAll('[data-story="list:mcu-prep-moon-knight"]').length,
@@ -160,9 +161,11 @@ export const moonKnightActualData = {
           hash: location.hash,
           overflow: document.documentElement.scrollWidth > innerWidth,
         }));
-        t.check(`${label}: the owner-credited shortlist appears once without a reading path or horizontal overflow`,
+        // Owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits." The card carries no credit, and the
+        // owner intake stays linked from the guide's Preview.
+        t.check(`${label}: the owner's shortlist appears once without a reading path, a Recap Page credit or horizontal overflow`,
           actual.title === name && actual.text.includes('17 comics') && actual.count === 1
-            && actual.credit === 'https://github.com/raymond-nassar/recap-page/issues/685'
+            && actual.credit === undefined && !actual.creditLine
             && actual.action === `Add to library: ${name}` && !actual.path
             && actual.hash === `#/marvel-on-screen/${priorId}` && !actual.overflow
             && JSON.stringify([...actual.titles].sort()) === JSON.stringify([...screenTitles].sort()),
@@ -174,6 +177,9 @@ export const moonKnightActualData = {
         checkVector(t, `${label}: Preview has every original in approved collection order`, preview.rows);
         t.check(`${label}: Preview retains all three collection headings`,
           JSON.stringify(preview.headings) === JSON.stringify(groups), JSON.stringify(preview.headings));
+        const previewLink = await page.$eval('#preview', (node) => node.querySelector('#preview-source a')?.href);
+        t.check(`${label}: Preview links the owner intake`,
+          previewLink === 'https://github.com/raymond-nassar/recap-page/issues/685', JSON.stringify({ previewLink }));
         await click(page, '#preview-close');
       }
     }

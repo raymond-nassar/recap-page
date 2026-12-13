@@ -729,17 +729,15 @@ const SITE_NAMES = new Map([
   ['github.com', 'GitHub'],
 ]);
 
-// A card whose only credit is this app's own name told the reader nothing, so compact cards leave
-// it out; the guide page still names it. A credit that links the owner's intake Issue is kept: it
-// names who chose the guide, and 155 of the 156 cards P4 first matched were of that kind, which the
-// approved wording had not counted (coordinator ruling, 2026-12-13). Exported so the Android card
-// proof expects exactly the cards that drop the line.
-const OWNER_INTAKE = /^https:\/\/github\.com\/raymond-nassar\/recap-page\/issues\/\d+(?:#[\w-]+)?$/;
+// A card whose only credit is this app's own repository said "Source: Recap Page" on dozens of
+// cards at once and told the reader nothing, so compact cards leave it out, including the 155 that
+// link an owner intake Issue (owner, 2026-12-12 23:08: "hide all "Source: Recap Page" credits.");
+// the guide page still names it. Exported so the Android card proof expects exactly the cards that
+// drop the line.
 export function creditsOnlyOwnSite(list) {
   const href = sourceLink(list);
   const label = href ? sourceSiteName(href) : sourceLabel(list);
   if (label !== OWN_SITE || Array.isArray(list.sourceCredits) || picksLink(list)) return false;
-  if (href && OWNER_INTAKE.test(href)) return false;
   return !(href && typeof list.sourceOrigin === 'string'
     && list.sourceOrigin.includes('with owner-selected additions'));
 }
