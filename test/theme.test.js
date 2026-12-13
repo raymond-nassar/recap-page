@@ -1001,6 +1001,26 @@ function declaredPixelMinHeight(selector) {
   return Number(declaration[1]);
 }
 
+test('pills are kept for chips: Visit takes the button shape and a list card states its progress in words', () => {
+  const radius = (selector) => css.match(new RegExp(`\\n${selector} \\{[^}]*border-radius: (var\\(--[\\w-]+\\))`))?.[1];
+  assert.equal(radius('\\.btn:is\\(\\.list-source-link, \\.list-home-link\\)'), radius('\\.btn'));
+  assert.match(css, /\.btn:is\(\.list-source-link, \.list-home-link\) \{[^}]*color: var\(--blue\); border-color: var\(--blue\)/,
+    'Visit keeps the blue the owner asked for');
+  assert.match(css, /\.yours \.badge \{ justify-self: start; border: 0; border-radius: 0; padding: 0;/);
+  const home = read('src/index.html');
+  assert.match(home, /<a href="#\/new-to-comics" class="btn primary" data-view="new-to-comics">/,
+    'the starting point is one size with Critic\'s Picks beside it');
+  assert.doesNotMatch(css, /#home-new-reader \.btn \.gi/, 'no rule draws a divider inside the button');
+});
+
+test('the MCU Prep release order select wears the shared select style', () => {
+  const list = css.match(/\n(#view-data select, \.setting select,[^{]+)\{/)[1];
+  const hover = css.match(/\n(#view-data select:hover,[^{]+)\{/)[1];
+  assert.ok(list.includes('.mcu-prep-sort select'));
+  assert.ok(hover.includes('.mcu-prep-sort select:hover'));
+  assert.doesNotMatch(css, /\n\.mcu-prep-sort select \{/, 'no second, native-arrow copy of the select style');
+});
+
 test('the quiet button has a minimum height of at least 24 pixels', () => {
   assert.ok(declaredPixelMinHeight('\\.quiet') >= 24);
 });

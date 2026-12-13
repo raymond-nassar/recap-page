@@ -1500,7 +1500,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    a file input are drawn by the platform in a style that belongs to no part of this app, and the
    file input in particular announces itself as "Choose File / No file chosen" in the middle of a
    surface where every other control is a labelled button. */
-#view-data select, .setting select, .timeline-follow select, .collection-navigation select, .rated-controls select, .story-type-choices select, #list-revision-select, .filter-select select {
+#view-data select, .setting select, .mcu-prep-sort select, .timeline-follow select, .collection-navigation select, .rated-controls select, .story-type-choices select, #list-revision-select, .filter-select select {
   appearance: none;
   background-color: var(--card-2);
   background-image: linear-gradient(45deg, transparent 50%, currentcolor 50%),
@@ -1512,7 +1512,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   padding: var(--space-3) var(--space-9) var(--space-3) var(--space-5); font: inherit; font-size: var(--t-body); min-height: var(--target);
   cursor: pointer; width: 100%;
 }
-#view-data select:hover, .setting select:hover, .timeline-follow select:hover, .collection-navigation select:hover, .rated-controls select:hover, .story-type-choices select:hover, #list-revision-select:hover, .filter-select select:hover { color: var(--text); background-color: color-mix(in srgb, rgb(var(--tint-base)) 5.098%, var(--card-2)); }
+#view-data select:hover, .setting select:hover, .mcu-prep-sort select:hover, .timeline-follow select:hover, .collection-navigation select:hover, .rated-controls select:hover, .story-type-choices select:hover, #list-revision-select:hover, .filter-select select:hover { color: var(--text); background-color: color-mix(in srgb, rgb(var(--tint-base)) 5.098%, var(--card-2)); }
 /* The open list of a select is drawn by the platform, not the page, and Edge paints it from the
    select's background and each option's colours (#1298). A select is pressed while the pointer is on
    it, so a translucent hover tint above was composited onto the list's white canvas while the
@@ -2226,6 +2226,10 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
    14px/400 in the muted grey, count 14px/400 in the foreground colour. */
 .yours .yours-name { color: var(--text); font-weight: 600; font-size: var(--t-body); overflow-wrap: anywhere; }
 .yours .yours-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+/* On a list card the state is a word under the count, not a chip: the card's grid stretched the chip
+   to the card's full width, where it read as a second, empty control. */
+.yours .badge { justify-self: start; border: 0; border-radius: 0; padding: 0; white-space: normal; }
+.yours .badge:not(.badge-done) { color: var(--muted); }
 
 /* ---------------------------------------------------------- reading paths */
 
@@ -2253,12 +2257,9 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 }
 #home-new-reader .btn { flex: none; max-inline-size: 100%; }
 #home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action. */
-.home-picks-link { min-height: var(--target-touch); }
-#home-new-reader .btn .gi {
-  box-sizing: content-box; padding-inline-start: var(--space-4);
-  border-inline-start: var(--stroke-1) solid currentColor;
-}
+/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action.
+   Both are one size, so the pair reads as a choice rather than a headline and a footnote. */
+#home-new-reader .btn { min-height: var(--target-touch); }
 /* Darken only the fill: the shared brightness filter also changes the label and arrow. */
 #home-new-reader .primary:hover { background: color-mix(in srgb, var(--accent) 90%, black); filter: none; }
 .guide-familiarity { flex-direction: column; align-items: flex-start; }
@@ -2375,10 +2376,6 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .mcu-prep-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-5); }
 .mcu-prep-search { flex: 1 1 22rem; min-width: 0; }
 .mcu-prep-sort { flex: 0 1 15rem; min-width: 0; }
-.mcu-prep-sort select {
-  width: 100%; min-height: var(--target); padding: var(--space-4) var(--space-5);
-  border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-md); background: var(--card-2); color: var(--text);
-}
 .mcu-prep-date-help { flex-basis: 100%; margin: 0; }
 .mcu-prep-phase + .mcu-prep-phase { margin-top: var(--space-6); }
 .mcu-prep-releases {
@@ -3256,7 +3253,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    blue, so it reads as a link rather than as an action, and stays a tint and an outline rather than a
    fill so the purple Read button remains the strongest thing on the screen. */
 .btn:is(.list-source-link, .list-home-link) {
-  border-radius: var(--radius-pill); max-width: 100%; overflow-wrap: anywhere;
+  border-radius: var(--radius-lg); max-width: 100%; overflow-wrap: anywhere;
   color: var(--blue); border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent);
 }
 .btn:is(.list-source-link, .list-home-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
