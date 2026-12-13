@@ -40,12 +40,17 @@ import {
 import { wolverineLibraryAtReview } from './wolverine-correction-history.mjs';
 import { descriptionManifestAtReview } from './reading-list-correction-history.mjs';
 import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from './deadpool-additions-history.mjs';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './venom-chapters-history.mjs';
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionOrders, beforePublishedCorrectionText,
 } from './published-correction-history.mjs';
 import { assertInstallmentLaterPeer, beforeInstallmentOwnerManifest } from './modern-timeline-installment-history.mjs';
 
 const hash = (value) => createHash('sha256').update(value).digest('hex');
+// Every recorded owner review predates the #1815 Venom chapters, so the live library loses them first.
+const beforeVenomChapters = (library) => ({
+  ...library, manifest: beforeVenomChaptersManifest(library.manifest), orders: beforeVenomChaptersOrders(library.orders),
+});
 function digestAtRecordedDepth(manifest, expectedDigest, calculate) {
   const current = calculate(manifest);
   if (expectedDigest == null || current === expectedDigest) return current;
@@ -215,7 +220,7 @@ export async function assertOwnerDeliveryContract(contract, {
       && supplementItemKind(row) === OWNER_GCD_SUPPLEMENT).length,
   );
 
-  const library = libraryAtTieInApproval(await loadCurrentOwnerLibrary(id, { root }), contract);
+  const library = libraryAtTieInApproval(beforeVenomChapters(await loadCurrentOwnerLibrary(id, { root })), contract);
   const current = buildComparisonReport({ candidateIds: expectedIds, orders: library.orders });
   const recordedIds = new Set(report.comparisons.map((row) => row.orderId));
   const peerIds = contract.peerIds ?? [];
@@ -409,7 +414,7 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
   for (const [file, digest] of Object.entries(contract.cbhBaseline.files)) {
     assert.equal(hash(beforeIdentityText(file, contract.cbhBaseline.sourceCommit).replace(/\r\n/g, '\n')), digest, file);
   }
-  const library = libraryAtTieInApproval(await loadCurrentOwnerLibrary(id, { root }), contract);
+  const library = libraryAtTieInApproval(beforeVenomChapters(await loadCurrentOwnerLibrary(id, { root })), contract);
   const publication = identityRevisions.guides.filter((revision) =>
     revision.id === id && revision.placeholderReplacement).at(-1);
   if (publication) assert.equal(mapping.relationshipReview.reviewedAt, publication.generatedAt);

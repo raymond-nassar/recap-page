@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:57:17.806Z",
+  "generatedAt": "2026-12-13T13:20:19.732Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -1831,9 +1831,10 @@
         "ext": "jpg"
       },
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/absolute-carnage-reading-order/",
+      "sourceSection": "Road To Absolute Carnage",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Absolute Carnage guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T05:44:35.054Z"
+      "updatedAt": "2026-12-13T11:38:22.593Z"
     },
     {
       "id": "war-of-the-realms",
@@ -2202,7 +2203,7 @@
       "writers": [
         "Donny Cates"
       ],
-      "count": 31,
+      "count": 33,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -2232,7 +2233,7 @@
       "sourceSection": "Absolute Carnage Comics Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-08-23T04:19:47.637Z"
+      "updatedAt": "2026-12-13T13:20:19.732Z"
     },
     {
       "id": "captain-marvel-re-entry",
@@ -2323,6 +2324,56 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-23T04:08:40.068Z"
+    },
+    {
+      "id": "avengers-before-heroes-reborn",
+      "file": "avengers_before_heroes_reborn.json",
+      "name": "Avengers before Heroes Reborn",
+      "description": "The Avengers defend Earth while the Squadron Supreme of America rises as a rival team. Follow their story up to Heroes Reborn.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "count": 31,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "Captain America",
+        "Iron Man",
+        "Thor",
+        "Squadron Supreme"
+      ],
+      "keywords": [
+        "Avengers",
+        "Squadron Supreme of America",
+        "Phil Coulson",
+        "Heroes Reborn"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2021,
+      "coverIssueId": 67764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b882a4445d6b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/heroes-reborn-2021/",
+      "sourceSection": "Road to Heroes Reborn",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Heroes Reborn guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:38:22.593Z"
     },
     {
       "id": "heroes-reborn-2021",
@@ -2417,6 +2468,54 @@
       "updatedAt": "2026-08-23T05:26:16.419Z"
     },
     {
+      "id": "guardians-of-the-galaxy-before-the-last-annihilation",
+      "file": "guardians_of_the_galaxy_before_the_last_annihilation.json",
+      "name": "Guardians of the Galaxy before The Last Annihilation",
+      "description": "A new Guardians of the Galaxy team takes on threats across the galaxy. Follow their story up to The Last Annihilation.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 13,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Guardians of the Galaxy",
+        "Star-Lord",
+        "Nova",
+        "Rocket Raccoon",
+        "Gamora"
+      ],
+      "keywords": [
+        "Guardians of the Galaxy",
+        "Cosmic",
+        "The Last Annihilation"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2021,
+      "coverIssueId": 78683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5e1c8c88ea5a9",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/guardians-of-the-galaxy-reading-order/",
+      "sourceSection": "Latest Additions:",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Guardians of the Galaxy guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:58:56.415Z"
+    },
+    {
       "id": "last-annihilation",
       "file": "last_annihilation.json",
       "name": "The Last Annihilation",
@@ -2465,6 +2564,53 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T17:10:25.753Z"
+    },
+    {
+      "id": "doctor-strange-before-the-death-of-doctor-strange",
+      "file": "doctor_strange_before_the_death_of_doctor_strange.json",
+      "name": "Doctor Strange before The Death of Doctor Strange",
+      "description": "Catch up with Stephen Strange's solo stories from the years before his death, ending with his return to surgery in Surgeon Supreme.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "count": 10,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Strange",
+        "Stephen Strange",
+        "Wong"
+      ],
+      "keywords": [
+        "Doctor Strange",
+        "Sorcerer Supreme",
+        "Surgeon Supreme",
+        "Death of Doctor Strange"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2021,
+      "coverIssueId": 71094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5d5d4cd03daa6",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/doctor-strange-reading-order/",
+      "sourceSection": "VIII) Marvel Fresh Start Doctor Strange",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Doctor Strange guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:58:56.415Z"
     },
     {
       "id": "death-of-doctor-strange",
@@ -2517,6 +2663,59 @@
       "updatedAt": "2026-08-22T17:20:43.006Z"
     },
     {
+      "id": "krakoa-before-inferno",
+      "file": "krakoa_before_inferno.json",
+      "name": "Krakoa before Inferno",
+      "description": "Mystique wants Destiny back, and Krakoa's leaders refuse. Follow that feud and Emma Frost's plans before Inferno.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "political",
+        "thriller",
+        "science-fiction"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jonathan Hickman",
+        "Gerry Duggan"
+      ],
+      "count": 7,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "X-Men",
+        "Mystique",
+        "Destiny",
+        "Emma Frost",
+        "Hellions"
+      ],
+      "keywords": [
+        "Krakoa",
+        "Inferno",
+        "Mystique",
+        "Destiny",
+        "Quiet Council"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2021,
+      "coverIssueId": 79944,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5e3b355d9acbc",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/hickmans-x-men-inferno-reading-order/",
+      "sourceSection": "The Road to X-Men Inferno (2021)",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's X-Men: Inferno guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:38:22.593Z"
+    },
+    {
       "id": "x-men-inferno",
       "file": "x_men_inferno.json",
       "name": "X-Men: Inferno",
@@ -2563,6 +2762,57 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-22T17:10:25.751Z"
+    },
+    {
+      "id": "daredevil-before-devils-reign",
+      "file": "daredevil_before_devils_reign.json",
+      "name": "Daredevil before Devil's Reign",
+      "description": "Matt Murdock tries to make things right while Mayor Wilson Fisk tightens his grip on New York. Follow Daredevil (2019) and its 2020 annual up to Devil's Reign.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "crime-noir",
+        "political"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "count": 37,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daredevil",
+        "Matt Murdock",
+        "Kingpin",
+        "Elektra"
+      ],
+      "keywords": [
+        "Daredevil",
+        "Wilson Fisk",
+        "Mayor Fisk",
+        "Hell's Kitchen",
+        "Devil's Reign"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2021,
+      "coverIssueId": 71553,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6124f59e91d1d",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/",
+      "sourceSection": "The Road to Devil's Reign",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Devil's Reign guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:38:22.593Z"
     },
     {
       "id": "devils-reign",
@@ -2988,6 +3238,57 @@
       "updatedAt": "2026-08-23T04:26:42.018Z"
     },
     {
+      "id": "spider-man-and-madelyne-pryor-before-dark-web",
+      "file": "spider_man_and_madelyne_pryor_before_dark_web.json",
+      "name": "Spider-Man and Madelyne Pryor before Dark Web",
+      "description": "Ben Reilly takes over as Spider-Man, and Madelyne Pryor returns to challenge the Hellions. Follow both stories, and Peter Parker's return, up to Dark Web.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "magic-supernatural",
+        "adventure"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Zeb Wells"
+      ],
+      "count": 48,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Ben Reilly",
+        "Madelyne Pryor",
+        "Hellions",
+        "New Mutants"
+      ],
+      "keywords": [
+        "Beyond",
+        "Ben Reilly",
+        "Hellions",
+        "Madelyne Pryor",
+        "Dark Web"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2022,
+      "coverIssueId": 89530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/614b3ff19d809",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/spider-man-dark-web/",
+      "sourceSection": "The Road to Dark Web",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Dark Web and Amazing Spider-Man guides",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:38:22.593Z"
+    },
+    {
       "id": "dark-web",
       "file": "dark_web.json",
       "name": "Dark Web",
@@ -3219,6 +3520,54 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-10-09T02:03:10.418Z"
+    },
+    {
+      "id": "spider-man-before-gang-war",
+      "file": "spider_man_before_gang_war.json",
+      "name": "Spider-Man before Gang War",
+      "description": "Read the Amazing Spider-Man issues just before Gang War, from Armed and Dangerous to Spider-Man's First Hunt.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "crime-noir",
+        "adventure"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Zeb Wells"
+      ],
+      "count": 10,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Mary Jane Watson"
+      ],
+      "keywords": [
+        "Amazing Spider-Man",
+        "Armed and Dangerous",
+        "Spider-Man's First Hunt",
+        "Gang War"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2023,
+      "coverIssueId": 102195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/648736d6e56ca",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/amazing-spider-man-reading-order-modern-marvel-era/",
+      "sourceSection": "Zeb Wells and John Romita Jr on Amazing Spider-Man",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Amazing Spider-Man guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:58:56.415Z"
     },
     {
       "id": "gang-war",
@@ -3632,6 +3981,60 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "krakoa-before-fall-of-the-house-of-x",
+      "file": "krakoa_before_fall_of_the_house_of_x.json",
+      "name": "Krakoa before Fall of the House of X",
+      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X. Two Hellfire Gala comics from the guide are left out until we can match each one to a single comic.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "science-fiction",
+        "political",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "writers": [
+        "Gerry Duggan",
+        "Kieron Gillen"
+      ],
+      "count": 27,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "X-Men",
+        "Iron Man",
+        "Emma Frost",
+        "Orchis",
+        "Mister Sinister"
+      ],
+      "keywords": [
+        "Fall of X",
+        "Before the Fall",
+        "Hellfire Gala",
+        "Orchis",
+        "Krakoa"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 91742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/64511142a14d7",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
+      "sourceSection": "Fall of X Comics!",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Fall of X guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:58:56.415Z"
     },
     {
       "id": "fall-house-x-rise-powers-x",
@@ -4131,6 +4534,58 @@
       "updatedAt": "2026-12-05T05:06:00.841Z"
     },
     {
+      "id": "blade-and-moon-knight-before-blood-hunt",
+      "file": "blade_and_moon_knight_before_blood_hunt.json",
+      "name": "Blade and Moon Knight before Blood Hunt",
+      "description": "Follow Blade, his daughter Bloodline and Moon Knight as the vampire threat grows. The list ends with Doctor Strange and Avengers issues that lead into Blood Hunt.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "horror",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jed Mackay",
+        "Bryan Edward Hill"
+      ],
+      "count": 32,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Blade",
+        "Bloodline",
+        "Moon Knight",
+        "Doctor Strange",
+        "Avengers"
+      ],
+      "keywords": [
+        "Blade",
+        "Bloodline",
+        "Moon Knight",
+        "Vampires",
+        "Blood Hunt"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2024,
+      "coverIssueId": 99643,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/637255d1e10b1",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "sourceSection": "The Road to Blood Hunt",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Blood Hunt guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:58:56.415Z"
+    },
+    {
       "id": "blood-hunt",
       "file": "blood_hunt.json",
       "name": "Blood Hunt",
@@ -4530,6 +4985,55 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-11-07T00:05:26.469Z"
+    },
+    {
+      "id": "doctor-doom-before-one-world-under-doom",
+      "file": "doctor_doom_before_one_world_under_doom.json",
+      "name": "Doctor Doom before One World Under Doom",
+      "description": "Read four Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "political",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Ryan North",
+        "Jed Mackay"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Doom",
+        "Fantastic Four",
+        "Avengers"
+      ],
+      "keywords": [
+        "Doctor Doom",
+        "Sorcerer Supreme",
+        "Latveria",
+        "One World Under Doom"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2025,
+      "coverIssueId": 98730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/64511073ac6e1",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
+      "sourceSection": "The Road to One World Under Doom",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's One World Under Doom guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:58:56.415Z"
     },
     {
       "id": "one-world-under-doom",
@@ -5647,6 +6151,60 @@
       "updatedAt": "2026-11-27T00:32:37.339Z"
     },
     {
+      "id": "krakoa-before-x-of-swords",
+      "file": "krakoa_before_x_of_swords.json",
+      "name": "Krakoa before X of Swords",
+      "description": "Read House of X and Powers of X, where mutants build a nation on Krakoa, then three stories that set up X of Swords.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "contains": [
+        "krakoa-house-of-x-powers-of-x"
+      ],
+      "count": 15,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "X-Men",
+        "Professor X",
+        "Magneto",
+        "Moira MacTaggert",
+        "Cable"
+      ],
+      "keywords": [
+        "House of X",
+        "Powers of X",
+        "Krakoa",
+        "Arakko",
+        "X of Swords"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2020,
+      "coverIssueId": 72984,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5d2c9219cea44",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/x-men-ten-of-swords/",
+      "sourceSection": "The Road to X of Swords",
+      "sourceOrigin": "Project-curated selection from Comic Book Herald's Krakoa X-Men and X of Swords guides",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-13T11:38:22.593Z"
+    },
+    {
       "id": "x-of-swords",
       "file": "x_of_swords.json",
       "name": "X-Men: X of Swords",
@@ -5752,7 +6310,7 @@
       "id": "king-in-black",
       "file": "king_in_black.json",
       "name": "King in Black",
-      "description": "Knull brings the symbiote god-war to Earth in King in Black, the event from 2020 to 2021. The main series runs in publication order with branded tie-ins for Namor, Thunderbolts, Black Panther, Captain America, Ghost Rider and more. Chapters in unbranded titles such as Venom are not included.",
+      "description": "Knull brings the symbiote god-war to Earth in King in Black, the event from 2020 to 2021. Read the main story alongside Venom and related comics starring Namor, Thunderbolts, Black Panther, Captain America, Ghost Rider and others.",
       "type": "event",
       "depth": "complete",
       "storylines": true,
@@ -5764,7 +6322,7 @@
         "epic",
         "dark"
       ],
-      "count": 38,
+      "count": 43,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -5805,7 +6363,7 @@
       "source": null,
       "sourceOrigin": "Assembled from Marvel series metadata (publication order)",
       "sourceLicense": null,
-      "updatedAt": "2026-08-05T06:45:31.621Z"
+      "updatedAt": "2026-12-13T10:23:29.094Z"
     },
     {
       "id": "the-vision-reading-order",
@@ -7974,6 +8532,7 @@
         "epic"
       ],
       "contains": [
+        "guardians-of-the-galaxy-before-the-last-annihilation",
         "thanos-imperative"
       ],
       "count": 371,
@@ -9444,6 +10003,7 @@
         "dark"
       ],
       "contains": [
+        "daredevil-before-devils-reign",
         "dead-mans-hand",
         "marvel-knights-to-planet-x-13",
         "marvel-knights-to-planet-x-19",
@@ -9822,7 +10382,8 @@
         "epic"
       ],
       "contains": [
-        "x-men-trial-of-jean-grey"
+        "x-men-trial-of-jean-grey",
+        "guardians-of-the-galaxy-before-the-last-annihilation"
       ],
       "count": 312,
       "placeholderCount": 0,
@@ -9872,6 +10433,7 @@
       ],
       "contains": [
         "damnation",
+        "doctor-strange-before-the-death-of-doctor-strange",
         "doctor-strange-life",
         "avengers-defenders-war",
         "rise-of-the-midnight-sons"
@@ -19147,6 +19709,7 @@
       "contains": [
         "miles-morales-straight-out-of-brooklyn",
         "the-death-of-ms-marvel",
+        "spider-man-before-gang-war",
         "civil-war-essential",
         "spider-man-far-from-home",
         "the-night-gwen-stacy-died",
@@ -21960,6 +22523,7 @@
       ],
       "contains": [
         "immortal-hulk",
+        "guardians-of-the-galaxy-before-the-last-annihilation",
         "x-men-red-2022",
         "immortal-thor-all-weather"
       ],
@@ -22012,6 +22576,7 @@
         "Chip Zdarsky"
       ],
       "contains": [
+        "daredevil-before-devils-reign",
         "captain-america-2025-our-secret-wars",
         "captain-america-2025-dooms-shadow",
         "captain-america-2025-hells-angel"

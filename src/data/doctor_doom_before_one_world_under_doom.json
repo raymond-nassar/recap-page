@@ -1,0 +1,141 @@
+{
+  "id": "doctor-doom-before-one-world-under-doom",
+  "name": "Doctor Doom before One World Under Doom",
+  "description": "Read four Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
+  "sourceSection": "The Road to One World Under Doom",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's One World Under Doom guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:58:56.415Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 98730,
+      "title": "Fantastic Four (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/98730/fantastic_four_2022_7",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-05-17T00:00:00+0000",
+      "mu": "2023-08-21T00:00:00+0000",
+      "digitalId": 62505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/64511073ac6e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110797,
+      "title": "Fantastic Four (2022) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/110797/fantastic_four_2022_13",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/654bb079cd82d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110798,
+      "title": "Fantastic Four (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/110798/fantastic_four_2022_14",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64313,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/6596e2b60ce7f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Fiorelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119368,
+      "title": "Avengers (2023) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/119368/avengers_2023_19",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2024-10-23T00:00:00+0000",
+      "mu": "2024-09-10T00:00:00+0000",
+      "digitalId": 68898,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/67112f79f3247",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Farid Karami",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

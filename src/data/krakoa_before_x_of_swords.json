@@ -1,0 +1,438 @@
+{
+  "id": "krakoa-before-x-of-swords",
+  "name": "Krakoa before X of Swords",
+  "description": "Read House of X and Powers of X, where mutants build a nation on Krakoa, then three stories that set up X of Swords.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/x-men-ten-of-swords/",
+  "sourceSection": "The Road to X of Swords",
+  "sourceOrigin": "Project-curated selection from Comic Book Herald's Krakoa X-Men and X of Swords guides",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-13T11:38:22.593Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 15,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 72984,
+      "title": "House of X (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/72984/house_of_x_2019_1",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-07-24T00:00:00+0000",
+      "mu": "2020-01-27T00:00:00+0000",
+      "digitalId": 51975,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5d2c9219cea44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72991,
+      "title": "Powers of X (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/72991/powers_of_x_2019_1",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-07-31T00:00:00+0000",
+      "mu": "2020-02-03T00:00:00+0000",
+      "digitalId": 51997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5d3881009cf09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72985,
+      "title": "House of X (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/72985/house_of_x_2019_2",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52316,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d404f03e956c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72992,
+      "title": "Powers of X (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/72992/powers_of_x_2019_2",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-08-14T00:00:00+0000",
+      "mu": "2020-02-17T00:00:00+0000",
+      "digitalId": 52353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/5d4c2c000a550",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72993,
+      "title": "Powers of X (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/72993/powers_of_x_2019_3",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-08-21T00:00:00+0000",
+      "mu": "2020-02-24T00:00:00+0000",
+      "digitalId": 52382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5d5422c0d398c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72986,
+      "title": "House of X (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/72986/house_of_x_2019_3",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52403,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5d5d4cb71428f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72987,
+      "title": "House of X (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/72987/house_of_x_2019_4",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-09-04T00:00:00+0000",
+      "mu": "2020-03-09T00:00:00+0000",
+      "digitalId": 52491,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5d63e46315cfb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72994,
+      "title": "Powers of X (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/72994/powers_of_x_2019_4",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52537,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5d700f767292d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72988,
+      "title": "House of X (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/72988/house_of_x_2019_5",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-09-18T00:00:00+0000",
+      "mu": "2020-03-23T00:00:00+0000",
+      "digitalId": 52492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5d7671b846bbf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72995,
+      "title": "Powers of X (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/72995/powers_of_x_2019_5",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-09-25T00:00:00+0000",
+      "mu": "2020-03-30T00:00:00+0000",
+      "digitalId": 52538,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5d7f92faf2652",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72989,
+      "title": "House of X (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/72989/house_of_x_2019_6",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5d8a2ac99618d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72996,
+      "title": "Powers of X (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/72996/powers_of_x_2019_6",
+      "seriesId": 26340,
+      "seriesName": "Powers of X (2019)",
+      "onSale": "2019-10-09T00:00:00+0000",
+      "mu": "2020-04-13T00:00:00+0000",
+      "digitalId": 52701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5d924cee0554e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76804,
+      "title": "X-Men (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/76804/x-men_2019_2",
+      "seriesId": 27567,
+      "seriesName": "X-Men (2019 - 2021)",
+      "onSale": "2019-11-13T00:00:00+0000",
+      "mu": "2020-05-18T00:00:00+0000",
+      "digitalId": 53040,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5dc092b3b56f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerry Alanguilan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78390,
+      "title": "Excalibur (2019) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/78390/excalibur_2019_9",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-03-18T00:00:00+0000",
+      "mu": "2020-09-21T00:00:00+0000",
+      "digitalId": 54256,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5e67aa7b96455",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78653,
+      "title": "Cable (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/78653/cable_2020_1",
+      "seriesId": 28038,
+      "seriesName": "Cable (2020 - 2021)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-09-14T00:00:00+0000",
+      "digitalId": 54246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5e5835c5a49ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
