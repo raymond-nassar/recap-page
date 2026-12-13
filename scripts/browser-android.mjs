@@ -15,7 +15,7 @@ import { LIST_HISTORY_FORMAT, LIST_HISTORY_KEY } from '../src/js/lib/listHistory
 import { SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE } from '../src/js/lib/saveEducation.js';
 import { issuePresentation } from '../src/js/lib/issueFocus.js';
 import { linkedReadingOptions, manualLinkFeedback } from './browser-marvel-interim.mjs';
-import { appLinkFor } from '../src/js/lib/marvelComicsApp.js';
+import { appLinkFor, appSummaryLinkFor } from '../src/js/lib/marvelComicsApp.js';
 import { editionRelations } from '../src/js/lib/collectedEditions.js';
 import { homeUpdatesContent } from '../src/js/lib/homeUpdatesContent.js';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
@@ -2291,10 +2291,11 @@ async function readingEvidence(page, profile, id = profile.id) {
   const result = await readingGeometry(page);
   result.sourceRevision = JSON.parse(await readFile(join(ANDROID_ASSET_DIR, 'build-info.json'), 'utf8')).sourceRevision;
   const state = readingState(profile);
-  const presentation = issuePresentation(state.issues[readingIssue.issueId]);
+  const issue = state.issues[readingIssue.issueId];
+  const presentation = issuePresentation(issue);
   assert.ok(result.readCount === 1 && result.readVisible && !result.readDisabled
     && Number.isFinite(result.read.bottom) && result.read.height > 0, `${id}: positive Read measurement`);
-  assert.equal(result.issue, state.issues[readingIssue.issueId].title, `${id}: exact fixture issue`);
+  assert.equal(result.issue, issue.title, `${id}: exact fixture issue`);
   if (process.env.MRT_ANDROID_SCREENSHOTS) {
     const output = process.env.MRT_ANDROID_SCREENSHOTS;
     await mkdir(output, { recursive: true });
@@ -2318,17 +2319,16 @@ async function readingEvidence(page, profile, id = profile.id) {
   `${id}: actual platform and text scale, including the compact short-screen heading`);
   check(result.ranges > 15 && !result.clipped.length && !result.overlaps.length && !result.overflow,
     `${id}: measured text/control containment ${JSON.stringify({ clipped: result.clipped, overlaps: result.overlaps })}`);
-  // Reading List options moved below the card in #1250; the comic's six controls remain inside it.
-  // M05 loads a summary, which before #1061 also brought a Hide button.
+  // Reading List options moved below the card in #1250, separate from the comic's controls.
   // #1601: Reading options need two places, so an app link alone adds no disclosure; only a
   // verified library book beside it, counted here as the product counts it, brings one.
-  const libraryLinks = editionRelations(state.lists[READING_LIST].catalogId ?? null, state.issues[readingIssue.issueId])
+  const libraryLinks = editionRelations(state.lists[READING_LIST].catalogId ?? null, issue)
     .reduce((count, edition) => count + edition.links.length, 0);
   const heroOptions = (appLinkFor(readingIssue.issueId) ? 1 : 0) + libraryLinks >= 2
     ? ['#btn-hero-reading-options'] : [];
   check(JSON.stringify(result.controls.map(({ selector }) => selector)) === JSON.stringify([
     '#btn-hero-read', '#btn-hero-done', ...heroOptions, '#hero-more-actions > summary',
-    '#btn-hero-defer', '#btn-hero-info',
+    '#btn-hero-defer', '#btn-hero-info', ...(appSummaryLinkFor(issue) ? ['#btn-hero-summary'] : []),
   ])
     && result.controls.every(({ box }) => box.width >= 48 && box.height >= (profile.desktop ? 44 : 48)),
   `${id}: all existing action hit rectangles`);
