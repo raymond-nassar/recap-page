@@ -3143,17 +3143,26 @@ async function checkHealth() {
   const pill = $('#api-status');
   pill.hidden = false;
   pill.className = 'pill pill-muted';
-  pill.textContent = 'Checking API…';
+  pill.textContent = 'Checking comic search';
   try {
     const h = await api.health();
     pill.className = 'pill pill-ok';
-    pill.textContent = `API OK · ${Number(h.issue_count ?? 0).toLocaleString()} comics`;
-    announceState('api', 'ok', 'The metadata service is reachable again.');
+    pill.textContent = healthLabel(h);
+    announceState('api', 'ok', 'Comic search is working again.');
   } catch {
     pill.className = 'pill pill-warn';
-    pill.textContent = 'API unreachable. Lists and progress still work';
-    announceState('api', 'down', 'The metadata service is unreachable. Your lists and reading progress still work.');
+    pill.textContent = 'Comic search is offline. Your lists and progress still work.';
+    announceState('api', 'down', 'Comic search is offline. Your lists and reading progress still work.');
   }
+}
+
+// The count is how many comic records the search service holds, as it reports them; it says nothing
+// about where a comic can be read. A service that answers without a count read "0 comics" while
+// working, so a missing or zero count says the search is ready instead.
+export function healthLabel(health) {
+  const n = Number(health?.issue_count);
+  if (!Number.isFinite(n) || n <= 0) return 'Comic search is ready';
+  return `${n.toLocaleString()} comic${n === 1 ? '' : 's'}`;
 }
 
 // A backoff is worth hearing. The same backoff four hundred times is not.
@@ -3186,7 +3195,7 @@ export function backoffAnnouncer(speak) {
     const secs = Math.round(s.ms / 1000);
     if (said.has(secs)) return false;
     said.add(secs);
-    speak(`The metadata service asked us to slow down. Waiting ${secs} second${secs === 1 ? '' : 's'}.`);
+    speak(`Comic search is busy. Waiting ${secs} second${secs === 1 ? '' : 's'}.`);
     return true;
   };
 }
@@ -3210,12 +3219,13 @@ function renderQueue() {
   pill.textContent = depth ? `${depth} request${depth === 1 ? '' : 's'} queued` : '';
 }
 
-function friendly(err) {
+// The raw error stays reachable under Show details wherever a reason is shown with it.
+export function friendly(err) {
   if (err?.name === 'AbortError') return 'Cancelled.';
-  if (err?.status === 404) return 'Not found in the metadata snapshot.';
-  if (err?.transient) return 'The metadata service is busy. Try again in a moment.';
-  if (err instanceof TypeError) return 'Could not reach the metadata service. Check your connection; your saved lists still work.';
-  return err?.message || 'Something went wrong.';
+  if (err?.status === 404) return 'Comic search has no record of this comic.';
+  if (err?.transient) return 'Comic search is busy. Try again in a moment.';
+  if (err instanceof TypeError) return "Can't reach comic search. Check your connection. Your saved lists still work.";
+  return 'Something went wrong with comic search.';
 }
 
 let publishingCategoryGeneration = 0;

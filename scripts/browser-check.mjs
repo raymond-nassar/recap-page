@@ -12115,15 +12115,27 @@ const SCENARIOS = [
         () => document.querySelector('#creator-results .notice-act button') === null,
         { timeout: 15000 },
       );
-      const failedCreator = await page.evaluate(() => ({
-        text: document.querySelector('#creator-results')?.textContent ?? '',
-        cancel: document.querySelector('#creator-results .notice-act button')?.textContent ?? null,
-        focus: document.activeElement?.id ?? null,
-      }));
+      const failedCreator = await page.evaluate(() => {
+        const details = document.querySelector('#creator-results .notice-error + details.field-disclosure');
+        return {
+          text: document.querySelector('#creator-results .notice-error')?.textContent ?? '',
+          cancel: document.querySelector('#creator-results .notice-act button')?.textContent ?? null,
+          focus: document.activeElement?.id ?? null,
+          details: details && {
+            open: details.open, summary: details.querySelector('summary')?.textContent,
+            lines: [...details.querySelectorAll('p')].map((p) => p.textContent),
+          },
+          announced: document.querySelector('#announcer')?.textContent ?? '',
+        };
+      });
       const finalIds = await storedIds();
+      t.check('the plain failure reason keeps the raw error one click away and out of what is spoken',
+        failedCreator.details?.open === false && failedCreator.details.summary === 'Show details'
+          && failedCreator.details.lines.length > 0
+          && failedCreator.details.lines.every((line) => !failedCreator.text.includes(line) && !failedCreator.announced.includes(line)),
+        JSON.stringify(failedCreator));
       t.check('creator failure exposes a partial preview without silently saving its page',
-        /Could not load all the comics/.test(failedCreator.text)
-          && /1 comic of 3 loaded/.test(failedCreator.text)
+        /Couldn't load all the comics\. Showing 1 of 3\./.test(failedCreator.text)
           && failedCreator.cancel === null && failedCreator.focus === 'creator-q'
           && JSON.stringify(finalIds) === '[97101,97201]',
         JSON.stringify({ failedCreator, finalIds }));
@@ -15584,7 +15596,7 @@ const SCENARIOS = [
         apiLong: (() => {
           const pill = document.querySelector('#api-status');
           pill.className = 'pill pill-warn';
-          pill.textContent = 'API unreachable. Lists and progress still work';
+          pill.textContent = 'Comic search is offline. Your lists and progress still work.';
           const style = getComputedStyle(pill);
           const rect = pill.getBoundingClientRect();
           const textRange = document.createRange();
@@ -15665,7 +15677,7 @@ const SCENARIOS = [
         && darkReduced.action?.unobscured
         && darkReduced.animations === 0
         && darkReduced.durations.length === 0
-        && darkReduced.apiLong.text === 'API unreachable. Lists and progress still work'
+        && darkReduced.apiLong.text === 'Comic search is offline. Your lists and progress still work.'
         && darkReduced.apiLong.visible
         && darkReduced.apiLong.painted
         && darkReduced.apiLong.fit

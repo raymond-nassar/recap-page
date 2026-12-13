@@ -766,10 +766,10 @@ test('no surface reinstates an unqualified claim that nothing is sent', () => {
 // failure, guarded the same way.
 test('a promise about one thing may still be absolute, and one still is', () => {
   const html = read('src/index.html');
-  const theme = section(html, '<h3>Theme</h3>', '<h3>Metadata source</h3>');
+  const theme = section(html, '<h3>Theme</h3>', '<h3>Comic search source</h3>');
   assert.match(theme, /never sent anywhere/i, 'the theme setting genuinely never leaves');
   assert.doesNotMatch(theme, /nothing is uploaded/i, 'but it is a promise about the setting only');
-  const withCloud = section(html, '<h3>Theme</h3>', '<h3>Metadata source</h3>', 'on');
+  const withCloud = section(html, '<h3>Theme</h3>', '<h3>Comic search source</h3>', 'on');
   assert.match(withCloud, /sent only inside a cloud backup to your own OneDrive/i, 'with cloud backup the promise narrows to it');
   assert.doesNotMatch(withCloud, /never sent anywhere/i, 'and no longer says the setting never leaves');
 });

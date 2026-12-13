@@ -840,7 +840,7 @@ test('every repeated Add view row action keeps the paired grey secondary classes
   for (const [site, rx] of sites) assert.match(add, rx, `${site} no longer uses the paired grey button classes`);
 });
 
-test('a failed comic search asks for another try when no comics loaded, and keeps the partial sentence otherwise', async (t) => {
+test('a failed comic search says what it kept before the reason, speaks that much, and keeps the raw error under Show details', async (t) => {
   const oldDocument = Object.getOwnPropertyDescriptor(globalThis, 'document');
   Object.defineProperty(globalThis, 'document', { configurable: true, writable: true, value: { activeElement: null, body: {}, querySelectorAll: () => [] } });
   t.after(() => {
@@ -861,27 +861,39 @@ test('a failed comic search asks for another try when no comics loaded, and keep
   const box = node();
   const field = node({ value: '' });
   let fail;
+  const said = [];
   const view = createAddView({
     $: (selector) => (selector === '#search-q' ? field : box),
-    el: (_tag, attrs, children) => node(attrs, children),
-    announce() {}, notify() {}, friendly: () => 'You are offline.', issueFocusAnchor: () => node(),
+    el: (tag, attrs, children) => node({ tag, ...attrs }, children),
+    announce: (text) => said.push(text), notify() {}, friendly: () => 'You are offline.', issueFocusAnchor: () => node(),
     seriesUniverseLines: () => [], noticeEl: () => node(), getState: () => ({ lists: {}, listOrder: [], issues: {} }),
     search: { issues: (_name, { onPage }) => fail(onPage) },
   });
-  const run = async (query, pages) => {
+  const run = async (query, pages, total = 5) => {
+    said.length = 0;
     fail = async (onPage) => {
-      for (const page of pages) await onPage(page, { loaded: page.length, total: 5 });
-      throw new TypeError('offline');
+      for (const page of pages) await onPage(page, { loaded: page.length, total });
+      throw new TypeError('Failed to fetch');
     };
     view.lookupComics(query);
     await new Promise((resolve) => setImmediate(resolve));
-    return texts(box).find((text) => /^Could not load all the comics/.test(text ?? ''));
+    const details = box.children.find((child) => child.tag === 'details');
+    return {
+      text: texts(box).find((text) => /^Couldn't load/.test(text ?? '')),
+      details: details && texts(details).filter(Boolean),
+      said: said.filter((text) => /^Couldn't load/.test(text)),
+    };
   };
   const none = await run('Nothing', []);
-  assert.match(none, / Search again to try once more\.$/);
-  assert.doesNotMatch(none, /comics below/);
-  const some = await run('Some', [[{ issueId: 1, title: 'Some #1', seriesName: 'Some (2020)', number: '1' }]]);
-  assert.match(some, / Search again to load the rest, or choose from the comics below\.$/);
+  assert.equal(none.text, "Couldn't load the comics. You are offline. Search again to try once more.");
+  assert.deepEqual(none.said, ["Couldn't load the comics. You are offline."]);
+  assert.deepEqual(none.details, ['Show details', 'TypeError: Failed to fetch']);
+  const one = [{ issueId: 1, title: 'Some #1', seriesName: 'Some (2020)', number: '1' }];
+  const some = await run('Some', [one]);
+  assert.equal(some.text, "Couldn't load all the comics. Showing 1 of 5. You are offline. Search again to load the rest, or choose from the comics below.");
+  assert.deepEqual(some.said, ["Couldn't load all the comics. Showing 1 of 5."]);
+  const unknown = await run('Unknown', [one], null);
+  assert.match(unknown.text, /^Couldn't load all the comics\. Showing 1 comic\. You are offline\./);
 });
 
 test('composition constructs one Add boundary and delegates its lifecycle', () => {
