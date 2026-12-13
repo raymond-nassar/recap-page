@@ -891,7 +891,6 @@
           <section id="view-catalog" class="view" hidden aria-labelledby="catalog-h">
             <div class="head"><div class="head-left"><h1 id="catalog-h">Modern Timeline</h1></div></div>
             <div id="catalog-report" class="report"></div>
-            <div class="timeline-sections" id="catalog-sections" hidden></div>
             <div class="timeline-follow" id="catalog-follow" hidden>
               <p class="timeline-follow-name" id="catalog-path-name"></p>
               <button type="button" class="btn btn-g" id="catalog-path-whole">Show full timeline</button>
@@ -907,10 +906,14 @@
                 <input type="search" id="catalog-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
               </div>
             </form>
-            <fieldset class="filters" id="catalog-filters" hidden>
-              <legend class="visually-hidden">Filter the catalog by category</legend>
-            </fieldset>
-            <div id="catalog-links" class="link-filter"></div>
+            <details class="field-disclosure action-disclosure timeline-filter-panel" id="catalog-filter-panel" hidden>
+              <summary>Filters</summary>
+              <div class="timeline-sections" id="catalog-sections" hidden></div>
+              <fieldset class="filters" id="catalog-filters" hidden>
+                <legend class="visually-hidden">Filter the catalog by category</legend>
+              </fieldset>
+              <div id="catalog-links" class="link-filter"></div>
+            </details>
             <div id="catalog-results" class="results"></div>
           </section>
 

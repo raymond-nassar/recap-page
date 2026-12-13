@@ -4645,6 +4645,7 @@ const catalogView = createCatalogView({
     follow: () => ({
       wrap: $('#catalog-follow'),
       sections: $('#catalog-sections'),
+      panel: $('#catalog-filter-panel'),
       name: $('#catalog-path-name'),
       whole: $('#catalog-path-whole'),
       about: $('#catalog-path-about'),

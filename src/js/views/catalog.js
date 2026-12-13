@@ -392,6 +392,22 @@ export function createCatalogView({
       choose: 'Choose a destination',
     })] : []));
     if (focused) box.querySelector('select')?.focus();
+    syncFilterPanel();
+  }
+
+  // S2 (owner, 2026-12-12): the jump, the category and the library-link filters share one Filters
+  // disclosure, so the first card reaches the first screen. It starts closed on every visit and is
+  // opened, never closed, by a narrowing in force, so a filter that hides cards is never out of sight.
+  // Closing it is the reader's own choice and nothing remembers it.
+  function syncFilterPanel() {
+    const follow = elements.follow?.();
+    const panel = follow?.panel;
+    if (!panel) return;
+    const nodes = elements.shelf('catalog');
+    panel.hidden = Boolean(follow.sections?.hidden && nodes.filters?.hidden && (!nodes.links || nodes.links.hidden));
+    const state = stateByShelf.get('catalog');
+    const linking = linkFilter ? linkFilter.current('catalog').coverage !== 'off' : false;
+    if (!panel.hidden && (state?.facet !== 'all' || linking)) panel.open = true;
   }
 
   // One numbered list in the path's order rather than era and year rows: a path is read in its own
@@ -581,6 +597,7 @@ export function createCatalogView({
       nodes.links.hidden = false;
       linkFilter?.paint(key);
     }
+    if (key === 'catalog') syncFilterPanel();
     if (key === 'catalog') {
       presentation.ensureSetupGuideFeature(catalog.lists, key, modernTimelineFeaturedCard, {
         hidden: Boolean(followed) || state.facet !== 'all' || Boolean(state.query)
@@ -796,10 +813,14 @@ export function createCatalogView({
       onFollowChange();
       await drawn;
       if (!isCurrent(key) || state.path) return;
-      const select = follow.sections?.querySelector('select');
+      // The jump sits in the Filters disclosure, which a cleared narrowing leaves as the reader had it.
+      const panel = follow.panel;
+      const select = panel && !panel.open ? null : follow.sections?.querySelector('select');
+      const summary = !select && panel && !panel.hidden && follow.sections?.querySelector('select')
+        ? panel.querySelector('summary') : null;
       const heading = follow.wrap.closest?.('section')?.querySelector('h1');
-      if (!select) heading?.setAttribute('tabindex', '-1');
-      (select ?? heading)?.focus();
+      if (!select && !summary) heading?.setAttribute('tabindex', '-1');
+      (select ?? summary ?? heading)?.focus();
     });
     if (nodes.links) {
       linkFilter?.mount(key, nodes.links, { onChange: () => void render(key) });

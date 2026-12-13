@@ -3037,6 +3037,10 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .timeline-follow-name { margin: 0; font-weight: 600; }
 .timeline-follow .btn { justify-self: start; min-height: var(--target); }
 .timeline-sections { max-width: 32rem; }
+.timeline-filter-panel { margin: var(--space-5) 0 var(--space-6); }
+.timeline-filter-panel[hidden] { display: none; }
+.timeline-filter-panel[open] { padding-bottom: var(--space-4); }
+.timeline-filter-panel > .timeline-sections { margin-top: var(--space-2); }
 /* The ratings filters sit in one row on a wide screen and stack on a narrow one. Each control keeps a
    visible label above it, the same caption treatment the Timeline's path picker uses, because a
    placeholder alone disappears the moment the reader starts typing. */

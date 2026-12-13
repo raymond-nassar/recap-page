@@ -7611,6 +7611,7 @@ const SCENARIOS = [
         t.check(`${width}px: one continuous rail still spans the remaining years`,
           layout.rail.content !== 'none' && layout.rail.width === 2
           && layout.height > layout.rail.top + layout.rail.bottom, JSON.stringify(layout.rail));
+        await openTimelineFilters(page);
         const jumps = await page.$$eval('#catalog-section-jump option', (options) =>
           options.filter((option) => option.value).map((option) => option.value));
         t.check(`${width}px: named section jump destinations remain present`, jumps.length > 1);
@@ -17686,6 +17687,57 @@ SCENARIOS.push({
   },
 });
 
+// S2 (owner, 2026-12-12): the Timeline's jump and filters sit in a Filters disclosure that starts closed,
+// so a check that operates them opens it first, by its summary, as a reader would.
+async function openTimelineFilters(page) {
+  await page.evaluate(() => {
+    const panel = document.querySelector('#catalog-filter-panel');
+    if (panel && !panel.open) panel.querySelector('summary').click();
+  });
+}
+
+SCENARIOS.push({
+  id: 'timeline-filters',
+  title: 'the Timeline keeps Search in view and its jump and filters in a Filters disclosure that a narrowing holds open',
+  async run(page, t) {
+    await page.setViewport({ width: 1280, height: 900 });
+    await open(page, '/?catalog=actual#/catalog');
+    await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
+    await page.waitForSelector('#catalog-section-jump option');
+    const start = await page.evaluate(() => {
+      const panel = document.querySelector('#catalog-filter-panel');
+      const search = document.querySelector('#form-catalog-search');
+      return {
+        exists: Boolean(panel), open: panel?.open, shown: Boolean(panel?.getClientRects().length),
+        summary: panel?.querySelector('summary')?.textContent,
+        holds: ['#catalog-section-jump', '#catalog-filters', '#catalog-links'].every((id) => panel?.contains(document.querySelector(id))),
+        searchOutside: Boolean(search?.getClientRects().length) && !panel?.contains(search)
+          && Boolean(search.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING),
+        firstCardTop: document.querySelector('#catalog-results .catalog-card').getBoundingClientRect().top,
+      };
+    });
+    t.check('Filters starts closed, holds the jump and both filters, and Search stays above it',
+      start.exists && start.open === false && start.shown && start.summary === 'Filters' && start.holds && start.searchOutside,
+      JSON.stringify(start));
+    t.check('the first card starts within the first 1280x900 screen', start.firstCardTop < 900, String(start.firstCardTop));
+
+    await openTimelineFilters(page);
+    const facet = await page.$$eval('#catalog-category option', (options) => options.map((o) => o.value).find((v) => v && v !== 'all'));
+    await page.select('#catalog-category', facet);
+    await page.waitForFunction(() => document.querySelector('#catalog-filter-panel').open, { timeout: 5000 }).catch(() => {});
+    t.check('a category in force keeps Filters open', await page.$eval('#catalog-filter-panel', (node) => node.open), facet);
+    await page.select('#catalog-category', 'all');
+    const cleared = await page.evaluate(() => ({ facet: document.querySelector('#catalog-category').value, url: location.href }));
+
+    await page.reload({ waitUntil: 'load' });
+    await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
+    const again = await page.evaluate(() => ({ open: document.querySelector('#catalog-filter-panel').open,
+      facet: document.querySelector('#catalog-category')?.value, url: location.href }));
+    t.check('nothing remembers Filters: a new visit with no narrowing starts closed', again.open === false,
+      JSON.stringify({ cleared, again }));
+  },
+});
+
 SCENARIOS.push({
   id: 'issue-443-row-actions',
   title: 'Reading List rows and first/last actions remain unobscured at narrow and desktop sizes',
@@ -21807,6 +21859,7 @@ SCENARIOS.push(responsiveOwner({
       // Jump to a section, the native select the whole timeline now carries.
       await open(page, '/?catalog=actual#/catalog');
       await page.waitForSelector('#catalog-section-jump option');
+      await openTimelineFilters(page);
       await page.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
       const pathField = await fieldBox('#catalog-section-jump');
       await page.focus('#catalog-section-jump');
