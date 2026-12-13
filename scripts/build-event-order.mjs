@@ -16,10 +16,12 @@
 //   node scripts/build-event-order.mjs --dry-run        # print, write nothing
 //   node scripts/build-event-order.mjs --audit          # check the audit trail is complete, then build
 //
-// What it deliberately does NOT do: include crossover chapters published in ongoing titles that
-// Marvel did not brand with the event name (Amazing Spider-Man #529-538 during Civil War, Venom
-// #30-35 during King in Black). Those are a judgement call about which chapters of an unrelated
-// run belong to an event, and this script does not make judgement calls. Each list says so.
+// What it does not do on its own: include crossover chapters published in ongoing titles that
+// Marvel did not brand with the event name (Amazing Spider-Man #529-538 during Civil War). Those
+// are a judgement call about which chapters of an unrelated run belong to an event, and the name
+// filter cannot make it. An event adds them only through its `chapters` record, which names each
+// issue, its source and the main-series issue that source reads it with. King in Black's Venom
+// chapters arrive that way. Each list says which it does.
 //
 // It also emits a second, shorter checklist per event where one can be derived honestly. See the
 // note above `essentialOrder`: it is the main series alone, and it is written only for the events
@@ -180,6 +182,31 @@ export const EVENTS = [
       'reference books': [30565],
       'trade collections and omnibuses': [34341, 30896, 30902],
       'a later story of the same name': [44948],
+    },
+    // The owner approved adding the Venom chapters on 2026-12-12. Comic Book Herald's checklist
+    // reads each one against a main-series issue, so each is placed by that anchor rather than by
+    // its on-sale date. That checklist leaves out Venom #35. Comic Book Reading Orders, the source
+    // the owner named for it, reads it as the last comic of the event, after the final tie-ins, so
+    // it is placed at the end and carries that source as its own; the position has one source.
+    chapters: {
+      source: 'https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/king-in-black/',
+      sourceName: "Comic Book Herald's King in Black checklist",
+      section: 'King in Black Comics Checklist',
+      retrievedAt: '2026-12-12',
+      issues: [
+        { id: 85648, title: 'Venom (2018) #31', after: 85649 },
+        { id: 89764, title: 'Venom (2018) #32', after: 85650 },
+        { id: 89765, title: 'Venom (2018) #33', before: 85652 },
+        { id: 89766, title: 'Venom (2018) #34', after: 85652 },
+        {
+          id: 89767,
+          title: 'Venom (2018) #35',
+          end: true,
+          source: 'https://comicbookreadingorders.com/marvel/events/king-in-black-reading-order/',
+          sourceName: "Comic Book Reading Orders' King in Black order",
+          retrievedAt: '2026-12-12',
+        },
+      ],
     },
   },
 ];
@@ -461,6 +488,67 @@ export function essentialFileName(file) {
   return file.replace(/\.md$/, '-essential.md');
 }
 
+// Places declared chapters from unbranded titles into a built order. Each chapter names the
+// main-series issue it is read against, so the source's placement survives a rebuild even where
+// publication dates would put the chapter elsewhere. A missing anchor or a fetched title that
+// differs from the declared one stops the build, because either means the record no longer says
+// what was approved. A chapter marked `end` has no main-series anchor in its source, which reads
+// it after everything else in the event, so it goes last, after the branded tie-ins as well.
+export function placeChapters(event, order, fetched) {
+  const declared = event.chapters?.issues ?? [];
+  if (!declared.length) return order;
+  const out = [...order];
+  const last = [];
+  for (const chapter of declared) {
+    const item = fetched.find((candidate) => candidate.id === chapter.id);
+    if (!item) throw new Error(`${event.id}: chapter ${chapter.id} was not fetched`);
+    if (item.title !== chapter.title) {
+      throw new Error(`${event.id}: chapter ${chapter.id} is "${item.title}", declared as "${chapter.title}"`);
+    }
+    if (out.some((candidate) => candidate.id === chapter.id) || last.some((candidate) => candidate.id === chapter.id)) {
+      throw new Error(`${event.id}: chapter ${chapter.id} is already in the order`);
+    }
+    if ([chapter.after, chapter.before, chapter.end || null].filter((value) => value != null).length !== 1) {
+      throw new Error(`${event.id}: chapter ${chapter.id} must name exactly one of after, before or end`);
+    }
+    if (chapter.end) {
+      if (chapter.end !== true || !chapter.source || !chapter.sourceName) {
+        throw new Error(`${event.id}: chapter ${chapter.id} placed at the end must name its own source`);
+      }
+      last.push(item);
+      continue;
+    }
+    const anchorId = chapter.after ?? chapter.before;
+    const at = out.findIndex((candidate) => candidate.id === anchorId);
+    if (at < 0 || out[at].seriesId !== event.main) {
+      throw new Error(`${event.id}: chapter ${chapter.id} anchor ${anchorId} is not a main-series issue in the order`);
+    }
+    // Grouped under its anchor's month, so the checklist does not break a month to fit one chapter.
+    out.splice(chapter.after != null ? at + 1 : at, 0, { ...item, month: out[at].month ?? out[at].onSale?.slice(0, 7) });
+  }
+  return [...out, ...last];
+}
+
+async function chapterIssues(event) {
+  const items = [];
+  for (const chapter of event.chapters?.issues ?? []) {
+    const item = await getJson(`${API}/issues/${chapter.id}`);
+    if (!ISSUE_URL.test(String(item?.detailUrl ?? '')) || !item.onSaleDate) {
+      throw new Error(`${event.id}: chapter ${chapter.id} is not a dated issue`);
+    }
+    items.push({
+      id: item.id,
+      title: cleanText(item.title),
+      url: item.detailUrl,
+      onSale: String(item.onSaleDate).slice(0, 10),
+      number: issueNumber(item),
+      seriesId: item.seriesId,
+      seriesName: cleanText(item.seriesName),
+    });
+  }
+  return items;
+}
+
 function escapeLinkText(s) {
   return String(s).replace(/\\/g, '\\\\').replace(/\]/g, '\\]');
 }
@@ -471,6 +559,18 @@ function blurb(event, essential) {
       `It covers ${event.name} itself and nothing else: the main series, without the branded`,
       'tie-in mini-series and one-shots published around it. Edit the script, not this file.',
     ];
+  }
+  if (event.chapters?.issues?.length) {
+    const lines = [
+      'It covers the series Marvel branded with the event name, plus the chapters from other titles',
+      `that the script lists from ${event.chapters.sourceName}, each placed against`,
+      'the main-series issue that source reads it with.',
+    ];
+    for (const chapter of event.chapters.issues.filter(({ end }) => end)) {
+      lines.push(`${chapter.title} comes last, where ${chapter.sourceName} reads it.`);
+    }
+    lines.push('Edit the script, not this file.');
+    return lines;
   }
   return [
     'It covers the series Marvel branded with the event name; it does not include crossover chapters',
@@ -488,7 +588,7 @@ function render(event, order, { essential = false } = {}) {
   ];
   let month = null;
   for (const item of order) {
-    const m = item.onSale.slice(0, 7);
+    const m = item.month ?? item.onSale.slice(0, 7);
     if (m !== month) {
       if (month !== null) lines.push('');
       month = m;
@@ -538,8 +638,9 @@ async function main() {
   for (const event of targets) {
     const issues = [];
     for (const seriesId of event.series) issues.push(...(await seriesIssues(seriesId)));
-    const order = readingOrder(event, issues);
-    const essential = essentialOrder(event, order);
+    const branded = readingOrder(event, issues);
+    const essential = essentialOrder(event, branded);
+    const order = placeChapters(event, branded, await chapterIssues(event));
 
     const path = join(ORDERS_DIR, event.file);
     const text = render(event, order);
@@ -551,7 +652,7 @@ async function main() {
     }
     if (dryRun) {
       console.log(`${event.id}: ${order.length} issues from ${event.series.length} series (dry run, not written)`);
-      reportEssential(event, order, essential, true);
+      reportEssential(event, branded, essential, true);
       continue;
     }
     await writeFile(path, text, 'utf8');
@@ -577,7 +678,7 @@ async function main() {
           `src/data/orders/${essentialFileName(event.file)} (${essentialState})`,
       );
     } else {
-      reportEssential(event, order, essential, false);
+      reportEssential(event, branded, essential, false);
     }
   }
 

@@ -14,6 +14,7 @@ import { ultimateIntroCorrectionDelta } from './ultimate-marvel-intro-history.mj
 import { tieInRevisions } from './mcu-tie-in-history.mjs';
 import { publishedCorrectionDelta } from './published-correction-history.mjs';
 import { deadpoolAdditionDelta } from './deadpool-additions-history.mjs';
+import { venomChapterItemDelta } from './venom-chapters-history.mjs';
 import { xmenEraItemDelta, xmenEraPlaceholderDelta, xmenEraReplacements } from './xmen-era-history.mjs';
 import {
   assertInstallmentVisibleRoster, installmentCompleteDelta, installmentIds, installmentItemDelta, installmentParentId,
@@ -145,14 +146,16 @@ export const currentReadingCensus = Object.freeze({
     + xmenEraItemDelta - xmenEraPlaceholderDelta + wolverineGapResolutions.length + wolverineIssue1257Resolutions.length
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
       .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim
-      - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords) + publishedCorrectionDelta.complete,
+      - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords) + publishedCorrectionDelta.complete
+    + venomChapterItemDelta,
   emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows
     + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows + deadpoolAdditionDelta
     - 2 + xmenEraItemDelta
-    + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows + publishedCorrectionDelta.items,
+    + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows + publishedCorrectionDelta.items
+    + venomChapterItemDelta,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
   itemFiles: 297 + rosterAdditionCount + xmenEraReplacements.size + installmentIds.size,

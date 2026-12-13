@@ -197,6 +197,24 @@ test('batch duplicate guard keys a sectioned source by page and visible section'
   }]), /Duplicate source URL/i);
 });
 
+test('a whole-page packet may sit beside a published list that names its own section of the page', () => {
+  const page = 'https://example.com/event';
+  const packet = { id: 'event', url: page, selectedIssueIds: ['8000'], catalogIds: ['event'] };
+  const leadUp = { id: 'lead-up', url: page, sourceSection: 'The Road to Event', catalogIds: ['lead-up'] };
+  const published = { sectionedListsAdmitWholePage: true };
+  assert.doesNotThrow(() => validateBatchNoDuplicates([packet], [leadUp], [], published));
+  // Inventory registrations do not opt in, so a whole page beside a registered section still fails.
+  assert.throws(() => validateBatchNoDuplicates([packet], [leadUp]), /Duplicate source URL/i);
+  // Still refused when opted in: a second whole-page claim, a repeated section, and a section
+  // beside an existing whole page.
+  assert.throws(() => validateBatchNoDuplicates([packet], [{ ...leadUp, sourceSection: undefined }], [], published),
+    /Duplicate source URL/i);
+  assert.throws(() => validateBatchNoDuplicates([{ ...packet, sourceSection: leadUp.sourceSection }], [leadUp], [],
+    published), /Duplicate source page and section/i);
+  assert.throws(() => validateBatchNoDuplicates([{ ...leadUp, id: 'other', catalogIds: ['other'] }],
+    [{ ...packet, id: 'whole', catalogIds: ['whole'] }], [], published), /Duplicate source URL/i);
+});
+
 test('live inventory validation accepts a guarded lifecycle and rejects invalid transitions', () => {
   const liveRecords = [
     {

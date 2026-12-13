@@ -6,13 +6,75 @@
   "sourceSection": "Absolute Carnage Comics Checklist",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-08-23T04:19:47.637Z",
+  "generatedAt": "2026-12-13T13:20:19.732Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 31,
+  "count": 33,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
   "items": [
+    {
+      "issueId": 74068,
+      "title": "Venom (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/74068/venom_2018_16",
+      "seriesId": 24310,
+      "seriesName": "Venom (2018 - 2021)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 51940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5d1bc37c279b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Gedeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 75889,
+      "title": "Web Of Venom: Funeral Pyre (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/75889/web_of_venom_funeral_pyre_2019_1",
+      "seriesId": 27245,
+      "seriesName": "Web Of Venom: Funeral Pyre (2019)",
+      "onSale": "2019-07-24T00:00:00+0000",
+      "mu": "2020-01-27T00:00:00+0000",
+      "digitalId": 51911,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5d2c92699ba34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Joshua Cassara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alberto Alburquerque",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
     {
       "issueId": 77071,
       "title": "Absolute Carnage: Symbiote Spider-Man (2019) #1",

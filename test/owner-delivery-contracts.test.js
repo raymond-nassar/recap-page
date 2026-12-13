@@ -13,6 +13,7 @@ import {
   assertCurrentReadingRoster, currentReadingCensus, registeredCatalogAdditionIds, registeredOwnerContracts,
   registeredCuratedGuides,
 } from './helpers/current-reading-library.mjs';
+import { beforeVenomChaptersManifest, beforeVenomChaptersOrders } from './helpers/venom-chapters-history.mjs';
 
 const json = async (name) => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
 
@@ -113,11 +114,12 @@ async function expandedReviewFixture(id) {
   const [mapping, report, currentLibrary] = await Promise.all([
     json(mappingPath), json(reportPath), loadCurrentOwnerLibrary(contract.id),
   ]);
-  // The helper reads every owner review as signed before item F, so this one is signed there too.
+  // The helper reads every owner review as signed before item F and before the #1815 Venom
+  // chapters, so this one is signed there too.
   const library = {
     ...currentLibrary,
-    manifest: beforePublishedCorrectionManifest(currentLibrary.manifest),
-    orders: beforePublishedCorrectionOrders(currentLibrary.orders),
+    manifest: beforePublishedCorrectionManifest(beforeVenomChaptersManifest(currentLibrary.manifest)),
+    orders: beforePublishedCorrectionOrders(beforeVenomChaptersOrders(currentLibrary.orders)),
   };
   const recordedIds = new Set(report.comparisons.map(({ orderId }) => orderId));
   const cbh = contract.sourceProvider === 'comic-book-herald';
