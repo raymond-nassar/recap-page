@@ -1898,7 +1898,7 @@ async function categoryLabelReadability(page, label, viewport) {
       const category = categories[index];
       const count = `${category.count} ${category.count === 1
         ? (category.singular ?? 'Reading List') : (category.plural ?? 'Reading Lists')}`;
-      const categoryLabel = category.key === 'timeline' ? 'Marvel Knights to Present Day' : category.label;
+      const categoryLabel = category.key === 'timeline' ? 'Recommended start here' : category.label;
       check(card.key === category.key && card.name === `${categoryLabel}. ${category.heading}. ${count}.`
         && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([categoryLabel, category.heading, count]),
       `${label} ${view}: ${category.key}: exact wording, order and accessible name`);
@@ -3427,7 +3427,7 @@ async function mobileLayout(page, label, narrow) {
     await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
   }
   const home = await page.$eval('#view-home', (region) => ({
-    recommended: region.querySelector('[data-category="timeline"]')?.textContent.includes('Marvel Knights to Present Day'),
+    recommended: region.querySelector('[data-category="timeline"]')?.textContent.includes('Recommended start here'),
     intro: !!region.querySelector('#home-first-run'),
     search: !!region.querySelector('[data-view="add"], #btn-home-add'),
   }));
@@ -6250,7 +6250,7 @@ try {
       const sharedCopy = await page.evaluate(() => {
         const footer = document.querySelector('.app-footer');
         return {
-          recommendation: !!document.querySelector('#view-home [data-category="timeline"]')?.textContent.includes('Marvel Knights to Present Day'),
+          recommendation: !!document.querySelector('#view-home [data-category="timeline"]')?.textContent.includes('Recommended start here'),
           // Home's start actions and the footer About became native hash links so browser
           // navigation gestures work, so both are found as links; buttons are still collected
           // so an extra start action of either kind is reported.

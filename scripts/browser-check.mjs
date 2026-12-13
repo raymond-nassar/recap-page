@@ -4099,7 +4099,7 @@ const SCENARIOS = [
       // #1617: MCU Prep moved from Discover More into Explore, once, with its own words and count.
       t.check('the four Explore paths carry compact labels and content counts',
         JSON.stringify(context.paths) === JSON.stringify([
-          { key: 'timeline', label: 'Marvel Knights to Present Day', title: 'Modern Timeline', count: '14 Reading Lists' },
+          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline', count: '14 Reading Lists' },
           { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages', count: '16 Reading Lists' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
           { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
@@ -5957,7 +5957,7 @@ const SCENARIOS = [
         recommendation: document.querySelector('#home-primary-paths [data-category="timeline"] .home-path-label')?.textContent.trim(),
       }));
       t.check('clean Home recommends Modern Timeline without redundant introduction or global Search',
-        !initial.intro && !initial.search && initial.recommendation === 'Marvel Knights to Present Day',
+        !initial.intro && !initial.search && initial.recommendation === 'Recommended start here',
         JSON.stringify(initial));
 
       await page.setViewport({ width: 390, height: 844 });
@@ -5985,7 +5985,7 @@ const SCENARIOS = [
         };
       });
       t.check('at 390 pixels Modern Timeline and bottom-bar Search are visible without opening Navigation',
-        intermediate.browseName.includes('Marvel Knights to Present Day. Modern Timeline.')
+        intermediate.browseName.includes('Recommended start here. Modern Timeline.')
         && intermediate.addName === 'Search'
         && [intermediate.browse, intermediate.add].every((rect) => rect
           && rect.top >= 0 && rect.bottom <= 844 && rect.left >= 0 && rect.right <= 390
@@ -6051,7 +6051,7 @@ const SCENARIOS = [
         t.check(`${theme} first-run actions retain visible boundaries and names`,
           await page.$eval('#home-primary-paths [data-category="timeline"]', (button) => {
             const style = getComputedStyle(button);
-            return !button.hidden && button.textContent.includes('Marvel Knights to Present Day')
+            return !button.hidden && button.textContent.includes('Recommended start here')
               && style.borderStyle !== 'none' && style.borderWidth !== '0px';
           }));
       }
@@ -6148,7 +6148,7 @@ const SCENARIOS = [
         const categories = document.querySelector('#home-categories');
         return {
           firstRunHidden: !firstRun,
-          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Marvel Knights to Present Day'),
+          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended start here'),
           continueHidden: continued.hidden,
           yoursHidden: yours.hidden,
           order: [continued, yours, categories].map((node) => Math.round(node.getBoundingClientRect().top)),
@@ -19469,7 +19469,7 @@ SCENARIOS.push({
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])
-        .filter((button) => button.getAttribute('aria-label')?.includes('Marvel Knights to Present Day')
+        .filter((button) => button.getAttribute('aria-label')?.includes('Recommended start here')
           || button.getAttribute('aria-label')?.includes('Browse')
           || button.getAttribute('aria-label')?.includes('Movies and streaming')
           || button.getAttribute('aria-label')?.includes('Publication history')
@@ -20882,7 +20882,7 @@ SCENARIOS.push(
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
       const first = await page.evaluate(() => {
         const browse = document.querySelector('#home-primary-paths [data-category="timeline"]');
-        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Marvel Knights to Present Day'),
+        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Recommended start here'),
           search: !!document.querySelector('#view-home [data-view="add"], #btn-home-add') };
       });
       t.check('first-run Home recommends the actual Timeline and leaves global Search to the bottom bar',

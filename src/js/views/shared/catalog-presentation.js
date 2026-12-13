@@ -445,6 +445,39 @@ export function createCatalogPresentation({
     if (position.kind === 'unavailable') root.prepend(status('unavailable', message));
   }
 
+  // Each stop's number and, once the reader has started it, a word for how far they are: "Read" with
+  // a check, or "2 of 5 read". An unstarted stop says nothing, so two hundred cards do not repeat
+  // "Not started", and the number stays fixed under a search, so "Stop 12" means one stop everywhere.
+  function paintTimelineStops(root, stops) {
+    if (!root) return;
+    for (const line of root.querySelectorAll('[data-timeline-stop]')) line.remove();
+    if (!stops?.length) return;
+    const cards = new Map();
+    for (const card of root.querySelectorAll('.catalog-card')) {
+      if (!cards.has(card.dataset.story)) cards.set(card.dataset.story, card);
+    }
+    const line = (card) => {
+      const text = card.querySelector('.catalog-card-text') ?? card;
+      let found = text.querySelector(':scope > [data-timeline-stop]');
+      if (!found) {
+        found = el('p', { class: 'timeline-stop', dataset: { timelineStop: '' } });
+        text.prepend(found);
+      }
+      return found;
+    };
+    for (const stop of stops) {
+      const numbered = cards.get(stop.numberKey);
+      if (numbered) line(numbered).append(el('span', { class: 'timeline-stop-number', text: `Stop ${stop.number}` }));
+      const followed = cards.get(stop.key);
+      if (!followed || (!stop.done && !(stop.read > 0))) continue;
+      line(followed).append(stop.done
+        ? el('span', { class: 'timeline-stop-status is-read' }, [
+          ...(createIcon ? [createIcon('check', 'gi')] : []), 'Read',
+        ])
+        : el('span', { class: 'timeline-stop-status', text: `${stop.read} of ${stop.total} read` }));
+    }
+  }
+
   function shelfSectionHead(section, {
     level = 'h2',
     className = 'shelf-section',
@@ -659,6 +692,7 @@ export function createCatalogPresentation({
     ensureSetupGuideFeature,
     setSetupGuideVisibility,
     paintTimelinePosition,
+    paintTimelineStops,
     placementCard,
     renderTimelineSections,
     resolver,

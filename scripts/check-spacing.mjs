@@ -33,6 +33,10 @@ const SEMANTIC = new Map([
     value: '15rem',
     consumers: [{ selector: '.setting', property: 'padding-right' }],
   }],
+  ['--source-link-reach', {
+    value: 'calc((var(--target) - 1em) / 2)',
+    consumers: [{ selector: '.result-source a', property: 'padding-block' }],
+  }],
 ]);
 // CSS owns the safe-area inset; wireMobileNavigation measures the bar height for main clearance.
 const AUTHORED_GEOMETRY = [

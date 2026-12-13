@@ -299,6 +299,11 @@ function catalogHarness({
   const announcements = [];
   const timeline = node({ kind: 'timeline' });
   const setup = node();
+  const next = {
+    section: node({ hidden: true, classList: { toggle(name, on) { this[name] = on; } } }),
+    heading: node(), stop: node(), progress: node(), go: node(),
+  };
+  const stopPaints = [];
   let currentState = savedState();
   let active = true;
   let loads = 0;
@@ -310,6 +315,7 @@ function catalogHarness({
       shelf: () => nodes,
       spotlightKinds: () => [],
       spotlightSorts: () => [],
+      next: () => next,
     },
     getState: () => currentState,
     isCurrent: (key) => active && key === 'catalog',
@@ -326,6 +332,7 @@ function catalogHarness({
         setup.hidden = Boolean(options.hidden);
       },
       paintTimelinePosition: (...args) => paints.push(args),
+      paintTimelineStops: (_root, stops) => stopPaints.push(stops),
       renderTimelineSections: (root, _sections, options) => {
         timelineOptions.push(options);
         root.append(timeline);
@@ -337,11 +344,13 @@ function catalogHarness({
     announcements,
     catalog,
     loads: () => loads,
+    next,
     nodes,
     paints,
     setup,
     setActive: (value) => { active = value; },
     setState: (value) => { currentState = value; },
+    stopPaints,
     timeline,
     timelineOptions,
     view,
@@ -402,6 +411,53 @@ test('Catalog derives before narrowing and refreshes only a changed position', a
   assert.equal(h.paints.at(-1)[1].storyKey, 'list:second');
   assert.equal(h.paints.at(-1)[2].narrowed, true);
   assert.deepEqual([...h.paints.at(-1)[2].visibleStoryKeys], ['list:second']);
+});
+
+const allTimelineIds = ['first', 'second', ...Array.from({ length: 11 }, (_, index) => `extra-${index + 2}`)];
+
+test('the Continue bar waits for some reading, names the next stop and its progress, and says when every stop is read', async () => {
+  const h = catalogHarness();
+  await h.view.render('catalog');
+  assert.equal(h.next.section.hidden, true, 'a reader who has read nothing starts from the setup card instead');
+
+  h.setState(savedState([{ id: 'saved-first', catalogId: 'first', itemIds: [1, 2] }], [1]));
+  h.view.refreshProgress();
+  assert.equal(h.next.section.hidden, false);
+  assert.equal(h.next.heading.textContent, 'Your next stop');
+  assert.equal(h.next.stop.textContent, 'Stop 1 of 13: First');
+  assert.equal(h.next.progress.hidden, false);
+  assert.equal(h.next.progress.textContent, '1 of 2 read');
+  assert.equal(h.next.go.hidden, false);
+
+  h.setState(savedState([{ id: 'saved-first', catalogId: 'first', itemIds: [1, 2] }], [1, 2]));
+  h.view.refreshProgress();
+  assert.equal(h.next.stop.textContent, 'Stop 2 of 13: Second');
+  assert.equal(h.next.progress.hidden, true, 'nothing read in the next stop yet');
+
+  h.setState(savedState(allTimelineIds.map((id, index) => ({ id: `saved-${id}`, catalogId: id, itemIds: [index + 1] })),
+    allTimelineIds.map((_, index) => index + 1)));
+  h.view.refreshProgress();
+  assert.equal(h.next.section.hidden, false);
+  assert.equal(h.next.section.classList['is-complete'], true);
+  assert.equal(h.next.heading.textContent, 'You have read every stop so far.');
+  assert.equal(h.next.stop.hidden, true);
+  assert.equal(h.next.go.hidden, true);
+});
+
+test('Timeline stops are numbered in the canonical order and say Read or how many are read, and nothing when unstarted', async () => {
+  const h = catalogHarness();
+  h.setState(savedState([
+    { id: 'saved-first', catalogId: 'first', itemIds: [1] },
+    { id: 'saved-second', catalogId: 'second', itemIds: [2, 3, 4] },
+  ], [1, 3]));
+  await h.view.render('catalog');
+  const stops = h.stopPaints.at(-1);
+  assert.equal(stops.length, 13);
+  assert.deepEqual(stops.slice(0, 3).map(({ number, numberKey, key, done, read, total }) => ({ number, numberKey, key, done, read, total })), [
+    { number: 1, numberKey: 'list:first', key: 'list:first', done: true, read: 1, total: 1 },
+    { number: 2, numberKey: 'list:second', key: 'list:second', done: false, read: 1, total: 3 },
+    { number: 3, numberKey: 'list:extra-2', key: 'list:extra-2', done: false, read: 0, total: 0 },
+  ]);
 });
 
 test('Catalog commits live position context only for the current completed render', async () => {

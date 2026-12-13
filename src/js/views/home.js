@@ -127,12 +127,24 @@ export function createHomeView({
     const populated = getState().listOrder.length > 0;
     nodes.categoriesHeading.classList.remove('visually-hidden');
     renderContinue(populated);
+    renderFrontDoor(populated);
     renderSavedLists(nodes.yoursSection, nodes.yoursList);
     void renderGateways();
   }
 
+  // With nothing saved, the Modern Timeline is the one filled button on the guide card and the
+  // starting-point questions step back to a secondary one. Derived on every render, so deleting the
+  // last list brings it back and nothing is stored.
+  function renderFrontDoor(populated) {
+    const { startTimeline, findStart } = elements();
+    if (!startTimeline || !findStart) return;
+    startTimeline.hidden = populated;
+    findStart.classList.toggle('primary', populated);
+    findStart.classList.toggle('btn-g', !populated);
+  }
+
   function categoryTile(category) {
-    const label = category.key === 'timeline' ? 'Marvel Knights to Present Day' : category.label;
+    const label = category.key === 'timeline' ? 'Recommended start here' : category.label;
     const count = `${category.count} ${category.count === 1
       ? (category.singular ?? 'Reading List')
       : (category.plural ?? 'Reading Lists')}`;

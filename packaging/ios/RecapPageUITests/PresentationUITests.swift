@@ -2241,12 +2241,12 @@ final class PresentationUITests: XCTestCase {
             let app = launch(category: category, emptyHomeTest: true)
             _ = try probeResult(of: app)
             // First-run Home no longer has its own introduction or Search shortcut: the owner moved
-            // the first step onto the Modern Timeline category tile, marked "Marvel Knights to Present Day",
+            // the first step onto the Modern Timeline category tile, marked "Recommended start here",
             // and left global Search to the bottom bar (docs/UX_IMPROVEMENT_PLAN.md). These are the
             // two targets a first-time reader is offered, so both are checked as one native target.
             // The rail's Explore heading and list carry the same name on iPad, so Home's section is
             // the Explore container holding the recommended tile.
-            let prefix = "Marvel Knights to Present Day. Modern Timeline. "
+            let prefix = "Recommended start here. Modern Timeline. "
             let firstRun = app.webViews.firstMatch.otherElements.matching(
                 NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region"))
                 .containing(NSPredicate(format: "elementType == %lu AND label BEGINSWITH %@",
@@ -2273,7 +2273,7 @@ final class PresentationUITests: XCTestCase {
                                   "the tile's full native label is its three drawn pieces")
                     XCTAssertNotNil(count.range(of: #"^[1-9][0-9]* Reading Lists?$"#, options: .regularExpression),
                                     "the tile's native label ends in its Reading List count, not \(count)")
-                    assertNoSeparateTextTarget(["Marvel Knights to Present Day", "Modern Timeline", count],
+                    assertNoSeparateTextTarget(["Recommended start here", "Modern Timeline", count],
                                                in: firstRun, within: link, for: key)
                     assertNoSeparateTextTarget([link.label], in: app.webViews.firstMatch, within: link, for: key)
                 }

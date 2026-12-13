@@ -98,6 +98,9 @@
   /* This reserves room for the absolutely positioned settings control. It is component geometry,
      not a rhythm step, so it is named for that job rather than forced onto the ladder. */
   --setting-control-reserve: 15rem;
+  /* How far a card's "Source of" link reaches above and below its text so the link is a 44px target.
+     Resolved where it is used, so 1em is the link's own text size. */
+  --source-link-reach: calc((var(--target) - 1em) / 2);
   /* See the note above `.wrap`. Two widths because "how wide may the page be" and "how wide may a
      line of text be" are different questions, and answering both with one number is what pinned
      the app to 940 on every display. */
@@ -2028,6 +2031,10 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .result-source { margin: var(--space-2) 0 0; overflow-wrap: anywhere; }
 .result-source a, .footer-sources a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .result-source a:hover, .footer-sources a:hover { color: var(--text); }
+/* The "Source of" links on cards and search rows were about 16px tall, too small to tap. Vertical
+   padding on an inline link grows only its hit area: the line box keeps its height, so cards keep
+   their layout and wrapping. Footer links are running text and keep the shared rule above. */
+.result-source a { padding-block: var(--source-link-reach); }
 /* The row is a flex line with nothing set to hold its size, so at 640 CSS pixels, which is what
    200 per cent zoom reports, the pill was the part that gave way: the title kept its width and
    "Already in your library" broke across three lines beside a one-line row. Fixing the pill and
@@ -3051,6 +3058,32 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .timeline-filter-panel[hidden] { display: none; }
 .timeline-filter-panel[open] { padding-bottom: var(--space-4); }
 .timeline-filter-panel > .timeline-sections { margin-top: var(--space-2); }
+/* The Continue bar: one card under the heading, with one action. Not sticky, because a pinned bar
+   costs a phone its height and can sit over keyboard focus. */
+.timeline-next {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-2) var(--space-6);
+  max-width: 44rem; margin: var(--space-5) 0 var(--space-6); padding: var(--space-5) var(--space-6);
+  border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-lg); background: var(--card);
+}
+.timeline-next[hidden] { display: none; }
+.timeline-next h2 { grid-column: 1; margin: 0; font-size: var(--t-caption); font-weight: 600; color: var(--muted); }
+.timeline-next.is-complete h2 { font-size: var(--t-body); color: var(--text); }
+.timeline-next-stop { grid-column: 1; margin: 0; font-size: var(--t-body-lg); font-weight: 600; overflow-wrap: anywhere; }
+.timeline-next-progress { grid-column: 1; margin: 0; color: var(--muted); font-size: var(--t-body); }
+.timeline-next .btn { grid-column: 2; grid-row: 1 / span 3; min-height: var(--target); justify-content: center; }
+@media (max-width: 700px) {
+  .timeline-next { grid-template-columns: minmax(0, 1fr); }
+  .timeline-next .btn { grid-column: 1; grid-row: auto; width: 100%; min-height: var(--target-touch); margin-top: var(--space-3); }
+}
+/* A stop's number, and once started, "Read" with a check or "2 of 5 read". Words carry the state,
+   so the check and the color are never the only signal. */
+.timeline-stop {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4);
+  margin: 0 0 var(--space-2); font-size: var(--t-caption); color: var(--muted);
+}
+.timeline-stop-number { font-weight: 600; }
+.timeline-stop-status { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--dim); }
+.timeline-stop-status.is-read { color: var(--teal); font-weight: 600; }
 /* The ratings filters sit in one row on a wide screen and stack on a narrow one. Each control keeps a
    visible label above it, the same caption treatment the Timeline's path picker uses, because a
    placeholder alone disappears the moment the reader starts typing. */

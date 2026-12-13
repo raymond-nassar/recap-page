@@ -362,11 +362,12 @@ test('Home offers the newcomer guide as its own card after saved lists and befor
     'Continue reading, Your Reading Lists, the guide card, then Explore');
   const cardStart = home.indexOf('<section class="sec" id="home-new-reader"');
   const card = home.slice(cardStart, home.indexOf('</section>', cardStart));
-  assert.doesNotMatch(card, /\shidden\b/, 'the card shows for new and returning readers alike');
+  assert.doesNotMatch(card.slice(0, card.indexOf('>')), /\shidden\b/, 'the card shows for new and returning readers alike');
   assert.match(card, /aria-labelledby="home-new-reader-h"/);
   assert.match(card, /<h2 id="home-new-reader-h">New to comics\?<\/h2>/);
   assert.equal((card.match(/<p>/g) ?? []).length, 1, 'the only paragraph holds the button; no body sentence');
-  assert.match(card, /<p><a href="#\/new-to-comics"/);
+  assert.match(card, /<p><a href="#\/catalog"[^>]*\bhidden>Start the Modern Timeline<\/a>\s*<a href="#\/new-to-comics"/,
+    'with nothing saved, Start the Modern Timeline leads the card; home.js reveals it');
   const links = [...home.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)]
     .filter(([, attrs]) => /href="#\/new-to-comics"/.test(attrs));
   assert.equal(links.length, 1, 'the card replaces the small link beside Explore');
@@ -438,12 +439,12 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
   }
   const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
   // #905: the eyebrow, title and count in the order the card shows them.
-  assert.equal(tile.attributes['aria-label'], 'Marvel Knights to Present Day. Modern Timeline. 2 Reading Lists.');
+  assert.equal(tile.attributes['aria-label'], 'Recommended start here. Modern Timeline. 2 Reading Lists.');
   // And the card's own text keeps them apart as words, which a reader of the text, the axe rules
   // pass among them, would otherwise run together as "Browse by yearModern Timeline2 Reading Lists".
   const text = (part) => (typeof part === 'string' ? part : part.textContent || part.children.map(text).join(''));
   const copy = tile.children.find((child) => child.classList?.contains('home-path-copy'));
-  assert.equal(text(copy), 'Marvel Knights to Present Day Modern Timeline 2 Reading Lists');
+  assert.equal(text(copy), 'Recommended start here Modern Timeline 2 Reading Lists');
   tile.onclick();
   assert.deepEqual(h.calls.navigate, ['catalog']);
 
@@ -465,6 +466,32 @@ test('Home has no introductory or global Search shortcut before or after adding 
   h.state.lists.a = { id: 'a', name: 'Alpha order', itemIds: [] };
   h.view.render();
   assert.equal(findById(h.nodes.categoriesRoot, 'home-first-run'), null);
+});
+
+test('with nothing saved, the guide card leads with Start the Modern Timeline and the starting point steps back', () => {
+  const h = harness({ catalogLoader: () => new Promise(() => {}) });
+  const startTimeline = node({ hidden: true });
+  const findStart = node({ class: 'btn primary' });
+  Object.assign(h.nodes, { startTimeline, findStart });
+  h.view.render();
+  assert.equal(startTimeline.hidden, false, 'no saved list');
+  assert.equal(findStart.classList.contains('primary'), false);
+  assert.equal(findStart.classList.contains('btn-g'), true);
+
+  h.state.listOrder.push('a');
+  h.state.lists.a = { id: 'a', name: 'Alpha order', itemIds: [] };
+  h.view.render();
+  assert.equal(startTimeline.hidden, true, 'a returning reader sees the card as it was');
+  assert.equal(findStart.classList.contains('primary'), true);
+  assert.equal(findStart.classList.contains('btn-g'), false);
+
+  h.state.listOrder.length = 0;
+  delete h.state.lists.a;
+  h.view.render();
+  assert.equal(startTimeline.hidden, false, 'deleting the last list brings it back');
+
+  const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
+  assert.match(html, /<a href="#\/catalog" class="btn primary" id="home-start-timeline" data-view="catalog" hidden>Start the Modern Timeline<\/a>/);
 });
 
 test('Home Explore heading stays visible as Reading Lists are added and removed', () => {
