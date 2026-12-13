@@ -558,7 +558,7 @@ function harness(overrides = {}) {
     ['dialog[open]', null],
   ]);
   for (const id of ['all-deferred', 'all-deferred-h', 'all-deferred-count',
-    'btn-review-deferred', 'btn-hero-defer']) {
+    'btn-review-deferred', 'btn-hero-defer', 'hero-first-run']) {
     nodes[id] = node({ id });
     selectorMap.set(`#${id}`, nodes[id]);
   }
@@ -568,7 +568,7 @@ function harness(overrides = {}) {
   nodes.heroTooltipGroup = node({ id: 'hero-tooltip-group' }, [nodes.btnHeroRead, nodes.btnHeroDone]);
   nodes.heroPrimaryActions = node({ id: 'hero-primary-actions' }, [nodes.heroTooltipGroup, nodes.heroReadingOptions]);
   nodes.heroProgress.append(nodes.heroProgressCount, node({ class: 'glance-bar' }, [nodes.heroProgressFill]));
-  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroTitle, nodes.heroPrimaryActions, nodes.heroProgress, nodes.heroFacts]);
+  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroTitle, nodes.heroPrimaryActions, nodes['hero-first-run'], nodes.heroProgress, nodes.heroFacts]);
   nodes.heroCoverLink.append(nodes.heroImg, nodes.heroFb);
   nodes.hero.append(node({ class: 'art' }, [nodes.heroCoverLink]), nodes.heroBody);
   // The heading's text is its link's, as in a document. Writing text straight into the heading
@@ -2929,6 +2929,31 @@ test('UX-02 navigation and the set time retire the result; pointing at or focusi
 });
 
 // Skip for now's result reuses Done's, so these press its Undo in the same dangerous states.
+
+test('E1.10 the first-run help shows under the hero commands only while nothing in the list is read', () => {
+  const h = removalHarness({ state: markRead(seededState(), 1, false) });
+  try {
+    const help = h.nodes['hero-first-run'];
+    assert.equal(help.hidden, false, 'a list with nothing read shows it');
+    pressDone(h);
+    assert.equal(h.state().read[1] !== undefined, true);
+    assert.equal(help.hidden, true, 'the first comic marked read hides it');
+    doneParts(h).button.fire('click');
+    assert.equal(h.state().read[1], undefined);
+    assert.equal(help.hidden, false, 'undoing that mark leaves nothing read, so it returns');
+    h.store.update((state) => setActive(state, 'list-b'));
+    assert.equal(help.hidden, false, 'another list with nothing read shows it');
+    h.store.update((state) => markRead(state, 5, true));
+    assert.equal(help.hidden, true, 'a read comic anywhere in the active list hides it');
+    h.store.update((state) => setActive(state, 'list-a'));
+    assert.equal(help.hidden, false, 'the read comic belongs to the other list');
+  } finally { h.restore(); }
+
+  const seeded = removalHarness();
+  try {
+    assert.equal(seeded.nodes['hero-first-run'].hidden, true, 'a list with a comic read never shows it');
+  } finally { seeded.restore(); }
+});
 
 function pressSkip(h) {
   h.nodes['btn-hero-defer'].focus();

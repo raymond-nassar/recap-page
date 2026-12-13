@@ -287,6 +287,68 @@ export const deferUndoMutations = [
   },
 ];
 
+const FIRST_RUN = 'Comics open in the Marvel Comics app. When you finish one, press Mark read.';
+
+function firstRunHelp(page) {
+  return page.evaluate(() => {
+    const help = document.querySelector('#hero-first-run');
+    const box = help.getBoundingClientRect();
+    return {
+      text: help.textContent, visible: help.checkVisibility(),
+      after: help.previousElementSibling && help.previousElementSibling.id,
+      left: box.left, right: box.right, width: document.documentElement.clientWidth,
+      overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+    };
+  });
+}
+
+export const firstRunHelpScenario = {
+  id: 'first-run-help',
+  title: 'The first-run help shows under the hero commands until a comic in the list is marked read',
+  async run(page, t) {
+    await setup(page);
+    const wide = await firstRunHelp(page);
+    t.check('1280px: a list with nothing read shows the exact help under the hero commands, without overflow',
+      wide.text === FIRST_RUN && wide.visible && wide.after === 'hero-primary-actions'
+      && wide.left >= 0 && wide.right <= wide.width && !wide.overflow, JSON.stringify(wide));
+
+    await page.setViewport({ width: 390, height: 900 });
+    const phone = await firstRunHelp(page);
+    t.check('390px: the help stays visible inside the page, which does not overflow',
+      phone.visible && phone.left >= 0 && phone.right <= phone.width && !phone.overflow,
+      JSON.stringify(phone));
+
+    await page.evaluate(() => { location.hash = '#/home'; });
+    await page.waitForSelector('#view-home:not([hidden])');
+    const home = await page.evaluate((text) => ({
+      inHome: document.querySelector('#view-home').textContent.includes(text),
+      continueShown: document.querySelector('#chero-h').checkVisibility(),
+    }), FIRST_RUN);
+    t.check('Home\'s Continue card does not carry the help', !home.inHome && home.continueShown,
+      JSON.stringify(home));
+
+    await page.evaluate(() => { location.hash = '#/read/defer'; });
+    await page.waitForSelector('#view-read:not([hidden])');
+    await page.setViewport({ width: 1280, height: 900 });
+    await click(page, '#btn-hero-done');
+    await page.waitForFunction((issueId, key) => JSON.parse(localStorage.getItem(key)).read[issueId] !== undefined,
+      {}, ids[0], KEY);
+    const read = await firstRunHelp(page);
+    t.check('Marking the first comic read hides the help', !read.visible, JSON.stringify(read));
+  },
+};
+
+export const firstRunHelpMutations = [
+  {
+    id: 'first-run-help-kept', breaks: 'first-run-help',
+    why: 'the help stays after the reader has marked a comic read, so it tells them what they already know',
+    rewriteReading: (source) => source.replace(
+      "$('#hero-first-run').hidden = read > 0;",
+      "$('#hero-first-run').hidden = false;",
+    ),
+  },
+];
+
 export const deferLifecycle = {
   id: 'defer-lifecycle',
   title: 'Deferral removal Undo merges only the removed member and copies stay independent',

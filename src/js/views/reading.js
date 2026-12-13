@@ -378,7 +378,7 @@ export function createReadingView({
     } else {
       $('#view-read > .head > .head-left').append(sub, visit, $('#reading-order'), description);
       $('#view-read > .head > .headright').append(ring);
-      $('#hero-primary-actions').after(progress);
+      $('#hero-first-run').after(progress);
       $('#reading-body > .list-work').after(note);
       note.after(similarHint);
     }
@@ -756,9 +756,12 @@ export function createReadingView({
     const completed = isCompleted(getState(), id);
     const issue = completed ? null : upNext(getState(), id);
     const empty = getState().lists[id]?.itemIds.length === 0;
-    const { deferred } = listReadingProgress(getState(), id);
+    const { deferred, read } = listReadingProgress(getState(), id);
 
     $('#hero').hidden = !issue;
+    // Derived on every render rather than stored, so marking the first comic read hides it and an
+    // unmark that leaves the list with nothing read brings it back.
+    $('#hero-first-run').hidden = read > 0;
     placeListOptions();
     syncReadingProgress();
     $('#reading-empty').hidden = !empty;

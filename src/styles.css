@@ -1036,6 +1036,7 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 }
 .byline { color: var(--dim); margin: 0 0 var(--space-6); font-size: var(--t-body); }
 .desc { color: var(--dim); font-size: var(--t-body); margin: 0 0 var(--space-6); max-width: 58ch; }
+.hero-first-run { color: var(--dim); font-size: var(--t-body); margin: var(--space-5) 0 0; max-width: 58ch; }
 
 .facts { display: flex; gap: var(--space-8); flex-wrap: wrap; margin: 0 0 var(--space-7); } .facts[hidden] { display: none; }
 .facts > div { min-width: 0; }
@@ -2769,7 +2770,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   }
   #hero-title { clear: both; }
   #hero .art .fallback { padding: var(--space-4); overflow-wrap: anywhere; }
-  #hero .cta, #hero-facts, #hero-desc, .reading-comic-actions { clear: both; }
+  #hero .cta, #hero-first-run, #hero-facts, #hero-desc, .reading-comic-actions { clear: both; }
   #hero-facts { gap: var(--space-4) var(--space-5); margin: var(--space-5) 0 var(--space-4); }
   /* #1061, the owner's decision on 2026-11-02: Read and Done share one row on a phone, so Done is in
      view wherever Read is. The basis is in rem, so a larger text size, or a label wider than its half,
