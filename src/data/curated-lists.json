@@ -3003,7 +3003,7 @@
     {
       "id": "krakoa-before-fall-of-the-house-of-x",
       "name": "Krakoa before Fall of the House of X",
-      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X. Two Hellfire Gala comics from the guide are left out until we can match each one to a single comic.",
+      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X.",
       "type": "event",
       "depth": "partial",
       "storyTypes": [
@@ -3039,7 +3039,7 @@
         "Orchis",
         "Krakoa"
       ],
-      "expect": 27,
+      "expect": 29,
       "timeline": 2024,
       "coverIssueId": 91742
     },

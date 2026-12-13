@@ -4,8 +4,8 @@
   "counts": {
     "exact": 19468,
     "coverYearShift": 30,
-    "maintainerSupplied": 20,
-    "total": 19518,
+    "maintainerSupplied": 21,
+    "total": 19519,
     "leftOut": {
       "conflict": 0,
       "severalNumbers": 1,
@@ -311,6 +311,12 @@
       "kind": "maintainer-supplied",
       "issue": "https://github.com/raymond-nassar/recap-page/issues/1760",
       "receivedAt": "2026-12-04"
+    },
+    "maintainer-issue-1821": {
+      "kind": "maintainer-supplied",
+      "issue": "https://github.com/raymond-nassar/recap-page/issues/1821",
+      "receivedAt": "2026-12-13",
+      "recordedAt": "https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7677296812"
     }
   },
   "exportSelection": {
@@ -19463,6 +19469,7 @@
     {"issueId":114240,"viewer":23980,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":114241,"viewer":23983,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":114367,"viewer":23913,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":114387,"viewer":23332,"basis":"maintainer-supplied","source":"maintainer-issue-1821"},
     {"issueId":114530,"viewer":23344,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":114531,"viewer":23312,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":114560,"viewer":36051,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},

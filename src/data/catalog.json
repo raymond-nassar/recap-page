@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:20:19.732Z",
+  "generatedAt": "2026-12-13T17:48:44.667Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -3986,7 +3986,7 @@
       "id": "krakoa-before-fall-of-the-house-of-x",
       "file": "krakoa_before_fall_of_the_house_of_x.json",
       "name": "Krakoa before Fall of the House of X",
-      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X. Two Hellfire Gala comics from the guide are left out until we can match each one to a single comic.",
+      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X.",
       "type": "event",
       "depth": "partial",
       "storyTypes": [
@@ -4002,9 +4002,11 @@
         "Gerry Duggan",
         "Kieron Gillen"
       ],
-      "count": 27,
+      "count": 29,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
+      "ownerConfirmedIdentityCount": 1,
+      "ownerSupplementedCount": 1,
       "collections": 0,
       "characters": [
         "X-Men",
@@ -4034,7 +4036,7 @@
       "sourceSection": "Fall of X Comics!",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Fall of X guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T11:58:56.415Z"
+      "updatedAt": "2026-12-13T17:48:44.667Z"
     },
     {
       "id": "fall-house-x-rise-powers-x",

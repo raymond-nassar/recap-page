@@ -11,6 +11,7 @@ import { retiredXmenEntry, retiredXmenIds } from './helpers/xmen-era-history.mjs
 import { compareIssueSets, issueIdsFromValue } from '../scripts/lib/cbh-overlap.mjs';
 import { curatedLedgerDigestFor, curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
 import { validateApprovalDigest } from '../scripts/lib/cbh-inventory.mjs';
+import { supplementItemFields } from '../scripts/lib/owner-external-supplement.mjs';
 
 import {
   MODERN_TIMELINE_CHECKPOINTS,
@@ -179,7 +180,7 @@ test('event lead-ups sit just before their events, keep their source positions a
       [...span(1, 13), 20, ...span(14, 19), ...span(21, 24), ...span(27, 34), ...span(36, 46), ...span(48, 52)]],
     ['spider-man-before-gang-war', 'gang-war', span(11, 20)],
     ['krakoa-before-fall-of-the-house-of-x', 'fall-house-x-rise-powers-x',
-      [1, 2, 6, ...span(13, 20), 23, 26, 29, 34, 36, 37, 42, 100, 101, 113, 114, 116, 131, 141, 144, 146]],
+      [1, 2, 6, ...span(13, 23), 26, 29, 34, 36, 37, 42, 100, 101, 113, 114, 116, 131, 141, 144, 146]],
     ['blade-and-moon-knight-before-blood-hunt', 'blood-hunt', [...span(8, 34), ...span(36, 39), 45]],
     ['doctor-doom-before-one-world-under-doom', 'one-world-under-doom', [1, 2, 3, 5]],
   ];
@@ -202,9 +203,11 @@ test('event lead-ups sit just before their events, keep their source positions a
   assert.match(hercules, /\| 38 \| Siege Of Olympus Prologue \|/);
   assert.match(hercules, /issues\/1814\)/);
   const fall = readFileSync(join(ROOT, 'src', 'data', 'orders', 'krakoa-before-fall-of-the-house-of-x.md'), 'utf8');
-  assert.match(fall, /\| 21 \| X-Men: Hellfire Gala Last Rites Infinity Comic \(2023\) \|/);
-  assert.match(fall, /\| 22 \| X-Men: Hellfire Gala \(2023\) #1 \|/);
-  assert.match(fall, /issues\/1821\)/);
+  // #1821: the owner named the Last Rites Infinity Comic, and chose the standard Gala over its vertical
+  // Infinity Comics edition, 106802, so positions 21 and 22 are these two comics and no gap is left.
+  assert.match(fall, /<!-- mrt:source-occurrence=21 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->\]\(https:\/\/www\.marvel\.com\/comics\/issue\/114387\//);
+  assert.deepEqual(items('krakoa-before-fall-of-the-house-of-x').slice(11, 13).map((item) => item.issueId), [114387, 115803]);
+  assert.doesNotMatch(fall, /Unresolved source positions|issues\/1821/);
 });
 
 // A ledger is the record its relationship review approves, so a payload that drifts from it, as the
@@ -220,10 +223,21 @@ test('each event lead-up publishes exactly its ledger vector and keeps every sha
     'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
     'spider-man-before-gang-war']) {
     const ledger = JSON.parse(readFileSync(join(ROOT, 'scripts', 'data', 'curated-source-ledgers', `${id}.json`), 'utf8'));
-    const vector = JSON.parse(readFileSync(join(ROOT, 'src', 'data',
-      catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);
+    const payloadItems = JSON.parse(readFileSync(join(ROOT, 'src', 'data',
+      catalog.lists.find((item) => item.id === id).file), 'utf8')).items;
+    const vector = payloadItems.map((item) => item.issueId);
     assert.deepEqual(ledger.resolvedVector, vector, id);
     assert.deepEqual(ledger.sourceRows.map((row) => row.selectedIssueId), vector, id);
+    // An owner-confirmed row publishes only what its ledger records, never a provider detail.
+    for (const row of ledger.sourceRows) {
+      const item = payloadItems.find((candidate) => candidate.issueId === row.selectedIssueId);
+      assert.equal(item.identityEvidenceKind, row.identityEvidenceKind === 'owner-confirmed-identity'
+        ? 'owner-confirmed-identity' : undefined, `${id} ${row.selectedIssueId}`);
+      if (Object.hasOwn(row, 'externalMetadataSupplement')) {
+        assert.deepEqual(item, { ...item, ...supplementItemFields(row), mu: null, digitalId: null, url: row.marvelIssueUrl },
+          `${id} ${row.selectedIssueId}`);
+      }
+    }
     assert.equal(ledger.resolvedVectorSha256, createHash('sha256').update(JSON.stringify(vector)).digest('hex'), id);
     assert.equal(ledger.counts.resolved, vector.length, id);
     assert.equal(ledger.counts.intendedPositions, vector.length + ledger.sourceGaps.length, id);
