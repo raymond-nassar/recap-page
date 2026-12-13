@@ -5,6 +5,7 @@ import {
   MAX_NAME,
   mergeIssueMetadata,
   normalizeIssue,
+  releaseDateLabel,
   setActive,
 } from '../lib/model.js';
 import {
@@ -276,7 +277,6 @@ export function createAddView({
   updateState,
   warmNameIndex,
   withSaveEducation,
-  ymd,
   comicThumb = null,
   onComicStatus = () => {},
   canReportComicStatus = () => true,
@@ -650,7 +650,7 @@ export function createAddView({
         });
         const metadata = [
           item.seriesName && !item.title.includes(item.seriesName) ? item.seriesName : null,
-          item.onSale ? `Released ${ymd(item.onSale)}` : null,
+          item.onSale ? `Released ${releaseDateLabel(item.onSale)}` : null,
         ].filter(Boolean).join(' · ');
         const metadataId = `${config.prefix}-comic-meta-${item.issueId}`;
         const title = issueFocusAnchor(item, {
@@ -1011,7 +1011,7 @@ export function createAddView({
         el('div', { class: 'result-title', text: candidate.title }),
         el('div', {
           class: 'result-meta',
-          text: `${candidate.seriesName ?? ''}${candidate.onSale ? ` · ${ymd(candidate.onSale)}` : ''}`,
+          text: `${candidate.seriesName ?? ''}${candidate.onSale ? ` · ${releaseDateLabel(candidate.onSale)}` : ''}`,
         }),
       ]),
       el('button', {
@@ -1407,7 +1407,7 @@ export function createAddView({
   function factsSummary(facts) {
     const credits = facts.creators?.length ?? 0;
     return [
-      facts.onSale ? `released ${ymd(facts.onSale)}` : null,
+      facts.onSale ? `released ${releaseDateLabel(facts.onSale)}` : null,
       facts.pageCount ? `${facts.pageCount} pages` : null,
       credits ? `${credits} credit${credits === 1 ? '' : 's'}` : null,
     ].filter(Boolean).join(', ');

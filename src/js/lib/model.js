@@ -346,6 +346,18 @@ export function coverUrl(issue, variant = 'portrait_uncanny') {
 //
 // A publisher cover already names its one image, so it is requested exactly as admitted at every
 // size; its stored ext is only the shape every cover takes and is never read for it.
+// A release date is a calendar day, so it is read and written in UTC: formatted in the reader's
+// zone, "2005-08-03" reads as Aug 2 anywhere west of UTC. Saved data and backups keep the ISO
+// day; this is only how a reader sees it, in the same form as a list's snapshot date.
+export function releaseDateLabel(value, locale) {
+  const day = value ? String(value).slice(0, 10) : '';
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day);
+  if (!match) return day;
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  if (date.getUTCDate() !== Number(match[3])) return day;
+  return date.toLocaleDateString(locale, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+}
+
 export function coverAddress(cover, variant) {
   const c = normalizeCover(cover);
   if (!c) return null;

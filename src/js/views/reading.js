@@ -17,7 +17,7 @@ import {
   upNext,
   coverUrl,
   isDeferred, setDeferred, queuedIssueIds, listReadingProgress, issueRating,
-  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT,
+  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, releaseDateLabel,
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
@@ -1137,7 +1137,7 @@ export function createReadingView({
               tieInRatingLabels(el, list.catalogId, item),
               detailsBadge(el, item),
               item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,
-              ymd(item.onSale) ? el('span', { text: ymd(item.onSale) }) : null,
+              ymd(item.onSale) ? el('span', { text: releaseDateLabel(item.onSale) }) : null,
             ]),
             collectedEditionLabels(el, list.catalogId, item),
             el('button', {

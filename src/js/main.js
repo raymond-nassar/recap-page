@@ -3955,7 +3955,6 @@ const addView = createAddView({
   },
   warmNameIndex: (kind) => api.warmNameIndex(kind),
   withSaveEducation,
-  ymd,
   comicThumb: (issue) => searchCover(coverUrl(issue, 'portrait_medium')),
   onComicStatus: (status) => searchListsView.comicStatus(status),
   canReportComicStatus: (status) => ['add', 'add-search'].includes(view) && searchListsView.canReportComicStatus(status),
