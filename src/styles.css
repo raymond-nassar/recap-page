@@ -672,7 +672,8 @@ a { color: var(--blue); }
 .railed .rail-foot .pill-warn { background: var(--amber); border-color: var(--amber); }
 .railed .rail-foot .pill-muted { background: var(--muted); border-color: var(--muted); }
 
-.rail-hint { color: var(--muted); font-size: var(--t-body); margin: var(--space-3) var(--space-4); }
+.rail-hint { color: var(--muted); font-size: var(--t-body); margin: var(--space-3) 0; }
+.rail .rail-hint { margin-inline: var(--space-4); }
 .rail-foot { margin-top: auto; padding: var(--space-6) var(--space-4) 0; display: grid; gap: var(--space-3); }
 
 @media (max-width: 880px) {
