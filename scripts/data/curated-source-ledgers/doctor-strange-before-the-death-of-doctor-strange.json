@@ -151,10 +151,10 @@
   "ledgerDigest": "0438830288c6416ec16d60f99642943a615d9bcbd6c792a364ca4298d3fbbe03",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "doctor-strange-before-the-death-of-doctor-strange",
       "ledgerDigest": "0438830288c6416ec16d60f99642943a615d9bcbd6c792a364ca4298d3fbbe03",
@@ -3169,13 +3169,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Doctor Strange before The Death of Doctor Strange is a focused Modern Timeline stop leading into The Death of Doctor Strange. Agatha Harkness is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Prelude to The Death of Doctor Strange is a focused Modern Timeline stop leading into The Death of Doctor Strange. Agatha Harkness is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Doctor Strange before The Death of Doctor Strange is a focused Modern Timeline stop leading into The Death of Doctor Strange. Agatha Harkness is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Prelude to The Death of Doctor Strange is a focused Modern Timeline stop leading into The Death of Doctor Strange. Agatha Harkness is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-reading-order",
@@ -3195,13 +3195,13 @@
         "relationship": "candidate-subset",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
-        "proposedRationale": "Every comic in Doctor Strange before The Death of Doctor Strange is also in Doctor Strange, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Death of Doctor Strange. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other.",
+        "proposedRationale": "Every comic in Prelude to The Death of Doctor Strange is also in Doctor Strange, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Death of Doctor Strange. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Every comic in Doctor Strange before The Death of Doctor Strange is also in Doctor Strange, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Death of Doctor Strange. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Doctor Strange payload of 734 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Every comic in Prelude to The Death of Doctor Strange is also in Doctor Strange, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Death of Doctor Strange. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Doctor Strange payload of 734 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3215,9 +3215,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Doctor Strange before The Death of Doctor Strange is a focused Modern Timeline stop leading into The Death of Doctor Strange. Agatha Harkness is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Prelude to The Death of Doctor Strange is a focused Modern Timeline stop leading into The Death of Doctor Strange. Agatha Harkness is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "0438830288c6416ec16d60f99642943a615d9bcbd6c792a364ca4298d3fbbe03",
         "reportDigest": "f9d1a9b02f978949d5346d59e30b73462b409748d04c5e66dd8e3b62eaf9591e"
       },
@@ -3240,13 +3240,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Every comic in Doctor Strange before The Death of Doctor Strange is also in Doctor Strange, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Death of Doctor Strange. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Doctor Strange payload of 734 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Every comic in Prelude to The Death of Doctor Strange is also in Doctor Strange, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before The Death of Doctor Strange. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Doctor Strange payload of 734 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
         "ledgerDigest": "0438830288c6416ec16d60f99642943a615d9bcbd6c792a364ca4298d3fbbe03",
         "reportDigest": "f9d1a9b02f978949d5346d59e30b73462b409748d04c5e66dd8e3b62eaf9591e"
       }
     ],
-    "approvalDigest": "be0b89c413f8dab2aa45ed72e6e953f17fc1df636b21f6b4d21baa3b964fb2dd"
+    "approvalDigest": "0a57ff5c01cc446d00d926489d5cd2a8470468af1f9a7123cd52e1f176070fcf"
   }
 }

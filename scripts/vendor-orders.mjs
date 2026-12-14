@@ -962,7 +962,7 @@ async function main() {
     const transcribed = transcribedDetailsFor(transcribedDetails, order.id, entries, refused);
     let missingDigital = 0;
     let missingCover = 0;
-    const { supplements, ownMappedIds } = await loadOwnerSupplements(order);
+    const { supplements, ownMappedIds } = await loadListSupplements(order, entries);
     const dateCorrections = await loadDateCorrections(order, entries);
     const borrowed = [];
     // The licence list, not a flag in the order, decides which payloads may hold share-alike details,
@@ -1214,6 +1214,51 @@ async function main() {
   if (bad.length) {
     console.warn('WARNING: counts differ from the plan\u2019s expected values:', bad);
   }
+}
+
+// A curated list has no owner mapping, so an owner-confirmed comic that only its own reviewed ledger
+// publishes carries its owner-approved outside details on that ledger row instead (#1821). They are
+// read only from a ledger whose digest is intact, checked by the same rule as a mapping row, and
+// only for the checklist line the owner-confirmed marker names at that row's position and address,
+// so a supplement can neither reach a provider-backed comic nor sit unused while the comic ships bare.
+export function curatedLedgerSupplements(orderId, ledger, entries) {
+  const supplements = new Map();
+  const rows = (ledger?.sourceRows ?? []).filter((row) => Object.hasOwn(row, 'externalMetadataSupplement'));
+  if (rows.length === 0) return supplements;
+  const factual = { ...ledger };
+  delete factual.ledgerDigest;
+  delete factual.relationshipReview;
+  if (ledger.id !== orderId || ledger.ledgerDigest !== digestCanonicalJson(factual)) {
+    throw new Error(`${orderId}: a ledger supplement needs this order's ledger with an intact digest`);
+  }
+  for (const row of rows) {
+    const id = String(row.selectedIssueId);
+    const fields = supplementItemFields(row);
+    const lines = entries.filter((entry) => String(entry.issueId) === id);
+    if (supplements.has(id) || lines.length !== 1
+      || lines[0].identityEvidenceKind !== 'owner-confirmed-identity'
+      || Number(lines[0].sourceKey) !== row.sourcePosition || lines[0].url !== row.marvelIssueUrl) {
+      throw new Error(`${orderId}: ledger supplement for issue ${id} does not match one owner-confirmed checklist line`);
+    }
+    supplements.set(id, fields);
+  }
+  return supplements;
+}
+
+async function loadListSupplements(order, entries) {
+  const own = await loadOwnerSupplements(order);
+  let ledger = null;
+  try {
+    ledger = JSON.parse(await readFile(join(SCRIPT_DATA_DIR, 'curated-source-ledgers', `${order.id}.json`), 'utf8'));
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  for (const [id, fields] of curatedLedgerSupplements(order.id, ledger, entries)) {
+    if (own.supplements.has(id)) throw new Error(`${order.id}: issue ${id} has a supplement in both its mapping and its ledger`);
+    own.supplements.set(id, fields);
+    own.ownMappedIds.add(id);
+  }
+  return own;
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

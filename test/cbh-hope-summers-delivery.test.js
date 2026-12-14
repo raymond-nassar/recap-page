@@ -1,6 +1,5 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -15,6 +14,7 @@ import {
 
 import { parseCatalog } from '../src/js/lib/catalog.js';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { readBeforeGala } from './helpers/gala-correction-history.mjs';
 import {
   buildHistoricalReadingChoiceReport as buildReportForMapping,
   historicalReadingChoiceManifest,
@@ -23,7 +23,7 @@ import {
 const id = 'hope-summers-reading-order';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = async (relativePath) => JSON.parse(
-  await readFile(path.join(root, relativePath), 'utf8'),
+  await readBeforeGala(path.join(root, relativePath)),
 );
 const packet = await readJson(`scripts/data/cbh-packets/${id}.json`);
 const mapping = await readJson(`scripts/data/cbh-mappings/${id}.json`);
@@ -293,7 +293,7 @@ test('Hope Summers keeps the approved publication-time library relationships', a
 test('Hope Summers publishes the credited partial guide and approved cover', async () => {
   const [payload, markdown, manifest, rawCatalog] = await Promise.all([
     readJson(`src/data/${packet.proposedManifest.out}`),
-    readFile(path.join(root, 'src/data/orders', `${id}.md`), 'utf8'),
+    readBeforeGala(path.join(root, 'src/data/orders', `${id}.md`)),
     readJson('src/data/curated-lists.json'),
     readJson('src/data/catalog.json'),
   ]);

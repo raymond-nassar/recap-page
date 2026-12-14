@@ -1,13 +1,13 @@
 {
   "id": "hercules-before-chaos-war",
   "name": "Hercules before Chaos War",
-  "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power. The guide's \"Siege of Olympus Prologue\" is left out until we can confirm which comic it means.",
+  "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power.",
   "source": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
   "sourceOrigin": "Project-curated selection from Comic Book Herald's Hercules guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-13T05:57:17.806Z",
+  "generatedAt": "2026-12-13T20:00:12.807Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 31,
+  "count": 32,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
@@ -947,6 +947,41 @@
       "creators": [
         {
           "name": "Alex Garner",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Greg Pak",
+          "role": "writer"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29277,
+      "title": "Assault on New Olympus Prologue One-Shot (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29277/assault_on_new_olympus_prologue_one-shot_2009_1",
+      "seriesId": 9087,
+      "seriesName": "Assault on New Olympus Prologue One-Shot (2009)",
+      "onSale": "2009-11-04T00:00:00+0000",
+      "mu": "2011-03-10T00:00:00+0000",
+      "digitalId": 13604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/56dddf0d976f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Rodney Buchemi",
           "role": "penciler"
         },
         {
