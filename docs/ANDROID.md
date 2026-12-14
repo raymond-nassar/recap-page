@@ -77,7 +77,7 @@ Touch navigation keeps screen-reader heading focus without a focus rectangle. Ke
 stays visible. Wider Android windows keep inline list actions and the full breadcrumb trail.
 These phone navigation controls do not change desktop layout or saved data.
 
-### Browser reading links and the December 7 switch
+### Browser reading links
 
 **Read** opens the isolated local launcher immediately. A comic with a Marvel Comics app link opens
 that link; any other comic opens the general Marvel Comics website without a reader-link lookup. It
