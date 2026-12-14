@@ -135,7 +135,7 @@ The browser normally opens automatically. If it does not, open this exact addres
 <http://127.0.0.1:8787/>
 
 Use Edge, Chrome, Firefox, or Safari, not an editor's preview panel. Preview panels often block
-the reader tab opened by **Read**.
+the reader tab opened by **Open in Marvel app**.
 
 On first run, Home offers Browse and Add, and curated Reading Lists by story, by publication age
 and for young readers. The optional Setup guide appears on Modern Timeline, not Home. To move

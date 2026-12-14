@@ -8,12 +8,12 @@ No automatic device sync or offline comic reading.
 
 Recap Page for Android is on
 [Google Play](https://play.google.com/store/apps/details?id=io.github.raymondnassar.recappage).
-No computer needed. [Android's Read](docs/ANDROID.md) opens your installed browser.
+No computer needed. [Android's Open in Marvel app](docs/ANDROID.md) opens your installed browser.
 Recap Page for iPhone and iPad is on the
 [App Store](https://apps.apple.com/us/app/recap-page/id6828494712).
 
-When a comic has a Marvel Comics app link, Read opens that link in the Marvel Comics app or in your
-browser. For other comics, Read opens the general Marvel Comics website, not a link to a single comic.
+When a comic has a Marvel Comics app link, Open in Marvel app opens that link in the Marvel Comics app or in your
+browser. For other comics, Find on Marvel Comics opens the general Marvel Comics website, not a link to a single comic.
 Your saved lists, progress and backups stay unchanged.
 
 ## A reading session, from start to resume
@@ -25,7 +25,7 @@ An example with made-up progress:
 2. With the first six comics marked read, **Civil War (2006) #7** is next.
 3. Choose **Open in Marvel app**. When a comic has a Marvel Comics app link, it opens that link in the Marvel Comics
    app or in your browser.
-   For other comics, Read opens the general Marvel Comics website, not a link to a single comic.
+   For other comics, Find on Marvel Comics opens the general Marvel Comics website, not a link to a single comic.
 4. Return and choose **Mark read and go next**. **New Avengers (2004) #21** is next.
    Reading isn't detected automatically.
 5. Reopen the list in the same browser profile to resume.
@@ -50,7 +50,7 @@ with cover art off](docs/screenshots/avengers-disassembled-reading-960.png)
 - **Remember your favorites.** Rate individual issues from half a star to five stars. Open
   **About this comic**, then **Rate this issue**. The saved score stays compact in the row with
   **Read**.
-- **Read at your own pace.** Defer a comic in one list without marking it read. Revisit deferred or
+- **Read at your own pace.** Skip a comic in one list without marking it read. Revisit skipped or
   earlier issues, and reveal descriptions when you're ready.
 - **Follow a reading path.** On Modern Timeline, follow one connected story stop by stop, with
   **You are here** and the path's own progress.
@@ -202,11 +202,11 @@ Some features make direct requests:
 - Cover images load from Marvel's own image servers, or for a few newer comics from Penguin Random
   House, unless cover art is switched off in **Backup & settings**.
 - When a comic has a Marvel Comics app link, **Open in Marvel app** opens that link in the Marvel Comics app or in
-  your browser. For a comic without one, **Read** opens the general Marvel Comics website, without
+  your browser. For a comic without one, **Find on Marvel Comics** opens the general Marvel Comics website, without
   looking up a reader link.
-- On Android, for some comics, Read tries to open the Marvel Comics app. If it cannot open an app,
-  Read opens your browser instead. Other comics open in your browser. On iPhone and iPad, for some
-  comics, Read tries to open the Marvel Comics app. If it cannot open an app, Read opens your
+- On Android, for some comics, Open in Marvel app tries to open the Marvel Comics app. If it cannot open an app,
+  Open in Marvel app opens your browser instead. Other comics open in your browser. On iPhone and iPad, for some
+  comics, Open in Marvel app tries to open the Marvel Comics app. If it cannot open an app, Open in Marvel app opens your
   browser instead. Other comics open in your browser. **Open in browser** remains available if a
   browser does not open.
 - **Look up on Marvel Fandom** sends your hand-entered title to that wiki only when you choose it.
@@ -249,7 +249,7 @@ The app opens at:
 <http://127.0.0.1:8787/>
 
 **Always use that exact address and the same browser profile.** Another address, port, or profile
-has separate storage. Use a normal browser window, not an editor preview, so **Read** can open
+has separate storage. Use a normal browser window, not an editor preview, so **Open in Marvel app** can open
 Marvel's reader.
 
 [The running guide](docs/RUNNING.md) covers first-run warnings, browser installation,

@@ -79,7 +79,7 @@ These phone navigation controls do not change desktop layout or saved data.
 
 ### Browser reading links
 
-**Read** opens the isolated local launcher immediately. A comic with a Marvel Comics app link opens
+**Open in Marvel app** and **Find on Marvel Comics** open the isolated local launcher immediately. A comic with a Marvel Comics app link opens
 that link; any other comic opens the general Marvel Comics website without a reader-link lookup. It
 is not a single-comic link. The destination choice lives in one shared helper so a separately
 verified future update can use new comic links without changing saved data. Marvel Unlimited app
