@@ -1,0 +1,12 @@
+Source approval: Emperor Doom gap delta, namor-sub-mariner-reading-order, source position 369
+
+Decision: approved
+Authority: stronger-model, Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f for the Recap Page 5.4.0 coordinator. Edition choice is the owner's (identity=B_use_36975, 2026-12-14 11:19 Pacific); this approval covers the transition record only.
+Reviewed at: 2026-12-14T19:53:05Z
+Candidate commit: c8673b1c9e403d59f5116fefae600169307e35b2 (parent 998c29f2)
+packetDigest: ac159bd9192cd22a9c777116915dec31fe373113f1ecd822e89bed3c7eb517fc
+mappingDigest: 096a9a071601e71fa76992456bd4c4a4acdd56ce2ebaacc0d1a845369f5d3e29
+evidenceDigest (position 369): f0c95aa55e0254c672aa5ebd3ecd3e4d68a4aa4e94a1a251da1a771aa105e428
+transitionLedgerDigest: 4ed45d460c43d29c14f4f6f666be0d3a408cf328b312241c3ae925aecaa0f997
+
+Rationale: Comic Book Herald source position 369 names Marvel Graphic Novel (1982) #27, Emperor Doom. It had no exact provider or app identity and was published as placeholder -1704765415. The owner's Marvel Comics app export lists that story at viewer 36975 as Emperor Doom (2026) #1, and the owner chose that viewer for this position, so the row resolves to app key -8000000000036975 with service identity evidence 52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813. The transition changes only payload index 365, so placeholders drop from 8 to 7 and every other row, gap and repeat keeps its source position.

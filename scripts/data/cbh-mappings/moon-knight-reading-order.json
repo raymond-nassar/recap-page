@@ -8729,7 +8729,7 @@
     }
   ],
   "packetDigest": "3ba582f8763ab2fa5a9a779269f8129adca9c719777d55c1410e091c991d0657",
-  "packetReview": "The frozen source audit and issue 310 settlement verify 382 exact identities, 11 backward repeats, and 21 explicit exclusions with no remaining metadata gaps.",
+  "packetReview": "The frozen source audit and issue 310 settlement verified 382 exact identities, 11 backward repeats, and 21 explicit exclusions. On 2026-12-14 the owner approved Marvel Comics app viewer 36975 for Emperor Doom at source position 114, replacing its collection-only exclusion, so the guide now has 383 exact identities, 11 backward repeats and 20 explicit exclusions with no remaining metadata gaps.",
   "approvedManifest": {
     "id": "moon-knight-reading-order",
     "name": "Moon Knight",
@@ -8757,24 +8757,28 @@
       "Khonshu",
       "Comic Book Herald"
     ],
-    "expect": 382,
+    "expect": 383,
     "timeline": 1972,
     "coverIssueId": 51010
   },
   "mappingDigest": "52e51482dd52befcdcd4cc68e3b3927ea7bbf624527af9f8dc5911465fe2c038",
   "relationshipReview": {
-    "reportDigest": "a7f41e571901d6da5ecafd76ed640c24f49c75259e6dad65e7f94f6829c48aa0",
-    "packetDigest": "a033c4c388c2cb0d8032574795a69cec52f95b87d0c8b8db1683c20cdd9883a5",
-    "mappingDigest": "6befde5c931e0f85f3704913150012b7e241792edb3eed6164804dc55aba37ee",
-    "libraryDigest": "a5e94cd9e55646e3551828e32bdf2fd097d5066960baacc0d5ae1463f5b0dfd8",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+    "reviewedAt": "2026-12-14",
+    "rationale": "Independently recomputed all 395 comparisons, including later orders as the September review did, from the 383 selected issues after Doom and Namor gained Emperor Doom. Source position 114, Marvel Graphic Novel (1982) #27, moves from its collection-only exclusion to viewer 36975, which the app lists as Emperor Doom (2026) #1, under the owner's edition decision. No exact duplicate; every partial and subset relationship is genuine shared material between separate lists.",
+    "reportDigest": "d836054f14781aad0c2f97cebea8e267cff853965fdc2de1f2538ee05d6f0122",
+    "packetDigest": "3ba582f8763ab2fa5a9a779269f8129adca9c719777d55c1410e091c991d0657",
+    "mappingDigest": "52e51482dd52befcdcd4cc68e3b3927ea7bbf624527af9f8dc5911465fe2c038",
+    "libraryDigest": "6fb29d5606999bf91dd6ff2fd68efaf35f909ca566d93601f0fb776826523620",
     "peerDigests": {},
     "sourceCounts": {
       "sourceOccurrenceCount": 414,
-      "sourceIdentityCount": 382,
-      "includedIssueCount": 382,
+      "sourceIdentityCount": 383,
+      "includedIssueCount": 383,
       "sourceGapCount": 0,
       "repeatedSourceReferenceCount": 11,
-      "excludedSourceRowCount": 21
+      "excludedSourceRowCount": 20
     },
     "dispositions": [
       {
@@ -8783,8 +8787,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with abomination-reading-order."
       },
       {
         "orderId": "absolute-carnage",
@@ -8792,17 +8796,62 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with absolute-carnage."
+      },
+      {
+        "orderId": "acts-of-vengeance",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "3 shared issues with Acts of Vengeance. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "adam-warlock-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with adam-warlock-reading-order."
       },
       {
         "orderId": "agatha-harkness-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 3 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 3 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "age-of-apocalypse",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with age-of-apocalypse."
+      },
+      {
+        "orderId": "age-of-apocalypse-selected-stories",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with age-of-apocalypse-selected-stories."
+      },
+      {
+        "orderId": "age-of-ultron",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with age-of-ultron."
       },
       {
         "orderId": "age-of-x-man",
@@ -8810,8 +8859,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with age-of-x-man."
       },
       {
         "orderId": "agents-of-atlas-reading-order",
@@ -8819,8 +8868,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with agents-of-atlas-reading-order."
+      },
+      {
+        "orderId": "al-ewing-reading-list",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with al-ewing-reading-list."
+      },
+      {
+        "orderId": "aliens-vs-avengers",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with aliens-vs-avengers."
       },
       {
         "orderId": "all-new-all-different-avengers",
@@ -8828,17 +8895,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with all-new-all-different-avengers."
       },
       {
         "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 17 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "19 shared issues with Amazing Spider-Man. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "annihilation",
@@ -8846,8 +8913,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with annihilation."
       },
       {
         "orderId": "annihilation-conquest",
@@ -8855,17 +8922,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with annihilation-conquest."
       },
       {
         "orderId": "ant-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 18 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 18 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "apocalypse-wars",
@@ -8873,17 +8940,53 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with apocalypse-wars."
       },
       {
         "orderId": "atlantis-attacks",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 1 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 1 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "avengers-armageddon",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-armageddon."
+      },
+      {
+        "orderId": "avengers-before-heroes-reborn",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "8 shared issues with Road to Heroes Reborn. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "avengers-before-infinity",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-before-infinity."
+      },
+      {
+        "orderId": "avengers-by-kurt-busiek",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-by-kurt-busiek."
       },
       {
         "orderId": "avengers-defenders-war",
@@ -8891,8 +8994,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-defenders-war."
       },
       {
         "orderId": "avengers-disassembled",
@@ -8900,8 +9003,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-disassembled."
+      },
+      {
+        "orderId": "avengers-disassembled-tie-ins",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-disassembled-tie-ins."
+      },
+      {
+        "orderId": "avengers-doomsday-secret-wars",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-doomsday-secret-wars."
       },
       {
         "orderId": "avengers-enemy-within",
@@ -8909,8 +9030,53 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-enemy-within."
+      },
+      {
+        "orderId": "avengers-road-to-time-runs-out",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-road-to-time-runs-out."
+      },
+      {
+        "orderId": "avengers-standoff",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-standoff."
+      },
+      {
+        "orderId": "avengers-time-runs-out",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-time-runs-out."
+      },
+      {
+        "orderId": "avengers-ultron-unlimited",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-ultron-unlimited."
+      },
+      {
+        "orderId": "avengers-vs-x-men",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with avengers-vs-x-men."
       },
       {
         "orderId": "axis",
@@ -8918,8 +9084,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with axis."
+      },
+      {
+        "orderId": "best-ultron-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with best-ultron-reading-order."
       },
       {
         "orderId": "black-panther-reading-order",
@@ -8927,17 +9102,62 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with black-panther-reading-order."
+      },
+      {
+        "orderId": "black-panther-reign-at-dusk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with black-panther-reign-at-dusk."
       },
       {
         "orderId": "black-widow-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 27 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 27 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "blade-and-moon-knight-before-blood-hunt",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "7 shared issues with The Road to Blood Hunt. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "blade-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with blade-best-of."
+      },
+      {
+        "orderId": "blood-and-thunder",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with blood-and-thunder."
+      },
+      {
+        "orderId": "blood-hunt",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with blood-hunt."
       },
       {
         "orderId": "bloodties",
@@ -8945,8 +9165,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with bloodties."
+      },
+      {
+        "orderId": "captain-america-2025-dooms-shadow",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-2025-dooms-shadow."
+      },
+      {
+        "orderId": "captain-america-2025-hells-angel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-2025-hells-angel."
+      },
+      {
+        "orderId": "captain-america-2025-our-secret-wars",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-2025-our-secret-wars."
       },
       {
         "orderId": "captain-america-best-of",
@@ -8954,8 +9201,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-best-of."
+      },
+      {
+        "orderId": "captain-america-by-ed-brubaker",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-by-ed-brubaker."
       },
       {
         "orderId": "captain-america-reading-order-modern-marvel-era",
@@ -8963,8 +9219,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-reading-order-modern-marvel-era."
+      },
+      {
+        "orderId": "captain-america-stand",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-america-stand."
+      },
+      {
+        "orderId": "captain-marvel-in-pursuit-of-flight",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-marvel-in-pursuit-of-flight."
       },
       {
         "orderId": "captain-marvel-ms-marvel-reading-order",
@@ -8972,8 +9246,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-marvel-ms-marvel-reading-order."
+      },
+      {
+        "orderId": "captain-marvel-re-entry",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with captain-marvel-re-entry."
+      },
+      {
+        "orderId": "carnage-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with carnage-best-of."
       },
       {
         "orderId": "chaos-war",
@@ -8981,8 +9273,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with chaos-war."
       },
       {
         "orderId": "childs-play",
@@ -8990,8 +9282,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with childs-play."
+      },
+      {
+        "orderId": "chip-zdarsky-reading-list",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with chip-zdarsky-reading-list."
       },
       {
         "orderId": "civil-war",
@@ -8999,8 +9300,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with civil-war."
       },
       {
         "orderId": "civil-war-avengers",
@@ -9008,8 +9309,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with civil-war-avengers."
       },
       {
         "orderId": "civil-war-essential",
@@ -9017,8 +9318,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with civil-war-essential."
+      },
+      {
+        "orderId": "civil-war-ii",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with civil-war-ii."
+      },
+      {
+        "orderId": "civil-war-to-secret-invasion",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "15 shared issues with Civil War to Secret Invasion. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "clone-conspiracy",
@@ -9026,8 +9345,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with clone-conspiracy."
       },
       {
         "orderId": "contest-of-champions",
@@ -9035,26 +9354,89 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with contest-of-champions."
+      },
+      {
+        "orderId": "contest-of-chaos",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with contest-of-chaos."
       },
       {
         "orderId": "damnation",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The existing-subset relationship is limited to the 15 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The existing-subset relationship is limited to the 15 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "dan-slott-reading-list",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with dan-slott-reading-list."
+      },
+      {
+        "orderId": "daredevil-before-devils-reign",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with daredevil-before-devils-reign."
+      },
+      {
+        "orderId": "daredevil-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with daredevil-best-of."
+      },
+      {
+        "orderId": "daredevil-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with daredevil-by-brian-michael-bendis."
+      },
+      {
+        "orderId": "daredevil-by-frank-miller",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with daredevil-by-frank-miller."
+      },
+      {
+        "orderId": "daredevil-hell-breaks-loose",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with daredevil-hell-breaks-loose."
       },
       {
         "orderId": "daredevil-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 15 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 15 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "dark-phoenix-saga",
@@ -9062,8 +9444,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with dark-phoenix-saga."
       },
       {
         "orderId": "dark-reign-avengers",
@@ -9071,8 +9453,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with dark-reign-avengers."
+      },
+      {
+        "orderId": "dark-reign-before-siege",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with dark-reign-before-siege."
       },
       {
         "orderId": "dark-web",
@@ -9080,8 +9471,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with dark-web."
       },
       {
         "orderId": "days-of-future-past",
@@ -9089,8 +9480,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with days-of-future-past."
       },
       {
         "orderId": "days-of-future-present",
@@ -9098,8 +9489,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with days-of-future-present."
       },
       {
         "orderId": "dead-mans-hand",
@@ -9107,8 +9498,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with dead-mans-hand."
       },
       {
         "orderId": "deadpool-best-of",
@@ -9116,8 +9507,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with deadpool-best-of."
+      },
+      {
+        "orderId": "deadpool-blood-bond",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with deadpool-blood-bond."
       },
       {
         "orderId": "death-of-doctor-strange",
@@ -9125,26 +9525,71 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with death-of-doctor-strange."
+      },
+      {
+        "orderId": "decimation",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with decimation."
       },
       {
         "orderId": "devils-reign",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 2 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 2 exact shared provider issue identities recorded in the refreshed report."
       },
       {
-        "orderId": "doctor-doom-primer",
+        "orderId": "doctor-doom-before-one-world-under-doom",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doctor-doom-before-one-world-under-doom."
+      },
+      {
+        "orderId": "doctor-doom-primer",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "1 shared issue with There is Only Doom. Each list keeps its own sequence and scope; neither replaces or is a copy of the other. The shared set includes Emperor Doom, Marvel Graphic Novel (1982) #27, which the Marvel Comics app lists as Emperor Doom (2026) #1 at viewer 36975."
+      },
+      {
+        "orderId": "doctor-octopus-otto-octavius-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doctor-octopus-otto-octavius-reading-order."
+      },
+      {
+        "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doctor-strange-before-the-death-of-doctor-strange."
+      },
+      {
+        "orderId": "doctor-strange-life",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doctor-strange-life."
       },
       {
         "orderId": "doctor-strange-multiverse-of-madness",
@@ -9152,17 +9597,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doctor-strange-multiverse-of-madness."
       },
       {
         "orderId": "doctor-strange-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 19 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 19 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "donny-cates-marvel-universe-reading-order-2017",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "8 shared issues with Donny Cates' Marvel Universe. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "doom-2024",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doom-2024."
       },
       {
         "orderId": "doomwar",
@@ -9170,8 +9633,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with doomwar."
       },
       {
         "orderId": "eighth-day",
@@ -9179,8 +9642,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with eighth-day."
+      },
+      {
+        "orderId": "emma-frost-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with emma-frost-reading-order."
+      },
+      {
+        "orderId": "empyre",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with empyre."
       },
       {
         "orderId": "essential-avengers",
@@ -9188,17 +9669,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with essential-avengers."
+      },
+      {
+        "orderId": "eternals-before-judgment-day",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with eternals-before-judgment-day."
       },
       {
         "orderId": "evolutionary-war",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 1 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 1 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "falcon-sam-wilson-captain-america-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with falcon-sam-wilson-captain-america-reading-order."
       },
       {
         "orderId": "fall-house-x-rise-powers-x",
@@ -9206,8 +9705,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fall-house-x-rise-powers-x."
+      },
+      {
+        "orderId": "fall-of-the-hulks",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fall-of-the-hulks."
       },
       {
         "orderId": "fall-of-the-mutants",
@@ -9215,8 +9723,44 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fall-of-the-mutants."
+      },
+      {
+        "orderId": "fantastic-four-and-power-pack",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fantastic-four-and-power-pack."
+      },
+      {
+        "orderId": "fantastic-four-by-john-byrne",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fantastic-four-by-john-byrne."
+      },
+      {
+        "orderId": "fantastic-four-by-ryan-north",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fantastic-four-by-ryan-north."
+      },
+      {
+        "orderId": "fantastic-four-hickman",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fantastic-four-hickman."
       },
       {
         "orderId": "fantastic-four-reading-order",
@@ -9224,8 +9768,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fantastic-four-reading-order."
+      },
+      {
+        "orderId": "fantastic-four-whatever-happened",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fantastic-four-whatever-happened."
       },
       {
         "orderId": "fatal-attractions",
@@ -9233,8 +9786,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fatal-attractions."
+      },
+      {
+        "orderId": "fear-itself",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with fear-itself."
+      },
+      {
+        "orderId": "franklin-richards-one-shots",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with franklin-richards-one-shots."
+      },
+      {
+        "orderId": "gang-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with gang-war."
       },
       {
         "orderId": "generations",
@@ -9242,8 +9822,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with generations."
+      },
+      {
+        "orderId": "ghost-rider-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ghost-rider-best-of."
       },
       {
         "orderId": "groot-reading-order",
@@ -9251,8 +9840,71 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with groot-reading-order."
+      },
+      {
+        "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with guardians-of-the-galaxy-before-the-last-annihilation."
+      },
+      {
+        "orderId": "guardians-of-the-galaxy-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with guardians-of-the-galaxy-reading-order."
+      },
+      {
+        "orderId": "hawkeye-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hawkeye-best-of."
+      },
+      {
+        "orderId": "hawkeye-by-matt-fraction",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hawkeye-by-matt-fraction."
+      },
+      {
+        "orderId": "hawkeye-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "39 shared issues with Hawkeye (Clint Barton and Kate Bishop). Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "hercules-before-chaos-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hercules-before-chaos-war."
+      },
+      {
+        "orderId": "heroes-reborn-1996-cbro",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with heroes-reborn-1996-cbro."
       },
       {
         "orderId": "heroes-reborn-2021",
@@ -9260,17 +9912,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with heroes-reborn-2021."
       },
       {
         "orderId": "heroic-age-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 18 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 18 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "hickman-full",
@@ -9278,8 +9930,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hickman-full."
       },
       {
         "orderId": "hickman-minimal",
@@ -9287,8 +9939,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hickman-minimal."
       },
       {
         "orderId": "hickman-x-men",
@@ -9296,8 +9948,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hickman-x-men."
+      },
+      {
+        "orderId": "history-of-the-marvel-universe-2019",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with history-of-the-marvel-universe-2019."
+      },
+      {
+        "orderId": "hope-summers-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hope-summers-reading-order."
       },
       {
         "orderId": "house-of-m",
@@ -9305,8 +9975,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with house-of-m."
       },
       {
         "orderId": "house-of-m-essential",
@@ -9314,8 +9984,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with house-of-m-essential."
+      },
+      {
+        "orderId": "hulk-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hulk-best-of."
+      },
+      {
+        "orderId": "hulk-future-imperfect-1992",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hulk-future-imperfect-1992."
       },
       {
         "orderId": "hunt-for-wolverine",
@@ -9323,8 +10011,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hunt-for-wolverine."
       },
       {
         "orderId": "hunt-for-xavier",
@@ -9332,8 +10020,44 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with hunt-for-xavier."
+      },
+      {
+        "orderId": "immortal-hulk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with immortal-hulk."
+      },
+      {
+        "orderId": "immortal-thor-all-weather",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with immortal-thor-all-weather."
+      },
+      {
+        "orderId": "imperial",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with imperial."
+      },
+      {
+        "orderId": "incredible-hulk-age-of-monsters",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with incredible-hulk-age-of-monsters."
       },
       {
         "orderId": "inferno",
@@ -9341,8 +10065,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with inferno."
       },
       {
         "orderId": "infinite-destinies",
@@ -9350,8 +10074,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with infinite-destinies."
+      },
+      {
+        "orderId": "infinity",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with infinity."
       },
       {
         "orderId": "infinity-countdown-wars",
@@ -9359,8 +10092,53 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with infinity-countdown-wars."
+      },
+      {
+        "orderId": "infinity-crusade",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "1 shared issue with Infinity Crusade. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "infinity-gauntlet",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with infinity-gauntlet."
+      },
+      {
+        "orderId": "infinity-war",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "4 shared issues with Infinity War. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "inhumans-1998",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with inhumans-1998."
+      },
+      {
+        "orderId": "inhumans-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with inhumans-reading-order."
       },
       {
         "orderId": "inhumans-vs-x-men",
@@ -9368,8 +10146,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with inhumans-vs-x-men."
+      },
+      {
+        "orderId": "iron-fist-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "20 shared issues with Iron Fist. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "iron-man-2020",
@@ -9377,8 +10164,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with iron-man-2020."
+      },
+      {
+        "orderId": "iron-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with iron-man-reading-order."
+      },
+      {
+        "orderId": "iron-man-stark-roxxon-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with iron-man-stark-roxxon-war."
+      },
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "31 shared issues with Jed MacKay Reading List. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "judgment-day",
@@ -9386,8 +10200,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with judgment-day."
+      },
+      {
+        "orderId": "kang-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with kang-best-of."
       },
       {
         "orderId": "king-in-black",
@@ -9395,8 +10218,80 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with king-in-black."
+      },
+      {
+        "orderId": "krakoa-before-fall-of-the-house-of-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-before-fall-of-the-house-of-x."
+      },
+      {
+        "orderId": "krakoa-before-inferno",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-before-inferno."
+      },
+      {
+        "orderId": "krakoa-before-x-of-swords",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-before-x-of-swords."
+      },
+      {
+        "orderId": "krakoa-dawn-of-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-dawn-of-x."
+      },
+      {
+        "orderId": "krakoa-destiny-of-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-destiny-of-x."
+      },
+      {
+        "orderId": "krakoa-fall-of-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-fall-of-x."
+      },
+      {
+        "orderId": "krakoa-house-of-x-powers-of-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-house-of-x-powers-of-x."
+      },
+      {
+        "orderId": "krakoa-reign-of-x",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with krakoa-reign-of-x."
       },
       {
         "orderId": "kravens-last-hunt",
@@ -9404,8 +10299,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with kravens-last-hunt."
       },
       {
         "orderId": "kree-skrull-war",
@@ -9413,8 +10308,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with kree-skrull-war."
       },
       {
         "orderId": "last-annihilation",
@@ -9422,8 +10317,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with last-annihilation."
+      },
+      {
+        "orderId": "loki-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with loki-best-of."
       },
       {
         "orderId": "loki-reading-order",
@@ -9431,17 +10335,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with loki-reading-order."
+      },
+      {
+        "orderId": "magneto-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with magneto-best-of."
       },
       {
         "orderId": "magneto-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 2 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 2 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "magneto-war",
@@ -9449,8 +10362,71 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with magneto-war."
+      },
+      {
+        "orderId": "marvel-1602",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-1602."
+      },
+      {
+        "orderId": "marvel-2099",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-2099."
+      },
+      {
+        "orderId": "marvel-action-avengers",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-action-avengers."
+      },
+      {
+        "orderId": "marvel-action-black-panther",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-action-black-panther."
+      },
+      {
+        "orderId": "marvel-action-captain-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-action-captain-marvel."
+      },
+      {
+        "orderId": "marvel-action-spider-man",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-action-spider-man."
+      },
+      {
+        "orderId": "marvel-adventures-the-avengers",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-adventures-the-avengers."
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -9458,8 +10434,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-fresh-start-avengers."
       },
       {
         "orderId": "marvel-knights-to-planet-x",
@@ -9467,17 +10443,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-knights-to-planet-x."
       },
       {
-        "orderId": "marvel-multiverse",
+        "orderId": "marvel-rising",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-rising."
+      },
+      {
+        "orderId": "marvel-super-hero-adventures",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-super-hero-adventures."
       },
       {
         "orderId": "marvel-super-heroes-secret-wars",
@@ -9485,8 +10470,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-super-heroes-secret-wars."
+      },
+      {
+        "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-universe-guardians-of-the-galaxy-infinite-comic."
       },
       {
         "orderId": "marvel-what-if",
@@ -9494,8 +10488,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-what-if."
+      },
+      {
+        "orderId": "marvel-zombies-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvel-zombies-reading-order."
+      },
+      {
+        "orderId": "marvels-1994",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvels-1994."
       },
       {
         "orderId": "marvels-best-phoenix-comics",
@@ -9503,17 +10515,332 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with marvels-best-phoenix-comics."
+      },
+      {
+        "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "5 shared issues with Infinity Trilogy (Gauntlet, War, Crusade). Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "maximum-carnage",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with maximum-carnage."
       },
       {
         "orderId": "maximum-security",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 1 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 1 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "mc2",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mc2."
+      },
+      {
+        "orderId": "mcu-prep-agatha-all-along",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-agatha-all-along."
+      },
+      {
+        "orderId": "mcu-prep-ant-man-2015",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-ant-man-2015."
+      },
+      {
+        "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-avengers-age-of-ultron-2015."
+      },
+      {
+        "orderId": "mcu-prep-avengers-infinity-war-endgame",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-avengers-infinity-war-endgame."
+      },
+      {
+        "orderId": "mcu-prep-black-panther-2018",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-black-panther-2018."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-brave-new-world",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-brave-new-world."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-civil-war-2016",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-civil-war-2016."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-the-first-avenger-2011."
+      },
+      {
+        "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-captain-america-the-winter-soldier-2014."
+      },
+      {
+        "orderId": "mcu-prep-captain-marvel-2019",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-captain-marvel-2019."
+      },
+      {
+        "orderId": "mcu-prep-daredevil-born-again",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-daredevil-born-again."
+      },
+      {
+        "orderId": "mcu-prep-deadpool-and-wolverine",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-deadpool-and-wolverine."
+      },
+      {
+        "orderId": "mcu-prep-doctor-strange-2016",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-doctor-strange-2016."
+      },
+      {
+        "orderId": "mcu-prep-eternals",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-eternals."
+      },
+      {
+        "orderId": "mcu-prep-fantastic-four-first-steps",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-fantastic-four-first-steps."
+      },
+      {
+        "orderId": "mcu-prep-guardians-of-the-galaxy",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-guardians-of-the-galaxy."
+      },
+      {
+        "orderId": "mcu-prep-iron-man-2-2010",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-iron-man-2-2010."
+      },
+      {
+        "orderId": "mcu-prep-iron-man-2008",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-iron-man-2008."
+      },
+      {
+        "orderId": "mcu-prep-iron-man-3-2013",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-iron-man-3-2013."
+      },
+      {
+        "orderId": "mcu-prep-moon-knight",
+        "relationship": "existing-subset",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "Every one of Moon Knight: MCU Prep's 17 issues is also in this list, which keeps its own wider source sequence; the two remain separate lists with different scope."
+      },
+      {
+        "orderId": "mcu-prep-ms-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-ms-marvel."
+      },
+      {
+        "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-shang-chi-and-the-legend-of-the-ten-rings."
+      },
+      {
+        "orderId": "mcu-prep-she-hulk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-she-hulk."
+      },
+      {
+        "orderId": "mcu-prep-spider-man-brand-new-day",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-spider-man-brand-new-day."
+      },
+      {
+        "orderId": "mcu-prep-the-avengers-2012",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-the-avengers-2012."
+      },
+      {
+        "orderId": "mcu-prep-the-incredible-hulk-2008",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-the-incredible-hulk-2008."
+      },
+      {
+        "orderId": "mcu-prep-thor-2011",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-thor-2011."
+      },
+      {
+        "orderId": "mcu-prep-thor-ragnarok-2017",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-thor-ragnarok-2017."
+      },
+      {
+        "orderId": "mcu-prep-thor-the-dark-world-2013",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-thor-the-dark-world-2013."
+      },
+      {
+        "orderId": "mcu-prep-thunderbolts",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mcu-prep-thunderbolts."
+      },
+      {
+        "orderId": "mcu-prep-visionquest",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "10 shared issues with VisionQuest. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "mephisto-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "27 shared issues with Mephisto. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "messiah-complex",
@@ -9521,8 +10848,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with messiah-complex."
       },
       {
         "orderId": "messiah-war",
@@ -9530,8 +10857,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with messiah-war."
       },
       {
         "orderId": "midnight-massacre",
@@ -9539,8 +10866,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with midnight-massacre."
+      },
+      {
+        "orderId": "miles-morales-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with miles-morales-best-of."
+      },
+      {
+        "orderId": "miles-morales-spider-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with miles-morales-spider-man-reading-order."
+      },
+      {
+        "orderId": "miles-morales-straight-out-of-brooklyn",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with miles-morales-straight-out-of-brooklyn."
       },
       {
         "orderId": "minimum-carnage",
@@ -9548,8 +10902,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with minimum-carnage."
+      },
+      {
+        "orderId": "modern-x-men-fast-track",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with modern-x-men-fast-track."
       },
       {
         "orderId": "monsters-unleashed",
@@ -9557,8 +10920,53 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with monsters-unleashed."
+      },
+      {
+        "orderId": "moon-girl-and-devil-dinosaur",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with moon-girl-and-devil-dinosaur."
+      },
+      {
+        "orderId": "moon-knight-best-of",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "27 shared issues with The Best of Moon Knight. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "moon-knight-fist-of-khonshu",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with moon-knight-fist-of-khonshu."
+      },
+      {
+        "orderId": "ms-marvel-kamala-khan-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "1 shared issue with Ms. Marvel (Kamala Khan). Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "ms-marvel-new-mutant",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ms-marvel-new-mutant."
       },
       {
         "orderId": "muir-island-saga",
@@ -9566,8 +10974,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with muir-island-saga."
       },
       {
         "orderId": "mutant-massacre",
@@ -9575,8 +10983,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mutant-massacre."
       },
       {
         "orderId": "mys-tech-wars",
@@ -9584,8 +10992,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with mys-tech-wars."
+      },
+      {
+        "orderId": "namor-sub-mariner-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "11 shared issues with Namor (Sub-Mariner). Each list keeps its own sequence and scope; neither replaces or is a copy of the other. The shared set includes Emperor Doom, Marvel Graphic Novel (1982) #27, which the Marvel Comics app lists as Emperor Doom (2026) #1 at viewer 36975."
+      },
+      {
+        "orderId": "nebula-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "1 shared issue with Nebula. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "necrosha",
@@ -9593,8 +11019,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with necrosha."
+      },
+      {
+        "orderId": "new-avengers-2004-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with new-avengers-2004-by-brian-michael-bendis."
+      },
+      {
+        "orderId": "new-avengers-2010-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with new-avengers-2010-by-brian-michael-bendis."
+      },
+      {
+        "orderId": "new-avengers-2013-by-jonathan-hickman",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with new-avengers-2013-by-jonathan-hickman."
       },
       {
         "orderId": "new-ultimate-universe",
@@ -9602,8 +11055,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with new-ultimate-universe."
       },
       {
         "orderId": "new-ultimate-universe-trades",
@@ -9611,8 +11064,53 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with new-ultimate-universe-trades."
+      },
+      {
+        "orderId": "new-x-men-by-grant-morrison",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with new-x-men-by-grant-morrison."
+      },
+      {
+        "orderId": "nick-fury-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "3 shared issues with Nick Fury and S.H.I.E.L.D.. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "nightcrawler-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with nightcrawler-best-of."
+      },
+      {
+        "orderId": "nova-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "8 shared issues with Nova. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "one-world-under-doom",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with one-world-under-doom."
       },
       {
         "orderId": "operation-galactic-storm",
@@ -9620,8 +11118,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with operation-galactic-storm."
       },
       {
         "orderId": "operation-zero-tolerance",
@@ -9629,8 +11127,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with operation-zero-tolerance."
       },
       {
         "orderId": "original-clone-saga",
@@ -9638,8 +11136,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with original-clone-saga."
+      },
+      {
+        "orderId": "original-sin",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with original-sin."
+      },
+      {
+        "orderId": "over-the-edge",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with over-the-edge."
       },
       {
         "orderId": "phalanx-covenant",
@@ -9647,8 +11163,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with phalanx-covenant."
       },
       {
         "orderId": "phalanx-reading-order",
@@ -9656,8 +11172,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with phalanx-reading-order."
       },
       {
         "orderId": "phoenix-saga",
@@ -9665,8 +11181,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with phoenix-saga."
       },
       {
         "orderId": "planet-hulk",
@@ -9674,8 +11190,44 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with planet-hulk."
+      },
+      {
+        "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with planet-hulk-reading-order-and-greg-pak-hulk-comics-guide."
+      },
+      {
+        "orderId": "power-pack-pack-attack-and-team-ups",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with power-pack-pack-attack-and-team-ups."
+      },
+      {
+        "orderId": "professor-x-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with professor-x-reading-order."
+      },
+      {
+        "orderId": "punisher-by-garth-ennis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with punisher-by-garth-ennis."
       },
       {
         "orderId": "punisher-reading-order",
@@ -9683,8 +11235,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with punisher-reading-order."
       },
       {
         "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
@@ -9692,8 +11244,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with question-of-the-week-do-you-have-a-hulk-reading-order."
+      },
+      {
+        "orderId": "realm-of-kings",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with realm-of-kings."
       },
       {
         "orderId": "reckoning-war",
@@ -9701,8 +11262,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with reckoning-war."
       },
       {
         "orderId": "reed-richards-and-sue-storms-wedding",
@@ -9710,8 +11271,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with reed-richards-and-sue-storms-wedding."
       },
       {
         "orderId": "revolutionary-war",
@@ -9719,8 +11280,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with revolutionary-war."
       },
       {
         "orderId": "rise-of-the-midnight-sons",
@@ -9728,8 +11289,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with rise-of-the-midnight-sons."
+      },
+      {
+        "orderId": "road-to-secret-empire",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with road-to-secret-empire."
       },
       {
         "orderId": "rocket-raccoon-reading-order",
@@ -9737,8 +11307,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with rocket-raccoon-reading-order."
+      },
+      {
+        "orderId": "runaways-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with runaways-reading-order."
+      },
+      {
+        "orderId": "sabretooth-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with sabretooth-war."
       },
       {
         "orderId": "scarlet-witch-best-of",
@@ -9746,8 +11334,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with scarlet-witch-best-of."
+      },
+      {
+        "orderId": "scarlet-witch-last-door",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with scarlet-witch-last-door."
+      },
+      {
+        "orderId": "second-clone-saga",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with second-clone-saga."
       },
       {
         "orderId": "second-coming",
@@ -9755,8 +11361,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with second-coming."
+      },
+      {
+        "orderId": "secret-empire-event",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with secret-empire-event."
       },
       {
         "orderId": "secret-invasion",
@@ -9764,8 +11379,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with secret-invasion."
       },
       {
         "orderId": "secret-invasion-essential",
@@ -9773,8 +11388,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with secret-invasion-essential."
       },
       {
         "orderId": "secret-war",
@@ -9782,8 +11397,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with secret-war."
+      },
+      {
+        "orderId": "secret-wars-2015-event-tie-ins",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with secret-wars-2015-event-tie-ins."
       },
       {
         "orderId": "secret-wars-ii",
@@ -9791,8 +11415,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with secret-wars-ii."
       },
       {
         "orderId": "setup-to-modern-timeline",
@@ -9800,17 +11424,62 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with setup-to-modern-timeline."
+      },
+      {
+        "orderId": "shadow-king-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with shadow-king-reading-order."
       },
       {
         "orderId": "shadowland",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 3 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 3 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "shang-chi-master-of-kung-fu-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "13 shared issues with Shang-Chi / Master of Kung Fu. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "siege-dark-reign-prelude",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with siege-dark-reign-prelude."
+      },
+      {
+        "orderId": "siege-of-darkness",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with siege-of-darkness."
+      },
+      {
+        "orderId": "siege-tie-ins",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with siege-tie-ins."
       },
       {
         "orderId": "silent-war",
@@ -9818,8 +11487,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with silent-war."
+      },
+      {
+        "orderId": "silk-cindy-moon-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with silk-cindy-moon-reading-order."
+      },
+      {
+        "orderId": "silver-surfer-by-dan-slott",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with silver-surfer-by-dan-slott."
       },
       {
         "orderId": "silver-surfer-reading-order",
@@ -9827,8 +11514,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with silver-surfer-reading-order."
+      },
+      {
+        "orderId": "silver-surfer-thanos-quest",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with silver-surfer-thanos-quest."
+      },
+      {
+        "orderId": "sinister-six-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with sinister-six-best-of."
       },
       {
         "orderId": "sins-of-sinister",
@@ -9836,8 +11541,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with sins-of-sinister."
+      },
+      {
+        "orderId": "skrulls-before-empyre",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with skrulls-before-empyre."
       },
       {
         "orderId": "spider-geddon",
@@ -9845,8 +11559,26 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-geddon."
+      },
+      {
+        "orderId": "spider-gwen-ghost-spider",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-gwen-ghost-spider."
+      },
+      {
+        "orderId": "spider-gwen-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-gwen-reading-order."
       },
       {
         "orderId": "spider-island",
@@ -9854,8 +11586,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-island."
+      },
+      {
+        "orderId": "spider-man-2099-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-2099-reading-order."
+      },
+      {
+        "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-and-madelyne-pryor-before-dark-web."
+      },
+      {
+        "orderId": "spider-man-before-gang-war",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-before-gang-war."
       },
       {
         "orderId": "spider-man-best-of",
@@ -9863,8 +11622,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-best-of."
       },
       {
         "orderId": "spider-man-far-from-home",
@@ -9872,8 +11631,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-far-from-home."
       },
       {
         "orderId": "spider-man-identity-crisis",
@@ -9881,8 +11640,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-identity-crisis."
       },
       {
         "orderId": "spider-man-no-way-home",
@@ -9890,8 +11649,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-no-way-home."
       },
       {
         "orderId": "spider-man-the-other",
@@ -9899,8 +11658,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-man-the-other."
       },
       {
         "orderId": "spider-verse",
@@ -9908,8 +11667,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spider-verse."
+      },
+      {
+        "orderId": "spidey",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with spidey."
       },
       {
         "orderId": "star-lord-reading-order",
@@ -9917,8 +11685,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with star-lord-reading-order."
+      },
+      {
+        "orderId": "storm-earths-mightiest",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with storm-earths-mightiest."
       },
       {
         "orderId": "thanos-imperative",
@@ -9926,17 +11703,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with thanos-imperative."
       },
       {
         "orderId": "thanos-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 4 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 4 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "thanos-war",
@@ -9944,8 +11721,89 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with thanos-war."
+      },
+      {
+        "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-25-essential-trades-to-marvel-comics-from-1961-to-2000."
+      },
+      {
+        "orderId": "the-55-best-marvel-comics-of-the-1980s",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "4 shared issues with The 55 Best Marvel Comics of the 1980s. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "the-8-deaths-of-spider-man",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-8-deaths-of-spider-man."
+      },
+      {
+        "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-best-marvel-cosmic-stories-of-all-time."
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order."
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order."
+      },
+      {
+        "orderId": "the-death-of-ms-marvel",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-death-of-ms-marvel."
+      },
+      {
+        "orderId": "the-defenders-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "4 shared issues with The Defenders. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "the-maker-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-maker-reading-order."
       },
       {
         "orderId": "the-night-gwen-stacy-died",
@@ -9953,8 +11811,44 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-night-gwen-stacy-died."
+      },
+      {
+        "orderId": "the-ultimates-by-deniz-camp",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-ultimates-by-deniz-camp."
+      },
+      {
+        "orderId": "the-unbeatable-squirrel-girl",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with the-unbeatable-squirrel-girl."
+      },
+      {
+        "orderId": "the-vision-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "21 shared issues with Vision. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
+      },
+      {
+        "orderId": "thor-before-war-of-the-realms",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with thor-before-war-of-the-realms."
       },
       {
         "orderId": "thor-best-of",
@@ -9962,8 +11856,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with thor-best-of."
+      },
+      {
+        "orderId": "thor-by-walt-simonson",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with thor-by-walt-simonson."
+      },
+      {
+        "orderId": "thor-the-mighty-avenger",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with thor-the-mighty-avenger."
+      },
+      {
+        "orderId": "thunderbolts-reading-order",
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "5 shared issues with Thunderbolts. Each list keeps its own sequence and scope; neither replaces or is a copy of the other."
       },
       {
         "orderId": "time-and-time-again",
@@ -9971,8 +11892,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with time-and-time-again."
+      },
+      {
+        "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ultimate-comics-spider-man-by-brian-michael-bendis."
       },
       {
         "orderId": "ultimate-marvel-intro",
@@ -9980,17 +11910,80 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ultimate-marvel-intro."
+      },
+      {
+        "orderId": "ultimate-spider-man-2024",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ultimate-spider-man-2024."
+      },
+      {
+        "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ultimate-spider-man-by-brian-michael-bendis."
+      },
+      {
+        "orderId": "ultimate-spider-man-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with ultimate-spider-man-reading-order."
+      },
+      {
+        "orderId": "uncanny-avengers-before-axis",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with uncanny-avengers-before-axis."
+      },
+      {
+        "orderId": "venom-before-absolute-carnage",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with venom-before-absolute-carnage."
+      },
+      {
+        "orderId": "venom-before-king-in-black",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with venom-before-king-in-black."
+      },
+      {
+        "orderId": "venom-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with venom-best-of."
       },
       {
         "orderId": "venom-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 2 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 2 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "venomverse",
@@ -9998,17 +11991,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with venomverse."
       },
       {
         "orderId": "wandavision",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 9 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 9 exact shared provider issue identities recorded in the refreshed report."
       },
       {
         "orderId": "war-of-kings",
@@ -10016,8 +12009,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with war-of-kings."
       },
       {
         "orderId": "war-of-the-realms",
@@ -10025,17 +12018,62 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with war-of-the-realms."
+      },
+      {
+        "orderId": "weapon-x-1991",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with weapon-x-1991."
       },
       {
         "orderId": "white-tiger-ava-ayala",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "GPT-5.6 Sol",
-        "rationale": "The partial relationship is limited to the 3 exact shared provider issue identities recorded in the refreshed report.",
-        "reviewedAt": "2026-09-06"
+        "authorityIdentity": "Claude Opus 5.5 (claude-opus-5.5), independent reviewer session 167f203f",
+        "reviewedAt": "2026-12-14",
+        "rationale": "The partial relationship is limited to the 3 exact shared provider issue identities recorded in the refreshed report."
+      },
+      {
+        "orderId": "winter-soldier-bucky-barnes-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with winter-soldier-bucky-barnes-reading-order."
+      },
+      {
+        "orderId": "wolverine-1982",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with wolverine-1982."
+      },
+      {
+        "orderId": "wolverine-1988-100",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with wolverine-1988-100."
+      },
+      {
+        "orderId": "wolverine-best-of",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with wolverine-best-of."
       },
       {
         "orderId": "wolverine-goes-to-hell",
@@ -10043,8 +12081,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with wolverine-goes-to-hell."
       },
       {
         "orderId": "wolverine-reading-order",
@@ -10052,8 +12090,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with wolverine-reading-order."
+      },
+      {
+        "orderId": "world-war-hulk",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with world-war-hulk."
       },
       {
         "orderId": "world-war-hulk-aftersmash",
@@ -10061,8 +12108,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with world-war-hulk-aftersmash."
       },
       {
         "orderId": "wraith-war",
@@ -10070,8 +12117,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with wraith-war."
+      },
+      {
+        "orderId": "x-23-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-23-reading-order."
       },
       {
         "orderId": "x-cutioners-song",
@@ -10079,8 +12135,35 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-cutioners-song."
+      },
+      {
+        "orderId": "x-force-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-force-reading-order."
+      },
+      {
+        "orderId": "x-manhunt",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-manhunt."
+      },
+      {
+        "orderId": "x-men-age-of-revelation",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-age-of-revelation."
       },
       {
         "orderId": "x-men-age-of-x",
@@ -10088,8 +12171,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-age-of-x."
       },
       {
         "orderId": "x-men-battle-of-the-atom",
@@ -10097,8 +12180,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-battle-of-the-atom."
       },
       {
         "orderId": "x-men-curse-of-the-mutants",
@@ -10106,8 +12189,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-curse-of-the-mutants."
       },
       {
         "orderId": "x-men-divided-we-stand",
@@ -10115,8 +12198,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-divided-we-stand."
       },
       {
         "orderId": "x-men-extermination",
@@ -10124,8 +12207,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-extermination."
       },
       {
         "orderId": "x-men-inferno",
@@ -10133,8 +12216,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-inferno."
       },
       {
         "orderId": "x-men-manifest-destiny",
@@ -10142,8 +12225,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-manifest-destiny."
       },
       {
         "orderId": "x-men-nation-x",
@@ -10151,8 +12234,17 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-nation-x."
+      },
+      {
+        "orderId": "x-men-red-2022",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-red-2022."
       },
       {
         "orderId": "x-men-regenesis",
@@ -10160,8 +12252,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-regenesis."
       },
       {
         "orderId": "x-men-schism",
@@ -10169,8 +12261,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-schism."
       },
       {
         "orderId": "x-men-trial-of-jean-grey",
@@ -10178,8 +12270,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-trial-of-jean-grey."
       },
       {
         "orderId": "x-men-utopia",
@@ -10187,8 +12279,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-men-utopia."
       },
       {
         "orderId": "x-of-swords",
@@ -10196,8 +12288,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-of-swords."
       },
       {
         "orderId": "x-termination",
@@ -10205,8 +12297,8 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-termination."
       },
       {
         "orderId": "x-tinction-agenda",
@@ -10214,33 +12306,38 @@
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with x-tinction-agenda."
       },
       {
-        "orderId": "xmen-claremont",
+        "orderId": "xmen-claremont-era",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with xmen-claremont-era."
       },
       {
-        "orderId": "xmen-claremont-complete",
+        "orderId": "xmen-silver-age",
         "relationship": "none",
         "decision": "approved",
         "authorityType": "policy",
         "authorityIdentity": "Complete-library no-overlap policy",
-        "rationale": "No exact provider issue identity is shared.",
-        "reviewedAt": "2026-09-06"
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with xmen-silver-age."
+      },
+      {
+        "orderId": "young-avengers-reading-order",
+        "relationship": "none",
+        "decision": "approved",
+        "authorityType": "policy",
+        "authorityIdentity": "Complete-library no-overlap policy",
+        "reviewedAt": "2026-12-14",
+        "rationale": "No shared issue ids with young-avengers-reading-order."
       }
     ],
-    "authorityType": "stronger-model",
-    "authorityIdentity": "GPT-5.6 Sol",
-    "rationale": "The existing moon-knight-reading-order comparison scope was re-reviewed after the Amazing Spider-Man and Wolverine settlements changed included library orders. Every relationship remains distinct and retains its publication decision.",
-    "reviewedAt": "2026-09-06",
-    "approvalDigest": "94c85e5c9b12b57fe2dda110b99036bf5b13c64b4b0018885c75dbaf8f7e953a"
+    "approvalDigest": "1e68f6c20f56e4c401e34482f3d5aa9e5ac0773712f502d431443170f274f9fd"
   },
   "sourceGapResolutions": [
     {

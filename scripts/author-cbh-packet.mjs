@@ -92,6 +92,12 @@ const GAP_DELTA_ROUTES = Object.freeze({
     peerIds: Object.freeze(['emma-frost-reading-order']),
     sourcePositions: Object.freeze([241]),
   }),
+  'namor-sub-mariner-reading-order': Object.freeze({
+    plan: path.join('scripts', 'data', 'cbh-source-ledgers',
+      'namor-sub-mariner-reading-order-identity-correction-v1', 'gap-delta-plan.json'),
+    peerIds: Object.freeze([]),
+    sourcePositions: Object.freeze([369]),
+  }),
 });
 const SHA256 = /^[a-f0-9]{64}$/u;
 const TYPHOGRAPHIC_DASHES = /[\u2013\u2014]/g;
