@@ -330,7 +330,7 @@ CI runs four owners on a Windows runner with installed Edge, for every pull requ
 to main: `responsive-reflow` and `narrow-navigation` from this suite, and the Android
 `catalog-cards` and `alignment` owners. Each has its own step, and each runs even when an earlier
 one fails, so one run names every owner a change breaks. The driver comes from
-`.github/browser-proof/package-lock.json`, and axe-core from the pinned version; neither enters the
+`tools/browser-proof/package-lock.json`, and axe-core from the pinned version; neither enters the
 root package.
 
 The alignment owner is gated against a baseline recorded from the same tree, so its checks of fit,
@@ -413,12 +413,12 @@ One Windows producer compiles the native x64/ARM64 GUI and isolated proof tools.
 and source/output hash records pass to other jobs, which verify the producer digest against the
 same commit and source bytes. Native console/UI observation is CI-only.
 
-The installed proof's `puppeteer-core` graph is pinned in `.github/browser-proof/package-lock.json`,
+The installed proof's `puppeteer-core` graph is pinned in `tools/browser-proof/package-lock.json`,
 and the UI owners job installs the same graph. Each workflow copies the manifest and lock to its
-temporary directory and runs `npm ci` there.
-This uses the locked dependencies, not newly resolved versions. The driver never enters the root
-package; browser runtime dependencies stay at zero. The UI owners job installs axe-core by exact
-version, and the harness checks the injected file's SHA-256 before using it.
+temporary directory and runs `npm ci` there. This uses the locked dependencies, not newly resolved
+versions. The driver never enters the root package; browser runtime dependencies stay at zero.
+Keep this tooling outside `.github`, where Dependabot rejects npm updates (#1827). The UI owners job
+installs axe-core by exact version, and the harness checks the injected file's SHA-256 before using it.
 
 ### Check the Microsoft Store submission packet
 

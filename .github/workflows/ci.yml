@@ -68,11 +68,11 @@ jobs:
   test:
     name: Tests on Node ${{ matrix.node }}
     runs-on: ubuntu-latest
-    # The step deadlines sum to 22 minutes. Node 20 tests took 241 seconds on
-    # 2026-11-06, exhausting the former four-minute test deadline.
+    # The step deadlines sum to 26 minutes. On 2026-12-14, 16 first attempts took
+    # 240-372s on Node 20 and 223-352s on Node 24; nine hit the six-minute limit.
     # The outer backstop fires only outside a step: setup and cleanup took at most
     # eight seconds in the prior sample. A test pins this ordering.
-    timeout-minutes: 24
+    timeout-minutes: 28
     strategy:
       fail-fast: false
       matrix:
@@ -93,8 +93,8 @@ jobs:
       # that names which step ran long, and the log carries "has timed out after N
       # minutes", which is what separates it from a test or a gate that simply failed.
       #
-      # The numbers are 241 CI runs, 676 successful jobs, worst completed time per step:
-      # checkout 5s, setup-node 20s, install 8s, tests 6s, eslint 4s, each gate 1s.
+      # The original August sample was 241 CI runs, 676 successful jobs; its test timings
+      # are obsolete. Ten minutes now gives >50% headroom above the observed 372s cutoff.
       # On 2026-10-22, package installation exceeded the former four-minute deadline in all three jobs
       # without producing output. Ten minutes gives the install room to recover while
       # retaining a step-level deadline that reports a real overrun as failure.
@@ -148,7 +148,7 @@ jobs:
       # would put this repository's traffic on a third party's rate limit on every
       # push. It stays a manual pre-release check.
       - name: Run tests
-        timeout-minutes: 6
+        timeout-minutes: 10
         run: npm test
 
   lint:
@@ -307,7 +307,7 @@ jobs:
         shell: pwsh
         run: |
           $driver = Join-Path $env:RUNNER_TEMP 'recap-ui-owners-driver'
-          Copy-Item -LiteralPath ./.github/browser-proof -Destination $driver -Recurse -ErrorAction Stop
+          Copy-Item -LiteralPath ./tools/browser-proof -Destination $driver -Recurse -ErrorAction Stop
           npm ci --prefix $driver --ignore-scripts --no-audit --no-fund
           if ($LASTEXITCODE -ne 0) { throw 'The browser driver could not be installed.' }
           $entry = Join-Path $driver 'node_modules\puppeteer-core\lib\puppeteer\puppeteer-core.js'

@@ -14,6 +14,20 @@ const steps = job.split(/\n(?= {6}- )/).slice(1);
 const step = (pattern) => steps.filter((text) => pattern.test(text));
 const literal = (text) => text.replace(/[\\^$.*+?()[\]{}|/-]/g, '\\$&');
 
+test('Dependabot targets coherent isolated browser tools outside the restricted .github tree', () => {
+  const config = readFileSync(new URL('../.github/dependabot.yml', import.meta.url), 'utf8');
+  const entry = config.split(/\n {2}- package-ecosystem:/).find((text) => /browser-proof-security:/.test(text));
+  assert.ok(entry, 'the browser-proof version and security update entry exists');
+  assert.match(entry, /^\s*directory: \/tools\/browser-proof\s*$/m);
+  const manifest = JSON.parse(readFileSync(new URL('../tools/browser-proof/package.json', import.meta.url), 'utf8'));
+  const lock = JSON.parse(readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url), 'utf8'));
+  assert.deepEqual(lock.packages[''].dependencies, manifest.dependencies, 'the isolated lock matches its manifest');
+  assert.equal(lock.packages['node_modules/puppeteer-core'].version, manifest.dependencies['puppeteer-core']);
+  const root = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+  assert.ok(!root.dependencies?.['puppeteer-core'] && !root.devDependencies?.['puppeteer-core'],
+    'the relocation does not pull the browser driver into the root tooling or browser runtime');
+});
+
 test('the UI owners job skips only documentation-only pull requests', () => {
   assert.ok(job, 'ci.yml has a ui-owners job');
   assert.match(job, /^ {4}runs-on: windows-2022$/m);
@@ -67,7 +81,7 @@ test('the comparison with the base runs on pull requests only and never fails th
 test('the driver and axe-core install outside the checkout, at the versions the harness pins', () => {
   const [install] = step(/^ {8}id: install$/m);
   assert.ok(install, 'the install step exists');
-  assert.match(install, /Copy-Item -LiteralPath \.\/\.github\/browser-proof -Destination \$driver/);
+  assert.match(install, /Copy-Item -LiteralPath \.\/tools\/browser-proof -Destination \$driver/);
   assert.match(install, /\$driver = Join-Path \$env:RUNNER_TEMP /);
   assert.match(install, /npm ci --prefix \$driver --ignore-scripts --no-audit/);
   assert.match(install, /\$axe = Join-Path \$env:RUNNER_TEMP /);
