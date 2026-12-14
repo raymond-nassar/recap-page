@@ -63,7 +63,8 @@ try {
   await page.setRequestInterception(true);
   page.on('request', (request) => {
     const url = new URL(request.url());
-    if (url.origin === origin) return request.continue();
+    // #1833: a stylesheet's data: icon is decoded in place and never leaves the device.
+    if (url.origin === origin || url.protocol === 'data:') return request.continue();
     remote.push(request.url());
     return request.respond({
       status: 200, contentType: 'application/json',

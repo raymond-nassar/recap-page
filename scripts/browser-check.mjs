@@ -19247,6 +19247,9 @@ SCENARIOS.push({
       localStorage.setItem('mrt.state.v2', JSON.stringify(saved));
     }, state);
     await open(page, '/#/library-manual');
+    // #1823: the read below can land before the view sets its title, so wait for both first.
+    await page.waitForFunction(() => document.title === 'Added by hand | Recap Page'
+      && document.querySelector('#view-library-manual .results a.result-focus'), { timeout: 5000 }).catch(() => {});
     const manualRow = await page.evaluate(() => {
       const root = document.querySelector('#view-library-manual .results');
       return {
@@ -19263,6 +19266,10 @@ SCENARIOS.push({
     t.check('manual collection title identifies its view and app',
       manualRow.title === 'Added by hand | Recap Page', manualRow.title);
     await open(page, '/#/library-missing');
+    // #1823: a fragment-only goto resolves before the route renders, and one full run read the new
+    // row beside the previous view's title. Wait for both, then let the checks below judge them.
+    await page.waitForFunction(() => document.title === 'Missing details | Recap Page'
+      && document.querySelector('#view-library-missing .results a.result-focus'), { timeout: 5000 }).catch(() => {});
     const missingRow = await page.evaluate(() => {
       const root = document.querySelector('#view-library-missing .results');
       return {

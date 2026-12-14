@@ -438,8 +438,10 @@ body:has(#android-list-sheet[open], #android-spotlight-sheet[open], #more-sheet[
    lift the status line above the heading. The last row takes whatever height the cover needs beyond
    the text, so a short page never spreads its rows apart. The gap is the cover's own margin, so while
    a comic loads, with no cover yet, the heading starts at the edge rather than after an empty column.
-   On a phone on its side the cover is sized to the band above the bottom bar: 148px at 800 by 360,
-   ending above the bar beside the title and Read. */
+   On a phone on its side the cover is sized to the band above the bottom bar: 146px at 800 by 360,
+   ending 2px above the bar beside the title and Read. The 5.25em reserved is the 82px measured above
+   the cover there, page padding plus the parent link's 48px touch row and its margin; 5em left the
+   cover's foot 2px under the bar (#1764). */
 @media (min-width: 560px) and (max-width: 880px) and (max-height: 599px), (min-width: 881px) {
   #view-issue:not([hidden]) {
     display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: repeat(6, auto) 1fr;
@@ -453,7 +455,7 @@ body:has(#android-list-sheet[open], #android-spotlight-sheet[open], #more-sheet[
   #issue-focus-card .hero-body { grid-area: 6 / 2; }
   #issue-focus-card .art {
     grid-area: 2 / 1 / -1 / 2; margin-right: var(--space-8);
-    width: clamp(7rem, calc((100dvh - var(--mobile-nav-height, 80px) - 5em) * 2 / 3), 14rem);
+    width: clamp(7rem, calc((100dvh - var(--mobile-nav-height, 80px) - 5.25em) * 2 / 3), 14rem);
   }
 }
 /* Wide windows, iPads and tablets on their side, have no bottom bar and room for the full size. */

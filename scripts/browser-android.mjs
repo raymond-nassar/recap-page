@@ -28,6 +28,7 @@ import { ERA_TILES, ratio } from './check-palette.mjs';
 import { TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
 import { escapeShellDialog, measureShellDialog, shellVerdicts } from './lib/dialog-shell.mjs';
 import { touchFeedbackCheck } from './lib/touch-feedback.mjs';
+import { singleListCatalog } from './lib/android-catalog-fixture.mjs';
 import { androidPhoneProfiles, phoneLayoutScenarios } from './browser-phone-layout.mjs';
 import { legacyPackagedOrders, listRevisions } from './browser-list-revisions.mjs';
 import {
@@ -2554,8 +2555,11 @@ async function readingSemantics(page) {
     const selector = kind === 'completed' ? '#list-wrap-up' : kind === 'all-deferred' ? '#all-deferred'
       : kind === 'empty' ? '#reading-empty' : '#hero';
     await page.waitForSelector(selector, { visible: true });
-    check(await page.$eval('#btn-hero-read', (node) => node.getClientRects().length === 0),
-      `M01 ${kind}: no effective Read control`);
+    // #1817: since #1601 a titled hand-entered comic keeps Read, which opens the general Marvel
+    // Comics website rather than claiming a reader identity, so only the other three lose it.
+    check(await page.$eval('#btn-hero-read', (node, expected) => (node.getClientRects().length > 0
+      && !node.disabled) === expected, kind === 'manual'),
+    kind === 'manual' ? 'M01 manual: Read still offers the website fallback' : `M01 ${kind}: no effective Read control`);
     check(await page.$eval('#hero', (node, expected) => node.hidden === expected, kind !== 'manual'),
       `M01 ${kind}: intended hero visibility`);
     if (kind === 'manual') {
@@ -6068,7 +6072,7 @@ try {
           });
         }
         if (request.url().endsWith('/data/catalog.json')) {
-          return request.respond({ status: 200, contentType: 'application/json', body: JSON.stringify(mobileUi || phoneHeader || homeUpdates || categoryReadability || universesOnly || marvelAgesTarget || catalogReadability || spotlightControls || alignment || issuePoster || storyTypesOnly || viewport.nearEnd ? catalog : { ...catalog, lists: [orderEntry] }) });
+          return request.respond({ status: 200, contentType: 'application/json', body: JSON.stringify(mobileUi || phoneHeader || homeUpdates || categoryReadability || universesOnly || marvelAgesTarget || catalogReadability || spotlightControls || alignment || issuePoster || storyTypesOnly || viewport.nearEnd ? catalog : singleListCatalog(catalog, orderEntry)) });
         }
         return request.continue();
       }
