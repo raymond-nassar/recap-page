@@ -2989,7 +2989,10 @@ body.nocovers .mosaic-f, .mosaic-f.show { display: flex; }
    hung below its box, so it takes a line height of 1. Each initial's box rises into the gap under the
    name and stops that gap short of the number, so the band gives up one gap rather than two. Tiles
    without text keep the free initials above. Each display is set for the shown tile only, so a hidden
-   one stays hidden. */
+   one stays hidden. The second initial's box also ends a little above its foot, in em so it follows
+   the letter: drawn at the foot of its own box, the reading card's L lost the bottom of its shadow
+   (Edge, 678 of 7,392 pixels at 360x800 and 1,709 of 18,137 at 1280x900), .06em still lost about
+   half, and .12em draws it whole at every tile measured. */
 body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).cover-fallback.show { display: grid; }
 :is(.fallback, .tf, .of).cover-fallback.cover-fallback {
   grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; gap: 0;
@@ -3001,7 +3004,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   margin-block: calc(-1 * var(--space-3)) var(--space-3);
 }
 :is(.fallback, .tf, .of).cover-fallback.cover-fallback::before { align-items: flex-start; justify-content: flex-start; }
-:is(.fallback, .tf, .of).cover-fallback.cover-fallback::after { align-items: flex-end; justify-content: flex-end; line-height: 1; }
+:is(.fallback, .tf, .of).cover-fallback.cover-fallback::after { align-items: flex-end; justify-content: flex-end; line-height: 1; padding-block-end: .12em; }
 :is(.fallback, .tf, .of).cover-fallback.cover-fallback.one-initial::before { align-items: center; justify-content: center; }
 .fallback .fs, .tile .tf .s {
   grid-row: 1; margin-bottom: var(--space-3);

@@ -333,7 +333,15 @@ async function drawInitials(page, handle, letters) {
   await setInitials(handle, letters);
   await frames(page);
   const { texts } = await tileLayout(handle);
-  const capture = async () => decodePng(await handle.screenshot());
+  // Each capture first puts the tile back where the first one found it. An element screenshot can
+  // leave the page scrolled elsewhere, and at 800x360 the catalog card's second capture then sat
+  // under the bottom bar, which counted the bar as 3,120 clipped pixels of DB on a tile that, held
+  // still, matches its unclipped copy exactly.
+  const capture = async () => {
+    await handle.evaluate((node) => node.scrollIntoView({ block: 'center' }));
+    await frames(page);
+    return decodePng(await handle.screenshot());
+  };
   const painted = await capture();
   const free = await withRule(page, UNCLIPPED, capture);
   const bare = await withRule(page, HIDDEN, capture);
