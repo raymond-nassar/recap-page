@@ -155,10 +155,10 @@ This exception applies only to `aria-describedby` and `aria-labelledby`. A neste
 `for` association always rejects text, even when its checkbox or input is hidden. The mandatory
 native no-op tap and every other guard condition remain unchanged.
 
-Document and window are checked separately against an exact reviewed inventory of twenty handlers,
+Document and window are checked separately against an exact reviewed inventory of twenty-two handlers,
 all on document and none on window. The inventory pins event type, target, capture, passive and once
-options, script URL and enclosing registering function, not line or column. It contains rated-comics'
-capture pointerdown, keydown and touchmove; mobile-ui's and cloud activity's capture pointerdown and keydown;
+options, script URL and enclosing registering function, not line or column. It holds rated-comics' capture
+pointerdown, keydown and touchmove; mobile-ui's, cloud activity's and key hints' capture pointerdown and keydown;
 home-updates' capture keydown and bubbling pointerdown; tooltips' capture keydown and bubbling
 pointerover, pointerout and pointermove; press feedback's passive capture pointerdown, pointermove,
 pointerup, pointercancel and contextmenu; and the sidebar and reading shortcuts' bubbling keydown

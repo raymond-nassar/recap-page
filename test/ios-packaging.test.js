@@ -2128,7 +2128,7 @@ test('passive audit guard reviews every observed global listener that press feed
     'pointerdown document true true false /js/main.js boot',
     'keydown document true null false /js/main.js boot',
   ]) assert.ok(approved.includes(identity), `reviewed cloud activity: ${identity}`);
-  assert.equal(approved.length, 20, 'docs/IOS.md describes twenty reviewed handlers');
+  assert.equal(approved.length, 22, 'docs/IOS.md describes twenty-two reviewed handlers');
 });
 
 test('iOS backup controls keep file label activation and full-sized native summary targets', () => {

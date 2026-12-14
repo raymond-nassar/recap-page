@@ -1337,12 +1337,14 @@ const keyHintsWanted = () => !(window.matchMedia('(any-pointer: coarse)').matche
   && lastPointerType !== 'touch' && lastPointerType !== 'pen';
 function wireAppTooltips() {
   // A touch fires pointerover before pointerdown, so a hint can open under a finger before the tap
-  // is known to be one; refreshing here withdraws it at once.
-  window.addEventListener('pointerdown', (event) => {
+  // is known to be one; refreshing here withdraws it at once. Both listen on the document, before the
+  // tooltips' own capture listeners so they run first, because the iOS passive audit approves
+  // document listeners only and rejects any on the window.
+  document.addEventListener('pointerdown', (event) => {
     lastPointerType = event.pointerType;
     tooltips?.refresh();
   }, { capture: true, passive: true });
-  window.addEventListener('keydown', () => { lastPointerType = null; }, { capture: true, passive: true });
+  document.addEventListener('keydown', () => { lastPointerType = null; }, { capture: true, passive: true });
   tooltips = wireTooltips({
     resolve(node) {
       const action = node.closest('.has-tooltip[data-tooltip]');
