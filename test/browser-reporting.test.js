@@ -508,7 +508,8 @@ function diagnosticFixture(
       assert.equal(options.userDataDir, undefined);
       assert.equal(options.downloadBehavior, undefined);
       assert.deepEqual(options.args, ['--no-first-run', '--no-default-browser-check', '--no-proxy-server',
-        '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1']);
+        '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1',
+        '--blink-settings=availablePointerTypes=4,primaryPointerType=4,availableHoverTypes=2,primaryHoverType=2']);
       const child = Object.assign(new EventEmitter(), {
         exitCode: null, signalCode: null,
         spawnargs: ['PRIVATE_EXECUTABLE', '--headless=new', '--remote-debugging-port=0',
