@@ -1,0 +1,2122 @@
+{
+  "id": "heroes-reborn-1996-cbro",
+  "name": "Heroes Reborn (1996)",
+  "description": "After fighting Onslaught, the Avengers and Fantastic Four find themselves in a world created to save them. Captain America, Avengers, Fantastic Four, and Iron Man begin this 1996 story, which continues in Heroes Reborn: The Return and later issues.",
+  "source": "https://comicbookreadingorders.com/marvel/events/heroes-reborn-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-14T07:58:06.729Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 59,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 7836,
+      "title": "Captain America (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/7836/captain_america_1996_1",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1996-11-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 4592,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/4bb63976965e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 60,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 7841,
+      "title": "Captain America (1996) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/7841/captain_america_1996_2",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1996-12-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3685,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/4bc34be0efe4b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 7842,
+      "title": "Captain America (1996) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/7842/captain_america_1996_3",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-01-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3686,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/4bc34c7b7b5c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 7843,
+      "title": "Captain America (1996) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/7843/captain_america_1996_4",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-02-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3687,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/4bc34bd67d0ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 7844,
+      "title": "Captain America (1996) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/7844/captain_america_1996_5",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-03-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3688,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4bc34c63ebf68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 17751,
+      "title": "Avengers (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17751/avengers_1996_1",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1996-11-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1455,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/90/5876587e1359c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 60,
+      "creators": [
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marlo Alquiza",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chap Yaep",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Valentino",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jim Valentino",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13310,
+      "title": "Fantastic Four (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/13310/fantastic_four_1996_1",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1996-11-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3324,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/4bc35f203e25e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13311,
+      "title": "Fantastic Four (1996) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/13311/fantastic_four_1996_2",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1996-12-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 4687,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/4bc351c25a730",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17756,
+      "title": "Avengers (1996) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17756/avengers_1996_2",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1996-12-10T00:00:00+0000",
+      "mu": "2008-02-05T00:00:00+0000",
+      "digitalId": 5153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/58765a4b98e5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": [
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chap Yaep",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Valentino",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jim Valentino, Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17757,
+      "title": "Avengers (1996) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17757/avengers_1996_3",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-01-10T00:00:00+0000",
+      "mu": "2008-02-12T00:00:00+0000",
+      "digitalId": 5170,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/58765c50c9f2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": [
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chap Yaep",
+          "role": "penciler"
+        },
+        {
+          "name": "Park",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Valentino",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jim Valentino, Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13318,
+      "title": "Fantastic Four (1996) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/13318/fantastic_four_1996_3",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-01-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3327,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/4bc335d96d819",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Idelson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16328,
+      "title": "Iron Man (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16328/iron_man_1996_1",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1996-11-01T00:00:00+0000",
+      "mu": "1996-11-01T00:00:00+0000",
+      "digitalId": 3992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5b68663451a0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16333,
+      "title": "Iron Man (1996) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16333/iron_man_1996_2",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1996-12-01T00:00:00+0000",
+      "mu": "1996-12-01T00:00:00+0000",
+      "digitalId": 3993,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/4bc35207949fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16334,
+      "title": "Iron Man (1996) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/16334/iron_man_1996_3",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-01-01T00:00:00+0000",
+      "mu": "1997-01-01T00:00:00+0000",
+      "digitalId": 3994,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/4bc352028051f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Thomas Mcweeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Scott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16335,
+      "title": "Iron Man (1996) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/16335/iron_man_1996_4",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-02-01T00:00:00+0000",
+      "mu": "1997-02-01T00:00:00+0000",
+      "digitalId": 3995,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4bc351fd6433c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Benjamin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17758,
+      "title": "Avengers (1996) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17758/avengers_1996_4",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-02-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5183,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/58765ddd3b89d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": [
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chap Yaep",
+          "role": "penciler"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17759,
+      "title": "Avengers (1996) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/17759/avengers_1996_5",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-03-10T00:00:00+0000",
+      "mu": "2008-07-29T00:00:00+0000",
+      "digitalId": 5194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/58765f271f371",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": [
+        {
+          "name": "Joe Weems",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lary Stucker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chap Yaep",
+          "role": "penciler"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16336,
+      "title": "Iron Man (1996) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/16336/iron_man_1996_5",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-03-01T00:00:00+0000",
+      "mu": "1997-03-01T00:00:00+0000",
+      "digitalId": 3996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4f7ef80448a18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Thomas Mcweeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Benjamin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13319,
+      "title": "Fantastic Four (1996) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/13319/fantastic_four_1996_4",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-02-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3329,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/4bc335d3eab52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13320,
+      "title": "Fantastic Four (1996) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/13320/fantastic_four_1996_5",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-03-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/4bc335ceb8206",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Piotrowski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13321,
+      "title": "Fantastic Four (1996) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/13321/fantastic_four_1996_6",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-04-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4bc35d9c27f40",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17760,
+      "title": "Avengers (1996) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/17760/avengers_1996_6",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-04-10T00:00:00+0000",
+      "mu": "2008-03-18T00:00:00+0000",
+      "digitalId": 5208,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/587660be12552",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": [
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lary Stucker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16337,
+      "title": "Iron Man (1996) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/16337/iron_man_1996_6",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-04-01T00:00:00+0000",
+      "mu": "1997-04-01T00:00:00+0000",
+      "digitalId": 3997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/4bc351e0af0b3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Richard Friend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Regla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Scott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Benjamin",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7845,
+      "title": "Captain America (1996) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/7845/captain_america_1996_6",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-04-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3689,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/50/4bc34bd12520d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13322,
+      "title": "Fantastic Four (1996) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/13322/fantastic_four_1996_7",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-05-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3336,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/4bc35f2f572c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16338,
+      "title": "Iron Man (1996) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/16338/iron_man_1996_7",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-05-01T00:00:00+0000",
+      "mu": "1997-05-01T00:00:00+0000",
+      "digitalId": 3998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/4f7ef8c422141",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandra Hope",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Scott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Benjamin",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16339,
+      "title": "Iron Man (1996) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/16339/iron_man_1996_8",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-06-01T00:00:00+0000",
+      "mu": "1997-06-01T00:00:00+0000",
+      "digitalId": 3999,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/4bc351d1bce8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Armando Durruthy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Richard Friend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16340,
+      "title": "Iron Man (1996) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/16340/iron_man_1996_9",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-07-01T00:00:00+0000",
+      "mu": "1997-07-01T00:00:00+0000",
+      "digitalId": 4000,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/4f7efa2929e39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Benjamin",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16329,
+      "title": "Iron Man (1996) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/16329/iron_man_1996_10",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-08-01T00:00:00+0000",
+      "mu": "1997-08-01T00:00:00+0000",
+      "digitalId": 4001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/4bc351c79591d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Shoemaker",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16330,
+      "title": "Iron Man (1996) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/16330/iron_man_1996_11",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-09-01T00:00:00+0000",
+      "mu": "1997-09-01T00:00:00+0000",
+      "digitalId": 4002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/4bc351ba2e6ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Shoemaker",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17761,
+      "title": "Avengers (1996) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/17761/avengers_1996_7",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-05-10T00:00:00+0000",
+      "mu": "2008-04-15T00:00:00+0000",
+      "digitalId": 5222,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/646d0d80863a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": [
+        {
+          "name": "Jon Sibal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lary Stucker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Liefeld, Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17762,
+      "title": "Avengers (1996) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/17762/avengers_1996_8",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-06-01T00:00:00+0000",
+      "mu": "1997-06-01T00:00:00+0000",
+      "digitalId": 5231,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/5876639330c92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7846,
+      "title": "Captain America (1996) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/7846/captain_america_1996_7",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-05-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3690,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/4bc34c4fa7edb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 17763,
+      "title": "Avengers (1996) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/17763/avengers_1996_9",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-07-01T00:00:00+0000",
+      "mu": "1997-07-01T00:00:00+0000",
+      "digitalId": 5237,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/587665587cbcc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Regla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17752,
+      "title": "Avengers (1996) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/17752/avengers_1996_10",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-08-01T00:00:00+0000",
+      "mu": "1997-08-01T00:00:00+0000",
+      "digitalId": 5116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/587666d6c2293",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Regla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bruce Timm",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17753,
+      "title": "Avengers (1996) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/17753/avengers_1996_11",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-09-01T00:00:00+0000",
+      "mu": "1997-09-01T00:00:00+0000",
+      "digitalId": 5120,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/587668a731590",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Regla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7847,
+      "title": "Captain America (1996) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/7847/captain_america_1996_8",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-06-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3691,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4bc34c54c2178",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 7848,
+      "title": "Captain America (1996) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/7848/captain_america_1996_9",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-07-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/4bc34c59deb2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rob Liefeld",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 7837,
+      "title": "Captain America (1996) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/7837/captain_america_1996_10",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-08-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3693,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/4bc34c4a47efc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 7838,
+      "title": "Captain America (1996) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/7838/captain_america_1996_11",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-09-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5bc5e63271e26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 13323,
+      "title": "Fantastic Four (1996) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/13323/fantastic_four_1996_8",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-06-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3338,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/4bc38282eb551",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13324,
+      "title": "Fantastic Four (1996) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/13324/fantastic_four_1996_9",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-07-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/4bc35f3f26792",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Carlson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Clark",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Seagle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13313,
+      "title": "Fantastic Four (1996) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/13313/fantastic_four_1996_10",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-08-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3342,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/4bc335c97d007",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Richard Bennett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13314,
+      "title": "Fantastic Four (1996) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/13314/fantastic_four_1996_11",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-09-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3343,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/4bc35f444834b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13315,
+      "title": "Fantastic Four (1996) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/13315/fantastic_four_1996_12",
+      "seriesId": 2123,
+      "seriesName": "Fantastic Four (1996 - 1997)",
+      "onSale": "1997-10-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3344,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/4bc35f498cafb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom McWeeney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Choi",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17754,
+      "title": "Avengers (1996) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/17754/avengers_1996_12",
+      "seriesId": 3621,
+      "seriesName": "Avengers (1996 - 1997)",
+      "onSale": "1997-10-01T00:00:00+0000",
+      "mu": "1997-10-01T00:00:00+0000",
+      "digitalId": 5122,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/58766a04db837",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Armando Durruthy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Regla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saleem Crawford",
+          "role": "cover artist"
+        },
+        {
+          "name": "Anthony Winn",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16331,
+      "title": "Iron Man (1996) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/16331/iron_man_1996_12",
+      "seriesId": 13577,
+      "seriesName": "Iron Man (1996 - 1998)",
+      "onSale": "1997-10-01T00:00:00+0000",
+      "mu": "1997-10-01T00:00:00+0000",
+      "digitalId": 4003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/4f7ef7344300d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Benes",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Miller",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Shoemaker",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7839,
+      "title": "Captain America (1996) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/7839/captain_america_1996_12",
+      "seriesId": 6478,
+      "seriesName": "Captain America (1996 - 1998)",
+      "onSale": "1997-10-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/5bc5efca0c3f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 29233,
+      "title": "Heroes Reborn the Return (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29233/heroes_reborn_the_return_1997_1",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1997-12-01T00:00:00+0000",
+      "mu": "2009-08-12T00:00:00+0000",
+      "digitalId": 13235,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/5e29eba6d4add",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58427,
+      "title": "Heroes Reborn the Return (1997) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/58427/heroes_reborn_the_return_1997_2",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1997-12-15T00:00:00+0000",
+      "mu": "2015-11-02T00:00:00+0000",
+      "digitalId": 40528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5e29ebc1f1630",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58428,
+      "title": "Heroes Reborn the Return (1997) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/58428/heroes_reborn_the_return_1997_3",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1997-12-30T00:00:00+0000",
+      "mu": "2015-11-02T00:00:00+0000",
+      "digitalId": 40529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5e29ebb03a5a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Prudeaux",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58429,
+      "title": "Heroes Reborn the Return (1997) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/58429/heroes_reborn_the_return_1997_4",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1998-01-01T00:00:00+0000",
+      "mu": "2015-11-02T00:00:00+0000",
+      "digitalId": 40530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/5e29ebb98877d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84083,
+      "title": "Heroes Reborn: Doomsday (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/84083/heroes_reborn_doomsday_2000_1",
+      "seriesId": 29623,
+      "seriesName": "Heroes Reborn: Doomsday (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 53410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/c0/5dfa6c1ae2b16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84081,
+      "title": "Heroes Reborn: Ashema (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/84081/heroes_reborn_ashema_2000_1",
+      "seriesId": 29621,
+      "seriesName": "Heroes Reborn: Ashema (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 53411,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/5dfa6bff62e1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Ryan",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84085,
+      "title": "Heroes Reborn: Rebel (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/84085/heroes_reborn_rebel_2000_1",
+      "seriesId": 29625,
+      "seriesName": "Heroes Reborn: Rebel (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 53414,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5dfa6bed181a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Lieber",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bernardo",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Haley",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84084,
+      "title": "Heroes Reborn: Masters of Evil (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/84084/heroes_reborn_masters_of_evil_2000_1",
+      "seriesId": 29624,
+      "seriesName": "Heroes Reborn: Masters of Evil (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 53413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/5dfa6bf63ca2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Charlie Adlard",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Casey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66234,
+      "title": "HEROES REBORN: REMNANTS (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/66234/heroes_reborn_remnants_2000_1",
+      "seriesId": 44659,
+      "seriesName": "HEROES REBORN: REMNANTS (2000 - Present)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2000-01-01T00:00:00+0000",
+      "digitalId": 47282,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5a304c5fa3fc8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ethan Van Sciver",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Czop",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Decastro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Elmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yancey Labat",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84086,
+      "title": "Heroes Reborn: Young Allies (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/84086/heroes_reborn_young_allies_2000_1",
+      "seriesId": 29626,
+      "seriesName": "Heroes Reborn: Young Allies (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 53415,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5dfa6c081291e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84082,
+      "title": "Heroes Reborn: Doom (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/84082/heroes_reborn_doom_2000_1",
+      "seriesId": 29622,
+      "seriesName": "Heroes Reborn: Doom (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 53412,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5dfa6c2357019",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
