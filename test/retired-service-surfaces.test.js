@@ -33,9 +33,24 @@ function shippedScripts() {
   ];
 }
 
+// Drops every span from `open` to the next `close`, keeping its newlines so line numbers hold.
+// An index scan rather than a regex replace: a replace can splice the text around a removed span
+// into a new `open`, which CodeQL flags as incomplete multi-character sanitization.
+function withoutSpans(text, open, close) {
+  let out = '';
+  let at = 0;
+  for (;;) {
+    const start = text.indexOf(open, at);
+    if (start < 0) return out + text.slice(at);
+    const end = text.indexOf(close, start + open.length);
+    const stop = end < 0 ? text.length : end + close.length;
+    out += text.slice(at, start) + text.slice(start, stop).replace(/[^\n]/g, '');
+    at = stop;
+  }
+}
+
 function code(path) {
-  return readFileSync(join(ROOT, path), 'utf8')
-    .replace(/\/\*[\s\S]*?\*\//g, '')
+  return withoutSpans(readFileSync(join(ROOT, path), 'utf8'), '/*', '*/')
     .replace(/(^|[^:\\'"`])\/\/.*$/gm, '$1');
 }
 
@@ -45,7 +60,7 @@ function hits(text) {
 
 test('shipped pages name no retired Marvel Unlimited record or wording', () => {
   for (const path of ['src/index.html', 'src/open.html', 'src/manifest.webmanifest']) {
-    const text = readFileSync(join(ROOT, path), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+    const text = withoutSpans(readFileSync(join(ROOT, path), 'utf8'), '<!--', '-->');
     assert.deepEqual(hits(text), [], path);
   }
 });
