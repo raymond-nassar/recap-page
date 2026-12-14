@@ -104,6 +104,11 @@ async function settle(page) {
     await Promise.all([...document.images].filter((image) => image.src && !image.complete && image.checkVisibility())
       .map((image) => new Promise((done) => { image.addEventListener('load', done, { once: true }); image.addEventListener('error', done, { once: true }); })));
     scrollTo(0, 0);
+    // #1764: a screen fades in for 150 ms since 8204ab11. Let finite animations finish so the count
+    // below still catches anything that keeps running, without measuring the arrival itself.
+    await Promise.all(document.getAnimations()
+      .filter((animation) => Number.isFinite(animation.effect?.getComputedTiming().endTime))
+      .map((animation) => animation.finished.catch(() => {})));
     await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
   });
 }
@@ -152,7 +157,8 @@ async function posterGeometry(page) {
       read: box(document.querySelector('#btn-issue-read')), mark: box(document.querySelector('#btn-issue-mark-read')),
       controls: box(card.querySelector('.issue-reading-controls')), body: box(card.querySelector('.hero-body')),
       overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-      motion: document.getAnimations().filter((animation) => view.contains(animation.effect?.target)).length,
+      motion: document.getAnimations().filter((animation) => animation.playState !== 'finished'
+        && view.contains(animation.effect?.target)).length,
     };
   });
 }
@@ -163,7 +169,7 @@ function coverWidth(shape, g) {
   if (shape === 'poster') {
     return Math.max(Math.min(0.4 * g.vw, 8 * g.rem), Math.min((g.vh - g.navHeight - 25 * g.em) * 2 / 3, 0.62 * g.vw, 20 * g.rem));
   }
-  if (shape === 'beside') return clamp(7 * g.rem, (g.vh - g.navHeight - 5 * g.em) * 2 / 3, 14 * g.rem);
+  if (shape === 'beside') return clamp(7 * g.rem, (g.vh - g.navHeight - 5.25 * g.em) * 2 / 3, 14 * g.rem);
   if (shape === 'wide') return clamp(13.5 * g.rem, (g.vh - 8 * g.rem) * 2 / 3, 20 * g.rem);
   return null;
 }
