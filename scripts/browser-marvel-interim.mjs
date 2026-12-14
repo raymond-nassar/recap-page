@@ -400,7 +400,9 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
     });
     t.check(`hero options fit at ${width}px and follow Read and Done on phones`,
       geometry.controls.length === 4 && geometry.page <= geometry.viewport
-        && (width > 700 ? geometry.sameRow && (geometry.besidePair || geometry.followsPair) : geometry.followsPair && (width < 360 || geometry.paired))
+        // Phones this narrow stack Open in Marvel app and Mark read and go next on lines of their
+        // own (owner, 2026-12-13): both labels side by side need about 435px of row.
+        && (width > 700 ? geometry.sameRow && (geometry.besidePair || geometry.followsPair) : geometry.followsPair && !geometry.sameRow)
         && geometry.controls.every((node) => node.height >= geometry.minimum && node.scroll <= node.client),
       JSON.stringify(geometry));
     await page.$eval(heroToggle, (node) => node.click());
