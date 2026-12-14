@@ -68,15 +68,17 @@ jobs:
     needs: docs_check
     # A screenshot capture is a separate errand; it does not need the test jobs' macOS runners.
     if: ${{ !inputs.app_store_screenshots && !inputs.minimum_only && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
-    runs-on: macos-26
+    runs-on: xcode-27
     # The backstop for time outside any step. The steps below declare 162 minutes between them, and
     # as in CI the step deadline is the one that should fire, so an overrun reports failure on the
     # step that ran long rather than cancelled on the job.
     timeout-minutes: 165
     env:
-      # Selected by path rather than by the image's default, which moves when the image does.
-      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
-      SIMULATOR_NAME: iPhone 17 Pro Max
+      # Selected by path rather than by the image's default, which moves when the image does. 27.2
+      # rather than the image's default 27.1, because "latest" picks the highest runtime the image
+      # carries, which is iOS 27.2.
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      SIMULATOR_NAME: iPhone 18 Pro Max
       SIMULATOR_RUNTIME: latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -110,7 +112,7 @@ jobs:
             const fs = require("node:fs");
             const { devices } = JSON.parse(fs.readFileSync(0, "utf8"));
             const runtimes = Object.keys(devices).filter((runtime) =>
-              runtime.startsWith("com.apple.CoreSimulator.SimRuntime.iOS-") &&
+              /^com\.apple\.CoreSimulator\.SimRuntime\.iOS-\d+(-\d+)*$/.test(runtime) &&
               (process.env.SIMULATOR_RUNTIME === "latest" || runtime.endsWith("." + process.env.SIMULATOR_RUNTIME))
             ).sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
             const device = devices[runtimes.at(-1)]?.find((entry) => entry.name === process.env.SIMULATOR_NAME);
@@ -297,11 +299,11 @@ jobs:
     name: iPad presentation on the newest runtime
     needs: docs_check
     if: ${{ !inputs.app_store_screenshots && !inputs.minimum_only && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
-    runs-on: macos-26
+    runs-on: xcode-27
     # These steps declare 133 minutes; leave the deadline to the individual step that overruns.
     timeout-minutes: 136
     env:
-      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
       SIMULATOR_RUNTIME: latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -332,7 +334,7 @@ jobs:
             const fs = require("node:fs");
             const { devices } = JSON.parse(fs.readFileSync(0, "utf8"));
             const runtimes = Object.keys(devices)
-              .filter((runtime) => runtime.startsWith("com.apple.CoreSimulator.SimRuntime.iOS-"))
+              .filter((runtime) => /^com\.apple\.CoreSimulator\.SimRuntime\.iOS-\d+(-\d+)*$/.test(runtime))
               .sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
             const device = devices[runtimes.at(-1)]?.find((entry) => entry.name.startsWith("iPad Pro 13-inch"));
             if (!device) throw new Error("Requested 13-inch iPad Simulator is not available");
@@ -473,8 +475,10 @@ jobs:
     name: iOS app on the lowest iOS 18 runtime
     needs: docs_check
     # The app supports iOS and iPadOS 18.0 and later. No image carries the 18.0 runtime, and this one
-    # carries 18.5 beside Xcode 26, which every App Store build must use. Each job builds its own copy:
-    # this one with Xcode 26.3 and the newest with 26.6, so only a 26.3 build is shown to run on iOS 18.
+    # carries 18.5 beside Xcode 26.3. Runs 47004114250 and 47042185795 showed Xcode 27.2 refusing to
+    # download an iOS 18 runtime onto the Xcode 27 image (#1446), so this job stays on Xcode 26.3
+    # while the newest and iPad jobs build with 27.2. Each job builds its own copy, so only a 26.3
+    # build is shown to run on iOS 18.
     if: ${{ !inputs.app_store_screenshots && (github.event_name != 'pull_request' || needs.docs_check.outputs.docs_only != 'true') }}
     runs-on: macos-15
     # Separate launch/presentation groups declare 222 step minutes; one additional minute keeps

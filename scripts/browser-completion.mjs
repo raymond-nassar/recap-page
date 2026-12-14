@@ -211,7 +211,7 @@ function fixture() {
   return markRead(state, 640001, true, 444);
 }
 
-async function setup(page, { longSource = false } = {}) {
+async function setup(page, { longSource = false, sourceYear } = {}) {
   await page.setViewport({ width: 1280, height: 900 });
   const failures = [];
   page.on('pageerror', (error) => failures.push(error.message));
@@ -219,6 +219,9 @@ async function setup(page, { longSource = false } = {}) {
   let state = fixture();
   if (longSource) state = addIssuesToList(state, SOURCE,
     Array.from({ length: 40 }, (_, index) => item(660001 + index))).state;
+  const supplied = sourceYear === undefined ? catalog : {
+    ...catalog, lists: catalog.lists.map((list) => (list.id === 'completion-source' ? { ...list, timeline: sourceYear } : list)),
+  };
   const initial = { writeToken: 'completion-fixture', ...exportBackup(state) };
   await page.evaluateOnNewDocument((value, key, suppliedCatalog, suppliedOrders) => {
     if (localStorage.getItem(key) === null) localStorage.setItem(key, JSON.stringify(value));
@@ -239,7 +242,7 @@ async function setup(page, { longSource = false } = {}) {
       return url.origin === location.origin ? real(input, options)
         : Promise.reject(new TypeError('Completion fixture blocks external requests'));
     };
-  }, initial, KEY, catalog, orders);
+  }, initial, KEY, supplied, orders);
   await page.goto(`${page.__origin}/#/read/${SOURCE}`, { waitUntil: 'load' });
   await page.waitForFunction(() => !document.querySelector('#btn-complete-list').disabled
     && document.querySelector('#order-name').textContent === 'Private completion fixture');
@@ -1238,5 +1241,53 @@ export const completionDestinationLinks = {
       && await page.evaluate(() => location.hash.startsWith('#/completed')),
       JSON.stringify({ cards, gateway, gatewayKept }));
     t.check('completion links raise no browser errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
+  },
+};
+
+// The wrap-up once took any dated list for a Modern Timeline stop. Kree-Skrull War starts in 1971
+// and is not on the Timeline, yet it was headed "Next on the Modern Timeline", lost every
+// suggestion and said no continuation was found. The same fixture dated 1971 is off the Timeline
+// in the same way, so its next reading must be the ordinary panel.
+const recommendationPanel = (page) => page.evaluate(() => {
+  const heading = document.querySelector('#list-recommendations-h');
+  const status = document.querySelector('#list-recommendation-status');
+  return {
+    section: document.querySelector('#list-recommendations').checkVisibility(),
+    heading: heading.textContent, headingShown: heading.checkVisibility(),
+    cards: [...document.querySelectorAll('#list-suggestions [data-recommendation]')].map((node) => node.dataset.recommendation),
+    primary: document.querySelectorAll('#list-recommendations .btn:not(.btn-g)').length,
+    status: status.hidden ? null : status.textContent,
+    browse: document.querySelector('#btn-recommendation-browse').checkVisibility(),
+  };
+});
+
+export const completionOffTimeline = {
+  id: 'completion-off-timeline',
+  title: 'A dated Reading List that is not on the Modern Timeline gets every next-reading suggestion',
+  async run(page, t) {
+    await setup(page, { sourceYear: 1971 });
+    await complete(page);
+    await page.waitForFunction(() => !document.querySelector('#list-recommendations').hidden
+      && !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
+    const found = await recommendationPanel(page);
+    t.check('a dated list off the Modern Timeline shows What to read next with every suggestion as an equal choice',
+      found.heading === 'What to read next' && found.headingShown
+      && found.cards.includes('completion-next') && found.cards.includes('completion-writer')
+      && found.primary === 0 && found.status === null, JSON.stringify(found));
+
+    await page.evaluate((key) => {
+      const state = JSON.parse(localStorage.getItem(key));
+      for (const issueId of [620001, 620002, 630001, 650001]) state.read[issueId] = 123;
+      delete state.writeToken;
+      localStorage.setItem(key, JSON.stringify(state));
+      dispatchEvent(new StorageEvent('storage', { key }));
+    }, KEY);
+    await page.waitForFunction(() => !document.querySelector('#list-suggestions [data-recommendation]')
+      && !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
+    const empty = await recommendationPanel(page);
+    t.check('with every candidate read, the heading gives way and Browse Reading Lists stays',
+      empty.section && !empty.headingShown && empty.cards.length === 0 && empty.status === null && empty.browse,
+      JSON.stringify(empty));
+    t.check('the off-Timeline wrap-up has no uncaught browser errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
   },
 };

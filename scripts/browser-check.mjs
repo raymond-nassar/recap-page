@@ -25432,7 +25432,7 @@ const revisions = await import('./browser-list-revisions.mjs');
 SCENARIOS.push(revisions.listRevisions, revisions.legacyOffline);
 SCENARIOS.push(deferral.deferNext, deferral.deferLifecycle, deferral.deferPersistence);
 const completion = await import('./browser-completion.mjs');
-SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks);
+SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks, completion.completionOffTimeline);
 MUTATIONS.push(...completion.completionMutations);
 const orderExports = await import('./browser-order-export.mjs');
 SCENARIOS.push(orderExports.orderOnlyExport, orderExports.legacyOrderExport);

@@ -5,7 +5,7 @@ import { labelledName } from '../lib/accname.js';
 import { wireFieldValidation } from './shared/field-validation.js';
 import { HOME_CARDS, formatRoute, isPlainNavigation } from '../lib/route.js';
 import { nearEnd as nearEndOf, similarLists } from '../lib/similarLists.js';
-import { catalogCoverUrl } from '../lib/catalog.js';
+import { catalogCoverUrl, modernTimelineLists } from '../lib/catalog.js';
 
 export const LIST_FEEDBACK_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAEys2uVUMkJLVFlNTUhaUFk0NERQQzYxT0xSSDAwVy4u';
 export const PRIVATE_FEEDBACK_URL = 'https://github.com/raymond-nassar/recap-page/security/policy';
@@ -194,6 +194,7 @@ export function createCompletionView({
     };
     request = held;
     nodes.recommendations.hidden = false;
+    nodes.recommendationHeading.hidden = false;
     nodes.suggestions.replaceChildren();
     nodes.recommendationStatus.textContent = 'Finding next reading...';
     nodes.recommendationStatus.hidden = false;
@@ -203,8 +204,11 @@ export function createCompletionView({
         const catalog = await loadCatalog();
         if (!recommendationCurrent(held)) return;
         similarCatalog = catalog;
-        const source = catalog.lists.find((entry) => entry.id === list.catalogId);
-        const timeline = Number.isInteger(source?.timeline);
+        // Asked the way the resolver finds the next stop, not by whether the list has a year. Measured
+        // on the bundled catalog on 2026-12-13, 89 of its 323 dated lists, Kree-Skrull War among them,
+        // are not on the Modern Timeline, and the year alone gave each the Timeline heading and its
+        // empty-continuation message in place of the suggestions the resolver had found.
+        const timeline = modernTimelineLists(catalog.lists).some((entry) => entry.id === list.catalogId);
         nodes.recommendationHeading.textContent = timeline ? 'Next on the Modern Timeline' : 'What to read next';
         const result = await resolveRecommendations({
           catalog, state: held.state, sourceListId: list.id,
@@ -231,6 +235,9 @@ export function createCompletionView({
           : timeline && suggestions.length === 0 ? 'No unread Modern Timeline continuation was found. Browse Reading Lists for another story.' : '';
         nodes.recommendationStatus.hidden = !nodes.recommendationStatus.textContent;
         nodes.recommendationRetry.hidden = failures.length === 0;
+        // With no card and no message the heading would stand over nothing, as it did for Thor: The
+        // Mighty Avenger in the 5.4.0 design review. Browse Reading Lists below it stays as the next step.
+        nodes.recommendationHeading.hidden = !timeline && suggestions.length === 0 && failures.length === 0;
       } catch (error) {
         if (!recommendationCurrent(held)) return;
         nodes.recommendationStatus.textContent = `Next reading could not be checked (${error.message}). Browse Reading Lists or try again.`;
