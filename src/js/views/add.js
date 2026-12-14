@@ -1565,9 +1565,6 @@ export function createAddView({
           ? 'Read opens this comic in the Marvel Comics app. It does not mark the comic read.'
           : null,
         filled ? `Filled from the wiki: ${filled}.` : null,
-        digitalId
-          ? 'Availability still shows as unknown, because that is a separate field the metadata snapshot would have supplied.'
-          : 'Availability shows as unknown because it is not in the metadata snapshot.',
       ].filter(Boolean).join(' '), transition),
       'ok',
     );
