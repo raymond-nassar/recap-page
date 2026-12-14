@@ -7,7 +7,7 @@ import {
 } from '../src/js/lib/identityReconcile.js';
 import {
   addIssuesToList, createEmptyState, createList, deleteList, duplicateList, exportBackup, markRead, normalizeIssue,
-  setIssueNote, setIssueRating, setOverride, validateBackup,
+  setIssueNote, setIssueRating, setOverride, validateBackup, restoreList,
 } from '../src/js/lib/model.js';
 import { appViewerFor } from '../src/js/lib/marvelComicsApp.js';
 import { taggedViewer, viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
@@ -174,6 +174,292 @@ test('the bundled aliases move solitary FCBD or Runaways progress and hold both 
 // against the shipped table alone, because one faulty entry makes the whole table apply nothing.
 const itemF = identityCorrections.filter(({ evidence }) => evidence?.publishedCorrectionPlanDigest);
 const POWER_PACK_27 = 'power-pack-1984-27';
+
+const galaSlots = [
+  ['emma-frost-reading-order', -161133952],
+  ['hope-summers-reading-order', -447689596],
+];
+const GALA = 115803;
+const GALA_TITLE = 'X-Men: Hellfire Gala (2023) #1';
+
+test('removal Undo preserves pre-existing Gala, published-correction and viewer conflicts', () => {
+  for (const [catalogId, from, to, title, appViewer] of [
+    ['emma-frost-reading-order', -161133952, GALA, GALA_TITLE],
+    [WOLVERINE, OLD, PROVIDER, LEGACY_TITLE],
+    [null, viewerKey(VIEWER), PROVIDER, LEGACY_TITLE, VIEWER],
+  ]) {
+    let before = createList(createEmptyState(), { id: 'source', name: 'Source', catalogId });
+    before = addIssuesToList(before, 'source', [{ issueId: from, title, appViewer }]).state;
+    before = createList(before, { id: 'mine', name: 'Mine' });
+    before = addIssuesToList(before, 'mine', [{ issueId: to, title }, { issueId: 4, title: 'After' }]).state;
+    before = markRead(markRead(before, from, true, 1700000000123), to, true, 1700000000456);
+    before.lists.mine.collectedIn = { [to]: 'My book' };
+    before.lists.mine.deferredIssueIds = [to];
+    before.lists.mine.note = 'My saved list note';
+    const priorConflicts = identityConflicts(before);
+    assert.deepEqual([...priorConflicts], [`${from}|${to}`]);
+    assert.equal(reconcileIdentities(before), before);
+    const removed = deleteList(before, 'mine');
+    const candidate = restoreList(removed, before.lists.mine, { index: 1 });
+    assert.deepEqual(candidate, before);
+    assert.equal(guardIdentityImport(removed, candidate).conflict, true, 'an import gets no Undo exemption');
+    const restored = guardIdentityImport(removed, candidate, undefined, priorConflicts);
+    assert.equal(restored.conflict, false, 'Undo can put back the exact pair removal hid');
+    assert.deepEqual(restored.state, before, 'both saved values, positions and annotations survive exactly');
+  }
+});
+
+test('viewer-only many-to-one authorization is rejected before an untagged destination can be used', () => {
+  const to = viewerKey(VIEWER);
+  const entries = [OLD, -2345].map((from) => ({
+    ...corrections[0], from, to, appViewer: VIEWER,
+    sameEditionGroup: 'disposable-viewer-pair', allowManyToOne: true,
+  }));
+  const checked = validateIdentityCorrections(entries);
+  assert.equal(checked.ok, false);
+  assert.ok(checked.errors.some((error) => error.includes('viewer-only')));
+  const state = oldLibrary({ withCustom: false });
+  state.issues[to] = issue(to, 'An untagged saved record');
+  assert.equal(reconcileIdentities(state, { corrections: entries }), state);
+});
+
+function oldGalaLibrary(slots = galaSlots.slice(0, 1)) {
+  const state = createEmptyState();
+  for (const [catalogId, from] of slots) {
+    state.lists[catalogId] = list('My renamed list', catalogId, [101, from, 102], {
+      collectedIn: { [from]: 'A saved book label' }, deferredIssueIds: [from],
+    });
+    state.listOrder.push(catalogId);
+    state.issues[from] = issue(from, GALA_TITLE);
+    state.read[from] = 1700000000123;
+    state.notes[from] = 'Keep this note';
+    state.ratings[from] = 4;
+    state.overrides[from] = 'unavailable';
+  }
+  state.issues[101] = issue(101, 'Before');
+  state.issues[102] = issue(102, 'After');
+  return state;
+}
+
+test('Gala corrections preserve a renamed guide and saved progress, and apply only once', () => {
+  assert.equal(validateIdentityCorrections(identityCorrections).ok, true);
+  for (const slot of galaSlots) {
+    const [catalogId, from] = slot;
+    const before = oldGalaLibrary([slot]);
+    const original = JSON.stringify(before);
+    const after = reconcileIdentities(before);
+    assert.deepEqual(after.lists[catalogId].itemIds, [101, GALA, 102]);
+    assert.equal(after.lists[catalogId].name, 'My renamed list');
+    assert.deepEqual(after.lists[catalogId].deferredIssueIds, [GALA]);
+    assert.equal(after.lists[catalogId].collectedIn[GALA], 'A saved book label');
+    for (const field of ['read', 'notes', 'ratings', 'overrides']) {
+      assert.equal(after[field][GALA], before[field][from]);
+      assert.equal(after[field][from], undefined);
+    }
+    assert.equal(JSON.stringify(before), original);
+    assert.equal(reconcileIdentities(after), after);
+    const removed = oldGalaLibrary([slot]);
+    removed.lists[catalogId].itemIds = [101, 102];
+    removed.lists[catalogId].collectedIn = {};
+    removed.lists[catalogId].deferredIssueIds = [];
+    const settled = reconcileIdentities(removed);
+    assert.deepEqual(settled.lists[catalogId].itemIds, [101, 102], 'a removed placeholder is not re-added');
+    assert.equal(settled.notes[GALA], removed.notes[from], 'orphaned progress is still preserved');
+    assert.equal(reconcileIdentities(settled), settled);
+    const cleared = { ...after, read: {}, notes: {}, ratings: {}, overrides: {} };
+    assert.equal(reconcileIdentities(cleared), cleared, 'retained source metadata cannot resurrect cleared progress');
+  }
+});
+
+test('Gala compatible merge preserves both guides, copies and deleted-list progress and permits Krakoa', () => {
+  const both = oldGalaLibrary(galaSlots);
+  const [emma, hope] = galaSlots;
+  both.lists[hope[0]].collectedIn[hope[1]] = 'A different book in this list';
+  both.lists[hope[0]].deferredIssueIds = [];
+  const copied = duplicateList(both, emma[0]).state;
+  const deleted = deleteList(both, hope[0]);
+  for (const before of [both, copied, deleted, deleteList(deleted, emma[0])]) {
+    const original = JSON.stringify(before);
+    const after = reconcileIdentities(before);
+    for (const [id, saved] of Object.entries(before.lists)) {
+      assert.deepEqual(after.lists[id].itemIds, saved.itemIds.map((key) => galaSlots.some(([, from]) => from === key) ? GALA : key));
+      const source = galaSlots.find(([, from]) => saved.itemIds.includes(from))[1];
+      assert.equal(after.lists[id].collectedIn[GALA], saved.collectedIn[source]);
+      assert.deepEqual(after.lists[id].deferredIssueIds, saved.deferredIssueIds.map(() => GALA));
+      assert.equal(after.lists[id].name, saved.name);
+    }
+    assert.deepEqual(after.listOrder, before.listOrder);
+    assert.equal(after.active, before.active);
+    for (const [, from] of galaSlots) {
+      assert.equal(after.issues[from], before.issues[from], 'source metadata stays intact');
+      for (const field of ['read', 'notes', 'ratings', 'overrides']) {
+        assert.equal(after[field][GALA], both[field][from]);
+        assert.equal(after[field][from], undefined);
+      }
+    }
+    assert.equal(JSON.stringify(before), original);
+    assert.equal(reconcileIdentities(after), after);
+    const shell = createList(after, { id: 'krakoa', name: 'Krakoa', catalogId: 'krakoa-before-fall-of-the-house-of-x' });
+    const payload = JSON.parse(readFileSync(new URL('../src/data/krakoa_before_fall_of_the_house_of_x.json', import.meta.url)));
+    const imported = addIssuesToList(shell, 'krakoa', payload.items).state;
+    const accepted = guardIdentityImport(after, imported);
+    assert.equal(accepted.conflict, false);
+    assert.deepEqual(accepted.state.lists.krakoa.itemIds, payload.items.map(({ issueId }) => issueId));
+    assert.equal(accepted.state.read[GALA], both.read[emma[1]]);
+  }
+});
+
+test('Gala merge carries one-sided or equal values without preferring an existing canonical record', () => {
+  const sources = galaSlots.map(([, from]) => from);
+  const ids = [...sources, GALA];
+  for (const field of ['read', 'notes', 'ratings', 'overrides']) {
+    for (const present of [[], [ids[0]], [ids[1]], [GALA], sources, [ids[0], GALA], ids]) {
+      const before = oldGalaLibrary(galaSlots);
+      const value = before[field][ids[0]];
+      before[field] = Object.fromEntries(present.map((id) => [id, value]));
+      before.issues[GALA] = issue(GALA, GALA_TITLE, { pageCount: 80, digitalId: 64741, onSale: '2023-07-26' });
+      const after = reconcileIdentities(before);
+      assert.deepEqual(after[field], present.length ? { [GALA]: value } : {}, `${field}: ${present}`);
+      assert.equal(after.issues[GALA], before.issues[GALA], 'existing metadata is not blended');
+    }
+  }
+});
+
+test('Gala whole-group conflicts preserve every value and refuse a new canonical import', () => {
+  const [, hope] = galaSlots;
+  const alternatives = { read: 1700000000001, notes: 'Different note', ratings: 1.5, overrides: 'available' };
+  for (const [field, different] of Object.entries(alternatives)) {
+    for (const id of [hope[1], GALA]) {
+      const before = oldGalaLibrary(galaSlots);
+      if (id === GALA) before.issues[GALA] = issue(GALA, GALA_TITLE);
+      if (field === 'read') for (const [, from] of galaSlots) before.read[from] = 1700000000000;
+      before[field][id] = different;
+      const bytes = JSON.stringify(before);
+      assert.equal(reconcileIdentities(before), before, `${field}: ${id}`);
+      assert.equal(JSON.stringify(before), bytes);
+      const shell = createList(before, { id: 'later', name: 'Later' });
+      const imported = addIssuesToList(shell, 'later', [{ issueId: GALA, title: GALA_TITLE }]).state;
+      assert.deepEqual(guardIdentityImport(before, imported), { state: before, conflict: true });
+    }
+  }
+});
+
+test('Gala merge holds missing identity evidence, duplicate positions and conflicting list associations', () => {
+  const [emma, hope] = galaSlots;
+  const changes = [
+    (state) => { delete state.issues[emma[1]]; },
+    (state) => { state.issues[emma[1]].title = 'A different comic'; },
+    (state) => { state.lists[emma[0]].itemIds.push(hope[1]); },
+    (state) => { state.lists[emma[0]].itemIds.push(GALA); },
+    (state) => { state.lists[emma[0]].collectedIn[GALA] = 'A different association'; },
+    (state) => { state.lists[emma[0]].itemIds = [101, 102]; },
+  ];
+  for (const change of changes) {
+    const before = oldGalaLibrary(galaSlots);
+    change(before);
+    assert.equal(reconcileIdentities(before), before);
+  }
+});
+
+test('many-to-one authorization requires the whole group and one coherent destination identity', () => {
+  const entries = identityCorrections.filter(({ to }) => to === GALA);
+  for (const change of [
+    (rows) => { delete rows[0].allowManyToOne; },
+    (rows) => { rows[0].allowManyToOne = 'true'; },
+    (rows) => { delete rows[0].sameEditionGroup; },
+    (rows) => { rows[0].title = 'Another comic'; },
+    (rows) => { rows[0].appViewer = '999'; },
+  ]) {
+    const rows = structuredClone(entries);
+    change(rows);
+    assert.equal(validateIdentityCorrections(rows).ok, false);
+    const before = oldGalaLibrary(galaSlots);
+    assert.equal(reconcileIdentities(before, { corrections: rows }), before);
+  }
+});
+
+test('an authorized group also preflights a held tagged viewer before moving any saved value', () => {
+  const entries = FCBD_CORRECTIONS.map((entry) => ({ ...entry, allowManyToOne: true }));
+  const state = createEmptyState();
+  const ids = [FCBD_FIRST, FCBD_SECOND, viewerKey(FCBD_VIEWER)];
+  for (const [index, id] of ids.entries()) {
+    const title = entries[index]?.legacyTitle ?? FCBD_TITLE;
+    state.issues[id] = issue(id, title, index === 2 ? { appViewer: FCBD_VIEWER } : {});
+    state.lists[index] = list('A copy', null, [id]);
+    state.listOrder.push(String(index));
+    state.notes[id] = index === 2 ? 'Conflicting viewer note' : 'Same source note';
+  }
+  const opts = { ...fcbdOptions, corrections: entries };
+  assert.equal(reconcileIdentities(state, opts), state);
+  state.notes[ids[2]] = state.notes[ids[0]];
+  const after = reconcileIdentities(state, opts);
+  for (const saved of Object.values(after.lists)) assert.deepEqual(saved.itemIds, [FCBD_TARGET]);
+  assert.deepEqual(after.notes, { [FCBD_TARGET]: 'Same source note' });
+});
+
+test('Gala Store merge is one write, repeats without writing and leaves both sources on write failure', () => {
+  const old = validateBackup(oldGalaLibrary(galaSlots)).state;
+  const raw = JSON.stringify({ ...exportBackup(old), writeToken: 'gala-old' });
+  const storage = memoryStorage({ [KEY]: raw });
+  const write = storage.setItem;
+  let writes = 0;
+  let fail = true;
+  storage.setItem = (key, value) => {
+    if (key === KEY) {
+      writes += 1;
+      if (fail) throw new Error('disposable quota');
+    }
+    write(key, value);
+  };
+  const store = new Store({ storage });
+  store.load();
+  const before = store.state;
+  assert.equal(store.reconcileIdentities().ok, false);
+  assert.equal(store.state, before);
+  assert.equal(storage.getItem(KEY), raw);
+  fail = false;
+  writes = 0;
+  assert.deepEqual(store.reconcileIdentities(), { ok: true, changed: true });
+  assert.equal(writes, 1);
+  assert.deepEqual(store.reconcileIdentities(), { ok: true, changed: false });
+  assert.equal(writes, 1);
+  const saved = JSON.parse(storage.getItem(KEY));
+  for (const [catalogId, from] of galaSlots) {
+    assert.deepEqual(saved.lists[catalogId].itemIds, [101, GALA, 102]);
+    assert.equal(saved.notes[from], undefined);
+    assert.deepEqual(saved.issues[from], old.issues[from]);
+  }
+});
+
+test('a real old Gala reader backup restores twice and Undo restore and salvage use the same correction', () => {
+  const checked = validateBackup(oldGalaLibrary(galaSlots));
+  assert.equal(checked.ok, true);
+  const backup = JSON.stringify(exportBackup(checked.state));
+  const storage = memoryStorage({ [KEY]: JSON.stringify({ ...exportBackup(checked.state), writeToken: 'old-gala' }) });
+  const store = new Store({ storage });
+  store.load();
+  for (let index = 0; index < 2; index += 1) {
+    const result = store.restore(backup);
+    assert.equal(result.ok, true, JSON.stringify(result));
+    for (const [catalogId, from] of galaSlots) {
+      assert.deepEqual(store.state.lists[catalogId].itemIds, [101, GALA, 102]);
+      assert.equal(store.state.read[GALA], checked.state.read[from]);
+      assert.equal(store.state.read[from], undefined);
+    }
+    if (index === 0) {
+      assert.equal(store.undoRestore().ok, true);
+      assert.equal(store.state.notes[GALA], checked.state.notes[galaSlots[0][1]]);
+    }
+  }
+  const salvageStorage = memoryStorage({ [KEY]: backup });
+  const salvage = new Store({ storage: salvageStorage });
+  salvage.load();
+  assert.equal(salvage.salvage(), true);
+  const archiveKey = salvage.salvageKey;
+  assert.equal(salvage.restore(salvage.salvageRawAt(archiveKey)).ok, true);
+  assert.equal(salvageStorage.getItem(archiveKey), backup);
+  assert.equal(salvage.state.notes[GALA], checked.state.notes[galaSlots[0][1]]);
+});
 
 function itemFLibrary(holdings) {
   const lists = Object.create(null);

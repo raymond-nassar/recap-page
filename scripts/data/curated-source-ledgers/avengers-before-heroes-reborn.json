@@ -413,10 +413,10 @@
   "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "avengers-before-heroes-reborn",
       "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
@@ -3471,13 +3471,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "loki-reading-order",
@@ -3493,13 +3493,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Loki is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Loki is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Loki is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Loki is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -3520,13 +3520,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Marvel Fresh Start Avengers is a separate list that also reads 11 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Marvel Fresh Start Avengers is a separate list that also reads 11 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Marvel Fresh Start Avengers is a separate list that also reads 11 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Marvel Fresh Start Avengers is a separate list that also reads 11 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mephisto-reading-order",
@@ -3550,13 +3550,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Mephisto is a separate list that also reads 14 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Mephisto is a separate list that also reads 14 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Mephisto is a separate list that also reads 14 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Mephisto is a separate list that also reads 14 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -3574,13 +3574,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Moon Knight is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Moon Knight is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Moon Knight is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Moon Knight is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "namor-sub-mariner-reading-order",
@@ -3597,13 +3597,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Namor (Sub-Mariner) is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. Namor (Sub-Mariner) is one of the owner's own guides, so this needs the independent keep-both review.",
+        "proposedRationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Namor (Sub-Mariner) is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. Namor (Sub-Mariner) is one of the owner's own guides, so this needs the independent keep-both review.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Namor (Sub-Mariner) is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Avengers (2018) #7 to #12 and #32. Namor (Sub-Mariner) is one of the owner's own guides. This independent review checked the 7 shared ids against both current payloads and approves keep-both: they are part of the Avengers run the lead-up exists to read toward Heroes Reborn, and the Namor guide holds them for its own character reading, so removing them from either list would leave a gap in that list. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Namor (Sub-Mariner) is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Avengers (2018) #7 to #12 and #32. Namor (Sub-Mariner) is one of the owner's own guides. This independent review checked the 7 shared ids against both current payloads and approves keep-both: they are part of the Avengers run the lead-up exists to read toward Heroes Reborn, and the Namor guide holds them for its own character reading, so removing them from either list would leave a gap in that list. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3617,9 +3617,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
         "reportDigest": "c57a649fb1ac57f6b9c4049cd7080a914d9faf2527ce72a22e4d4fc74ff3dcc7"
       },
@@ -3638,9 +3638,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Loki is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Loki is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
         "reportDigest": "c57a649fb1ac57f6b9c4049cd7080a914d9faf2527ce72a22e4d4fc74ff3dcc7"
       },
@@ -3664,9 +3664,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Marvel Fresh Start Avengers is a separate list that also reads 11 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Marvel Fresh Start Avengers is a separate list that also reads 11 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
         "reportDigest": "c57a649fb1ac57f6b9c4049cd7080a914d9faf2527ce72a22e4d4fc74ff3dcc7"
       },
@@ -3693,9 +3693,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Mephisto is a separate list that also reads 14 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Mephisto is a separate list that also reads 14 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
         "reportDigest": "c57a649fb1ac57f6b9c4049cd7080a914d9faf2527ce72a22e4d4fc74ff3dcc7"
       },
@@ -3716,9 +3716,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Moon Knight is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Moon Knight is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
         "reportDigest": "c57a649fb1ac57f6b9c4049cd7080a914d9faf2527ce72a22e4d4fc74ff3dcc7"
       },
@@ -3738,13 +3738,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Avengers before Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Namor (Sub-Mariner) is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Avengers (2018) #7 to #12 and #32. Namor (Sub-Mariner) is one of the owner's own guides. This independent review checked the 7 shared ids against both current payloads and approves keep-both: they are part of the Avengers run the lead-up exists to read toward Heroes Reborn, and the Namor guide holds them for its own character reading, so removing them from either list would leave a gap in that list. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road to Heroes Reborn is a focused Modern Timeline stop leading into Heroes Reborn. Namor (Sub-Mariner) is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Avengers (2018) #7 to #12 and #32. Namor (Sub-Mariner) is one of the owner's own guides. This independent review checked the 7 shared ids against both current payloads and approves keep-both: they are part of the Avengers run the lead-up exists to read toward Heroes Reborn, and the Namor guide holds them for its own character reading, so removing them from either list would leave a gap in that list. No earlier owner approval exists for this pairing. This is stronger-model authority from the independent review, not the owner's approval.",
         "ledgerDigest": "a40c1721c57faacf4a5489a2bbc4df83ab4fc46b395db0aae6d165c8b18d0fdc",
         "reportDigest": "c57a649fb1ac57f6b9c4049cd7080a914d9faf2527ce72a22e4d4fc74ff3dcc7"
       }
     ],
-    "approvalDigest": "5e223b062563de20ffbb3136e7248bd3523f53b408d922334e5e733378683038"
+    "approvalDigest": "8ebd5c6ddb752abb515b70535849c29e3b682d085aebdda911f9cea6641f40e4"
   }
 }

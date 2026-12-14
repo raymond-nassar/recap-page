@@ -1,4 +1,4 @@
-# Doctor Doom before One World Under Doom: Issue-by-Issue Reading Checklist
+# The Road to One World Under Doom: Issue-by-Issue Reading Checklist
 
 Project-curated selection from [Comic Book Herald's One World Under Doom guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/), section The Road to One World Under Doom, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries. Positions 1 to 3 are Fantastic Four (2022) #7, #13 and #14, and position 5 is Avengers (2023) #19. Fantastic Four (2022) #28 at position 4 and The Amazing Spider-Man (2022) #61 at position 6 are not repeated because other timeline lists already read them. 4 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 

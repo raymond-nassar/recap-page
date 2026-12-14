@@ -1,14 +1,14 @@
 {
   "id": "krakoa-before-fall-of-the-house-of-x",
-  "name": "Krakoa before Fall of the House of X",
-  "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X. Two Hellfire Gala comics from the guide are left out until we can match each one to a single comic.",
+  "name": "Before the Fall",
+  "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X.",
   "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
   "sourceSection": "Fall of X Comics!",
   "sourceOrigin": "Project-curated selection from Comic Book Herald's Fall of X guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-13T11:58:56.415Z",
+  "generatedAt": "2026-12-13T17:48:44.667Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 27,
+  "count": 29,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
@@ -330,6 +330,107 @@
       "creators": [
         {
           "name": "Javier Garron",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 114387,
+      "title": "X-Men: Hellfire Gala Last Rites Infinity Comic (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/114387/x-men_hellfire_gala_last_rites_infinity_comic_2023_1",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": "2023-08-14T00:00:00+0000",
+      "mu": null,
+      "digitalId": null,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/64d4fb19c19f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": null,
+      "creators": [
+        {
+          "name": "Jim Towe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erick Arciniega",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Towe",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ],
+      "detailsRefused": true,
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "metadataSourceKind": "owner-external-supplement"
+    },
+    {
+      "issueId": 115803,
+      "title": "X-Men: Hellfire Gala (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1",
+      "seriesId": 36857,
+      "seriesName": "X-Men: Hellfire Gala (2023)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-10-30T00:00:00+0000",
+      "digitalId": 64741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/652ecad0e9d64",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 80,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Pina",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Luciano Vecchio",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Lolli",
+          "role": "penciler"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
           "role": "penciler"
         },
         {

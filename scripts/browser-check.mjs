@@ -4759,9 +4759,8 @@ const SCENARIOS = [
         && imported.first === 'X-Men: Messiah Complex (2007) #1'
         && imported.last === 'Immortal X-Men (2022) #13',
         JSON.stringify(imported));
-      t.check('import keeps the six researched gaps at their exact canonical positions',
+      t.check('import keeps the five researched gaps at their exact canonical positions',
         JSON.stringify(imported.gaps) === JSON.stringify([
-          { index: 237, issueId: -447689596, title: 'X-Men: Hellfire Gala (2023) #1' },
           { index: 240, issueId: -498022453, title: 'X-Men Unlimited Infinity Comic (2021) #101' },
           { index: 241, issueId: -514800072, title: 'X-Men Unlimited Infinity Comic (2021) #102' },
           { index: 242, issueId: -531577691, title: 'X-Men Unlimited Infinity Comic (2021) #103' },
@@ -12496,6 +12495,7 @@ const SCENARIOS = [
       const afterUndo = await readState(page);
       const names = Object.values(afterUndo?.lists ?? {}).map((l) => l.name);
       t.check('undo still puts the list back', names.includes(listName), JSON.stringify(names));
+      await galaRemovalUndo(page, t, 'list');
     },
   },
   {
@@ -24540,6 +24540,71 @@ async function seedRemovalFixture(page, saved = fixtureReadingState()) {
   await page.waitForSelector('#rows .row');
 }
 
+async function galaRemovalUndo(page, t, kind) {
+  const emma = -161133952;
+  const hope = -447689596;
+  const canonical = 115803;
+  const title = 'X-Men: Hellfire Gala (2023) #1';
+  const saved = fixtureReadingState();
+  const neighbors = LONG_ORDER.items.slice(0, 2);
+  saved.issues = Object.fromEntries([...neighbors, { issueId: emma, title }, { issueId: hope, title }]
+    .map((item) => [item.issueId, item]));
+  saved.read = { [emma]: 1700000000000, [hope]: 1700000000001 };
+  saved.notes = { [emma]: 'Same Gala note', [hope]: 'Same Gala note' };
+  saved.ratings = {};
+  saved.overrides = {};
+  saved.lists = Object.fromEntries([
+    ['fixture', 'emma-frost-reading-order', emma],
+    ['other', 'hope-summers-reading-order', hope],
+  ].map(([id, catalogId, from]) => [id, {
+    id, name: `Saved ${id}`, catalogId,
+    itemIds: [neighbors[0].issueId, from, neighbors[1].issueId],
+    collectedIn: { [from]: `${id} book` }, deferredIssueIds: [],
+  }]));
+  saved.listOrder = ['fixture', 'other'];
+  saved.active = 'fixture';
+  await open(page, '/?catalog=actual');
+  await page.evaluate((state) => {
+    localStorage.setItem('mrt.state.v2', JSON.stringify(state));
+    localStorage.setItem('mrt.settings', JSON.stringify({ covers: false, filter: 'all' }));
+  }, saved);
+  await open(page, '/?catalog=actual#/read/fixture?full=1');
+  await settleSeededState(page);
+  await page.waitForSelector(`#rows [data-key="${emma}"]`);
+  if (kind === 'list') await deleteActiveList(page);
+  else await removeFixtureIssue(page, emma);
+  await switchRemovalList(page, 'other');
+  await click(page, `#rows [data-act="read"][data-key="${hope}"]`);
+  await page.evaluate(() => { location.hash = '#/catalog'; });
+  await page.waitForSelector('#catalog-q', { visible: true });
+  await page.$eval('#catalog-q', (input) => {
+    input.value = 'Before the Fall';
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  const add = '#catalog-results [data-story="list:krakoa-before-fall-of-the-house-of-x"] [data-act="import"]';
+  await page.waitForSelector(add);
+  await click(page, add);
+  await page.waitForFunction(() => Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
+    .some((list) => list.catalogId === 'krakoa-before-fall-of-the-house-of-x'));
+  const merged = await readState(page);
+  t.check(`Gala ${kind} Undo: adding Krakoa settles both source identities while the buffer is held`,
+    merged.read[canonical] === saved.read[emma] && !merged.read[emma] && !merged.read[hope]
+    && merged.lists.other.itemIds.includes(canonical) && merged.notes[canonical] === 'Same Gala note');
+  if (kind === 'issue') await switchRemovalList(page, 'fixture');
+  await clickNoticeButton(page, kind === 'list' ? 'Undo removal' : 'Undo remove');
+  const restored = await readState(page);
+  t.check(`Gala ${kind} Undo: the original position and book return under the shared saved progress`,
+    JSON.stringify(restored.lists.fixture?.itemIds) === JSON.stringify([neighbors[0].issueId, canonical, neighbors[1].issueId])
+    && restored.lists.fixture.collectedIn[canonical] === 'fixture book'
+    && restored.read[canonical] === saved.read[emma] && !restored.read[emma]
+    && restored.notes[canonical] === 'Same Gala note' && !restored.notes[emma]);
+  if (kind === 'issue') {
+    const focus = await removalFocus(page);
+    t.check('Gala issue Undo focuses the visible canonical row', focus.visible && focus.act === 'read'
+      && focus.key === String(canonical), JSON.stringify(focus));
+  }
+}
+
 async function removeFixtureIssue(page, issueId) {
   const selector = `#rows [data-key="${issueId}"][data-act="remove"]`;
   await revealReadingControl(page, selector);
@@ -24791,6 +24856,7 @@ SCENARIOS.push(
         (await readState(page)).lists.fixture.itemIds.length === 0
         && !(await removalNotice(page)).buttons.includes('Undo remove')
         && !JSON.stringify(await readState(page)).includes('undo-remove'));
+      await galaRemovalUndo(page, t, 'issue');
       t.check('the removal journey has no page errors', errors.length === 0, errors.join(' / '));
     },
   },
@@ -26054,7 +26120,7 @@ async function runLongCollectionNavigation(page, t) {
     // owner-selected Critic's Picks lists add six more to the current era. Weapon X, Hulk: Future
     // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era. The 5.4.0 event
     // lead-ups add four to Fresh Start (Thor, both Venom lists and Skrulls) and Eternals to the current era.
-    // The eleven 2020s lead-ups (5.4.0) add Krakoa before X of Swords to Fresh Start and ten to the current era.
+    // The eleven 2020s lead-ups (5.4.0) add The Road to X of Swords to Fresh Start and ten to the current era.
     for (const [key, count, last] of [
       ['fresh-start', 24, 'king-in-black'], ['current', 61, 'avengers-armageddon'],
       ['early-modern', 21, 'operation-zero-tolerance'],

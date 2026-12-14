@@ -176,10 +176,10 @@
   "ledgerDigest": "8b4f706e28b1e30deb52f7c0ab578e5ad64c078109c1c2e7ec6a17db8efe2b73",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "spider-man-before-gang-war",
       "ledgerDigest": "8b4f706e28b1e30deb52f7c0ab578e5ad64c078109c1c2e7ec6a17db8efe2b73",
@@ -3201,13 +3201,13 @@
         "relationship": "candidate-subset",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
-        "proposedRationale": "Every comic in Spider-Man before Gang War is also in Amazing Spider-Man, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Gang War. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other.",
+        "proposedRationale": "Every comic in The Road to Gang War is also in Amazing Spider-Man, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Gang War. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Every comic in Spider-Man before Gang War is also in Amazing Spider-Man, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Gang War. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Amazing Spider-Man payload of 2144 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Every comic in The Road to Gang War is also in Amazing Spider-Man, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Gang War. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Amazing Spider-Man payload of 2144 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3230,13 +3230,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Every comic in Spider-Man before Gang War is also in Amazing Spider-Man, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Gang War. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Amazing Spider-Man payload of 2144 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Every comic in The Road to Gang War is also in Amazing Spider-Man, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Gang War. Progress is saved per comic, so a reader who finishes one finds the shared 10 comics already marked in the other. This independent review checked that all 10 lead-up ids are in the current Amazing Spider-Man payload of 2144 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
         "ledgerDigest": "8b4f706e28b1e30deb52f7c0ab578e5ad64c078109c1c2e7ec6a17db8efe2b73",
         "reportDigest": "68485107073fc15aa17c2a88a6cf10a61e34894aaaf76cc1a2111512030d20d2"
       }
     ],
-    "approvalDigest": "7f9216ba7aec07f064e5037142c7d27bfffb2aba7bd37ad2e865acfeb475ebce"
+    "approvalDigest": "0e465b3605a1f5fd152def0ed9452ec5b44125d70ad2820681ed7732b8b22bc0"
   }
 }

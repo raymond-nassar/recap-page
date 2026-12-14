@@ -573,3 +573,12 @@ for (const [issueId, number] of armageddonPairs) {
     assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=${issueId}`)), viewer(number));
   });
 }
+
+test('1821 the Last Rites Infinity Comic opens the viewer the owner supplied from its guide and saved identity', () => {
+  const fall = JSON.parse(readFileSync(new URL('../src/data/krakoa_before_fall_of_the_house_of_x.json', import.meta.url), 'utf8'));
+  const item = fall.items.find((issue) => issue.issueId === 114387);
+  assert.equal(item.identityEvidenceKind, 'owner-confirmed-identity');
+  assert.equal(appLinkFor(item), viewer(23332));
+  assert.equal(appLinkFor('114387'), viewer(23332));
+  assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=114387`)), viewer(23332));
+});

@@ -20,6 +20,7 @@ import {
   OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, releaseDateLabel,
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
+import { guardIdentityImport, identityConflicts } from '../lib/identityReconcile.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
 import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
@@ -557,7 +558,10 @@ export function createReadingView({
       });
       if (!yes) return;
       const deleted = { list, index: getState().listOrder.indexOf(id), wasActive: getState().active === id };
-      const { ok } = updateState((state) => deleteList(state, id));
+      const { ok } = updateState((state) => {
+        deleted.priorConflicts = identityConflicts(state);
+        return deleteList(state, id);
+      });
       if (!ok) return;
       offerUndoDelete(deleted);
     });
@@ -646,7 +650,7 @@ export function createReadingView({
 
   function undoDelete() {
     if (!lastDeleted) return;
-    const { list, index, wasActive } = lastDeleted;
+    const { list, index, wasActive, priorConflicts } = lastDeleted;
     // Refuse both an exact ID collision and a catalog-equivalent list. Restoring either would make
     // navigation choose between two lists that claim the same source order.
     const blocker = getState().lists[list.id] ?? listForCatalogId(getState(), list.catalogId);
@@ -655,8 +659,15 @@ export function createReadingView({
       notify('#app-report', `${list.name} was not put back: ${blocker.name} is in your library already.`, 'ok', UNDO_DELETE, null, dismissUndoDelete);
       return;
     }
-    const { ok } = updateState((state) => restoreList(state, list, { index, active: wasActive }));
-    if (!ok) {
+    let restored = null;
+    const { ok, state } = updateState((current) => {
+      const next = restoreList(current, list, { index, active: wasActive });
+      if (next === current) return current;
+      const guarded = guardIdentityImport(current, next, undefined, priorConflicts);
+      if (!guarded.conflict) restored = guarded.state.lists[list.id];
+      return guarded.state;
+    });
+    if (!ok || !restored || state.lists[list.id] !== restored) {
       notify('#app-report', `${list.name} could not be put back: that change could not be saved.`, 'error', UNDO_DELETE, {
         label: 'Try again',
         onClick: undoDelete,
@@ -1599,6 +1610,7 @@ export function createReadingView({
       const next = removeFromList(current, listId, issueId);
       removed = {
         listId, issueId, index,
+        priorConflicts: identityConflicts(current),
         title: current.issues[issueId]?.title ?? `Issue ${issueId}`,
         collectedIn: list.collectedIn?.[issueId],
         deferred: isDeferred(current, listId, issueId),
@@ -1630,8 +1642,10 @@ export function createReadingView({
     const { ok, state } = updateState((current) => {
       if (!removalContextMatches(removed, current)) return current;
       const next = restoreRemovedIssue(current, removed.listId, removed.issueId, removed);
-      if (next !== current) restored = next.lists[removed.listId];
-      return next;
+      if (next === current) return current;
+      const guarded = guardIdentityImport(current, next, undefined, removed.priorConflicts);
+      if (!guarded.conflict) restored = guarded.state.lists[removed.listId];
+      return guarded.state;
     });
     // Store repaints synchronously and can spend this record on success or foreign-state adoption.
     // Only an actual saved insertion proves success; the current global offer is not the result.
@@ -1644,7 +1658,7 @@ export function createReadingView({
     forgetRemoved(removed);
     const target = isCurrent() && activeListId() === removed.listId && $('#full').open
       ? [...$('#rows').querySelectorAll('[data-act="read"]')]
-        .find((control) => Number(control.dataset.key) === removed.issueId)
+        .find((control) => Number(control.dataset.key) === restored.itemIds[removed.index])
       : null;
     focusRemovalTarget(target);
     announce(`${removed.title} is back in ${restored.name}, in its original position.`);

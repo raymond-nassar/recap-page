@@ -5,13 +5,13 @@
     "provider": "project-curated",
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
     "retrievedAt": "2026-12-12",
-    "boundary": "Project-curated selection from Comic Book Herald's Fall of X guide, sections Before the Fall!, Orchis Strikes! and The Fall of X, retrieved 2026-12-12. Each source-occurrence number is the comic's position among those sections' issue-bearing entries, read in order. This list keeps the core thread: Immortal X-Men (2022) #11 to #18, X-Men (2021) #22, #23 and #25 to #29, Invincible Iron Man (2022) #7 to #13, the four X-Men: Before the Fall one-shots and Free Comic Book Day 2023: Avengers/X-Men. It leaves out the guide's other series and tie-ins. X-Men Red (2022) #11, #12 and #14 to #18 are not repeated because other timeline lists already read them. Positions 21 and 22 are open gaps. 27 exact issues are published.",
+    "boundary": "Project-curated selection from Comic Book Herald's Fall of X guide, sections Before the Fall!, Orchis Strikes! and The Fall of X, retrieved 2026-12-12. Each source-occurrence number is the comic's position among those sections' issue-bearing entries, read in order. This list keeps the core thread: Immortal X-Men (2022) #11 to #18, X-Men (2021) #22, #23 and #25 to #29, Invincible Iron Man (2022) #7 to #13, the four X-Men: Before the Fall one-shots, Free Comic Book Day 2023: Avengers/X-Men and X-Men: Hellfire Gala (2023) #1 with its Last Rites Infinity Comic. It leaves out the guide's other series and tie-ins. X-Men Red (2022) #11, #12 and #14 to #18 are not repeated because other timeline lists already read them. 29 exact issues are published.",
     "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
   },
   "counts": {
     "intendedPositions": 29,
-    "resolved": 27,
-    "gaps": 2,
+    "resolved": 29,
+    "gaps": 0,
     "repeats": 0
   },
   "sourceRows": [
@@ -135,6 +135,189 @@
       "seriesId": 37007,
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/107204/free_comic_book_day_2023_avengersx-men_2023_1",
       "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
+      "sourceSection": "Fall of X Comics! / Orchis Strikes!",
+      "sourceRangeReference": "X-Men: Hellfire Gala Last Rites Infinity Comic (2023)",
+      "selectedIssueId": 114387,
+      "resolvedIssueTitle": "X-Men: Hellfire Gala Last Rites Infinity Comic (2023) #1",
+      "seriesId": null,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/114387/x-men_hellfire_gala_last_rites_infinity_comic_2023_1",
+      "resolutionStatus": "exact",
+      "identityEvidenceKind": "owner-confirmed-identity",
+      "identityEvidence": {
+        "ownerIdentification": {
+          "actor": "raymond-nassar",
+          "date": "2026-12-13",
+          "statement": "Last Rites: [Viewer | Marvel Comics](https://www.marvelcomicsapp.com/viewer/23332)",
+          "readerLink": "https://www.marvelcomicsapp.com/viewer/23332",
+          "recordedAt": "https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7675893341"
+        },
+        "issueMatch": {
+          "authorityType": "stronger-model",
+          "authorityIdentity": "Recap Page 5.4.0 coordinator session fa2d5294",
+          "decidedAt": "2026-12-13",
+          "recordedAt": "https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7677296812",
+          "basis": "The owner identified the comic by name and reader link. The coordinator matched that exact title to marvel.com issue 114387 under the documented route for an owner-confirmed comic the metadata provider lacks. The reader link page was not fetched. The owner can reject 114387 in the pull request scope approval.",
+          "marvelIssuePage": {
+            "url": "https://www.marvel.com/comics/issue/114387/x-men_hellfire_gala_last_rites_infinity_comic_2023_1",
+            "title": "X-Men: Hellfire Gala Last Rites Infinity Comic (2023) #1",
+            "retrievedAt": "2026-12-13"
+          }
+        },
+        "failedLookups": [
+          {
+            "url": "https://marvel.emreparker.com/v1/search/issues?q=hellfire%20gala%20last%20rites&limit=100",
+            "scope": "Provider search with no matching record.",
+            "retrievedAt": "2026-12-13T06:51:22.169Z"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/search/issues?q=last%20rites%20infinity%20comic&limit=100",
+            "scope": "Provider search with no matching record.",
+            "retrievedAt": "2026-12-13T06:52:47.535Z"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/search/issues?q=hellfire%20gala%20infinity%20comic&limit=100",
+            "scope": "Provider search with no matching record.",
+            "retrievedAt": "2026-12-13T06:52:48.727Z"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/issues/114387",
+            "scope": "The marvel.com issue number returned HTTP 404.",
+            "retrievedAt": "2026-12-13"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/series/39211",
+            "scope": "The marvel.com series number returned HTTP 404.",
+            "retrievedAt": "2026-12-13"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/series/39211/issues?limit=100",
+            "scope": "The series issue listing returned HTTP 404.",
+            "retrievedAt": "2026-12-13"
+          }
+        ],
+        "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1821"
+      },
+      "externalMetadataSupplement": {
+        "kind": "owner-external-supplement",
+        "approvedBy": "raymond-nassar",
+        "approvedAt": "2026-12-13",
+        "retrievedAt": "2026-12-13",
+        "fields": {
+          "cover": {
+            "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/64d4fb19c19f9",
+            "ext": "jpg"
+          },
+          "onSale": "2023-08-14T00:00:00+0000",
+          "creators": [
+            {
+              "name": "Jim Towe",
+              "role": "cover artist"
+            },
+            {
+              "name": "Erick Arciniega",
+              "role": "cover artist"
+            },
+            {
+              "name": "Jim Towe",
+              "role": "penciler"
+            },
+            {
+              "name": "Steve Foxe",
+              "role": "writer"
+            }
+          ]
+        },
+        "sources": [
+          {
+            "kind": "marvel-issue-page",
+            "url": "https://www.marvel.com/comics/issue/114387/x-men_hellfire_gala_last_rites_infinity_comic_2023_1",
+            "fields": [
+              "cover"
+            ]
+          },
+          {
+            "kind": "marvel-fandom-wiki",
+            "url": "https://marvel.fandom.com/wiki/X-Men%3A_Hellfire_Gala_Last_Rites_Infinity_Comic_Vol_1_1?oldid=11339234",
+            "fields": [
+              "onSale",
+              "creators"
+            ]
+          }
+        ]
+      },
+      "missingFields": [
+        {
+          "field": "pageCount",
+          "source": "https://marvel.fandom.com/wiki/X-Men%3A_Hellfire_Gala_Last_Rites_Infinity_Comic_Vol_1_1?oldid=11339234",
+          "reason": "The pinned revision leaves its Pages field blank, so no page count is recorded."
+        }
+      ],
+      "coverHostCheck": {
+        "pageAddress": "https://cdn.marvel.com/u/prod/marvel/i/mg/a/10/64d4fb19c19f9",
+        "pinnedAddress": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/64d4fb19c19f9",
+        "checkedAt": "2026-12-13",
+        "method": "HEAD",
+        "bodyRead": false,
+        "files": [
+          {
+            "name": "portrait_uncanny.jpg",
+            "status": 200,
+            "contentType": "image/jpeg",
+            "contentLength": 33462,
+            "etag": "c1c2824678cf7dfaf4a8bbacb12bf8e9"
+          },
+          {
+            "name": "detail.jpg",
+            "status": 200,
+            "contentType": "image/jpeg",
+            "contentLength": 92350,
+            "etag": "0e276bd03a4ac74aef0e928a43b1af40"
+          }
+        ],
+        "result": "Both hosts answered with the same type, length, date and tag for each file."
+      }
+    },
+    {
+      "sourcePosition": 22,
+      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
+      "sourceSection": "Fall of X Comics! / Orchis Strikes!",
+      "sourceRangeReference": "X-Men: Hellfire Gala (2023) #1",
+      "selectedIssueId": 115803,
+      "resolvedIssueTitle": "X-Men: Hellfire Gala (2023) #1",
+      "seriesId": 36857,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1",
+      "resolutionStatus": "exact",
+      "editionDecision": {
+        "decidedBy": "raymond-nassar",
+        "decidedAt": "2026-12-13",
+        "recordedAt": "https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7675893341",
+        "decision": "The owner chose the standard comic, provider record 115803.",
+        "notChosen": [
+          {
+            "issueId": 106802,
+            "reason": "Its description begins \"The vertical, Infinity Comics edition of X-MEN: HELLFIRE GALA (2023) #1.\""
+          }
+        ],
+        "providerLookups": [
+          {
+            "url": "https://marvel.emreparker.com/v1/search/issues?q=x%20men%20hellfire%20gala%202023&limit=100",
+            "retrievedAt": "2026-12-13T06:51:23.341Z"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/issues/115803",
+            "retrievedAt": "2026-12-13"
+          },
+          {
+            "url": "https://marvel.emreparker.com/v1/issues/106802",
+            "retrievedAt": "2026-12-13"
+          }
+        ],
+        "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1821"
+      }
     },
     {
       "sourcePosition": 23,
@@ -325,6 +508,8 @@
     91743,
     107263,
     107204,
+    114387,
+    115803,
     101536,
     102235,
     107264,
@@ -342,47 +527,8 @@
     109787,
     109788
   ],
-  "resolvedVectorSha256": "521c4b1c9475a2531c43359b6f3eb561544f3b66323c9e49a9802ec8d37441b4",
-  "sourceGaps": [
-    {
-      "sourcePosition": 21,
-      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
-      "sourceSection": "Fall of X Comics! / Orchis Strikes!",
-      "sourceRangeReference": "X-Men: Hellfire Gala Last Rites Infinity Comic (2023)",
-      "status": "open",
-      "reason": "No single exact metadata record. Recorded provider searches found no matching record.",
-      "issue": "https://github.com/raymond-nassar/recap-page/issues/1821",
-      "providerQueries": [
-        {
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=hellfire%20gala%20last%20rites&limit=100",
-          "retrieved": "2026-12-13T06:51:22.169Z"
-        },
-        {
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=last%20rites%20infinity%20comic&limit=100",
-          "retrieved": "2026-12-13T06:52:47.535Z"
-        },
-        {
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=hellfire%20gala%20infinity%20comic&limit=100",
-          "retrieved": "2026-12-13T06:52:48.727Z"
-        }
-      ]
-    },
-    {
-      "sourcePosition": 22,
-      "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/fall-of-x/",
-      "sourceSection": "Fall of X Comics! / Orchis Strikes!",
-      "sourceRangeReference": "X-Men: Hellfire Gala (2023) #1",
-      "status": "open",
-      "reason": "No single exact metadata record. The provider returns 106802 and 115803 for this one comic, and no ID is chosen between them; see also https://github.com/raymond-nassar/recap-page/issues/563.",
-      "issue": "https://github.com/raymond-nassar/recap-page/issues/1821",
-      "providerQueries": [
-        {
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=x%20men%20hellfire%20gala%202023&limit=100",
-          "retrieved": "2026-12-13T06:51:23.341Z"
-        }
-      ]
-    }
-  ],
+  "resolvedVectorSha256": "2a3b6c8b165e91444230241c9ff47a1bd1d6086fc91590ff202b1fc2a1e04f20",
+  "sourceGaps": [],
   "repeats": [],
   "removals": [
     {
@@ -661,17 +807,17 @@
       "reason": "Left out of the selection the coordinator approved on 2026-12-12."
     }
   ],
-  "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
+  "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "krakoa-before-fall-of-the-house-of-x",
-      "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-      "candidateCount": 27,
+      "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+      "candidateCount": 29,
       "comparisonCount": 497,
       "comparisons": [
         {
@@ -1438,7 +1584,7 @@
         },
         {
           "orderId": "emma-frost-reading-order",
-          "sharedCount": 19,
+          "sharedCount": 20,
           "sharedIds": [
             "91742",
             "102232",
@@ -1447,6 +1593,7 @@
             "108969",
             "91743",
             "107263",
+            "115803",
             "101536",
             "107264",
             "101537",
@@ -1662,7 +1809,7 @@
         },
         {
           "orderId": "hope-summers-reading-order",
-          "sharedCount": 7,
+          "sharedCount": 8,
           "sharedIds": [
             "91742",
             "106445",
@@ -1670,6 +1817,7 @@
             "91743",
             "107263",
             "107204",
+            "115803",
             "101536"
           ],
           "relationship": "partial"
@@ -3725,12 +3873,12 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+      "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
     },
     "decisions": [
       {
         "orderId": "emma-frost-reading-order",
-        "sharedCount": 19,
+        "sharedCount": 20,
         "sharedIds": [
           "91742",
           "102232",
@@ -3739,6 +3887,7 @@
           "108969",
           "91743",
           "107263",
+          "115803",
           "101536",
           "107264",
           "101537",
@@ -3755,17 +3904,17 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hope-summers-reading-order",
-        "sharedCount": 7,
+        "sharedCount": 8,
         "sharedIds": [
           "91742",
           "106445",
@@ -3773,18 +3922,19 @@
           "91743",
           "107263",
           "107204",
+          "115803",
           "101536"
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-reading-order",
@@ -3803,13 +3953,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-destiny-of-x",
@@ -3828,13 +3978,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -3861,13 +4011,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-best-phoenix-comics",
@@ -3878,20 +4028,20 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
       {
         "orderId": "emma-frost-reading-order",
         "relationship": "partial",
-        "sharedCount": 19,
+        "sharedCount": 20,
         "sharedIds": [
           "91742",
           "102232",
@@ -3900,6 +4050,7 @@
           "108969",
           "91743",
           "107263",
+          "115803",
           "101536",
           "107264",
           "101537",
@@ -3916,16 +4067,16 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-        "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+        "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
       {
         "orderId": "hope-summers-reading-order",
         "relationship": "partial",
-        "sharedCount": 7,
+        "sharedCount": 8,
         "sharedIds": [
           "91742",
           "106445",
@@ -3933,16 +4084,17 @@
           "91743",
           "107263",
           "107204",
+          "115803",
           "101536"
         ],
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-        "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+        "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
       {
         "orderId": "iron-man-reading-order",
@@ -3962,11 +4114,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-        "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+        "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
       {
         "orderId": "krakoa-destiny-of-x",
@@ -3986,11 +4138,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-        "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+        "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -4018,11 +4170,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-        "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+        "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
       {
         "orderId": "marvels-best-phoenix-comics",
@@ -4034,13 +4186,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "66531ee8a7b04959c4776bea06e0090f247fc7c00f411c70fb8366a638faad56",
-        "reportDigest": "712aaa3b4bc3321a58bd6a3d9d5cffb905a59f3005c95bd9b111b13ee7dc24f4"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
+        "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       }
     ],
-    "approvalDigest": "0e89b80c972773332fdf82f8de0a3ac7d0d4fb86faf28776ff73318d6241f3dc"
+    "approvalDigest": "941e41b25537e733b1846b8fe0fcbf4a5a2980a822ba10fd513f8f543c780a05"
   }
 }

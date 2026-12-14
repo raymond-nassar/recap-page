@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "status": "approved-gap-delta",
+  "id": "emma-frost-reading-order",
+  "sourceApprovalBodyDigest": "827547eeb20ebd47247f168dbf944733108b2b1855600a7411ca9718f30b531c",
+  "transitionLedgerDigest": "8918064db250f91266a7a368303b0b384c08df56448b3ef4ac74d59a5d13804d",
+  "packetDigest": "6089b8d56105f1db31364e89e900c31b61b14d9e86932f29d73605366165c713",
+  "mappingDigest": "edfc07544745feabce8c568c0e420aaf93bf1d7f0d5404a71edb1dfed688bf91",
+  "approvedMappingFileSha256": "a88fcda27657e757d54d2da7d9c670cd3d9cde576bbf99ade69aad912eaa1544",
+  "authoringReportFileSha256": "d59fdd247416ab851b5649dbd119fc066d2757b668b113af3b32545e62469a8e",
+  "completeCatalogReportFileSha256": "d59fdd247416ab851b5649dbd119fc066d2757b668b113af3b32545e62469a8e",
+  "relationshipReportDigest": "64b6ec226390d0159dce46ab7215a89c4c74632f4678778316b913e4c8912ef2",
+  "relationshipApprovalDigest": "fdf5b04f44ff0f1b730dbc429327862f7006bb9681c6721aa9b32d725a89e4a7",
+  "payloadSha256": "ae28ab2834fde10b4481e7369dd402c9ab8bef2f9d7fc811b61b5d3a1326b57c",
+  "checklistSha256": "47a98770973f60bd3e6a8c0f935670941dffe9354e3721ef57736f040fb4e582",
+  "vectorDigest": "2f6576f1474470e907afedef4d879bcd64bfac9569cc85921585046c49a39fea",
+  "replacements": [
+    {
+      "index": 778,
+      "sourcePosition": 788,
+      "previousIssueId": -161133952,
+      "previousSourceIssueReference": "X-Men: Hellfire Gala (2023) #1",
+      "issueId": 115803,
+      "metadataBodySha256": "71ac3903e143e657a5c952bcff66fdd17b8282905f5e2fc050249638b72b0f06"
+    }
+  ],
+  "planDigest": "d5c0a976c92ca76c80ebb30f6e08caba2b4a6e5a72e70ed73b67d609acb729e7"
+}

@@ -11,6 +11,9 @@ import {
 } from '../scripts/lib/gcd-issue-records.mjs';
 import { assertMappingMatchesPacketOccurrences } from '../scripts/lib/cbh-inventory.mjs';
 import { addIssuesToList, createEmptyState, createList, mergeIssueMetadata } from '../src/js/lib/model.js';
+import { parseChecklist } from '../src/js/lib/markdown.js';
+import { curatedLedgerSupplements } from '../scripts/vendor-orders.mjs';
+import { curatedLedgerDigestFor } from '../scripts/lib/owner-guide.mjs';
 
 const ID = 'captain-america-2025-our-secret-wars';
 const json = async (name) => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
@@ -193,4 +196,40 @@ test('the delivery contract holds a supplemented comic to exactly what its mappi
   await assert.rejects(tampered((item) => { item.cover = { ...item.cover, path: `${item.cover.path}0` }; }));
   await assert.rejects(tampered((item) => { delete item.metadataSourceKind; }));
   await assert.rejects(tampered((item) => { item.pageCount = 40; }));
+});
+
+// A curated list has no owner mapping, so its reviewed ledger row carries the supplement (#1821).
+test('a curated ledger supplies details only to the one owner-confirmed line its intact digest names', async () => {
+  const FALL = 'krakoa-before-fall-of-the-house-of-x';
+  const ledger = await json(`scripts/data/curated-source-ledgers/${FALL}.json`);
+  const checklist = await readFile(new URL(`../src/data/orders/${FALL}.md`, import.meta.url), 'utf8');
+  const { entries } = parseChecklist(checklist, { legacyIdentityKeys: true });
+  const row = ledger.sourceRows.find((candidate) => candidate.externalMetadataSupplement);
+  assert.equal(row.selectedIssueId, 114387);
+  const supplied = curatedLedgerSupplements(FALL, ledger, entries);
+  assert.deepEqual([...supplied.keys()], ['114387']);
+  assert.deepEqual(supplied.get('114387'), supplementItemFields(row));
+  const item = (await json('src/data/krakoa_before_fall_of_the_house_of_x.json')).items
+    .find((candidate) => candidate.issueId === 114387);
+  assert.deepEqual(item, { ...item, ...supplementItemFields(row), mu: null, digitalId: null, detailsRefused: true });
+  assert.equal(curatedLedgerSupplements(FALL, null, entries).size, 0);
+
+  const resealed = (change) => {
+    const copy = structuredClone(ledger);
+    change(copy);
+    copy.ledgerDigest = curatedLedgerDigestFor(copy);
+    return copy;
+  };
+  const stale = structuredClone(ledger);
+  stale.sourceRows.find((candidate) => candidate.selectedIssueId === 114387)
+    .externalMetadataSupplement.fields.onSale = '2023-08-15T00:00:00+0000';
+  assert.throws(() => curatedLedgerSupplements(FALL, stale, entries), /intact digest/);
+  assert.throws(() => curatedLedgerSupplements('krakoa-before-inferno', ledger, entries), /intact digest/);
+  const unmarked = parseChecklist(checklist.replace(' <!-- mrt:identity-evidence=owner-confirmed-identity -->', ''),
+    { legacyIdentityKeys: true }).entries;
+  assert.throws(() => curatedLedgerSupplements(FALL, ledger, unmarked), /one owner-confirmed checklist line/);
+  const moved = resealed((copy) => { copy.sourceRows.find((r) => r.selectedIssueId === 114387).sourcePosition = 22; });
+  assert.throws(() => curatedLedgerSupplements(FALL, moved, entries), /one owner-confirmed checklist line/);
+  const twice = resealed((copy) => { copy.sourceRows.push(structuredClone(row)); });
+  assert.throws(() => curatedLedgerSupplements(FALL, twice, entries), /one owner-confirmed checklist line/);
 });
