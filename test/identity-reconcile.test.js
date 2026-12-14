@@ -360,6 +360,7 @@ test('a copied legacy source label blocks a duplicate corrected import before an
   assert.deepEqual([...identityConflicts(after, options)], [`${OLD}|${PROVIDER}`]);
   const guarded = guardIdentityImport(before, imported, options);
   assert.equal(guarded.conflict, true);
+  assert.equal(guarded.comic, before.issues[OLD].title, 'the refusal can name the conflicting comic (#1831)');
   assert.equal(guarded.state, before);
   assert.equal(guarded.state.lists.bridge, undefined, 'the refused import never leaves a list shell');
   assert.deepEqual(guarded.state, before, 'the saved in-memory state is unchanged');

@@ -279,7 +279,7 @@ export function createDataView({
       field: nodes.apiBase,
       reportId: 'api-report',
       reportError: (message) => notify('#api-report', message, 'error'),
-      invalidMessage: 'Enter a complete metadata API URL.',
+      invalidMessage: 'Enter a full address starting with https://',
     });
     nodes.apiBase.value = getApiBase();
     nodes.optCovers.addEventListener('change', (e) => onSetCovers(e.target.checked));
@@ -430,7 +430,7 @@ export function createDataView({
       e.preventDefault();
       const value = nodes.apiBase.value.trim().replace(/\/+$/, '');
       if (!isAllowedApiBase(value)) {
-        apiValidation.fail('That API URL is not usable: use https, or http against a loopback address.');
+        apiValidation.fail('Use an address that starts with https://');
         return;
       }
       onApiBaseSubmit(value);

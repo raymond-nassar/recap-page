@@ -1505,13 +1505,13 @@ export function restoreRemovedIssue(state, listId, issueId, { index, collectedIn
 
 function normalizeDeferredIds(value, itemIds) {
   if (value === undefined) return [];
-  if (!Array.isArray(value)) throw new Error('Deferred issue IDs must be an array.');
-  if (value.length > MAX_ISSUES) throw new Error(`A list cannot declare more than ${MAX_ISSUES} deferred issue IDs.`);
+  if (!Array.isArray(value)) throw new Error("A saved list's skipped comics can't be read.");
+  if (value.length > MAX_ISSUES) throw new Error('A saved list has too many skipped comics.');
   const members = new Set(itemIds);
   const deferred = new Set();
   for (const id of value) {
     if (!Number.isInteger(id) || id === 0 || !members.has(id)) {
-      throw new Error('Every deferred issue ID must be a nonzero integer belonging to its Reading List.');
+      throw new Error("A saved list skips a comic it doesn't have.");
     }
     deferred.add(id);
   }

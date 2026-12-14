@@ -1380,6 +1380,19 @@ test('import lets each curated item speak for itself rather than asserting metad
   );
 });
 
+// #1831: a refusal for two saved copies of one comic read "could not be saved", which is the
+// storage-failure sentence, so the reader had no reason and no next step. Source text for the same
+// reason as the checks above.
+test('an import refused for a conflicting comic names the comic instead of reporting a save failure', () => {
+  const main = readFileSync(join(ROOT, 'src', 'js', 'main.js'), 'utf8');
+  const body = main.slice(main.indexOf('async function importCurated('), main.indexOf('// ------------------------------------------------------------------ progress'));
+  assert.ok(body.length > 0, 'importCurated is no longer where this check looks for it');
+  assert.ok(body.includes("`${order.name} wasn't added. ${guarded.comic} is saved as two copies that don't match. Remove one, then try again.`"));
+  assert.ok(body.includes("`${order.name} wasn't added. ${comic} uses the same number as another saved comic.`"));
+  const refuse = body.slice(body.indexOf('const refuseConflict'), body.indexOf('return null;', body.indexOf('const refuseConflict')));
+  assert.match(refuse, /notify\(report, refusal, 'error', importKey\)/);
+});
+
 // ------------------------------------------------- a refusal is not a thing still to be tried
 
 // Two absences had been one. An issue holding no metadata was called "pending" whether nobody had

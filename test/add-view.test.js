@@ -142,7 +142,7 @@ test('the import page and CBL flow carry every approved string', () => {
   const page = html.replace(/\s+/g, ' ');
   for (const text of [
     'Import a Reading List', 'Choose a .cbl file', 'Or paste your reading list below.',
-    'Recap Page reads the file on this device. If you&#39;ve turned on cloud backup, the list and any unfinished import can be included in your backup.',
+    'Recap Page reads the file on this device. Complete and cloud backups include it and any unfinished import.',
   ]) assert.ok(page.includes(text) || page.includes(text.replace('&#39;', "'")), `index.html lacks ${text}`);
   const code = add.replace(/\\'/g, "'");
   for (const text of [
@@ -152,7 +152,13 @@ test('the import page and CBL flow carry every approved string', () => {
     'The details from this search could be wrong. Check them before choosing a comic.',
     'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.',
     'The search stopped at its limit. You can still review the matches it found.',
-    'The search stopped before it finished. You can still review any matches it found.',
+    "Search couldn't finish and found no matches. Try again later.",
+    "Search couldn't finish. You can still review the matches it found.",
+    "Comic search couldn't finish. Try again later.",
+    'No match found. It may be listed under another title.',
+    'Adding to: new list',
+    "Yes adds exact matches from the app's reading lists for you. No lets you pick every match.",
+    'It stays until you discard it. Complete and cloud backups include it. For other backups, download it in Backup & settings.',
     'No matches found. Your import is unchanged.',
     'Search for more comics', 'Pick the right comic', 'This one', 'Cancel search',
     'Does this reading list contain only Marvel comics?', 'Yes, only Marvel comics', 'No, or I\'m not sure',

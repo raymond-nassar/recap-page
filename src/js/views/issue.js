@@ -78,7 +78,7 @@ export function createIssueView({
       nodes.status.textContent = activeRoute?.issueId < 0
         ? 'This local comic is no longer in saved data or the bundled order named by the link.'
         : result?.failure === 'not-found'
-          ? 'The metadata service has no details for this comic. Your saved lists and progress are unchanged.'
+          ? 'Comic search has no details for this comic.'
           : retryable
             ? 'Comic details could not be loaded. Check your connection or try again shortly. Your saved lists and progress are unchanged.'
             : 'Comic details could not be loaded. Your saved lists and progress are unchanged.';
