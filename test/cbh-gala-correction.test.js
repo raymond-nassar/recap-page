@@ -57,7 +57,10 @@ test('Gala overlap reports use the same corrected library in both directions', a
   for (const [id, peers] of [[emma, []], [hope, [`scripts/data/cbh-mappings/${emma}.json`]]]) {
     const stored = read(`scripts/data/cbh-overlaps/${id}.json`);
     const actual = await buildReportForMapping(`scripts/data/cbh-mappings/${id}.json`, peers, {
-      excludedOrderIds: [],
+      // The eight Comic Book Reading Orders events and Avengers by Kurt Busiek (5.4.0) came later.
+      excludedOrderIds: ['infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage',
+        'siege-of-darkness', 'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro',
+        'avengers-by-kurt-busiek'],
     });
     assert.deepEqual(stored, actual);
     const other = id === emma ? hope : emma;
