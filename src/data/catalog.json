@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:20:19.732Z",
+  "generatedAt": "2026-12-13T20:25:32.028Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -1788,7 +1788,7 @@
     {
       "id": "venom-before-absolute-carnage",
       "file": "venom_before_absolute_carnage.json",
-      "name": "Venom before Absolute Carnage",
+      "name": "Road To Absolute Carnage",
       "description": "Eddie Brock uncovers the symbiotes' past as a Carnage cult begins to gather. Follow the early part of his story before Absolute Carnage.",
       "type": "event",
       "depth": "essential",
@@ -2328,7 +2328,7 @@
     {
       "id": "avengers-before-heroes-reborn",
       "file": "avengers_before_heroes_reborn.json",
-      "name": "Avengers before Heroes Reborn",
+      "name": "Road to Heroes Reborn",
       "description": "The Avengers defend Earth while the Squadron Supreme of America rises as a rival team. Follow their story up to Heroes Reborn.",
       "type": "event",
       "depth": "essential",
@@ -2568,7 +2568,7 @@
     {
       "id": "doctor-strange-before-the-death-of-doctor-strange",
       "file": "doctor_strange_before_the_death_of_doctor_strange.json",
-      "name": "Doctor Strange before The Death of Doctor Strange",
+      "name": "Prelude to The Death of Doctor Strange",
       "description": "Catch up with Stephen Strange's solo stories from the years before his death, ending with his return to surgery in Surgeon Supreme.",
       "type": "event",
       "depth": "essential",
@@ -2665,7 +2665,7 @@
     {
       "id": "krakoa-before-inferno",
       "file": "krakoa_before_inferno.json",
-      "name": "Krakoa before Inferno",
+      "name": "The Road to X-Men Inferno",
       "description": "Mystique wants Destiny back, and Krakoa's leaders refuse. Follow that feud and Emma Frost's plans before Inferno.",
       "type": "event",
       "depth": "essential",
@@ -2766,7 +2766,7 @@
     {
       "id": "daredevil-before-devils-reign",
       "file": "daredevil_before_devils_reign.json",
-      "name": "Daredevil before Devil's Reign",
+      "name": "The Road to Devil's Reign",
       "description": "Matt Murdock tries to make things right while Mayor Wilson Fisk tightens his grip on New York. Follow Daredevil (2019) and its 2020 annual up to Devil's Reign.",
       "type": "event",
       "depth": "essential",
@@ -3240,7 +3240,7 @@
     {
       "id": "spider-man-and-madelyne-pryor-before-dark-web",
       "file": "spider_man_and_madelyne_pryor_before_dark_web.json",
-      "name": "Spider-Man and Madelyne Pryor before Dark Web",
+      "name": "The Road to Dark Web",
       "description": "Ben Reilly takes over as Spider-Man, and Madelyne Pryor returns to challenge the Hellions. Follow both stories, and Peter Parker's return, up to Dark Web.",
       "type": "event",
       "depth": "essential",
@@ -3524,7 +3524,7 @@
     {
       "id": "spider-man-before-gang-war",
       "file": "spider_man_before_gang_war.json",
-      "name": "Spider-Man before Gang War",
+      "name": "The Road to Gang War",
       "description": "Read the Amazing Spider-Man issues just before Gang War, from Armed and Dangerous to Spider-Man's First Hunt.",
       "type": "event",
       "depth": "essential",
@@ -3985,8 +3985,8 @@
     {
       "id": "krakoa-before-fall-of-the-house-of-x",
       "file": "krakoa_before_fall_of_the_house_of_x.json",
-      "name": "Krakoa before Fall of the House of X",
-      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X. Two Hellfire Gala comics from the guide are left out until we can match each one to a single comic.",
+      "name": "Before the Fall",
+      "description": "Orchis prepares its attack on Krakoa, then strikes at the 2023 Hellfire Gala. Follow the mutants' fight up to Fall of the House of X.",
       "type": "event",
       "depth": "partial",
       "storyTypes": [
@@ -4002,9 +4002,11 @@
         "Gerry Duggan",
         "Kieron Gillen"
       ],
-      "count": 27,
+      "count": 29,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
+      "ownerConfirmedIdentityCount": 1,
+      "ownerSupplementedCount": 1,
       "collections": 0,
       "characters": [
         "X-Men",
@@ -4034,7 +4036,7 @@
       "sourceSection": "Fall of X Comics!",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Fall of X guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T11:58:56.415Z"
+      "updatedAt": "2026-12-13T17:48:44.667Z"
     },
     {
       "id": "fall-house-x-rise-powers-x",
@@ -4536,7 +4538,7 @@
     {
       "id": "blade-and-moon-knight-before-blood-hunt",
       "file": "blade_and_moon_knight_before_blood_hunt.json",
-      "name": "Blade and Moon Knight before Blood Hunt",
+      "name": "The Road to Blood Hunt",
       "description": "Follow Blade, his daughter Bloodline and Moon Knight as the vampire threat grows. The list ends with Doctor Strange and Avengers issues that lead into Blood Hunt.",
       "type": "event",
       "depth": "essential",
@@ -4989,7 +4991,7 @@
     {
       "id": "doctor-doom-before-one-world-under-doom",
       "file": "doctor_doom_before_one_world_under_doom.json",
-      "name": "Doctor Doom before One World Under Doom",
+      "name": "The Road to One World Under Doom",
       "description": "Read four Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
       "type": "event",
       "depth": "essential",
@@ -6153,7 +6155,7 @@
     {
       "id": "krakoa-before-x-of-swords",
       "file": "krakoa_before_x_of_swords.json",
-      "name": "Krakoa before X of Swords",
+      "name": "The Road to X of Swords",
       "description": "Read House of X and Powers of X, where mutants build a nation on Krakoa, then three stories that set up X of Swords.",
       "type": "event",
       "depth": "essential",
@@ -6438,7 +6440,7 @@
         "marvel-knights-to-planet-x-42"
       ],
       "count": 793,
-      "placeholderCount": 2,
+      "placeholderCount": 1,
       "emptyRecordCount": 0,
       "collections": 165,
       "characters": [
@@ -6470,7 +6472,7 @@
       "source": "https://www.comicbookherald.com/emma-frost-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-16T16:03:06.010Z"
+      "updatedAt": "2026-12-13T20:25:32.028Z"
     },
     {
       "id": "doctor-octopus-otto-octavius-reading-order",
@@ -9837,7 +9839,7 @@
         "messiah-complex"
       ],
       "count": 261,
-      "placeholderCount": 6,
+      "placeholderCount": 5,
       "emptyRecordCount": 0,
       "collections": 54,
       "characters": [
@@ -9873,7 +9875,7 @@
       "source": "https://www.comicbookherald.com/hope-summers-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-29T01:17:10.187Z"
+      "updatedAt": "2026-12-13T20:25:32.028Z"
     },
     {
       "id": "question-of-the-week-do-you-have-a-hulk-reading-order",
@@ -21305,7 +21307,7 @@
       "id": "hercules-before-chaos-war",
       "file": "hercules_before_chaos_war.json",
       "name": "Hercules before Chaos War",
-      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power. The guide's \"Siege of Olympus Prologue\" is left out until we can confirm which comic it means.",
+      "description": "Hercules and Amadeus Cho face rival gods on the road to Chaos War, ending with Prince of Power.",
       "type": "event",
       "depth": "partial",
       "storyTypes": [
@@ -21321,7 +21323,7 @@
         "Fred Van Lente",
         "Greg Pak"
       ],
-      "count": 31,
+      "count": 32,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -21354,7 +21356,7 @@
       "source": "https://www.comicbookherald.com/hercules-marvel-reading-order/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Hercules guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T05:57:17.806Z"
+      "updatedAt": "2026-12-13T20:00:12.807Z"
     },
     {
       "id": "chaos-war",

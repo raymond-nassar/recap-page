@@ -589,6 +589,19 @@ When a plan replaces a slot with a metadata provider issue rather than a service
 each replacement's receipt from it and refuses the run when a receipt is missing or its bytes
 differ from the plan. The option is refused on every other authoring route.
 
+The Emma Frost route replaces source position 788 only, with no peers. The Hope Summers route
+replaces source position 241 only, with Emma Frost's corrected mapping as its one peer, because both
+slots take the same X-Men: Hellfire Gala (2023) #1 record. Project Emma Frost first: a peer's
+published list must already match its mapping. Both replace a slot with a provider issue, so both
+need the receipts folder:
+
+```text
+node scripts/author-cbh-packet.mjs --only=emma-frost-reading-order --include-later --wolverine-gap-delta=<reviewed-plan-sha256> --metadata-cache=<directory>
+node scripts/author-cbh-packet.mjs --only=hope-summers-reading-order --include-later --peer=emma-frost-reading-order --wolverine-gap-delta=<reviewed-plan-sha256> --metadata-cache=<directory>
+```
+
+Their plans live at `scripts/data/cbh-source-ledgers/<guide id>-identity-correction-v1/gap-delta-plan.json`.
+
 A local source can be a partition parent. Give it a `partitionFile`, set `catalog` to `false`,
 and keep the checked ledger under `scripts/data`. Before writing anything, the vendor validates
 source-position coverage, the pinned parent issue vector, child metadata, derived years, path order

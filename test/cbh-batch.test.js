@@ -1780,6 +1780,12 @@ test('Wolverine gap delta rejects incomplete peer scope and cannot reuse the his
   await assert.rejects(authorPacket(['runaways-reading-order'], {
     wolverineGapDeltaDigest: digest, includeLater: true,
   }), /one reviewed gap-delta guide/);
+  await assert.rejects(authorPacket(['emma-frost-reading-order'], {
+    wolverineGapDeltaDigest: digest, includeLater: true, peerIds: ['hope-summers-reading-order'],
+  }), /exact approved successor peer set/);
+  await assert.rejects(authorPacket(['hope-summers-reading-order'], {
+    wolverineGapDeltaDigest: digest, includeLater: true,
+  }), /exact approved successor peer set/);
 });
 
 test('gap delta CLI forwards one metadata cache and refuses it on any other route', async () => {

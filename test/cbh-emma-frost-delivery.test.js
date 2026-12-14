@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/author-cbh-packet.mjs';
 import {
@@ -9,6 +8,7 @@ import {
 } from '../scripts/lib/cbh-inventory.mjs';
 
 import { historicalAgathaLibrarySnapshot } from './helpers/agatha-historical-library.mjs';
+import { readBeforeGala } from './helpers/gala-correction-history.mjs';
 import { parseCatalog, searchCatalog } from '../src/js/lib/catalog.js';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import {
@@ -18,7 +18,7 @@ import {
 } from './helpers/reading-choice-history.mjs';
 
 const id = 'emma-frost-reading-order';
-const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
+const readJson = async (file) => JSON.parse(await readBeforeGala(file));
 const packet = await readJson(`scripts/data/cbh-packets/${id}.json`);
 const mapping = await readJson(`scripts/data/cbh-mappings/${id}.json`);
 const ledger = await readJson(`scripts/data/cbh-source-ledgers/${id}.json`);
@@ -167,7 +167,7 @@ test('Emma relationship approval regenerates against its reviewed source-manifes
 
 test('Emma publishes the complete canonical vector and linked source credit under both character names', async () => {
   const payload = await readJson('src/data/emma_frost_reading_order.json');
-  const markdown = await readFile(`src/data/orders/${id}.md`, 'utf8');
+  const markdown = await readBeforeGala(`src/data/orders/${id}.md`);
   assert.equal(markdown.replace(/\r\n/g, '\n'), buildMarkdown(mapping));
   const parsed = parseChecklist(markdown);
   assert.equal(parsed.entries.length, 791);

@@ -1,4 +1,4 @@
-# Venom before Absolute Carnage: Issue-by-Issue Reading Checklist
+# Road To Absolute Carnage: Issue-by-Issue Reading Checklist
 
 Project-curated selection from [Comic Book Herald's Absolute Carnage guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/absolute-carnage-reading-order/), section Road To Absolute Carnage, part Venom by Donny Cates and Ryan Stegman, retrieved 2026-12-12. Each source-occurrence number is the comic's position among that part's issue-bearing entries. The part then points to War of the Realms, whose checklist already reads Venom (2018) #13 to #15, and ends with Venom (2018) #16 and Web of Venom: Funeral Pyre #1 at positions 19 and 20, which are left out here because they follow War of the Realms; adding them to the start of the Absolute Carnage checklist is tracked in [#1815](https://github.com/raymond-nassar/recap-page/issues/1815). Positions 1 to 18 are kept. 18 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 

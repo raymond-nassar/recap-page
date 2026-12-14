@@ -35,6 +35,7 @@ import { beforeUltimateSelectionIssueIds } from './ultimate-spider-man-selection
 import { beforeHickmanInterleaveIssueIds, beforeThorCorrectionIssueIds } from './reading-list-correction-history.mjs';
 import { beforeIronManCoverCatalogEntry, beforeIronManCoverPayloadText } from './iron-man-cover-history.mjs';
 import { beforeXmenFirstClassIssueIds } from './xmen-first-class-history.mjs';
+import { beforeGalaCatalogEntry, beforeGalaIssueIds, beforeGalaText } from './gala-correction-history.mjs';
 import { beforeTieInIssueIds, beforeTieInManifest } from './mcu-tie-in-history.mjs';
 import {
   beforeUltimateIntroCatalogEntry, beforeUltimateIntroEntry, beforeUltimateIntroIssueIds,
@@ -202,6 +203,7 @@ export function historicalReadingChoiceManifest(manifest) {
 }
 
 export function historicalReadingChoiceIssueIds(id, currentIds) {
+  currentIds = beforeGalaIssueIds(id, currentIds);
   currentIds = beforePublishedCorrectionIssueIds(id, beforeVenomChaptersIssueIds(id, currentIds));
   if (id === 'ultimate-marvel-intro') return beforeUltimateIntroIssueIds(currentIds);
   if (id === 'xmen-claremont') return beforeXmenFirstClassIssueIds(currentIds);
@@ -343,6 +345,7 @@ export function capturedReviewLibraryDigest(orders, expectedDigest) {
 }
 
 export function historicalReadingChoiceCatalogEntry(entry) {
+  entry = beforeGalaCatalogEntry(entry);
   entry = beforeDeadpoolAdditionsCatalogEntry(depthRevisions.undoEntry(beforePublishedCorrectionCatalogEntry(
     beforeVenomChaptersCatalogEntry(entry))));
   entry = beforeUltimateIntroCatalogEntry(entry);
@@ -381,7 +384,8 @@ export async function historicalReadingChoicePayloadText(file) {
   }
   let text = beforeDeadpoolAdditionsPayloadFileText(payloadFile,
     beforePublishedCorrectionText(path.relative(root, sourcePath),
-      beforeVenomChaptersPayloadFileText(payloadFile, await readFile(sourcePath, 'utf8'))));
+      beforeVenomChaptersPayloadFileText(payloadFile,
+        beforeGalaText(sourcePath, await readFile(sourcePath, 'utf8')))));
   text = beforeIronManCoverPayloadText(payloadFile, beforeWolverineCorrectionPayloadText(payloadFile, text));
   if (payloadFile === 'amazing_spider_man_reading_order_modern_marvel_era.json') {
     text = beforeAmazingSpiderManSupplementPayloadText(text);
@@ -435,7 +439,8 @@ export async function loadBeforeAmazingSpiderManSupplementLibrary(currentManifes
     const file = entry.out || `${entry.id}.json`;
     if (path.basename(file) !== file) throw new Error(`Unsafe historical payload filename: ${file}`);
     const payload = JSON.parse(await readFile(path.join(root, 'src', 'data', file), 'utf8'));
-    const current = beforePublishedCorrectionIssueIds(entry.id, beforeVenomChaptersIssueIds(entry.id, issueIdsFromValue(payload)));
+    const current = beforePublishedCorrectionIssueIds(entry.id,
+      beforeVenomChaptersIssueIds(entry.id, beforeGalaIssueIds(entry.id, issueIdsFromValue(payload))));
     const ids = beforeTieInIssueIds(entry.id, entry.id === deadpoolGuideId
       ? beforeDeadpoolAdditionsIssueIds(current) : current);
     const issueIds = entry.id === 'xmen-claremont' ? beforeXmenFirstClassIssueIds(ids)
@@ -466,7 +471,8 @@ export async function loadBeforeWolverineCorrectionLibrary() {
     const file = entry.out || `${entry.id}.json`;
     if (path.basename(file) !== file) throw new Error(`Unsafe historical payload filename: ${file}`);
     const payload = JSON.parse(await readFile(path.join(root, 'src', 'data', file), 'utf8'));
-    const current = beforePublishedCorrectionIssueIds(entry.id, beforeVenomChaptersIssueIds(entry.id, issueIdsFromValue(payload)));
+    const current = beforePublishedCorrectionIssueIds(entry.id,
+      beforeVenomChaptersIssueIds(entry.id, beforeGalaIssueIds(entry.id, issueIdsFromValue(payload))));
     const ids = beforeTieInIssueIds(entry.id, entry.id === deadpoolGuideId
       ? beforeDeadpoolAdditionsIssueIds(current) : current);
     const issueIds = entry.id === 'xmen-claremont' ? beforeXmenFirstClassIssueIds(ids)
@@ -484,7 +490,17 @@ export async function loadBeforeWolverineCorrectionLibrary() {
 
 export async function buildHistoricalReadingChoiceReport(mappingPath, peerPaths = [], options = {}) {
   const library = await loadHistoricalReadingChoiceLibrary(options);
-  return buildReportForMapping(mappingPath, peerPaths, {
+  const historicalPath = async (file) => {
+    const text = await readFile(file, 'utf8');
+    const earlier = beforeGalaText(file, text);
+    if (earlier === text) return file;
+    const dir = await mkdtemp(path.join(os.tmpdir(), 'gala-mapping-history-'));
+    tempDirs.add(dir);
+    const target = path.join(dir, path.basename(file));
+    await writeFile(target, earlier);
+    return target;
+  };
+  return buildReportForMapping(await historicalPath(mappingPath), await Promise.all(peerPaths.map(historicalPath)), {
     ...options,
     manifestFile: library.manifestFile ?? options.manifestFile,
     payloadDir: library.payloadDir ?? options.payloadDir,

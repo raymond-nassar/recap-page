@@ -1,0 +1,24 @@
+{
+  "status": "pending-independent-review",
+  "baselineCommit": "a75bad94eca054c584980ab40633f7077462444f",
+  "id": "emma-frost-reading-order",
+  "sourcePosition": 788,
+  "packetDigest": "6089b8d56105f1db31364e89e900c31b61b14d9e86932f29d73605366165c713",
+  "mappingDigest": "edfc07544745feabce8c568c0e420aaf93bf1d7f0d5404a71edb1dfed688bf91",
+  "transitionLedgerDigest": "8918064db250f91266a7a368303b0b384c08df56448b3ef4ac74d59a5d13804d",
+  "payloadSha256": "ae28ab2834fde10b4481e7369dd402c9ab8bef2f9d7fc811b61b5d3a1326b57c",
+  "checklistSha256": "47a98770973f60bd3e6a8c0f935670941dffe9354e3721ef57736f040fb4e582",
+  "vectorDigest": "2f6576f1474470e907afedef4d879bcd64bfac9569cc85921585046c49a39fea",
+  "proposedVectorDigest": "8cb29294277901df25eab948c6d2c6136edeb83b42b600f8ac4718778faa6f04",
+  "previousApprovalDigest": "53e19850e32c14a2350d2c045d807f49d4e9b4a294137ef908cecd6821d81100",
+  "replacements": [
+    {
+      "index": 778,
+      "sourcePosition": 788,
+      "previousIssueId": -161133952,
+      "issueId": 115803,
+      "previousSourceIssueReference": "X-Men: Hellfire Gala (2023) #1",
+      "metadataBodySha256": "71ac3903e143e657a5c952bcff66fdd17b8282905f5e2fc050249638b72b0f06"
+    }
+  ]
+}

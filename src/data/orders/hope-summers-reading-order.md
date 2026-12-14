@@ -291,7 +291,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [X-Men Red (2022) #9 <!-- mrt:source-occurrence=239 -->](https://www.marvel.com/comics/issue/102555/x-men_red_2022_9)
 - [ ] [X-Men Red (2022) #10 <!-- mrt:source-occurrence=240 -->](https://www.marvel.com/comics/issue/102556/x-men_red_2022_10)
 ## X-Men: Hellfire Gala 2023 #1, Free Comic Book Day 2023: Avengers/X-Men #1, X-Men Unlimited Infinity Comic (2021) #100-105, Iron Man (2022) #8
-- [ ] X-Men: Hellfire Gala (2023) #1 <!-- mrt:source-occurrence=241 -->
+- [ ] [X-Men: Hellfire Gala (2023) #1 <!-- mrt:source-occurrence=241 -->](https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1)
 - [ ] [Free Comic Book Day 2023: Avengers/X-Men (2023) #1 <!-- mrt:source-occurrence=242 -->](https://www.marvel.com/comics/issue/107204/free_comic_book_day_2023_avengersx-men_2023_1)
 - [ ] [X-Men Unlimited Infinity Comic (2021) #100 <!-- mrt:source-occurrence=243 -->](https://www.marvel.com/comics/issue/106223/x-men_unlimited_infinity_comic_2021_100)
 - [ ] X-Men Unlimited Infinity Comic (2021) #101 <!-- mrt:source-occurrence=244 -->
