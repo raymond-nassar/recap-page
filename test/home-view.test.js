@@ -220,18 +220,30 @@ function creatorHarness({ catalogLoader } = {}) {
   return { calls, catalog, nodes, view, leave: () => { current = false; } };
 }
 
-test('Creators includes every existing run without grouping away variants or changing the catalog', async () => {
+test('Creators includes all creator runs and the existing Claremont spotlight without changing the catalog', async () => {
   const h = creatorHarness();
   const bundled = JSON.parse(readFileSync(join(ROOT, 'src/data/catalog.json'), 'utf8'));
   h.catalog.lists = bundled.lists;
-  const expected = bundled.lists.filter((list) => list.type === 'creator-run');
+  const claremont = bundled.lists.find((list) => list.id === 'xmen-claremont-era');
+  const expected = bundled.lists.filter((list) => list.type === 'creator-run' || list === claremont);
   const original = JSON.stringify(h.catalog);
   await h.view.render();
-  assert.equal(expected.length, 7 + registeredCreatorGuides.length);
+  assert.equal(expected.length, 7 + registeredCreatorGuides.length + 1);
+  assert.equal(claremont.type, 'character-run');
   assert.equal(h.nodes.status.hidden, true);
-  assert.equal(h.nodes.results.children.length, 7 + registeredCreatorGuides.length);
   assert.deepEqual(h.nodes.results.children.map((row) => row.children[0].dataset.creatorRun),
     expected.map((list) => list.id));
+  const select = h.nodes.filters.children[0].children[1];
+  assert.ok(select.children.some((option) => option.value === 'Chris Claremont'));
+  select.value = 'Chris Claremont';
+  select.onchange();
+  const links = h.nodes.results.children.map((row) => row.children[0]);
+  assert.deepEqual(links.map((link) => link.dataset.creatorRun),
+    expected.filter((list) => list.writers.includes('Chris Claremont')).map((list) => list.id));
+  const link = links.find((link) => link.dataset.creatorRun === claremont.id);
+  assert.equal(link.href, '#/preview/xmen-claremont-era');
+  link.onclick({ button: 0, preventDefault() {} });
+  assert.deepEqual(h.calls.previews, [claremont.id]);
   assert.equal(JSON.stringify(h.catalog), original);
 });
 
