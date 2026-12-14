@@ -8,7 +8,7 @@
     "inhumans-1998": "e94635c281978911294ed31563b40bcf429b0b80ee072a82999c01092d9657de",
     "silver-surfer-thanos-quest": "09fb3c4e4d0914ca594dfcea862a7a710ea1fff436cfd4aae477a0e41f629860",
     "weapon-x-1991": "b994cd75a8d5f471baece44977ea3033b2727439e15bd3ee20fb8c64eab3830e",
-    "wolverine-1982": "03cbba02c399000c99cb487ea50409d1805f9671c639289cbe048b2d939d775a",
+    "wolverine-1982": "f73c048816ccf1fc5aa7cb25f319368bed7004af1b4909242f31a19367546b2c",
     "wolverine-1988-100": "1266ebcc96b9864363e3e82ebce2a7b3d88f651c6cce84ec77ac968d4c337673"
   },
   "candidateCount": 2,
@@ -2175,5 +2175,5 @@
       "relationship": "none"
     }
   ],
-  "reportDigest": "1c071a1433921ee1850bb1b2b0aea476426bdd55a023387c381a8b6f77651fe1"
+  "reportDigest": "3e2569953e5f7264da0c77b573adc54e6bb36c68ea5a455c335377246bf0f9d2"
 }
