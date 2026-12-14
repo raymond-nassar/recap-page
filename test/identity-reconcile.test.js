@@ -339,7 +339,7 @@ test('Gala whole-group conflicts preserve every value and refuse a new canonical
       assert.equal(JSON.stringify(before), bytes);
       const shell = createList(before, { id: 'later', name: 'Later' });
       const imported = addIssuesToList(shell, 'later', [{ issueId: GALA, title: GALA_TITLE }]).state;
-      assert.deepEqual(guardIdentityImport(before, imported), { state: before, conflict: true });
+      assert.deepEqual(guardIdentityImport(before, imported), { state: before, conflict: true, comic: GALA_TITLE });
     }
   }
 });
