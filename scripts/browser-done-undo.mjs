@@ -894,7 +894,7 @@ export const readDoneHints = {
 
       const stacked = rows[0].box.bottom <= rows[0].other.top;
       const expected = stacked
-        ? { 'Read natural': 'top', 'Read top': 'none', 'Done natural': 'none', 'Done top': 'bottom' }
+        ? { 'Read natural': 'top', 'Read top': 'none', 'Done natural': 'bottom', 'Done top': 'bottom' }
         : { 'Read natural': 'top', 'Read top': 'bottom', 'Done natural': 'top', 'Done top': 'bottom' };
       const sides = rows.map((row) => [row.step, row.tips.find((tip) => tip.id === 'action-tip')?.side ?? 'none']);
       t.check(stacked
@@ -936,9 +936,12 @@ export const readDoneHints = {
           hidden: document.querySelector('#action-tip').hidden, focus: document.activeElement?.id,
           described: document.querySelector('#btn-hero-done').getAttribute('aria-describedby'),
         }));
-        t.check('390px: the top hint clears Read and Reading List options, stays hoverable and visual only, and Escape keeps focus on Done',
-          moved.box.top < moved.other.bottom && moved.other.top < moved.box.bottom
-          && tip?.side === 'top' && tip.ariaHidden === 'true'
+        // Since the owner's 2026-12-13 decision Read sits on its own line above Done at 390px, so Done's
+        // hint takes the room below it, which Reading List options left when they moved out of the card.
+        t.check('390px: Done\'s hint clears Read and Reading List options, stays hoverable and visual only, and Escape keeps focus on Done',
+          (stacked ? moved.other.bottom <= moved.box.top && tip?.side === 'bottom'
+            : moved.box.top < moved.other.bottom && moved.other.top < moved.box.bottom && tip?.side === 'top')
+          && tip.ariaHidden === 'true'
           && moved.points > 0 && !moved.covers && moved.taken === 0
           && !options.covers && options.taken === 0 && gap && over
           && after.hidden && after.focus === 'btn-hero-done' && after.described === null,

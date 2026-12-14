@@ -2774,10 +2774,13 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   #hero .cta, #hero-first-run, #hero-facts, #hero-desc, .reading-comic-actions { clear: both; }
   #hero-facts { gap: var(--space-4) var(--space-5); margin: var(--space-5) 0 var(--space-4); }
   /* #1061, the owner's decision on 2026-11-02: Read and Done share one row on a phone, so Done is in
-     view wherever Read is. The basis is in rem, so a larger text size, or a label wider than its half,
-     wraps the row back to stacked full-width buttons rather than truncating either. */
+     view wherever Read is. On 2026-12-13 the owner chose to stack them on narrow phones instead of
+     letting the longer labels wrap: each half's basis is just under half the row, and fit-content
+     holds a label on one line, so the pair goes to two full-width lines exactly when either label is
+     wider than its half. Measured in Edge at default text, "Open in Marvel app" needs 212.3px, so
+     the row stacks below 434.7px, about a 501px window; a larger text size stacks it sooner. */
   #hero-primary-actions { align-items: stretch; }
-  #hero-tooltip-group > .btn { flex: 1 1 8rem; min-height: var(--target-touch); justify-content: center; }
+  #hero-tooltip-group > .btn { flex: 1 1 calc(50% - var(--space-5) / 2 - 1px); min-width: fit-content; min-height: var(--target-touch); justify-content: center; }
   .reading-comic-actions > .btn { min-height: var(--target-touch); }
   #view-data .setting-more > summary { min-height: var(--target-touch); box-sizing: border-box; }
   #form-search .btn-icon, #form-series .btn-icon, #form-creator .btn-icon { min-width: var(--target-touch); min-height: var(--target-touch); }

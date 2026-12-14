@@ -4897,8 +4897,8 @@ async function progressGlanceCheck(page, label, viewport) {
   if (viewport.doneAbove) {
     check(hero.scrollY === 0 && heroOrder.done <= hero.fold,
       `${name}: the reading screen opens with Done above the bottom bar too, as #1061 keeps it ${JSON.stringify({ hero, heroOrder })}`);
-    check(heroOrder.tops[0] === heroOrder.tops[1],
-      `${name}: Read and Done share one row, as the owner chose for phones in #1061 ${JSON.stringify(heroOrder)}`);
+    check(heroOrder.tops[0] < heroOrder.tops[1],
+      `${name}: Read and Done stack on lines of their own, as the owner chose for narrow phones on 2026-12-13 ${JSON.stringify(heroOrder)}`);
   }
   check(hero.text === `3 of ${total} read` && hero.figure === '3' && hero.sizes[0] >= hero.sizes[1] * 1.25
     && Math.abs(hero.share - 3 / total) * hero.barWidth <= 0.5 && hero.inside && !hero.overflow
@@ -5919,8 +5919,9 @@ try {
   // iOS overlay's own text sizes at 390 by 844, where its 14px body text once shrank the cover's reserve
   // and put Read 13px under the bar. Done opens above it too wherever the cover has grown past its 96px,
   // which a reserve held for Read alone had left 59px under the bar on iOS there. The owner's 2026-11-02
-  // choices, Read and Done in one row and a compact heading on short phones, hold both above the bar at
-  // 360x800 and at 375x667 in both shells, where Done had opened 148px and 153px under it.
+  // choices, Read and Done in one row and a compact heading on short phones, held both above the bar at
+  // 360x800 and at 375x667 in both shells, where Done had opened 148px and 153px under it. On 2026-12-13
+  // the owner chose full-width lines for the two on narrow phones, which the bar must still clear.
   if (progressGlance) viewports = [
     { width: 360, height: 800, theme: 'light', heroAbove: true, doneAbove: true, homeAbove: true },
     { width: 412, height: 915, theme: 'dark', covers: true, heroAbove: true, doneAbove: true, homeAbove: true },

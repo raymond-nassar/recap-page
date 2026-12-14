@@ -25197,9 +25197,11 @@ SCENARIOS.push({
 
     const client = await page.createCDPSession();
     for (const { name, selector, tipId } of families) {
-      await page.setViewport({ width: name === 'rail' ? 1000 : 390, height: 900 });
+      await page.setViewport({ width: name === 'rail' ? 1000 : 640, height: 900 });
       await reset();
-      // At 390px the actions share a row, leaving room above Done without covering Read or options.
+      // At 640px the actions share a row, leaving room above Done without covering Read or options.
+      // Narrower phones stack them full width since 2026-12-13, and a 324px Done can never fit whole
+      // inside the 195px visual viewport that 200 percent zoom leaves at 390px.
       await page.$eval(selector, (node, text) => {
         node.dataset[node.closest('#sidebar') ? 'tip' : 'tooltip'] = text;
         if (node.closest('#sidebar')) node.scrollIntoView({ block: 'center' });
@@ -25422,7 +25424,7 @@ MUTATIONS.push(...phoneLayout.phoneLayoutMutations);
 const readingCard = await import('./browser-reading-card.mjs');
 SCENARIOS.push(readingCard.readingCardFocus);
 SCENARIOS.push(readingCard.readingCardPhoneOverview);
-SCENARIOS.push(readingCard.readingCardPoster);
+SCENARIOS.push(readingCard.readingCardPoster, readingCard.readingCardStack);
 SCENARIOS.push(readingCard.readingCardNoFacts);
 SCENARIOS.push(readingCard.readingCardUndo);
 SCENARIOS.push(readingCard.readingCardUndoStill);
