@@ -1,0 +1,654 @@
+{
+  "id": "siege-of-darkness",
+  "name": "Siege of Darkness",
+  "description": "Lilith and Zarathos join forces to threaten Earth, and the Midnight Sons must stop them. The 1993 crossover moves through Nightstalkers, Ghost Rider, Darkhold, and more.",
+  "source": "https://comicbookreadingorders.com/marvel/events/siege-of-darkness-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-14T07:58:01.012Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 17,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 80298,
+      "title": "Nightstalkers (1992) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/80298/nightstalkers_1992_14",
+      "seriesId": 22919,
+      "seriesName": "Nightstalkers (1992 - 1994)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 72694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/67d9dc2c66281",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Turner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrew Wildman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steven Grant",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22679,
+      "title": "Ghost Rider (1990) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/22679/ghost_rider_1990_44",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 40615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/67d9dc11bfe71",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10059,
+      "title": "Marvel Comics Presents (1988) #143",
+      "number": "143",
+      "url": "https://www.marvel.com/comics/issue/10059/marvel_comics_presents_1988_143",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 40617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/57f410b754111",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Charlie Adlard",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Harper",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rey Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darren Auck",
+          "role": "penciler"
+        },
+        {
+          "name": "James Fry",
+          "role": "penciler"
+        },
+        {
+          "name": "Reggie Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Cefn Ridout",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Jon Babcock",
+          "role": "writer"
+        },
+        {
+          "name": "Len Kaminski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 73587,
+      "title": "Darkhold: Pages from the Book of Sins (1992) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/73587/darkhold_pages_from_the_book_of_sins_1992_15",
+      "seriesId": 21932,
+      "seriesName": "Darkhold: Pages from the Book of Sins (1992)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 49888,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5bae428957635",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Downs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rurik Tyler",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78162,
+      "title": "Morbius: The Living Vampire (1992) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/78162/morbius_the_living_vampire_1992_16",
+      "seriesId": 22918,
+      "seriesName": "Morbius: The Living Vampire (1992 - 1995)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 72696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/67d9dc2c66221",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Isaac Cordova",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 10060,
+      "title": "Marvel Comics Presents (1988) #144",
+      "number": "144",
+      "url": "https://www.marvel.com/comics/issue/10060/marvel_comics_presents_1988_144",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1993-12-08T00:00:00+0000",
+      "mu": "1993-12-08T00:00:00+0000",
+      "digitalId": 37074,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/57f4111badeb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Charlie Adlard",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Harper",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rey Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Fry",
+          "role": "penciler"
+        },
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Reggie Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Cefn Ridout",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Gregory Wright",
+          "role": "writer"
+        },
+        {
+          "name": "Len Kaminski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20224,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/20224/doctor_strange_sorcerer_supreme_1988_60",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "2022-02-10T00:00:00+0000",
+      "digitalId": 33969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/62015626a4ac3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fred Harper",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mel Rubi",
+          "role": "penciler"
+        },
+        {
+          "name": "Melvin Borillo Rubi",
+          "role": "penciler"
+        },
+        {
+          "name": "David Quinn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68435,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/68435/ghost_riderblaze_spirits_of_vengeance_1992_17",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 72692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/67d9dc11c4591",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Henry Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81740,
+      "title": "Nightstalkers (1992) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/81740/nightstalkers_1992_15",
+      "seriesId": 22919,
+      "seriesName": "Nightstalkers (1992 - 1994)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 72695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/67d9dc2cbcb2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Turner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrew Wildman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steven Grant",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22680,
+      "title": "Ghost Rider (1990) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/22680/ghost_rider_1990_45",
+      "seriesId": 6255,
+      "seriesName": "Ghost Rider (1990 - 1998)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 40616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/67d9dc11ca111",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10061,
+      "title": "Marvel Comics Presents (1988) #145",
+      "number": "145",
+      "url": "https://www.marvel.com/comics/issue/10061/marvel_comics_presents_1988_145",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "2022-02-22T00:00:00+0000",
+      "digitalId": 40618,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/65f1ba3e7394d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fred Harper",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lawrence Brown",
+          "role": "cover artist"
+        },
+        {
+          "name": "Malcolm Jones III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rey Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Reggie Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Gregory Wright",
+          "role": "writer"
+        },
+        {
+          "name": "Steven Grant",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77215,
+      "title": "Darkhold: Pages from the Book of Sins (1992) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/77215/darkhold_pages_from_the_book_of_sins_1992_16",
+      "seriesId": 21932,
+      "seriesName": "Darkhold: Pages from the Book of Sins (1992)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 61698,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/67d9dc11c01d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 80283,
+      "title": "Morbius: The Living Vampire (1992) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/80283/morbius_the_living_vampire_1992_17",
+      "seriesId": 22918,
+      "seriesName": "Morbius: The Living Vampire (1992 - 1995)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 72697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/67d9dc2c6a236",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Isaac Cordova",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 10062,
+      "title": "Marvel Comics Presents (1988) #146",
+      "number": "146",
+      "url": "https://www.marvel.com/comics/issue/10062/marvel_comics_presents_1988_146",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1994-01-08T00:00:00+0000",
+      "mu": "2022-02-22T00:00:00+0000",
+      "digitalId": 40619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/65f1ba3f56e4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fred Harper",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geof Isherwood",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lawrence Brown",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darren Auck",
+          "role": "penciler"
+        },
+        {
+          "name": "Reggie Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "David Quinn",
+          "role": "writer"
+        },
+        {
+          "name": "Steven Grant",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20225,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/20225/doctor_strange_sorcerer_supreme_1988_61",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "2022-02-10T00:00:00+0000",
+      "digitalId": 58713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/62015626555ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fred Harper",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mel Rubi",
+          "role": "penciler"
+        },
+        {
+          "name": "Melvin Borillo Rubi",
+          "role": "penciler"
+        },
+        {
+          "name": "David Quinn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68436,
+      "title": "Ghost Rider/Blaze: Spirits of Vengeance (1992) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/68436/ghost_riderblaze_spirits_of_vengeance_1992_18",
+      "seriesId": 22916,
+      "seriesName": "Ghost Rider/Blaze: Spirits of Vengeance (1992 - 1994)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 72693,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/67d9dc11c9f17",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Henry Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 83794,
+      "title": "Midnight Sons Unlimited (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/83794/midnight_sons_unlimited_1993_4",
+      "seriesId": 29555,
+      "seriesName": "Midnight Sons Unlimited (1993 - 1995)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 72698,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/67d9dc2c6c5ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Anderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Richard Rankin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Bridges",
+          "role": "penciler"
+        },
+        {
+          "name": "John Hixson",
+          "role": "penciler"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

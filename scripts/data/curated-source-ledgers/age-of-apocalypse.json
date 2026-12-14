@@ -1,0 +1,5296 @@
+{
+  "schemaVersion": 1,
+  "id": "age-of-apocalypse",
+  "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1738",
+  "source": {
+    "provider": "comic-book-reading-orders",
+    "url": "https://comicbookreadingorders.com/marvel/events/age-of-apocalypse-reading-order/",
+    "retrievedAt": "2026-12-13T21:53:20.4387079-08:00",
+    "contentSha256": "669379f6747fb2bd1f593fb2070be39577ae58e6963cb6a0b514306d58c9df5d",
+    "originalByteCount": 54645,
+    "boundary": "The visible Single Issues panel, in source order.",
+    "permission": "The project records permission for credited and linked public event-page compilations. No source prose or comic images are copied.",
+    "sections": [
+      {
+        "name": "Legion Quest",
+        "firstSourcePosition": 1
+      },
+      {
+        "name": "Age of Apocalypse",
+        "firstSourcePosition": 13
+      }
+    ],
+    "notes": [
+      {
+        "sourcePosition": 21,
+        "fact": "The final three pages of Blink #4 belong at the end of the event."
+      },
+      {
+        "sourcePosition": 59,
+        "fact": "The source identifies this issue as an alternate-universe story."
+      }
+    ],
+    "refreshChanges": [
+      {
+        "sourcePosition": 14,
+        "field": "screen-reader qualifier",
+        "previous": "(limited series)",
+        "current": "(one-shot)"
+      },
+      {
+        "sourcePosition": 15,
+        "field": "screen-reader qualifier",
+        "previous": "(limited series)",
+        "current": "(one-shot)"
+      }
+    ]
+  },
+  "counts": {
+    "sourcePositions": 59,
+    "resolved": 56,
+    "gaps": 3,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceTitle": "X-Men Vol. 2 #38",
+      "sourceIssueYearLabel": "(1994)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "38",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 14326,
+      "seriesId": 2265,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "X-Men (1991) #38",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14326/x-men_1991_38",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2265/issues?limit=200&offset=0",
+          "responseSha256": "37f47f86b538b013242412afad925b21dcaf0260a15391eb1bcfb96da7f8c4ee",
+          "fetchedAt": "2026-12-04T00:02:55.089Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/14326",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:13.731Z",
+        "responseSha256": "180de2c467841345d48ddaf072c34629ca93c54831bf9db88788a9e51ac3a343",
+        "bodySha256": "180de2c467841345d48ddaf072c34629ca93c54831bf9db88788a9e51ac3a343"
+      },
+      "sourceKey": "x-men-v2-38",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20396"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceTitle": "X-Factor #108",
+      "sourceIssueYearLabel": "(1994)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "108",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 12184,
+      "seriesId": 2098,
+      "seriesYear": 1986,
+      "resolvedIssueTitle": "X-Factor (1986) #108",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12184/x-factor_1986_108",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2098/issues?limit=200&offset=0",
+          "responseSha256": "4a848441a1359294233e3cbd2c3d51613b169572639bfc82fba5bd765a38f454",
+          "fetchedAt": "2026-12-04T00:02:42.880Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/12184",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:20.341Z",
+        "responseSha256": "129d5c77e24355ef8c06098731498804af29201c75439448479db1fda22a695f",
+        "bodySha256": "129d5c77e24355ef8c06098731498804af29201c75439448479db1fda22a695f"
+      },
+      "sourceKey": "x-factor-108",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7324"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceTitle": "Uncanny X-Men #319",
+      "sourceIssueYearLabel": "(1994)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "319",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13860,
+      "seriesId": 2258,
+      "seriesYear": 1963,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #319",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13860/uncanny_x-men_1963_319",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2258/issues?limit=200&offset=200",
+          "responseSha256": "74a2b2f8d5f7553bfc5675f02b8efeeee89c83f9e84a7d02c150e62c1a664010",
+          "fetchedAt": "2026-12-04T00:02:30.665Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13860",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:27.134Z",
+        "responseSha256": "6bdc2c7bddda12d489e5e41fc071fa402bee1e91ea206dce0a9871f85362610c",
+        "bodySha256": "6bdc2c7bddda12d489e5e41fc071fa402bee1e91ea206dce0a9871f85362610c"
+      },
+      "sourceKey": "uncanny-x-men-319",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/18436"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceTitle": "X-Men Vol. 2 #39",
+      "sourceIssueYearLabel": "(1994)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "39",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 14327,
+      "seriesId": 2265,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "X-Men (1991) #39",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14327/x-men_1991_39",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2265/issues?limit=200&offset=0",
+          "responseSha256": "37f47f86b538b013242412afad925b21dcaf0260a15391eb1bcfb96da7f8c4ee",
+          "fetchedAt": "2026-12-04T00:02:55.089Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/14327",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:33.704Z",
+        "responseSha256": "1ed269f6206217d864c3882fccf42c56a2fdfacae602b8867c3f1253698306a5",
+        "bodySha256": "1ed269f6206217d864c3882fccf42c56a2fdfacae602b8867c3f1253698306a5"
+      },
+      "sourceKey": "x-men-v2-39",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20394"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceTitle": "X-Men Legends #1",
+      "sourceIssueYearLabel": "(2021)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 91781,
+      "seriesId": 31393,
+      "seriesYear": 2021,
+      "resolvedIssueTitle": "X-Men Legends (2021) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/91781/x-men_legends_2021_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/31393/issues?limit=200&offset=0",
+          "responseSha256": "a8a5b4e2268a4db518cf37d2bb2f1209810cf3acbd3dea4b1569c37222cd830a",
+          "fetchedAt": "2026-12-04T00:03:01.190Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/91781",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:40.498Z",
+        "responseSha256": "6b91cfb9e1009d3f1efda141ed75375348f719f16ec2961c21842dc82da84d7c",
+        "bodySha256": "6b91cfb9e1009d3f1efda141ed75375348f719f16ec2961c21842dc82da84d7c"
+      },
+      "sourceKey": "x-men-legends-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/32926"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceTitle": "X-Men Legends #2",
+      "sourceIssueYearLabel": "(2021)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 91782,
+      "seriesId": 31393,
+      "seriesYear": 2021,
+      "resolvedIssueTitle": "X-Men Legends (2021) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/91782/x-men_legends_2021_2",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/31393/issues?limit=200&offset=0",
+          "responseSha256": "a8a5b4e2268a4db518cf37d2bb2f1209810cf3acbd3dea4b1569c37222cd830a",
+          "fetchedAt": "2026-12-04T00:03:01.190Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/91782",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:47.153Z",
+        "responseSha256": "0f39427493f1621bbca225a8fd7cf0e440f3ef78bd498ae247e7eb52f1d95d59",
+        "bodySha256": "0f39427493f1621bbca225a8fd7cf0e440f3ef78bd498ae247e7eb52f1d95d59"
+      },
+      "sourceKey": "x-men-legends-2",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/32928"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceTitle": "X-Factor #109",
+      "sourceIssueYearLabel": "(1994)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "109",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 12185,
+      "seriesId": 2098,
+      "seriesYear": 1986,
+      "resolvedIssueTitle": "X-Factor (1986) #109",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12185/x-factor_1986_109",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2098/issues?limit=200&offset=0",
+          "responseSha256": "4a848441a1359294233e3cbd2c3d51613b169572639bfc82fba5bd765a38f454",
+          "fetchedAt": "2026-12-04T00:02:42.880Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/12185",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:22:53.817Z",
+        "responseSha256": "aec033c80c31716b8164df00cd39850fb9631b35599fa49691e67da111c58dd3",
+        "bodySha256": "aec033c80c31716b8164df00cd39850fb9631b35599fa49691e67da111c58dd3"
+      },
+      "sourceKey": "x-factor-109",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7325"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceTitle": "Uncanny X-Men #320",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "320",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13861,
+      "seriesId": 2258,
+      "seriesYear": 1963,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #320",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13861/uncanny_x-men_1963_320",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "18433"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2258/issues?limit=200&offset=200",
+          "responseSha256": "74a2b2f8d5f7553bfc5675f02b8efeeee89c83f9e84a7d02c150e62c1a664010",
+          "fetchedAt": "2026-12-04T00:02:30.665Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13861",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:00.551Z",
+        "responseSha256": "1fade1ba76d40a57331e239c292ba52ac2d69a7025024e11f8fc70e869a0d43f",
+        "bodySha256": "1fade1ba76d40a57331e239c292ba52ac2d69a7025024e11f8fc70e869a0d43f"
+      },
+      "sourceKey": "uncanny-x-men-320",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/18433"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceTitle": "X-Men Vol. 2 #40",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "40",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 14329,
+      "seriesId": 2265,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "X-Men (1991) #40",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14329/x-men_1991_40",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20399"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2265/issues?limit=200&offset=0",
+          "responseSha256": "37f47f86b538b013242412afad925b21dcaf0260a15391eb1bcfb96da7f8c4ee",
+          "fetchedAt": "2026-12-04T00:02:55.089Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/14329",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:07.158Z",
+        "responseSha256": "c27ed9a652afd7ec194291341cf66894856ca1eb1bb598e6164b69db13ebb44d",
+        "bodySha256": "c27ed9a652afd7ec194291341cf66894856ca1eb1bb598e6164b69db13ebb44d"
+      },
+      "sourceKey": "x-men-v2-40",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20399"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceTitle": "Uncanny X-Men #321",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "321",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13862,
+      "seriesId": 2258,
+      "seriesYear": 1963,
+      "resolvedIssueTitle": "Uncanny X-Men (1963) #321",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13862/uncanny_x-men_1963_321",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "18435"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2258/issues?limit=200&offset=200",
+          "responseSha256": "74a2b2f8d5f7553bfc5675f02b8efeeee89c83f9e84a7d02c150e62c1a664010",
+          "fetchedAt": "2026-12-04T00:02:30.665Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13862",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:13.739Z",
+        "responseSha256": "14a21ec6f6a1099bb04e582c7706c567bd6e256d1a37707f0d2eacf3b95c81dc",
+        "bodySha256": "14a21ec6f6a1099bb04e582c7706c567bd6e256d1a37707f0d2eacf3b95c81dc"
+      },
+      "sourceKey": "uncanny-x-men-321",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/18435"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceTitle": "X-Men Vol. 2 #41",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "41",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 14330,
+      "seriesId": 2265,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "X-Men (1991) #41",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14330/x-men_1991_41",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20402"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2265/issues?limit=200&offset=0",
+          "responseSha256": "37f47f86b538b013242412afad925b21dcaf0260a15391eb1bcfb96da7f8c4ee",
+          "fetchedAt": "2026-12-04T00:02:55.089Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/14330",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:20.286Z",
+        "responseSha256": "d649914e9ccca1dca7ff3a2fcbcf05fcabe6f15a6acf59b5e494bdfa2ec577e6",
+        "bodySha256": "d649914e9ccca1dca7ff3a2fcbcf05fcabe6f15a6acf59b5e494bdfa2ec577e6"
+      },
+      "sourceKey": "x-men-v2-41",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20402"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceTitle": "Cable #20",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Legion Quest",
+      "issueNumber": "20",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7394,
+      "seriesId": 1995,
+      "seriesYear": 1993,
+      "resolvedIssueTitle": "Cable (1993) #20",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7394/cable_1993_20",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "4244"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7394",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:26.795Z",
+        "responseSha256": "d00f1673395e1d74b5e3787fd30dc1ef87bcee1f81878014f21219944ab1ec86",
+        "bodySha256": "d00f1673395e1d74b5e3787fd30dc1ef87bcee1f81878014f21219944ab1ec86"
+      },
+      "sourceKey": "cable-20",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/4244"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceTitle": "X-Men Chronicles #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18172,
+      "seriesId": 3640,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Men Chronicles (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20730"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18172",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:33.256Z",
+        "responseSha256": "411a3c7beea33084b11fe448874ff970f14b7c8616f3d62f998ffe5a54a751d5",
+        "bodySha256": "411a3c7beea33084b11fe448874ff970f14b7c8616f3d62f998ffe5a54a751d5"
+      },
+      "sourceKey": "x-men-chronicles-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20730"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceTitle": "Tales from the Age of Apocalypse: Sinister Bloodlines #1",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1736",
+      "reason": "exact-query-has-no-exact-title-match",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Tales%20from%20the%20Age%20of%20Apocalypse%20Sinister%20Bloodlines%201997&limit=200",
+          "status": 200,
+          "fetchedAt": "2026-12-03T23:56:04.649Z",
+          "responseSha256": "89b5a545684f29b3ba401930612da2d23a282edaba26cec257c951a104e15413",
+          "itemCount": 0
+        }
+      ],
+      "sourceKey": "tales-from-the-age-of-apocalypse-2",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20951"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceTitle": "Tales from the Age of Apocalypse #1",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1736",
+      "reason": "exact-query-has-no-exact-title-match",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Tales%20from%20the%20Age%20of%20Apocalypse%201996&limit=200",
+          "status": 200,
+          "fetchedAt": "2026-12-03T23:56:04.809Z",
+          "responseSha256": "ae492acf673ff34b7c798d12875d636b80525394fa92be837f80c2ed3eeea871",
+          "itemCount": 0
+        }
+      ],
+      "sourceKey": "tales-from-the-age-of-apocalypse-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20867"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceTitle": "X-Men Chronicles #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18173,
+      "seriesId": 3640,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Men Chronicles (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20732"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18173",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:39.694Z",
+        "responseSha256": "0c9ed06b09fbf06b85bf3649757d7017eab2259e2de5b9932eb2b29b3697d817",
+        "bodySha256": "0c9ed06b09fbf06b85bf3649757d7017eab2259e2de5b9932eb2b29b3697d817"
+      },
+      "sourceKey": "x-men-chronicles-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20732"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceTitle": "X-Man #-1",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "-1",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1736",
+      "reason": "issue-number-absent-from-complete-exact-title-series",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/3643/issues?limit=200&offset=0",
+          "status": 200,
+          "fetchedAt": "2026-12-04T00:02:48.982Z",
+          "responseSha256": "47e9365e817143a96222cfee1ed1ec04436a5a5af3cfd750411a9a285014fc96",
+          "itemCount": 46,
+          "total": 46,
+          "hasNext": false
+        }
+      ],
+      "sourceKey": "x-man-m1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": null
+    },
+    {
+      "sourcePosition": 18,
+      "sourceTitle": "Blink #1",
+      "sourceIssueYearLabel": "(2001)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17870,
+      "seriesId": 3628,
+      "seriesYear": 2001,
+      "resolvedIssueTitle": "Blink (2001) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17870/blink_2001_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "21113"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17870",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:46.079Z",
+        "responseSha256": "84e810fa044b9f555cf89e033ef4a008c136f188c7f09164b2c3549cc7eaa6f1",
+        "bodySha256": "84e810fa044b9f555cf89e033ef4a008c136f188c7f09164b2c3549cc7eaa6f1"
+      },
+      "sourceKey": "blink-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/21113"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceTitle": "Blink #2",
+      "sourceIssueYearLabel": "(2001)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17871,
+      "seriesId": 3628,
+      "seriesYear": 2001,
+      "resolvedIssueTitle": "Blink (2001) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17871/blink_2001_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "21112"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17871",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:52.457Z",
+        "responseSha256": "0a00bc4ee2bf4f37884ea0ab6920038eb77b6b0695eb9bc0d68e8a9f49207bee",
+        "bodySha256": "0a00bc4ee2bf4f37884ea0ab6920038eb77b6b0695eb9bc0d68e8a9f49207bee"
+      },
+      "sourceKey": "blink-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/21112"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceTitle": "Blink #3",
+      "sourceIssueYearLabel": "(2001)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17872,
+      "seriesId": 3628,
+      "seriesYear": 2001,
+      "resolvedIssueTitle": "Blink (2001) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17872/blink_2001_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "21114"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17872",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:23:58.816Z",
+        "responseSha256": "25bfd817553be8e057f2842d4c0243b6dae28c1224c547c7e90d93612685ed5e",
+        "bodySha256": "25bfd817553be8e057f2842d4c0243b6dae28c1224c547c7e90d93612685ed5e"
+      },
+      "sourceKey": "blink-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/21114"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceTitle": "Blink #4",
+      "sourceIssueYearLabel": "(2001)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17873,
+      "seriesId": 3628,
+      "seriesYear": 2001,
+      "resolvedIssueTitle": "Blink (2001) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17873/blink_2001_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "21115"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17873",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:05.158Z",
+        "responseSha256": "3de95695ffa66f03e82a10f6654b2cc8d6634cc1b1f11c2a416944f21cba443f",
+        "bodySha256": "3de95695ffa66f03e82a10f6654b2cc8d6634cc1b1f11c2a416944f21cba443f"
+      },
+      "sourceKey": "blink-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/21115"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceTitle": "X-Men: Alpha #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 12386,
+      "seriesId": 2104,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Men: Alpha (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12386/x-men_alpha_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "7824"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/12386",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:11.494Z",
+        "responseSha256": "9af8f63f5698d46119e3c0db1a726d04995a7bd0e86b026f8c1c7dd39ecc2a31",
+        "bodySha256": "9af8f63f5698d46119e3c0db1a726d04995a7bd0e86b026f8c1c7dd39ecc2a31"
+      },
+      "sourceKey": "x-men-alpha-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7824"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceTitle": "Astonishing X-Men #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17735,
+      "seriesId": 3619,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17735/astonishing_x-men_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20719"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17735",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:17.826Z",
+        "responseSha256": "09ff58539f086796f85eee29b697b1b2201682230ed24630161c52ed2ae8460b",
+        "bodySha256": "09ff58539f086796f85eee29b697b1b2201682230ed24630161c52ed2ae8460b"
+      },
+      "sourceKey": "astonishing-x-men-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20719"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceTitle": "X-Calibre #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18253,
+      "seriesId": 3644,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Calibre (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18253/x-calibre_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20777"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18253",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:24.187Z",
+        "responseSha256": "d66a6fe1daa9a99c834f8937200fd23a854c8a93aa5b191fffd9d12cc939df89",
+        "bodySha256": "d66a6fe1daa9a99c834f8937200fd23a854c8a93aa5b191fffd9d12cc939df89"
+      },
+      "sourceKey": "x-calibre-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20777"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceTitle": "Gambit and the X-Ternals #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16077,
+      "seriesId": 2578,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16077/gambit_and_the_x-ternals_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20700"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16077",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:30.582Z",
+        "responseSha256": "8499bd6d36a810c203ddfa53d0fc2151261a7cba6dd945085b19f561c2c3f47a",
+        "bodySha256": "8499bd6d36a810c203ddfa53d0fc2151261a7cba6dd945085b19f561c2c3f47a"
+      },
+      "sourceKey": "gambit-and-the-x-ternals-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20700"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceTitle": "Generation Next #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20038,
+      "seriesId": 3734,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Generation Next (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20038/generation_next_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20785"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20038",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:36.945Z",
+        "responseSha256": "1670dde14dc6c8f33f01c90635d9bdb387c89f1f224817c1a18cd589a79d7300",
+        "bodySha256": "1670dde14dc6c8f33f01c90635d9bdb387c89f1f224817c1a18cd589a79d7300"
+      },
+      "sourceKey": "generation-next-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20785"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceTitle": "Weapon X #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18099,
+      "seriesId": 3635,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Weapon X (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18099/weapon_x_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20723"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18099",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:43.325Z",
+        "responseSha256": "4e59c89adbbbcb82d0b05f6caa492c569b08d2e9c306514a44c33e9b11516483",
+        "bodySha256": "4e59c89adbbbcb82d0b05f6caa492c569b08d2e9c306514a44c33e9b11516483"
+      },
+      "sourceKey": "weapon-x-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20723"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceTitle": "Amazing X-Men #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17731,
+      "seriesId": 3618,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17731/amazing_x-men_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20714"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17731",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:49.665Z",
+        "responseSha256": "7d8ca9267467f218029c4dfddbfff090fe57aa4ae5e602ff0d5ae97905354746",
+        "bodySha256": "7d8ca9267467f218029c4dfddbfff090fe57aa4ae5e602ff0d5ae97905354746"
+      },
+      "sourceKey": "amazing-x-men-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20714"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceTitle": "Factor-X #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20044,
+      "seriesId": 3737,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Factor X (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20044/factor_x_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-search-response",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Factor%20X%201995&limit=200",
+          "responseSha256": "83997cdbc9e2c8adcb81801e0dff31a2201acac4d0f6533d884b395176e457d1",
+          "fetchedAt": "2026-12-04T00:04:08.413Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "20793",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Factor-X #1 (1995) is the provider's Factor X (1995) #1: the same issue number and year, the only issue with that number in provider series 3737, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20044",
+        "status": 200,
+        "retrievedAt": "2026-12-08T00:30:29.4615010Z",
+        "responseSha256": "a76f1d88f138b18f585c78690055e0d8be426386b1ac5b132abc9a0d025a4ba0",
+        "bodySha256": "a76f1d88f138b18f585c78690055e0d8be426386b1ac5b132abc9a0d025a4ba0"
+      },
+      "sourceKey": "factor-x-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20793"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceTitle": "X-Man #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18177,
+      "seriesId": 3643,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Man (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18177/x-man_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20735"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3643/issues?limit=200&offset=0",
+          "responseSha256": "47e9365e817143a96222cfee1ed1ec04436a5a5af3cfd750411a9a285014fc96",
+          "fetchedAt": "2026-12-04T00:02:48.982Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18177",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:24:56.029Z",
+        "responseSha256": "3852041008072119eb3e363e47ab27fe7b9a6ffa894bad35ff5f1c6f7f69368b",
+        "bodySha256": "3852041008072119eb3e363e47ab27fe7b9a6ffa894bad35ff5f1c6f7f69368b"
+      },
+      "sourceKey": "x-man-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20735"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceTitle": "Amazing X-Men #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17732,
+      "seriesId": 3618,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17732/amazing_x-men_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20712"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17732",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:02.355Z",
+        "responseSha256": "f1b48a9d9710a259ad3028c9f5f785ffbcbd9a7fc28cf593fe8c7664f91e0cb6",
+        "bodySha256": "f1b48a9d9710a259ad3028c9f5f785ffbcbd9a7fc28cf593fe8c7664f91e0cb6"
+      },
+      "sourceKey": "amazing-x-men-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20712"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceTitle": "Factor-X #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20045,
+      "seriesId": 3737,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Factor X (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20045/factor_x_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-search-response",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Factor%20X%201995&limit=200",
+          "responseSha256": "83997cdbc9e2c8adcb81801e0dff31a2201acac4d0f6533d884b395176e457d1",
+          "fetchedAt": "2026-12-04T00:04:08.413Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "20794",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Factor-X #2 (1995) is the provider's Factor X (1995) #2: the same issue number and year, the only issue with that number in provider series 3737, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20045",
+        "status": 200,
+        "retrievedAt": "2026-12-08T00:31:35.9916273Z",
+        "responseSha256": "6982a791aa777b90e9e469ff15dcc979384dbf30407d5edf2b5549c1770c08d4",
+        "bodySha256": "6982a791aa777b90e9e469ff15dcc979384dbf30407d5edf2b5549c1770c08d4"
+      },
+      "sourceKey": "factor-x-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20794"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceTitle": "Weapon X #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18100,
+      "seriesId": 3635,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Weapon X (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18100/weapon_x_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20728"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18100",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:08.721Z",
+        "responseSha256": "c61de746c1dbfe28fed9bda27ee94cdd015d009ca8eb77fc051760b8c0fe144b",
+        "bodySha256": "c61de746c1dbfe28fed9bda27ee94cdd015d009ca8eb77fc051760b8c0fe144b"
+      },
+      "sourceKey": "weapon-x-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20728"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceTitle": "Gambit and the X-Ternals #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16078,
+      "seriesId": 2578,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16078/gambit_and_the_x-ternals_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20707"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16078",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:15.087Z",
+        "responseSha256": "63f27020d55ca7ea35eadc5d4db44e7adacf586882fffd09e33ff74380254b31",
+        "bodySha256": "63f27020d55ca7ea35eadc5d4db44e7adacf586882fffd09e33ff74380254b31"
+      },
+      "sourceKey": "gambit-and-the-x-ternals-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20707"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceTitle": "X-Calibre #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18254,
+      "seriesId": 3644,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Calibre (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18254/x-calibre_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20781"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18254",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:21.417Z",
+        "responseSha256": "bae9ecbb798d0e4b9a5094c7a0ef2581bdfd3221c208f8dfdec2682cb3614386",
+        "bodySha256": "bae9ecbb798d0e4b9a5094c7a0ef2581bdfd3221c208f8dfdec2682cb3614386"
+      },
+      "sourceKey": "x-calibre-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20781"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceTitle": "Generation Next #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20039,
+      "seriesId": 3734,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Generation Next (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20039/generation_next_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20788"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20039",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:27.775Z",
+        "responseSha256": "5b579931a4965759ae579f60a10cb73e0839984205f35784f6e635cd335441e1",
+        "bodySha256": "5b579931a4965759ae579f60a10cb73e0839984205f35784f6e635cd335441e1"
+      },
+      "sourceKey": "generation-next-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20788"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceTitle": "Astonishing X-Men #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17736,
+      "seriesId": 3619,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17736/astonishing_x-men_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20716"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17736",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:34.118Z",
+        "responseSha256": "bf64c958fc8cf7519b638b18a1b1bd73a6a280ab6d03c8f28b005241180719cf",
+        "bodySha256": "bf64c958fc8cf7519b638b18a1b1bd73a6a280ab6d03c8f28b005241180719cf"
+      },
+      "sourceKey": "astonishing-x-men-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20716"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceTitle": "X-Man #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18188,
+      "seriesId": 3643,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Man (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18188/x-man_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20739"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3643/issues?limit=200&offset=0",
+          "responseSha256": "47e9365e817143a96222cfee1ed1ec04436a5a5af3cfd750411a9a285014fc96",
+          "fetchedAt": "2026-12-04T00:02:48.982Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18188",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:40.470Z",
+        "responseSha256": "7da824501e84e830db1564e5247d9e52726bf1727dc8905c286b8a703a938d1f",
+        "bodySha256": "7da824501e84e830db1564e5247d9e52726bf1727dc8905c286b8a703a938d1f"
+      },
+      "sourceKey": "x-man-2",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20739"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceTitle": "Age of Apocalypse: The Chosen #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17701,
+      "seriesId": 3614,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Age of Apocalypse: The Chosen (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17701/age_of_apocalypse_the_chosen_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20813"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17701",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:46.837Z",
+        "responseSha256": "d2680b28be1a6ca175f5ee244ff612ddb244ba994a0f9ca6d64fdcc7771dcba6",
+        "bodySha256": "d2680b28be1a6ca175f5ee244ff612ddb244ba994a0f9ca6d64fdcc7771dcba6"
+      },
+      "sourceKey": "age-of-apocalypse-the-chosen-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20813"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceTitle": "Factor-X #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20046,
+      "seriesId": 3737,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Factor X (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20046/factor_x_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-search-response",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Factor%20X%201995&limit=200",
+          "responseSha256": "83997cdbc9e2c8adcb81801e0dff31a2201acac4d0f6533d884b395176e457d1",
+          "fetchedAt": "2026-12-04T00:04:08.413Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "20798",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Factor-X #3 (1995) is the provider's Factor X (1995) #3: the same issue number and year, the only issue with that number in provider series 3737, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20046",
+        "status": 200,
+        "retrievedAt": "2026-12-08T00:31:39.4318358Z",
+        "responseSha256": "1d29d8a7828e9872b112fee314de36d99220a76dfeba983d6754ba4da8b09927",
+        "bodySha256": "1d29d8a7828e9872b112fee314de36d99220a76dfeba983d6754ba4da8b09927"
+      },
+      "sourceKey": "factor-x-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20798"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceTitle": "Astonishing X-Men #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17737,
+      "seriesId": 3619,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17737/astonishing_x-men_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20717"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17737",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:53.187Z",
+        "responseSha256": "27f6ff8f67386dcbef239020cc370f1c89f1ded023aa3fa7b77e5967b76465be",
+        "bodySha256": "27f6ff8f67386dcbef239020cc370f1c89f1ded023aa3fa7b77e5967b76465be"
+      },
+      "sourceKey": "astonishing-x-men-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20717"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceTitle": "Amazing X-Men #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17733,
+      "seriesId": 3618,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17733/amazing_x-men_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20715"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17733",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:25:59.528Z",
+        "responseSha256": "2aecc929f09c160750e60483fdd83437993f57c36b46909d7b136bf495bfc279",
+        "bodySha256": "2aecc929f09c160750e60483fdd83437993f57c36b46909d7b136bf495bfc279"
+      },
+      "sourceKey": "amazing-x-men-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20715"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceTitle": "X-Calibre #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18255,
+      "seriesId": 3644,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Calibre (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18255/x-calibre_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20782"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18255",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:05.945Z",
+        "responseSha256": "83d9014c7baa558620adf16dc5a3476a87f22b4a6eaab89be183d3c495249b6d",
+        "bodySha256": "83d9014c7baa558620adf16dc5a3476a87f22b4a6eaab89be183d3c495249b6d"
+      },
+      "sourceKey": "x-calibre-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20782"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceTitle": "Gambit and the X-Ternals #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16079,
+      "seriesId": 2578,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16079/gambit_and_the_x-ternals_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20705"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16079",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:12.332Z",
+        "responseSha256": "2b5eb5642c863eaaa3396556a5c2a0d9b9c8937f052ef072afb56743843caf8f",
+        "bodySha256": "2b5eb5642c863eaaa3396556a5c2a0d9b9c8937f052ef072afb56743843caf8f"
+      },
+      "sourceKey": "gambit-and-the-x-ternals-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20705"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceTitle": "Generation Next #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20040,
+      "seriesId": 3734,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Generation Next (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20040/generation_next_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20790"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20040",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:18.695Z",
+        "responseSha256": "836721b3f0a9f4a438fe0d050fd700e41ed367b8f8bd6214fbe87793f1ec1e3c",
+        "bodySha256": "836721b3f0a9f4a438fe0d050fd700e41ed367b8f8bd6214fbe87793f1ec1e3c"
+      },
+      "sourceKey": "generation-next-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20790"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceTitle": "X-Man #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18199,
+      "seriesId": 3643,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Man (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18199/x-man_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20740"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3643/issues?limit=200&offset=0",
+          "responseSha256": "47e9365e817143a96222cfee1ed1ec04436a5a5af3cfd750411a9a285014fc96",
+          "fetchedAt": "2026-12-04T00:02:48.982Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18199",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:25.017Z",
+        "responseSha256": "448d622f844282caeaa61c33d8dbe9616e910f6f4f9eedc59abcf680230836da",
+        "bodySha256": "448d622f844282caeaa61c33d8dbe9616e910f6f4f9eedc59abcf680230836da"
+      },
+      "sourceKey": "x-man-3",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20740"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceTitle": "Weapon X #3",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18101,
+      "seriesId": 3635,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Weapon X (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18101/weapon_x_1995_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20722"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18101",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:31.347Z",
+        "responseSha256": "d02079d383b564026b50f2fd5bb5f5c9255e58097305f62adad4d815f321bcc8",
+        "bodySha256": "d02079d383b564026b50f2fd5bb5f5c9255e58097305f62adad4d815f321bcc8"
+      },
+      "sourceKey": "weapon-x-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20722"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceTitle": "X-Universe #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18165,
+      "seriesId": 3638,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Universe (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18165/x-universe_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20815"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18165",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:37.683Z",
+        "responseSha256": "fb96c4fc4c481c12883688ab5ef899e01dc01e2256b8bc37d2f2234ad1bc63b8",
+        "bodySha256": "fb96c4fc4c481c12883688ab5ef899e01dc01e2256b8bc37d2f2234ad1bc63b8"
+      },
+      "sourceKey": "x-universe-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20815"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceTitle": "X-Calibre #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18256,
+      "seriesId": 3644,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Calibre (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18256/x-calibre_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20784"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18256",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:43.999Z",
+        "responseSha256": "a94dd76e0a85f370a4d4320155138f6aa02380c61eeb0e941dfc65d28e4b2bed",
+        "bodySha256": "a94dd76e0a85f370a4d4320155138f6aa02380c61eeb0e941dfc65d28e4b2bed"
+      },
+      "sourceKey": "x-calibre-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20784"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceTitle": "Generation Next #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20041,
+      "seriesId": 3734,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Generation Next (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20041/generation_next_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20791"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20041",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:50.330Z",
+        "responseSha256": "595e1248c892b8b39a0ea24f2b3644c3c6c40ebbc0303a6838d669de2fb4e776",
+        "bodySha256": "595e1248c892b8b39a0ea24f2b3644c3c6c40ebbc0303a6838d669de2fb4e776"
+      },
+      "sourceKey": "generation-next-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20791"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceTitle": "Astonishing X-Men #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17738,
+      "seriesId": 3619,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Astonishing X-Men (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17738/astonishing_x-men_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20726"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17738",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:26:56.674Z",
+        "responseSha256": "4c76866a0474af582ad404ca26382bc2be6bc3b20fbc3cb30575437e1edfffbb",
+        "bodySha256": "4c76866a0474af582ad404ca26382bc2be6bc3b20fbc3cb30575437e1edfffbb"
+      },
+      "sourceKey": "astonishing-x-men-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20726"
+    },
+    {
+      "sourcePosition": 52,
+      "sourceTitle": "X-Man #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18210,
+      "seriesId": 3643,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Man (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18210/x-man_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20737"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3643/issues?limit=200&offset=0",
+          "responseSha256": "47e9365e817143a96222cfee1ed1ec04436a5a5af3cfd750411a9a285014fc96",
+          "fetchedAt": "2026-12-04T00:02:48.982Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18210",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:02.995Z",
+        "responseSha256": "6804f607c4cae00be56a3682122223202f1dab34673ef68cf680c94a318bb0a8",
+        "bodySha256": "6804f607c4cae00be56a3682122223202f1dab34673ef68cf680c94a318bb0a8"
+      },
+      "sourceKey": "x-man-4",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20737"
+    },
+    {
+      "sourcePosition": 53,
+      "sourceTitle": "Factor-X #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20047,
+      "seriesId": 3737,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Factor X (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20047/factor_x_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-search-response",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Factor%20X%201995&limit=200",
+          "responseSha256": "83997cdbc9e2c8adcb81801e0dff31a2201acac4d0f6533d884b395176e457d1",
+          "fetchedAt": "2026-12-04T00:04:08.413Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "20800",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Factor-X #4 (1995) is the provider's Factor X (1995) #4: the same issue number and year, the only issue with that number in provider series 3737, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20047",
+        "status": 200,
+        "retrievedAt": "2026-12-08T00:32:46.6810243Z",
+        "responseSha256": "627453c107f78de5b678f946d2d532badb67aa3e69dbdacdf0827b9406c43b35",
+        "bodySha256": "627453c107f78de5b678f946d2d532badb67aa3e69dbdacdf0827b9406c43b35"
+      },
+      "sourceKey": "factor-x-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20800"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceTitle": "Weapon X #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18102,
+      "seriesId": 3635,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Weapon X (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18102/weapon_x_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20733"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18102",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:09.361Z",
+        "responseSha256": "e929df0f60c252bdcced548c896c1802164fa3e6bc9cb35fe4da53b642fa5ba9",
+        "bodySha256": "e929df0f60c252bdcced548c896c1802164fa3e6bc9cb35fe4da53b642fa5ba9"
+      },
+      "sourceKey": "weapon-x-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20733"
+    },
+    {
+      "sourcePosition": 55,
+      "sourceTitle": "X-Universe #2",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18166,
+      "seriesId": 3638,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-Universe (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18166/x-universe_1995_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20814"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18166",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:15.693Z",
+        "responseSha256": "d3c58bd7cd06149507adff72d9082140b9b805b41f651b5e4d3c27ca74bb8888",
+        "bodySha256": "d3c58bd7cd06149507adff72d9082140b9b805b41f651b5e4d3c27ca74bb8888"
+      },
+      "sourceKey": "x-universe-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20814"
+    },
+    {
+      "sourcePosition": 56,
+      "sourceTitle": "Gambit and the X-Ternals #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16080,
+      "seriesId": 2578,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Gambit and the X-Ternals (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16080/gambit_and_the_x-ternals_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20708"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16080",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:22.018Z",
+        "responseSha256": "8b34faeb220a5e6ad138eaa9af8cd72ff765b623f7b249df6b2fb36c4f4ad104",
+        "bodySha256": "8b34faeb220a5e6ad138eaa9af8cd72ff765b623f7b249df6b2fb36c4f4ad104"
+      },
+      "sourceKey": "gambit-and-the-x-ternals-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20708"
+    },
+    {
+      "sourcePosition": 57,
+      "sourceTitle": "Amazing X-Men #4",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17734,
+      "seriesId": 3618,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "Amazing X-Men (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17734/amazing_x-men_1995_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "20710"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17734",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:28.340Z",
+        "responseSha256": "14e1dee2d2773da9052d151b1c6f96d4bc4cfaa745323939c5751837ae5576e9",
+        "bodySha256": "14e1dee2d2773da9052d151b1c6f96d4bc4cfaa745323939c5751837ae5576e9"
+      },
+      "sourceKey": "amazing-x-men-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20710"
+    },
+    {
+      "sourcePosition": 58,
+      "sourceTitle": "X-Men Omega #1",
+      "sourceIssueYearLabel": "(1995)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 12370,
+      "seriesId": 2101,
+      "seriesYear": 1995,
+      "resolvedIssueTitle": "X-MEN OMEGA 1 (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12370/x-men_omega_1_1995_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-search-response",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=X%20Men%20Omega%201995&limit=200",
+          "responseSha256": "f43cbdd2da0a0bef2e03947e86d9a483e52008652018af3a123ff44597211d05",
+          "fetchedAt": "2026-12-04T00:04:14.513Z"
+        }
+      ],
+      "providerAliasBasis": "The source title X-Men Omega #1 (1995) is the provider's X-MEN OMEGA 1 (1995) #1: the same issue number and year, the only issue with that number in provider series 2101, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/12370",
+        "status": 200,
+        "retrievedAt": "2026-12-08T00:33:36.1076504Z",
+        "responseSha256": "dd6997f24ebe114dad7d161cf034ea6070754e6a2df00ff5f5bc2775986dcdc8",
+        "bodySha256": "dd6997f24ebe114dad7d161cf034ea6070754e6a2df00ff5f5bc2775986dcdc8"
+      },
+      "sourceKey": "x-men-omega-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7825"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceTitle": "X-Men: Age of Apocalypse #1",
+      "sourceIssueYearLabel": "(2005)",
+      "sourceSection": "Age of Apocalypse",
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 1741,
+      "seriesId": 798,
+      "seriesYear": 2005,
+      "resolvedIssueTitle": "X-Men: Age of Apocalypse (2005) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/1741/x-men_age_of_apocalypse_2005_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json",
+          "viewer": "971"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/1741",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:34.674Z",
+        "responseSha256": "493304bcda9904682ae49f2e01d0a444efe8923a30e36f03178579e1d7d7f387",
+        "bodySha256": "493304bcda9904682ae49f2e01d0a444efe8923a30e36f03178579e1d7d7f387"
+      },
+      "sourceKey": "x-men-age-of-apocalypse-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/971"
+    }
+  ],
+  "resolvedVector": [
+    14326,
+    12184,
+    13860,
+    14327,
+    91781,
+    91782,
+    12185,
+    13861,
+    14329,
+    13862,
+    14330,
+    7394,
+    18172,
+    18173,
+    17870,
+    17871,
+    17872,
+    17873,
+    12386,
+    17735,
+    18253,
+    16077,
+    20038,
+    18099,
+    17731,
+    20044,
+    18177,
+    17732,
+    20045,
+    18100,
+    16078,
+    18254,
+    20039,
+    17736,
+    18188,
+    17701,
+    20046,
+    17737,
+    17733,
+    18255,
+    16079,
+    20040,
+    18199,
+    18101,
+    18165,
+    18256,
+    20041,
+    17738,
+    18210,
+    20047,
+    18102,
+    18166,
+    16080,
+    17734,
+    12370,
+    1741
+  ],
+  "resolvedVectorSha256": "ba7b6d9b4a5b93e75b948482512c338157b5d9dd1c9aa6e53a544501d6622e48",
+  "repeats": [],
+  "placement": {
+    "type": "event",
+    "timeline": 1995,
+    "browse": "Early Modern",
+    "insertionAnchor": {
+      "beforeId": "over-the-edge"
+    }
+  },
+  "proposedManifest": {
+    "id": "age-of-apocalypse",
+    "name": "Age of Apocalypse",
+    "description": "Legion's attempt to kill Magneto changes history and creates a new timeline. The 1995 story starts in X-Men and X-Factor, then continues through Astonishing X-Men, X-Man, and more.",
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "age-of-apocalypse.md",
+    "sourcePage": "https://comicbookreadingorders.com/marvel/events/age-of-apocalypse-reading-order/",
+    "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+    "sourceLicense": null,
+    "sectionKind": "reading-blocks",
+    "out": "age_of_apocalypse.json",
+    "characters": [
+      "Legion",
+      "Magneto",
+      "X-Men",
+      "X-Factor",
+      "X-Man",
+      "Apocalypse"
+    ],
+    "keywords": [
+      "Age of Apocalypse"
+    ],
+    "expect": 56,
+    "timeline": 1995
+  },
+  "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+  "relationshipReview": {
+    "status": "approved",
+    "report": {
+      "candidateId": "age-of-apocalypse",
+      "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+      "candidateVectorSha256": "4eeb26591919990db715f7427e21d1c45cad56c7deb8459bc0dcab3dc9b98f32",
+      "libraryDigest": "70ea0c4b33dd536e18a009af5a0e28bad07b046952f14b40d885423f4699aec8",
+      "peerVectors": {
+        "infinity-gauntlet": "b36bb79152ffd5c0d0e5b292ba7afb6846afc00a10d196e5b590d8c92548ce09",
+        "infinity-war": "cb421973a25156b2a813b338fe7840a3780adb65e7e383156c6585a686aea627",
+        "infinity-crusade": "57e2c6d8fa68092c7d9afe7304bbe7a55d1a542865de675db21087d1d1a062b2",
+        "maximum-carnage": "e0ea89fed21b65b67a59a73452f88016c775790806d7fda67c4b83dc3b63c451",
+        "siege-of-darkness": "c3a09ceb6cea7d284e1a0f5063b1d347d0a4cc0605fd7b7ec9628068cf82f0a2",
+        "over-the-edge": "fd62fc7e84ce688194d2062767e9ca40ff05edd975bf10a881c60d11b1abe846",
+        "heroes-reborn-1996-cbro": "a0a9a2232bf6b49fc01efaf015afc05a42f9e02fa2323b2d9eea27a91e4896be",
+        "avengers-by-kurt-busiek": "407c9eb8155c32f30fcb85d30256dc150fc7e3d0a56651231621afaf5807a57a",
+        "heroes-reborn-1996": "0db3d3c4e19183c2b7b38ab3679bac04dffca245fbdad566fa600308a13b2bcd"
+      },
+      "candidateCount": 56,
+      "comparisonCount": 507,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse-selected-stories",
+          "sharedCount": 43,
+          "sharedIds": [
+            "13861",
+            "14329",
+            "13862",
+            "14330",
+            "7394",
+            "18172",
+            "18173",
+            "12386",
+            "17735",
+            "18253",
+            "16077",
+            "20038",
+            "18099",
+            "17731",
+            "20044",
+            "18177",
+            "17732",
+            "20045",
+            "18100",
+            "16078",
+            "18254",
+            "20039",
+            "17736",
+            "18188",
+            "20046",
+            "17737",
+            "17733",
+            "18255",
+            "16079",
+            "20040",
+            "18199",
+            "18101",
+            "18165",
+            "18256",
+            "20041",
+            "17738",
+            "18210",
+            "20047",
+            "18102",
+            "18166",
+            "16080",
+            "17734",
+            "12370"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "age-of-ultron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "aliens-vs-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-road-to-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-ultron-unlimited",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-by-ed-brubaker",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-frank-miller",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "decimation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doom-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-john-byrne",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-ryan-north",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fear-itself",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-matt-fraction",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-future-imperfect-1992",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-1998",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2004-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2010-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2013-by-jonathan-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-x-men-by-grant-morrison",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-sin",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-by-garth-ennis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-by-dan-slott",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-thanos-quest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sinister-six-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-ghost-spider",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-55-best-marvel-comics-of-the-1980s",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 49,
+          "sharedIds": [
+            "13861",
+            "14329",
+            "13862",
+            "14330",
+            "7394",
+            "18172",
+            "18173",
+            "17870",
+            "17871",
+            "17872",
+            "17873",
+            "12386",
+            "17735",
+            "18253",
+            "16077",
+            "20038",
+            "18099",
+            "17731",
+            "20044",
+            "18177",
+            "17732",
+            "20045",
+            "18100",
+            "16078",
+            "18254",
+            "20039",
+            "17736",
+            "18188",
+            "17701",
+            "20046",
+            "17737",
+            "17733",
+            "18255",
+            "16079",
+            "20040",
+            "18199",
+            "18101",
+            "18165",
+            "18256",
+            "20041",
+            "17738",
+            "18210",
+            "20047",
+            "18102",
+            "18166",
+            "16080",
+            "17734",
+            "12370",
+            "1741"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-ultimates-by-deniz-camp",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-walt-simonson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "weapon-x-1991",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1982",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1988-100",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-red-2022",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502"
+    },
+    "sourceReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+      "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
+      "rationale": "Decision 1 approved with fix M-2: positions 14, 15 and 17 stay gaps; nothing substituted."
+    },
+    "insertionReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+      "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
+      "insertionAnchor": {
+        "beforeId": "over-the-edge"
+      },
+      "rationale": "Decision 3 approved; condition C1 satisfied by the integration order."
+    },
+    "dispositions": [
+      {
+        "orderId": "age-of-apocalypse-selected-stories",
+        "sharedCount": 43,
+        "sharedIds": [
+          "13861",
+          "14329",
+          "13862",
+          "14330",
+          "7394",
+          "18172",
+          "18173",
+          "12386",
+          "17735",
+          "18253",
+          "16077",
+          "20038",
+          "18099",
+          "17731",
+          "20044",
+          "18177",
+          "17732",
+          "20045",
+          "18100",
+          "16078",
+          "18254",
+          "20039",
+          "17736",
+          "18188",
+          "20046",
+          "17737",
+          "17733",
+          "18255",
+          "16079",
+          "20040",
+          "18199",
+          "18101",
+          "18165",
+          "18256",
+          "20041",
+          "17738",
+          "18210",
+          "20047",
+          "18102",
+          "18166",
+          "16080",
+          "17734",
+          "12370"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+        "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+        "sharedCount": 49,
+        "sharedIds": [
+          "13861",
+          "14329",
+          "13862",
+          "14330",
+          "7394",
+          "18172",
+          "18173",
+          "17870",
+          "17871",
+          "17872",
+          "17873",
+          "12386",
+          "17735",
+          "18253",
+          "16077",
+          "20038",
+          "18099",
+          "17731",
+          "20044",
+          "18177",
+          "17732",
+          "20045",
+          "18100",
+          "16078",
+          "18254",
+          "20039",
+          "17736",
+          "18188",
+          "17701",
+          "20046",
+          "17737",
+          "17733",
+          "18255",
+          "16079",
+          "20040",
+          "18199",
+          "18101",
+          "18165",
+          "18256",
+          "20041",
+          "17738",
+          "18210",
+          "20047",
+          "18102",
+          "18166",
+          "16080",
+          "17734",
+          "12370",
+          "1741"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+        "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      }
+    ],
+    "approvalDigest": "3c1c705dae90db64e2105d59980ddc2842bf6db3ba960cf5a2bab6bcd95ab5b7"
+  }
+}

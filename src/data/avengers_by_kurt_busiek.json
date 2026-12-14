@@ -1,0 +1,2094 @@
+{
+  "id": "avengers-by-kurt-busiek",
+  "name": "Avengers by Kurt Busiek",
+  "description": "The Avengers reunite to face Morgan le Fay, Ultron's return and Kang's war to conquer Earth.",
+  "source": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide, with owner-selected additions",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-14T07:58:50.421Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 77,
+  "collections": 7,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 17490,
+      "title": "Avengers (1998) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17490/avengers_1998_1",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-02-10T00:00:00+0000",
+      "mu": "2012-04-30T00:00:00+0000",
+      "digitalId": 12330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/594aa1f76914b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 52,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Morgan Conquest"
+    },
+    {
+      "issueId": 17501,
+      "title": "Avengers (1998) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17501/avengers_1998_2",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-03-10T00:00:00+0000",
+      "mu": "2009-03-13T00:00:00+0000",
+      "digitalId": 12332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/585164a2178d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Morgan Conquest"
+    },
+    {
+      "issueId": 17512,
+      "title": "Avengers (1998) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17512/avengers_1998_3",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-04-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5171,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/585165650e5c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [],
+      "collectedIn": "Morgan Conquest"
+    },
+    {
+      "issueId": 17523,
+      "title": "Avengers (1998) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17523/avengers_1998_4",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-05-10T00:00:00+0000",
+      "mu": "2008-07-15T00:00:00+0000",
+      "digitalId": 5184,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/5851662c4c602",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 17534,
+      "title": "Avengers (1998) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/17534/avengers_1998_5",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-06-10T00:00:00+0000",
+      "mu": "2008-07-29T00:00:00+0000",
+      "digitalId": 5195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/5851677a17b82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 17545,
+      "title": "Avengers (1998) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/17545/avengers_1998_6",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-07-10T00:00:00+0000",
+      "mu": "2008-08-26T00:00:00+0000",
+      "digitalId": 5209,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/5851682900f83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 37835,
+      "title": "Iron Man (1998) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/37835/iron_man_1998_7",
+      "seriesId": 2572,
+      "seriesName": "Iron Man (1998 - 2004)",
+      "onSale": "1998-08-01T00:00:00+0000",
+      "mu": "1998-08-01T00:00:00+0000",
+      "digitalId": 25915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/50b3d129b8547",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Richard Howell",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Live Kree or Die"
+    },
+    {
+      "issueId": 12815,
+      "title": "Captain America (1998) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/12815/captain_america_1998_8",
+      "seriesId": 1997,
+      "seriesName": "Captain America (1998 - 2002)",
+      "onSale": "1998-08-01T00:00:00+0000",
+      "mu": "1998-08-01T00:00:00+0000",
+      "digitalId": 24387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/4e8f36e428b83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesse Delperdang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Live Kree or Die"
+    },
+    {
+      "issueId": 53686,
+      "title": "Quicksilver (1997) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/53686/quicksilver_1997_10",
+      "seriesId": 20086,
+      "seriesName": "Quicksilver (1997 - 1998)",
+      "onSale": "1998-08-01T00:00:00+0000",
+      "mu": "2017-01-16T00:00:00+0000",
+      "digitalId": 36831,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/b0/5835af789d8f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derec Aucoin",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Edkin",
+          "role": "writer"
+        },
+        {
+          "name": "John Ostrander",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Live Kree or Die"
+    },
+    {
+      "issueId": 17556,
+      "title": "Avengers (1998) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/17556/avengers_1998_7",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-08-10T00:00:00+0000",
+      "mu": "2008-10-07T00:00:00+0000",
+      "digitalId": 5223,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/585169a485b34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [],
+      "collectedIn": "Live Kree or Die"
+    },
+    {
+      "issueId": 17567,
+      "title": "Avengers (1998) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/17567/avengers_1998_8",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-09-10T00:00:00+0000",
+      "mu": "2008-10-28T00:00:00+0000",
+      "digitalId": 5232,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/58516a9fd4ca4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 17573,
+      "title": "Avengers (1998) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/17573/avengers_1998_9",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-10-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5238,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/58516b71563a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 17491,
+      "title": "Avengers (1998) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/17491/avengers_1998_10",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-11-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5117,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/58516c235127a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 17492,
+      "title": "Avengers (1998) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/17492/avengers_1998_11",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1998-12-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 5121,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/5854065669f35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 6946,
+      "title": "Avengers Forever (1998) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/6946/avengers_forever_1998_1",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1998-12-01T00:00:00+0000",
+      "mu": "1998-12-01T00:00:00+0000",
+      "digitalId": 1494,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/60d5e4d072e3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12405,
+      "title": "Avengers Forever (1998) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/12405/avengers_forever_1998_2",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-01-01T00:00:00+0000",
+      "mu": "1999-01-01T00:00:00+0000",
+      "digitalId": 1498,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/60d5e4d08677c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12406,
+      "title": "Avengers Forever (1998) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/12406/avengers_forever_1998_3",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-02-01T00:00:00+0000",
+      "mu": "1999-02-01T00:00:00+0000",
+      "digitalId": 1499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60d5e4d08366c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12407,
+      "title": "Avengers Forever (1998) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/12407/avengers_forever_1998_4",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-03-01T00:00:00+0000",
+      "mu": "1999-03-01T00:00:00+0000",
+      "digitalId": 1500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/60d5e4d089029",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12408,
+      "title": "Avengers Forever (1998) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/12408/avengers_forever_1998_5",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-04-01T00:00:00+0000",
+      "mu": "1999-04-01T00:00:00+0000",
+      "digitalId": 1501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/60d5e4d086783",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12409,
+      "title": "Avengers Forever (1998) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/12409/avengers_forever_1998_6",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-05-01T00:00:00+0000",
+      "mu": "1999-05-01T00:00:00+0000",
+      "digitalId": 1502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/60d5e4d9e170d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12410,
+      "title": "Avengers Forever (1998) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/12410/avengers_forever_1998_7",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-06-01T00:00:00+0000",
+      "mu": "1999-06-01T00:00:00+0000",
+      "digitalId": 1503,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/60d5e4d9e7063",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12411,
+      "title": "Avengers Forever (1998) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/12411/avengers_forever_1998_8",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-07-01T00:00:00+0000",
+      "mu": "1999-07-01T00:00:00+0000",
+      "digitalId": 1504,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/60d5e4da099fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12412,
+      "title": "Avengers Forever (1998) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/12412/avengers_forever_1998_9",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-08-01T00:00:00+0000",
+      "mu": "1999-08-01T00:00:00+0000",
+      "digitalId": 1505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/60d5e4168fb92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12402,
+      "title": "Avengers Forever (1998) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/12402/avengers_forever_1998_10",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-10-01T00:00:00+0000",
+      "mu": "1999-10-01T00:00:00+0000",
+      "digitalId": 1495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/60d5e4168fddd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12403,
+      "title": "Avengers Forever (1998) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/12403/avengers_forever_1998_11",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-11-01T00:00:00+0000",
+      "mu": "1999-11-01T00:00:00+0000",
+      "digitalId": 1496,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/60d5e4168fb11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 12404,
+      "title": "Avengers Forever (1998) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/12404/avengers_forever_1998_12",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "2000-02-01T00:00:00+0000",
+      "mu": "2000-02-01T00:00:00+0000",
+      "digitalId": 1497,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/60d5e4168f6e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Avengers Forever"
+    },
+    {
+      "issueId": 17493,
+      "title": "Avengers (1998) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/17493/avengers_1998_12",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-01-01T00:00:00+0000",
+      "mu": "1999-01-01T00:00:00+0000",
+      "digitalId": 5123,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/58540749b4d5f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17494,
+      "title": "Avengers (1998) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/17494/avengers_1998_13",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-02-01T00:00:00+0000",
+      "mu": "1999-02-01T00:00:00+0000",
+      "digitalId": 5125,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5854082d3f36a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17495,
+      "title": "Avengers (1998) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/17495/avengers_1998_14",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-03-01T00:00:00+0000",
+      "mu": "1999-03-01T00:00:00+0000",
+      "digitalId": 5126,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/40/5854091682a99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17496,
+      "title": "Avengers (1998) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/17496/avengers_1998_15",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-04-01T00:00:00+0000",
+      "mu": "1999-04-01T00:00:00+0000",
+      "digitalId": 5134,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/585409c0c1d35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17497,
+      "title": "Avengers (1998) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/17497/avengers_1998_16",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-05-01T00:00:00+0000",
+      "mu": "1999-05-01T00:00:00+0000",
+      "digitalId": 5135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/58540aa9db571",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 20626,
+      "title": "Avengers Annual (1999) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20626/avengers_annual_1999_1",
+      "seriesId": 22936,
+      "seriesName": "Avengers Annual (1999)",
+      "onSale": "1999-05-12T00:00:00+0000",
+      "mu": "2016-10-03T00:00:00+0000",
+      "digitalId": 5245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb6a4607be0e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17498,
+      "title": "Avengers (1998) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/17498/avengers_1998_17",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-06-01T00:00:00+0000",
+      "mu": "2012-07-20T00:00:00+0000",
+      "digitalId": 16191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/58540b4938028",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17499,
+      "title": "Avengers (1998) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/17499/avengers_1998_18",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-07-01T00:00:00+0000",
+      "mu": "2012-07-20T00:00:00+0000",
+      "digitalId": 16192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/58540c0d30e50",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17500,
+      "title": "Avengers (1998) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/17500/avengers_1998_19",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-08-01T00:00:00+0000",
+      "mu": "2012-07-20T00:00:00+0000",
+      "digitalId": 16193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58540cc26f8fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ultron Unlimited"
+    },
+    {
+      "issueId": 17502,
+      "title": "Avengers (1998) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/17502/avengers_1998_20",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-09-01T00:00:00+0000",
+      "mu": "2012-12-10T11:28:06+0000",
+      "digitalId": 16203,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/58540da5bdc24",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ultron Unlimited"
+    },
+    {
+      "issueId": 17503,
+      "title": "Avengers (1998) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/17503/avengers_1998_21",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-10-01T00:00:00+0000",
+      "mu": "2012-07-23T00:00:00+0000",
+      "digitalId": 16215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/58595924577e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ultron Unlimited"
+    },
+    {
+      "issueId": 17504,
+      "title": "Avengers (1998) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/17504/avengers_1998_22",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-11-01T00:00:00+0000",
+      "mu": "2012-07-23T00:00:00+0000",
+      "digitalId": 16218,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/585959e0b9571",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Ultron Unlimited"
+    },
+    {
+      "issueId": 17505,
+      "title": "Avengers (1998) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/17505/avengers_1998_23",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "1999-12-01T00:00:00+0000",
+      "mu": "1999-12-01T00:00:00+0000",
+      "digitalId": 5157,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/58595a969a983",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 20627,
+      "title": "Avengers Annual (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20627/avengers_annual_2000_1",
+      "seriesId": 26449,
+      "seriesName": "Avengers Annual (2000)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 5247,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5a2700df315fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17506,
+      "title": "Avengers (1998) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/17506/avengers_1998_24",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2000-01-01T00:00:00+0000",
+      "digitalId": 5159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/58595c8c2dec2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17507,
+      "title": "Avengers (1998) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/17507/avengers_1998_25",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-02-01T00:00:00+0000",
+      "mu": "2000-02-01T00:00:00+0000",
+      "digitalId": 5160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/58595d3b3ddfc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17508,
+      "title": "Avengers (1998) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/17508/avengers_1998_26",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-03-01T00:00:00+0000",
+      "mu": "2000-03-01T00:00:00+0000",
+      "digitalId": 5161,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58595dd3116bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17509,
+      "title": "Avengers (1998) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/17509/avengers_1998_27",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-04-01T00:00:00+0000",
+      "mu": "2000-04-01T00:00:00+0000",
+      "digitalId": 5166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/58595e8265999",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17510,
+      "title": "Avengers (1998) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/17510/avengers_1998_28",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-05-01T00:00:00+0000",
+      "mu": "2000-05-01T00:00:00+0000",
+      "digitalId": 5168,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/58595f13059bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17511,
+      "title": "Avengers (1998) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/17511/avengers_1998_29",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-06-01T00:00:00+0000",
+      "mu": "2000-06-01T00:00:00+0000",
+      "digitalId": 5169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/58595fae6f147",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17513,
+      "title": "Avengers (1998) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/17513/avengers_1998_30",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-07-01T00:00:00+0000",
+      "mu": "2000-07-01T00:00:00+0000",
+      "digitalId": 5172,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5859605be2d76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17514,
+      "title": "Avengers (1998) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/17514/avengers_1998_31",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-08-01T00:00:00+0000",
+      "mu": "2012-07-23T00:00:00+0000",
+      "digitalId": 16221,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/585c2953b6a65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17515,
+      "title": "Avengers (1998) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/17515/avengers_1998_32",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-09-01T00:00:00+0000",
+      "mu": "2000-09-01T00:00:00+0000",
+      "digitalId": 5173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/585c2a013eb58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17516,
+      "title": "Avengers (1998) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/17516/avengers_1998_33",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2000-10-01T00:00:00+0000",
+      "digitalId": 5174,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/585c2a95728bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17517,
+      "title": "Avengers (1998) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/17517/avengers_1998_34",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-11-01T00:00:00+0000",
+      "mu": "2000-11-01T00:00:00+0000",
+      "digitalId": 5175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/585c2b3033d16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 19032,
+      "title": "MAXIMUM SECURITY: DANGEROUS PLANET 1 (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/19032/maximum_security_dangerous_planet_1_2000_1",
+      "seriesId": 3706,
+      "seriesName": "MAXIMUM SECURITY: DANGEROUS PLANET 1 (2000)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2000-10-01T00:00:00+0000",
+      "digitalId": 6473,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4c3627ef1ee2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Paul Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Blyberg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Security"
+    },
+    {
+      "issueId": 10284,
+      "title": "Maximum Security (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/10284/maximum_security_2000_1",
+      "seriesId": 2049,
+      "seriesName": "Maximum Security (2000 - 2001)",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "mu": "2000-12-01T00:00:00+0000",
+      "digitalId": 2214,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/664cec887a07e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Blyberg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Security"
+    },
+    {
+      "issueId": 10285,
+      "title": "Maximum Security (2000) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/10285/maximum_security_2000_2",
+      "seriesId": 2049,
+      "seriesName": "Maximum Security (2000 - 2001)",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "mu": "2000-12-01T00:00:00+0000",
+      "digitalId": 6471,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/664cec887b7c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Paul Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Blyberg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Security"
+    },
+    {
+      "issueId": 17518,
+      "title": "Avengers (1998) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/17518/avengers_1998_35",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "mu": "2000-12-01T00:00:00+0000",
+      "digitalId": 4114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/585c2daa42560",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [],
+      "collectedIn": "Maximum Security"
+    },
+    {
+      "issueId": 10286,
+      "title": "Maximum Security (2000) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/10286/maximum_security_2000_3",
+      "seriesId": 2049,
+      "seriesName": "Maximum Security (2000 - 2001)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 6472,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/664cf8de0f158",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Blyberg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerry Ordway",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Maximum Security"
+    },
+    {
+      "issueId": 17519,
+      "title": "Avengers (1998) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/17519/avengers_1998_36",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 5179,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/585c2eb0b4e49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17520,
+      "title": "Avengers (1998) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/17520/avengers_1998_37",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "mu": "2001-02-01T00:00:00+0000",
+      "digitalId": 5180,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/585c2f83a501a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17521,
+      "title": "Avengers (1998) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/17521/avengers_1998_38",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-02-02T00:00:00+0000",
+      "mu": "2001-02-02T00:00:00+0000",
+      "digitalId": 5181,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/585c3030c3f96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17522,
+      "title": "Avengers (1998) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/17522/avengers_1998_39",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-03-02T00:00:00+0000",
+      "mu": "2001-03-02T00:00:00+0000",
+      "digitalId": 5182,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/585c312c2c343",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17524,
+      "title": "Avengers (1998) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/17524/avengers_1998_40",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-03-30T00:00:00+0000",
+      "mu": "2001-03-30T00:00:00+0000",
+      "digitalId": 5185,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/585c31d3660eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17525,
+      "title": "Avengers (1998) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/17525/avengers_1998_41",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-04-27T00:00:00+0000",
+      "mu": "2001-04-27T00:00:00+0000",
+      "digitalId": 7996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/58627bf9295ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17526,
+      "title": "Avengers (1998) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/17526/avengers_1998_42",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-06-01T00:00:00+0000",
+      "mu": "2001-06-01T00:00:00+0000",
+      "digitalId": 4884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/646793107e6a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17527,
+      "title": "Avengers (1998) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/17527/avengers_1998_43",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-06-29T00:00:00+0000",
+      "mu": "2001-06-29T00:00:00+0000",
+      "digitalId": 5187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58627d7db5a1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17528,
+      "title": "Avengers (1998) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/17528/avengers_1998_44",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-08-17T00:00:00+0000",
+      "mu": "2009-08-18T00:00:00+0000",
+      "digitalId": 5188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/58627e3380ab5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17529,
+      "title": "Avengers (1998) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/17529/avengers_1998_45",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-08-31T00:00:00+0000",
+      "mu": "2001-08-31T00:00:00+0000",
+      "digitalId": 5189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58627f58a5aa0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17530,
+      "title": "Avengers (1998) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/17530/avengers_1998_46",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-09-28T00:00:00+0000",
+      "mu": "2001-09-28T00:00:00+0000",
+      "digitalId": 5190,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5862801baf95d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17531,
+      "title": "Avengers (1998) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/17531/avengers_1998_47",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-11-02T00:00:00+0000",
+      "mu": "2001-11-02T00:00:00+0000",
+      "digitalId": 5191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/586280e070611",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17532,
+      "title": "Avengers (1998) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/17532/avengers_1998_48",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-11-30T00:00:00+0000",
+      "mu": "2001-11-30T00:00:00+0000",
+      "digitalId": 5192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/586281e4db05c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17533,
+      "title": "Avengers (1998) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/17533/avengers_1998_49",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-01-02T00:00:00+0000",
+      "mu": "2002-01-02T00:00:00+0000",
+      "digitalId": 5193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5862835d0dc1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17535,
+      "title": "Avengers (1998) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/17535/avengers_1998_50",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-02-06T00:00:00+0000",
+      "mu": "2002-02-06T00:00:00+0000",
+      "digitalId": 5196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/586284257f922",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17536,
+      "title": "Avengers (1998) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/17536/avengers_1998_51",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-03-13T00:00:00+0000",
+      "mu": "2002-03-13T00:00:00+0000",
+      "digitalId": 22334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/5863d5acd9997",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brent Anderson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17537,
+      "title": "Avengers (1998) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/17537/avengers_1998_52",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-04-10T00:00:00+0000",
+      "mu": "2002-04-10T00:00:00+0000",
+      "digitalId": 5199,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/5863d74a354f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Reis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17538,
+      "title": "Avengers (1998) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/17538/avengers_1998_53",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-04-24T00:00:00+0000",
+      "mu": "2002-04-24T00:00:00+0000",
+      "digitalId": 5200,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5863d8a11fea0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17539,
+      "title": "Avengers (1998) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/17539/avengers_1998_54",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-06-05T00:00:00+0000",
+      "mu": "2002-06-05T00:00:00+0000",
+      "digitalId": 5201,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/5863d9bc9dba9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kieron Dwyer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17540,
+      "title": "Avengers (1998) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/17540/avengers_1998_55",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-07-03T00:00:00+0000",
+      "mu": "2002-07-03T00:00:00+0000",
+      "digitalId": 5202,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5863dac41ca89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "The Kang Dynasty"
+    },
+    {
+      "issueId": 17541,
+      "title": "Avengers (1998) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/17541/avengers_1998_56",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-07-31T00:00:00+0000",
+      "mu": "2002-07-31T00:00:00+0000",
+      "digitalId": 5203,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5863dbd42c777",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ray Snyder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Finale"
+    }
+  ]
+}

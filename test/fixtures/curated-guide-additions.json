@@ -1035,6 +1035,71 @@
       },
       "rowCount": 10,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "infinity-gauntlet",
+      "insertionAnchor": {
+        "beforeId": "midnight-massacre"
+      },
+      "rowCount": 50
+    },
+    {
+      "id": "infinity-war",
+      "insertionAnchor": {
+        "beforeId": "dead-mans-hand"
+      },
+      "rowCount": 47,
+      "emptyRecordCount": 9
+    },
+    {
+      "id": "infinity-crusade",
+      "insertionAnchor": {
+        "beforeId": "midnight-massacre"
+      },
+      "rowCount": 36
+    },
+    {
+      "id": "maximum-carnage",
+      "insertionAnchor": {
+        "beforeId": "infinity-crusade"
+      },
+      "rowCount": 13
+    },
+    {
+      "id": "siege-of-darkness",
+      "insertionAnchor": {
+        "beforeId": "history-of-the-marvel-universe-2019"
+      },
+      "rowCount": 17
+    },
+    {
+      "id": "over-the-edge",
+      "insertionAnchor": {
+        "beforeId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order"
+      },
+      "rowCount": 4
+    },
+    {
+      "id": "age-of-apocalypse",
+      "insertionAnchor": {
+        "beforeId": "over-the-edge"
+      },
+      "rowCount": 56
+    },
+    {
+      "id": "heroes-reborn-1996-cbro",
+      "insertionAnchor": {
+        "beforeId": "operation-zero-tolerance"
+      },
+      "rowCount": 59
+    },
+    {
+      "id": "avengers-by-kurt-busiek",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 77,
+      "surface": "creators"
     }
   ]
 }
