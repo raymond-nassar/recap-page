@@ -1077,8 +1077,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:782` and the issue-details view at
-`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:113-122`,
+interface in the reading hero at `src/js/views/reading.js:793` and the issue-details view at
+`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:114-123`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
