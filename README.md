@@ -12,10 +12,8 @@ No computer needed. [Android's Read](docs/ANDROID.md) opens your installed brows
 Recap Page for iPhone and iPad is on the
 [App Store](https://apps.apple.com/us/app/recap-page/id6828494712).
 
-Marvel Unlimited reading ends December 7, 2026. When a comic has a Marvel Comics app link, Read opens
-that link in the Marvel Comics app or in your browser. For other comics, before that date Read uses the web reader when a
-link is recorded, with your own subscription. From that date, Read opens the general Marvel Comics
-website for those comics, not a link to a single comic.
+When a comic has a Marvel Comics app link, Read opens that link in the Marvel Comics app or in your
+browser. For other comics, Read opens the general Marvel Comics website, not a link to a single comic.
 Your saved lists, progress and backups stay unchanged.
 
 ## A reading session, from start to resume
@@ -27,9 +25,7 @@ An example with made-up progress:
 2. With the first six comics marked read, **Civil War (2006) #7** is next.
 3. Choose Read. When a comic has a Marvel Comics app link, Read opens that link in the Marvel Comics
    app or in your browser.
-   For other comics, before December 7, 2026, the Marvel Unlimited web reader opens in a separate
-   tab when a link is recorded, with a comic details page as the fallback. From that date, Read opens
-   the general Marvel Comics website for those comics, not a link to a single comic.
+   For other comics, Read opens the general Marvel Comics website, not a link to a single comic.
 4. Return and choose **Done**. **New Avengers (2004) #21** is next.
    Reading isn't detected automatically.
 5. Reopen the list in the same browser profile to resume.
@@ -206,10 +202,8 @@ Some features make direct requests:
 - Cover images load from Marvel's own image servers, or for a few newer comics from Penguin Random
   House, unless cover art is switched off in **Backup & settings**.
 - When a comic has a Marvel Comics app link, **Read** opens that link in the Marvel Comics app or in
-  your browser. For a comic without one, before December 7, 2026, **Read** opens Marvel's web reader when its direct reader
-  link is known. Otherwise it looks up the missing link or opens the recorded comic details page.
-  From the start of December 7 on the device's local clock, **Read** opens the general Marvel Comics
-  website for a comic without an app link, without looking up a reader link.
+  your browser. For a comic without one, **Read** opens the general Marvel Comics website, without
+  looking up a reader link.
 - On Android, for some comics, Read tries to open the Marvel Comics app. If it cannot open an app,
   Read opens your browser instead. Other comics open in your browser. On iPhone and iPad, for some
   comics, Read tries to open the Marvel Comics app. If it cannot open an app, Read opens your
