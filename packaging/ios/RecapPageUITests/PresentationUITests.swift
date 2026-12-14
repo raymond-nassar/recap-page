@@ -12,6 +12,18 @@ private func layoutMetrics(from label: String, prefix: String = "recap-layout-pr
     return try? JSONSerialization.jsonObject(with: data) as? [String: Any]
 }
 
+// iOS 27.2 changed how WebKit's text reaches the accessibility tree, with the same app and test code
+// (#1446, runs 47059889029 and 47370971744), so the checks that read that tree branch on it.
+let runsOnIOS27OrLater = ProcessInfo.processInfo.isOperatingSystemAtLeast(
+    OperatingSystemVersion(majorVersion: 27, minorVersion: 0, patchVersion: 0))
+
+// On the iOS 27.2 iPad Simulator a field's keyboard element was 0 points high at the window's bottom
+// edge, with its hide key at y 1638 in a 1376-point window, and no keyboard was drawn (run
+// 47370971744). A keyboard that is not drawn has nothing on screen to dismiss.
+func softwareKeyboardIsDrawn(_ keyboard: CGRect, in window: CGRect) -> Bool {
+    keyboard.height >= 1 && window.intersects(keyboard)
+}
+
 // A drag can leave the web view scrolling, and the phone bar slides for a moment after the page
 // hides or shows it. A frame read mid-motion and a hit test read a moment later judge two scenes,
 // so geometry is judged only once consecutive snapshots agree (#1316, #1167).
@@ -151,6 +163,7 @@ final class PresentationUITests: XCTestCase {
         appearance: String = "Light",
         route: String = "home",
         readHandoffTest: Bool = false,
+        blankReadSheetBackground: Bool = false,
         emptyHomeTest: Bool = false,
         positionsDataAudit: Bool = false
     ) -> XCUIApplication {
@@ -172,6 +185,9 @@ final class PresentationUITests: XCTestCase {
         if readHandoffTest {
             app.launchEnvironment["RECAP_IOS_READ_HANDOFF_TEST"] = "1"
             app.launchEnvironment["RECAP_IOS_RECORD_HANDOFFS"] = "1"
+        }
+        if blankReadSheetBackground {
+            app.launchEnvironment["RECAP_IOS_READ_SHEET_BLANK_BACKGROUND"] = "1"
         }
         app.launch()
         return app
@@ -1455,8 +1471,16 @@ final class PresentationUITests: XCTestCase {
             XCTAssertNil(item["error"], "the exact reviewed DOM node remains present: \(item)")
         }
         var accepted: [XCUIElement] = []
+        let homeCountKeys = ["home-read-count", "home-count-total", "home-count-word"]
+        var mergedHomeCount = false
+        if homeVisible && runsOnIOS27OrLater {
+            mergedHomeCount = try verifyMergedHomeCount(cases.filter {
+                homeCountKeys.contains($0["key"] as? String ?? "") && $0["visible"] as? Bool == true
+            }, in: app)
+        }
         for item in cases where item["visible"] as? Bool == true {
             let key = try XCTUnwrap(item["key"] as? String)
+            if mergedHomeCount && homeCountKeys.contains(key) { continue }
             XCTAssertTrue([
                 "sidebar-reading", "sidebar-app", "home-read-count", "home-count-total",
                 "home-count-word", "home-next-caption", "home-lists-summary",
@@ -1491,6 +1515,42 @@ final class PresentationUITests: XCTestCase {
                           "the deterministic Home count fixture exercises the accepted count case")
         }
         return accepted
+    }
+
+    // iOS 26 exposed Home's count as three texts, "0", "of 0 comics" and "read"; iOS 27.2 exposes the
+    // one phrase "0 of 0 comics read" (run 47370971744, iPhone and iPad). The phrase is held to the
+    // same container and to a tap that changes nothing. It is not added to the accepted texts, so an
+    // audit finding on it still fails the audit. Returns false when the three separate texts are
+    // shown instead, so the caller checks them as before.
+    private func verifyMergedHomeCount(_ pieces: [[String: Any]], in app: XCUIApplication) throws -> Bool {
+        XCTAssertEqual(pieces.count, 3, "the three Home count pieces are visible in the DOM")
+        let labels = pieces.compactMap { $0["label"] as? String }
+        guard pieces.count == 3, labels.count == 3,
+              let containerLabel = pieces[0]["containerLabel"] as? String else { return false }
+        for piece in pieces {
+            XCTAssertEqual(piece["safe"] as? Bool, true, "the exact DOM node and ancestry remain passive: \(piece)")
+        }
+        let phrase = labels.joined(separator: " ")
+        let container = app.webViews.firstMatch.otherElements.matching(
+            NSPredicate(format: "label == %@ OR label == %@ OR label == %@",
+                        containerLabel, "\(containerLabel), navigation", "\(containerLabel), region"))
+            .containing(.staticText, identifier: phrase).firstMatch
+        guard container.waitForExistence(timeout: 30) else { return false }
+        let element = container.staticTexts.matching(NSPredicate(format: "label == %@", phrase)).firstMatch
+        XCTAssertTrue(element.waitForExistence(timeout: 30), "the Home count is one passive StaticText")
+        XCTAssertEqual(element.elementType, .staticText)
+        try revealPassiveAuditTarget(element, in: app)
+        XCTAssertTrue(container.frame.contains(element.frame), "the Home count stays within its named AX container")
+        let before = try freshPassiveState(of: app)
+        element.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+        let after = try freshPassiveState(of: app)
+        XCTAssertEqual(after["view"] as? String, before["view"] as? String, "tapping the Home count stays on its view")
+        XCTAssertEqual(after["href"] as? String, before["href"] as? String, "tapping the Home count changes no route")
+        try record("t03-passive-home-count-phrase", [
+            "label": element.label, "nativeFrame": NSCoder.string(for: element.frame),
+            "pieces": labels, "route": [before["href"] ?? NSNull(), after["href"] ?? NSNull()],
+        ])
+        return true
     }
 
     private func freshPassiveState(of app: XCUIApplication) throws -> [String: Any] {
@@ -2244,13 +2304,9 @@ final class PresentationUITests: XCTestCase {
             // the first step onto the Modern Timeline category tile, marked "Recommended start here",
             // and left global Search to the bottom bar (docs/UX_IMPROVEMENT_PLAN.md). These are the
             // two targets a first-time reader is offered, so both are checked as one native target.
-            // The rail's Explore heading and list carry the same name on iPad, so Home's section is
-            // the Explore container holding the recommended tile.
-            let prefix = "Recommended start here. Modern Timeline. "
-            let firstRun = app.webViews.firstMatch.otherElements.matching(
-                NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region"))
-                .containing(NSPredicate(format: "elementType == %lu AND label BEGINSWITH %@",
-                                        XCUIElement.ElementType.link.rawValue, prefix)).firstMatch
+            let prefix = Self.firstRunTilePrefix
+            let firstRun = firstRunExploreSection(in: app)
+            var exposedPieces: [String] = []
             for (key, destination) in [("modern-timeline", "Modern Timeline"), ("search", "Search")] {
                 XCTAssertTrue(firstRun.waitForExistence(timeout: 30), "the empty-Home Explore section is visible")
                 let link: XCUIElement
@@ -2273,8 +2329,12 @@ final class PresentationUITests: XCTestCase {
                                   "the tile's full native label is its three drawn pieces")
                     XCTAssertNotNil(count.range(of: #"^[1-9][0-9]* Reading Lists?$"#, options: .regularExpression),
                                     "the tile's native label ends in its Reading List count, not \(count)")
-                    assertNoSeparateTextTarget(["Recommended start here", "Modern Timeline", count],
-                                               in: firstRun, within: link, for: key)
+                    let pieces = ["Recommended start here", "Modern Timeline", count]
+                    if runsOnIOS27OrLater {
+                        exposedPieces = exposedLinkPieces(pieces, in: firstRun, within: link)
+                    } else {
+                        assertNoSeparateTextTarget(pieces, in: firstRun, within: link, for: key)
+                    }
                     assertNoSeparateTextTarget([link.label], in: app.webViews.firstMatch, within: link, for: key)
                 }
                 XCTAssertGreaterThanOrEqual(link.frame.width, 44, "\(key) retains its native target width")
@@ -2301,7 +2361,67 @@ final class PresentationUITests: XCTestCase {
             }
             capture(app, named: "t03-first-run-\(category.rawValue)")
             app.terminate()
+            for piece in exposedPieces {
+                try assertLinkPieceOpensModernTimeline(piece, category: category)
+            }
         }
+    }
+
+    private static let firstRunTilePrefix = "Recommended start here. Modern Timeline. "
+
+    // The rail's Explore heading and list carry the same name on iPad, so Home's section is the
+    // Explore container holding the recommended tile. The relaunch check took the first Explore
+    // container instead, found the rail's, and waited 30 s for a tile it never holds (run 49132116463).
+    private func firstRunExploreSection(in app: XCUIApplication) -> XCUIElement {
+        app.webViews.firstMatch.otherElements.matching(
+            NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region"))
+            .containing(NSPredicate(format: "elementType == %lu AND label BEGINSWITH %@",
+                                    XCUIElement.ElementType.link.rawValue, Self.firstRunTilePrefix)).firstMatch
+    }
+
+    // On iOS 27.2 the Modern Timeline tile's three drawn pieces also appear as texts inside its link,
+    // where iOS 26 showed none (run 47059889029). Each such piece must lie inside the link, so a touch
+    // on it is a touch on the link's own target, which the caller holds to 44 points. Whether VoiceOver
+    // stops on them separately needs a physical device and is not claimed here.
+    private func exposedLinkPieces(_ pieces: [String], in scope: XCUIElement, within link: XCUIElement) -> [String] {
+        pieces.filter { piece in
+            let element = linkPiece(piece, in: scope, within: link)
+            guard element.exists else { return false }
+            XCTAssertTrue(link.frame.insetBy(dx: -1, dy: -1).contains(element.frame),
+                          "\"\(piece)\" lies inside its link: \(element.frame) in \(link.frame)")
+            return true
+        }
+    }
+
+    private func linkPiece(_ piece: String, in scope: XCUIElement, within link: XCUIElement) -> XCUIElement {
+        let named = NSPredicate(format: "label == %@ OR label == %@", piece, piece + " ")
+        let inside = link.descendants(matching: .any).matching(named).firstMatch
+        return inside.exists ? inside : scope.staticTexts.matching(named).firstMatch
+    }
+
+    // Run 47370971744 tapped each exposed piece and left Home every time on iPhone and iPad. Each tap
+    // gets a fresh first-run Home, because a tap that works navigates away.
+    private func assertLinkPieceOpensModernTimeline(_ piece: String, category: UIContentSizeCategory) throws {
+        let app = launch(category: category, emptyHomeTest: true)
+        _ = try probeResult(of: app)
+        let firstRun = firstRunExploreSection(in: app)
+        XCTAssertTrue(firstRun.waitForExistence(timeout: 30), "the empty-Home Explore section is visible")
+        let link = firstRun.links.matching(
+            NSPredicate(format: "label BEGINSWITH %@", Self.firstRunTilePrefix)).firstMatch
+        XCTAssertTrue(link.waitForExistence(timeout: 30), "the recommended tile is one native link target")
+        revealNativeTarget(link, in: app, precise: true)
+        let element = linkPiece(piece, in: firstRun, within: link)
+        XCTAssertTrue(element.waitForExistence(timeout: 30), "\"\(piece)\" is still exposed after relaunch")
+        try record("t03-first-run-\(category.rawValue)-piece-\(piece)", [
+            "piece": piece, "frame": NSCoder.string(for: element.frame), "link": NSCoder.string(for: link.frame),
+        ])
+        element.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+        let leftHome = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: firstRun)
+        XCTAssertEqual(XCTWaiter.wait(for: [leftHome], timeout: 30), .completed, "touching \"\(piece)\" leaves first-run Home")
+        let heading = app.webViews.firstMatch.staticTexts.matching(
+            NSPredicate(format: "label == %@", "Modern Timeline")).firstMatch
+        XCTAssertTrue(heading.waitForExistence(timeout: 30), "touching \"\(piece)\" opens Modern Timeline")
+        app.terminate()
     }
 
     // The New to comics? button drew a 144x19 native link with a same-sized text child on the iPad
@@ -2934,7 +3054,9 @@ final class PresentationUITests: XCTestCase {
             let heading = app.webViews.firstMatch.staticTexts["Search"].firstMatch
             if done.waitForExistence(timeout: 3) {
                 done.tap()
-            } else if hide.exists {
+            } else if hide.exists && hide.isHittable {
+                // On the iOS 27.2 iPad Simulator Search's hide key sat below the window, under a
+                // keyboard 0 points high, and tapping the heading still blurred the box (#1446).
                 hide.tap()
             } else {
                 XCTAssertTrue(heading.waitForExistence(timeout: 5), "the Search heading is available to blur the box")
@@ -3051,14 +3173,26 @@ final class PresentationUITests: XCTestCase {
             field.typeText("Secret")
             // iPhone's input accessory offers Done and iPad's keyboard has its own hide key; a
             // simulator using a hardware keyboard shows neither and has nothing to dismiss.
+            let keyboard = app.keyboards.firstMatch
+            var keyboardDrawn = true
             if done.waitForExistence(timeout: 3) {
                 done.tap()
-            } else if hide.exists {
+            } else if hide.exists && hide.isHittable {
                 hide.tap()
+            } else if keyboard.exists,
+                      !softwareKeyboardIsDrawn(keyboard.frame, in: app.windows.firstMatch.frame) {
+                keyboardDrawn = false
+                try record("t03-field-keyboard-not-drawn-\(route)", [
+                    "keyboard": NSCoder.string(for: keyboard.frame),
+                    "window": NSCoder.string(for: app.windows.firstMatch.frame),
+                    "hide": hide.exists ? NSCoder.string(for: hide.frame) : "absent",
+                ])
             }
-            let keyboardHidden = XCTNSPredicateExpectation(
-                predicate: NSPredicate(format: "exists == false"), object: app.keyboards.firstMatch)
-            XCTAssertEqual(XCTWaiter.wait(for: [keyboardHidden], timeout: 15), .completed, "\(route) dismisses the keyboard")
+            if keyboardDrawn {
+                let keyboardHidden = XCTNSPredicateExpectation(
+                    predicate: NSPredicate(format: "exists == false"), object: keyboard)
+                XCTAssertEqual(XCTWaiter.wait(for: [keyboardHidden], timeout: 15), .completed, "\(route) dismisses the keyboard")
+            }
             // The monitor refreshes every 100 ms on these routes, so a zoom that outlives the
             // keyboard stays visible to this wait rather than depending on a resize event.
             let monitor = layoutMonitor(of: app)
@@ -3164,7 +3298,7 @@ final class PresentationUITests: XCTestCase {
 
     func testReadSheetPassesAccessibilityAuditAtDefaultAndLargestTextSizes() throws {
         for category in [UIContentSizeCategory.large, .accessibilityExtraExtraExtraLarge] {
-            let app = launch(category: category, readHandoffTest: true)
+            let app = launch(category: category, readHandoffTest: true, blankReadSheetBackground: true)
             _ = try probeResult(of: app)
             let openRead = app.buttons["Open Read test"]
             XCTAssertTrue(openRead.waitForExistence(timeout: 30), "the Debug-only Read opener is visible")
@@ -3213,6 +3347,7 @@ final class PresentationUITests: XCTestCase {
                     matchingRules.contains { ($0["href"] as? String)?.hasSuffix("/ios/launcher.css") == true },
                     "#\(id) matches an iOS launcher rule")
             }
+            try assertReadSheetBackgroundBlanked(in: app)
             try performAccessibilityAudit(of: app)
             try record("t03-accessibility-\(category.rawValue)-read-sheet", ["audit": "passed", "category": category.rawValue])
             capture(app, named: "t03-read-sheet-\(category.rawValue)")
@@ -3313,6 +3448,41 @@ final class PresentationUITests: XCTestCase {
         let probe = try XCTUnwrap(record["readSheetStyleProbe"] as? [String: Any])
         XCTAssertNil(probe["error"], String(describing: probe))
         return probe
+    }
+
+    // The app drawn around the inset iPad sheet is blanked for this audit (see
+    // DebugSupport.blanksReadSheetBackground). Refuse to audit unless the blanking took effect, hid
+    // every drawn text behind the sheet, and left the sheet's mark and content visible, so the sheet
+    // is audited exactly as a reader sees it.
+    private func assertReadSheetBackgroundBlanked(in app: XCUIApplication) throws {
+        let recorder = app.staticTexts["ios-handoff-recorder"]
+        let checks: (XCUIElement) -> [String: Any]? = { element in
+            guard let data = element.label.data(using: .utf8),
+                  let record = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
+            return record["readSheetBackgroundChecks"] as? [String: Any]
+        }
+        let ready = XCTNSPredicateExpectation(predicate: NSPredicate { object, _ in
+            guard let element = object as? XCUIElement, let value = checks(element) else { return false }
+            return value["main"] != nil && value["sheet"] != nil
+        }, object: recorder)
+        XCTAssertEqual(XCTWaiter.wait(for: [ready], timeout: 30), .completed,
+                       "both pages reported the background check; recorder: \(recorder.label)")
+        let value = try XCTUnwrap(checks(recorder))
+        try record("t03-read-sheet-background", value)
+        let main = try XCTUnwrap(value["main"] as? [String: Any], "main page check: \(value)")
+        let sheet = try XCTUnwrap(value["sheet"] as? [String: Any], "sheet page check: \(value)")
+        XCTAssertNil(main["error"], "main page check: \(main)")
+        XCTAssertNil(sheet["error"], "sheet page check: \(sheet)")
+        let state = try XCTUnwrap(main["state"] as? [String: Any], "the blanking script ran: \(main)")
+        XCTAssertEqual((state["errors"] as? [String])?.isEmpty, true, "the blanking rule applied: \(state)")
+        XCTAssertEqual(main["body"] as? String, "hidden", "the app behind the sheet is blanked: \(main)")
+        XCTAssertGreaterThan(main["drawnTexts"] as? Int ?? 0, 0, "the main page had text to blank: \(main)")
+        XCTAssertEqual(main["visibleTexts"] as? Int, 0, "no text behind the sheet stays visible: \(main)")
+        XCTAssertEqual(sheet["mark"] as? String, "visible", "the sheet's mark is untouched: \(sheet)")
+        let untouched = try XCTUnwrap(sheet["untouched"] as? [String: String], "sheet content check: \(sheet)")
+        for id in ["h", "p", "fallback", "return"] {
+            XCTAssertEqual(untouched[id], "visible", "the sheet's #\(id) is untouched: \(sheet)")
+        }
     }
 
     private func waitForReadSheetPresentation(_ app: XCUIApplication) {

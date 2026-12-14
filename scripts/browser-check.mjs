@@ -25398,7 +25398,7 @@ SCENARIOS.push(revisions.listRevisions, revisions.legacyOffline);
 SCENARIOS.push(deferral.deferNext, deferral.deferUndo, deferral.firstRunHelpScenario, deferral.deferLifecycle, deferral.deferPersistence);
 MUTATIONS.push(...deferral.deferUndoMutations, ...deferral.firstRunHelpMutations);
 const completion = await import('./browser-completion.mjs');
-SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks);
+SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks, completion.completionOffTimeline);
 MUTATIONS.push(...completion.completionMutations);
 const orderExports = await import('./browser-order-export.mjs');
 SCENARIOS.push(orderExports.orderOnlyExport, orderExports.legacyOrderExport);
