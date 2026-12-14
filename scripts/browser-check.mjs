@@ -12295,6 +12295,10 @@ const SCENARIOS = [
       t.check('an unlinked wiki match avoids obsolete reader-reference guidance',
         !unlinkedNote.includes('Read uses the recorded comic reference.')
           && !unlinkedNote.includes('Read opens this comic in the Marvel Comics app.'), unlinkedNote);
+      // #1785: the retired Marvel Unlimited record had the only availability display, so the
+      // confirmation no longer explains an availability value nobody can see.
+      t.check('and says nothing about the retired availability record',
+        !/availability|metadata snapshot/i.test(unlinkedNote), unlinkedNote);
 
       // The point of taking the id at all. A hand entry on a synthetic negative id has no link to
       // the comic's own page, because the launcher refuses to build one for an id Marvel does not

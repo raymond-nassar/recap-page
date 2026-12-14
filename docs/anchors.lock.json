@@ -1649,8 +1649,8 @@
     "fp": "0b24286fc02a7373",
     "head": "Upload and track promotion need separate owner approval. First recheck the latest sealed ledger,"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#android-build-allocation-or-candidate|docs/ANDROID.md:250-257|0": {
-    "anchor": "docs/ANDROID.md:250-257",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#android-build-allocation-or-candidate|docs/ANDROID.md:236-243|0": {
+    "anchor": "docs/ANDROID.md:236-243",
     "fp": "d0f6e1e0e12e6c93",
     "head": "## Protected App Bundle candidates"
   },
@@ -2009,8 +2009,8 @@
     "fp": "b2df7c6a7a91153d",
     "head": "export class ComicSearchRunner {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1623-1627|0": {
-    "anchor": "src/js/views/add.js:1623-1627",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1620-1624|0": {
+    "anchor": "src/js/views/add.js:1620-1624",
     "fp": "05a600aed3203ac7",
     "head": "globalThis.addEventListener('beforeunload', (event) => {"
   },
@@ -6134,8 +6134,8 @@
     "fp": "a6ceb97902e6f2c0",
     "head": "Two limits worth stating rather than discovering later. Every `required: true` in these forms is"
   },
-  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:130-132|0": {
-    "anchor": "SECURITY.md:130-132",
+  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:128-130|0": {
+    "anchor": "SECURITY.md:128-130",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
@@ -6169,8 +6169,8 @@
     "fp": "61fe35744ce7a858",
     "head": "// The publication gate. This repository was published on 2026-08-16, and several of the things that"
   },
-  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-130-132|SECURITY.md:130-132|0": {
-    "anchor": "SECURITY.md:130-132",
+  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-128-130|SECURITY.md:128-130|0": {
+    "anchor": "SECURITY.md:128-130",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
