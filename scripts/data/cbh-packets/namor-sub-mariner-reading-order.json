@@ -57,7 +57,7 @@
       "normalizedSeriesTitle": "Namor: The First Mutant",
       "seriesYear": 2010,
       "issueNumber": "5",
-      "canonicalRow": 521
+      "canonicalRow": 522
     },
     {
       "sourcePosition": 533,
@@ -66,7 +66,7 @@
       "normalizedSeriesTitle": "Namor: The First Mutant",
       "seriesYear": 2010,
       "issueNumber": "6",
-      "canonicalRow": 522
+      "canonicalRow": 523
     }
   ],
   "sourceGaps": [
@@ -266,41 +266,6 @@
       "evidenceDigest": "b8c49aeef446acb872ea20e170aa1b9da242768b2bdd2e828fbb90e9067d9893"
     },
     {
-      "sourcePosition": 369,
-      "sourceIssueReference": "Marvel Graphic Novel (1982) #27",
-      "sourceRangeReference": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2",
-      "normalizedSeriesTitle": "Marvel Graphic Novel",
-      "seriesYear": 1982,
-      "issueNumber": "27",
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-09-29",
-      "auditBasis": "Successful complete provider original-series issue index omitted the selected number; targeted issue search yielded no exact same-original issue. No reprint substituted.",
-      "evidenceSources": [
-        {
-          "kind": "guide",
-          "url": "https://www.comicbookherald.com/namor-sub-mariner-reading-order/",
-          "retrievedAt": "2026-09-29"
-        },
-        {
-          "kind": "metadata-api",
-          "url": "https://marvel.emreparker.com/v1/search/issues?q=Marvel%20Graphic%20Novel%2027&limit=100",
-          "retrievedAt": "2026-09-29"
-        },
-        {
-          "kind": "metadata-api",
-          "url": "https://marvel.emreparker.com/v1/series/16385/issues?limit=200&offset=0",
-          "retrievedAt": "2026-09-29"
-        },
-        {
-          "kind": "tracking-issue",
-          "url": "https://github.com/raymond-nassar/recap-page/issues/622",
-          "retrievedAt": "2026-09-29"
-        }
-      ],
-      "evidenceDigest": "c19a434ec6b7b38dc0415e87fdbd18d4ef30fac064f403af7e6abfbef0349509"
-    },
-    {
       "sourcePosition": 626,
       "sourceIssueReference": "Secret Wars (2015) #0",
       "sourceRangeReference": "Collects: Secret Wars 0-9",
@@ -366,7 +331,7 @@
       "evidenceDigest": "9a81afbcebdc9980e3c09c8b8137758594d83935e0ef997eeec939745e14ea80"
     }
   ],
-  "expectedCount": 692,
+  "expectedCount": 693,
   "proposedManifest": {
     "id": "namor-sub-mariner-reading-order",
     "name": "Namor (Sub-Mariner)",
@@ -4736,6 +4701,27 @@
       "selectionNote": "Reconstructed from published pinned original metadata; series 1988 (Avengers Annual (1967)), original Avengers Annual (1967) #16. Source block 40, position 368."
     },
     {
+      "sourcePosition": 369,
+      "sourceIssueReference": "Marvel Graphic Novel (1982) #27",
+      "sourceRangeReference": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2",
+      "normalizedSeriesTitle": "Marvel Graphic Novel",
+      "seriesYear": 1982,
+      "issueNumber": "27",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The owner approved Marvel Comics app viewer 36975 for this source comic on 2026-12-14. The app lists that viewer as Emperor Doom (2026) #1. No metadata provider record is bound.",
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      }
+    },
+    {
       "sourcePosition": 370,
       "sourceIssueReference": "X-Men vs. Avengers #1",
       "sourceRangeReference": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2",
@@ -8720,5 +8706,58 @@
       "selectionNote": "Reconstructed from published pinned original metadata; series 31553 (Black Panther (2021)), original Black Panther (2021) #14. Source block 88, position 705."
     }
   ],
-  "packetDigest": "d52279f73b70447b29699246949d2c361f7cc962e881828c3d984688a17de21c"
+  "packetDigest": "ac159bd9192cd22a9c777116915dec31fe373113f1ecd822e89bed3c7eb517fc",
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 369,
+      "previousSourceIssueReference": "Marvel Graphic Novel (1982) #27",
+      "previousSourceRangeReference": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2",
+      "previousNormalizedSeriesTitle": "Marvel Graphic Novel",
+      "previousSeriesYear": 1982,
+      "previousIssueNumber": "27",
+      "resolutionKind": "exact-service-issue",
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      },
+      "resolvedNormalizedSeriesTitle": "Marvel Graphic Novel",
+      "resolvedSeriesYear": 1982,
+      "resolvedIssueNumber": "27",
+      "checkedAt": "2026-12-14",
+      "auditBasis": "On 2026-12-14 the owner approved Marvel Comics app viewer 36975 as Marvel Graphic Novel (1982) #27, Emperor Doom, at this position and at its positions in doctor-doom-primer, namor-sub-mariner-reading-order, the-55-best-marvel-comics-of-the-1980s and moon-knight-reading-order. The app lists that viewer as Emperor Doom (2026) #1. The owner's Marvel Comics app export of 2026-11-30 holds the row \"36975,7309,Emperor Doom (2026 - Present),Emperor Doom (2026),1,1,11/11/2026,https://www.marvelcomicsapp.com/viewer/36975,1\", whose UTF-8 SHA-256 is the service evidence digest. The same export lists Marvel Graphic Novel (1982) #27 at viewer 10411, dated 4/1/1987; the owner chose viewer 36975 with that conflict shown. No provider identity is established, the viewer page was not fetched, and the cover, release date, page count and credits stay recorded gaps. The same source occurrence is retained.",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/namor-sub-mariner-reading-order/",
+          "retrievedAt": "2026-09-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/search/issues?q=Marvel%20Graphic%20Novel%2027&limit=100",
+          "retrievedAt": "2026-09-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/16385/issues?limit=200&offset=0",
+          "retrievedAt": "2026-09-29"
+        },
+        {
+          "kind": "service-viewer",
+          "url": "https://www.marvelcomicsapp.com/viewer/36975",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/622",
+          "retrievedAt": "2026-09-29"
+        }
+      ],
+      "evidenceDigest": "f0c95aa55e0254c672aa5ebd3ecd3e4d68a4aa4e94a1a251da1a771aa105e428"
+    }
+  ]
 }

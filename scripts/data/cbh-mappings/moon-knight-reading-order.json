@@ -102,7 +102,7 @@
     },
     {
       "sourcePosition": 390,
-      "canonicalRow": 353,
+      "canonicalRow": 354,
       "sourceIssueReference": "Devil's Reign: Moon Knight",
       "sourceRangeReference": null,
       "normalizedSeriesTitle": "Devil's Reign: Moon Knight",
@@ -176,12 +176,6 @@
       "sourceIssueReference": "Marvel Super-Heroes #1",
       "reason": "The owner confirmed Marvel Super-Heroes (1990) #1 is unavailable on Marvel Unlimited.",
       "decisionScope": "Owner-authorized Marvel Unlimited exclusion"
-    },
-    {
-      "sourcePosition": 114,
-      "sourceIssueReference": "Marvel Graphic Novel #27",
-      "reason": "Marvel publishes Emperor Doom as collection 74612, not as a standalone Marvel Unlimited issue.",
-      "decisionScope": "Collection-only source exclusion"
     },
     {
       "sourcePosition": 132,
@@ -266,7 +260,7 @@
       "Khonshu",
       "Comic Book Herald"
     ],
-    "expect": 382,
+    "expect": 383,
     "timeline": 1972,
     "coverIssueId": 51010
   },
@@ -2350,6 +2344,32 @@
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/6930/avengers_annual_1967_16",
       "resolvedIssueTitle": "Avengers Annual (1967) #16",
       "note": "exact title, source-series year, and issue-number match from complete provider series pagination"
+    },
+    {
+      "sourcePosition": 114,
+      "sourceIssueReference": "Marvel Graphic Novel #27",
+      "sourceRangeReference": "Marvel Graphic Novel (1982) #27: Emperor Doom",
+      "normalizedSeriesTitle": "Marvel Graphic Novel",
+      "seriesYear": 1982,
+      "issueNumber": "27",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false,
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      },
+      "candidateIssueIds": [],
+      "selectedIssueId": null,
+      "resolvedIssueTitle": "Marvel Graphic Novel (1982) #27",
+      "note": "The owner approved Marvel Comics app viewer 36975 for this source comic on 2026-12-14. The app lists that viewer as Emperor Doom (2026) #1. No metadata provider record is bound.",
+      "resolutionStatus": "exact",
+      "selectedIssueIds": []
     },
     {
       "sourcePosition": 115,
@@ -8708,7 +8728,7 @@
       "note": "direct series pagination matched the source issue number and provider series identity"
     }
   ],
-  "packetDigest": "a033c4c388c2cb0d8032574795a69cec52f95b87d0c8b8db1683c20cdd9883a5",
+  "packetDigest": "3ba582f8763ab2fa5a9a779269f8129adca9c719777d55c1410e091c991d0657",
   "packetReview": "The frozen source audit and issue 310 settlement verify 382 exact identities, 11 backward repeats, and 21 explicit exclusions with no remaining metadata gaps.",
   "approvedManifest": {
     "id": "moon-knight-reading-order",
@@ -8741,7 +8761,7 @@
     "timeline": 1972,
     "coverIssueId": 51010
   },
-  "mappingDigest": "6befde5c931e0f85f3704913150012b7e241792edb3eed6164804dc55aba37ee",
+  "mappingDigest": "52e51482dd52befcdcd4cc68e3b3927ea7bbf624527af9f8dc5911465fe2c038",
   "relationshipReview": {
     "reportDigest": "a7f41e571901d6da5ecafd76ed640c24f49c75259e6dad65e7f94f6829c48aa0",
     "packetDigest": "a033c4c388c2cb0d8032574795a69cec52f95b87d0c8b8db1683c20cdd9883a5",
@@ -10340,19 +10360,39 @@
       "previousNormalizedSeriesTitle": "Marvel Graphic Novel",
       "previousSeriesYear": 1982,
       "previousIssueNumber": "27",
-      "resolutionKind": "source-exclusion",
-      "exclusionReason": "Marvel publishes Emperor Doom as collection 74612, not as a standalone Marvel Unlimited issue.",
-      "decisionScope": "Collection-only source exclusion",
-      "checkedAt": "2026-09-04",
-      "auditBasis": "The official Marvel result is a collection rather than a standalone issue, so publication would substitute a different record type.",
+      "resolutionKind": "exact-service-issue",
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      },
+      "resolvedNormalizedSeriesTitle": "Marvel Graphic Novel",
+      "resolvedSeriesYear": 1982,
+      "resolvedIssueNumber": "27",
+      "checkedAt": "2026-12-14",
+      "auditBasis": "This replaces the 2026-09-04 collection-only exclusion, which rested on Marvel publishing Emperor Doom as collection 74612 rather than a standalone issue. On 2026-12-14 the owner approved Marvel Comics app viewer 36975 as Marvel Graphic Novel (1982) #27, Emperor Doom, at this position and at its positions in doctor-doom-primer, namor-sub-mariner-reading-order, the-55-best-marvel-comics-of-the-1980s and moon-knight-reading-order. The app lists that viewer as Emperor Doom (2026) #1. The owner's Marvel Comics app export of 2026-11-30 holds the row \"36975,7309,Emperor Doom (2026 - Present),Emperor Doom (2026),1,1,11/11/2026,https://www.marvelcomicsapp.com/viewer/36975,1\", whose UTF-8 SHA-256 is the service evidence digest. The same export lists Marvel Graphic Novel (1982) #27 at viewer 10411, dated 4/1/1987; the owner chose viewer 36975 with that conflict shown. No provider identity is established, the viewer page was not fetched, and the cover, release date, page count and credits stay recorded gaps. The same source occurrence is retained.",
       "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/moon-knight-reading-order/",
+          "retrievedAt": "2026-08-23"
+        },
         {
           "kind": "official-marvel-collection",
           "url": "https://www.marvel.com/comics/collection/74612/marvel_graphic_novel_emperor_doom_trade_paperback",
           "retrievedAt": "2026-09-03"
+        },
+        {
+          "kind": "service-viewer",
+          "url": "https://www.marvelcomicsapp.com/viewer/36975",
+          "retrievedAt": "2026-11-30"
         }
       ],
-      "evidenceDigest": "2c11f2733549497cb77e09cb5eb55ad601f17e7ef2521e6124f8f8a2c3ef7bc4"
+      "evidenceDigest": "58ea4dabb6af7c374cc42dd09f6a36c97f2f9f4567abdf8f0883ee4ddbaff446"
     },
     {
       "sourcePosition": 119,

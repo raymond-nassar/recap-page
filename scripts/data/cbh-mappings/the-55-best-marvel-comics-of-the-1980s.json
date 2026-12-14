@@ -1,7 +1,7 @@
 {
   "id": "the-55-best-marvel-comics-of-the-1980s",
   "inventoryId": "the-55-best-marvel-comics-of-the-1980s",
-  "packetDigest": "19af5015013e2af5660234d3d2423e0e83808b1dd3342441b2e7af3d4ab7c4b2",
+  "packetDigest": "b50eed1c9a10668bc23223e78daa3278582ffcfa7420f612b7173dd103d1c0a3",
   "sourceUrl": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
   "sourceRetrievedAt": "2026-12-03",
   "sourceRetrievalStatus": "retrieved",
@@ -262,27 +262,6 @@
       "evidenceDigest": "da4fe4c1489eb49532bfb85517cc2635a945df479de529803565348866308cd0"
     },
     {
-      "sourcePosition": 110,
-      "sourceIssueReference": "Year: 1987; Issues: OGN",
-      "sourceRangeReference": "Year: 1987; Issues: OGN",
-      "sourceGroup": "26) Emperor Doom",
-      "normalizedSeriesTitle": "Emperor Doom",
-      "seriesYear": null,
-      "issueNumber": null,
-      "kind": "published-metadata-gap",
-      "status": "open",
-      "checkedAt": "2026-12-03",
-      "auditBasis": "The source entry names a collected story without printing issue numbers, so no exact issue identity can be selected or expanded for this position.",
-      "evidenceSources": [
-        {
-          "kind": "guide",
-          "url": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
-          "retrievedAt": "2026-12-03"
-        }
-      ],
-      "evidenceDigest": "3889e8fc4bfaac2e1bdb64c7737e8c78fb5f78696834eb00da02d34e318100df"
-    },
-    {
       "sourcePosition": 114,
       "sourceIssueReference": "Year: 1986; Issues: OGN",
       "sourceRangeReference": "Year: 1986; Issues: OGN",
@@ -451,7 +430,7 @@
       "Classic Marvel",
       "Best of the decade"
     ],
-    "expect": 188,
+    "expect": 189,
     "timeline": 1980
   },
   "candidateMetadata": [
@@ -5418,6 +5397,35 @@
       ]
     },
     {
+      "sourcePosition": 110,
+      "sourceIssueReference": "Year: 1987; Issues: OGN",
+      "sourceRangeReference": "Year: 1987; Issues: OGN",
+      "sourceGroup": "26) Emperor Doom",
+      "normalizedSeriesTitle": "Marvel Graphic Novel",
+      "seriesYear": 1982,
+      "issueNumber": "27",
+      "seriesId": null,
+      "candidateIssueId": null,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The owner approved Marvel Comics app viewer 36975 for this source comic on 2026-12-14. The app lists that viewer as Emperor Doom (2026) #1. No metadata provider record is bound.",
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      },
+      "candidateIssueIds": [],
+      "selectedIssueId": null,
+      "resolvedIssueTitle": "Marvel Graphic Novel (1982) #27",
+      "note": "The owner approved Marvel Comics app viewer 36975 for this source comic on 2026-12-14. The app lists that viewer as Emperor Doom (2026) #1. No metadata provider record is bound.",
+      "status": "exact",
+      "resolutionStatus": "exact",
+      "selectedIssueIds": []
+    },
+    {
       "sourcePosition": 111,
       "sourceIssueReference": "Thor #364",
       "sourceRangeReference": "Year: 1986; Issues: #364 to #366",
@@ -7602,7 +7610,7 @@
       ]
     }
   ],
-  "mappingDigest": "bb19d93db20fe1207d10cf856504bfacf05a481b3d58f40b24629be9ab00326d",
+  "mappingDigest": "cbcddee207a4642160414414a56a100bfa9488bdea25abb7971765b53e0d152c",
   "approvedManifest": {
     "id": "the-55-best-marvel-comics-of-the-1980s",
     "name": "The 55 Best Marvel Comics of the 1980s",
@@ -10516,5 +10524,48 @@
       }
     ],
     "approvalDigest": "b9502042af30c2f969724e7843dd6e6a51d535693abc580fc55cc8ce715afcd2"
-  }
+  },
+  "sourceGapResolutions": [
+    {
+      "sourcePosition": 110,
+      "previousSourceIssueReference": "Year: 1987; Issues: OGN",
+      "previousSourceRangeReference": "Year: 1987; Issues: OGN",
+      "previousNormalizedSeriesTitle": "Emperor Doom",
+      "previousSeriesYear": null,
+      "previousIssueNumber": "null",
+      "resolutionKind": "exact-service-issue",
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      },
+      "resolvedNormalizedSeriesTitle": "Marvel Graphic Novel",
+      "resolvedSeriesYear": 1982,
+      "resolvedIssueNumber": "27",
+      "checkedAt": "2026-12-14",
+      "auditBasis": "The source prints this entry as Emperor Doom, \"Year: 1987; Issues: OGN\", which names that graphic novel without an issue number. On 2026-12-14 the owner approved Marvel Comics app viewer 36975 as Marvel Graphic Novel (1982) #27, Emperor Doom, at this position and at its positions in doctor-doom-primer, namor-sub-mariner-reading-order, the-55-best-marvel-comics-of-the-1980s and moon-knight-reading-order. The app lists that viewer as Emperor Doom (2026) #1. The owner's Marvel Comics app export of 2026-11-30 holds the row \"36975,7309,Emperor Doom (2026 - Present),Emperor Doom (2026),1,1,11/11/2026,https://www.marvelcomicsapp.com/viewer/36975,1\", whose UTF-8 SHA-256 is the service evidence digest. The same export lists Marvel Graphic Novel (1982) #27 at viewer 10411, dated 4/1/1987; the owner chose viewer 36975 with that conflict shown. No provider identity is established, the viewer page was not fetched, and the cover, release date, page count and credits stay recorded gaps. The same source occurrence is retained.",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
+          "retrievedAt": "2026-12-03"
+        },
+        {
+          "kind": "service-viewer",
+          "url": "https://www.marvelcomicsapp.com/viewer/36975",
+          "retrievedAt": "2026-11-30"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1752",
+          "retrievedAt": "2026-12-14"
+        }
+      ],
+      "evidenceDigest": "95e0e269844500ceb7ca0390438d00a3b5c4d00051100b8a9dd5cc9868fa79a6"
+    }
+  ]
 }
