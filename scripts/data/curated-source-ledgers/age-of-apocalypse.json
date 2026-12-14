@@ -47,8 +47,8 @@
   },
   "counts": {
     "sourcePositions": 59,
-    "resolved": 56,
-    "gaps": 3,
+    "resolved": 57,
+    "gaps": 2,
     "repeats": 0
   },
   "sourceRows": [
@@ -479,10 +479,8 @@
       "sourceIssueYearLabel": "(1997)",
       "sourceSection": "Age of Apocalypse",
       "issueNumber": "1",
-      "resolutionStatus": "metadata-gap",
-      "selectedIssueId": null,
-      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1736",
-      "reason": "exact-query-has-no-exact-title-match",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18797,
       "failedLookups": [
         {
           "url": "https://marvel.emreparker.com/v1/search/issues?q=Tales%20from%20the%20Age%20of%20Apocalypse%20Sinister%20Bloodlines%201997&limit=200",
@@ -494,7 +492,32 @@
       ],
       "sourceKey": "tales-from-the-age-of-apocalypse-2",
       "sourceIssueQualifier": "(one-shot)",
-      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20951"
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20951",
+      "seriesId": 3676,
+      "seriesYear": 1997,
+      "resolvedIssueTitle": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18797/tales_from_the_age_of_apocalypse_sinster_bloodlines_1997_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-issue-detail",
+          "url": "https://marvel.emreparker.com/v1/issues/18797",
+          "responseSha256": "93ea805571a75d6dbc4abb8e25e96e898a612937e28fdf368f6c647f2788ff12",
+          "fetchedAt": "2026-12-03T23:53:35.588Z"
+        },
+        {
+          "kind": "shipped-order-identity",
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "issueId": 18797
+        }
+      ],
+      "providerAliasBasis": "The source spells the title Sinister Bloodlines and the comic database spells it Sinster Bloodlines. The issue number, one-shot year and already published identity agree. The owner accepted this title variant on 2026-12-14 (issue_1736=accept_18797).",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18797",
+        "status": 200,
+        "retrievedAt": "2026-12-03T23:53:35.588Z",
+        "responseSha256": "93ea805571a75d6dbc4abb8e25e96e898a612937e28fdf368f6c647f2788ff12",
+        "bodySha256": "93ea805571a75d6dbc4abb8e25e96e898a612937e28fdf368f6c647f2788ff12"
+      }
     },
     {
       "sourcePosition": 15,
@@ -517,7 +540,8 @@
       ],
       "sourceKey": "tales-from-the-age-of-apocalypse-1",
       "sourceIssueQualifier": "(one-shot)",
-      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20867"
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20867",
+      "unconfirmedCandidateIssueId": 18796
     },
     {
       "sourcePosition": 16,
@@ -1903,6 +1927,7 @@
     14330,
     7394,
     18172,
+    18797,
     18173,
     17870,
     17871,
@@ -1947,7 +1972,7 @@
     12370,
     1741
   ],
-  "resolvedVectorSha256": "ba7b6d9b4a5b93e75b948482512c338157b5d9dd1c9aa6e53a544501d6622e48",
+  "resolvedVectorSha256": "0831d74153d07de4b05e2bc3d33dec77d5b87b1af21031908cc64b7c06a9c701",
   "repeats": [],
   "placement": {
     "type": "event",
@@ -1984,16 +2009,16 @@
     "keywords": [
       "Age of Apocalypse"
     ],
-    "expect": 56,
+    "expect": 57,
     "timeline": 1995
   },
-  "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+  "ledgerDigest": "ef27562a6867174bb3219a73c87df99457e820a092f023a489794bff2f028437",
   "relationshipReview": {
     "status": "approved",
     "report": {
       "candidateId": "age-of-apocalypse",
-      "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
-      "candidateVectorSha256": "4eeb26591919990db715f7427e21d1c45cad56c7deb8459bc0dcab3dc9b98f32",
+      "ledgerDigest": "ef27562a6867174bb3219a73c87df99457e820a092f023a489794bff2f028437",
+      "candidateVectorSha256": "892fb2c3482629dfd0461d60531043d67f4bb37c734567a06065f3777fa7025d",
       "libraryDigest": "70ea0c4b33dd536e18a009af5a0e28bad07b046952f14b40d885423f4699aec8",
       "peerVectors": {
         "infinity-gauntlet": "b36bb79152ffd5c0d0e5b292ba7afb6846afc00a10d196e5b590d8c92548ce09",
@@ -2006,7 +2031,7 @@
         "avengers-by-kurt-busiek": "407c9eb8155c32f30fcb85d30256dc150fc7e3d0a56651231621afaf5807a57a",
         "heroes-reborn-1996": "0db3d3c4e19183c2b7b38ab3679bac04dffca245fbdad566fa600308a13b2bcd"
       },
-      "candidateCount": 56,
+      "candidateCount": 57,
       "comparisonCount": 507,
       "comparisons": [
         {
@@ -4713,7 +4738,7 @@
         },
         {
           "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
-          "sharedCount": 49,
+          "sharedCount": 50,
           "sharedIds": [
             "13861",
             "14329",
@@ -4721,6 +4746,7 @@
             "14330",
             "7394",
             "18172",
+            "18797",
             "18173",
             "17870",
             "17871",
@@ -5146,28 +5172,28 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502"
+      "reportDigest": "3ae3a74fef81e4a88bb9e0ef419a5533a4a929b3e23db240290ebc16fcbd8eb6"
     },
     "sourceReview": {
       "decision": "approved",
       "authorityType": "stronger-model",
-      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
-      "reviewedAt": "2026-12-13T23:51:32-08:00",
-      "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
-      "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
-      "rationale": "Decision 1 approved with fix M-2: positions 14, 15 and 17 stay gaps; nothing substituted."
+      "authority": "Independent review subagent 8b9bec06, model authority; report review-aoa-18797-2026-12-14.md SHA-256 7b00603d33f368252fc9e65b52f2791d31db04ca25c73867f965d2ada6413bb2.",
+      "reviewedAt": "2026-12-14T07:51:02-08:00",
+      "ledgerDigest": "ef27562a6867174bb3219a73c87df99457e820a092f023a489794bff2f028437",
+      "reportDigest": "3ae3a74fef81e4a88bb9e0ef419a5533a4a929b3e23db240290ebc16fcbd8eb6",
+      "rationale": "The retained provider receipt and shipped Comic Book Herald order verify the owner-approved title variant at position 14. Position 15 remains unconfirmed and position 17 remains unchanged."
     },
     "insertionReview": {
       "decision": "approved",
       "authorityType": "stronger-model",
-      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
-      "reviewedAt": "2026-12-13T23:51:32-08:00",
-      "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
-      "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
+      "authority": "Independent review subagent 8b9bec06, model authority; report review-aoa-18797-2026-12-14.md SHA-256 7b00603d33f368252fc9e65b52f2791d31db04ca25c73867f965d2ada6413bb2.",
+      "reviewedAt": "2026-12-14T07:51:02-08:00",
+      "ledgerDigest": "ef27562a6867174bb3219a73c87df99457e820a092f023a489794bff2f028437",
+      "reportDigest": "3ae3a74fef81e4a88bb9e0ef419a5533a4a929b3e23db240290ebc16fcbd8eb6",
       "insertionAnchor": {
         "beforeId": "over-the-edge"
       },
-      "rationale": "Decision 3 approved; condition C1 satisfied by the integration order."
+      "rationale": "The reviewed 1995 Early Modern event placement before Over the Edge is unchanged."
     },
     "dispositions": [
       {
@@ -5221,15 +5247,15 @@
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
-        "reviewedAt": "2026-12-13T23:51:32-08:00",
-        "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
-        "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
-        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+        "authority": "Independent review subagent 8b9bec06, model authority; report review-aoa-18797-2026-12-14.md SHA-256 7b00603d33f368252fc9e65b52f2791d31db04ca25c73867f965d2ada6413bb2.",
+        "reviewedAt": "2026-12-14T07:51:02-08:00",
+        "ledgerDigest": "ef27562a6867174bb3219a73c87df99457e820a092f023a489794bff2f028437",
+        "reportDigest": "3ae3a74fef81e4a88bb9e0ef419a5533a4a929b3e23db240290ebc16fcbd8eb6",
+        "rationale": "The Age of Apocalypse Selected Stories comparison remains partial, with the same 43 shared comics."
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
-        "sharedCount": 49,
+        "sharedCount": 50,
         "sharedIds": [
           "13861",
           "14329",
@@ -5237,6 +5263,7 @@
           "14330",
           "7394",
           "18172",
+          "18797",
           "18173",
           "17870",
           "17871",
@@ -5284,13 +5311,18 @@
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
-        "reviewedAt": "2026-12-13T23:51:32-08:00",
-        "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
-        "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502",
-        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+        "authority": "Independent review subagent 8b9bec06, model authority; report review-aoa-18797-2026-12-14.md SHA-256 7b00603d33f368252fc9e65b52f2791d31db04ca25c73867f965d2ada6413bb2.",
+        "reviewedAt": "2026-12-14T07:51:02-08:00",
+        "ledgerDigest": "ef27562a6867174bb3219a73c87df99457e820a092f023a489794bff2f028437",
+        "reportDigest": "3ae3a74fef81e4a88bb9e0ef419a5533a4a929b3e23db240290ebc16fcbd8eb6",
+        "rationale": "The Comic Book Herald Age of Apocalypse comparison remains partial. The approved identity adds only 18797, for 50 shared comics."
       }
     ],
-    "approvalDigest": "3c1c705dae90db64e2105d59980ddc2842bf6db3ba960cf5a2bab6bcd95ab5b7"
+    "approvalDigest": "8b625c1b1c87cf072a9e13d37c5d8797625021544e96f00a319f8e520e3126fa"
+  },
+  "previousPublication": {
+    "revision": "431bf10faf5f2cdf16be1e99bf079750a5ea2244",
+    "ledgerDigest": "465c346e79af338dde0ffab9010a15a4e5feba31897aa0e92a7a058a751a0f0a",
+    "reportDigest": "76459dd86f3ec2b26860e0ec7f200bbdb71f4bd384c8bddddbe4d9576e52c502"
   }
 }
