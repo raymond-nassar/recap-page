@@ -2,6 +2,7 @@
 // names its part lists, and parseCatalog refuses the whole catalog when one is missing, so the
 // guides cannot travel with a cut that leaves their parts out.
 export function singleListCatalog(catalog, entry) {
-  const { sectionalGuides: _guides, ...rest } = catalog;
+  const rest = { ...catalog };
+  delete rest.sectionalGuides;
   return { ...rest, lists: [entry] };
 }
