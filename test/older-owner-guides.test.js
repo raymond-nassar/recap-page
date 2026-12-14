@@ -110,7 +110,9 @@ test('the five CBH owner registrations preserve exact historical captures and ev
       file.startsWith('src/data/') && file.endsWith('.json'));
     const markdownFile = `src/data/orders/${id}.md`;
     // Item F's pinned plans changed the Age of Apocalypse payload and checklist after this capture,
-    // so both are read as published before item F; the other four pass through unchanged.
+    // and Emperor Doom later filled Namor's position 369, so each file is read as published before
+    // those changes; everything else passes through unchanged.
+    const published = async (file) => beforePublishedCorrectionText(file, await read(file));
     const payload = JSON.parse(beforePublishedCorrectionText(payloadFile, await read(payloadFile)));
     const markdownText = beforePublishedCorrectionText(markdownFile, await read(markdownFile));
     const original = JSON.parse(historicalText(contract.cbhBaseline.sourceCommit, payloadFile));
@@ -142,11 +144,13 @@ test('the five CBH owner registrations preserve exact historical captures and ev
     assertCbhBaselinePayload(contract, mapping, payload, markdownText);
     for (const [file, expected] of Object.entries(contract.cbhBaseline.files)) {
       assert.equal(hash(historicalText(contract.cbhBaseline.sourceCommit, file)), expected, file);
-      if (file !== payloadFile && file !== markdownFile) assert.equal(await textHash(file), expected, file);
+      if (file !== payloadFile && file !== markdownFile) {
+        assert.equal(hash((await published(file)).replace(/\r\n/g, '\n')), expected, file);
+      }
     }
-    const packet = await json(`scripts/data/cbh-packets/${id}.json`);
-    const originalMapping = await json(`scripts/data/cbh-mappings/${id}.json`);
-    const report = await json(`scripts/data/cbh-overlaps/${id}.json`);
+    const packet = JSON.parse(await published(`scripts/data/cbh-packets/${id}.json`));
+    const originalMapping = JSON.parse(await published(`scripts/data/cbh-mappings/${id}.json`));
+    const report = JSON.parse(await published(`scripts/data/cbh-overlaps/${id}.json`));
     assert.deepEqual([
       packet.packetDigest, originalMapping.mappingDigest, report.reportDigest, originalMapping.relationshipReview.approvalDigest,
     ], [

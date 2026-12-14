@@ -27,6 +27,7 @@ import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/auth
 
 import { CBH_LATER_ORDER_IDS } from '../scripts/lib/cbro-evidence.mjs';
 import { historicalAgathaLibrarySnapshot } from './helpers/agatha-historical-library.mjs';
+import { buildReportForMapping as buildLiveReportForMapping } from '../scripts/report-order-overlap.mjs';
 
 import { moonKnightSourceLedger } from '../scripts/data/cbh-source-ledgers/moon-knight-reading-order.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
@@ -1039,7 +1040,9 @@ test('the character inventory preserves every central disposition, ships 75 char
   ]);
   assert.equal(shippedById.get('the-defenders-reading-order').overlapIds.length, 20);
   assert.deepEqual(shippedById.get(moonKnightCandidateId).catalogIds, [moonKnightCandidateId]);
-  assert.equal(shippedById.get(moonKnightCandidateId).overlapIds.length, 18);
+  // The Emperor Doom review renewed Moon Knight against the whole current library: 42 partial and
+  // two existing-subset relationships.
+  assert.equal(shippedById.get(moonKnightCandidateId).overlapIds.length, 44);
   assert.deepEqual(shippedById.get('daredevil-reading-order').catalogIds, ['daredevil-reading-order']);
   assert.deepEqual(shippedById.get(abominationCandidateId).catalogIds, [abominationCandidateId]);
   assert.deepEqual(shippedById.get(abominationCandidateId).overlapIds, [
@@ -3872,20 +3875,11 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   const record = inventory.find((entry) => entry.id === moonKnightCandidateId);
   const catalogEntry = catalog.lists.find((entry) => entry.id === moonKnightCandidateId);
   const parsed = parseChecklist(markdown);
-  const reviewedLibraryDigest = await libraryDigestForScope(manifest, [
-    'the-defenders-reading-order',
-    ironManCandidateId,
-    modernXMenCandidateId,
-    moonKnightCandidateId,
-    xForceCandidateId,
-    'nick-fury-reading-order',
-    inhumansCandidateId,
-    youngAvengersCandidateId,
-    'marvel-2099',
-    runawaysCandidateId,
-    'adam-warlock-reading-order',
-    guardiansCandidateId,
-  ], await historicalAgathaLibrarySnapshot());
+  // The Emperor Doom review (session 167f203f) renewed this approval against the whole current
+  // library, later guides included, so the report is rebuilt from that library rather than replayed.
+  const currentReport = await buildLiveReportForMapping(
+    path.join(root, `scripts/data/cbh-mappings/${moonKnightCandidateId}.json`), [], { excludedOrderIds: [] },
+  );
 
   assert.equal(record.deliveryStatus, 'shipped');
   assert.equal(record.centralDisposition, 'pilot-approved');
@@ -3898,13 +3892,13 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
       .map((comparison) => comparison.orderId),
   );
   assert.equal(packet.sourceOccurrenceCount, 414);
-  assert.equal(packet.rows.length, 382);
+  assert.equal(packet.rows.length, 383);
   assert.equal(packet.repeatedSourceReferences.length, 11);
   assert.equal(Object.hasOwn(packet, 'sourceGaps'), false);
   assert.equal(Object.hasOwn(mapping, 'sourceGaps'), false);
   assert.equal(packet.sourceGapResolutions.length, 18);
   assert.equal(mapping.sourceGapResolutions.length, 18);
-  assert.equal(packet.excludedSourceRows.length, 21);
+  assert.equal(packet.excludedSourceRows.length, 20);
   const exactPositionMap = new Map([
     [74, 19813],
     [75, 19814],
@@ -3922,12 +3916,13 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
     })),
     [...exactPositionMap].map(([sourcePosition, selectedIssueId]) => ({ sourcePosition, selectedIssueId })),
   );
-  assert.equal(new Set(mapping.rows.map((row) => row.selectedIssueId)).size, 382);
-  assert.equal(generated.count, 382);
+  assert.equal(new Set(mapping.rows.map((row) => row.selectedIssueId)).size, 383);
+  assert.deepEqual(mapping.rows.find((row) => row.sourcePosition === 114).serviceIdentity.appViewer, '36975');
+  assert.equal(generated.count, 383);
   assert.equal(generated.placeholders, 0);
   assert.deepEqual(generated.unresolved, []);
-  assert.equal(manifest.lists.find((entry) => entry.id === moonKnightCandidateId).expect, 382);
-  assert.equal(catalogEntry.count, 382);
+  assert.equal(manifest.lists.find((entry) => entry.id === moonKnightCandidateId).expect, 383);
+  assert.equal(catalogEntry.count, 383);
   assert.equal(catalogEntry.placeholderCount, 0);
   assert.equal(catalogEntry.emptyRecordCount, 8);
   assert.deepEqual(
@@ -3937,7 +3932,7 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   assert.deepEqual(
     packet.sourceGapResolutions.filter((resolution) => resolution.resolutionKind === 'source-exclusion')
       .map((resolution) => resolution.sourcePosition),
-    [77, 114, 184, 185, 186, 187, 188, 190, 191, 192],
+    [77, 184, 185, 186, 187, 188, 190, 191, 192],
   );
   assert.deepEqual(
     packet.rows.map((row) => row.sourcePosition),
@@ -3992,11 +3987,13 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
+  assert.deepEqual(report, currentReport);
+  assert.equal(report.libraryDigest, '6fb29d5606999bf91dd6ff2fd68efaf35f909ca566d93601f0fb776826523620');
   assert.doesNotThrow(() => assertApprovedRelationshipReview({
     packet,
     mapping,
     report,
-    currentLibraryDigest: reviewedLibraryDigest,
+    currentLibraryDigest: currentReport.libraryDigest,
     expectedOrderIds: report.comparisons.map((comparison) => comparison.orderId),
   }));
 });

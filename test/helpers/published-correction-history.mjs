@@ -8,6 +8,10 @@ import { digestCanonicalJson } from '../../scripts/lib/cbh-inventory.mjs';
 import { resolvedPlaceholderDescriptionLayer } from '../../scripts/lib/description-revisions.mjs';
 import { xmenEraReplacements } from './xmen-era-history.mjs';
 import { beforeGalaOrders } from './gala-correction-history.mjs';
+import {
+  beforeEmperorDoomCatalogEntry, beforeEmperorDoomIssueIds, beforeEmperorDoomManifestEntry, beforeEmperorDoomOrders,
+  beforeEmperorDoomText,
+} from './emperor-doom-history.mjs';
 
 // Item F's four pinned plans change published payloads in place, so the library census moves by
 // exactly what their operations say. The X-Men era guides already measure their own placeholders
@@ -98,7 +102,9 @@ export function afterPublishedCorrectionIssueIds(id, before) {
 
 // The published payload or checklist text from before item F. Only the exact signed result maps
 // back; text that already predates item F passes through unchanged.
-export function beforePublishedCorrectionText(file, text) {
+export function beforePublishedCorrectionText(file, current) {
+  // Emperor Doom arrived after item F and after every review these replays bind.
+  const text = beforeEmperorDoomText(file, current);
   const name = path.posix.normalize(file.replace(/\\/g, '/'));
   const plan = plans.find((row) => row.payloadFile === name || row.checklistFile === name);
   if (!plan) return text;
@@ -121,7 +127,8 @@ export function beforePublishedCorrectionText(file, text) {
 // The issue vector published before item F, for the signed item F vector only. Any other vector,
 // including one from before item F, passes through for the older history helpers to judge.
 const beforeVectors = new Map();
-export function beforePublishedCorrectionIssueIds(id, current) {
+export function beforePublishedCorrectionIssueIds(id, later) {
+  const current = beforeEmperorDoomIssueIds(id, later);
   if (!SIGNED.has(id)) return current;
   const numbers = current.map(Number);
   if (digestCanonicalJson(numbers) !== SIGNED.get(id)[1]) return current;
@@ -137,7 +144,7 @@ export function beforePublishedCorrectionIssueIds(id, current) {
 
 // Library orders keyed by either `id` or `orderId`, with each signed item F vector restored.
 export function beforePublishedCorrectionOrders(orders) {
-  return beforeGalaOrders(orders).map((order) => {
+  return beforeGalaOrders(beforeEmperorDoomOrders(orders)).map((order) => {
     const id = order.orderId ?? order.id;
     const issueIds = beforePublishedCorrectionIssueIds(id, order.issueIds);
     return issueIds === order.issueIds ? order : { ...order, issueIds };
@@ -151,7 +158,8 @@ const MOVED = ['count', 'placeholderCount', 'ownerConfirmedIdentityCount', 'coll
 const laterGuideIds = new Set(JSON.parse(readFileSync(
   new URL('../fixtures/curated-guide-additions.json', import.meta.url), 'utf8')).guides.map(({ id }) => id));
 let beforeCatalog;
-export function beforePublishedCorrectionCatalogEntry(current) {
+export function beforePublishedCorrectionCatalogEntry(later) {
+  const current = beforeEmperorDoomCatalogEntry(later);
   if (!SIGNED.has(current.id)) return current;
   // #634 deleted the placeholder sentence after item F resolved those rows, so undo it first.
   const entry = resolvedPlaceholderDescriptionLayer.undoEntry(current);
@@ -182,7 +190,8 @@ export function beforePublishedCorrectionCatalog(catalog) {
 
 // A manifest list with its expected count from before item F. Only the signed approved count is
 // moved back, so a count edited for any other reason still reaches the history that judges it.
-export function beforePublishedCorrectionManifestEntry(current) {
+export function beforePublishedCorrectionManifestEntry(later) {
+  const current = beforeEmperorDoomManifestEntry(later);
   if (!SIGNED.has(current.id)) return current;
   const entry = resolvedPlaceholderDescriptionLayer.undoEntry(current);
   if (entry.expect == null) return entry;
