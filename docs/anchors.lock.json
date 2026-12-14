@@ -1879,8 +1879,8 @@
     "fp": "21d594471401e0e6",
     "head": "const localStorage = observeSavedWrites(completeRestore.storage ?? globalThis.localStorage, savedCha"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|cloud-backup|src/js/main.js:2920|0": {
-    "anchor": "src/js/main.js:2920",
+  "docs/ARCHITECTURE_REFERENCE.md|cloud-backup|src/js/main.js:2922|0": {
+    "anchor": "src/js/main.js:2922",
     "fp": "c915c782c5b37dad",
     "head": "transport: cloudTransport(),"
   },
@@ -1934,8 +1934,8 @@
     "fp": "552b51210b97e50b",
     "head": "async get(path, { signal, cache = true, attempt = 0 } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/main.js:2404-2426|0": {
-    "anchor": "src/js/main.js:2404-2426",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|src/js/main.js:2406-2428|0": {
+    "anchor": "src/js/main.js:2406-2428",
     "fp": "c85e28647fe8102b",
     "head": "function loadCatalog({ refresh = false } = {}) {"
   },
@@ -1974,8 +1974,8 @@
     "fp": "d3c89ab1f16d81ee",
     "head": "export function toggleRead(state, issueId) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:3616-3645|0": {
-    "anchor": "src/js/main.js:3616-3645",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:3618-3647|0": {
+    "anchor": "src/js/main.js:3618-3647",
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
@@ -2054,13 +2054,13 @@
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:3616-3645|0": {
-    "anchor": "src/js/main.js:3616-3645",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:3618-3647|0": {
+    "anchor": "src/js/main.js:3618-3647",
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4652-4706|0": {
-    "anchor": "src/js/main.js:4652-4706",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4654-4708|0": {
+    "anchor": "src/js/main.js:4654-4708",
     "fp": "d658c4ebee0f3e68",
     "head": "const catalogView = createCatalogView({"
   },
@@ -2114,28 +2114,28 @@
     "fp": "8f74c324b23445e0",
     "head": "if (view === RETIRED_PATHS_SEGMENT) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:3627|0": {
-    "anchor": "src/js/main.js:3627",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:3629|0": {
+    "anchor": "src/js/main.js:3629",
     "fp": "ae55a874d470b605",
     "head": "catalogView.refreshProgress();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4404-4423|0": {
-    "anchor": "src/js/main.js:4404-4423",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4406-4425|0": {
+    "anchor": "src/js/main.js:4406-4425",
     "fp": "361fd1a361de6372",
     "head": "function openSavedCatalogList(list, saved, report, { fromCard = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4425-4802|0": {
-    "anchor": "src/js/main.js:4425-4802",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4427-4804|0": {
+    "anchor": "src/js/main.js:4427-4804",
     "fp": "219f64d017450d44",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4666-4675|0": {
-    "anchor": "src/js/main.js:4666-4675",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4668-4677|0": {
+    "anchor": "src/js/main.js:4668-4677",
     "fp": "ae86c075c4e06a0d",
     "head": "follow: () => ({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4704-4705|0": {
-    "anchor": "src/js/main.js:4704-4705",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4706-4707|0": {
+    "anchor": "src/js/main.js:4706-4707",
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
@@ -2224,8 +2224,8 @@
     "fp": "b2193ba7c480a156",
     "head": "const settings = loadSettings();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/main.js:2769-2771|0": {
-    "anchor": "src/js/main.js:2769-2771",
+  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/main.js:2771-2773|0": {
+    "anchor": "src/js/main.js:2771-2773",
     "fp": "8f226e48e15a5fea",
     "head": "cache = new ResponseCache({ baseUrl: value });"
   },
@@ -6284,8 +6284,8 @@
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/main.js:3334|0": {
-    "anchor": "src/js/main.js:3334",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/main.js:3336|0": {
+    "anchor": "src/js/main.js:3336",
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
@@ -6319,8 +6319,8 @@
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/main.js:3334|0": {
-    "anchor": "src/js/main.js:3334",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/main.js:3336|0": {
+    "anchor": "src/js/main.js:3336",
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
@@ -6354,8 +6354,8 @@
     "fp": "3dce39cecf76e7fc",
     "head": "export function breadcrumbHierarchy({"
   },
-  "docs/UX_STUDY.md|information-architecture-review|src/js/main.js:2057-2098|0": {
-    "anchor": "src/js/main.js:2057-2098",
+  "docs/UX_STUDY.md|information-architecture-review|src/js/main.js:2059-2100|0": {
+    "anchor": "src/js/main.js:2059-2100",
     "fp": "b85d1059ac4c0c90",
     "head": "const trail = breadcrumbHierarchy({"
   },
@@ -6609,8 +6609,8 @@
     "fp": "d6bff9bff14b0b12",
     "head": "<meta name=\"color-scheme\" content=\"dark light\" />"
   },
-  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/js/main.js:1972-1974|0": {
-    "anchor": "src/js/main.js:1972-1974",
+  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/js/main.js:1974-1976|0": {
+    "anchor": "src/js/main.js:1974-1976",
     "fp": "0f956982ec8abe7f",
     "head": "if (btn === explore || (!explore && btn.dataset.view === parent)) btn.setAttribute('aria-current', '"
   },
@@ -6654,8 +6654,8 @@
     "fp": "74773520541572a3",
     "head": "const store = new Store({"
   },
-  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:3616-3645|0": {
-    "anchor": "src/js/main.js:3616-3645",
+  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:3618-3647|0": {
+    "anchor": "src/js/main.js:3618-3647",
     "fp": "4ad2f2fc1913954d",
     "head": "function renderAll() {"
   },
@@ -6664,8 +6664,8 @@
     "fp": "7da09ffabe60ba20",
     "head": "function open({"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/main.js:2438-2440|0": {
-    "anchor": "src/js/main.js:2438-2440",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/main.js:2440-2442|0": {
+    "anchor": "src/js/main.js:2440-2442",
     "fp": "38cfb1c5d0e1620d",
     "head": "// `report` is where a failure is written. This used to be alert(), which was the only path in"
   },
@@ -6709,8 +6709,8 @@
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
-  "docs/UX_STUDY.md|ux-i-001-no-application-state-is-addressable|src/js/main.js:1951-1960|0": {
-    "anchor": "src/js/main.js:1951-1960",
+  "docs/UX_STUDY.md|ux-i-001-no-application-state-is-addressable|src/js/main.js:1953-1962|0": {
+    "anchor": "src/js/main.js:1953-1962",
     "fp": "73b9748a8675022b",
     "head": "view = next;"
   },
@@ -6779,8 +6779,8 @@
     "fp": "36abce5861d613b7",
     "head": "// A file git could not read is not a file that read clean. Read from the index enumerated by"
   },
-  "scripts/check-palette.mjs|preamble|src/js/main.js:2297|0": {
-    "anchor": "src/js/main.js:2297",
+  "scripts/check-palette.mjs|preamble|src/js/main.js:2299|0": {
+    "anchor": "src/js/main.js:2299",
     "fp": "b16e0bda4cf16693",
     "head": "el('span', { class: 'n', text: `${read} / ${total}` }),"
   },
