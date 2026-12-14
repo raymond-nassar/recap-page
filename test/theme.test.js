@@ -549,11 +549,12 @@ test('the palette gate measures the tint and icon ink each category card actuall
   assert.match(css, /\.home-path-icon \{[^}]*color: var\(--home-path-ink, rgb\(var\(--home-path-line\)\)\);/);
 });
 
-test('category cards keep their edge and icon without a hue wash or a lift on hover', () => {
+test('category cards restore the bounded hue wash without a lift on hover', () => {
   const rule = (selector) => css.match(new RegExp(`\\n${selector.replace(/[.:]/g, (c) => `\\${c}`)} \\{([^}]*)\\}`))?.[1] ?? '';
-  assert.match(rule('.home-path'), /background: var\(--card\);/);
-  assert.doesNotMatch(rule('.home-path'), /gradient|transform/);
-  assert.equal(rule('.home-path:hover'), ' border-color: rgb(var(--home-path-line) / 68%); background: var(--card-2); ');
+  assert.match(rule('.home-path'), /background:\s*linear-gradient\(145deg, rgb\(var\(--home-path-line\) \/ 13%\), transparent 8rem\),\s*var\(--card\);/);
+  assert.match(rule('.home-path:hover'), /background:\s*linear-gradient\(145deg, rgb\(var\(--home-path-line\) \/ 19%\), transparent 8\.5rem\),\s*var\(--card-2\);/);
+  assert.match(rule('.home-path:hover'), /border-color: rgb\(var\(--home-path-line\) \/ 68%\);/);
+  assert.doesNotMatch(rule('.home-path') + rule('.home-path:hover'), /transform/);
   assert.match(rule('.home-path::before'), /height: 4px;\s*background: rgb\(var\(--home-path-line\)\);/);
 });
 
