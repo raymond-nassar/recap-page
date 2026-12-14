@@ -480,7 +480,7 @@ test('all-read and explicit completion put one Timeline continuation before genr
     const catalog = {
       lists: similarCatalog.lists.map((entry, index) => ({
         ...entry,
-        ...(index < 2 ? { timeline: 2005 + index } : {}),
+        ...(index < 2 ? { type: 'event', timeline: 2005 + index } : {}),
         cover: { path: `https://i.annihil.us/u/prod/marvel/i/mg/${entry.id}`, ext: 'jpg' },
       })),
     };
@@ -514,12 +514,73 @@ test('all-read and explicit completion put one Timeline continuation before genr
 });
 
 test('a finished Timeline with no next unread stop explains the next step without inventing a list', async () => {
-  const h = fixture({ catalog: { lists: [{ id: 'source', timeline: 2005 }] } });
+  const h = fixture({ catalog: { lists: [{ id: 'source', type: 'event', timeline: 2005 }] } });
   for (const id of h.state.lists.a.itemIds) h.state = markRead(h.state, id, true, 2000);
   await h.view.render();
+  assert.equal(h.nodes.recommendationHeading.textContent, 'Next on the Modern Timeline');
+  assert.equal(h.nodes.recommendationHeading.hidden, false, 'the heading stays over its message');
   assert.equal(h.nodes.suggestions.children.length, 0);
   assert.match(h.nodes.recommendationStatus.textContent, /No unread Modern Timeline continuation.*Browse Reading Lists/);
   assert.equal(h.nodes.recommendationRetry.hidden, true);
+});
+
+// A year is not a place on the Modern Timeline: Kree-Skrull War starts in 1971 and is not on it, and
+// neither is a character run that starts in 2005. Both read as Timeline stops while the view asked
+// only whether the catalog entry had a year.
+test('a dated list that is not on the Modern Timeline offers every suggestion under What to read next', async () => {
+  for (const source of [{ type: 'event', timeline: 1971 }, { type: 'character-run', timeline: 2005 }]) {
+    const label = `${source.type} ${source.timeline}`;
+    const h = fixture({
+      catalog: { lists: [{ id: 'source', ...source }, { id: 'next', type: 'event', timeline: 2006 }, { id: 'alike' }] },
+    });
+    for (const id of h.state.lists.a.itemIds) h.state = markRead(h.state, id, true, 2000);
+    h.resolves = async () => ({
+      suggestions: [
+        { catalogId: 'alike', name: 'Alike story', reasons: [{ type: 'same-writer', text: 'Includes comics by a writer' }] },
+        { catalogId: 'next', name: 'Path next stop', reasons: [{ type: 'reading-path', text: 'Next in a path' }] },
+      ],
+      failures: [], cancelled: false,
+    });
+    await h.view.render();
+    assert.equal(h.nodes.recommendationHeading.textContent, 'What to read next', label);
+    assert.equal(h.nodes.recommendationHeading.hidden, false, label);
+    assert.deepEqual(h.nodes.suggestions.children.map((card) => card.children[0].text), ['Alike story', 'Path next stop'], label);
+    assert.deepEqual(h.nodes.suggestions.children.map((card) => card.children[2].class), ['btn btn-g', 'btn btn-g'],
+      `${label}: no card is singled out as a Timeline continuation`);
+    assert.equal(h.nodes.recommendationStatus.textContent, '', label);
+    assert.equal(h.nodes.recommendationStatus.hidden, true, label);
+  }
+});
+
+test('with nothing to suggest off the Modern Timeline, the heading gives way and returns with anything to show', async () => {
+  const h = fixture({ catalog: { lists: [{ id: 'source', type: 'event', timeline: 1971 }, { id: 'next' }] } });
+  for (const id of h.state.lists.a.itemIds) h.state = markRead(h.state, id, true, 2000);
+  await h.view.render();
+  const shown = (label) => {
+    assert.equal(h.nodes.recommendations.hidden, false, label);
+    assert.equal(h.nodes.recommendationBrowse.hidden, false, `${label}: Browse Reading Lists stays as the next step`);
+    return h.nodes.recommendationHeading.hidden === false;
+  };
+  assert.equal(shown('empty'), false, 'no heading over nothing');
+  assert.equal(h.nodes.recommendationStatus.hidden, true);
+  h.resolves = async () => ({ suggestions: [], failures: [{ message: 'Retry failed' }], cancelled: false });
+  await h.view.refreshRecommendations({ force: true });
+  assert.equal(shown('partial failure'), true, 'the heading stays over a failure and its retry');
+  h.resolves = async () => ({ suggestions: [], failures: [], cancelled: false });
+  await h.view.refreshRecommendations({ force: true });
+  assert.equal(shown('empty again'), false);
+  h.resolves = async () => { throw new Error('offline'); };
+  await h.view.refreshRecommendations({ force: true });
+  assert.equal(shown('thrown'), true, 'the heading stays over an error');
+  h.resolves = async () => ({ suggestions: [], failures: [], cancelled: false });
+  await h.view.refreshRecommendations({ force: true });
+  h.resolves = async () => ({
+    suggestions: [{ catalogId: 'next', name: 'Later story', reasons: [{ type: 'same-writer', text: 'Same writer' }] }],
+    failures: [], cancelled: false,
+  });
+  await h.view.refreshRecommendations({ force: true });
+  assert.equal(shown('suggested'), true);
+  assert.equal(h.nodes.suggestions.children.length, 1);
 });
 
 test('#1060: similar stories follow the next stop without repeating it, and wait for it to settle', async () => {
