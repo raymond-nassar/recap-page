@@ -6804,6 +6804,16 @@
     "fp": "955a5533014388f9",
     "head": ".btn-g { background: rgb(var(--tint-base) / 5.882%); color: var(--text); border-color: var(--line-2)"
   },
+  "scripts/check-palette.mjs|preamble|src/styles.css:2339-2341|0": {
+    "anchor": "src/styles.css:2339-2341",
+    "fp": "bf510b9aee0c8441",
+    "head": "background:"
+  },
+  "scripts/check-palette.mjs|preamble|src/styles.css:2359-2361|0": {
+    "anchor": "src/styles.css:2359-2361",
+    "fp": "5dbffdc9196107f3",
+    "head": "background:"
+  },
   "scripts/check-palette.mjs|preamble|src/styles.css:2699|0": {
     "anchor": "src/styles.css:2699",
     "fp": "3a5c838f7187d084",

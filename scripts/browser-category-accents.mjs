@@ -73,8 +73,7 @@ async function point(page, selector) {
 }
 
 // What each era tile paints, beside what its own era's channel resolves to in the current theme. The
-// tiles keep their edge and icon but no longer wear a tint or lift on hover: three color effects on
-// every card read as decoration, and the edge and icon alone still tell the eras apart.
+// tiles wear their edge, tint and icon, and hover deepens the tint without lifting the tile.
 function painted(page, selector, hover = false) {
   return page.$$eval(selector, (tiles, eras, pointed) => tiles.map((tile) => {
     const token = eras.find(([key]) => key === tile.dataset.category)?.[2];
@@ -90,7 +89,7 @@ function painted(page, selector, hover = false) {
       moved: style.transform !== 'none',
       expected: channel ? {
         edge: `rgb(${rgb})`,
-        tint: 'none',
+        tint: `rgba(${rgb}, ${pointed ? 0.19 : 0.13})`,
         border: pointed ? `rgba(${rgb}, 0.68)` : null,
       } : null,
     };
@@ -99,7 +98,7 @@ function painted(page, selector, hover = false) {
 
 export const eraAccents = {
   id: 'era-accents',
-  title: 'every Marvel era tile wears its own accent as edge and icon, in every theme',
+  title: 'every Marvel era tile wears its own accent as edge, tint and icon, in every theme',
   async run(page, t) {
     for (const width of [1280, 390]) {
       await open(page, { width });
@@ -120,7 +119,7 @@ export const eraAccents = {
       for (const name of ['dark', 'light']) {
         await theme(page, name);
         const rest = await painted(page, ERA_SELECTOR);
-        t.check(`${width}px ${name}: each era tile draws its edge and icon from its own era's channel, with no tint`,
+        t.check(`${width}px ${name}: each era tile draws its edge, tint and icon from its own era's channel`,
           rest.length === ERAS.length && rest.every(({ edge, icon, tint, expected }) => expected
             && edge === expected.edge && icon === expected.edge && tint === expected.tint),
           JSON.stringify(rest));
@@ -133,7 +132,7 @@ export const eraAccents = {
           pointed.push({ ...(await painted(page, tile, true))[0], pointed: await page.$eval(tile, (node) => node.matches(':hover')) });
         }
         await page.mouse.move(0, 0);
-        t.check(`${width}px ${name}: pointing at an era tile borders it in its own accent without a tint or a lift`,
+        t.check(`${width}px ${name}: pointing at an era tile deepens its own tint and borders it in its own accent without a lift`,
           pointed.every(({ tint, border, moved, expected, pointed: hovered }) => hovered && expected
             && tint === expected.tint && border === expected.border && !moved),
           JSON.stringify(pointed));

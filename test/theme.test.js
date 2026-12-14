@@ -556,6 +556,13 @@ test('category cards restore the bounded hue wash without a lift on hover', () =
   assert.match(rule('.home-path:hover'), /border-color: rgb\(var\(--home-path-line\) \/ 68%\);/);
   assert.doesNotMatch(rule('.home-path') + rule('.home-path:hover'), /transform/);
   assert.match(rule('.home-path::before'), /height: 4px;\s*background: rgb\(var\(--home-path-line\)\);/);
+  // Every card and era tile icon is measured at the wash's first stop, where it is strongest.
+  const share = (selector) => Number(rule(selector).match(/linear-gradient\(145deg, rgb\(var\(--home-path-line\) \/ (\d+)%/)[1]) / 100;
+  for (const [surface, channel] of [...CATEGORY_CARDS.map(([card, line]) => [card, line]), ...ERA_TILES.map(([, tile, line]) => [tile, line])]) {
+    assert.deepEqual(SURFACES[surface], { layer: channel, fraction: share('.home-path'), on: '--card', css: `${channel} at 13% over the card` });
+    assert.deepEqual(SURFACES[`${surface} on hover`],
+      { layer: channel, fraction: share('.home-path:hover'), on: '--card-2', css: `${channel} at 19% over the raised card` });
+  }
 });
 
 test('every category card icon is measured on its own tint, so its colour cannot dim unnoticed', () => {
