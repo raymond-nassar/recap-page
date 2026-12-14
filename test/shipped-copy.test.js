@@ -58,10 +58,10 @@ test('current shipped identity and short attribution use Recap Page', () => {
   assert.match(html, /<h1 id="order-name">Recap Page<\/h1>/);
   assert.equal(manifest.name, 'Recap Page');
   assert.equal(manifest.short_name, 'Recap');
-  assert.equal([...html.matchAll(/Marvel metadata via marvel\.emreparker\.com\./g)].length, 1);
+  assert.equal([...html.matchAll(/Comic details from marvel\.emreparker\.com</g)].length, 1);
   assert.match(
     html,
-    /<footer class="app-footer">\s*<a href="#\/about"[^>]*data-view="about"[^>]*>[\s\S]*Unofficial fan project\. Metadata and links only\.[\s\S]*data-marvel-copyright/,
+    /<footer class="app-footer">\s*<a href="#\/about"[^>]*data-view="about"[^>]*>[\s\S]*Unofficial fan project\. Comic details and links only\.[\s\S]*data-marvel-copyright/,
   );
   assert.match(main, /download\('recap-page-backup\.json'/);
   assert.match(reading, /textContent = 'Recap Page'/);
@@ -72,7 +72,7 @@ test('the compact footer opens About with every external source credit retained'
   const footer = html.match(/<footer class="app-footer">([\s\S]*?)<\/footer>/)?.[1];
   assert.ok(footer);
   assert.equal(footer.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
-    'Unofficial fan project. Metadata and links only. \u00a9 MARVEL');
+    'Unofficial fan project. Comic details and links only. \u00a9 MARVEL');
   assert.match(footer, /aria-description="Read full disclaimers and credits"/);
   assert.doesNotMatch(footer, /https:\/\//);
   const about = html.slice(html.indexOf('id="view-about"'), html.indexOf('<footer class="app-footer">'));

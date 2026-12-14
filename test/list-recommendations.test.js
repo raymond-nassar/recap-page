@@ -441,7 +441,9 @@ test('work stays within six cards and seven existing safe metadata files without
   }
 });
 
-test('request and parse failures remain visible without discarding independent proofs and can be retried', async () => {
+test('request and parse failures remain visible without discarding independent proofs and can be retried', async (t) => {
+  const warnings = [];
+  t.mock.method(console, 'warn', (...args) => { warnings.push(args); });
   const ids = ['path-request', 'path-parse', 'path-shape', 'writer-good', 'optional-fault', 'missing-evidence'];
   const catalog = {
     lists: [entry('source'), ...ids.map((id) => entry(id, { keywords: ['Alpha'] }))],
@@ -471,7 +473,9 @@ test('request and parse failures remain visible without discarding independent p
     ['candidate', 'optional-fault', 'optional-fault.json', 'request-failed'],
   ]);
   assert.ok(result.failures.every((failure) => typeof failure.message === 'string' && failure.message.length > 0));
-  assert.match(result.failures[0].message, /HTTP 500/);
+  assert.equal(result.failures[0].message, `Couldn't load details for ${catalog.lists[0].name}.`);
+  assert.equal(warnings.length, 5, 'each raw failure is kept in the console rather than the sentence');
+  assert.equal(warnings[0][1].message, 'HTTP 500');
   assert.equal(result.cancelled, false);
   assert.equal(calls.length, 7);
   assert.equal(snapshot(catalog, state), before);

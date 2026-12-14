@@ -435,7 +435,7 @@ test('localStorage quota guidance does not present metadata cleanup as a remedy'
   store.update((s) => createList(s, { name: 'Cannot save' }));
   assert.equal(store.lastUpdateOk, false);
   assert.match(store.lastError, /Reading-data storage is full/);
-  assert.match(store.lastError, /Clearing cached metadata does not free this separate storage/);
+  assert.match(store.lastError, /Clearing saved comic details doesn't free this space\./);
   assert.deepEqual(store.state.listOrder, []);
 });
 

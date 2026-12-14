@@ -219,7 +219,9 @@ const CBL_BUSY = 'Finish any open file operation first.';
 const CBL_WARNING = 'The details from this search could be wrong. Check them before choosing a comic.';
 const CBL_CONSENT = 'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.';
 const CBL_LIMIT = 'The search stopped at its limit. You can still review the matches it found.';
-const CBL_FAILED = 'The search stopped before it finished. You can still review any matches it found.';
+const CBL_FAILED = "Search couldn't finish and found no matches. Try again later.";
+const CBL_FAILED_FOUND = "Search couldn't finish. You can still review the matches it found.";
+const CBL_UNFINISHED = "Comic search couldn't finish. Try again later.";
 const CBL_EMPTY = 'No matches found. Your import is unchanged.';
 
 export function looksLikeCbl(text) {
@@ -241,7 +243,7 @@ export function cblRowText(entry, row, outcome) {
   return {
     title: `Position ${entry.index + 1}: ${entry.title}.`,
     meta: row?.lossy || row?.nonMarvel ? 'This comic could not be matched.'
-      : outcome === 'choice' ? 'Choose a comic' : outcome === 'empty' ? 'No exact match found'
+      : outcome === 'choice' ? 'Choose a comic' : outcome === 'empty' ? 'No match found. It may be listed under another title.'
         : outcome === 'incomplete' ? "Search didn't finish" : 'Not checked',
   };
 }
@@ -929,7 +931,7 @@ export function createAddView({
     const target = getState().lists[getActiveListId()];
     return target
       ? `Adding to: ${target.name}`
-      : `Adding to: new ${DEFAULT_LIST_NAME}`;
+      : 'Adding to: new list';
   }
 
   function unresolvedRow(entry, cbl = null, outcome) {
@@ -994,7 +996,8 @@ export function createAddView({
           meta.textContent = cblRowText(entry, cbl, 'incomplete').meta;
         }
         button.disabled = false;
-        const why = friendly(error);
+        // #1710: a blocked service error looks the same as being offline, so it must not blame the connection.
+        const why = cbl && error?.name !== 'AbortError' ? CBL_UNFINISHED : friendly(error);
         row.append(el('p', { class: 'notice notice-error', text: why }));
         announce(why);
       } finally {
@@ -1093,7 +1096,7 @@ export function createAddView({
     if (!draft) return;
     box.append(el('p', {
       class: 'rail-hint',
-      text: `Saved source: ${draft.occurrences.length} positions for ${draft.destination.name}. Original text is retained until you discard it. Reader and completion-history backups do not include this draft. Download its separate file in Backup & settings for a complete transfer.`,
+      text: `Saved source: ${draft.occurrences.length} positions for ${draft.destination.name}. It stays until you discard it. Complete and cloud backups include it. For other backups, download it in Backup & settings.`,
     }));
     if (dirty && field.value !== display.replace(/\r\n?/g, '\n')) box.append(el('p', {
       class: 'notice notice-warn',
@@ -1195,7 +1198,7 @@ export function createAddView({
       else group.append(el('p', {
         class: 'rail-hint',
         text: cbl ? `Position ${position}: ${entry.title}. Retained; Resume reviews pending work.`
-          : `Position ${position} (line ${entry.line}): ${sourceDisplayTitle(entry.title)}. ${entry.applied ? 'Resolved, saved or already present.' : 'Retained; Resume reviews pending work.'}`,
+          : `Position ${position} (line ${entry.line}): ${sourceDisplayTitle(entry.title)}. ${entry.applied ? 'In list' : 'Retained; Resume reviews pending work.'}`,
       }));
     }
   }
@@ -1280,7 +1283,7 @@ export function createAddView({
     }
     const message = ['cancelled', 'empty'].includes(result.phase) ? null
       : result.phase === 'partial' ? CBL_LIMIT
-        : ['failed', 'busy', 'unavailable'].includes(result.phase) ? CBL_FAILED
+        : ['failed', 'busy', 'unavailable'].includes(result.phase) ? (result.candidates.size ? CBL_FAILED_FOUND : CBL_FAILED)
           : !result.candidates.size ? CBL_EMPTY : null;
     lastDraftRender = null;
     if (message) {
@@ -1298,6 +1301,7 @@ export function createAddView({
     }
     const answer = await askSyncChoice({
       title: 'Does this reading list contain only Marvel comics?',
+      body: "Yes adds exact matches from the app's reading lists for you. No lets you pick every match.",
       loadLabel: 'Yes, only Marvel comics',
       keepLabel: 'No, or I\'m not sure',
       focusKeep: true,

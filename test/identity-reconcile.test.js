@@ -339,7 +339,7 @@ test('Gala whole-group conflicts preserve every value and refuse a new canonical
       assert.equal(JSON.stringify(before), bytes);
       const shell = createList(before, { id: 'later', name: 'Later' });
       const imported = addIssuesToList(shell, 'later', [{ issueId: GALA, title: GALA_TITLE }]).state;
-      assert.deepEqual(guardIdentityImport(before, imported), { state: before, conflict: true });
+      assert.deepEqual(guardIdentityImport(before, imported), { state: before, conflict: true, comic: GALA_TITLE });
     }
   }
 });
@@ -646,6 +646,7 @@ test('a copied legacy source label blocks a duplicate corrected import before an
   assert.deepEqual([...identityConflicts(after, options)], [`${OLD}|${PROVIDER}`]);
   const guarded = guardIdentityImport(before, imported, options);
   assert.equal(guarded.conflict, true);
+  assert.equal(guarded.comic, before.issues[OLD].title, 'the refusal can name the conflicting comic (#1831)');
   assert.equal(guarded.state, before);
   assert.equal(guarded.state.lists.bridge, undefined, 'the refused import never leaves a list shell');
   assert.deepEqual(guarded.state, before, 'the saved in-memory state is unchanged');

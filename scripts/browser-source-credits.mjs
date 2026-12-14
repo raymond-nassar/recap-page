@@ -274,7 +274,7 @@ export const sourceCredits = {
         return {
           links: links.map((link) => ({ text: link.textContent, href: link.href, target: link.target, rel: link.rel })),
           text: footer.textContent.replace(/\s+/g, ' ').trim(),
-          expected: `Unofficial fan project. Metadata and links only. \u00a9 ${new Date().getFullYear()} MARVEL`,
+          expected: `Unofficial fan project. Comic details and links only. \u00a9 ${new Date().getFullYear()} MARVEL`,
           fits: links.length === 3 && links.every(fits),
           overflow: document.documentElement.scrollWidth > innerWidth,
         };

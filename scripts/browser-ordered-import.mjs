@@ -27,7 +27,7 @@ async function setup(page) {
       if (url.pathname.endsWith('/search/issues')) {
         const q = url.searchParams.get('q');
         window.__importSearches.push(q);
-        if (q === 'Stopped 2021') return Promise.reject(new TypeError('Fixture search stopped'));
+        if (q === 'Stopped 2021' || q === 'Stopped 2') return Promise.reject(new TypeError('Fixture search stopped'));
         if (q === 'Fixture 2021') {
           const items = [{ id: 2093, title: 'Fixture (2021) #2', issueNumber: '2', seriesName: 'Fixture (2021)' }];
           const reply = () => new Response(JSON.stringify({ items }), { headers: { 'Content-Type': 'application/json' } });
@@ -232,8 +232,14 @@ export function importScenarios({ preparePage }) {
         await page.waitForFunction(() => document.querySelector('#import-report').textContent.includes("Search didn't finish"));
         const looked = await state();
         t.check('batch search distinguishes a choice, an empty reply, a failed search and an unsent position',
-          ['Choose a comic', 'No exact match found', "Search didn't finish", 'Not checked'].every((s, i) => looked.rows[i + 2].includes(s))
+          ['Choose a comic', 'No match found. It may be listed under another title.', "Search didn't finish", 'Not checked'].every((s, i) => looked.rows[i + 2].includes(s))
           && await page.evaluate(() => window.__importSearches.join() === 'Fixture 2021,Empty 2021,Stopped 2021')
+          && JSON.stringify(await read(page)) === JSON.stringify(before));
+        // #1710: a blocked service error reaches the page as this same TypeError, so it must not blame the connection.
+        await click(page, '#import-report button[aria-label="Find match: Stopped (2021) #2"]');
+        await page.waitForSelector('[data-cbl-position="5"] .notice-error');
+        t.check('a Find match that cannot finish says so without blaming the connection',
+          await page.$eval('[data-cbl-position="5"] .notice-error', (node) => node.textContent === "Comic search couldn't finish. Try again later.")
           && JSON.stringify(await read(page)) === JSON.stringify(before));
         const choose = '[data-cbl-position="3"] [data-cbl-choices] button[aria-label^="This one:"]';
         await page.evaluate(() => { window.__importFault = 'checkpoint'; });
@@ -277,6 +283,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForSelector('#ask[open]');
         t.check('the Marvel question opens with the approved answers and focuses the cautious one',
           await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Does this reading list contain only Marvel comics?'
+            && document.querySelector('#ask-body').textContent === "Yes adds exact matches from the app's reading lists for you. No lets you pick every match."
             && document.querySelector('#ask-ok').textContent === 'Yes, only Marvel comics'
             && document.activeElement === document.querySelector('#ask-alternate')
             && document.activeElement.textContent === 'No, or I\'m not sure'));

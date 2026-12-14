@@ -236,7 +236,7 @@ export function createListRecommendationResolver({ loadBundledOrder } = {}) {
           catalogId: entry.id,
           file: null,
           code: 'invalid-file',
-          message: `Metadata for ${entry.name} has no safe bundled file.`,
+          message: `Details for ${entry.name} weren't found.`,
         },
       };
     }
@@ -244,6 +244,7 @@ export function createListRecommendationResolver({ loadBundledOrder } = {}) {
       return { order: await load(file, signal), failure: null };
     } catch (error) {
       if (signal?.aborted || error?.name === 'AbortError') throw abortError();
+      console.warn(`Details for ${entry.name} could not be loaded.`, error);
       return {
         order: null,
         failure: {
@@ -251,7 +252,7 @@ export function createListRecommendationResolver({ loadBundledOrder } = {}) {
           catalogId: entry.id,
           file,
           code: error?.name === 'SyntaxError' ? 'parse-failed' : 'request-failed',
-          message: `Could not load metadata for ${entry.name}: ${error?.message || 'The metadata request failed.'}`,
+          message: `Couldn't load details for ${entry.name}.`,
         },
       };
     }

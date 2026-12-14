@@ -160,12 +160,17 @@ export class MarvelApi {
         throw new ApiError(`Request failed (HTTP ${res.status}).`, res.status, false);
       }
       const data = await readCblResponse(res, requestSignal);
-      if (!Array.isArray(data?.items) || data.items.length > pageSize) throw new TypeError('cbl-response-items');
-      return {
-        items: data.items.map(cblServiceChoice),
-        partial: data.has_next === true || data.items.length === pageSize
-          || (Number.isSafeInteger(data.total) && data.total > data.items.length),
-      };
+      try {
+        if (!Array.isArray(data?.items) || data.items.length > pageSize) throw new TypeError('cbl-response-items');
+        return {
+          items: data.items.map(cblServiceChoice),
+          partial: data.has_next === true || data.items.length === pageSize
+            || (Number.isSafeInteger(data.total) && data.total > data.items.length),
+        };
+      } catch (error) {
+        // #1710: a TypeError reads as "Check your connection", but this reply did arrive.
+        throw new ApiError(`Unusable reply (${error.message}).`, res.status, false);
+      }
     }, { signal });
   }
 
@@ -286,6 +291,10 @@ async function readCblResponse(response, signal) {
   const reader = response.body?.getReader();
   if (!reader) throw new TypeError('cbl-response-body');
   const decoder = new TextDecoder('utf-8', { fatal: true });
+  // A reply that is not UTF-8 still arrived, so it must not surface as a connection TypeError (#1710).
+  const decode = (value, options) => {
+    try { return decoder.decode(value, options); } catch { throw new SyntaxError('cbl-response-encoding'); }
+  };
   let bytes = 0;
   let text = '';
   try {
@@ -296,9 +305,9 @@ async function readCblResponse(response, signal) {
       if (done) break;
       bytes += value.byteLength;
       if (bytes > MAX_CBL_RESPONSE_BYTES) throw new RangeError('cbl-response-size');
-      text += decoder.decode(value, { stream: true });
+      text += decode(value, { stream: true });
     }
-    return JSON.parse(text + decoder.decode());
+    return JSON.parse(text + decode());
   } catch (error) {
     void reader.cancel(error).catch(() => {});
     throw error;

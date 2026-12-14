@@ -43,7 +43,7 @@ test('every shell dialog wears the shell and holds one row of answers', () => {
 // Measured at 360x800 with the offline status and the metadata credit held too, it was 311px tall.
 test('Preview holds only its actions, with its notes just above them', () => {
   const preview = dialogMarkup('preview');
-  assert.match(preview, /<div class="preview-notes">\s*<div id="preview-offline-status"><\/div>\s*<span class="grow"><\/span>\s*<span class="rail-hint">Marvel metadata via marvel\.emreparker\.com\.<\/span>\s*<\/div>\s*<div class="preview-foot dialog-foot">\s*<div id="preview-add"><div id="preview-secondary" class="preview-offline"><\/div><\/div>\s*<div id="preview-offline" class="preview-offline"><\/div>\s*<\/div>\s*$/);
+  assert.match(preview, /<div class="preview-notes">\s*<div id="preview-offline-status"><\/div>\s*<span class="grow"><\/span>\s*<span class="rail-hint">Comic details from marvel\.emreparker\.com<\/span>\s*<\/div>\s*<div class="preview-foot dialog-foot">\s*<div id="preview-add"><div id="preview-secondary" class="preview-offline"><\/div><\/div>\s*<div id="preview-offline" class="preview-offline"><\/div>\s*<\/div>\s*$/);
   assert.match(MAIN, /offlineStatus: \$\('#preview-offline-status'\),/);
 });
 

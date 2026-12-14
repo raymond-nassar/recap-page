@@ -9982,7 +9982,7 @@ const SCENARIOS = [
       t.check('a refused change preserves stored bytes and names the separate reading-data quota',
         await page.evaluate(() => localStorage.getItem('mrt.state.v2')) === savedBeforeFault
           && refused.includes('Reading-data storage is full')
-          && refused.includes('Clearing cached metadata does not free'), refused);
+          && refused.includes("Clearing saved comic details doesn't free this space."), refused);
       await page.evaluate(() => { window.__ux01Quota = false; });
       await click(page, 'button.cb[data-act="read"][data-key="900002"]');
       t.check('successful retry clears the resolved assertive reader-save failure',
@@ -10072,7 +10072,7 @@ const SCENARIOS = [
       // background, and a hidden tab runs no animation frames, so a frame-polled wait re-checks
       // nothing after its first look. Under 6x CPU throttling the diagnostic above showed the report
       // already reading "Close other tabs" when the wait timed out, with the tab hidden and no frame.
-      await waitForCacheReport(page, legacy, 'automatic', 'Close other tabs', { polling: 100, timeout: 15000 }, automaticSince);
+      await waitForCacheReport(page, legacy, 'automatic', 'close other tabs running an older version', { polling: 100, timeout: 15000 }, automaticSince);
       t.check('cleanup reports that older metadata is still waiting on another tab', true);
       const preloadedState = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.state.v2') || '{}'));
       t.check('saved-state prose is removed before waiting on a blocked legacy deletion',
@@ -10184,10 +10184,10 @@ const SCENARIOS = [
 
       const beforeCloseReport = await page.$eval('#cache-report', (el) => el.textContent);
       t.check('blocked cleanup does not claim the legacy generation is gone before the old connection closes',
-        !beforeCloseReport.includes('Older cached metadata was removed'), beforeCloseReport);
+        !beforeCloseReport.includes('Details saved by an older version were removed.'), beforeCloseReport);
       await legacy.evaluate(() => window.__legacyDb.close());
       const cleanupCompleted = await page.waitForFunction(
-        () => document.querySelector('#cache-report')?.textContent.includes('Older cached metadata was removed'),
+        () => document.querySelector('#cache-report')?.textContent.includes('Details saved by an older version were removed.'),
         { polling: 100, timeout: 30000 },
       ).then(() => true, () => false);
       t.check('the final cleanup status waits for confirmed legacy deletion', cleanupCompleted,
@@ -10259,13 +10259,13 @@ const SCENARIOS = [
       });
       const manualSince = Date.now();
       await click(page, '#btn-clear-cache');
-      await waitForCacheReport(page, legacy, 'manual', 'Close other tabs', { polling: 100, timeout: 15000 }, manualSince);
+      await waitForCacheReport(page, legacy, 'manual', 'close other tabs running an older version', { polling: 100, timeout: 15000 }, manualSince);
       const manualBlocked = await page.evaluate(() => ({
         disabled: document.querySelector('#btn-clear-cache').disabled,
         report: document.querySelector('#cache-report').textContent,
       }));
       t.check('manual clearing reports partial cleanup and cannot be offered twice while blocked',
-        manualBlocked.disabled && manualBlocked.report.includes('used by this version is clear'),
+        manualBlocked.disabled && manualBlocked.report.includes('Saved comic details cleared. To finish, close other tabs running an older version.'),
         JSON.stringify(manualBlocked));
 
       await page.evaluate(async () => {
@@ -10275,7 +10275,7 @@ const SCENARIOS = [
       });
       await legacy.evaluate(() => window.__legacyDb.close());
       await page.waitForFunction(
-        () => document.querySelector('#cache-report')?.textContent.includes('Cached metadata cleared.'),
+        () => document.querySelector('#cache-report')?.textContent.includes('Saved comic details cleared. Your lists and progress are unchanged.'),
         { polling: 100, timeout: 15000 },
       );
       const manualComplete = await page.evaluate(async () => {
@@ -10292,7 +10292,7 @@ const SCENARIOS = [
         !manualComplete.disabled
         && !manualComplete.names.includes('mrt-cache')
         && manualComplete.during === null
-        && manualComplete.report.includes('Lists and reading progress are untouched.'),
+        && manualComplete.report.includes('Saved comic details cleared. Your lists and progress are unchanged.'),
         JSON.stringify(manualComplete));
 
       const unavailable = await page.browserContext().newPage();
@@ -10374,7 +10374,7 @@ const SCENARIOS = [
       });
       await open(partlyDenied, '/#/settings');
       const activeFailureReported = await partlyDenied.waitForFunction(
-        () => document.querySelector('#cache-report')?.textContent.includes('could not be cleared'),
+        () => document.querySelector('#cache-report')?.textContent.includes("Couldn't clear saved comic details."),
         { polling: 100, timeout: 15000 },
       ).then(() => true, () => false);
       const partialDenial = await partlyDenied.evaluate(() => ({

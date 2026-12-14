@@ -96,7 +96,7 @@ export const DETAILS_BADGE = {
   },
   norecord: {
     text: 'no details held',
-    hint: 'The metadata snapshot has no record of this comic, so there are no details to fetch.',
+    hint: 'Comic search has no record of this comic.',
   },
   pending: { text: 'details pending', hint: 'Details have not been fetched yet.' },
 };

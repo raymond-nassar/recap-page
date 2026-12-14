@@ -255,16 +255,16 @@ test('the local connection, API and cache reports stay with the controls they re
   assert.equal(cacheCard, cacheReportCard);
   assert.equal(headingText(apiCard.html, 3), 'Comic search source');
   assert.equal(headingText(localCard.html, 3), 'Local app connection');
-  assert.equal(headingText(cacheCard.html, 3), 'Cached metadata');
+  assert.equal(headingText(cacheCard.html, 3), 'Saved comic details');
 });
 
 test('each report pane hears only about the control it sits with', () => {
   // A cache clear used to overwrite a restore refusal, because all three shared one pane.
   assert.match(ALL_SOURCE, /reportId: 'api-report',\s*reportError: \(message\) => notify\('#api-report', message, 'error'\)/);
-  assert.match(ALL_SOURCE, /apiValidation\.fail\('That API URL is not usable/);
-  assert.equal(noticeTarget('API URL saved.'), '#api-report');
+  assert.match(ALL_SOURCE, /apiValidation\.fail\('Use an address that starts with https:\/\/'\)/);
+  assert.equal(noticeTarget('Address saved. Details from the old address are kept separately.'), '#api-report');
   assert.equal(noticeTarget('The local app connection is ready.'), '#local-connection-report');
-  assert.equal(noticeTarget('Cached metadata cleared.'), '#cache-report');
+  assert.equal(noticeTarget('Saved comic details cleared. Your lists and progress are unchanged.'), '#cache-report');
   assert.match(DATA_VIEW, /if \(res\.ok\) notify\('#restore-report', success, 'ok'\)/);
   assert.match(DATA_VIEW, /reportRestore\(res, 'Reading data restored/);
   assert.match(DATA_VIEW, /Restore undone\. The replaced reading data/);

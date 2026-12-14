@@ -432,7 +432,7 @@ test('automatic cleanup also completes when the retained IndexedDB factory denie
     },
   }, 0, 1);
   assert.equal(genericFailure.storageUnavailable, undefined);
-  assert.match(cacheCleanupFailureMessage(genericFailure), /disk failure/);
+  assert.equal(cacheCleanupFailureMessage(genericFailure), "Couldn't clear saved comic details. Couldn't remove details saved by an older version.");
 });
 
 test('a current legacy marker probes denied active storage before migrating silently', async () => {
@@ -481,10 +481,12 @@ test('a successful legacy delete cannot hide an active-cache clear failure', asy
   assert.equal(cache.clears, 2);
   assert.equal(result.storageUnavailable, undefined);
   assert.equal(result.activeCleared, false);
-  assert.match(cacheCleanupFailureMessage(result), /could not be cleared/);
+  assert.match(cacheCleanupFailureMessage(result), /Couldn't clear saved comic details\./);
 });
 
-test('generation maintenance reports active clear failure, blocked cleanup, and deletion failure', async () => {
+test('generation maintenance reports active clear failure, blocked cleanup, and deletion failure', async (t) => {
+  const warnings = [];
+  t.mock.method(console, 'warn', (...args) => { warnings.push(args); });
   let blocked = 0;
   const partial = cleanupCache({
     active: false,
@@ -505,6 +507,9 @@ test('generation maintenance reports active clear failure, blocked cleanup, and 
   assert.equal(result.activeCleared, true);
   assert.equal(result.legacy.status, 'failed');
   assert.match(result.legacy.error.message, /delete failed/);
+  // #1818: the raw error leaves the sentence but stays in the console.
+  assert.equal(cacheCleanupFailureMessage(result), "Couldn't remove details saved by an older version.");
+  assert.equal(warnings.at(-1)[1], result.legacy.error);
 });
 
 test('automatic generation purge final-clears writes arriving during legacy deletion', async () => {
