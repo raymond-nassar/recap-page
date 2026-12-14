@@ -1,14 +1,15 @@
 // #1601: evidence-backed identity corrections for published reading orders. Each entry says that,
 // in the guide named by catalogId, the comic saved as `from` is the comic now saved as `to`.
 // src/js/lib/identityReconcile.js validates the whole table before using any of it and moves saved
-// progress only under the owner's one-to-one, no-conflict rule recorded on the Issue.
+// progress only under the owner's no-conflict rules recorded on the Issues.
 //
-// Entry shape: { catalogId, from, to, appViewer?, title, legacyTitle, evidence, sameEditionGroup? }.
+// Entry shape: { catalogId, from, to, appViewer?, title, legacyTitle, evidence, sameEditionGroup?, allowManyToOne? }.
 // `title` is the comic's title in the corrected guide and `legacyTitle` the exact title saved under
 // `from`, so a backup holding the old record still matches the same comic. A negative `to`
 // is a viewer-only comic and must carry the appViewer its key was made from; a positive `to` that
 // names an appViewer must match the bundled table. Multiple old keys may share a target only inside
-// one reviewed sameEditionGroup; saved state moves only when at most one member key exists.
+// one reviewed sameEditionGroup. Unless every member explicitly allows a compatible many-to-one
+// merge, saved state moves only when at most one member key exists.
 // Entries are added with their guide data and reading-order revision.
 //
 // The 18 Wolverine entries come from the reviewed gap-to-issue transitions in
@@ -64,7 +65,7 @@ export const identityCorrections = Object.freeze([
   {"catalogId":"the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order","from":-1645807343,"to":126994,"title":"X-Men of Apocalypse (2025) #2","legacyTitle":"X-Men of Apocalypse (2025) #2","evidence":{"sourcePosition":270,"payloadIndex":256,"lookupBodySha256":"ced4670ed4661bfa7183d8888151e59c3c45f1638734ec6ee9c5cc2588790a0a","ownerDecision":"Q110","publishedCorrectionPlanDigest":"8d5da1ca38e426d7c18190a49a29e54e6c602c46348dc3ce98f79ced49ab6dab"}},
   {"catalogId":"the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order","from":-1662584962,"to":126995,"title":"X-Men of Apocalypse (2025) #3","legacyTitle":"X-Men of Apocalypse (2025) #3","evidence":{"sourcePosition":271,"payloadIndex":257,"lookupBodySha256":"052c885bf51c0e639e3b46dd3409ff1f99a2e26cc4ea0ca8b01e913106117802","ownerDecision":"Q110","publishedCorrectionPlanDigest":"8d5da1ca38e426d7c18190a49a29e54e6c602c46348dc3ce98f79ced49ab6dab"}},
   {"catalogId":"the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order","from":-1612252105,"to":126996,"title":"X-Men of Apocalypse (2025) #4","legacyTitle":"X-Men of Apocalypse (2025) #4","evidence":{"sourcePosition":272,"payloadIndex":258,"lookupBodySha256":"ebe5e55ee03007772b026e340d818e83223697a0d059cb9a53e5eb12ee562bc0","ownerDecision":"Q110","publishedCorrectionPlanDigest":"8d5da1ca38e426d7c18190a49a29e54e6c602c46348dc3ce98f79ced49ab6dab"}},
-  // Both owner-selected Gala slots name the standard edition; two saved old keys still stay separate.
-  {"catalogId":"emma-frost-reading-order","from":-161133952,"to":115803,"title":"X-Men: Hellfire Gala (2023) #1","legacyTitle":"X-Men: Hellfire Gala (2023) #1","evidence":{"sourcePosition":788,"resolutionEvidenceDigest":"78b6c00d5838573e70b14eae407453932d15d9fb0e101172a56482cf1792e159","ownerConfirmation":"https://github.com/raymond-nassar/recap-page/issues/529#issuecomment-7679683415"},"sameEditionGroup":"x-men-hellfire-gala-2023-1"},
-  {"catalogId":"hope-summers-reading-order","from":-447689596,"to":115803,"title":"X-Men: Hellfire Gala (2023) #1","legacyTitle":"X-Men: Hellfire Gala (2023) #1","evidence":{"sourcePosition":241,"resolutionEvidenceDigest":"0a7c3a838b2de094c087ebad74b162194239851b83d17c316082a024e113489a","ownerConfirmation":"https://github.com/raymond-nassar/recap-page/issues/563#issuecomment-7679683854"},"sameEditionGroup":"x-men-hellfire-gala-2023-1"},
+  // The owner approved merging these standard-edition copies only when no saved values conflict.
+  {"catalogId":"emma-frost-reading-order","from":-161133952,"to":115803,"title":"X-Men: Hellfire Gala (2023) #1","legacyTitle":"X-Men: Hellfire Gala (2023) #1","evidence":{"sourcePosition":788,"resolutionEvidenceDigest":"78b6c00d5838573e70b14eae407453932d15d9fb0e101172a56482cf1792e159","ownerConfirmation":"https://github.com/raymond-nassar/recap-page/issues/529#issuecomment-7679683415"},"sameEditionGroup":"x-men-hellfire-gala-2023-1","allowManyToOne":true},
+  {"catalogId":"hope-summers-reading-order","from":-447689596,"to":115803,"title":"X-Men: Hellfire Gala (2023) #1","legacyTitle":"X-Men: Hellfire Gala (2023) #1","evidence":{"sourcePosition":241,"resolutionEvidenceDigest":"0a7c3a838b2de094c087ebad74b162194239851b83d17c316082a024e113489a","ownerConfirmation":"https://github.com/raymond-nassar/recap-page/issues/563#issuecomment-7679683854"},"sameEditionGroup":"x-men-hellfire-gala-2023-1","allowManyToOne":true},
 ]);

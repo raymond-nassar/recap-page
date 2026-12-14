@@ -1077,8 +1077,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:774` and the issue-details view at
-`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:113-122`,
+interface in the reading hero at `src/js/views/reading.js:782` and the issue-details view at
+`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:114-123`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
@@ -1848,12 +1848,18 @@ are retained verbatim beside their approved gap-delta plans. Each plan binds its
 UTF-8 bytes with LF line endings, its relationship approval and its exact predecessor files.
 The reviewer used stronger-model authority, not owner approval.
 
-Both Gala corrections use the existing saved-identity reconciliation table. One unambiguous
-saved placeholder moves to 115803 with its read state, notes, rating, availability override,
-deferred flag and collection label. Renaming a list does not change that identity. A copied or
-custom list holding the old key, conflicting destination data, or both legacy keys carrying saved
-data holds the correction instead of merging distinct saved records. A later import cannot
-bypass that hold. Repeated reconciliation is a no-op; no new prompt or saved-state format is added.
+Both Gala corrections explicitly authorize a compatible merge to 115803 in the saved-identity
+table. Equal read timestamps, notes, ratings and availability overrides collapse; a value present
+on only one identity moves unchanged. Any differing value, including two timestamps on the same
+day, holds the entire group. An existing 115803 value has no priority. Exact reviewed source
+records permit renamed or copied lists and progress left after deletion. Positions, collection
+labels and deferred membership stay per list; two group identities in one list hold the group.
+Source metadata stays intact and moved source progress is removed in one save, without blending
+metadata. Repeated correction does not write again or resurrect cleared values. Both removal
+Undo paths settle their buffered identities before saving and retain the buffer on refusal.
+Reader restore and startup after complete or cloud restore use the same correction without
+rewriting signed backup data during validation. Other groups retain their previous refusal rule.
+No new prompt or saved-state format is added.
 
 ## Marvel Zombies source boundary
 
@@ -3210,7 +3216,7 @@ holds a supplemented curated ledger row's item to the same rule (`test/modern-ti
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
 provider record after import and reload (`src/js/lib/model.js:266-268`,
-`src/js/views/reading.js:70-73`, `src/js/views/reading.js:84-95`). It keeps `metadataSourceKind` the
+`src/js/views/reading.js:71-74`, `src/js/views/reading.js:85-96`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
