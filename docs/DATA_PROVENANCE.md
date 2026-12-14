@@ -363,6 +363,15 @@ orders except the Marvel Master Reading Order and Patreon-only orders. That perm
 source's own selection and arrangement, not Marvel material. The checklists retain factual issue
 identities and order only; no source commentary, branding, images, or layout is copied.
 
+The separate [Marvel Ages batch](../scripts/data/cbro-marvel-ages-batch.json) retains all 328 source
+positions: 283 exact matches across eight lists and 45 gaps across the eleven requests. The
+[Age of Apocalypse source ledger](../scripts/data/curated-source-ledgers/age-of-apocalypse.json)
+keeps 57 of its 59 positions. At position 14, the source spells the title *Sinister Bloodlines*;
+the comic database spells it *Sinster Bloodlines*. The owner accepted issue 18797 on December 14,
+2026, using the retained December 3 issue detail and the same identity already published in the
+Comic Book Herald order. Position 15's candidate is unconfirmed. Both remaining gaps are tracked
+in [#1736](https://github.com/raymond-nassar/recap-page/issues/1736).
+
 ## What the MIT licence covers
 
 [`LICENSE`](../LICENSE) covers work authored here: application code under `src/js/`, build and check
@@ -421,13 +430,13 @@ There are 511 pinned reading-order payloads under
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 507 active files hold
-41,704 issue records covering 22,004 distinct tracked identities. The visible files hold 40,314 of those records;
+41,705 issue records covering 22,004 distinct tracked identities. The visible files hold 40,315 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 507 active payloads, 34,396
-records carry a cover URL and 32,196 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 507 active payloads, 34,397
+records carry a cover URL and 32,197 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1208,7 +1217,7 @@ authored paths with 10, 12 and 4 stops from the curated manifest at
 `src/data/curated-lists.json:15512-15563`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:25291-25428`.
+`src/data/catalog.json:25290-25427`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves

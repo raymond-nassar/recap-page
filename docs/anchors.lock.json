@@ -6059,8 +6059,8 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:25291-25428|0": {
-    "anchor": "src/data/catalog.json:25291-25428",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:25290-25427|0": {
+    "anchor": "src/data/catalog.json:25290-25427",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { approvalDigestFor } from '../scripts/lib/cbh-inventory.mjs';
@@ -72,8 +73,12 @@ test('zero-match CBRO lists remain held with every source position and no empty 
     json('scripts/data/cbro-marvel-ages-batch.json'),
   ]);
   assert.equal(batch.sourcePositions, 328);
-  assert.equal(batch.resolved, 282);
-  assert.equal(batch.gaps, 46);
+  assert.equal(batch.resolved, 283);
+  assert.equal(batch.gaps, 45);
+  const positions = fixture.guides.flatMap((guide) => guide.positions);
+  assert.equal(batch.sourcePositions, positions.length);
+  assert.equal(batch.resolved, positions.filter(([, id]) => id !== null).length);
+  assert.equal(batch.gaps, positions.filter(([, id]) => id === null).length);
   assert.deepEqual(batch.held.map(({ id }) => id), held.map(({ id }) => id));
   for (const guide of held) {
     assert.ok(!manifest.lists.some(({ id }) => id === guide.id));
@@ -133,8 +138,42 @@ test('Age of Apocalypse retains its two source sections and the reviewed source-
     ['Legion Quest', 'Age of Apocalypse']);
   assert.equal(age.sourceRows[13].sourceIssueQualifier, '(one-shot)');
   assert.equal(age.sourceRows[14].sourceIssueQualifier, '(one-shot)');
-  assert.equal(age.sourceRows[13].selectedIssueId, null);
-  assert.equal(age.sourceRows[14].selectedIssueId, null);
   assert.match(crusade.source.retrievedAt, /^2026-12-03/);
   assert.match(crusade.source.refreshAttempt.result, /ETIMEDOUT.*no retry/);
+});
+
+test('the owner-approved Bloodlines match fills only position 14 and preserves the initial overlap review', async () => {
+  const file = 'scripts/data/curated-source-ledgers/age-of-apocalypse.json';
+  const originalRevision = '431bf10faf5f2cdf16be1e99bf079750a5ea2244';
+  const [age, batch] = await Promise.all([json(file), json('scripts/data/cbro-marvel-ages-batch.json')]);
+  const original = JSON.parse(execFileSync('git', ['show', `${originalRevision}:${file}`], { encoding: 'utf8' }));
+  const before = original.relationshipReview.report;
+  assert.deepEqual(age.counts, { sourcePositions: 59, resolved: 57, gaps: 2, repeats: 0 });
+  assert.deepEqual(age.previousPublication, {
+    revision: originalRevision, ledgerDigest: original.ledgerDigest, reportDigest: before.reportDigest,
+  });
+  assert.equal(original.ledgerDigest, curatedLedgerDigestFor(original));
+  assert.equal(before.reportDigest, curatedRelationshipReportDigestFor(before));
+  assert.equal(original.relationshipReview.approvalDigest, approvalDigestFor(original.relationshipReview));
+  assert.deepEqual(batch.peerOrders.find(({ orderId }) => orderId === age.id).issueIds,
+    original.resolvedVector.map(String));
+
+  const [bloodlines, unresolved] = age.sourceRows.slice(13, 15);
+  assert.equal(bloodlines.sourceTitle, 'Tales from the Age of Apocalypse: Sinister Bloodlines #1');
+  assert.equal(bloodlines.resolvedIssueTitle, 'Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1');
+  assert.equal(bloodlines.selectedIssueId, 18797);
+  assert.deepEqual(bloodlines.failedLookups, original.sourceRows[13].failedLookups);
+  assert.deepEqual(unresolved, { ...original.sourceRows[14], unconfirmedCandidateIssueId: 18796 });
+  assert.deepEqual(age.sourceRows.filter(({ selectedIssueId }) => selectedIssueId === null)
+    .map(({ sourcePosition }) => sourcePosition), [15, 17]);
+
+  const changed = age.relationshipReview.report.comparisons.filter((row, i) => (
+    JSON.stringify(row) !== JSON.stringify(before.comparisons[i])
+  ));
+  assert.deepEqual(changed.map(({ orderId, relationship, sharedCount }) => [orderId, relationship, sharedCount]), [
+    ['the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order', 'partial', 50],
+  ]);
+  const earlier = before.comparisons.find(({ orderId }) => orderId === changed[0].orderId);
+  assert.equal(earlier.sharedCount, 49);
+  assert.deepEqual(changed[0].sharedIds.filter((id) => !earlier.sharedIds.includes(id)), ['18797']);
 });

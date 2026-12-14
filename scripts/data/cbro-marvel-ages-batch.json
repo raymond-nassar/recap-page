@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourcePositions": 328,
-  "resolved": 282,
-  "gaps": 46,
+  "resolved": 283,
+  "gaps": 45,
   "sourceProvider": "comic-book-reading-orders",
   "guideIssues": [
     "https://github.com/raymond-nassar/recap-page/issues/1738",

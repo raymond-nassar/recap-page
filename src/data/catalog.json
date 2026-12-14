@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:58:50.421Z",
+  "generatedAt": "2026-12-14T15:36:18.636Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -14349,10 +14349,9 @@
       "type": "event",
       "depth": "partial",
       "writers": [
-        "Scott Lobdell",
-        "Fabian Nicieza"
+        "Scott Lobdell"
       ],
-      "count": 56,
+      "count": 57,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -14380,7 +14379,7 @@
       "source": "https://comicbookreadingorders.com/marvel/events/age-of-apocalypse-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
-      "updatedAt": "2026-12-14T07:58:04.653Z"
+      "updatedAt": "2026-12-14T15:36:18.636Z"
     },
     {
       "id": "over-the-edge",
