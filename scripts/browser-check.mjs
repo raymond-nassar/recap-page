@@ -10,7 +10,7 @@
 // resolved at run time from outside the tree, and its absence is a prerequisite failure with
 // instructions attached, not a test failure. Nothing here is installed by `npm ci`, and
 // `package.json` gains no entry for it. The CI job that runs a few owners installs the driver
-// outside its checkout, from the lock in `.github/browser-proof`. If your first instinct on reading
+// outside its checkout, from the lock in `tools/browser-proof`. If your first instinct on reading
 // the import below is to add it to devDependencies, that is the instinct this paragraph exists to
 // stop.
 //
@@ -24479,7 +24479,7 @@ async function runContextExportIsolation(mode) {
   let exitCode = 0;
   try {
     const { createHash } = await import('node:crypto');
-    const lock = readFileSync(new URL('../.github/browser-proof/package-lock.json', import.meta.url));
+    const lock = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url));
     if (createHash('sha256').update(lock).digest('hex')
       !== '46d0cc71e1bf3cb28dcd3e435e4b4babec58a57dad1cc3e1d1cdbcdc1e59631d'
       || !/^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA ?? '')
