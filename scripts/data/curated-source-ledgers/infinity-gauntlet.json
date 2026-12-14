@@ -1,0 +1,5444 @@
+{
+  "schemaVersion": 1,
+  "id": "infinity-gauntlet",
+  "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1743",
+  "source": {
+    "provider": "comic-book-reading-orders",
+    "url": "https://comicbookreadingorders.com/marvel/events/infinity-gauntlet-reading-order/",
+    "retrievedAt": "2026-12-13T21:52:09.3584691-08:00",
+    "contentSha256": "077ad7a10c3a536f60c22eafa21bb7691120fa1e03761472bfe796ba083f71c6",
+    "originalByteCount": 49084,
+    "boundary": "The visible Single Issues panel, in source order.",
+    "permission": "The project records permission for credited and linked public event-page compilations. No source prose or comic images are copied.",
+    "sections": []
+  },
+  "counts": {
+    "sourcePositions": 51,
+    "resolved": 50,
+    "gaps": 1,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceTitle": "Silver Surfer Vol. 3 #34",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "34",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15169,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #34",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15169/silver_surfer_1987_34",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19887"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15169",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:05.098Z",
+        "responseSha256": "eb5ab8e8887df7a55319426a03c2419267c159dae4a0c03abb08039c833fbb1c",
+        "bodySha256": "eb5ab8e8887df7a55319426a03c2419267c159dae4a0c03abb08039c833fbb1c"
+      },
+      "sourceKey": "silver-surfer-v3-34",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19887"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceTitle": "Silver Surfer Vol. 3 #35",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "35",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15170,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #35",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15170/silver_surfer_1987_35",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19888"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15170",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:11.419Z",
+        "responseSha256": "1bd76ef640a0272cebf6034d0433ee0fcf92b2eac4bd3def1d332d3e6e778f06",
+        "bodySha256": "1bd76ef640a0272cebf6034d0433ee0fcf92b2eac4bd3def1d332d3e6e778f06"
+      },
+      "sourceKey": "silver-surfer-v3-35",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19888"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceTitle": "Silver Surfer Vol. 3 #36",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "36",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15171,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #36",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15171/silver_surfer_1987_36",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19889"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15171",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:17.744Z",
+        "responseSha256": "d0d591e6d6203ec207f268b8cf6e3e351f82a716e199efd055b21d6bc79e6d8a",
+        "bodySha256": "d0d591e6d6203ec207f268b8cf6e3e351f82a716e199efd055b21d6bc79e6d8a"
+      },
+      "sourceKey": "silver-surfer-v3-36",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19889"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceTitle": "Silver Surfer Vol. 3 #37",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "37",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15172,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #37",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15172/silver_surfer_1987_37",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19891"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15172",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:24.084Z",
+        "responseSha256": "761e3cb5b3e803097a0801108ed1c8b7159c902db7a827816e4e9e10de98d7c9",
+        "bodySha256": "761e3cb5b3e803097a0801108ed1c8b7159c902db7a827816e4e9e10de98d7c9"
+      },
+      "sourceKey": "silver-surfer-v3-37",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19891"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceTitle": "Silver Surfer Vol. 3 #38",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "38",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15173,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #38",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15173/silver_surfer_1987_38",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19892"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15173",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:30.396Z",
+        "responseSha256": "c2f579f175d01486c9bff64e566f2c49efd82a1484619793c396ad62e3413a2b",
+        "bodySha256": "c2f579f175d01486c9bff64e566f2c49efd82a1484619793c396ad62e3413a2b"
+      },
+      "sourceKey": "silver-surfer-v3-38",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19892"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceTitle": "Thanos Quest #1",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 11448,
+      "seriesId": 2081,
+      "seriesYear": 1990,
+      "resolvedIssueTitle": "Thanos Quest (1990) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11448/thanos_quest_1990_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7709"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/11448",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:36.730Z",
+        "responseSha256": "14a8de5885d2b25f5f738ed7d1b1d4e80b4cbe9c0bc57b7e390919b8cff701b0",
+        "bodySha256": "14a8de5885d2b25f5f738ed7d1b1d4e80b4cbe9c0bc57b7e390919b8cff701b0"
+      },
+      "sourceKey": "the-thanos-quest-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7709"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceTitle": "Thanos Quest #2",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 11449,
+      "seriesId": 2081,
+      "seriesYear": 1990,
+      "resolvedIssueTitle": "Thanos Quest (1990) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/11449/thanos_quest_1990_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7705"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/11449",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:43.058Z",
+        "responseSha256": "3915ef61e1ca91115fb04f0bec7380893b7273eb851dd9a619a5cc1b326a85db",
+        "bodySha256": "3915ef61e1ca91115fb04f0bec7380893b7273eb851dd9a619a5cc1b326a85db"
+      },
+      "sourceKey": "the-thanos-quest-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7705"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceTitle": "Silver Surfer Vol. 3 #40",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "40",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15176,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #40",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15176/silver_surfer_1987_40",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19895"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15176",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:49.385Z",
+        "responseSha256": "e01096d114cb4429e5e3de8ae2e49f51e1d5fbf97dddb1bd4dd1160466e6933f",
+        "bodySha256": "e01096d114cb4429e5e3de8ae2e49f51e1d5fbf97dddb1bd4dd1160466e6933f"
+      },
+      "sourceKey": "silver-surfer-v3-40",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19895"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceTitle": "Silver Surfer Vol. 3 #41",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "41",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15177,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #41",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15177/silver_surfer_1987_41",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json",
+          "viewer": "19894"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15177",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:37:55.711Z",
+        "responseSha256": "3c6f4315884d698d5bf57fb443703e984706fdbd9c190c3841e821d06521ccc8",
+        "bodySha256": "3c6f4315884d698d5bf57fb443703e984706fdbd9c190c3841e821d06521ccc8"
+      },
+      "sourceKey": "silver-surfer-v3-41",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19894"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceTitle": "Silver Surfer Vol. 3 #42",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "42",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15178,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #42",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15178/silver_surfer_1987_42",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json",
+          "viewer": "19896"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15178",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:02.026Z",
+        "responseSha256": "dc57730fd444f7aa2877c2c55da2964c3f70b6bffa18de7394ea3e4c63eb63e4",
+        "bodySha256": "dc57730fd444f7aa2877c2c55da2964c3f70b6bffa18de7394ea3e4c63eb63e4"
+      },
+      "sourceKey": "silver-surfer-v3-42",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19896"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceTitle": "Silver Surfer Vol. 3 #43",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "43",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15179,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #43",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15179/silver_surfer_1987_43",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json",
+          "viewer": "19897"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15179",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:08.339Z",
+        "responseSha256": "a7e9b3d87aee43ad53cf2c8abfd4caa77bcb9af7d7b082dea42d8d7a01bd03ba",
+        "bodySha256": "a7e9b3d87aee43ad53cf2c8abfd4caa77bcb9af7d7b082dea42d8d7a01bd03ba"
+      },
+      "sourceKey": "silver-surfer-v3-43",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19897"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceTitle": "Silver Surfer Vol. 3 #44",
+      "sourceIssueYearLabel": "(1990)",
+      "sourceSection": null,
+      "issueNumber": "44",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15180,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #44",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15180/silver_surfer_1987_44",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19898"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15180",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:14.661Z",
+        "responseSha256": "88c8706f58bac3347e368fc8c094da4b9186cf30dd20fcb151c22657bc1106eb",
+        "bodySha256": "88c8706f58bac3347e368fc8c094da4b9186cf30dd20fcb151c22657bc1106eb"
+      },
+      "sourceKey": "silver-surfer-v3-44",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19898"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceTitle": "Silver Surfer Vol. 3 #45",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "45",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15181,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #45",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15181/silver_surfer_1987_45",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19899"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15181",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:20.973Z",
+        "responseSha256": "1ba470d125f5f5e987b633460c32957253ab61d8bbd620d7ae7d433daa032c4e",
+        "bodySha256": "1ba470d125f5f5e987b633460c32957253ab61d8bbd620d7ae7d433daa032c4e"
+      },
+      "sourceKey": "silver-surfer-v3-45",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19899"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceTitle": "Mutant Misadventures of Cloak and Dagger #17",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "17",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 77246,
+      "seriesId": 16368,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "The Mutant Misadventures of Cloak and Dagger (1988) #17",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/77246/the_mutant_misadventures_of_cloak_and_dagger_1988_17",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/16368/issues?limit=200&offset=0",
+          "responseSha256": "264aa99c451e1a22ac12e38e5c993fbbd007c4a0a1a679e6b30f73211187b9f3",
+          "fetchedAt": "2026-12-04T00:05:35.894Z"
+        }
+      ],
+      "providerAliasBasis": "The source title Mutant Misadventures of Cloak and Dagger #17 (1991) is the provider's The Mutant Misadventures of Cloak and Dagger (1988) #17: the same issue number and year, the only issue with that number in provider series 16368, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/77246",
+        "status": 200,
+        "retrievedAt": "2026-12-14T07:25:50.074Z",
+        "responseSha256": "fb3193701ad4a1f6aca3cd2c78cb5ba784d7480d0347123348a60e5b0ea52427",
+        "bodySha256": "fb3193701ad4a1f6aca3cd2c78cb5ba784d7480d0347123348a60e5b0ea52427"
+      },
+      "sourceKey": "cloak-and-dagger-v3-17",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/30969"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceTitle": "Mutant Misadventures of Cloak and Dagger #18",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "18",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 63311,
+      "seriesId": 16368,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "The Mutant Misadventures of Cloak and Dagger (1988) #18",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/63311/the_mutant_misadventures_of_cloak_and_dagger_1988_18",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/16368/issues?limit=200&offset=0",
+          "responseSha256": "264aa99c451e1a22ac12e38e5c993fbbd007c4a0a1a679e6b30f73211187b9f3",
+          "fetchedAt": "2026-12-04T00:05:35.894Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "26518",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Mutant Misadventures of Cloak and Dagger #18 (1991) is the provider's The Mutant Misadventures of Cloak and Dagger (1988) #18: the same issue number and year, the only issue with that number in provider series 16368, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/63311",
+        "status": 200,
+        "retrievedAt": "2026-12-14T07:25:56.175Z",
+        "responseSha256": "417b2a5ca8b76c96d5b940704bd00d642cd2988b79fb13dc3f1f0a1c2da14512",
+        "bodySha256": "417b2a5ca8b76c96d5b940704bd00d642cd2988b79fb13dc3f1f0a1c2da14512"
+      },
+      "sourceKey": "cloak-and-dagger-v3-18",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26518"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceTitle": "Spider-Man #17",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "17",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 10775,
+      "seriesId": 2069,
+      "seriesYear": 1990,
+      "resolvedIssueTitle": "Spider-Man (1990) #17",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10775/spider-man_1990_17",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7684"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/10775",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:27.304Z",
+        "responseSha256": "b0019edceaf65a2a5dda589d77477ba4daa7eaf18793d4d0f6514c74bfd36370",
+        "bodySha256": "b0019edceaf65a2a5dda589d77477ba4daa7eaf18793d4d0f6514c74bfd36370"
+      },
+      "sourceKey": "spider-man-17",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7684"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceTitle": "Silver Surfer Vol. 3 #46",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "46",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15182,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #46",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15182/silver_surfer_1987_46",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19900"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15182",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:33.639Z",
+        "responseSha256": "24d17d543c1f993b5ffaa9fef16210fefbcf3f3e70b0a4345cfecd5641f8993f",
+        "bodySha256": "24d17d543c1f993b5ffaa9fef16210fefbcf3f3e70b0a4345cfecd5641f8993f"
+      },
+      "sourceKey": "silver-surfer-v3-46",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19900"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceTitle": "Silver Surfer Vol. 3 #47",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "47",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15183,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #47",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15183/silver_surfer_1987_47",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19902"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15183",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:39.963Z",
+        "responseSha256": "6fb84bf4b5cf534d920bfab058bb321e0135b62c859d8833219575916f88cff2",
+        "bodySha256": "6fb84bf4b5cf534d920bfab058bb321e0135b62c859d8833219575916f88cff2"
+      },
+      "sourceKey": "silver-surfer-v3-47",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19902"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceTitle": "Silver Surfer Vol. 3 #48",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "48",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15184,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #48",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15184/silver_surfer_1987_48",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19901"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15184",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:46.295Z",
+        "responseSha256": "e1936acb365c91ea029ac1d6105561f65e990477d8ef3d80aec61e0bd7e69655",
+        "bodySha256": "e1936acb365c91ea029ac1d6105561f65e990477d8ef3d80aec61e0bd7e69655"
+      },
+      "sourceKey": "silver-surfer-v3-48",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19901"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceTitle": "Silver Surfer Vol. 3 #49",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "49",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15185,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #49",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15185/silver_surfer_1987_49",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19904"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15185",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:52.648Z",
+        "responseSha256": "f58604777a50c4f02cfff4104e23f8a66fbefb39528e1532925c04eab943b850",
+        "bodySha256": "f58604777a50c4f02cfff4104e23f8a66fbefb39528e1532925c04eab943b850"
+      },
+      "sourceKey": "silver-surfer-v3-49",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19904"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceTitle": "Silver Surfer Vol. 3 #50",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "50",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15187,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #50",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15187/silver_surfer_1987_50",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19905"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15187",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:38:59.007Z",
+        "responseSha256": "93ad6c9ab4adf5488ec720dfe13582479326e07d04dd83262f85c7605e4f22eb",
+        "bodySha256": "93ad6c9ab4adf5488ec720dfe13582479326e07d04dd83262f85c7605e4f22eb"
+      },
+      "sourceKey": "silver-surfer-v3-50",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19905"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceTitle": "Infinity Gauntlet #1",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9286,
+      "seriesId": 2023,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Infinity Gauntlet (1991) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9286/infinity_gauntlet_1991_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7741"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9286",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:05.334Z",
+        "responseSha256": "e7071dd52c9c272c9fa64aa30cd6c5aa80d372b33fbe1e756e531c66a1296c76",
+        "bodySha256": "e7071dd52c9c272c9fa64aa30cd6c5aa80d372b33fbe1e756e531c66a1296c76"
+      },
+      "sourceKey": "infinity-gauntlet-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7741"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceTitle": "Sleepwalker #6",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "6",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1733",
+      "reason": "issue-number-absent-from-complete-exact-title-series",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/21939/issues?limit=200&offset=0",
+          "status": 200,
+          "fetchedAt": "2026-12-04T00:03:13.407Z",
+          "responseSha256": "c077c917b808ef42ee0156d97291d1487a422126fab1bb30253fffd18f937637",
+          "itemCount": 1,
+          "total": 1,
+          "hasNext": false
+        }
+      ],
+      "sourceKey": "sleepwalker-6",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": null
+    },
+    {
+      "sourcePosition": 24,
+      "sourceTitle": "Quasar #26",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "26",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18913,
+      "seriesId": 3695,
+      "seriesYear": 1989,
+      "resolvedIssueTitle": "Quasar (1989) #26",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18913/quasar_1989_26",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20244"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18913",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:11.679Z",
+        "responseSha256": "b61dcd733ad43ea59f4e51bb136ad08d7ff8a3f93ac59b5a8fc4b043b8184e2c",
+        "bodySha256": "b61dcd733ad43ea59f4e51bb136ad08d7ff8a3f93ac59b5a8fc4b043b8184e2c"
+      },
+      "sourceKey": "quasar-26",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20244"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceTitle": "Quasar #27",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "27",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18914,
+      "seriesId": 3695,
+      "seriesYear": 1989,
+      "resolvedIssueTitle": "Quasar (1989) #27",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18914/quasar_1989_27",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20245"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18914",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:17.995Z",
+        "responseSha256": "07e872a98d4f9e6932bfa0092742f03db61d6228c85d48b5b74da9d5a3017212",
+        "bodySha256": "07e872a98d4f9e6932bfa0092742f03db61d6228c85d48b5b74da9d5a3017212"
+      },
+      "sourceKey": "quasar-27",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20245"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceTitle": "Doctor Strange, Sorcerer Supreme #31",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "31",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20192,
+      "seriesId": 3741,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "Doctor Strange, Sorcerer Supreme (1988) #31",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20192/doctor_strange_sorcerer_supreme_1988_31",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20043"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20192",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:24.352Z",
+        "responseSha256": "1e23f85302bf1c896f42c39b15a90a178203fab37e6489fb62fb21c329067f0d",
+        "bodySha256": "1e23f85302bf1c896f42c39b15a90a178203fab37e6489fb62fb21c329067f0d"
+      },
+      "sourceKey": "doctor-strange-sorcerer-supreme-31",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20043"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceTitle": "Incredible Hulk #383",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "383",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9194,
+      "seriesId": 2021,
+      "seriesYear": 1962,
+      "resolvedIssueTitle": "Incredible Hulk (1962) #383",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9194/incredible_hulk_1962_383",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/abomination_reading_order.json",
+          "viewer": "5493"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9194",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:30.697Z",
+        "responseSha256": "e6b23e2ec1941efd65ff48e180831a70ee8d2c339fd77b2eb5a7992d2ae5b6b3",
+        "bodySha256": "e6b23e2ec1941efd65ff48e180831a70ee8d2c339fd77b2eb5a7992d2ae5b6b3"
+      },
+      "sourceKey": "incredible-hulk-383",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/5493"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceTitle": "Silver Surfer Vol. 3 #51",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "51",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15188,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #51",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15188/silver_surfer_1987_51",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19903"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15188",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:37.055Z",
+        "responseSha256": "cfd509991d87ee0e111edb20cf4581aa6cefc3ab222343d585e7bd225c581168",
+        "bodySha256": "cfd509991d87ee0e111edb20cf4581aa6cefc3ab222343d585e7bd225c581168"
+      },
+      "sourceKey": "silver-surfer-v3-51",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19903"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceTitle": "Silver Surfer Vol. 3 #52",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "52",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15189,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #52",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15189/silver_surfer_1987_52",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19907"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15189",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:43.406Z",
+        "responseSha256": "b333017664a9b4c3af7d5b93790785c899385ac32db954c98f0f8ab819f5a6dc",
+        "bodySha256": "b333017664a9b4c3af7d5b93790785c899385ac32db954c98f0f8ab819f5a6dc"
+      },
+      "sourceKey": "silver-surfer-v3-52",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19907"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceTitle": "Infinity Gauntlet #2",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9287,
+      "seriesId": 2023,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Infinity Gauntlet (1991) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9287/infinity_gauntlet_1991_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7742"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9287",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:49.764Z",
+        "responseSha256": "becc50e70314187e7e14c78baf0009a3aeab9ef51ef787cbbe03f8a92ee974da",
+        "bodySha256": "becc50e70314187e7e14c78baf0009a3aeab9ef51ef787cbbe03f8a92ee974da"
+      },
+      "sourceKey": "infinity-gauntlet-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7742"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceTitle": "Doctor Strange, Sorcerer Supreme #32",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "32",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20193,
+      "seriesId": 3741,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "Doctor Strange, Sorcerer Supreme (1988) #32",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20193/doctor_strange_sorcerer_supreme_1988_32",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20042"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20193",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:39:56.094Z",
+        "responseSha256": "0dcef72119813208209c7b215d3db88e4fd71d12a66b0ab96ad965ec2a0f6a7d",
+        "bodySha256": "0dcef72119813208209c7b215d3db88e4fd71d12a66b0ab96ad965ec2a0f6a7d"
+      },
+      "sourceKey": "doctor-strange-sorcerer-supreme-32",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20042"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceTitle": "Silver Surfer Vol. 3 #53",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "53",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15190,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #53",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15190/silver_surfer_1987_53",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19908"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15190",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:02.454Z",
+        "responseSha256": "9de7e4b956f6f5952a52b43cdd982dfb927d96a189933632983e07d48513812f",
+        "bodySha256": "9de7e4b956f6f5952a52b43cdd982dfb927d96a189933632983e07d48513812f"
+      },
+      "sourceKey": "silver-surfer-v3-53",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19908"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceTitle": "Silver Surfer Vol. 3 #54",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "54",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15191,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #54",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15191/silver_surfer_1987_54",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19906"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15191",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:08.808Z",
+        "responseSha256": "ccb8c1a1233dddf9614326384ae1cbdfaf902c4447c7840bf3db75a6f046bcde",
+        "bodySha256": "ccb8c1a1233dddf9614326384ae1cbdfaf902c4447c7840bf3db75a6f046bcde"
+      },
+      "sourceKey": "silver-surfer-v3-54",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19906"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceTitle": "Infinity Gauntlet #3",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9288,
+      "seriesId": 2023,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Infinity Gauntlet (1991) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9288/infinity_gauntlet_1991_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7745"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9288",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:15.176Z",
+        "responseSha256": "f5281b9653f32fc9fcbdec20b4aca549787842fee9e7243bf59e717ff01ac6b6",
+        "bodySha256": "f5281b9653f32fc9fcbdec20b4aca549787842fee9e7243bf59e717ff01ac6b6"
+      },
+      "sourceKey": "infinity-gauntlet-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7745"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceTitle": "Doctor Strange, Sorcerer Supreme #33",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "33",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20194,
+      "seriesId": 3741,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "Doctor Strange, Sorcerer Supreme (1988) #33",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20194/doctor_strange_sorcerer_supreme_1988_33",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20044"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20194",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:21.488Z",
+        "responseSha256": "f5a32d694d61de0572491ed109955154338717f2b2629be741ffead04f6ec83d",
+        "bodySha256": "f5a32d694d61de0572491ed109955154338717f2b2629be741ffead04f6ec83d"
+      },
+      "sourceKey": "doctor-strange-sorcerer-supreme-33",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20044"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceTitle": "Silver Surfer Vol. 3 #55",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "55",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15192,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #55",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15192/silver_surfer_1987_55",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19909"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15192",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:27.820Z",
+        "responseSha256": "3843f14367b747952c9e2628372b0d05f28ce0483a617c74bda436483eba4ea0",
+        "bodySha256": "3843f14367b747952c9e2628372b0d05f28ce0483a617c74bda436483eba4ea0"
+      },
+      "sourceKey": "silver-surfer-v3-55",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19909"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceTitle": "Silver Surfer Vol. 3 #56",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "56",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15193,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #56",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15193/silver_surfer_1987_56",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19910"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15193",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:34.177Z",
+        "responseSha256": "515cf56e98af97dc837269aeb62b2d80eff1dde6c737b1ff264561ba0b1280a8",
+        "bodySha256": "515cf56e98af97dc837269aeb62b2d80eff1dde6c737b1ff264561ba0b1280a8"
+      },
+      "sourceKey": "silver-surfer-v3-56",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19910"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceTitle": "Infinity Gauntlet #4",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9289,
+      "seriesId": 2023,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Infinity Gauntlet (1991) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9289/infinity_gauntlet_1991_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7746"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9289",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:40.484Z",
+        "responseSha256": "afcd6b4a58bc66fdd3b71958de51c37b04011f0394b5a7c0d57e8745e2fb70db",
+        "bodySha256": "afcd6b4a58bc66fdd3b71958de51c37b04011f0394b5a7c0d57e8745e2fb70db"
+      },
+      "sourceKey": "infinity-gauntlet-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7746"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceTitle": "Doctor Strange, Sorcerer Supreme #34",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "34",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20195,
+      "seriesId": 3741,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "Doctor Strange, Sorcerer Supreme (1988) #34",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20195/doctor_strange_sorcerer_supreme_1988_34",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20045"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20195",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:46.798Z",
+        "responseSha256": "1dc090845fd9004d5d3bef3e5dcb93a88f02a6605b877393fb7659ac0cedc903",
+        "bodySha256": "1dc090845fd9004d5d3bef3e5dcb93a88f02a6605b877393fb7659ac0cedc903"
+      },
+      "sourceKey": "doctor-strange-sorcerer-supreme-34",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20045"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceTitle": "Incredible Hulk #384",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "384",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9195,
+      "seriesId": 2021,
+      "seriesYear": 1962,
+      "resolvedIssueTitle": "Incredible Hulk (1962) #384",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9195/incredible_hulk_1962_384",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/abomination_reading_order.json",
+          "viewer": "5494"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9195",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:53.138Z",
+        "responseSha256": "af602aff11dccd1b0bab5bd325a578c5bcd7d8ff83735d2d614d738a6ee0a9b9",
+        "bodySha256": "af602aff11dccd1b0bab5bd325a578c5bcd7d8ff83735d2d614d738a6ee0a9b9"
+      },
+      "sourceKey": "incredible-hulk-384",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/5494"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceTitle": "Doctor Strange, Sorcerer Supreme #35",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "35",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20196,
+      "seriesId": 3741,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "Doctor Strange, Sorcerer Supreme (1988) #35",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20196/doctor_strange_sorcerer_supreme_1988_35",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20048"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20196",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:40:59.492Z",
+        "responseSha256": "b1edf4fe072b1cc1e9831376d020c144d841aa8c3ad831b3c54848c958c599e8",
+        "bodySha256": "b1edf4fe072b1cc1e9831376d020c144d841aa8c3ad831b3c54848c958c599e8"
+      },
+      "sourceKey": "doctor-strange-sorcerer-supreme-35",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20048"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceTitle": "Silver Surfer Vol. 3 #57",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "57",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15194,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #57",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15194/silver_surfer_1987_57",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19912"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15194",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:05.839Z",
+        "responseSha256": "7a3fbdc7c810a64cf84c8f162d4e21fb3c1e8e02b4d8b4ce418dd6003cb7d55e",
+        "bodySha256": "7a3fbdc7c810a64cf84c8f162d4e21fb3c1e8e02b4d8b4ce418dd6003cb7d55e"
+      },
+      "sourceKey": "silver-surfer-v3-57",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19912"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceTitle": "Silver Surfer Vol. 3 #58",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "58",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15195,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #58",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15195/silver_surfer_1987_58",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19911"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15195",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:12.193Z",
+        "responseSha256": "e42ee9886c4ac08cc095923d836da2c98cb555e5b8f36ae25cc788f50f465b2f",
+        "bodySha256": "e42ee9886c4ac08cc095923d836da2c98cb555e5b8f36ae25cc788f50f465b2f"
+      },
+      "sourceKey": "silver-surfer-v3-58",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19911"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceTitle": "Infinity Gauntlet #5",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "5",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9290,
+      "seriesId": 2023,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Infinity Gauntlet (1991) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9290/infinity_gauntlet_1991_5",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7743"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9290",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:18.518Z",
+        "responseSha256": "96221734fc07f1bbc1baff975fc8907de5d81c1c08dd78f74abe13d74c05a591",
+        "bodySha256": "96221734fc07f1bbc1baff975fc8907de5d81c1c08dd78f74abe13d74c05a591"
+      },
+      "sourceKey": "infinity-gauntlet-5",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7743"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceTitle": "Silver Surfer Vol. 3 #59",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "59",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15196,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #59",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15196/silver_surfer_1987_59",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19913"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15196",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:24.864Z",
+        "responseSha256": "368a79aea9c769bc719c01652957bba35a8671cd2c5c7b5ff81098941341177b",
+        "bodySha256": "368a79aea9c769bc719c01652957bba35a8671cd2c5c7b5ff81098941341177b"
+      },
+      "sourceKey": "silver-surfer-v3-59",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19913"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceTitle": "Infinity Gauntlet #6",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "6",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9291,
+      "seriesId": 2023,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Infinity Gauntlet (1991) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9291/infinity_gauntlet_1991_6",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "7744"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9291",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:31.215Z",
+        "responseSha256": "57d09d27e511a69f4a40b29c5773a6911e7ea87575ba95ebfb973b9a3ad7465f",
+        "bodySha256": "57d09d27e511a69f4a40b29c5773a6911e7ea87575ba95ebfb973b9a3ad7465f"
+      },
+      "sourceKey": "infinity-gauntlet-6",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7744"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceTitle": "Incredible Hulk #385",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "385",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 9196,
+      "seriesId": 2021,
+      "seriesYear": 1962,
+      "resolvedIssueTitle": "Incredible Hulk (1962) #385",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/9196/incredible_hulk_1962_385",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/abomination_reading_order.json",
+          "viewer": "5497"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/9196",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:37.559Z",
+        "responseSha256": "417f1f120d55424f9a74b6a0b1abe5c8b6a7d78678030e3f78a98281f8a08d97",
+        "bodySha256": "417f1f120d55424f9a74b6a0b1abe5c8b6a7d78678030e3f78a98281f8a08d97"
+      },
+      "sourceKey": "incredible-hulk-385",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/5497"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceTitle": "Sleepwalker #7",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "7",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 71945,
+      "seriesId": 21939,
+      "seriesYear": 1991,
+      "resolvedIssueTitle": "Sleepwalker (1991) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/71945/sleepwalker_1991_7",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "26530"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/21939/issues?limit=200&offset=0",
+          "responseSha256": "c077c917b808ef42ee0156d97291d1487a422126fab1bb30253fffd18f937637",
+          "fetchedAt": "2026-12-04T00:03:13.407Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/71945",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:43.913Z",
+        "responseSha256": "af1a859b5273f739d7431efa78fcaac0ae80b01ceee0c04471110145c60b7c55",
+        "bodySha256": "af1a859b5273f739d7431efa78fcaac0ae80b01ceee0c04471110145c60b7c55"
+      },
+      "sourceKey": "sleepwalker-7",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26530"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceTitle": "Silver Surfer Vol. 3 #60",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "60",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 15198,
+      "seriesId": 2288,
+      "seriesYear": 1987,
+      "resolvedIssueTitle": "Silver Surfer (1987) #60",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/15198/silver_surfer_1987_60",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "19915"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/15198",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:50.275Z",
+        "responseSha256": "b075e2459cdea6c4fc0d87feb1e5812e3dba99db4162e766e98beb0d53abbbf6",
+        "bodySha256": "b075e2459cdea6c4fc0d87feb1e5812e3dba99db4162e766e98beb0d53abbbf6"
+      },
+      "sourceKey": "silver-surfer-v3-60",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/19915"
+    },
+    {
+      "sourcePosition": 50,
+      "sourceTitle": "Doctor Strange, Sorcerer Supreme #36",
+      "sourceIssueYearLabel": "(1991)",
+      "sourceSection": null,
+      "issueNumber": "36",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 20197,
+      "seriesId": 3741,
+      "seriesYear": 1988,
+      "resolvedIssueTitle": "Doctor Strange, Sorcerer Supreme (1988) #36",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20197/doctor_strange_sorcerer_supreme_1988_36",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20046"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/20197",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:41:56.630Z",
+        "responseSha256": "1cfe0521b195719ab846241b94e0dd6d489331b7e4f94ab0c34ecc90c0bde111",
+        "bodySha256": "1cfe0521b195719ab846241b94e0dd6d489331b7e4f94ab0c34ecc90c0bde111"
+      },
+      "sourceKey": "doctor-strange-sorcerer-supreme-36",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20046"
+    },
+    {
+      "sourcePosition": 51,
+      "sourceTitle": "Warlock and the Infinity Watch #1",
+      "sourceIssueYearLabel": "(1992)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 18413,
+      "seriesId": 3654,
+      "seriesYear": 1992,
+      "resolvedIssueTitle": "Warlock and the Infinity Watch (1992) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18413/warlock_and_the_infinity_watch_1992_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/adam_warlock_reading_order.json",
+          "viewer": "20542"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/18413",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:42:02.987Z",
+        "responseSha256": "1d387d5575f33688935519194ada2f334f5edaee89fed6c4b3f4ff325e14cbc9",
+        "bodySha256": "1d387d5575f33688935519194ada2f334f5edaee89fed6c4b3f4ff325e14cbc9"
+      },
+      "sourceKey": "warlock-and-the-infinity-watch-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20542"
+    }
+  ],
+  "resolvedVector": [
+    15169,
+    15170,
+    15171,
+    15172,
+    15173,
+    11448,
+    11449,
+    15176,
+    15177,
+    15178,
+    15179,
+    15180,
+    15181,
+    77246,
+    63311,
+    10775,
+    15182,
+    15183,
+    15184,
+    15185,
+    15187,
+    9286,
+    18913,
+    18914,
+    20192,
+    9194,
+    15188,
+    15189,
+    9287,
+    20193,
+    15190,
+    15191,
+    9288,
+    20194,
+    15192,
+    15193,
+    9289,
+    20195,
+    9195,
+    20196,
+    15194,
+    15195,
+    9290,
+    15196,
+    9291,
+    9196,
+    71945,
+    15198,
+    20197,
+    18413
+  ],
+  "resolvedVectorSha256": "d9d315d0572febfecb5a2b2aca4b2f493128ae51d59054c20fc73fb042d53891",
+  "repeats": [],
+  "placement": {
+    "type": "event",
+    "timeline": 1991,
+    "browse": "Early Modern",
+    "insertionAnchor": {
+      "beforeId": "midnight-massacre"
+    }
+  },
+  "proposedManifest": {
+    "id": "infinity-gauntlet",
+    "name": "The Infinity Gauntlet",
+    "description": "Thanos gains the power of the Infinity Gems and wipes out half the people in the universe. The 1991 crossover moves through The Infinity Gauntlet, Silver Surfer, and Doctor Strange.",
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "infinity-gauntlet.md",
+    "sourcePage": "https://comicbookreadingorders.com/marvel/events/infinity-gauntlet-reading-order/",
+    "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+    "sourceLicense": null,
+    "out": "infinity_gauntlet.json",
+    "characters": [
+      "Thanos",
+      "Silver Surfer",
+      "Doctor Strange",
+      "Avengers"
+    ],
+    "keywords": [
+      "The Infinity Gauntlet"
+    ],
+    "expect": 50,
+    "timeline": 1991
+  },
+  "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+  "relationshipReview": {
+    "status": "approved",
+    "report": {
+      "candidateId": "infinity-gauntlet",
+      "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+      "candidateVectorSha256": "b36bb79152ffd5c0d0e5b292ba7afb6846afc00a10d196e5b590d8c92548ce09",
+      "libraryDigest": "70ea0c4b33dd536e18a009af5a0e28bad07b046952f14b40d885423f4699aec8",
+      "peerVectors": {
+        "infinity-war": "cb421973a25156b2a813b338fe7840a3780adb65e7e383156c6585a686aea627",
+        "infinity-crusade": "57e2c6d8fa68092c7d9afe7304bbe7a55d1a542865de675db21087d1d1a062b2",
+        "maximum-carnage": "e0ea89fed21b65b67a59a73452f88016c775790806d7fda67c4b83dc3b63c451",
+        "siege-of-darkness": "c3a09ceb6cea7d284e1a0f5063b1d347d0a4cc0605fd7b7ec9628068cf82f0a2",
+        "over-the-edge": "fd62fc7e84ce688194d2062767e9ca40ff05edd975bf10a881c60d11b1abe846",
+        "age-of-apocalypse": "4eeb26591919990db715f7427e21d1c45cad56c7deb8459bc0dcab3dc9b98f32",
+        "heroes-reborn-1996-cbro": "a0a9a2232bf6b49fc01efaf015afc05a42f9e02fa2323b2d9eea27a91e4896be",
+        "avengers-by-kurt-busiek": "407c9eb8155c32f30fcb85d30256dc150fc7e3d0a56651231621afaf5807a57a",
+        "heroes-reborn-1996": "0db3d3c4e19183c2b7b38ab3679bac04dffca245fbdad566fa600308a13b2bcd"
+      },
+      "candidateCount": 50,
+      "comparisonCount": 507,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 3,
+          "sharedIds": [
+            "9194",
+            "9195",
+            "9196"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 46,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "11448",
+            "11449",
+            "15176",
+            "15180",
+            "15181",
+            "63311",
+            "10775",
+            "15182",
+            "15183",
+            "15184",
+            "15185",
+            "15187",
+            "9286",
+            "18913",
+            "18914",
+            "20192",
+            "9194",
+            "15188",
+            "15189",
+            "9287",
+            "20193",
+            "15190",
+            "15191",
+            "9288",
+            "20194",
+            "15192",
+            "15193",
+            "9289",
+            "20195",
+            "9195",
+            "20196",
+            "15194",
+            "15195",
+            "9290",
+            "15196",
+            "9291",
+            "9196",
+            "71945",
+            "15198",
+            "20197",
+            "18413"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse-selected-stories",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-ultron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "aliens-vs-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 45,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "11448",
+            "11449",
+            "15176",
+            "15180",
+            "15181",
+            "63311",
+            "10775",
+            "15182",
+            "15183",
+            "15184",
+            "15185",
+            "15187",
+            "9286",
+            "18913",
+            "18914",
+            "20192",
+            "9194",
+            "15188",
+            "15189",
+            "9287",
+            "20193",
+            "15190",
+            "15191",
+            "9288",
+            "20194",
+            "15192",
+            "15193",
+            "9289",
+            "20195",
+            "9195",
+            "20196",
+            "15194",
+            "15195",
+            "9290",
+            "15196",
+            "9291",
+            "9196",
+            "71945",
+            "15198",
+            "20197"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-road-to-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-ultron-unlimited",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-by-ed-brubaker",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-frank-miller",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "decimation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 6,
+          "sharedIds": [
+            "9286",
+            "9287",
+            "9288",
+            "9289",
+            "9290",
+            "9291"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 6,
+          "sharedIds": [
+            "20192",
+            "20193",
+            "20194",
+            "20195",
+            "20196",
+            "20197"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doom-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-john-byrne",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-ryan-north",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fear-itself",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-matt-fraction",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-future-imperfect-1992",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-1998",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 49,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "11448",
+            "11449",
+            "15176",
+            "15177",
+            "15178",
+            "15179",
+            "15180",
+            "15181",
+            "63311",
+            "10775",
+            "15182",
+            "15183",
+            "15184",
+            "15185",
+            "15187",
+            "9286",
+            "18913",
+            "18914",
+            "20192",
+            "9194",
+            "15188",
+            "15189",
+            "9287",
+            "20193",
+            "15190",
+            "15191",
+            "9288",
+            "20194",
+            "15192",
+            "15193",
+            "9289",
+            "20195",
+            "9195",
+            "20196",
+            "15194",
+            "15195",
+            "9290",
+            "15196",
+            "9291",
+            "9196",
+            "71945",
+            "15198",
+            "20197",
+            "18413"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 8,
+          "sharedIds": [
+            "11448",
+            "11449",
+            "9286",
+            "9287",
+            "9288",
+            "9289",
+            "9290",
+            "9291"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 19,
+          "sharedIds": [
+            "11448",
+            "11449",
+            "15176",
+            "15177",
+            "15178",
+            "15179",
+            "15180",
+            "15181",
+            "15182",
+            "15183",
+            "15184",
+            "15185",
+            "15187",
+            "9286",
+            "9287",
+            "9288",
+            "9289",
+            "9290",
+            "9291"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 8,
+          "sharedIds": [
+            "15173",
+            "15181",
+            "9286",
+            "9287",
+            "9288",
+            "9289",
+            "9290",
+            "9291"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2004-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2010-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2013-by-jonathan-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-x-men-by-grant-morrison",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-sin",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-by-garth-ennis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 3,
+          "sharedIds": [
+            "9194",
+            "9195",
+            "9196"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-by-dan-slott",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 30,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "15178",
+            "15179",
+            "15180",
+            "15181",
+            "15182",
+            "15183",
+            "15184",
+            "15185",
+            "15187",
+            "9286",
+            "15188",
+            "15189",
+            "9287",
+            "15190",
+            "15191",
+            "9288",
+            "15192",
+            "15193",
+            "9289",
+            "15194",
+            "15195",
+            "9290",
+            "15196",
+            "9291",
+            "15198"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "silver-surfer-thanos-quest",
+          "sharedCount": 7,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "11448",
+            "11449"
+          ],
+          "relationship": "existing-subset"
+        },
+        {
+          "orderId": "sinister-six-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-ghost-spider",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 8,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "11448",
+            "11449",
+            "18413"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-55-best-marvel-comics-of-the-1980s",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+          "sharedCount": 7,
+          "sharedIds": [
+            "15169",
+            "15170",
+            "15171",
+            "15172",
+            "15173",
+            "11448",
+            "11449"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-ultimates-by-deniz-camp",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-walt-simonson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "weapon-x-1991",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1982",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1988-100",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-red-2022",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c"
+    },
+    "sourceReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+      "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+      "rationale": "Decision 1 approved: every position accounted for, exact rows verified against receipts and source captures, gaps preserved with failed lookups."
+    },
+    "insertionReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+      "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+      "insertionAnchor": {
+        "beforeId": "midnight-massacre"
+      },
+      "rationale": "Decision 3 approved; condition C1 satisfied by the integration order."
+    },
+    "dispositions": [
+      {
+        "orderId": "abomination-reading-order",
+        "sharedCount": 3,
+        "sharedIds": [
+          "9194",
+          "9195",
+          "9196"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "adam-warlock-reading-order",
+        "sharedCount": 46,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "11448",
+          "11449",
+          "15176",
+          "15180",
+          "15181",
+          "63311",
+          "10775",
+          "15182",
+          "15183",
+          "15184",
+          "15185",
+          "15187",
+          "9286",
+          "18913",
+          "18914",
+          "20192",
+          "9194",
+          "15188",
+          "15189",
+          "9287",
+          "20193",
+          "15190",
+          "15191",
+          "9288",
+          "20194",
+          "15192",
+          "15193",
+          "9289",
+          "20195",
+          "9195",
+          "20196",
+          "15194",
+          "15195",
+          "9290",
+          "15196",
+          "9291",
+          "9196",
+          "71945",
+          "15198",
+          "20197",
+          "18413"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+        "sharedCount": 45,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "11448",
+          "11449",
+          "15176",
+          "15180",
+          "15181",
+          "63311",
+          "10775",
+          "15182",
+          "15183",
+          "15184",
+          "15185",
+          "15187",
+          "9286",
+          "18913",
+          "18914",
+          "20192",
+          "9194",
+          "15188",
+          "15189",
+          "9287",
+          "20193",
+          "15190",
+          "15191",
+          "9288",
+          "20194",
+          "15192",
+          "15193",
+          "9289",
+          "20195",
+          "9195",
+          "20196",
+          "15194",
+          "15195",
+          "9290",
+          "15196",
+          "9291",
+          "9196",
+          "71945",
+          "15198",
+          "20197"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "doctor-doom-primer",
+        "sharedCount": 6,
+        "sharedIds": [
+          "9286",
+          "9287",
+          "9288",
+          "9289",
+          "9290",
+          "9291"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "doctor-strange-reading-order",
+        "sharedCount": 6,
+        "sharedIds": [
+          "20192",
+          "20193",
+          "20194",
+          "20195",
+          "20196",
+          "20197"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+        "sharedCount": 49,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "11448",
+          "11449",
+          "15176",
+          "15177",
+          "15178",
+          "15179",
+          "15180",
+          "15181",
+          "63311",
+          "10775",
+          "15182",
+          "15183",
+          "15184",
+          "15185",
+          "15187",
+          "9286",
+          "18913",
+          "18914",
+          "20192",
+          "9194",
+          "15188",
+          "15189",
+          "9287",
+          "20193",
+          "15190",
+          "15191",
+          "9288",
+          "20194",
+          "15192",
+          "15193",
+          "9289",
+          "20195",
+          "9195",
+          "20196",
+          "15194",
+          "15195",
+          "9290",
+          "15196",
+          "9291",
+          "9196",
+          "71945",
+          "15198",
+          "20197",
+          "18413"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "mcu-prep-avengers-infinity-war-endgame",
+        "sharedCount": 8,
+        "sharedIds": [
+          "11448",
+          "11449",
+          "9286",
+          "9287",
+          "9288",
+          "9289",
+          "9290",
+          "9291"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "mephisto-reading-order",
+        "sharedCount": 19,
+        "sharedIds": [
+          "11448",
+          "11449",
+          "15176",
+          "15177",
+          "15178",
+          "15179",
+          "15180",
+          "15181",
+          "15182",
+          "15183",
+          "15184",
+          "15185",
+          "15187",
+          "9286",
+          "9287",
+          "9288",
+          "9289",
+          "9290",
+          "9291"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "nebula-reading-order",
+        "sharedCount": 8,
+        "sharedIds": [
+          "15173",
+          "15181",
+          "9286",
+          "9287",
+          "9288",
+          "9289",
+          "9290",
+          "9291"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+        "sharedCount": 3,
+        "sharedIds": [
+          "9194",
+          "9195",
+          "9196"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "silver-surfer-reading-order",
+        "sharedCount": 30,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "15178",
+          "15179",
+          "15180",
+          "15181",
+          "15182",
+          "15183",
+          "15184",
+          "15185",
+          "15187",
+          "9286",
+          "15188",
+          "15189",
+          "9287",
+          "15190",
+          "15191",
+          "9288",
+          "15192",
+          "15193",
+          "9289",
+          "15194",
+          "15195",
+          "9290",
+          "15196",
+          "9291",
+          "15198"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "silver-surfer-thanos-quest",
+        "sharedCount": 7,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "11448",
+          "11449"
+        ],
+        "relationship": "existing-subset",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "thanos-reading-order",
+        "sharedCount": 8,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "11448",
+          "11449",
+          "18413"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+        "sharedCount": 7,
+        "sharedIds": [
+          "15169",
+          "15170",
+          "15171",
+          "15172",
+          "15173",
+          "11448",
+          "11449"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "473f50fe292a9a2136559ac5f0aaf4ed77d242841f1010c8fa4589f16961f4bd",
+        "reportDigest": "044717987e5a197f21fa1ef3c8b31f2419a69081e7821d6b97ca7c25edc6bb7c",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      }
+    ],
+    "approvalDigest": "047deaa62736e1d306e2d464ecf83452787e332e205765f8623760bc1a53fae3"
+  }
+}

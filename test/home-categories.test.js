@@ -151,7 +151,8 @@ test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep am
   // seven dated guides; its creator runs and Age of Apocalypse selections are undated. The two Hickman
   // Avengers lead-ups to Infinity and Secret Wars, and the stretch between them, add three more, the
   // seven lead-ups to later events add seven, and the eleven lead-ups to 2020s events add eleven.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 304 + installmentStorylineIds.length);
+  // The eight Comic Book Reading Orders events of 5.4.0 are dated; Busiek's creator run is not.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 312 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });

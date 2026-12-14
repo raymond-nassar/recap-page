@@ -1,0 +1,5500 @@
+{
+  "schemaVersion": 1,
+  "id": "heroes-reborn-1996-cbro",
+  "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1741",
+  "source": {
+    "provider": "comic-book-reading-orders",
+    "url": "https://comicbookreadingorders.com/marvel/events/heroes-reborn-reading-order/",
+    "retrievedAt": "2026-12-13T21:51:32.8424519-08:00",
+    "contentSha256": "455d44318a05d2b11dea7f17467de0db4a402bb9bdbc79f26dec6b39847fdd04",
+    "originalByteCount": 56564,
+    "boundary": "The visible Single Issues panel, in source order.",
+    "permission": "The project records permission for credited and linked public event-page compilations. No source prose or comic images are copied.",
+    "sections": []
+  },
+  "counts": {
+    "sourcePositions": 63,
+    "resolved": 59,
+    "gaps": 4,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceTitle": "Captain America Vol. 2 #1",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7836,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7836/captain_america_1996_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7836",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:41.001Z",
+        "responseSha256": "02894609e754f709e92ef6f4de182b2d19c91b10b867c5bbcd300537dda8ab4d",
+        "bodySha256": "02894609e754f709e92ef6f4de182b2d19c91b10b867c5bbcd300537dda8ab4d"
+      },
+      "sourceKey": "captain-america-v2-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20843"
+    },
+    {
+      "sourcePosition": 2,
+      "sourceTitle": "Captain America Vol. 2 #2",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7841,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7841/captain_america_1996_2",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7841",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:47.333Z",
+        "responseSha256": "fabc4ab4700eb5fe0b359785ac88fe994d46ef7c08869a79e74e13838ebdc033",
+        "bodySha256": "fabc4ab4700eb5fe0b359785ac88fe994d46ef7c08869a79e74e13838ebdc033"
+      },
+      "sourceKey": "captain-america-v2-2",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20844"
+    },
+    {
+      "sourcePosition": 3,
+      "sourceTitle": "Captain America Vol. 2 #3",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7842,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7842/captain_america_1996_3",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7842",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:27:53.676Z",
+        "responseSha256": "d454aa578151173bffa9ede22dd220d18476070e5645ce8ed630932d0aa0da97",
+        "bodySha256": "d454aa578151173bffa9ede22dd220d18476070e5645ce8ed630932d0aa0da97"
+      },
+      "sourceKey": "captain-america-v2-3",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20845"
+    },
+    {
+      "sourcePosition": 4,
+      "sourceTitle": "Captain America Vol. 2 #4",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7843,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7843/captain_america_1996_4",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7843",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:00.038Z",
+        "responseSha256": "6f477cd06b1a98e38c3f52ee3262a546603c77f7f386df6ea845c6df241f6e9d",
+        "bodySha256": "6f477cd06b1a98e38c3f52ee3262a546603c77f7f386df6ea845c6df241f6e9d"
+      },
+      "sourceKey": "captain-america-v2-4",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20847"
+    },
+    {
+      "sourcePosition": 5,
+      "sourceTitle": "Captain America Vol. 2 #5",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "5",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7844,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7844/captain_america_1996_5",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7844",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:06.357Z",
+        "responseSha256": "ceb8c9d70aa7a2bdacf1bcf6c3bb1d75aaae61467da21354b8397f537734cb11",
+        "bodySha256": "ceb8c9d70aa7a2bdacf1bcf6c3bb1d75aaae61467da21354b8397f537734cb11"
+      },
+      "sourceKey": "captain-america-v2-5",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20846"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceTitle": "Avengers Vol. 2 #1",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17751,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17751/avengers_1996_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17751",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:12.705Z",
+        "responseSha256": "1f7e8509a8bd2a67ef0eb878439dd44391a9a757b77f03798a6a2ee35db82695",
+        "bodySha256": "1f7e8509a8bd2a67ef0eb878439dd44391a9a757b77f03798a6a2ee35db82695"
+      },
+      "sourceKey": "avengers-v2-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20856"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceTitle": "Fantastic Four Vol. 2 #1",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13310,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13310/fantastic_four_1996_1",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "20829"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13310",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:19.023Z",
+        "responseSha256": "3abd5579e91e927a4ae45b6ebdfd796bf4ecee8c99afaaf5df735f6dd83ca013",
+        "bodySha256": "3abd5579e91e927a4ae45b6ebdfd796bf4ecee8c99afaaf5df735f6dd83ca013"
+      },
+      "sourceKey": "fantastic-four-v2-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20829"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceTitle": "Fantastic Four Vol. 2 #2",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13311,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13311/fantastic_four_1996_2",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7853"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13311",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:25.364Z",
+        "responseSha256": "7103f895cb8c24b795f9f22b2b9b36368327f88909c6ee43c60546c6c585296e",
+        "bodySha256": "7103f895cb8c24b795f9f22b2b9b36368327f88909c6ee43c60546c6c585296e"
+      },
+      "sourceKey": "fantastic-four-v2-2",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7853"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceTitle": "Avengers Vol. 2 #2",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17756,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17756/avengers_1996_2",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17756",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:31.700Z",
+        "responseSha256": "315fd8a9039678324afe9c7962d974f6a668c287e12b41d093588016645e42e1",
+        "bodySha256": "315fd8a9039678324afe9c7962d974f6a668c287e12b41d093588016645e42e1"
+      },
+      "sourceKey": "avengers-v2-2",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20857"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceTitle": "Avengers Vol. 2 #3",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17757,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17757/avengers_1996_3",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17757",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:38.062Z",
+        "responseSha256": "660cf0065d1588ce9b4816c93ea245870fb9852d25f86cdc757b5c747c0fabd0",
+        "bodySha256": "660cf0065d1588ce9b4816c93ea245870fb9852d25f86cdc757b5c747c0fabd0"
+      },
+      "sourceKey": "avengers-v2-3",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20855"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceTitle": "Fantastic Four Vol. 2 #3",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13318,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13318/fantastic_four_1996_3",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7856"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13318",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:44.391Z",
+        "responseSha256": "39fa8ee00f2d5b6b437b11470e4bad5c7ff33a8d0cdb99b2de2bc31f5c35c0e1",
+        "bodySha256": "39fa8ee00f2d5b6b437b11470e4bad5c7ff33a8d0cdb99b2de2bc31f5c35c0e1"
+      },
+      "sourceKey": "fantastic-four-v2-3",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7856"
+    },
+    {
+      "sourcePosition": 12,
+      "sourceTitle": "Iron Man Vol. 2 #1",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16328,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16328/iron_man_1996_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16328",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:50.700Z",
+        "responseSha256": "f252bc34215a239263ff3eee7ab11ecc396d55ace3b7db72b9c0d137fd2b8817",
+        "bodySha256": "f252bc34215a239263ff3eee7ab11ecc396d55ace3b7db72b9c0d137fd2b8817"
+      },
+      "sourceKey": "iron-man-v2-1",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20830"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceTitle": "Iron Man Vol. 2 #2",
+      "sourceIssueYearLabel": "(1996)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16333,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16333/iron_man_1996_2",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16333",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:28:57.064Z",
+        "responseSha256": "6d733b31cb7fd2c89fa3597f4af317fa39ec9606a91be54398b7db8448569f59",
+        "bodySha256": "6d733b31cb7fd2c89fa3597f4af317fa39ec9606a91be54398b7db8448569f59"
+      },
+      "sourceKey": "iron-man-v2-2",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20832"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceTitle": "Iron Man Vol. 2 #3",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16334,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16334/iron_man_1996_3",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16334",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:03.373Z",
+        "responseSha256": "d89e29b0d20c29345c4dc141f2aa6a72c2e8ee2852da676e24e8de635a5f91d4",
+        "bodySha256": "d89e29b0d20c29345c4dc141f2aa6a72c2e8ee2852da676e24e8de635a5f91d4"
+      },
+      "sourceKey": "iron-man-v2-3",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20833"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceTitle": "Iron Man Vol. 2 #4",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16335,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16335/iron_man_1996_4",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16335",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:09.725Z",
+        "responseSha256": "cfdcf04a4c62742f7e5b0bcb5c6127d9bd13ff6e52bf9d11210841ffc0dd1162",
+        "bodySha256": "cfdcf04a4c62742f7e5b0bcb5c6127d9bd13ff6e52bf9d11210841ffc0dd1162"
+      },
+      "sourceKey": "iron-man-v2-4",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20834"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceTitle": "Avengers Vol. 2 #4",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17758,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17758/avengers_1996_4",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17758",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:16.108Z",
+        "responseSha256": "7e7cb8fb932e55e21633161b6d5b49734b9389280bf1bc28e6d3b4beee092697",
+        "bodySha256": "7e7cb8fb932e55e21633161b6d5b49734b9389280bf1bc28e6d3b4beee092697"
+      },
+      "sourceKey": "avengers-v2-4",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20858"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceTitle": "Avengers Vol. 2 #5",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "5",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17759,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17759/avengers_1996_5",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17759",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:22.448Z",
+        "responseSha256": "87ef08f79a1389cb3188e321180b073ccbfc6f0bbe82cbc65a95dfae919efc3a",
+        "bodySha256": "87ef08f79a1389cb3188e321180b073ccbfc6f0bbe82cbc65a95dfae919efc3a"
+      },
+      "sourceKey": "avengers-v2-5",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20859"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceTitle": "Iron Man Vol. 2 #5",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "5",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16336,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16336/iron_man_1996_5",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16336",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:28.782Z",
+        "responseSha256": "4a8effb816a043fa9d18bf95b4bed3abbabc67bbd9685cf58fa03e711fc1e48b",
+        "bodySha256": "4a8effb816a043fa9d18bf95b4bed3abbabc67bbd9685cf58fa03e711fc1e48b"
+      },
+      "sourceKey": "iron-man-v2-5",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20831"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceTitle": "Fantastic Four Vol. 2 #4",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13319,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13319/fantastic_four_1996_4",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7854"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13319",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:35.106Z",
+        "responseSha256": "6a3081050b5f95efb475afa619302351fbfbd586da8b8ecbe0c81a45fb63fb5e",
+        "bodySha256": "6a3081050b5f95efb475afa619302351fbfbd586da8b8ecbe0c81a45fb63fb5e"
+      },
+      "sourceKey": "fantastic-four-v2-4",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7854"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceTitle": "Fantastic Four Vol. 2 #5",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "5",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13320,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13320/fantastic_four_1996_5",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7855"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13320",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:41.443Z",
+        "responseSha256": "2571a016cbb91e1a6fdecb7961129fefebed05e54a67839d6b85c1c179fb158c",
+        "bodySha256": "2571a016cbb91e1a6fdecb7961129fefebed05e54a67839d6b85c1c179fb158c"
+      },
+      "sourceKey": "fantastic-four-v2-5",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7855"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceTitle": "Fantastic Four Vol. 2 #6",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "6",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13321,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13321/fantastic_four_1996_6",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7857"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13321",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:47.771Z",
+        "responseSha256": "4d30eeb0ff9a43b0ded2c8d6f4ec14a0ad94b2d4da1322b2db4e202bd205b3ea",
+        "bodySha256": "4d30eeb0ff9a43b0ded2c8d6f4ec14a0ad94b2d4da1322b2db4e202bd205b3ea"
+      },
+      "sourceKey": "fantastic-four-v2-6",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7857"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceTitle": "Avengers Vol. 2 #6",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "6",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17760,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17760/avengers_1996_6",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17760",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:29:54.139Z",
+        "responseSha256": "6829bee7d0856800fff8280f3225232b4409b8e6d1e7dc2ad26b13e0519df659",
+        "bodySha256": "6829bee7d0856800fff8280f3225232b4409b8e6d1e7dc2ad26b13e0519df659"
+      },
+      "sourceKey": "avengers-v2-6",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20860"
+    },
+    {
+      "sourcePosition": 23,
+      "sourceTitle": "Iron Man Vol. 2 #6",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "6",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16337,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16337/iron_man_1996_6",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/the_complete_marvel_reading_order_guide_x_men_onslaught_reading_order.json",
+          "viewer": "20838"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16337",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:00.436Z",
+        "responseSha256": "b7591bc87618a7530df1411aebab9fea039d0981e7d171ca795eade569a9b526",
+        "bodySha256": "b7591bc87618a7530df1411aebab9fea039d0981e7d171ca795eade569a9b526"
+      },
+      "sourceKey": "iron-man-v2-6",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20838"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceTitle": "Captain America Vol. 2 #6",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "6",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7845,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7845/captain_america_1996_6",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7845",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:06.744Z",
+        "responseSha256": "5d08d51f407808ab25702f2130eeb31c59f45e3baadee33a610363fe208645cb",
+        "bodySha256": "5d08d51f407808ab25702f2130eeb31c59f45e3baadee33a610363fe208645cb"
+      },
+      "sourceKey": "captain-america-v2-6",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20848"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceTitle": "Fantastic Four Vol. 2 #7",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "7",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13322,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13322/fantastic_four_1996_7",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/agatha_harkness_reading_order.json",
+          "viewer": "20835"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13322",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:13.074Z",
+        "responseSha256": "aa028d2a53d4202562fa5f12d9e94ea2f85551e8e3a8b01097b443edad3ec2c3",
+        "bodySha256": "aa028d2a53d4202562fa5f12d9e94ea2f85551e8e3a8b01097b443edad3ec2c3"
+      },
+      "sourceKey": "fantastic-four-v2-7",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20835"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceTitle": "Iron Man Vol. 2 #7",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "7",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16338,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16338/iron_man_1996_7",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16338",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:19.413Z",
+        "responseSha256": "2b348f51dc70e8a44110b63094a893644aba707d4fc741bd8c18f9d5a82f350e",
+        "bodySha256": "2b348f51dc70e8a44110b63094a893644aba707d4fc741bd8c18f9d5a82f350e"
+      },
+      "sourceKey": "iron-man-v2-7",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20836"
+    },
+    {
+      "sourcePosition": 27,
+      "sourceTitle": "Iron Man Vol. 2 #8",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "8",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16339,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16339/iron_man_1996_8",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16339",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:25.725Z",
+        "responseSha256": "de37c8efcec5baabcd0731749e3838b5aa5ec2878b8bcb5ea5f09b94b449cb81",
+        "bodySha256": "de37c8efcec5baabcd0731749e3838b5aa5ec2878b8bcb5ea5f09b94b449cb81"
+      },
+      "sourceKey": "iron-man-v2-8",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20837"
+    },
+    {
+      "sourcePosition": 28,
+      "sourceTitle": "Iron Man Vol. 2 #9",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "9",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16340,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16340/iron_man_1996_9",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16340",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:32.032Z",
+        "responseSha256": "ed2a166bbf42aae6424b42f26e7e7168f1fbbff93b230ea6b1b3faf916b5980d",
+        "bodySha256": "ed2a166bbf42aae6424b42f26e7e7168f1fbbff93b230ea6b1b3faf916b5980d"
+      },
+      "sourceKey": "iron-man-v2-9",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20840"
+    },
+    {
+      "sourcePosition": 29,
+      "sourceTitle": "Iron Man Vol. 2 #10",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "10",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16329,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16329/iron_man_1996_10",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16329",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:38.363Z",
+        "responseSha256": "ca1f855ab0ae4e6aabb85087d752097d0e1c4aca2b1289e485bc2c7de79c041a",
+        "bodySha256": "ca1f855ab0ae4e6aabb85087d752097d0e1c4aca2b1289e485bc2c7de79c041a"
+      },
+      "sourceKey": "iron-man-v2-10",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20839"
+    },
+    {
+      "sourcePosition": 30,
+      "sourceTitle": "Iron Man Vol. 2 #11",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "11",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16330,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16330/iron_man_1996_11",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16330",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:44.712Z",
+        "responseSha256": "729d5f7230a92bb1a3dba2a2e83ab5936a7be8b0844f52b43ddd5d39f5411c41",
+        "bodySha256": "729d5f7230a92bb1a3dba2a2e83ab5936a7be8b0844f52b43ddd5d39f5411c41"
+      },
+      "sourceKey": "iron-man-v2-11",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20841"
+    },
+    {
+      "sourcePosition": 31,
+      "sourceTitle": "Avengers Vol. 2 #7",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "7",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17761,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17761/avengers_1996_7",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17761",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:51.065Z",
+        "responseSha256": "67c45876e2556b6d4a766c57de116bb12de19b258bd18c4f5d2f165a349cc9e8",
+        "bodySha256": "67c45876e2556b6d4a766c57de116bb12de19b258bd18c4f5d2f165a349cc9e8"
+      },
+      "sourceKey": "avengers-v2-7",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20861"
+    },
+    {
+      "sourcePosition": 32,
+      "sourceTitle": "Avengers Vol. 2 #8",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "8",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17762,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17762/avengers_1996_8",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17762",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:30:57.376Z",
+        "responseSha256": "aa4e23ef0a8712eaa9ab34985d6bcb5f7ba9118c7e1a8638ccaec42961cf09dd",
+        "bodySha256": "aa4e23ef0a8712eaa9ab34985d6bcb5f7ba9118c7e1a8638ccaec42961cf09dd"
+      },
+      "sourceKey": "avengers-v2-8",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20862"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceTitle": "Captain America Vol. 2 #7",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "7",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7846,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7846/captain_america_1996_7",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7846",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:03.684Z",
+        "responseSha256": "7abbd747bf5eeebb84ff3f1cd645417737f2608535d0ed05ba49bfc391f2d0b9",
+        "bodySha256": "7abbd747bf5eeebb84ff3f1cd645417737f2608535d0ed05ba49bfc391f2d0b9"
+      },
+      "sourceKey": "captain-america-v2-7",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20849"
+    },
+    {
+      "sourcePosition": 34,
+      "sourceTitle": "Avengers Vol. 2 #9",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "9",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17763,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17763/avengers_1996_9",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17763",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:10.039Z",
+        "responseSha256": "9d120b145103f5e1765ad4dd4a7014030f59f58c434d266b31c9f5cf6e5b443d",
+        "bodySha256": "9d120b145103f5e1765ad4dd4a7014030f59f58c434d266b31c9f5cf6e5b443d"
+      },
+      "sourceKey": "avengers-v2-9",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20863"
+    },
+    {
+      "sourcePosition": 35,
+      "sourceTitle": "Avengers Vol. 2 #10",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "10",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17752,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17752/avengers_1996_10",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17752",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:16.357Z",
+        "responseSha256": "25d541c1fbdcd60ae15997476575f7c3d90848c7e8720aa248004efd505ca1e1",
+        "bodySha256": "25d541c1fbdcd60ae15997476575f7c3d90848c7e8720aa248004efd505ca1e1"
+      },
+      "sourceKey": "avengers-v2-10",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20864"
+    },
+    {
+      "sourcePosition": 36,
+      "sourceTitle": "Avengers Vol. 2 #11",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "11",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17753,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17753/avengers_1996_11",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17753",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:22.675Z",
+        "responseSha256": "b2f763eb0020e6cb9209d16465c8665d3128a9264fe8fac925f9c1abfe3e0416",
+        "bodySha256": "b2f763eb0020e6cb9209d16465c8665d3128a9264fe8fac925f9c1abfe3e0416"
+      },
+      "sourceKey": "avengers-v2-11",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20866"
+    },
+    {
+      "sourcePosition": 37,
+      "sourceTitle": "Captain America Vol. 2 #8",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "8",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7847,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7847/captain_america_1996_8",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7847",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:28.987Z",
+        "responseSha256": "1043b506cdc9d6eb21f0f8689a7d039da019931d212e2a2be9a8f65ea5c58f7f",
+        "bodySha256": "1043b506cdc9d6eb21f0f8689a7d039da019931d212e2a2be9a8f65ea5c58f7f"
+      },
+      "sourceKey": "captain-america-v2-8",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20850"
+    },
+    {
+      "sourcePosition": 38,
+      "sourceTitle": "Captain America Vol. 2 #9",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "9",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7848,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7848/captain_america_1996_9",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7848",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:35.333Z",
+        "responseSha256": "474771037267cef5c6d3f3dd4e288f165e38b4846193b44235e8051da478ec41",
+        "bodySha256": "474771037267cef5c6d3f3dd4e288f165e38b4846193b44235e8051da478ec41"
+      },
+      "sourceKey": "captain-america-v2-9",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20851"
+    },
+    {
+      "sourcePosition": 39,
+      "sourceTitle": "Captain America Vol. 2 #10",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "10",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7837,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7837/captain_america_1996_10",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7837",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:41.649Z",
+        "responseSha256": "c0ba34ac000f61c5f24c8a6df605d0b0a062a4b32b2742fe6866bffb029e7ff9",
+        "bodySha256": "c0ba34ac000f61c5f24c8a6df605d0b0a062a4b32b2742fe6866bffb029e7ff9"
+      },
+      "sourceKey": "captain-america-v2-10",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20852"
+    },
+    {
+      "sourcePosition": 40,
+      "sourceTitle": "Captain America Vol. 2 #11",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "11",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7838,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7838/captain_america_1996_11",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7838",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:48.004Z",
+        "responseSha256": "98aa3f5f278c3f40f95817d8f05b98d179dcfd8fb80a38a002bea0096828a428",
+        "bodySha256": "98aa3f5f278c3f40f95817d8f05b98d179dcfd8fb80a38a002bea0096828a428"
+      },
+      "sourceKey": "captain-america-v2-11",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20853"
+    },
+    {
+      "sourcePosition": 41,
+      "sourceTitle": "Fantastic Four Vol. 2 #8",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "8",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13323,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13323/fantastic_four_1996_8",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7859"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13323",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:31:54.370Z",
+        "responseSha256": "f6a9aa2cd17629e5bde0a7ee8cac0ff4bcf3d86dab067bf78d48a72aebfb8518",
+        "bodySha256": "f6a9aa2cd17629e5bde0a7ee8cac0ff4bcf3d86dab067bf78d48a72aebfb8518"
+      },
+      "sourceKey": "fantastic-four-v2-8",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7859"
+    },
+    {
+      "sourcePosition": 42,
+      "sourceTitle": "Fantastic Four Vol. 2 #9",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "9",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13324,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13324/fantastic_four_1996_9",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7860"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13324",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:00.726Z",
+        "responseSha256": "cb7c952e3226bcf8d4611d027d6c45b0c33f332702b7224411388673afe00ef1",
+        "bodySha256": "cb7c952e3226bcf8d4611d027d6c45b0c33f332702b7224411388673afe00ef1"
+      },
+      "sourceKey": "fantastic-four-v2-9",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7860"
+    },
+    {
+      "sourcePosition": 43,
+      "sourceTitle": "Fantastic Four Vol. 2 #10",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "10",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13313,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13313/fantastic_four_1996_10",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7858"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13313",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:07.077Z",
+        "responseSha256": "62f089a427eb08a7a9ce62f670ce837ce0beaffae0fa38af03b26a92f89b90fe",
+        "bodySha256": "62f089a427eb08a7a9ce62f670ce837ce0beaffae0fa38af03b26a92f89b90fe"
+      },
+      "sourceKey": "fantastic-four-v2-10",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7858"
+    },
+    {
+      "sourcePosition": 44,
+      "sourceTitle": "Fantastic Four Vol. 2 #11",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "11",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13314,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13314/fantastic_four_1996_11",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "7861"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13314",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:13.432Z",
+        "responseSha256": "18245a19e47cbad41d3c4291e63e5069d0a0d3aa0c1df093abef31cbeb29234c",
+        "bodySha256": "18245a19e47cbad41d3c4291e63e5069d0a0d3aa0c1df093abef31cbeb29234c"
+      },
+      "sourceKey": "fantastic-four-v2-11",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/7861"
+    },
+    {
+      "sourcePosition": 45,
+      "sourceTitle": "Fantastic Four Vol. 2 #12",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "12",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 13315,
+      "seriesId": 2123,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Fantastic Four (1996) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/13315/fantastic_four_1996_12",
+      "identityEvidence": [
+        {
+          "kind": "existing-exact-viewer-and-payload",
+          "payload": "src/data/fantastic_four_reading_order.json",
+          "viewer": "35955"
+        },
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "fetchedAt": "2026-12-03T23:56:04.463Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/13315",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:19.791Z",
+        "responseSha256": "ef015237fd67c41b5191fddb83220b40e4c95dd8b16fdf7d2f1811603dbc27ea",
+        "bodySha256": "ef015237fd67c41b5191fddb83220b40e4c95dd8b16fdf7d2f1811603dbc27ea"
+      },
+      "sourceKey": "fantastic-four-v2-12",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/35955"
+    },
+    {
+      "sourcePosition": 46,
+      "sourceTitle": "Avengers Vol. 2 #12",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "12",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 17754,
+      "seriesId": 3621,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Avengers (1996) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17754/avengers_1996_12",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "fetchedAt": "2026-12-03T23:56:03.930Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/17754",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:26.206Z",
+        "responseSha256": "2147dd93f2030d8d0a3a73e2d19af988eb4cc4d11670ac5159d1699f4a5c884d",
+        "bodySha256": "2147dd93f2030d8d0a3a73e2d19af988eb4cc4d11670ac5159d1699f4a5c884d"
+      },
+      "sourceKey": "avengers-v2-12",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20865"
+    },
+    {
+      "sourcePosition": 47,
+      "sourceTitle": "Iron Man Vol. 2 #12",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "12",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 16331,
+      "seriesId": 13577,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Iron Man (1996) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/16331/iron_man_1996_12",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "fetchedAt": "2026-12-03T23:56:03.768Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/16331",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:32.548Z",
+        "responseSha256": "b6e82bb9b62f533d6d2926fb476031181edeb9168a748eb7089041899a5c692a",
+        "bodySha256": "b6e82bb9b62f533d6d2926fb476031181edeb9168a748eb7089041899a5c692a"
+      },
+      "sourceKey": "iron-man-v2-12",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20842"
+    },
+    {
+      "sourcePosition": 48,
+      "sourceTitle": "Captain America Vol. 2 #12",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "12",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 7839,
+      "seriesId": 6478,
+      "seriesYear": 1996,
+      "resolvedIssueTitle": "Captain America (1996) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/7839/captain_america_1996_12",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "fetchedAt": "2026-12-03T23:56:04.094Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/7839",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:38.872Z",
+        "responseSha256": "809234c9b4893867eb1b0e7c1e663b8dd2e99747026433a715a6916bd3c00c72",
+        "bodySha256": "809234c9b4893867eb1b0e7c1e663b8dd2e99747026433a715a6916bd3c00c72"
+      },
+      "sourceKey": "captain-america-v2-12",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/20854"
+    },
+    {
+      "sourcePosition": 49,
+      "sourceTitle": "Fantastic Four Vol. 2 #13",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "13",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1737",
+      "reason": "issue-number-absent-from-complete-exact-title-series",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2123/issues?limit=200&offset=0",
+          "status": 200,
+          "fetchedAt": "2026-12-03T23:56:04.463Z",
+          "responseSha256": "1435d63bfca6ceb00bb2821c497e025d0a7d835b0907663758d7efb8fd3531be",
+          "itemCount": 12,
+          "total": 12,
+          "hasNext": false
+        }
+      ],
+      "sourceKey": "fantastic-four-v2-13",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": null
+    },
+    {
+      "sourcePosition": 50,
+      "sourceTitle": "Avengers Vol. 2 #13",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "13",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1737",
+      "reason": "issue-number-absent-from-complete-exact-title-series",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/3621/issues?limit=200&offset=0",
+          "status": 200,
+          "fetchedAt": "2026-12-03T23:56:03.930Z",
+          "responseSha256": "b1c87beadbf2ce241dc9cc11cc20ca2b58b77bc6a6d8945093dda2a7b51db1e4",
+          "itemCount": 12,
+          "total": 12,
+          "hasNext": false
+        }
+      ],
+      "sourceKey": "avengers-v2-13",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": null
+    },
+    {
+      "sourcePosition": 51,
+      "sourceTitle": "Iron Man Vol. 2 #13",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "13",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1737",
+      "reason": "issue-number-absent-from-complete-exact-title-series",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/13577/issues?limit=200&offset=0",
+          "status": 200,
+          "fetchedAt": "2026-12-03T23:56:03.768Z",
+          "responseSha256": "f67c55776738a2892289e00d5dce0a65494a30a3e32035204c2a37a1e8adb74f",
+          "itemCount": 12,
+          "total": 12,
+          "hasNext": false
+        }
+      ],
+      "sourceKey": "iron-man-v2-13",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": null
+    },
+    {
+      "sourcePosition": 52,
+      "sourceTitle": "Captain America Vol. 2 #13",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "13",
+      "resolutionStatus": "metadata-gap",
+      "selectedIssueId": null,
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1737",
+      "reason": "issue-number-absent-from-complete-exact-title-series",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/6478/issues?limit=200&offset=0",
+          "status": 200,
+          "fetchedAt": "2026-12-03T23:56:04.094Z",
+          "responseSha256": "3840b2bdcf3af5e97fb219a81caaeeec0d1e318de1642ac5ca9abc2b174d4be4",
+          "itemCount": 12,
+          "total": 12,
+          "hasNext": false
+        }
+      ],
+      "sourceKey": "captain-america-v2-13",
+      "sourceIssueQualifier": null,
+      "sourceReadingLink": null
+    },
+    {
+      "sourcePosition": 53,
+      "sourceTitle": "Heroes Reborn: The Return #1",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 29233,
+      "seriesId": 30156,
+      "seriesYear": 1997,
+      "resolvedIssueTitle": "Heroes Reborn the Return (1997) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/29233/heroes_reborn_the_return_1997_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/30156/issues?limit=200&offset=0",
+          "responseSha256": "2dbd2104f62efba67a0ca05ca8141f69275d94c89dfe55babc2e491ff1e56c9b",
+          "fetchedAt": "2026-12-04T00:10:20.747Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "26830",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Heroes Reborn: The Return #1 (1997) is the provider's Heroes Reborn the Return (1997) #1: the same issue number and year, the only issue with that number in provider series 30156, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/29233",
+        "status": 200,
+        "retrievedAt": "2026-12-14T07:25:13.412Z",
+        "responseSha256": "971343f2a28b7aeb373785ec99d8f880c2390ae2b06706aa70a32052f0376d45",
+        "bodySha256": "971343f2a28b7aeb373785ec99d8f880c2390ae2b06706aa70a32052f0376d45"
+      },
+      "sourceKey": "heroes-reborn-the-return-1",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26830"
+    },
+    {
+      "sourcePosition": 54,
+      "sourceTitle": "Heroes Reborn: The Return #2",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "2",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 58427,
+      "seriesId": 30156,
+      "seriesYear": 1997,
+      "resolvedIssueTitle": "Heroes Reborn the Return (1997) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/58427/heroes_reborn_the_return_1997_2",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/30156/issues?limit=200&offset=0",
+          "responseSha256": "2dbd2104f62efba67a0ca05ca8141f69275d94c89dfe55babc2e491ff1e56c9b",
+          "fetchedAt": "2026-12-04T00:10:20.747Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "26831",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Heroes Reborn: The Return #2 (1997) is the provider's Heroes Reborn the Return (1997) #2: the same issue number and year, the only issue with that number in provider series 30156, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/58427",
+        "status": 200,
+        "retrievedAt": "2026-12-14T07:25:19.527Z",
+        "responseSha256": "32fe2c697907f6a20821e295651d72c00bf1b7f9b65652a1c50c14bca222101b",
+        "bodySha256": "32fe2c697907f6a20821e295651d72c00bf1b7f9b65652a1c50c14bca222101b"
+      },
+      "sourceKey": "heroes-reborn-the-return-2",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26831"
+    },
+    {
+      "sourcePosition": 55,
+      "sourceTitle": "Heroes Reborn: The Return #3",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "3",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 58428,
+      "seriesId": 30156,
+      "seriesYear": 1997,
+      "resolvedIssueTitle": "Heroes Reborn the Return (1997) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/58428/heroes_reborn_the_return_1997_3",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/30156/issues?limit=200&offset=0",
+          "responseSha256": "2dbd2104f62efba67a0ca05ca8141f69275d94c89dfe55babc2e491ff1e56c9b",
+          "fetchedAt": "2026-12-04T00:10:20.747Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "26832",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Heroes Reborn: The Return #3 (1997) is the provider's Heroes Reborn the Return (1997) #3: the same issue number and year, the only issue with that number in provider series 30156, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/58428",
+        "status": 200,
+        "retrievedAt": "2026-12-14T07:25:25.632Z",
+        "responseSha256": "7f89301e89bb7fd05388679bd535d75480ecfc88e9d2e60cd244196ef50359de",
+        "bodySha256": "7f89301e89bb7fd05388679bd535d75480ecfc88e9d2e60cd244196ef50359de"
+      },
+      "sourceKey": "heroes-reborn-the-return-3",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26832"
+    },
+    {
+      "sourcePosition": 56,
+      "sourceTitle": "Heroes Reborn: The Return #4",
+      "sourceIssueYearLabel": "(1997)",
+      "sourceSection": null,
+      "issueNumber": "4",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 58429,
+      "seriesId": 30156,
+      "seriesYear": 1997,
+      "resolvedIssueTitle": "Heroes Reborn the Return (1997) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/58429/heroes_reborn_the_return_1997_4",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/30156/issues?limit=200&offset=0",
+          "responseSha256": "2dbd2104f62efba67a0ca05ca8141f69275d94c89dfe55babc2e491ff1e56c9b",
+          "fetchedAt": "2026-12-04T00:10:20.747Z"
+        },
+        {
+          "kind": "source-reading-link-viewer-map",
+          "viewer": "26833",
+          "file": "src/data/marvelComicsAppLinks.js"
+        }
+      ],
+      "providerAliasBasis": "The source title Heroes Reborn: The Return #4 (1997) is the provider's Heroes Reborn the Return (1997) #4: the same issue number and year, the only issue with that number in provider series 30156, found in this row's own recorded lookup. Accepted by the owner (title_variants=accept_19, 2026-12-13) after the model review of 2026-12-13 judged it an exact identity.",
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/58429",
+        "status": 200,
+        "retrievedAt": "2026-12-14T07:25:31.748Z",
+        "responseSha256": "097f7aef1f31652457d5bddb2294b9ea353ba3eaf0b153d04b1829fe656fbd8c",
+        "bodySha256": "097f7aef1f31652457d5bddb2294b9ea353ba3eaf0b153d04b1829fe656fbd8c"
+      },
+      "sourceKey": "heroes-reborn-the-return-4",
+      "sourceIssueQualifier": "(limited series)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26833"
+    },
+    {
+      "sourcePosition": 57,
+      "sourceTitle": "Heroes Reborn: Doomsday #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 84083,
+      "seriesId": 29623,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "Heroes Reborn: Doomsday (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/84083/heroes_reborn_doomsday_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/29623/issues?limit=200&offset=0",
+          "responseSha256": "c944b6f363759cca9dbdb4961897feeb5ba43a911ea187f456519537256625a3",
+          "fetchedAt": "2026-12-04T00:03:37.853Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/84083",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:45.182Z",
+        "responseSha256": "08f3b1a5d201c23eaeec1b383cea856aacd3b4341d54e95b48fb5dfbbf412496",
+        "bodySha256": "08f3b1a5d201c23eaeec1b383cea856aacd3b4341d54e95b48fb5dfbbf412496"
+      },
+      "sourceKey": "heroes-reborn-doomsday-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/31250"
+    },
+    {
+      "sourcePosition": 58,
+      "sourceTitle": "Heroes Reborn: Ashema #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 84081,
+      "seriesId": 29621,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "Heroes Reborn: Ashema (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/84081/heroes_reborn_ashema_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/29621/issues?limit=200&offset=0",
+          "responseSha256": "172bc603484ec634a32a30afbf0d9eed4be83347a578f7b07b7846273e8561c5",
+          "fetchedAt": "2026-12-04T00:03:25.623Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/84081",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:51.526Z",
+        "responseSha256": "7f16f81cc3d1960257af88c764f03de7774bf374ee61916f6ea10df5cbb50448",
+        "bodySha256": "7f16f81cc3d1960257af88c764f03de7774bf374ee61916f6ea10df5cbb50448"
+      },
+      "sourceKey": "heroes-reborn-ashema-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/31249"
+    },
+    {
+      "sourcePosition": 59,
+      "sourceTitle": "Heroes Reborn: Rebel #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 84085,
+      "seriesId": 29625,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "Heroes Reborn: Rebel (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/84085/heroes_reborn_rebel_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/29625/issues?limit=200&offset=0",
+          "responseSha256": "de6ca02230697fec6d83f8ebb9ca006eac833772d3e09f79563cde42a66e1daa",
+          "fetchedAt": "2026-12-04T00:03:50.081Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/84085",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:32:57.902Z",
+        "responseSha256": "c1cadd4f4161446c09f884725f9064f606842162973fc795053f8dec278625bd",
+        "bodySha256": "c1cadd4f4161446c09f884725f9064f606842162973fc795053f8dec278625bd"
+      },
+      "sourceKey": "heroes-reborn-rebel-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/31252"
+    },
+    {
+      "sourcePosition": 60,
+      "sourceTitle": "Heroes Reborn: Masters of Evil #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 84084,
+      "seriesId": 29624,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "Heroes Reborn: Masters of Evil (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/84084/heroes_reborn_masters_of_evil_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/29624/issues?limit=200&offset=0",
+          "responseSha256": "5660496f63a53141b91b308cbad038decf2e1774b3c80ae33a227ce7ff7fe87b",
+          "fetchedAt": "2026-12-04T00:03:43.966Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/84084",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:33:04.251Z",
+        "responseSha256": "d461018b1161d74eaa7401fe0fa216a3fef67fa4af8194cf89e31458bb60d735",
+        "bodySha256": "d461018b1161d74eaa7401fe0fa216a3fef67fa4af8194cf89e31458bb60d735"
+      },
+      "sourceKey": "heroes-reborn-masters-of-evil-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/31251"
+    },
+    {
+      "sourcePosition": 61,
+      "sourceTitle": "Heroes Reborn: Remnants #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 66234,
+      "seriesId": 44659,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "HEROES REBORN: REMNANTS (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66234/heroes_reborn_remnants_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/44659/issues?limit=200&offset=0",
+          "responseSha256": "d31e1890d6fc230b8d5c13087fc85f4bab47cc2095986b456552b59840f0bfb2",
+          "fetchedAt": "2026-12-04T00:03:56.184Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/66234",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:33:10.624Z",
+        "responseSha256": "0348a8add765c0108ca5a7c66bc6b625eaa10f212a299b4e7699e718c913956b",
+        "bodySha256": "0348a8add765c0108ca5a7c66bc6b625eaa10f212a299b4e7699e718c913956b"
+      },
+      "sourceKey": "heroes-reborn-remnants-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/26991"
+    },
+    {
+      "sourcePosition": 62,
+      "sourceTitle": "Heroes Reborn: Young Allies #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 84086,
+      "seriesId": 29626,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "Heroes Reborn: Young Allies (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/84086/heroes_reborn_young_allies_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/29626/issues?limit=200&offset=0",
+          "responseSha256": "7b016529b2dad94293e5820ac606441534d976acb71bc1ccec92f83bca43061e",
+          "fetchedAt": "2026-12-04T00:04:02.298Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/84086",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:33:16.945Z",
+        "responseSha256": "b243e2c2ef2f8cc7924e72133ff4304a00224da93f33f1fda54bd3ed2eea7ea6",
+        "bodySha256": "b243e2c2ef2f8cc7924e72133ff4304a00224da93f33f1fda54bd3ed2eea7ea6"
+      },
+      "sourceKey": "heroes-reborn-young-allies-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/31253"
+    },
+    {
+      "sourcePosition": 63,
+      "sourceTitle": "Heroes Reborn: Doom #1",
+      "sourceIssueYearLabel": "(2000)",
+      "sourceSection": null,
+      "issueNumber": "1",
+      "resolutionStatus": "exact",
+      "selectedIssueId": 84082,
+      "seriesId": 29622,
+      "seriesYear": 2000,
+      "resolvedIssueTitle": "Heroes Reborn: Doom (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/84082/heroes_reborn_doom_2000_1",
+      "identityEvidence": [
+        {
+          "kind": "retained-provider-series-response",
+          "url": "https://marvel.emreparker.com/v1/series/29622/issues?limit=200&offset=0",
+          "responseSha256": "dc60d70f3248933ec040d7c69b05c029035686b7081009690702808806b6ec39",
+          "fetchedAt": "2026-12-04T00:03:31.739Z"
+        }
+      ],
+      "detailReceipt": {
+        "url": "https://marvel.emreparker.com/v1/issues/84082",
+        "status": 200,
+        "retrievedAt": "2026-12-04T00:33:23.269Z",
+        "responseSha256": "d24049f0d8726d71126722f39cc3c0e1b53f68c022485380e31f121b89548945",
+        "bodySha256": "d24049f0d8726d71126722f39cc3c0e1b53f68c022485380e31f121b89548945"
+      },
+      "sourceKey": "heroes-reborn-doom-1",
+      "sourceIssueQualifier": "(one-shot)",
+      "sourceReadingLink": "https://www.marvelcomicsapp.com/viewer/31248"
+    }
+  ],
+  "resolvedVector": [
+    7836,
+    7841,
+    7842,
+    7843,
+    7844,
+    17751,
+    13310,
+    13311,
+    17756,
+    17757,
+    13318,
+    16328,
+    16333,
+    16334,
+    16335,
+    17758,
+    17759,
+    16336,
+    13319,
+    13320,
+    13321,
+    17760,
+    16337,
+    7845,
+    13322,
+    16338,
+    16339,
+    16340,
+    16329,
+    16330,
+    17761,
+    17762,
+    7846,
+    17763,
+    17752,
+    17753,
+    7847,
+    7848,
+    7837,
+    7838,
+    13323,
+    13324,
+    13313,
+    13314,
+    13315,
+    17754,
+    16331,
+    7839,
+    29233,
+    58427,
+    58428,
+    58429,
+    84083,
+    84081,
+    84085,
+    84084,
+    66234,
+    84086,
+    84082
+  ],
+  "resolvedVectorSha256": "9d458f2a408c6c8120372ddc12d657b542dd1473464adafaa2e1a8d53885b4f4",
+  "repeats": [],
+  "placement": {
+    "type": "event",
+    "timeline": 1996,
+    "browse": "Early Modern",
+    "insertionAnchor": {
+      "beforeId": "operation-zero-tolerance"
+    }
+  },
+  "proposedManifest": {
+    "id": "heroes-reborn-1996-cbro",
+    "name": "Heroes Reborn (1996)",
+    "description": "After fighting Onslaught, the Avengers and Fantastic Four find themselves in a world created to save them. Captain America, Avengers, Fantastic Four, and Iron Man begin this 1996 story, which continues in Heroes Reborn: The Return and later issues.",
+    "type": "event",
+    "depth": "partial",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "heroes-reborn-1996-cbro.md",
+    "sourcePage": "https://comicbookreadingorders.com/marvel/events/heroes-reborn-reading-order/",
+    "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+    "sourceLicense": null,
+    "out": "heroes_reborn_1996_cbro.json",
+    "characters": [
+      "Onslaught",
+      "Captain America",
+      "Avengers",
+      "Fantastic Four",
+      "Iron Man"
+    ],
+    "keywords": [
+      "Heroes Reborn (1996)"
+    ],
+    "expect": 59,
+    "timeline": 1996
+  },
+  "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+  "relationshipReview": {
+    "status": "approved",
+    "report": {
+      "candidateId": "heroes-reborn-1996-cbro",
+      "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+      "candidateVectorSha256": "a0a9a2232bf6b49fc01efaf015afc05a42f9e02fa2323b2d9eea27a91e4896be",
+      "libraryDigest": "70ea0c4b33dd536e18a009af5a0e28bad07b046952f14b40d885423f4699aec8",
+      "peerVectors": {
+        "infinity-gauntlet": "b36bb79152ffd5c0d0e5b292ba7afb6846afc00a10d196e5b590d8c92548ce09",
+        "infinity-war": "cb421973a25156b2a813b338fe7840a3780adb65e7e383156c6585a686aea627",
+        "infinity-crusade": "57e2c6d8fa68092c7d9afe7304bbe7a55d1a542865de675db21087d1d1a062b2",
+        "maximum-carnage": "e0ea89fed21b65b67a59a73452f88016c775790806d7fda67c4b83dc3b63c451",
+        "siege-of-darkness": "c3a09ceb6cea7d284e1a0f5063b1d347d0a4cc0605fd7b7ec9628068cf82f0a2",
+        "over-the-edge": "fd62fc7e84ce688194d2062767e9ca40ff05edd975bf10a881c60d11b1abe846",
+        "age-of-apocalypse": "4eeb26591919990db715f7427e21d1c45cad56c7deb8459bc0dcab3dc9b98f32",
+        "avengers-by-kurt-busiek": "407c9eb8155c32f30fcb85d30256dc150fc7e3d0a56651231621afaf5807a57a",
+        "heroes-reborn-1996": "0db3d3c4e19183c2b7b38ab3679bac04dffca245fbdad566fa600308a13b2bcd"
+      },
+      "candidateCount": 59,
+      "comparisonCount": 507,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "13322"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "age-of-apocalypse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse-selected-stories",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-ultron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "aliens-vs-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-road-to-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-ultron-unlimited",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-by-ed-brubaker",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-frank-miller",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "decimation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doom-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-john-byrne",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-ryan-north",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 12,
+          "sharedIds": [
+            "13310",
+            "13311",
+            "13318",
+            "13319",
+            "13320",
+            "13321",
+            "13322",
+            "13323",
+            "13324",
+            "13313",
+            "13314",
+            "13315"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fear-itself",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-matt-fraction",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996",
+          "sharedCount": 59,
+          "sharedIds": [
+            "7836",
+            "7841",
+            "7842",
+            "7843",
+            "7844",
+            "17751",
+            "13310",
+            "13311",
+            "17756",
+            "17757",
+            "13318",
+            "16328",
+            "16333",
+            "16334",
+            "16335",
+            "17758",
+            "17759",
+            "16336",
+            "13319",
+            "13320",
+            "13321",
+            "17760",
+            "16337",
+            "7845",
+            "13322",
+            "16338",
+            "16339",
+            "16340",
+            "16329",
+            "16330",
+            "17761",
+            "17762",
+            "7846",
+            "17763",
+            "17752",
+            "17753",
+            "7847",
+            "7848",
+            "7837",
+            "7838",
+            "13323",
+            "13324",
+            "13313",
+            "13314",
+            "13315",
+            "17754",
+            "16331",
+            "7839",
+            "29233",
+            "58427",
+            "58428",
+            "58429",
+            "84083",
+            "84081",
+            "84085",
+            "84084",
+            "66234",
+            "84086",
+            "84082"
+          ],
+          "relationship": "candidate-subset"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-future-imperfect-1992",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-1998",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 12,
+          "sharedIds": [
+            "16328",
+            "16333",
+            "16334",
+            "16335",
+            "16336",
+            "16337",
+            "16338",
+            "16339",
+            "16340",
+            "16329",
+            "16330",
+            "16331"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2004-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2010-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2013-by-jonathan-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-x-men-by-grant-morrison",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-sin",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-by-garth-ennis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 4,
+          "sharedIds": [
+            "29233",
+            "58427",
+            "58428",
+            "58429"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-by-dan-slott",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-thanos-quest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sinister-six-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-ghost-spider",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-55-best-marvel-comics-of-the-1980s",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "16337"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-ultimates-by-deniz-camp",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-walt-simonson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "weapon-x-1991",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1982",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1988-100",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-red-2022",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332"
+    },
+    "sourceReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+      "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+      "rationale": "Decision 1 approved: every position accounted for, exact rows verified against receipts and source captures, gaps preserved with failed lookups."
+    },
+    "insertionReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+      "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+      "insertionAnchor": {
+        "beforeId": "operation-zero-tolerance"
+      },
+      "rationale": "Decision 3 approved; condition C1 satisfied by the integration order."
+    },
+    "dispositions": [
+      {
+        "orderId": "agatha-harkness-reading-order",
+        "sharedCount": 1,
+        "sharedIds": [
+          "13322"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+        "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "fantastic-four-reading-order",
+        "sharedCount": 12,
+        "sharedIds": [
+          "13310",
+          "13311",
+          "13318",
+          "13319",
+          "13320",
+          "13321",
+          "13322",
+          "13323",
+          "13324",
+          "13313",
+          "13314",
+          "13315"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+        "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "heroes-reborn-1996",
+        "sharedCount": 59,
+        "sharedIds": [
+          "7836",
+          "7841",
+          "7842",
+          "7843",
+          "7844",
+          "17751",
+          "13310",
+          "13311",
+          "17756",
+          "17757",
+          "13318",
+          "16328",
+          "16333",
+          "16334",
+          "16335",
+          "17758",
+          "17759",
+          "16336",
+          "13319",
+          "13320",
+          "13321",
+          "17760",
+          "16337",
+          "7845",
+          "13322",
+          "16338",
+          "16339",
+          "16340",
+          "16329",
+          "16330",
+          "17761",
+          "17762",
+          "7846",
+          "17763",
+          "17752",
+          "17753",
+          "7847",
+          "7848",
+          "7837",
+          "7838",
+          "13323",
+          "13324",
+          "13313",
+          "13314",
+          "13315",
+          "17754",
+          "16331",
+          "7839",
+          "29233",
+          "58427",
+          "58428",
+          "58429",
+          "84083",
+          "84081",
+          "84085",
+          "84084",
+          "66234",
+          "84086",
+          "84082"
+        ],
+        "relationship": "candidate-subset",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+        "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "iron-man-reading-order",
+        "sharedCount": 12,
+        "sharedIds": [
+          "16328",
+          "16333",
+          "16334",
+          "16335",
+          "16336",
+          "16337",
+          "16338",
+          "16339",
+          "16340",
+          "16329",
+          "16330",
+          "16331"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+        "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+        "sharedCount": 4,
+        "sharedIds": [
+          "29233",
+          "58427",
+          "58428",
+          "58429"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+        "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+        "sharedCount": 1,
+        "sharedIds": [
+          "16337"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "f8f807c5a59da5a749177dd7c18a7322b650bfef9689c3338a79c65dccea7157",
+        "reportDigest": "e153ff2f7c8494bb9db7b9ace0e81f30b5ea296b2b51aa9a76dba27f291e9332",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      }
+    ],
+    "approvalDigest": "191bfbba28974c72d97cb7d3701122101f0ffc653c7b39fd2a3789368a0d7cde"
+  }
+}

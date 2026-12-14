@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:25:32.028Z",
+  "generatedAt": "2026-12-14T07:58:50.421Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -6382,7 +6382,8 @@
         "civil-war-essential",
         "marvel-knights-to-planet-x-50",
         "avengers-ultron-unlimited",
-        "avengers-disassembled"
+        "avengers-disassembled",
+        "avengers-by-kurt-busiek"
       ],
       "count": 497,
       "placeholderCount": 4,
@@ -9616,6 +9617,7 @@
       "contains": [
         "thanos-war",
         "silver-surfer-thanos-quest",
+        "infinity-war",
         "blood-and-thunder"
       ],
       "count": 272,
@@ -10240,6 +10242,7 @@
         "minimum-carnage",
         "venom-before-absolute-carnage",
         "venom-best-of",
+        "maximum-carnage",
         "marvel-knights-to-planet-x-64"
       ],
       "count": 643,
@@ -11436,6 +11439,9 @@
       "writers": [
         "Gerry Conway"
       ],
+      "contains": [
+        "maximum-carnage"
+      ],
       "count": 55,
       "placeholderCount": 0,
       "emptyRecordCount": 1,
@@ -12238,6 +12244,124 @@
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
       "updatedAt": "2026-08-23T21:00:18.302Z"
+    },
+    {
+      "id": "infinity-gauntlet",
+      "file": "infinity_gauntlet.json",
+      "name": "The Infinity Gauntlet",
+      "description": "Thanos gains the power of the Infinity Gems and wipes out half the people in the universe. The 1991 crossover moves through The Infinity Gauntlet, Silver Surfer, and Doctor Strange.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Jim Starlin",
+        "Ron Marz"
+      ],
+      "contains": [
+        "silver-surfer-thanos-quest"
+      ],
+      "count": 50,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thanos",
+        "Silver Surfer",
+        "Doctor Strange",
+        "Avengers"
+      ],
+      "keywords": [
+        "The Infinity Gauntlet"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1991,
+      "coverIssueId": 15169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/5c92865415542",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/infinity-gauntlet-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:57:52.685Z"
+    },
+    {
+      "id": "maximum-carnage",
+      "file": "maximum_carnage.json",
+      "name": "Maximum Carnage",
+      "description": "Carnage escapes Ravencroft when his blood lets him recreate the alien suit that gives him power. Spider-Man Unlimited, Web of Spider-Man, Amazing Spider-Man, and other series tell this 1993 crossover.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Terry Kavanagh",
+        "David Michelinie",
+        "J.M. DeMatteis"
+      ],
+      "count": 13,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Carnage",
+        "Spider-Man",
+        "Venom"
+      ],
+      "keywords": [
+        "Maximum Carnage"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1993,
+      "coverIssueId": 38033,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5b7ed121ea303",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/maximum-carnage-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:57:59.091Z"
+    },
+    {
+      "id": "infinity-crusade",
+      "file": "infinity_crusade.json",
+      "name": "Infinity Crusade",
+      "description": "The Goddess gathers an army of heroes for a holy war, and Adam Warlock and Thanos join forces to stop her. The 1993 crossover spans Infinity Crusade, Warlock Chronicles, and Warlock and the Infinity Watch.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Jim Starlin"
+      ],
+      "count": 36,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Goddess",
+        "Adam Warlock",
+        "Thanos"
+      ],
+      "keywords": [
+        "Infinity Crusade"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1993,
+      "coverIssueId": 23307,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/5ad8b6a1cb7ab",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/infinity-crusade-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:57:57.025Z"
     },
     {
       "id": "midnight-massacre",
@@ -13645,7 +13769,8 @@
         "Jim Starlin"
       ],
       "contains": [
-        "silver-surfer-thanos-quest"
+        "silver-surfer-thanos-quest",
+        "infinity-war"
       ],
       "count": 191,
       "placeholderCount": 17,
@@ -13810,6 +13935,45 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-12-09T08:56:26.247Z"
+    },
+    {
+      "id": "infinity-war",
+      "file": "infinity_war.json",
+      "name": "Infinity War",
+      "description": "Adam Warlock's dark side returns as Magus, who seeks revenge and control of the universe. Infinity War, Fantastic Four, Doctor Strange, and Warlock and the Infinity Watch tell this 1992 crossover.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Jim Starlin"
+      ],
+      "count": 47,
+      "placeholderCount": 0,
+      "emptyRecordCount": 9,
+      "collections": 0,
+      "characters": [
+        "Adam Warlock",
+        "Magus",
+        "Fantastic Four",
+        "Doctor Strange",
+        "Thanos"
+      ],
+      "keywords": [
+        "Infinity War"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1992,
+      "coverIssueId": 7789,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/20/50ac210125cc7",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/infinity-war-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:57:54.918Z"
     },
     {
       "id": "dead-mans-hand",
@@ -14178,6 +14342,88 @@
       "updatedAt": "2026-12-09T08:56:29.176Z"
     },
     {
+      "id": "age-of-apocalypse",
+      "file": "age_of_apocalypse.json",
+      "name": "Age of Apocalypse",
+      "description": "Legion's attempt to kill Magneto changes history and creates a new timeline. The 1995 story starts in X-Men and X-Factor, then continues through Astonishing X-Men, X-Man, and more.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Scott Lobdell",
+        "Fabian Nicieza"
+      ],
+      "count": 56,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Legion",
+        "Magneto",
+        "X-Men",
+        "X-Factor",
+        "X-Man",
+        "Apocalypse"
+      ],
+      "keywords": [
+        "Age of Apocalypse"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1995,
+      "coverIssueId": 14326,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b1056e7c6b73",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/age-of-apocalypse-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:58:04.653Z"
+    },
+    {
+      "id": "over-the-edge",
+      "file": "over_the_edge.json",
+      "name": "Over the Edge",
+      "description": "The Punisher hunts Nick Fury, believing Fury was responsible for his family's deaths. The 1995 crossover runs through Double Edge, Daredevil, Doctor Strange, Ghost Rider, and Incredible Hulk.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Peter David",
+        "J.M. DeMatteis",
+        "Todd Dezago"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Punisher",
+        "Nick Fury",
+        "Daredevil",
+        "Doctor Strange",
+        "Ghost Rider"
+      ],
+      "keywords": [
+        "Over the Edge"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1995,
+      "coverIssueId": 8345,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5b6c4d99d7e07",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/over-the-edge-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:58:02.777Z"
+    },
+    {
       "id": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
       "file": "the_complete_marvel_reading_order_guide_x_men_onslaught_reading_order.json",
       "name": "X-Men: Onslaught",
@@ -14229,6 +14475,42 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-10-22T22:48:20.824Z"
+    },
+    {
+      "id": "heroes-reborn-1996-cbro",
+      "file": "heroes_reborn_1996_cbro.json",
+      "name": "Heroes Reborn (1996)",
+      "description": "After fighting Onslaught, the Avengers and Fantastic Four find themselves in a world created to save them. Captain America, Avengers, Fantastic Four, and Iron Man begin this 1996 story, which continues in Heroes Reborn: The Return and later issues.",
+      "type": "event",
+      "depth": "partial",
+      "count": 59,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Onslaught",
+        "Captain America",
+        "Avengers",
+        "Fantastic Four",
+        "Iron Man"
+      ],
+      "keywords": [
+        "Heroes Reborn (1996)"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1996,
+      "coverIssueId": 7836,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/4bb63976965e2",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/heroes-reborn-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:58:06.729Z"
     },
     {
       "id": "operation-zero-tolerance",
@@ -22365,6 +22647,46 @@
       "updatedAt": "2026-11-03T05:52:26.040Z"
     },
     {
+      "id": "siege-of-darkness",
+      "file": "siege_of_darkness.json",
+      "name": "Siege of Darkness",
+      "description": "Lilith and Zarathos join forces to threaten Earth, and the Midnight Sons must stop them. The 1993 crossover moves through Nightstalkers, Ghost Rider, Darkhold, and more.",
+      "type": "event",
+      "depth": "partial",
+      "writers": [
+        "Chris Cooper"
+      ],
+      "count": 17,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Lilith",
+        "Zarathos",
+        "Midnight Sons",
+        "Ghost Rider",
+        "Blade",
+        "Doctor Strange"
+      ],
+      "keywords": [
+        "Siege of Darkness"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 1993,
+      "coverIssueId": 80298,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/67d9dc2c66281",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/events/siege-of-darkness-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:58:01.012Z"
+    },
+    {
       "id": "history-of-the-marvel-universe-2019",
       "file": "history_of_the_marvel_universe_2019.json",
       "name": "History of the Marvel Universe (2019)",
@@ -23827,6 +24149,44 @@
       "sourceOrigin": "Selected by the Recap Page team",
       "sourceLicense": null,
       "updatedAt": "2026-12-09T10:16:18.419Z"
+    },
+    {
+      "id": "avengers-by-kurt-busiek",
+      "file": "avengers_by_kurt_busiek.json",
+      "name": "Avengers by Kurt Busiek",
+      "description": "The Avengers reunite to face Morgan le Fay, Ultron's return and Kang's war to conquer Earth.",
+      "type": "creator-run",
+      "depth": "selected",
+      "writers": [
+        "Kurt Busiek"
+      ],
+      "contains": [
+        "avengers-ultron-unlimited"
+      ],
+      "count": 77,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 7,
+      "characters": [
+        "Avengers"
+      ],
+      "keywords": [
+        "Kurt Busiek"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 17490,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/594aa1f76914b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide, with owner-selected additions",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-14T07:58:50.421Z"
     }
   ],
   "sectionalGuides": [

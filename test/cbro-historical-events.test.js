@@ -138,7 +138,23 @@ const laterHistoricalAdditions = new Set([
   'the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order',
   'wolverine-1982', 'silver-surfer-thanos-quest', 'weapon-x-1991', 'hulk-future-imperfect-1992',
   'wolverine-1988-100', 'inhumans-1998', 'avengers-ultron-unlimited',
+  // The eight Comic Book Reading Orders events from Issues #1738 to #1748 (5.4.0).
+  'infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage', 'siege-of-darkness',
+  'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro',
 ]);
+// Seven historical-inventory ids that stayed blocked as packets later shipped as curated
+// reading orders (5.4.0). Their packet, mapping and overlap files must still be absent, and
+// the shipped guide must come through the curated source ledger rather than a packet.
+const marvelAgesCuratedIds = new Set([
+  'infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage',
+  'siege-of-darkness', 'over-the-edge', 'age-of-apocalypse',
+]);
+async function assertMarvelAgesCurated(id) {
+  const ledger = await readJson(path.join(root, 'scripts', 'data', 'curated-source-ledgers', `${id}.json`));
+  assert.equal(ledger.id, id);
+  assert.equal(ledger.source.provider, 'comic-book-reading-orders');
+  await access(path.join(root, 'src', 'data', 'orders', `${id}.md`));
+}
 const laterMcuCompanionIds = [
   'mcu-prep-thunderbolts', 'wandavision',
   'spider-man-far-from-home',
@@ -778,11 +794,12 @@ test('source selection order remains distinct from verified first-on-sale shelf 
     )).map((record) => record.id),
     CBRO_SELECTED_IDS,
   );
-  const continuationIndex = manifest.lists.findIndex((entry) => (
+  const historicalLists = manifest.lists.filter(({ id }) => !laterHistoricalAdditions.has(id));
+  const continuationIndex = historicalLists.findIndex((entry) => (
     entry.id === CBRO_CONTINUATION_AUTHOR_IDS[0]
   ));
   assert.deepEqual(
-    manifest.lists.slice(continuationIndex - CBRO_AUTHOR_IDS.length, continuationIndex)
+    historicalLists.slice(continuationIndex - CBRO_AUTHOR_IDS.length, continuationIndex)
       .map((entry) => entry.id),
     CBRO_AUTHOR_IDS,
   );
@@ -2178,11 +2195,14 @@ test('batch six authority preserves six outcomes and both complete blocker recor
       ['scripts', 'data', 'cbro-packets', `${expected.id}.json`],
       ['scripts', 'data', 'cbro-mappings', `${expected.id}.json`],
       ['scripts', 'data', 'cbro-overlaps', `${expected.id}.json`],
-      ['src', 'data', 'orders', `${expected.id}.md`],
-      ['src', 'data', `${expected.id.replaceAll('-', '_')}.json`],
+      ...(marvelAgesCuratedIds.has(expected.id) ? [] : [
+        ['src', 'data', 'orders', `${expected.id}.md`],
+        ['src', 'data', `${expected.id.replaceAll('-', '_')}.json`],
+      ]),
     ]) {
       await assert.rejects(() => access(path.join(root, ...relativePath)), /ENOENT/);
     }
+    if (marvelAgesCuratedIds.has(expected.id)) await assertMarvelAgesCurated(expected.id);
   }
 
   const acts = inventory.find((record) => record.id === 'acts-of-vengeance');
@@ -2467,13 +2487,15 @@ test('batch six authoring ships four chronological cards and 46 exact payload ro
       'not-applicable': 1,
     },
   );
-  assert.equal(manifest.lists.some((entry) => (
+  // Both later shipped as curated reading orders (5.4.0), never as batch-six packets.
+  const laterCurated = manifest.lists.filter((entry) => (
     ['infinity-gauntlet', 'infinity-war']
       .includes(entry.id)
-  )), false);
+  ));
+  for (const entry of laterCurated) await assertMarvelAgesCurated(entry.id);
   const provenance = await readFile(path.join(root, 'docs', 'DATA_PROVENANCE.md'), 'utf8');
   assert.match(provenance, /sixth continuation release adds 46 exact issue rows/i);
-  assert.match(provenance, /Forty-nine lists in this repository now come from that site/);
+  assert.match(provenance, /Fifty-seven lists in this repository now come from that site/);
   const maintaining = await readFile(path.join(root, 'docs', 'MAINTAINING.md'), 'utf8');
   assert.match(maintaining, /currently ships 39 guides/);
   assert.match(maintaining, /sequential.*source is exhausted/i);
@@ -2588,13 +2610,14 @@ test('batch seven authority preserves seven outcomes and four complete blocker r
       ['scripts', 'data', 'cbro-packets', `${expected.id}.json`],
       ['scripts', 'data', 'cbro-mappings', `${expected.id}.json`],
       ['scripts', 'data', 'cbro-overlaps', `${expected.id}.json`],
-      ...(expected.id === 'blood-and-thunder' ? [] : [
+      ...(expected.id === 'blood-and-thunder' || marvelAgesCuratedIds.has(expected.id) ? [] : [
         ['src', 'data', 'orders', `${expected.id}.md`],
         ['src', 'data', `${expected.id.replaceAll('-', '_')}.json`],
       ]),
     ]) {
       await assert.rejects(() => access(path.join(root, ...relativePath)), /ENOENT/);
     }
+    if (marvelAgesCuratedIds.has(expected.id)) await assertMarvelAgesCurated(expected.id);
   }
 
   assert.equal(inventory.find((record) => record.id === 'acts-of-vengeance').sourceRowCount, 70);
@@ -2758,11 +2781,14 @@ test('batch eight authority preserves positions 37 through 53 and six complete b
       ['scripts', 'data', 'cbro-packets', `${id}.json`],
       ['scripts', 'data', 'cbro-mappings', `${id}.json`],
       ['scripts', 'data', 'cbro-overlaps', `${id}.json`],
-      ['src', 'data', 'orders', `${id}.md`],
-      ['src', 'data', `${id.replaceAll('-', '_')}.json`],
+      ...(marvelAgesCuratedIds.has(id) ? [] : [
+        ['src', 'data', 'orders', `${id}.md`],
+        ['src', 'data', `${id.replaceAll('-', '_')}.json`],
+      ]),
     ]) {
       await assert.rejects(() => access(path.join(root, ...relativePath)), /ENOENT/);
     }
+    if (marvelAgesCuratedIds.has(id)) await assertMarvelAgesCurated(id);
   }
 
   const predecessor = evaluated.map(cbroBatchEightPredecessorRecord);

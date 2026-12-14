@@ -115,7 +115,9 @@ test('historical review reconstruction preserves other changes and current appro
     'daredevil-before-devils-reign', 'blade-and-moon-knight-before-blood-hunt', 'doctor-doom-before-one-world-under-doom',
     'avengers-before-heroes-reborn', 'doctor-strange-before-the-death-of-doctor-strange',
     'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
-    'spider-man-before-gang-war'];
+    'spider-man-before-gang-war',
+    'infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage', 'siege-of-darkness',
+    'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro', 'avengers-by-kurt-busiek'];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,

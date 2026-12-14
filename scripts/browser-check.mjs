@@ -26172,7 +26172,7 @@ async function runLongCollectionNavigation(page, t) {
     // The eleven 2020s lead-ups (5.4.0) add The Road to X of Swords to Fresh Start and ten to the current era.
     for (const [key, count, last] of [
       ['fresh-start', 24, 'king-in-black'], ['current', 61, 'avengers-armageddon'],
-      ['early-modern', 21, 'operation-zero-tolerance'],
+      ['early-modern', 29, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
       const ids = await ageVector(key);
