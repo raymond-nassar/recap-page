@@ -63,8 +63,6 @@ with cover art off](docs/screenshots/avengers-disassembled-reading-960.png)
 - **Find comics.** Open **Critic's Picks** under **New to comics?** on Home for stories from Comic Book Herald's
   "Best of" lists and guides to essential comics. Open a list's preview to find the article that recommended it.
   Browse lists by category, or find issues, series, and creators in Search with spelling suggestions.
-- **Marvel Unlimited record**
-  This is a historical record, not availability in Marvel Comics.
 - **Back up your progress.** Move reading data, completion history and preferences with a complete
   backup, or use the separate backups for each kind of data. Optional OneDrive backup saves a copy
   to your own account; restoring replaces data rather than merging it.
@@ -300,7 +298,7 @@ saved-data change older builds cannot read. Read the release notes for compatibi
 Unofficial fan project. Not affiliated with or endorsed by Marvel Entertainment. Marvel characters,
 names, and related marks belong to their respective owners. Cover art and issue metadata are
 requested from third-party services and remain subject to their terms. Recap Page contains no comic
-pages and does not bypass Marvel Unlimited.
+pages.
 
 ## License
 
