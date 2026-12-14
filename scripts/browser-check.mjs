@@ -10293,7 +10293,7 @@ const SCENARIOS = [
         !manualComplete.disabled
         && !manualComplete.names.includes('mrt-cache')
         && manualComplete.during === null
-        && manualComplete.report.includes('Lists and reading progress are untouched.'),
+        && manualComplete.report.includes('Saved comic details cleared. Your lists and progress are unchanged.'),
         JSON.stringify(manualComplete));
 
       const unavailable = await page.browserContext().newPage();
