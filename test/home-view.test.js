@@ -112,8 +112,8 @@ function harness({
     continueFallback: node(),
     continueSeries: node(),
     continueNumber: node(),
-    continueRead: node({ text: 'Read' }),
-    continueDone: node({ text: 'Done' }),
+    continueRead: node({ text: 'Open in Marvel app' }),
+    continueDone: node({ text: 'Mark read and go next' }),
     continueOpen: node({ text: 'Open Reading List' }),
     continueDeferred: node(),
     yoursSection: node(),
@@ -319,8 +319,8 @@ test('510 Home distinguishes deferred work from completion and exposes a separat
   h.state.lists.a.deferredIssueIds = [7, 8];
   h.view.wire();
   h.view.render();
-  assert.equal(h.nodes.continueCount.textContent, '1 of 2 comics read. 1 deferred');
-  assert.equal(h.nodes.continueNext.textContent, 'Nothing queued. 1 unread comic is deferred.');
+  assert.equal(h.nodes.continueCount.textContent, '1 of 2 comics read. 1 skipped');
+  assert.equal(h.nodes.continueNext.textContent, 'Only skipped comics left. 1 unread comic is skipped.');
   assert.equal(h.nodes.continueRead.hidden, true);
   assert.equal(h.nodes.continueDeferred.hidden, false);
   assert.equal(h.nodes.continueCount.children[0].textContent, '1');
@@ -362,11 +362,12 @@ test('Home offers the newcomer guide as its own card after saved lists and befor
     'Continue reading, Your Reading Lists, the guide card, then Explore');
   const cardStart = home.indexOf('<section class="sec" id="home-new-reader"');
   const card = home.slice(cardStart, home.indexOf('</section>', cardStart));
-  assert.doesNotMatch(card, /\shidden\b/, 'the card shows for new and returning readers alike');
+  assert.doesNotMatch(card.slice(0, card.indexOf('>')), /\shidden\b/, 'the card shows for new and returning readers alike');
   assert.match(card, /aria-labelledby="home-new-reader-h"/);
   assert.match(card, /<h2 id="home-new-reader-h">New to comics\?<\/h2>/);
   assert.equal((card.match(/<p>/g) ?? []).length, 1, 'the only paragraph holds the button; no body sentence');
-  assert.match(card, /<p><a href="#\/new-to-comics"/);
+  assert.match(card, /<p><a href="#\/catalog"[^>]*\bhidden>Start the Modern Timeline<\/a>\s*<a href="#\/new-to-comics"/,
+    'with nothing saved, Start the Modern Timeline leads the card; home.js reveals it');
   const links = [...home.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)]
     .filter(([, attrs]) => /href="#\/new-to-comics"/.test(attrs));
   assert.equal(links.length, 1, 'the card replaces the small link beside Explore');
@@ -438,12 +439,12 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
   }
   const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
   // #905: the eyebrow, title and count in the order the card shows them.
-  assert.equal(tile.attributes['aria-label'], 'Marvel Knights to Present Day. Modern Timeline. 2 Reading Lists.');
+  assert.equal(tile.attributes['aria-label'], 'Recommended start here. Modern Timeline. 2 Reading Lists.');
   // And the card's own text keeps them apart as words, which a reader of the text, the axe rules
   // pass among them, would otherwise run together as "Browse by yearModern Timeline2 Reading Lists".
   const text = (part) => (typeof part === 'string' ? part : part.textContent || part.children.map(text).join(''));
   const copy = tile.children.find((child) => child.classList?.contains('home-path-copy'));
-  assert.equal(text(copy), 'Marvel Knights to Present Day Modern Timeline 2 Reading Lists');
+  assert.equal(text(copy), 'Recommended start here Modern Timeline 2 Reading Lists');
   tile.onclick();
   assert.deepEqual(h.calls.navigate, ['catalog']);
 
@@ -465,6 +466,32 @@ test('Home has no introductory or global Search shortcut before or after adding 
   h.state.lists.a = { id: 'a', name: 'Alpha order', itemIds: [] };
   h.view.render();
   assert.equal(findById(h.nodes.categoriesRoot, 'home-first-run'), null);
+});
+
+test('with nothing saved, the guide card leads with Start the Modern Timeline and the starting point steps back', () => {
+  const h = harness({ catalogLoader: () => new Promise(() => {}) });
+  const startTimeline = node({ hidden: true });
+  const findStart = node({ class: 'btn primary' });
+  Object.assign(h.nodes, { startTimeline, findStart });
+  h.view.render();
+  assert.equal(startTimeline.hidden, false, 'no saved list');
+  assert.equal(findStart.classList.contains('primary'), false);
+  assert.equal(findStart.classList.contains('btn-g'), true);
+
+  h.state.listOrder.push('a');
+  h.state.lists.a = { id: 'a', name: 'Alpha order', itemIds: [] };
+  h.view.render();
+  assert.equal(startTimeline.hidden, true, 'a returning reader sees the card as it was');
+  assert.equal(findStart.classList.contains('primary'), true);
+  assert.equal(findStart.classList.contains('btn-g'), false);
+
+  h.state.listOrder.length = 0;
+  delete h.state.lists.a;
+  h.view.render();
+  assert.equal(startTimeline.hidden, false, 'deleting the last list brings it back');
+
+  const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
+  assert.match(html, /<a href="#\/catalog" class="btn primary" id="home-start-timeline" data-view="catalog" hidden>Start the Modern Timeline<\/a>/);
 });
 
 test('Home Explore heading stays visible as Reading Lists are added and removed', () => {
@@ -545,8 +572,8 @@ test('Home view paints populated Continue details and accessible actions', () =>
   ]) {
     const linked = harness({ populated: true, nextIssue });
     linked.view.render();
-    assert.equal(linked.nodes.continueRead.textContent, 'Read', nextIssue.title);
-    assert.equal(linked.nodes.continueRead.attributes['aria-label'], `Read ${nextIssue.title} in the Marvel Comics app`);
+    assert.equal(linked.nodes.continueRead.textContent, 'Open in Marvel app', nextIssue.title);
+    assert.equal(linked.nodes.continueRead.attributes['aria-label'], `Open in Marvel app: ${nextIssue.title}`);
   }
   // An untagged key in the viewer range is not decoded into a viewer.
   const untagged = harness({ populated: true, nextIssue: { issueId: -8000000000012618, title: 'Old comic', seriesName: '' } });
@@ -744,23 +771,22 @@ test('UX-41 Done on Continue reading hands on one press and ignores a held Enter
   }
 });
 
-test('UX-41 Home\'s Done follows Read as a secondary command, named and described as the hero\'s is', () => {
+test('UX-41 Home\'s Done follows Read as a secondary command, named as the hero\'s is', () => {
   const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
   const card = html.match(/<section id="home-continue"[\s\S]*?\n {12}<\/section>/)?.[0] ?? '';
   assert.match(card, /<h2 id="chero-h" tabindex="-1">/, 'the card heading can take focus when Done goes');
   const row = card.match(/<div class="cta" id="chero-actions">([\s\S]*?)<\/div>/)?.[1] ?? '';
   const buttons = [...row.matchAll(/<button([^>]*)>([^<]*)<\/button>/g)]
     .map(([, attributes, label]) => ({ attributes, label: label.trim() }));
-  assert.deepEqual(buttons.slice(0, 2).map(({ label }) => label), ['Read', 'Done'], 'Done sits directly after Read');
+  assert.deepEqual(buttons.slice(0, 2).map(({ label }) => label), ['Open in Marvel app', 'Mark read and go next'], 'Done sits directly after Read');
   const [read, done] = buttons;
   assert.match(read.attributes, /class="btn"/, 'Read stays the primary command');
   assert.equal(buttons.filter(({ attributes }) => /class="btn"/.test(attributes)).length, 1, 'and the only one');
   assert.match(done.attributes, /id="btn-chero-done"/);
   assert.match(done.attributes, /class="btn btn-g"/, 'Done is secondary');
-  assert.match(done.attributes, /aria-describedby="chero-done-help"/);
+  // The label says what Done does, so neither Done carries a description that repeats it.
+  assert.doesNotMatch(done.attributes, /aria-describedby/);
+  assert.doesNotMatch(html, /id="(?:chero|hero)-done-help"/);
   // The hero's hint names the D shortcut and goes when D is off; D never acts on Home.
   assert.doesNotMatch(done.attributes, /has-tooltip|data-tooltip|aria-keyshortcuts/);
-  const help = (id) => html.match(new RegExp(`<span id="${id}" hidden>([^<]*)</span>`))?.[1];
-  assert.ok(help('chero-done-help'), 'the description is present and hidden');
-  assert.equal(help('chero-done-help'), help('hero-done-help'), 'the same description as the hero\'s Done');
 });

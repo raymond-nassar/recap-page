@@ -189,7 +189,7 @@ test('About explains how to get around and links to the other app pages', () => 
     assert.ok(bullets[index].includes(`href="#/${view}"`), `${label} stays in app order`);
   }
   assert.equal(bullets.at(-1),
-    'Save a list. Read opens Marvel outside the app; Done records progress. The app does not contain comics.');
+    'Save a list. Open in Marvel app opens Marvel outside this app; Mark read and go next saves your place. The app does not contain comics.');
 });
 
 test('new-to-comics links its sources safely and credits the basics in About', () => {

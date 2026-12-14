@@ -816,7 +816,7 @@ public final class NativeIntegrationTest {
         String order = "?order=secret-wars-2015-event-tie-ins";
         assertPackagedIssueHandoff("#/issue/56003" + order, packaged.getString("findTitle"), "Find on Marvel Comics",
                 "https://www.marvelcomicsapp.com/", "com.android.chrome", true);
-        assertPackagedIssueHandoff("#/issue/-8000000000012618" + order, "Runaways (2015) #1", "Read",
+        assertPackagedIssueHandoff("#/issue/-8000000000012618" + order, "Runaways (2015) #1", "Open in Marvel app",
                 "marvelcomicsapp://viewer?issueId=12618", "com.webtoon.marvelcomics", false);
         assertEquals("Both real issue handoffs leave the seeded checkmarks untouched", before, text(web, checkmarks));
         route("read");

@@ -134,7 +134,7 @@ export const issueRatings = {
       rowStart.unrated.endsWith('Rate this comic') && rowStart.unratedName === 'Rate this comic: Rating fixture #1'
         && rowStart.rated.endsWith('Your rating: 0.5/5') && rowStart.ratedName === 'Your rating: 0.5/5. Edit rating for Print fixture.'
         && rowStart.starsHidden && rowStart.underNote, JSON.stringify(rowStart));
-    // S1 (owner, 2026-12-12): at 620px and below an empty Add a note or Rate this comic prompt moves into
+    // S1 (owner, 2026-12-12): at 620px and below an empty Add note or Rate this comic prompt moves into
     // More actions, while a saved note or rating stays in the row. Wider screens keep both in the row.
     const phoneRows = () => page.evaluate(() => {
       const shown = (node) => Boolean(node && node.getClientRects().length);
@@ -152,7 +152,7 @@ export const issueRatings = {
     t.check('on a phone, saved notes and ratings stay in the row and only the empty prompts move to More actions',
       phone.notedRow && !phone.unratedRow && phone.ratedRow && !phone.emptyNoteRow
         && phone.panelRate?.endsWith('Rate this comic') && phone.panelNote === null && phone.panelRated === null
-        && phone.panelEmptyNote === 'Add a note', JSON.stringify(phone));
+        && phone.panelEmptyNote === 'Add note', JSON.stringify(phone));
     // Pressed with the keyboard, so focus really moves: opening a dialog takes focus out of More, which
     // closes it and hides the prompt that opened the dialog (review of 0e69c12d, finding 1).
     const press = async (selector) => { await page.focus(selector); await page.keyboard.press('Enter'); };
@@ -178,9 +178,9 @@ export const issueRatings = {
       afterRate.act === 'more' && afterRate.key === '1001' && afterRate.shown, JSON.stringify(afterRate));
     await press('#rows .row-actions-toggle[data-key="-42"]');
     await press('#rows .ract-prompts [data-act="note"][data-key="-42"]');
-    t.check('the moved Add a note prompt opens the note editor', await page.evaluate(() => Boolean(document.querySelector('dialog[open]'))));
+    t.check('the moved Add note prompt opens the note editor', await page.evaluate(() => Boolean(document.querySelector('dialog[open]'))));
     const afterNote = await focusAfterEscape('dialog[open]');
-    t.check('cancelling the moved Add a note prompt returns focus to that comic\'s More actions button, which is shown',
+    t.check('cancelling the moved Add note prompt returns focus to that comic\'s More actions button, which is shown',
       afterNote.act === 'more' && afterNote.key === '-42' && afterNote.shown, JSON.stringify(afterNote));
     await page.setViewport({ width: 1280, height: 900 });
     const wide = await phoneRows();

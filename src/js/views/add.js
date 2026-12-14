@@ -1566,7 +1566,7 @@ export function createAddView({
       withSaveEducation([
         `Added “${title}”.`,
         appLinkFor(issueId)
-          ? 'Read opens this comic in the Marvel Comics app. It does not mark the comic read.'
+          ? 'Open in Marvel app opens this comic in the Marvel Comics app. It does not mark the comic read.'
           : null,
         filled ? `Filled from the wiki: ${filled}.` : null,
       ].filter(Boolean).join(' '), transition),

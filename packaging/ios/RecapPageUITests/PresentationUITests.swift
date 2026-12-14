@@ -2038,8 +2038,8 @@ final class PresentationUITests: XCTestCase {
             ])
             capture(app, named: "t03-comic-tree-\(category.rawValue)")
 
-            let markReadName = "Mark as read: \(title)"
-            let markUnreadName = "Mark as unread: \(title)"
+            let markReadName = "Mark read: \(title)"
+            let markUnreadName = "Mark unread: \(title)"
             let unsavedMarkRead = app.webViews.firstMatch.buttons.matching(
                 NSPredicate(format: "label == %@", markReadName)).firstMatch
             XCTAssertFalse(unsavedMarkRead.exists, "a bundled comic outside saved data has no saved progress action")
@@ -2301,7 +2301,7 @@ final class PresentationUITests: XCTestCase {
             let app = launch(category: category, emptyHomeTest: true)
             _ = try probeResult(of: app)
             // First-run Home no longer has its own introduction or Search shortcut: the owner moved
-            // the first step onto the Modern Timeline category tile, marked "Marvel Knights to Present Day",
+            // the first step onto the Modern Timeline category tile, marked "Recommended start here",
             // and left global Search to the bottom bar (docs/UX_IMPROVEMENT_PLAN.md). These are the
             // two targets a first-time reader is offered, so both are checked as one native target.
             let prefix = Self.firstRunTilePrefix
@@ -2329,7 +2329,7 @@ final class PresentationUITests: XCTestCase {
                                   "the tile's full native label is its three drawn pieces")
                     XCTAssertNotNil(count.range(of: #"^[1-9][0-9]* Reading Lists?$"#, options: .regularExpression),
                                     "the tile's native label ends in its Reading List count, not \(count)")
-                    let pieces = ["Marvel Knights to Present Day", "Modern Timeline", count]
+                    let pieces = ["Recommended start here", "Modern Timeline", count]
                     if runsOnIOS27OrLater {
                         exposedPieces = exposedLinkPieces(pieces, in: firstRun, within: link)
                     } else {
@@ -2367,7 +2367,7 @@ final class PresentationUITests: XCTestCase {
         }
     }
 
-    private static let firstRunTilePrefix = "Marvel Knights to Present Day. Modern Timeline. "
+    private static let firstRunTilePrefix = "Recommended start here. Modern Timeline. "
 
     // The rail's Explore heading and list carry the same name on iPad, so Home's section is the
     // Explore container holding the recommended tile. The relaunch check took the first Explore

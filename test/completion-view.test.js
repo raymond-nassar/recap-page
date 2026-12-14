@@ -46,13 +46,14 @@ function fixture({ isIos = false, catalog: given = null } = {}) {
   state = markRead(state, 1, true, 1000);
   state = setDeferred(state, 'a', 3, true);
   const records = new Map();
-  const calls = { notify: [], announce: [], selected: [], opened: [], previewed: [], downloads: [], confirms: [], retry: 0, focus: 0 };
+  const calls = { notify: [], announce: [], selected: [], opened: [], previewed: [], downloads: [], confirms: [], retry: 0, focus: 0, timeline: 0 };
   const nodes = Object.fromEntries([
     'readBody', 'listActions', 'wrapupActions', 'deferredActions', 'wrapup', 'wrapupHeading', 'status', 'complete', 'reopen',
     'collectionOpen', 'ratings', 'up', 'down', 'icons', 'downIcons', 'feedbackGuide',
     'feedbackDialog', 'feedbackClose', 'feedbackLink', 'privateFeedbackLink',
     'recommendations', 'recommendationHeading', 'suggestions', 'recommendationStatus', 'recommendationRetry',
-    'recommendationBrowse', 'similar', 'similarSuggestions', 'similarHint', 'collectionCount', 'collectionStatus', 'collectionSection',
+    'recommendationBrowse', 'recommendationActions', 'moreBody', 'timelineBack', 'timelineBackLink',
+    'similar', 'similarHeading', 'similarSuggestions', 'similarHint', 'collectionCount', 'collectionStatus', 'collectionSection',
     'collectionResults', 'home', 'homeYours', 'library', 'libraryYours', 'dataSafety',
     'historyControls', 'historyStatus', 'historyExport', 'historyCopy', 'historyRetry', 'historyRestore',
     'backupHistory', 'historyTroubleshooting',
@@ -105,6 +106,7 @@ function fixture({ isIos = false, catalog: given = null } = {}) {
     loadCatalog: async () => catalog,
     resolveRecommendations: (options) => h.resolves(options),
     previewRecommendation: (...args) => calls.previewed.push(args),
+    showTimelineStop: () => { calls.timeline += 1; },
     askConfirm: async (options) => { calls.confirms.push(options); return h.confirmation; },
     backupFileRefusal: () => h.fileRefusal,
     download: async (...args) => { calls.downloads.push(args); return true; },
@@ -398,7 +400,7 @@ test('pending completion cannot steal focus or show stale suggestions after navi
   assert.deepEqual(h.nodes.suggestions.children, []);
 });
 
-test('suggestions open saved candidates or preview unsaved ones and expose failures with retry', async () => {
+test('Start reading offers one card that opens a saved list or previews an unsaved one, and exposes failures with retry', async () => {
   const h = fixture();
   await h.history.complete('a');
   h.resolves = async () => ({
@@ -412,23 +414,30 @@ test('suggestions open saved candidates or preview unsaved ones and expose failu
   await h.view.render();
   // #897 item 2: a path's next stop is offered by its own text, with no announcement of its own.
   assert.equal(h.calls.announce.length, announced);
-  assert.equal(h.nodes.suggestions.children.length, 2);
-  for (const suggestion of h.nodes.suggestions.children) {
-    const button = suggestion.children[2];
-    assert.ok(button['aria-label'].startsWith(button.text));
-    assert.ok(button['aria-label'].includes(suggestion.children[0].text));
-  }
-  h.nodes.suggestions.children[0].children[2].onclick();
-  h.nodes.suggestions.children[1].children[2].onclick();
+  assert.equal(h.nodes.recommendationHeading.textContent, 'Start reading');
+  assert.equal(h.nodes.recommendationHeading.hidden, false);
+  assert.equal(h.nodes.suggestions.children.length, 1, 'one card, from the first suggestion the app found');
+  const [line, kept] = h.nodes.suggestions.children[0].children;
+  assert.equal(line.text, 'Saved next. Next in a Reading Path.');
+  assert.equal(kept.text, 'Open this list');
+  assert.equal(kept['aria-label'], 'Open this list: Saved next');
+  assert.equal(kept.class, 'btn', 'the card is the one primary next step');
+  kept.onclick();
   assert.deepEqual(h.calls.opened, ['b']);
-  assert.equal(h.calls.previewed[0][0].id, 'next');
   assert.match(h.nodes.recommendationStatus.textContent, /Candidate metadata could not be loaded/);
   assert.equal(h.nodes.recommendationRetry.hidden, false);
   assert.equal(h.nodes.recommendationStatus.hidden, false);
-  const suggestions = h.nodes.suggestions.children;
-  h.resolves = async () => ({ suggestions: [], failures: [], cancelled: false });
+  h.resolves = async () => ({
+    suggestions: [{ catalogId: 'next', name: 'Unsaved next', reasons: [{ text: 'Includes comics by a verified writer' }] }],
+    failures: [], cancelled: false,
+  });
   await h.view.refreshRecommendations({ force: true });
-  assert.equal(h.nodes.suggestions.children.length, 0);
+  const [unsavedLine, preview] = h.nodes.suggestions.children[0].children;
+  assert.equal(unsavedLine.text, 'Unsaved next. Includes comics by a verified writer.');
+  assert.equal(preview.text, 'Preview this list');
+  assert.equal(preview['aria-label'], 'Preview this list: Unsaved next');
+  preview.onclick();
+  assert.equal(h.calls.previewed[0][0].id, 'next');
   assert.equal(h.nodes.recommendationStatus.hidden, true);
   assert.equal(h.nodes.recommendationStatus.textContent, '');
   let release;
@@ -437,16 +446,18 @@ test('suggestions open saved candidates or preview unsaved ones and expose failu
   await new Promise((resolve) => setImmediate(resolve));
   assert.equal(h.nodes.recommendationStatus.hidden, false);
   assert.match(h.nodes.recommendationStatus.textContent, /Finding/);
+  assert.equal(h.nodes.recommendationHeading.hidden, true, 'no heading names a card that is not known yet');
   assert.equal(h.nodes.recommendationRetry.hidden, true);
   release({ suggestions: [], failures: [{ message: 'Retry failed' }], cancelled: false });
   await loading;
   assert.equal(h.nodes.recommendationStatus.hidden, false);
   assert.match(h.nodes.recommendationStatus.textContent, /Retry failed/);
   assert.equal(h.nodes.recommendationRetry.hidden, false);
-  h.resolves = async () => { throw new Error('Catalog unavailable'); };
+  h.resolves = async () => { throw new Error('HTTP 503'); };
   await h.view.refreshRecommendations({ force: true });
   assert.equal(h.nodes.recommendationStatus.hidden, false);
-  assert.match(h.nodes.recommendationStatus.textContent, /Catalog unavailable/);
+  assert.equal(h.nodes.recommendationStatus.textContent, 'We could not look up what to read next. Try again, or browse Reading Lists.');
+  assert.equal(h.nodes.recommendationHeading.hidden, true);
   assert.equal(h.nodes.recommendationRetry.hidden, false);
   h.resolves = async () => ({
     suggestions: [{ catalogId: 'next', name: 'Recovered next', reasons: [{ text: 'Next in a Reading Path.' }] }],
@@ -459,7 +470,7 @@ test('suggestions open saved candidates or preview unsaved ones and expose failu
   assert.equal(h.nodes.recommendationRetry.hidden, true);
   await h.history.reopen('a');
   await h.view.render();
-  suggestions[0].children[2].onclick();
+  kept.onclick();
   assert.deepEqual(h.calls.opened, ['b'], 'retained old DOM actions are refused after reopening');
 });
 
@@ -475,7 +486,7 @@ const similarCatalog = {
 const settle = () => new Promise((resolve) => setImmediate(resolve));
 const cardNames = (h) => h.nodes.similarSuggestions.children.map((card) => card.children[0].text);
 
-test('all-read and explicit completion put one Timeline continuation before genre and tone picks, with catalog covers', async () => {
+test('all-read and explicit completion start the next Timeline stop by its number, before If you liked this, with catalog covers', async () => {
   for (const explicit of [false, true]) {
     const catalog = {
       lists: similarCatalog.lists.map((entry, index) => ({
@@ -492,20 +503,23 @@ test('all-read and explicit completion put one Timeline continuation before genr
     h.resolves = async () => ({
       suggestions: [
         { catalogId: 'alike', name: 'Alike story', reasons: [{ type: 'same-writer', text: 'Same writer' }] },
-        { catalogId: 'next', name: 'Path next stop', reasons: [{ type: 'modern-timeline', text: 'Next in Modern Timeline' }] },
+        { catalogId: 'next', name: 'Path next stop', reasons: [{ type: 'modern-timeline', text: 'Next in Modern Timeline', position: 13, total: 222 }] },
       ],
       failures: [], cancelled: false,
     });
     await h.view.render();
     assert.equal(h.nodes.recommendations.hidden, false);
-    assert.equal(h.nodes.recommendationHeading.textContent, 'Next on the Modern Timeline');
-    assert.equal(h.nodes.suggestions.children.length, 1);
+    assert.equal(h.nodes.recommendationHeading.textContent, 'Start reading');
+    assert.equal(h.nodes.suggestions.children.length, 1, 'a same-writer list never stands in for the next stop');
     const [next] = h.nodes.suggestions.children;
-    assert.equal(next.children[0].text, 'Path next stop');
-    assert.equal(next.children[2].class, 'btn', 'only the Timeline continuation is primary');
+    assert.equal(next.children[0].text, 'Stop 13 of 222: Path next stop. Next on the Modern Timeline.');
+    assert.equal(next.children[1].class, 'btn');
     assert.deepEqual(cardNames(h), ['Alike story', 'Plain story']);
-    for (const card of [next, ...h.nodes.similarSuggestions.children]) {
-      assert.match(card.children[3].children[0].src, /^https:\/\/i\.annihil\.us\/.*\/portrait_incredible\.jpg$/);
+    assert.equal(h.nodes.similarHeading.textContent, 'If you liked this');
+    assert.equal(h.nodes.timelineBack.hidden, false, 'Back to the Timeline is offered for a Timeline stop');
+    assert.equal(h.nodes.recommendationBrowse.parentElement, h.nodes.moreBody, 'Browse waits in More behind the card');
+    for (const cover of [next.children[2], ...h.nodes.similarSuggestions.children.map((card) => card.children[3])]) {
+      assert.match(cover.children[0].src, /^https:\/\/i\.annihil\.us\/.*\/portrait_incredible\.jpg$/);
     }
     assert.equal(JSON.stringify(h.state), reader, 'discovery does not write reader progress');
     assert.equal(h.history.isCompleted(h.state, 'a'), explicit, 'all-read does not silently complete the list');
@@ -513,21 +527,25 @@ test('all-read and explicit completion put one Timeline continuation before genr
   }
 });
 
-test('a finished Timeline with no next unread stop explains the next step without inventing a list', async () => {
+test('a finished Timeline with no later stop says it ends here for now, without claiming every stop is read', async () => {
   const h = fixture({ catalog: { lists: [{ id: 'source', type: 'event', timeline: 2005 }] } });
   for (const id of h.state.lists.a.itemIds) h.state = markRead(h.state, id, true, 2000);
   await h.view.render();
-  assert.equal(h.nodes.recommendationHeading.textContent, 'Next on the Modern Timeline');
-  assert.equal(h.nodes.recommendationHeading.hidden, false, 'the heading stays over its message');
+  assert.equal(h.nodes.recommendationHeading.textContent, 'That was the last stop so far');
+  assert.equal(h.nodes.recommendationHeading.hidden, false);
   assert.equal(h.nodes.suggestions.children.length, 0);
-  assert.match(h.nodes.recommendationStatus.textContent, /No unread Modern Timeline continuation.*Browse Reading Lists/);
+  assert.equal(h.nodes.recommendationStatus.textContent, 'The Modern Timeline ends here for now. Browse Reading Lists to keep reading.');
+  // The resolver looks only after this stop, so an earlier skipped stop may still be unread.
+  assert.doesNotMatch(`${h.nodes.recommendationHeading.textContent} ${h.nodes.recommendationStatus.textContent}`, /\bevery\b|\bnothing\b/i);
   assert.equal(h.nodes.recommendationRetry.hidden, true);
+  assert.equal(h.nodes.recommendationBrowse.parentElement, h.nodes.recommendationActions, 'Browse stands beside the message');
+  assert.equal(h.nodes.timelineBack.hidden, false, 'Back to the Timeline finds any stop skipped earlier');
 });
 
 // A year is not a place on the Modern Timeline: Kree-Skrull War starts in 1971 and is not on it, and
 // neither is a character run that starts in 2005. Both read as Timeline stops while the view asked
 // only whether the catalog entry had a year.
-test('a dated list that is not on the Modern Timeline offers every suggestion under What to read next', async () => {
+test('a dated list that is not on the Modern Timeline starts with the first suggestion and offers no Back to the Timeline', async () => {
   for (const source of [{ type: 'event', timeline: 1971 }, { type: 'character-run', timeline: 2005 }]) {
     const label = `${source.type} ${source.timeline}`;
     const h = fixture({
@@ -542,38 +560,37 @@ test('a dated list that is not on the Modern Timeline offers every suggestion un
       failures: [], cancelled: false,
     });
     await h.view.render();
-    assert.equal(h.nodes.recommendationHeading.textContent, 'What to read next', label);
+    assert.equal(h.nodes.recommendationHeading.textContent, 'Start reading', label);
     assert.equal(h.nodes.recommendationHeading.hidden, false, label);
-    assert.deepEqual(h.nodes.suggestions.children.map((card) => card.children[0].text), ['Alike story', 'Path next stop'], label);
-    assert.deepEqual(h.nodes.suggestions.children.map((card) => card.children[2].class), ['btn btn-g', 'btn btn-g'],
-      `${label}: no card is singled out as a Timeline continuation`);
+    assert.deepEqual(h.nodes.suggestions.children.map((card) => card.children[0].text),
+      ['Alike story. Includes comics by a writer.'], label);
     assert.equal(h.nodes.recommendationStatus.textContent, '', label);
     assert.equal(h.nodes.recommendationStatus.hidden, true, label);
+    assert.equal(h.nodes.timelineBack.hidden, true, `${label}: the list is not on the Timeline`);
   }
 });
 
-test('with nothing to suggest off the Modern Timeline, the heading gives way and returns with anything to show', async () => {
+test('with nothing to suggest off the Modern Timeline, one plain line and Browse stand in for the card', async () => {
   const h = fixture({ catalog: { lists: [{ id: 'source', type: 'event', timeline: 1971 }, { id: 'next' }] } });
   for (const id of h.state.lists.a.itemIds) h.state = markRead(h.state, id, true, 2000);
   await h.view.render();
   const shown = (label) => {
     assert.equal(h.nodes.recommendations.hidden, false, label);
-    assert.equal(h.nodes.recommendationBrowse.hidden, false, `${label}: Browse Reading Lists stays as the next step`);
     return h.nodes.recommendationHeading.hidden === false;
   };
   assert.equal(shown('empty'), false, 'no heading over nothing');
-  assert.equal(h.nodes.recommendationStatus.hidden, true);
+  assert.equal(h.nodes.recommendationStatus.textContent, 'We have no suggestion after this one yet. Browse Reading Lists to pick your next read.');
+  assert.equal(h.nodes.recommendationBrowse.parentElement, h.nodes.recommendationActions);
   h.resolves = async () => ({ suggestions: [], failures: [{ message: 'Retry failed' }], cancelled: false });
   await h.view.refreshRecommendations({ force: true });
-  assert.equal(shown('partial failure'), true, 'the heading stays over a failure and its retry');
-  h.resolves = async () => ({ suggestions: [], failures: [], cancelled: false });
-  await h.view.refreshRecommendations({ force: true });
-  assert.equal(shown('empty again'), false);
+  assert.equal(shown('partial failure'), false);
+  assert.match(h.nodes.recommendationStatus.textContent, /Retry failed/);
+  assert.equal(h.nodes.recommendationRetry.hidden, false);
   h.resolves = async () => { throw new Error('offline'); };
   await h.view.refreshRecommendations({ force: true });
-  assert.equal(shown('thrown'), true, 'the heading stays over an error');
-  h.resolves = async () => ({ suggestions: [], failures: [], cancelled: false });
-  await h.view.refreshRecommendations({ force: true });
+  assert.equal(shown('thrown'), false);
+  assert.doesNotMatch(h.nodes.recommendationStatus.textContent, /offline|HTTP/);
+  assert.equal(h.nodes.recommendationBrowse.parentElement, h.nodes.recommendationActions, 'Browse stays visible after an error');
   h.resolves = async () => ({
     suggestions: [{ catalogId: 'next', name: 'Later story', reasons: [{ type: 'same-writer', text: 'Same writer' }] }],
     failures: [], cancelled: false,
@@ -581,6 +598,34 @@ test('with nothing to suggest off the Modern Timeline, the heading gives way and
   await h.view.refreshRecommendations({ force: true });
   assert.equal(shown('suggested'), true);
   assert.equal(h.nodes.suggestions.children.length, 1);
+  assert.equal(h.nodes.recommendationBrowse.parentElement, h.nodes.moreBody, 'with a card to start, Browse moves into More');
+});
+
+test('Back to the Timeline opens the Timeline at the current stop on a plain click only', async () => {
+  const h = fixture();
+  h.view.wire();
+  let prevented = 0;
+  const click = (extra = {}) => h.nodes.timelineBackLink.listeners.click({ button: 0, preventDefault() { prevented += 1; }, ...extra });
+  click({ ctrlKey: true });
+  assert.equal(h.calls.timeline, 0, 'a new-tab click is left to the browser');
+  click();
+  assert.equal(h.calls.timeline, 1);
+  assert.equal(prevented, 1);
+});
+
+test('after Did not enjoy, the picks are headed Other lists to try, and the heading returns when the choice is cleared', async () => {
+  const h = fixture({ catalog: similarCatalog });
+  h.state = markRead(markRead(h.state, 2, true, 1001), 3, true, 1002);
+  await h.history.complete('a');
+  await h.view.render();
+  await settle();
+  assert.equal(h.nodes.similarHeading.textContent, 'If you liked this');
+  await h.history.rate('a', 'down');
+  await h.view.render();
+  assert.equal(h.nodes.similarHeading.textContent, 'Other lists to try');
+  await h.history.rate('a', null);
+  await h.view.render();
+  assert.equal(h.nodes.similarHeading.textContent, 'If you liked this');
 });
 
 test('#1060: similar stories follow the next stop without repeating it, and wait for it to settle', async () => {
@@ -909,7 +954,7 @@ test('UX-19 Mark as Completed sits in Reading List options while comics are queu
   h.state = markRead(h.state, 2, true, 2000);
   await h.view.render();
   assert.deepEqual(home(), ['deferredActions'], 'the last unread comic is deferred, so Nothing queued holds it');
-  assert.equal(h.nodes.deferredActions.children.at(-1), h.nodes.complete, 'after Review deferred');
+  assert.equal(h.nodes.deferredActions.children.at(-1), h.nodes.complete, 'after See skipped comics');
   h.state = markRead(h.state, 3, true, 3000);
   await h.view.render();
   assert.deepEqual(home(), ['wrapupActions'], 'every comic is read, so the wrap-up holds it');

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { modernTimelinePosition } from '../src/js/views/catalog.js';
+import { modernTimelinePosition, timelineStops } from '../src/js/views/catalog.js';
 import { currentReadingCensus } from './helpers/current-reading-library.mjs';
 import { installmentStorylineIds } from './helpers/modern-timeline-installment-history.mjs';
 import { retiredXmenEntry, retiredXmenIds } from './helpers/xmen-era-history.mjs';
@@ -676,6 +676,20 @@ function wholeTimeline() {
 const timelineSections = () => (catalog.sectionalGroups ?? [])
   .flatMap((group) => (group.retired && group.section ? [group.section] : []));
 const readingIds = (entry) => [entry.key, ...entry.lists.map((item) => item.id)];
+
+test('every Timeline stop number lands on exactly one drawn card, and the numbers rise down the page', () => {
+  const canonical = groupCatalog(modernTimelineLists(catalog.lists));
+  const stops = timelineStops({ listOrder: [], lists: {}, read: {} }, canonical);
+  const byKey = new Map(stops.map((stop) => [stop.numberKey, stop.number]));
+  // A card stands for a stop by its own key, or by the stop it carries when it is a chooser.
+  const drawn = wholeTimeline().map((entry) => byKey.get(entry.stopKey ?? entry.key)
+    ?? byKey.get(entry.lists.map((list) => `list:${list.id}`).find((key) => byKey.has(key))));
+  const numbered = drawn.filter((number) => number !== undefined);
+  assert.equal(numbered.length, canonical.length, 'every stop is numbered once');
+  assert.equal(new Set(numbered).size, canonical.length, 'no number appears twice');
+  assert.ok(numbered.every((number, index) => index === 0 || number > numbered[index - 1]),
+    'numbers rise in the order the cards are drawn');
+});
 
 test('Jump to a section offers every CBH period in source order, each at its own stop on the timeline', () => {
   const whole = wholeTimeline();

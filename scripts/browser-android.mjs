@@ -267,6 +267,9 @@ async function click(page, selector) {
     if (section && !section.open && !section.querySelector(':scope > summary').contains(node)) {
       section.querySelector(':scope > summary').click();
     }
+    // Report a list problem and Completed lists wait in the wrap-up's More.
+    const more = node.closest('#list-wrap-up-more');
+    if (more && !more.open && !more.querySelector(':scope > summary').contains(node)) more.open = true;
   });
   await page.waitForSelector(selector, { visible: true });
   await page.$eval(selector, (node) => node.click());
@@ -1899,7 +1902,7 @@ async function categoryLabelReadability(page, label, viewport) {
       const category = categories[index];
       const count = `${category.count} ${category.count === 1
         ? (category.singular ?? 'Reading List') : (category.plural ?? 'Reading Lists')}`;
-      const categoryLabel = category.key === 'timeline' ? 'Marvel Knights to Present Day' : category.label;
+      const categoryLabel = category.key === 'timeline' ? 'Recommended start here' : category.label;
       check(card.key === category.key && card.name === `${categoryLabel}. ${category.heading}. ${count}.`
         && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([categoryLabel, category.heading, count]),
       `${label} ${view}: ${category.key}: exact wording, order and accessible name`);
@@ -3431,7 +3434,7 @@ async function mobileLayout(page, label, narrow) {
     await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
   }
   const home = await page.$eval('#view-home', (region) => ({
-    recommended: region.querySelector('[data-category="timeline"]')?.textContent.includes('Marvel Knights to Present Day'),
+    recommended: region.querySelector('[data-category="timeline"]')?.textContent.includes('Recommended start here'),
     intro: !!region.querySelector('#home-first-run'),
     search: !!region.querySelector('[data-view="add"], #btn-home-add'),
   }));
@@ -3968,11 +3971,13 @@ async function doneHintGeometry(page, label) {
   await page.evaluate(() => { location.hash = '#/read/hint'; });
   await page.waitForSelector('#view-read:not([hidden]) #btn-hero-done');
   await settle();
-  // #1243: Reading List options sit below the comic card, so near the top Done's hint has room beneath it.
+  // #1243: Reading List options sit below the comic card. E3: a phone has no fine pointer, so Done's
+  // keyboard shortcut hint is not shown at all, and aria-keyshortcuts still carries the shortcut.
   const clear = await focusAtTop();
+  const keys = await page.$eval('#btn-hero-done', (done) => done.getAttribute('aria-keyshortcuts'));
   check(clear.result === null && clear.done?.top <= 20 && !clear.optionsCovered
-    && clear.tips.some((tip) => tip.id === 'action-tip' && tip.side === 'bottom'),
-  `${label}: at the top Done's hint shows below it, clear of Reading List options ${JSON.stringify(clear)}`);
+    && !clear.tips.some((tip) => tip.id === 'action-tip') && keys === 'd',
+  `${label}: at the top Done shows no keyboard hint on a phone and keeps its shortcut, clear of Reading List options ${JSON.stringify({ ...clear, keys })}`);
   await page.$eval('#android-list-options', (node) => node.scrollIntoView({ block: 'center' }));
   await settle();
   const below = await look();
@@ -4107,9 +4112,9 @@ async function doneHintGeometry(page, label) {
   const onDone = await tapBeside('#btn-hero-done', '#btn-hero-read');
   const marked = await page.$eval('#hero-title', (node) => node.textContent) !== before;
   const afterDone = await pair('#btn-hero-done', '#btn-hero-read');
-  check(shown !== 'none' && launched && onRead.under !== 'action-tip' && !afterRead.covers
+  check(shown === 'none' && launched && onRead.under !== 'action-tip' && !afterRead.covers
     && marked && onDone.under !== 'action-tip' && !afterDone.covers,
-  `${label}: a tap on Read's edge beside Done's hint opens the reader, a tap on Done's edge beside Read marks the comic, and neither tap leaves a hint over the other button ${JSON.stringify({ shown, onRead, launched, afterRead, onDone, marked, afterDone })}`);
+  `${label}: with no keyboard hint shown on a phone, a tap on Read's edge opens the reader, a tap on Done's edge marks the comic, and neither tap leaves a hint over the other button ${JSON.stringify({ shown, onRead, launched, afterRead, onDone, marked, afterDone })}`);
   console.log(`CHECKED ${label}: Read and Done hints ${JSON.stringify(pairRows.map((row) => [row.step, row.side]))}`);
 }
 
@@ -4476,7 +4481,7 @@ async function homeContinueCheck(page, label, viewport) {
   const cardAt = tree.findIndex((node) => node.role === 'heading' && node.name === cardName);
   const noticeAt = tree.findIndex((node) => node.name === notice.text);
   check(cardAt >= 0 && noticeAt >= 0 && (viewport.desktop ? noticeAt < cardAt : cardAt < noticeAt)
-    && notice.className === 'notice notice-warn' && notice.text === 'Read opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.',
+    && notice.className === 'notice notice-warn' && notice.text === 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.',
   `${name}: the accessibility tree reads ${viewport.desktop ? 'the closure notice, then Continue reading' : 'Continue reading, then the closure notice'} ${JSON.stringify({ cardAt, noticeAt, ...notice })}`);
   // #998: a word in the list's name longer than the line overflowed the heading and widened the page,
   // "presentation" to a 479px scroll width in a 317px heading at iOS's largest text in Edge. The
@@ -4896,8 +4901,8 @@ async function progressGlanceCheck(page, label, viewport) {
   if (viewport.doneAbove) {
     check(hero.scrollY === 0 && heroOrder.done <= hero.fold,
       `${name}: the reading screen opens with Done above the bottom bar too, as #1061 keeps it ${JSON.stringify({ hero, heroOrder })}`);
-    check(heroOrder.tops[0] === heroOrder.tops[1],
-      `${name}: Read and Done share one row, as the owner chose for phones in #1061 ${JSON.stringify(heroOrder)}`);
+    check(heroOrder.tops[0] < heroOrder.tops[1],
+      `${name}: Read and Done stack on lines of their own, as the owner chose for narrow phones on 2026-12-13 ${JSON.stringify(heroOrder)}`);
   }
   check(hero.text === `3 of ${total} read` && hero.figure === '3' && hero.sizes[0] >= hero.sizes[1] * 1.25
     && Math.abs(hero.share - 3 / total) * hero.barWidth <= 0.5 && hero.inside && !hero.overflow
@@ -5008,8 +5013,8 @@ async function readingActionWrapCheck(page) {
       });
       const [read, done] = measured.buttons;
       const words = [...read.words, ...done.words];
-      check(read.text === expected && read.name?.includes(expected) && done.text === 'Done'
-        && words.length === expected.split(' ').length + 1
+      check(read.text === expected && read.name?.includes(expected) && done.text === 'Mark read and go next'
+        && words.length === expected.split(' ').length + 'Mark read and go next'.split(' ').length
         && words.every((word) => word.lines === 1 && word.inside)
         && measured.buttons.every(({ box }) => box.width >= 48 && box.height >= 48
           && box.left >= -1 && box.right <= profile.width + 1)
@@ -5918,8 +5923,9 @@ try {
   // iOS overlay's own text sizes at 390 by 844, where its 14px body text once shrank the cover's reserve
   // and put Read 13px under the bar. Done opens above it too wherever the cover has grown past its 96px,
   // which a reserve held for Read alone had left 59px under the bar on iOS there. The owner's 2026-11-02
-  // choices, Read and Done in one row and a compact heading on short phones, hold both above the bar at
-  // 360x800 and at 375x667 in both shells, where Done had opened 148px and 153px under it.
+  // choices, Read and Done in one row and a compact heading on short phones, held both above the bar at
+  // 360x800 and at 375x667 in both shells, where Done had opened 148px and 153px under it. On 2026-12-13
+  // the owner chose full-width lines for the two on narrow phones, which the bar must still clear.
   if (progressGlance) viewports = [
     { width: 360, height: 800, theme: 'light', heroAbove: true, doneAbove: true, homeAbove: true },
     { width: 412, height: 915, theme: 'dark', covers: true, heroAbove: true, doneAbove: true, homeAbove: true },
@@ -6254,7 +6260,7 @@ try {
       const sharedCopy = await page.evaluate(() => {
         const footer = document.querySelector('.app-footer');
         return {
-          recommendation: !!document.querySelector('#view-home [data-category="timeline"]')?.textContent.includes('Marvel Knights to Present Day'),
+          recommendation: !!document.querySelector('#view-home [data-category="timeline"]')?.textContent.includes('Recommended start here'),
           // Home's start actions and the footer About became native hash links so browser
           // navigation gestures work, so both are found as links; buttons are still collected
           // so an extra start action of either kind is reported.

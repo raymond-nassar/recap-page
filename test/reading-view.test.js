@@ -441,8 +441,8 @@ function harness(overrides = {}) {
     heroBy: node({ id: 'hero-by' }),
     heroDesc: node({ id: 'hero-desc' }),
     heroFacts: node({ id: 'hero-facts' }),
-    btnHeroInfo: node({ id: 'btn-hero-info', text: 'Info', tag: 'a' }),
-    btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story Summary', tag: 'a', hidden: true }),
+    btnHeroInfo: node({ id: 'btn-hero-info', text: 'View on marvel.com', tag: 'a' }),
+    btnHeroSummary: node({ id: 'btn-hero-summary', text: 'Story summary', tag: 'a', hidden: true }),
     btnHeroRead: node({ id: 'btn-hero-read', tag: 'button' }),
     heroReadingOptions: node({ id: 'hero-reading-options', hidden: true }),
     btnHeroReadingOptions: node({ id: 'btn-hero-reading-options', tag: 'button', text: 'Reading options' }),
@@ -559,7 +559,7 @@ function harness(overrides = {}) {
     ['dialog[open]', null],
   ]);
   for (const id of ['all-deferred', 'all-deferred-h', 'all-deferred-count',
-    'btn-review-deferred', 'btn-hero-defer']) {
+    'btn-review-deferred', 'btn-hero-defer', 'hero-first-run']) {
     nodes[id] = node({ id });
     selectorMap.set(`#${id}`, nodes[id]);
   }
@@ -569,7 +569,7 @@ function harness(overrides = {}) {
   nodes.heroTooltipGroup = node({ id: 'hero-tooltip-group' }, [nodes.btnHeroRead, nodes.btnHeroDone]);
   nodes.heroPrimaryActions = node({ id: 'hero-primary-actions' }, [nodes.heroTooltipGroup, nodes.heroReadingOptions]);
   nodes.heroProgress.append(nodes.heroProgressCount, node({ class: 'glance-bar' }, [nodes.heroProgressFill]));
-  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroTitle, nodes.heroPrimaryActions, nodes.heroProgress, nodes.heroFacts]);
+  nodes.heroBody = node({ class: 'hero-body' }, [nodes.heroTitle, nodes.heroPrimaryActions, nodes['hero-first-run'], nodes.heroProgress, nodes.heroFacts]);
   nodes.heroCoverLink.append(nodes.heroImg, nodes.heroFb);
   nodes.hero.append(node({ class: 'art' }, [nodes.heroCoverLink]), nodes.heroBody);
   // The heading's text is its link's, as in a document. Writing text straight into the heading
@@ -1074,7 +1074,7 @@ test('one progress display: the comic panel carries the count while a comic is u
       assert.equal(h.nodes.ringWrap.hidden, true, `ring hidden, phone ${phone}`);
       assert.equal(h.nodes.heroProgress.hidden, false, `panel shown, phone ${phone}`);
       assert.equal(h.nodes.heroProgress.getAttribute('aria-hidden'), undefined, `panel spoken, phone ${phone}`);
-      assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read. 1 deferred', `deferred kept, phone ${phone}`);
+      assert.equal(heldText(h.nodes.heroProgressCount), '1 of 3 read. 1 skipped', `deferred kept, phone ${phone}`);
       assert.equal(h.nodes.ringSub.classList.contains('visually-hidden'), false, `phone ${phone}`);
     }
   } finally { h.restore(); }
@@ -1096,7 +1096,7 @@ test('phone context keeps the only visible progress and reachable options when n
   const deferred = setDeferred(setDeferred(seededState(), 'list-a', 2, true), 'list-a', 3, true);
   const empty = createList(createEmptyState(), { id: 'empty', name: 'Empty' });
   for (const [label, state, completed, expected] of [
-    ['deferred', deferred, false, '1 of 3 read. 2 deferred'],
+    ['deferred', deferred, false, '1 of 3 read. 2 skipped'],
     ['completed', seededState(), true, '1 of 3 read'],
     ['empty', empty, false, 'Nothing in this list'],
   ]) {
@@ -1475,7 +1475,7 @@ test('completed lists suppress queued hero, shelf and continuation banners witho
     assert.equal(h.nodes['all-deferred'].hidden, true);
     assert.equal(h.nodes.readingBody.hidden, false);
     assert.equal(h.nodes.rows.childNodes.filter((entry) => entry.className.split(/\s+/).includes('row')).length, 3);
-    assert.equal(h.nodes.ringSub.textContent, '1 of 3 read. 1 deferred');
+    assert.equal(h.nodes.ringSub.textContent, '1 of 3 read. 1 skipped');
     assert.equal(JSON.stringify(h.state()), before);
   } finally { h.restore(); }
 });
@@ -2394,7 +2394,7 @@ test('510 Reading deferral, Done, shelf and review agree without false completio
     assert.equal(h.nodes.allRead.hidden, true);
     assert.equal(h.nodes['all-deferred'].hidden, false);
     assert.equal(globalThis.document.activeElement, h.nodes['all-deferred-h']);
-    assert.match(h.calls.announce.at(-1), /Nothing queued.*2 unread comics are deferred/);
+    assert.match(h.calls.announce.at(-1), /Only skipped comics left\. 2 unread comics are skipped\./);
     assert.deepEqual(listReadingProgress(h.state(), 'list-a'), { read: 1, total: 3, deferred: 2, queued: 0 });
     assert.deepEqual(h.state().lists['list-a'].itemIds, ids);
     h.nodes['btn-review-deferred'].fire('click');
@@ -3033,6 +3033,209 @@ test('UX-02 navigation and the set time retire the result; pointing at or focusi
     assert.equal(h.storage.getItem(KEY), raw, 'nor can its button write');
     assert.ok(h.state().read[2], 'and the mark stays saved');
   } finally { h.restore(); }
+});
+
+// Skip for now's result reuses Done's, so these press its Undo in the same dangerous states.
+
+test('E1.10 the first-run help shows under the hero commands only while nothing in the list is read', () => {
+  const h = removalHarness({ state: markRead(seededState(), 1, false) });
+  try {
+    const help = h.nodes['hero-first-run'];
+    assert.equal(help.hidden, false, 'a list with nothing read shows it');
+    pressDone(h);
+    assert.equal(h.state().read[1] !== undefined, true);
+    assert.equal(help.hidden, true, 'the first comic marked read hides it');
+    doneParts(h).button.fire('click');
+    assert.equal(h.state().read[1], undefined);
+    assert.equal(help.hidden, false, 'undoing that mark leaves nothing read, so it returns');
+    h.store.update((state) => setActive(state, 'list-b'));
+    assert.equal(help.hidden, false, 'another list with nothing read shows it');
+    h.store.update((state) => markRead(state, 5, true));
+    assert.equal(help.hidden, true, 'a read comic anywhere in the active list hides it');
+    h.store.update((state) => setActive(state, 'list-a'));
+    assert.equal(help.hidden, false, 'the read comic belongs to the other list');
+  } finally { h.restore(); }
+
+  const seeded = removalHarness();
+  try {
+    assert.equal(seeded.nodes['hero-first-run'].hidden, true, 'a list with a comic read never shows it');
+  } finally { seeded.restore(); }
+});
+
+function pressSkip(h) {
+  h.nodes['btn-hero-defer'].focus();
+  h.nodes['btn-hero-defer'].fire('click');
+  const result = doneResultNode(h);
+  if (!result) return null;
+  const [message, undo = null, review = null] = result.childNodes;
+  const text = (button) => button?.childNodes.filter((child) => typeof child === 'string').join('') ?? null;
+  return {
+    result, undo, review, kind: result.className, message: message.textContent,
+    undoLabel: text(undo), undoName: undo?.attributes['aria-label'] ?? null, reviewLabel: text(review),
+  };
+}
+
+test('E2.5 hero Skip shows a result with Undo and See skipped comics under the commands, said once', () => {
+  const h = removalHarness();
+  try {
+    const skip = pressSkip(h);
+    assert.ok(skip, 'Skip leaves a visible result');
+    assert.equal(nextAfter(h.nodes.heroPrimaryActions), skip.result, 'directly under the hero commands');
+    assert.equal(skip.message, 'Skipped Issue Two.');
+    assert.equal(skip.undoLabel, 'Undo');
+    assert.equal(skip.undoName, 'Undo, put Issue Two back in line');
+    assert.equal(skip.reviewLabel, 'See skipped comics');
+    assert.equal(skip.review.attributes['aria-label'], undefined, 'its visible label is its name');
+    assert.equal(skip.kind, 'notice notice-ok notice-act');
+    assert.deepEqual(h.calls.announce, ['Skipped Issue Two.'], 'the result adds nothing to the one announcement');
+    assert.equal(globalThis.document.activeElement, h.nodes['btn-hero-defer'], 'focus stays on Skip');
+    assert.equal(h.nodes.heroTitle.textContent, 'Issue Three');
+
+    skip.review.fire('click');
+    assert.equal(h.view.currentFilter(), 'deferred', 'See skipped comics opens the skipped review');
+    assert.deepEqual(h.calls.showView.at(-1), { name: 'read', opts: { push: true, focus: false } });
+  } finally { h.restore(); }
+});
+
+test('E2.6 Undo puts back every saved byte through the deferral path, confirms in place, and a second press does nothing', () => {
+  for (const [name, state] of [
+    ['next comic', seededState()],
+    ['nothing left queued', setDeferred(seededState(), 'list-a', 3)],
+  ]) {
+    const h = removalHarness({ state });
+    try {
+      const before = savedContent(h);
+      const skip = pressSkip(h);
+      assert.equal(isDeferred(h.state(), 'list-a', 2), true, `${name}: Skip saved`);
+      skip.undo.focus();
+      skip.undo.fire('click');
+      assert.equal(savedContent(h), before, `${name}: Undo restores exactly what Skip replaced`);
+      assert.equal(h.nodes.heroTitle.textContent, 'Issue Two', `${name}: the skipped comic is up next again`);
+      const confirmed = doneResultNode(h);
+      assert.equal(confirmed.childNodes[0].textContent, 'Put Issue Two back in line.', name);
+      assert.equal(confirmed.childNodes.length, 1, `${name}: the confirmation offers nothing to press twice`);
+      assert.equal(nextAfter(h.nodes.heroPrimaryActions), confirmed, `${name}: under the commands`);
+      assert.equal(globalThis.document.activeElement, h.nodes.btnHeroDone, `${name}: focus is not left on a removed button`);
+      assert.deepEqual(h.calls.announce, ['Skipped Issue Two.', 'Put Issue Two back in line.'], name);
+
+      const undone = savedContent(h);
+      skip.undo.fire('click');
+      assert.equal(savedContent(h), undone, `${name}: the stale Undo cannot write`);
+      assert.equal(doneResultNode(h), confirmed, `${name}: the confirmation stays as it was`);
+      assert.equal(h.calls.announce.length, 2, `${name}: and nothing more is said`);
+    } finally { h.restore(); }
+  }
+});
+
+test('E2.7 any change Undo could not reverse exactly withdraws Skip\'s offer on the repaint that makes it', () => {
+  const edits = [
+    ['put back in line another way', (state) => setDeferred(state, 'list-a', 2, false)],
+    ['the skipped comic marked read', (state) => markRead(state, 2, true, 829)],
+    ['reorder', (state) => moveItem(state, 'list-a', 3, -1)],
+    ['another comic skipped', (state) => setDeferred(state, 'list-a', 3)],
+    ['list removed', (state) => deleteList(state, 'list-a')],
+    ['another list opened', (state) => setActive(state, 'list-b')],
+    ['another tab saved', null],
+  ];
+  for (const [name, edit] of edits) {
+    const h = removalHarness();
+    try {
+      const skip = pressSkip(h);
+      skip.undo.focus();
+      if (edit) {
+        h.store.update(edit);
+      } else {
+        const foreign = JSON.stringify({ writeToken: 'foreign-e27', ...exportBackup(h.state()) });
+        h.storage.map.set(KEY, foreign);
+        h.store.adoptForeignWrite(foreign);
+      }
+      assert.equal(doneResultNode(h), null, `${name}: withdrawn`);
+      assert.notEqual(globalThis.document.activeElement, skip.undo, `${name}: focus leaves the withdrawn Undo`);
+      const raw = h.storage.getItem(KEY);
+      const said = h.calls.announce.length;
+      skip.undo.fire('click');
+      assert.equal(h.storage.getItem(KEY), raw, `${name}: the withdrawn Undo cannot write`);
+      assert.equal(h.calls.announce.length, said, `${name}: and says nothing`);
+    } finally { h.restore(); }
+  }
+});
+
+test('E2.7 another tab saving under the press, or a change with no repaint, refuses Undo without writing', () => {
+  const h = removalHarness();
+  try {
+    const skip = pressSkip(h);
+    skip.undo.focus();
+    const foreign = JSON.stringify({ writeToken: 'foreign-e27', ...exportBackup(markRead(h.state(), 3, true, 829)) });
+    h.storage.map.set(KEY, foreign);
+    skip.undo.fire('click');
+    assert.equal(h.storage.getItem(KEY), foreign, 'the other tab keeps its save');
+    const refused = doneResultNode(h);
+    assert.equal(refused.childNodes[0].textContent, 'Undo is no longer available because the Reading List changed.');
+    assert.equal(refused.childNodes.length, 1, 'the refusal offers nothing to press');
+    assert.equal(h.calls.announce.at(-1), 'That change could not be saved.', 'the failed save is said once');
+  } finally { h.restore(); }
+
+  let completed = false;
+  const quiet = removalHarness({ isCompleted: () => completed });
+  try {
+    const skip = pressSkip(quiet);
+    skip.undo.focus();
+    completed = true;
+    const before = savedContent(quiet);
+    skip.undo.fire('click');
+    assert.equal(savedContent(quiet), before);
+    assert.equal(isDeferred(quiet.state(), 'list-a', 2), true);
+    assert.equal(quiet.calls.announce.at(-1), 'Undo is no longer available because the Reading List changed.',
+      'nothing else has explained it, so it is announced');
+    assert.equal(globalThis.document.activeElement, quiet.nodes.btnHeroDone, 'focus leaves the removed Undo');
+  } finally { quiet.restore(); }
+});
+
+test('E2.5 a refused Undo save keeps the comic skipped and the same offer until one succeeds', () => {
+  const h = removalHarness();
+  try {
+    const skip = pressSkip(h);
+    const skipped = savedContent(h);
+    skip.undo.focus();
+    h.storage.failWrites = 1;
+    skip.undo.fire('click');
+    assert.equal(savedContent(h), skipped, 'nothing was written');
+    assert.equal(isDeferred(h.state(), 'list-a', 2), true, 'the comic is still skipped');
+    assert.equal(doneResultNode(h), skip.result, 'the offer stands where it was');
+    assert.equal(globalThis.document.activeElement, skip.undo, 'with focus on Undo');
+    assert.equal(h.calls.announce.at(-1), 'That change could not be saved.');
+    skip.undo.fire('click');
+    assert.equal(isDeferred(h.state(), 'list-a', 2), false);
+    assert.equal(doneResultNode(h).childNodes[0].textContent, 'Put Issue Two back in line.');
+  } finally { h.restore(); }
+});
+
+test('E2.5 a row Skip, navigation and the next Done each leave no Skip offer behind', () => {
+  const h = removalHarness();
+  try {
+    let rowSkip;
+    walk(h.nodes.rows, (entry) => {
+      if (entry.dataset?.act === 'defer' && Number(entry.dataset.key) === 3) rowSkip = entry;
+    });
+    rowSkip.fire('click');
+    assert.equal(isDeferred(h.state(), 'list-a', 3), true);
+    assert.equal(doneResultNode(h), null, 'a row keeps its announcement only');
+
+    const skip = pressSkip(h);
+    h.view.retireDoneResult();
+    assert.equal(skip.result.isConnected, false, 'navigation retires it');
+    const raw = h.storage.getItem(KEY);
+    skip.undo.fire('click');
+    assert.equal(h.storage.getItem(KEY), raw, 'and its Undo cannot write');
+  } finally { h.restore(); }
+
+  const next = removalHarness();
+  try {
+    const skip = pressSkip(next);
+    pressDone(next);
+    assert.equal(skip.result.isConnected, false, 'the next Done retires the earlier Skip offer');
+    assert.equal(doneParts(next).message, 'Marked Issue Three read.');
+  } finally { next.restore(); }
 });
 
 test('UX-02 a held Enter on Done acts once, as a held D does', () => {

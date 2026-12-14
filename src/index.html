@@ -187,7 +187,7 @@
               </details>
             </div>
 
-            <p id="reader-closure-notice" class="notice notice-warn"><span id="reader-closure-text">Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.</span> <button id="reader-closure-dismiss" type="button" class="btn btn-g btn-icon notice-dismiss has-tooltip" aria-label="Dismiss reading link notice" data-tooltip="Dismiss reading link notice"><span aria-hidden="true">&times;</span></button></p>
+            <p id="reader-closure-notice" class="notice notice-warn"><span id="reader-closure-text">Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.</span> <button id="reader-closure-dismiss" type="button" class="btn btn-g btn-icon notice-dismiss has-tooltip" aria-label="Dismiss reading link notice" data-tooltip="Dismiss reading link notice"><span aria-hidden="true">&times;</span></button></p>
 
             <!-- #1412: Windows readers in Edge or Chrome are invited once to open Recap Page in its own
                  window; Firefox, Brave and Opera readers are told how. install.js decides which, if either, shows. -->
@@ -236,10 +236,10 @@
                   <p class="chero-next" id="chero-next"></p>
                   <div class="cta" id="chero-actions">
                     <div class="chero-primary-actions">
-                      <button type="button" class="btn" id="btn-chero-read">Read</button><button type="button" class="btn btn-g" id="btn-chero-done" aria-describedby="chero-done-help">Done</button><span id="chero-done-help" hidden>Mark as read and continue.</span>
+                      <button type="button" class="btn" id="btn-chero-read">Open in Marvel app</button><button type="button" class="btn btn-g" id="btn-chero-done">Mark read and go next</button>
                     </div>
                     <a href="#/read" class="btn btn-g" id="btn-chero-open">Open the list</a>
-                    <button type="button" class="btn btn-g" id="btn-chero-deferred" hidden>Review deferred</button>
+                    <button type="button" class="btn btn-g" id="btn-chero-deferred" hidden>See skipped comics</button>
                   </div>
                 </div>
               </div>
@@ -254,7 +254,8 @@
             <section class="sec" id="home-new-reader" aria-labelledby="home-new-reader-h">
               <div class="card card-static guide-copy">
                 <h2 id="home-new-reader-h">New to comics?</h2>
-                <p><a href="#/new-to-comics" class="btn primary" data-view="new-to-comics">Find a starting point
+                <p><a href="#/catalog" class="btn primary" id="home-start-timeline" data-view="catalog" hidden>Start the Modern Timeline</a>
+                <a href="#/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">Find a starting point
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#arrow-right"/></svg>
                 </a>
                 <a href="#/critics-picks" class="btn btn-g home-picks-link" data-view="critics-picks">Critic's Picks</a></p>
@@ -432,17 +433,20 @@
                     <div class="cta" id="hero-primary-actions">
                       <div id="hero-tooltip-group" data-tooltip-group>
                         <button type="button" class="btn btn-lg has-tooltip" id="btn-hero-read" data-tooltip="Keyboard shortcut: Enter" aria-keyshortcuts="Enter">
-                          Read
+                          Open in Marvel app
                         </button>
-                        <button type="button" class="btn btn-g has-tooltip" id="btn-hero-done" data-tooltip="Mark as read and continue. Keyboard shortcut: D" aria-keyshortcuts="d" aria-describedby="hero-done-help">
-                          Done
-                        </button><span id="hero-done-help" hidden>Mark as read and continue.</span>
+                        <button type="button" class="btn btn-g has-tooltip" id="btn-hero-done" data-tooltip="Keyboard shortcut: D" aria-keyshortcuts="d">
+                          Mark read and go next
+                        </button>
                       </div>
                       <div class="reading-options" id="hero-reading-options" hidden>
                         <button type="button" class="btn btn-g" id="btn-hero-reading-options" aria-expanded="false" aria-controls="hero-reading-options-list">Reading options</button>
                         <ul class="reading-options-list" id="hero-reading-options-list" hidden></ul>
                       </div>
                     </div>
+                    <!-- First-run help: shown by renderHero only while nothing in this Reading List
+                         is marked read, so it answers what the two buttons do and then goes. -->
+                    <p class="hero-first-run" id="hero-first-run" hidden>Comics open in the Marvel Comics app. When you finish one, press Mark read.</p>
                     <!-- The only progress display while a comic is up next. The ring replaces it
                          once every comic is read or deferred. -->
                     <div class="glance" id="hero-progress">
@@ -452,14 +456,14 @@
                     <dl class="facts" id="hero-facts"></dl>
                     <div class="reading-comic-actions">
                       <details class="field-disclosure action-disclosure comic-options" id="hero-more-actions">
-                        <summary>More comic actions</summary>
+                        <summary>Skip, links and more</summary>
                         <div class="cta">
-                          <button type="button" class="btn btn-g" id="btn-hero-defer">Defer for later</button>
+                          <button type="button" class="btn btn-g" id="btn-hero-defer">Skip for now</button>
                           <a class="btn btn-link" id="btn-hero-info" target="_blank" rel="noopener noreferrer">
-                            Comic page <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
+                            View on marvel.com <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
                           </a>
                           <a class="btn btn-link" id="btn-hero-summary" target="_blank" rel="noopener noreferrer" hidden>
-                            Story Summary
+                            Story summary
                           </a>
                         </div>
                       </details>
@@ -485,11 +489,11 @@
               </div>
 
               <section id="all-deferred" class="empty-state" hidden aria-labelledby="all-deferred-h">
-                <h2 id="all-deferred-h" tabindex="-1">Nothing queued</h2>
+                <h2 id="all-deferred-h" tabindex="-1">Only skipped comics left</h2>
                 <p id="all-deferred-count"></p>
-                <p>These comics are still unread. Resume a comic to put it back in normal continuation without changing its place.</p>
+                <p>Put one back in line to read it next.</p>
                 <div class="cta all-deferred-actions">
-                  <button type="button" class="btn" id="btn-review-deferred">Review deferred</button>
+                  <button type="button" class="btn" id="btn-review-deferred">See skipped comics</button>
                 </div>
               </section>
 
@@ -604,14 +608,14 @@
                 <div class="issue-reading-controls">
                   <div class="cta issue-actions">
                     <button type="button" class="btn btn-lg" id="btn-issue-read">
-                      Read
+                      Open in Marvel app
                     </button>
                     <div class="reading-options" id="issue-reading-options" hidden>
                       <button type="button" class="btn btn-g" id="btn-issue-reading-options" aria-expanded="false" aria-controls="issue-reading-options-list">Reading options</button>
                       <ul class="reading-options-list" id="issue-reading-options-list" hidden></ul>
                     </div>
                     <div class="cta" id="issue-saved-actions" hidden>
-                      <button type="button" class="btn btn-g" id="btn-issue-mark-read">Mark as read</button>
+                      <button type="button" class="btn btn-g" id="btn-issue-mark-read">Mark read</button>
                       <button type="button" class="btn btn-g" id="btn-issue-note">Add note</button>
                     </div>
                     <div id="issue-rating-root" class="issue-rating" hidden>
@@ -638,15 +642,15 @@
                   <p class="issue-focus-note" id="issue-focus-note" hidden></p>
                   <div class="cta">
                     <a class="btn btn-link" id="btn-issue-info" target="_blank" rel="noopener noreferrer">
-                      Comic page <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
+                      View on marvel.com <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
                     </a>
                     <a class="btn btn-link" id="btn-issue-summary" target="_blank" rel="noopener noreferrer" hidden>
-                      Story Summary
+                      Story summary
                     </a>
                   </div>
                   <section id="reader-link-root" class="reader-link" aria-labelledby="reader-link-heading" hidden>
                     <details class="field-disclosure action-disclosure" id="reader-link-help">
-                      <summary id="reader-link-heading">Where Read opens</summary>
+                      <summary id="reader-link-heading">Where this comic opens</summary>
                       <div class="stack">
                         <p id="reader-link-summary" class="rail-hint"></p>
                       </div>
@@ -891,6 +895,14 @@
           <section id="view-catalog" class="view" hidden aria-labelledby="catalog-h">
             <div class="head"><div class="head-left"><h1 id="catalog-h">Modern Timeline</h1></div></div>
             <div id="catalog-report" class="report"></div>
+            <!-- Shown by the catalog view once the reader has read something on the whole timeline. -->
+            <section class="timeline-next" id="catalog-next" hidden aria-labelledby="catalog-next-h">
+              <h2 id="catalog-next-h">Your next stop</h2>
+              <p class="timeline-next-stop" id="catalog-next-stop"></p>
+              <p class="timeline-next-progress" id="catalog-next-progress" hidden></p>
+              <button type="button" class="btn" id="catalog-next-go">Go to this stop</button>
+              <a href="#/browse" class="btn" id="catalog-next-browse" data-view="home" data-at="categories" hidden>Browse Reading Lists</a>
+            </section>
             <div class="timeline-follow" id="catalog-follow" hidden>
               <p class="timeline-follow-name" id="catalog-path-name"></p>
               <button type="button" class="btn btn-g" id="catalog-path-whole">Show full timeline</button>
@@ -1467,7 +1479,7 @@
               <h3>Comic details and links only</h3>
               <p class="rail-hint">
                 No comic content is stored, copied, proxied, or served. The app tracks which comics you
-                have read and links out to Marvel's own services. Read opens a comic directly in the
+                have read and links out to Marvel's own services. Open in Marvel app opens a comic directly in the
                 Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
                 Access is determined by Marvel, not this tracker.
                 Cover images load directly from Marvel's own servers, or for a
@@ -1506,7 +1518,7 @@
               <table class="keys">
                 <tbody>
                   <tr><th scope="row"><kbd>↵</kbd></th><td>Use the current comic's reader action</td></tr>
-                  <tr><th scope="row"><kbd>D</kbd></th><td id="reading-shortcut-description">Mark as read and continue. Turn off in Backup &amp; settings.</td></tr>
+                  <tr><th scope="row"><kbd>D</kbd></th><td id="reading-shortcut-description">Mark read and go next. Turn off in Backup &amp; settings.</td></tr>
                   <tr><th scope="row"><kbd>Ctrl</kbd> + <kbd>\</kbd></th><td>Collapse or expand the desktop sidebar, or show and hide Navigation on narrow screens</td></tr>
                 </tbody>
               </table>
@@ -1548,7 +1560,7 @@
                   cover art off stops them being requested at all.
                   Those are the only servers a cover is ever asked of: cover addresses from comic search
                   that point anywhere else are refused before anything is fetched.
-                  Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
+                  Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
                   Opening a comic or the website does not send your lists, notes or reading progress to Marvel.
                   Adding a comic by hand sends the words in the title box to the Marvel Fandom wiki
                   only when you press the lookup button; the wiki sees that title, but no picture is fetched.
@@ -1589,7 +1601,7 @@
                   <li><a href="#/library" data-view="library">Library</a>: see saved lists and progress.</li>
                   <li><a href="#/add" data-view="add">Search</a>: find or add comics.</li>
                   <li><a href="#/data" data-view="data">Backup &amp; settings</a>: manage your data and preferences.</li>
-                  <li>Save a list. Read opens Marvel outside the app; Done records progress. The app does not contain comics.</li>
+                  <li>Save a list. Open in Marvel app opens Marvel outside this app; Mark read and go next saves your place. The app does not contain comics.</li>
                 </ul>
               </div>
             </section>
@@ -1612,20 +1624,26 @@
             <h2 id="list-wrap-up-h" tabindex="-1">Wrap up this Reading List</h2>
             <p id="list-completion-status" class="rail-hint" hidden></p>
             <section id="list-recommendations" class="completion-recommendations" hidden aria-labelledby="list-recommendations-h">
-              <h3 id="list-recommendations-h">What to read next</h3>
+              <h3 id="list-recommendations-h">Start reading</h3>
               <p id="list-recommendation-status" class="rail-hint" role="status"></p>
               <ul id="list-suggestions" class="recommendation-grid"></ul>
               <div class="cta"><button type="button" id="btn-retry-recommendations" class="btn btn-g" hidden>Try suggestions again</button><a href="#/browse" id="btn-recommendation-browse" class="quiet">Browse Reading Lists</a></div>
             </section>
             <section id="list-similar" class="completion-recommendations" hidden aria-labelledby="list-similar-h">
-              <h3 id="list-similar-h">Suggested by genre and tone</h3>
+              <h3 id="list-similar-h">If you liked this</h3>
               <ul id="list-similar-suggestions" class="recommendation-grid"></ul>
             </section>
+            <p id="list-timeline-back" class="completion-back" hidden><a href="#/catalog" id="btn-back-to-timeline" class="btn btn-g">Back to the Timeline</a></p>
             <div class="cta completion-actions">
-              <button type="button" id="btn-complete-list" class="quiet completion-mark" aria-describedby="list-completion-status">Mark as Completed</button>
+              <button type="button" id="btn-complete-list" class="quiet completion-mark" aria-describedby="list-completion-status">Mark as completed</button>
               <button type="button" id="btn-reopen-list" class="btn btn-g" hidden>Reopen list</button>
-              <a href="#/completed" id="btn-completed-lists" class="btn btn-g">Completed lists</a>
-              <button type="button" id="btn-list-feedback-guide" class="quiet" hidden>Report a list problem</button>
+              <details id="list-wrap-up-more" class="field-disclosure action-disclosure completion-more">
+                <summary>More</summary>
+                <div class="cta">
+                  <a href="#/completed" id="btn-completed-lists" class="btn btn-g">Completed lists</a>
+                  <button type="button" id="btn-list-feedback-guide" class="quiet" hidden>Report a list problem</button>
+                </div>
+              </details>
             </div>
             <fieldset id="list-enjoyment" class="completion-enjoyment" hidden>
               <legend class="visually-hidden">Enjoyment</legend>

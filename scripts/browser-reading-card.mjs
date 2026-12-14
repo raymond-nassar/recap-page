@@ -136,7 +136,7 @@ export const readingCardFocus = {
         options.outsideHero && !options.withoutComingUp.comingUp && options.withoutComingUp.placed
           && options.withoutComingUp.belowCard, JSON.stringify(options));
       t.check(`${pass.name}: Reading List options and More comic actions have distinct names`,
-        options.label === 'Reading List options' && options.comicLabel === 'More comic actions', JSON.stringify(options));
+        options.label === 'Reading List options' && options.comicLabel === 'Skip, links and more', JSON.stringify(options));
       if (pass.width === 1280) {
         const openOptions = await page.evaluate(() => {
           const details = document.querySelector('#list-actions');
@@ -414,8 +414,10 @@ export const readingCardPoster = {
               && opened.art >= 96,
             JSON.stringify(opened));
           if (width <= 700) {
-            t.check(`${name}: Read and Done open side by side in one row`,
-              opened.rows[0] === opened.rows[1], JSON.stringify(opened));
+            // The owner's 2026-12-13 decision: every phone here is narrower than the approved labels
+            // need for one row, so Read and Done open on full-width lines of their own.
+            t.check(`${name}: Read and Done open stacked, each on its own line`,
+              opened.rows[0] < opened.rows[1], JSON.stringify(opened));
           }
         }
         if (width === 375 && height === 667 && !text) {
@@ -615,7 +617,7 @@ function offerState(page) {
   });
 }
 
-async function checkPhoneUndo(page, t, { width, height, note = '', reduced = false, clearance = 8, opensClear = false }) {
+async function checkPhoneUndo(page, t, { width, height, note = '', reduced = false, clearance = 8 }) {
   await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: reduced ? 'reduce' : 'no-preference' }]);
   const clean = await setup(page, { width, height, theme: 'dark', note, touch: true });
   const name = `${width}x${height}${note ? ' with a list note' : ''}${reduced ? ' with reduced motion' : ''}`;
@@ -625,7 +627,7 @@ async function checkPhoneUndo(page, t, { width, height, note = '', reduced = fal
   if (before.reached) await page.touchscreen.tap(before.x, before.y);
   await settle(page);
   const offered = await offerState(page);
-  const covered = clearance === 8 && !opensClear;
+  const covered = clearance === 8;
   const expectedScroll = offered.inserted
     ? Math.max(0, offered.inserted.bottom - (height - offered.inserted.padding)) : 0;
   const minimal = offered.calls.length === 1 && offered.calls[0].options?.block === 'nearest'
@@ -659,9 +661,10 @@ export const readingCardUndo = {
     page.on('pageerror', (error) => errors.push(error.message));
     for (const [width, height] of phoneSizes) {
       for (const note of ['', 'Read the Avengers issues first.']) {
-        // This fixture has no second reading destination, so only the two shortest profiles
-        // still cover the offer without a Reading options row above Done.
-        await checkPhoneUndo(page, t, { width, height, note, opensClear: height > 800 });
+        // Every profile covers the offer now: the two-line Open in Marvel app and Mark read and go
+        // next labels made the shared row 84px tall at 390px, and the offer's bottom moved from
+        // 765 to 794 against a bar at 789. The uncovered case is reading-card-undo-still's.
+        await checkPhoneUndo(page, t, { width, height, note });
       }
     }
     await checkPhoneUndo(page, t, { width: 360, height: 800, reduced: true });
@@ -782,3 +785,121 @@ export const readingCardMutations = [
     ),
   },
 ];
+
+// The owner's decision of 2026-12-13: on a narrow phone "Open in Marvel app" and "Mark read and go
+// next" each take a full-width line of their own, one line tall, instead of sharing one row and
+// wrapping. The switch is the labels' own one-line width against half the row, so it is measured
+// here rather than written down: at default text in Edge the pair stacks below a 434.7px row, about a
+// 501px window, so 500 stacks and 520 keeps today's row of two equal halves.
+const androidPhoneSheet = readFileSync(new URL('../packaging/android/web/mobile.css', import.meta.url), 'utf8');
+
+function heroActions(page) {
+  return page.evaluate(() => {
+    const row = document.querySelector('#hero-primary-actions');
+    const style = getComputedStyle(row);
+    const inner = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    const rail = document.querySelector('.rail-header');
+    const bar = rail.getBoundingClientRect();
+    const barred = getComputedStyle(rail).position === 'fixed' && bar.top > innerHeight / 2;
+    const button = (selector) => {
+      const node = document.querySelector(selector);
+      const rect = node.getBoundingClientRect();
+      const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+      const tops = new Set();
+      let split = false;
+      while (walker.nextNode()) {
+        for (const match of walker.currentNode.textContent.matchAll(/\S+/g)) {
+          const range = document.createRange();
+          range.setStart(walker.currentNode, match.index);
+          range.setEnd(walker.currentNode, match.index + match[0].length);
+          const rects = [...range.getClientRects()].filter((box) => box.width && box.height);
+          if (rects.length !== 1) split = true;
+          for (const box of rects) tops.add(Math.round(box.top));
+        }
+      }
+      const borders = getComputedStyle(node);
+      return { left: rect.left, top: rect.top, bottom: rect.bottom, width: rect.width, height: rect.height,
+        lines: tops.size, split, border: borders.borderTopStyle !== 'none' && parseFloat(borders.borderTopWidth) > 0
+          && borders.borderTopColor !== 'rgba(0, 0, 0, 0)' };
+    };
+    return { inner, gap: parseFloat(style.columnGap), read: button('#btn-hero-read'), done: button('#btn-hero-done'),
+      fold: barred ? innerHeight - bar.height : innerHeight, scrollY,
+      overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1 };
+  });
+}
+
+export const readingCardStack = {
+  id: 'reading-card-stack',
+  title: 'on a narrow phone Open in Marvel app and Mark read and go next each take one full-width line',
+  async run(page, t) {
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    const stacked = (m) => m.done.top >= m.read.bottom - 0.5 && Math.abs(m.read.left - m.done.left) < 0.5
+      && [m.read, m.done].every((b) => Math.abs(b.width - m.inner) <= 1);
+    for (const pass of [
+      { width: 360, height: 800 }, { width: 375, height: 667 }, { width: 390, height: 844 },
+      { width: 500, height: 844 }, { width: 390, height: 844, forced: true },
+      { width: 390, height: 844, text: '200%' }, { width: 360, height: 800, android: true },
+    ]) {
+      const name = `${pass.width}x${pass.height}${pass.text ? ` at ${pass.text} text` : ''}${pass.forced ? ' in forced colors' : ''}${pass.android ? ' with the Android phone stylesheet' : ''}`;
+      if (pass.forced) await page.emulateMediaFeatures([{ name: 'forced-colors', value: 'active' }]);
+      const undo = await setup(page, { ...pass, theme: 'dark' });
+      // Adopted rather than added as a style element, which the page's content policy refuses.
+      if (pass.android) await page.evaluate((css) => { const sheet = new CSSStyleSheet(); sheet.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet]; }, androidPhoneSheet);
+      await settle(page);
+      const m = await heroActions(page);
+      t.check(`${name}: the two actions stack, each on a full-width line`, stacked(m) && !m.overflow, JSON.stringify(m));
+      if (pass.android) {
+        t.check(`${name}: the Android sheet is in force, with its own 16px body text`,
+          await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--t-body').trim() === '16px'));
+      }
+      t.check(`${name}: no action word is split or pushed outside its button`,
+        !m.read.split && !m.done.split, JSON.stringify(m));
+      if (!pass.text) {
+        t.check(`${name}: each action is one line tall`, m.read.lines === 1 && m.done.lines === 1, JSON.stringify(m));
+      }
+      if (!pass.text && pass.width < 500) {
+        t.check(`${name}: Mark read and go next opens above the bottom bar`,
+          m.scrollY === 0 && m.done.bottom <= m.fold, JSON.stringify(m));
+      }
+      if (pass.forced) {
+        t.check(`${name}: both actions keep a visible edge`, m.read.border && m.done.border, JSON.stringify(m));
+      }
+      if (pass.width === 375) {
+        // The shortest phone here: each control in the action area is reachable by keyboard focus and
+        // by touch, and the end of the reading view still scrolls clear of the bottom bar.
+        for (const selector of ['#btn-hero-read', '#btn-hero-done', '#hero-more-actions > summary']) {
+          await page.focus(selector);
+          await settle(page);
+          const seen = await page.evaluate((target) => {
+            const node = document.querySelector(target);
+            const rect = node.getBoundingClientRect();
+            const rail = document.querySelector('.rail-header').getBoundingClientRect();
+            const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+            return { focused: document.activeElement === node, top: rect.top, bottom: rect.bottom, fold: rail.top,
+              hit: node === hit || node.contains(hit) };
+          }, selector);
+          t.check(`${name}: ${selector} takes focus in view and answers a tap`,
+            seen.focused && seen.hit && seen.top >= 0 && seen.bottom <= seen.fold, JSON.stringify(seen));
+        }
+        const end = await page.evaluate(() => {
+          window.scrollTo(0, document.documentElement.scrollHeight);
+          const view = document.querySelector('#view-read');
+          const last = [...view.querySelectorAll('*')].filter((node) => node.checkVisibility() && node.getBoundingClientRect().height > 0).at(-1);
+          return { bottom: last.getBoundingClientRect().bottom, fold: document.querySelector('.rail-header').getBoundingClientRect().top };
+        });
+        t.check(`${name}: the end of the reading view scrolls clear of the bottom bar`, end.bottom <= end.fold + 1, JSON.stringify(end));
+      }
+      await undo();
+      if (pass.forced) await page.emulateMediaFeatures([]);
+    }
+    const undo = await setup(page, { width: 520, height: 844, theme: 'dark' });
+    const wide = await heroActions(page);
+    t.check('520x844, just above the switch: the actions keep one row of two equal halves, each one line',
+      Math.abs(wide.read.top - wide.done.top) < 0.5 && Math.abs(wide.read.width - wide.done.width) < 0.5
+        && Math.abs(wide.read.width * 2 + wide.gap - wide.inner) <= 1 && wide.read.lines === 1 && wide.done.lines === 1,
+      JSON.stringify(wide));
+    await undo();
+    t.check('the stacking passes raise no page errors', errors.length === 0, errors.join(' / '));
+  },
+};

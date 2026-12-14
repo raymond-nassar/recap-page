@@ -55,13 +55,32 @@ function storyStep(state, story, saved, isCompleted) {
   const own = list ? saved.get(list.id) : null;
   const key = list ? catalogEntryKey(list) : story?.key ?? null;
   const name = list?.name ?? story?.name ?? own?.name ?? 'Reading List';
-  if (!own) return { key, name, done: false };
+  if (!own) return { key, name, done: false, read: 0, total: 0 };
   const progress = listProgress(state, own.id);
   return {
     key,
     name,
     done: Boolean(isCompleted(state, own.id)) || completionState(progress.read, progress.total) === 'done',
+    read: progress.read,
+    total: progress.total,
   };
+}
+
+// Every stop on the whole timeline with its number and how far the reader is through it. A stop's
+// number is its place in the canonical order, the order the position above counts, so the Continue
+// bar, the cards and "You are here" can never disagree. The number goes on the stop's first reading,
+// which is always drawn in order. A stop with a second reading drawn as its own card, as Civil War
+// has, keeps its status on whichever reading the reader follows, the card "You are here" marks.
+export function timelineStops(state, stories, { isCompleted = () => false } = {}) {
+  const saved = savedByCatalog(state);
+  return (Array.isArray(stories) ? stories : []).map((story, index) => {
+    const first = story?.lists?.[0];
+    return {
+      number: index + 1,
+      numberKey: first ? catalogEntryKey(first) : story?.key ?? null,
+      ...storyStep(state, story, saved, isCompleted),
+    };
+  });
 }
 
 export function modernTimelinePosition(state, stories, { dropped = 0, isCompleted = () => false } = {}) {
@@ -149,6 +168,9 @@ export function createCatalogView({
   let announceTimer = null;
   let followFirst = false;
   let stopOpener = null;
+  // One-shot, set by Back to the Timeline and taken by the very next Timeline render, which that
+  // button starts at once, so it can never move focus on a later visit.
+  let landOnStop = false;
   let timelineContext = null;
   let timelinePendingGeneration = null;
   let timelinePositionSignature = null;
@@ -233,6 +255,11 @@ export function createCatalogView({
     // place stays on the card the stop has rather than reading as hidden by a search (#897).
     const drawn = position.kind === 'current' ? context.drawn?.get(position.stop) : null;
     if (drawn) position = { ...position, storyKey: drawn.key, storyName: drawn.title };
+    // Painted on every call, before the signature check: a comic read inside the current stop moves
+    // its "2 of 5 read" without moving the position, and the position's signature cannot see that.
+    const stops = context.follow ? [] : timelineStops(getState(), context.stories, { isCompleted });
+    presentation.paintTimelineStops?.(context.root, stops);
+    paintNextStop(context.follow ? null : position, stops);
     const signature = timelineSignature(position, context);
     const message = timelinePositionMessage(position, context);
     if (announceChange && signature === timelinePositionSignature) {
@@ -281,6 +308,52 @@ export function createCatalogView({
   function refreshProgress() {
     if (!isCurrent('catalog') || !timelineContext || timelinePendingGeneration !== null) return false;
     return paintTimelineContext(timelineContext, { announceChange: true }).changed;
+  }
+
+  // The Continue bar under the heading: where the reader goes next on the whole timeline. It shows
+  // only once the reader has read something on it, because a first-time reader's way in is the
+  // setup card, and a followed path numbers its own stops. It is not a live region: "You are here"
+  // and the announcer already say the same thing to a screen reader.
+  function paintNextStop(position, stops) {
+    const nodes = elements.next?.();
+    if (!nodes?.section) return;
+    const complete = position?.kind === 'complete' && position.total > 0;
+    const stop = position?.kind === 'current' ? stops[position.completed] : null;
+    const started = stops.some((entry) => entry.done || entry.read > 0);
+    nodes.section.hidden = !started || (!complete && !stop);
+    if (nodes.section.hidden) return;
+    nodes.section.classList.toggle('is-complete', complete);
+    nodes.heading.textContent = complete ? 'You have read every stop so far.' : 'Your next stop';
+    nodes.stop.hidden = complete;
+    nodes.go.hidden = complete;
+    if (nodes.browse) nodes.browse.hidden = !complete;
+    nodes.progress.hidden = complete;
+    if (complete) return;
+    nodes.stop.textContent = `Stop ${stop.number} of ${position.total}: ${position.storyName}`;
+    // The line keeps its place while empty, so progress changing in another tab never shifts the
+    // stops below the bar; measured here it moved the page by one line (22 pixels) otherwise.
+    nodes.progress.classList.toggle('is-empty', !(stop.read > 0));
+    nodes.progress.textContent = `${stop.read} of ${stop.total} read`;
+  }
+
+  function hideNextStop() {
+    const section = elements.next?.()?.section;
+    if (section) section.hidden = true;
+  }
+
+  // The stop the bar names is the card "You are here" marks. When a search or filter has hidden it,
+  // the narrowing is let go first, as the note beside a hidden stop offers.
+  async function goToCurrentStop() {
+    const results = elements.shelf('catalog').results;
+    const target = results.querySelector('[aria-current="step"] .catalog-card-preview')
+      ?? results.querySelector('[aria-current="step"]');
+    if (!target) {
+      await showFullTimeline();
+      return;
+    }
+    const still = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    target.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' });
+    target.focus({ preventScroll: true });
   }
 
   function narrowingLabel(key, lists, state) {
@@ -516,6 +589,8 @@ export function createCatalogView({
     // Taken by this render alone, so a later one, for a search typed meanwhile, cannot move focus.
     const opener = key === 'catalog' ? stopOpener : null;
     if (key === 'catalog') stopOpener = null;
+    const land = key === 'catalog' && landOnStop;
+    if (key === 'catalog') landOnStop = false;
     nodes.results.replaceChildren(el('p', { class: 'rail-hint', text: 'Loading the catalog…' }));
     presentation.setSetupGuideVisibility?.(key, false);
     clearLoadNotice();
@@ -530,6 +605,7 @@ export function createCatalogView({
         timelineContext = null;
         timelinePendingGeneration = null;
         paintSectionJump([]);
+        hideNextStop();
       }
       nodes.results.replaceChildren();
       nodes.filters.hidden = true;
@@ -793,6 +869,7 @@ export function createCatalogView({
       })
       : null;
     if (cards && opener) restoreStopOpener(opener, followed, cards);
+    if (land && current() && position?.position?.kind === 'current') await goToCurrentStop();
     if (!catalog.dropped) {
       const where = narrowingLabel(key, mine, state);
       const match = state.query ? ` matching “${state.query}”` : '';
@@ -817,6 +894,7 @@ export function createCatalogView({
       void render(key);
     });
     const follow = key === 'catalog' ? elements.follow?.() : null;
+    if (key === 'catalog') elements.next?.()?.go?.addEventListener('click', () => void goToCurrentStop());
     // Back to the whole timeline from a path an address followed. A search or filter chosen for the
     // path is let go with it, since it was not chosen for the timeline, and focus lands on the jump
     // that replaced the path so the button pressed is not lost with the panel it sat in.
@@ -887,6 +965,7 @@ export function createCatalogView({
 
   return {
     followedPath: () => stateByShelf.get('catalog').path,
+    landOnCurrentStop: () => { landOnStop = true; },
     refreshProgress,
     render,
     setFollowedPath,

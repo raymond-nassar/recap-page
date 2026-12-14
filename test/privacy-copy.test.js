@@ -191,7 +191,7 @@ test('every surface that makes the privacy claim keeps the promises and names th
       for (const [what, said] of state === 'on' ? [...REQUESTS, ...CLOUD_REQUESTS] : REQUESTS) {
         assert.match(text, said, `${at} promises without saying ${what}, which is the absolute`);
       }
-      assert.ok(text.includes('Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'), `${at} must distinguish the two reading actions`);
+      assert.ok(text.includes('Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'), `${at} must distinguish the two reading actions`);
       assert.ok(text.includes('Opening a comic or the website does not send your lists, notes or reading progress to Marvel.'), `${at} must say what those actions do not send`);
       assert.doesNotMatch(text, /web reader|missing reader link|December 7, 2026/i,
         `${at} still describes the retired reader behavior`);
@@ -220,8 +220,8 @@ test('release documents explain optional backup and retain the other request dis
   // a lookup, and the retired web reader and its lookup are no longer described as current.
   const releasedReaderRequests = [
     [
-      'Read opens the general Marvel Comics website without a reader-link lookup',
-      /Read[\s\S]{0,300}general Marvel Comics\s+website,?\s+without (?:looking up a reader link|a reader-link lookup)/i,
+      'Find on Marvel Comics opens the general Marvel Comics website without a reader-link lookup',
+      /Find on Marvel Comics[\s\S]{0,300}general Marvel Comics\s+website,?\s+without (?:looking up a reader link|a reader-link lookup)/i,
     ],
   ];
   for (const [where, text] of releaseDocuments()) {

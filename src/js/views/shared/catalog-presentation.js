@@ -235,6 +235,16 @@ export function createCatalogPresentation({
         ? { href: previewHref, dataset: { ...previewData, previewId: list.id } }
         : { type: 'button', dataset: previewData, onclick: () => onPreview(list) }),
     }, el('span', { id: titleId, text: title }));
+    // The title alone did not read as a control to readers scanning for buttons (E4.9), so the card
+    // also offers Preview beside its Add or Open. It previews exactly what the title does, through the
+    // same route or handler, and keeps the title's data-act so a Back to this stop still finds a Preview.
+    const previewAction = el(previewHref ? 'a' : 'button', {
+      class: 'btn btn-g catalog-card-preview-action',
+      'aria-label': `Preview ${title}`,
+      ...(previewHref
+        ? { href: previewHref, dataset: { ...previewData, previewId: list.id } }
+        : { type: 'button', dataset: previewData, onclick: () => onPreview(list) }),
+    }, 'Preview');
     return el('article', {
       class: 'catalog-card',
       dataset: { story: story.key, year: year ?? '' },
@@ -258,7 +268,7 @@ export function createCatalogPresentation({
           ...(source ? [el('div', { class: 'result-source' }, [source])] : []),
         ]),
       ]),
-      el('div', { class: 'catalog-card-actions' }, primaryButton(list, reportTarget)),
+      el('div', { class: 'catalog-card-actions' }, [primaryButton(list, reportTarget), previewAction]),
     ]);
   }
 
@@ -443,6 +453,39 @@ export function createCatalogPresentation({
     }
 
     if (position.kind === 'unavailable') root.prepend(status('unavailable', message));
+  }
+
+  // Each stop's number and, once the reader has started it, a word for how far they are: "Read" with
+  // a check, or "2 of 5 read". An unstarted stop says nothing, so two hundred cards do not repeat
+  // "Not started", and the number stays fixed under a search, so "Stop 12" means one stop everywhere.
+  function paintTimelineStops(root, stops) {
+    if (!root) return;
+    for (const line of root.querySelectorAll('[data-timeline-stop]')) line.remove();
+    if (!stops?.length) return;
+    const cards = new Map();
+    for (const card of root.querySelectorAll('.catalog-card')) {
+      if (!cards.has(card.dataset.story)) cards.set(card.dataset.story, card);
+    }
+    const line = (card) => {
+      const text = card.querySelector('.catalog-card-text') ?? card;
+      let found = text.querySelector(':scope > [data-timeline-stop]');
+      if (!found) {
+        found = el('p', { class: 'timeline-stop', dataset: { timelineStop: '' } });
+        text.prepend(found);
+      }
+      return found;
+    };
+    for (const stop of stops) {
+      const numbered = cards.get(stop.numberKey);
+      if (numbered) line(numbered).append(el('span', { class: 'timeline-stop-number', text: `Stop ${stop.number}` }));
+      const followed = cards.get(stop.key);
+      if (!followed || (!stop.done && !(stop.read > 0))) continue;
+      line(followed).append(stop.done
+        ? el('span', { class: 'timeline-stop-status is-read' }, [
+          ...(createIcon ? [createIcon('check', 'gi')] : []), 'Read',
+        ])
+        : el('span', { class: 'timeline-stop-status', text: `${stop.read} of ${stop.total} read` }));
+    }
   }
 
   function shelfSectionHead(section, {
@@ -659,6 +702,7 @@ export function createCatalogPresentation({
     ensureSetupGuideFeature,
     setSetupGuideVisibility,
     paintTimelinePosition,
+    paintTimelineStops,
     placementCard,
     renderTimelineSections,
     resolver,

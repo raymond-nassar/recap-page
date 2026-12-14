@@ -203,6 +203,9 @@ try {
         dispatchEvent(new StorageEvent('storage', { key, oldValue, newValue }));
       }, fixture, KEY);
       await page.waitForSelector('#list-wrap-up:not([hidden])');
+      // With a card to start, Browse Reading Lists waits in the wrap-up's More.
+      await page.waitForFunction(() => !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
+      await page.$eval('#list-wrap-up-more', (node) => { node.open = true; });
       await click(page, '#btn-recommendation-browse');
       await page.waitForSelector('#view-home:not([hidden])');
       check(await page.evaluate(() => location.hash.startsWith('#/browse') && document.activeElement?.id === 'home-cat-h'),

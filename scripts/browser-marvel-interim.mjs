@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
 
-const APPROVED_NOTICE = 'Read opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
+const APPROVED_NOTICE = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
 
 export async function dismissClosureNotice(page, t, { seedFixtureState, click, savedStateDifference }) {
   await localClock(page);
@@ -299,9 +299,9 @@ async function singlePlaceReadingOptions(page, t, { listId, unlinkedId }) {
   const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
   t.check('a comic with only its app link shows Read and no Reading options in the hero',
     await page.evaluate(() => document.querySelector('#hero-reading-options').hidden
-      && document.querySelector('#btn-hero-read').textContent === 'Read'
+      && document.querySelector('#btn-hero-read').textContent === 'Open in Marvel app'
       && document.querySelector('#btn-hero-read').getAttribute('aria-label')
-        === 'Read Linked browser fixture in the Marvel Comics app'));
+        === 'Open in Marvel app: Linked browser fixture'));
   await page.$eval('#btn-hero-read', (node) => node.click());
   t.check('hero Read opens the bundled viewer in a fresh window',
     await page.evaluate(() => {
@@ -354,7 +354,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
   await page.keyboard.press('Tab');
   t.check('hero Tab reaches the named Marvel Comics app choice',
     await page.evaluate((title) => document.activeElement?.dataset.readingOption === 'app'
-      && document.activeElement.getAttribute('aria-label') === `Read ${title} in the Marvel Comics app`, title));
+      && document.activeElement.getAttribute('aria-label') === `Marvel Comics app: ${title}`, title));
   await page.keyboard.press('Enter');
   t.check('hero app choice opens the bundled viewer in a fresh window',
     await page.evaluate(() => {
@@ -388,6 +388,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
       return {
         viewport: innerWidth, page: document.documentElement.scrollWidth,
         paired: Math.abs(read.top - done.top) < 1,
+        sameRow: read.top < done.bottom && done.top < read.bottom,
         followsPair: options.top >= Math.max(read.bottom, done.bottom) - 1,
         besidePair: options.left >= done.right && options.top < Math.min(read.bottom, done.bottom)
           && options.bottom > Math.max(read.top, done.top),
@@ -399,7 +400,9 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
     });
     t.check(`hero options fit at ${width}px and follow Read and Done on phones`,
       geometry.controls.length === 4 && geometry.page <= geometry.viewport
-        && (width > 700 ? geometry.besidePair : geometry.followsPair && (width < 360 || geometry.paired))
+        // Phones this narrow stack Open in Marvel app and Mark read and go next on lines of their
+        // own (owner, 2026-12-13): both labels side by side need about 435px of row.
+        && (width > 700 ? geometry.sameRow && (geometry.besidePair || geometry.followsPair) : geometry.followsPair && !geometry.sameRow)
         && geometry.controls.every((node) => node.height >= geometry.minimum && node.scroll <= node.client),
       JSON.stringify(geometry));
     await page.$eval(heroToggle, (node) => node.click());
@@ -427,7 +430,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
   await page.keyboard.press('Tab');
   t.check('row Tab reaches the comic-specific app choice',
     await page.evaluate((title) => document.activeElement?.dataset.readingOption === 'app'
-      && document.activeElement.getAttribute('aria-label') === `Read ${title} in the Marvel Comics app`, title));
+      && document.activeElement.getAttribute('aria-label') === `Marvel Comics app: ${title}`, title));
   await page.evaluate(() => {
     window.__marvelClock = new Date(2026, 11, 5, 12).getTime();
     dispatchEvent(new Event('focus'));
@@ -541,7 +544,7 @@ export async function linkedReadingOptions(page, t, { listId, sourceIssueId }) {
   await page.keyboard.press('Tab');
   t.check('Tab reaches the first option with a comic-specific accessible name',
     await page.evaluate(() => document.activeElement?.dataset.readingOption === 'app'
-      && document.activeElement.getAttribute('aria-label') === 'Read Asgardians fixture in the Marvel Comics app'));
+      && document.activeElement.getAttribute('aria-label') === 'Marvel Comics app: Asgardians fixture'));
   await page.keyboard.press('Escape');
   t.check('Escape closes Reading options and returns focus to its button',
     await page.evaluate(() => document.querySelector('#issue-reading-options-list').hidden
@@ -789,7 +792,7 @@ export async function manualLinkFeedback(page, t, { addByHand, manualReport, rea
     after?.issues?.['52447']?.url.includes('/comics/issue/52447')
       && after.issues['52447'].digitalId == null, JSON.stringify(after?.issues?.['52447']));
   t.check('the saved linked comic receives the app explanation instead of the older reference note',
-    linkedReport.includes('Read opens this comic in the Marvel Comics app. It does not mark the comic read.')
+    linkedReport.includes('Open in Marvel app opens this comic in the Marvel Comics app. It does not mark the comic read.')
       && !linkedReport.includes('Read uses the recorded comic reference.'), linkedReport);
   t.check('adding the linked comic does not change read markers or availability overrides',
     JSON.stringify(after?.read ?? {}) === JSON.stringify(before?.read ?? {})
@@ -800,7 +803,7 @@ export async function manualLinkFeedback(page, t, { addByHand, manualReport, rea
   const unlinked = await readState(page);
   t.check('an unlinked comic details URL still saves without a Read explanation',
     Boolean(unlinked?.issues?.['129648']) && unlinkedReport.includes('Added')
-      && !unlinkedReport.includes('Read opens this comic')
+      && !unlinkedReport.includes('Open in Marvel app opens this comic')
       && !unlinkedReport.includes('Read uses the recorded comic reference.'), unlinkedReport);
 }
 

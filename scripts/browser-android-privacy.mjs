@@ -144,6 +144,7 @@ try {
       && !globalThis.document.querySelector('#btn-reopen-list').disabled);
     const historyBefore = await page.evaluate((key) => localStorage.getItem(key), LIST_HISTORY_KEY);
     checkFeedback(JSON.parse(historyBefore).records[0].rating === null, `${width}px no rating is required to report`);
+    await page.$eval('#list-wrap-up-more', (node) => { node.open = true; });
     await page.$eval('#btn-list-feedback-guide', (node) => node.click());
     await page.waitForSelector('#list-feedback[open]');
     const feedback = await page.$eval('#list-feedback', (node) => {

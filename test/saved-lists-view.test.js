@@ -83,12 +83,12 @@ test('completed-list presentation overrides status and details without falsifyin
     summary: () => '1 completed list',
   });
   const button = target.results.children[0].children[0];
-  assert.equal(pieces(button)[3].props.text, '1 / 2. 1 deferred');
+  assert.equal(pieces(button)[3].props.text, '1 / 2. 1 skipped');
   assert.equal(pieces(button)[4].props.text, 'Completed');
   assert.equal(pieces(button)[5].props.text, 'Enjoyed. Completed today');
   // #905: the tile's text in the order it is shown, then what the count means.
   assert.equal(button.props['aria-label'],
-    'First list. 1 / 2. 1 deferred. Completed. Enjoyed. Completed today. 1 of 2 comics read. Open this list.');
+    'First list. 1 / 2. 1 skipped. Completed. Enjoyed. Completed today. 1 of 2 comics read. Open this list.');
   assert.equal(target.head.note.textContent, '1 completed list');
 });
 

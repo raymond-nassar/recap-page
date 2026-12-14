@@ -4,12 +4,12 @@ export const MARVEL_COMICS_URL = 'https://www.marvelcomicsapp.com/';
 // Comics app link opens that comic; any other comic opens the Marvel Comics website, never a
 // prefilled search or a guessed issue. The date arguments are kept so older callers still work.
 export function readerAction(_now = new Date(), { app = false } = {}) {
-  return app ? 'Read' : 'Find on Marvel Comics';
+  return app ? 'Open in Marvel app' : 'Find on Marvel Comics';
 }
 
-// Wording approved by the owner for #1601, byte for byte, apostrophe included.
+// Wording approved by the owner on 2026-12-13, byte for byte, apostrophe included.
 export function readerClosureNotice() {
-  return 'Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
+  return 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
 }
 
 export function readerDestination() {
@@ -20,10 +20,10 @@ export function readerContext(title) {
   return `Marvel Comics website to find ${title} (not a single-comic link)`;
 }
 
-// The whole accessible name of a Read control. The app form names its destination; the website
-// form adds context after the approved action label.
+// The whole accessible name of a reader control. Both forms begin with the visible label, so a
+// speech-input user can say what they see; the website form adds context after it.
 export function readerName(title, _now = new Date(), { app = false } = {}) {
-  return app ? `Read ${title} in the Marvel Comics app`
+  return app ? `Open in Marvel app: ${title}`
     : `Find on Marvel Comics: ${readerContext(title)}`;
 }
 

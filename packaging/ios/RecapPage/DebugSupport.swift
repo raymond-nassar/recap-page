@@ -257,6 +257,8 @@ enum DebugSupport {
         ['pointercancel', true, true, '/js/lib/pressFeedback.js', 'wirePressFeedback'],
         ['contextmenu', true, true, '/js/lib/pressFeedback.js', 'wirePressFeedback'],
         ['keydown', false, null, '/js/main.js', 'wireSidebar'],
+        ['pointerdown', true, true, '/js/main.js', 'wireAppTooltips'],
+        ['keydown', true, true, '/js/main.js', 'wireAppTooltips'],
         ['keydown', false, null, '/js/views/reading.js', 'wireShortcuts'],
       ].map(([type, capture, passive, script, enclosingFunction]) =>
         identity({ type, target: 'document', capture, passive, once: false, script, enclosingFunction })).sort();

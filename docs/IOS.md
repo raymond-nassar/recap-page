@@ -81,7 +81,7 @@ shared `--target` token for a 44-point hit region, and the standalone Read links
 and hides its presentation-only text wrapper from assistive technology, so the link target is not
 represented by a smaller nested text element. First-run Home no longer has its own Start with
 Modern Timeline and Search links. A first-time reader is offered the Modern Timeline category tile,
-marked Marvel Knights to Present Day, and the Search link in the navigation. The tile's name comes from
+marked Recommended start here, and the Search link in the navigation. The tile's name comes from
 the app's own label rather than from this native naming, whose list still names the two removed
 Home links and does not include category tiles. The empty-Home native scenario checks, at the
 default and largest text sizes, that each of the two targets has its full name, is at least 44
@@ -155,10 +155,10 @@ This exception applies only to `aria-describedby` and `aria-labelledby`. A neste
 `for` association always rejects text, even when its checkbox or input is hidden. The mandatory
 native no-op tap and every other guard condition remain unchanged.
 
-Document and window are checked separately against an exact reviewed inventory of twenty handlers,
+Document and window are checked separately against an exact reviewed inventory of twenty-two handlers,
 all on document and none on window. The inventory pins event type, target, capture, passive and once
-options, script URL and enclosing registering function, not line or column. It contains rated-comics'
-capture pointerdown, keydown and touchmove; mobile-ui's and cloud activity's capture pointerdown and keydown;
+options, script URL and enclosing registering function, not line or column. It holds rated-comics' capture
+pointerdown, keydown and touchmove; mobile-ui's, cloud activity's and key hints' capture pointerdown and keydown;
 home-updates' capture keydown and bubbling pointerdown; tooltips' capture keydown and bubbling
 pointerover, pointerout and pointermove; press feedback's passive capture pointerdown, pointermove,
 pointerup, pointercancel and contextmenu; and the sidebar and reading shortcuts' bubbling keydown

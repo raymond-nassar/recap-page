@@ -304,9 +304,11 @@ body:has(#android-list-sheet[open], #android-spotlight-sheet[open], #more-sheet[
   #view-read > .head { row-gap: 0; }
 }
 
-/* WebView scales text but not rem, so the phone row needs its content minimum to keep words whole. */
+/* WebView scales text but not rem. The shared phone rule's fit-content minimum is measured from that
+   scaled text, so a label too wide for half the row moves the pair onto full-width lines of their own
+   rather than splitting a word (the owner's choice of 2026-12-13 for narrow phones). */
 @media (max-width: 700px) {
-  #hero-tooltip-group > .btn { min-width: auto; overflow-wrap: normal; }
+  #hero-tooltip-group > .btn { overflow-wrap: normal; }
 }
 
 /* On a short landscape viewport, a wrapping sticky filter can cover most of the reading area. */

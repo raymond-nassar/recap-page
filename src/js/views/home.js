@@ -81,7 +81,7 @@ export function createHomeView({
     // numbers for the eye and is hidden from assistive technology in the markup, where it used to be a
     // named progress bar that a screen reader read straight before the identical count.
     paintGlance(el, { count: nodes.continueCount, fill: nodes.continueFill }, { read, total },
-      ` of ${total} comic${total === 1 ? '' : 's'} read${deferred ? `. ${deferred} deferred` : ''}`);
+      ` of ${total} comic${total === 1 ? '' : 's'} read${deferred ? `. ${deferred} skipped` : ''}`);
     nodes.continueBar.hidden = total === 0;
     nodes.continueDeferred.hidden = deferred === 0;
 
@@ -101,7 +101,7 @@ export function createHomeView({
     } else {
       nodes.continueNext.textContent = total === 0
         ? 'No comics in this Reading List yet. Open it to add comics.'
-        : deferred ? `Nothing queued. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} deferred.`
+        : deferred ? `Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
           : 'You have read every comic in this Reading List.';
       nodes.continueRead.hidden = true;
       nodes.continueDone.hidden = true;
@@ -127,12 +127,24 @@ export function createHomeView({
     const populated = getState().listOrder.length > 0;
     nodes.categoriesHeading.classList.remove('visually-hidden');
     renderContinue(populated);
+    renderFrontDoor(populated);
     renderSavedLists(nodes.yoursSection, nodes.yoursList);
     void renderGateways();
   }
 
+  // With nothing saved, the Modern Timeline is the one filled button on the guide card and the
+  // starting-point questions step back to a secondary one. Derived on every render, so deleting the
+  // last list brings it back and nothing is stored.
+  function renderFrontDoor(populated) {
+    const { startTimeline, findStart } = elements();
+    if (!startTimeline || !findStart) return;
+    startTimeline.hidden = populated;
+    findStart.classList.toggle('primary', populated);
+    findStart.classList.toggle('btn-g', !populated);
+  }
+
   function categoryTile(category) {
-    const label = category.key === 'timeline' ? 'Marvel Knights to Present Day' : category.label;
+    const label = category.key === 'timeline' ? 'Recommended start here' : category.label;
     const count = `${category.count} ${category.count === 1
       ? (category.singular ?? 'Reading List')
       : (category.plural ?? 'Reading Lists')}`;

@@ -45,7 +45,7 @@ test('Android About distinguishes automatic requests, explicit export and privat
   assert.match(text, /clearing app data or uninstalling[^.]*removes/i);
   assert.match(text, /keep a backup outside the app/i);
   assert.doesNotMatch(text, /progress and your notes are never sent anywhere/i);
-  assert.ok(text.includes('Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
+  assert.ok(text.includes('Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
   assert.ok(text.includes('Opening a comic or the website does not send your lists, notes or reading progress to Marvel.'));
   assert.doesNotMatch(text, /no longer contacts Bifrost/);
   assert.doesNotMatch(text, /sends a known digital issue ID to Marvel's Bifrost/);
@@ -66,7 +66,7 @@ test('Android About distinguishes automatic requests, explicit export and privat
 
 test('web privacy explains comic destinations and what those links send', () => {
   const text = prose(yourData(desktop));
-  assert.ok(text.includes('Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
+  assert.ok(text.includes('Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
   assert.ok(text.includes('Opening a comic or the website does not send your lists, notes or reading progress to Marvel.'));
   assert.doesNotMatch(text, /no longer contacts Bifrost/);
 });
@@ -74,7 +74,7 @@ test('web privacy explains comic destinations and what those links send', () => 
 test('About explains app links and the fallback on web and Android', () => {
   for (const html of [desktop, generated]) {
     const text = prose(html);
-    assert.ok(text.includes('Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
+    assert.ok(text.includes('Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
   }
 });
 
@@ -132,7 +132,7 @@ test('public privacy policy names the Android, cloud, request and deletion bound
   assert.match(text, /settings remain, and so do any copies kept after a failed read/i);
   assert.match(text, /neither removes exported files/i);
   const plain = text.replace(/\*\*/g, '');
-  assert.ok(plain.includes('Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
+  assert.ok(plain.includes('Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.'));
   assert.ok(plain.includes('Opening a comic or the website does not send your lists, notes or reading progress to Marvel.'));
   assert.doesNotMatch(text, /December 7, 2026|Marvel's web reader|reader link/);
   const android = prose(await readFile(new URL('../docs/ANDROID.md', import.meta.url), 'utf8'));

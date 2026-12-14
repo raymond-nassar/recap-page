@@ -978,15 +978,15 @@ function applyReadingShortcutSetting() {
   const done = $('#btn-hero-done');
   done.classList.toggle('has-tooltip', enabled);
   if (enabled) {
-    done.setAttribute('data-tooltip', 'Mark as read and continue. Keyboard shortcut: D');
+    done.setAttribute('data-tooltip', 'Keyboard shortcut: D');
     done.setAttribute('aria-keyshortcuts', 'd');
   } else {
     done.removeAttribute('data-tooltip');
     done.removeAttribute('aria-keyshortcuts');
   }
   $('#reading-shortcut-description').textContent = enabled
-    ? 'Mark as read and continue. Turn off in Backup & settings.'
-    : 'Disabled. Turn on in Backup & settings to mark the current comic as read and continue.';
+    ? 'Mark read and go next. Turn off in Backup & settings.'
+    : 'Off. Turn on in Backup & settings to mark the current comic read and go next.';
 }
 
 function setReadingShortcut(on) {
@@ -1325,11 +1325,32 @@ function wireMobileNavigation() {
 }
 
 let tooltips;
+// A key hint only helps a reader with a keyboard to hand. A touch-only device has no fine pointer
+// but a coarse one, and a tap or pen stroke on a touch laptop says the reader is not at the keys
+// just now, so neither is shown one (E3). A desktop with no pointer at all is a keyboard user's and
+// keeps them, and a key press after a tap brings them back. The shortcut stays on the control as
+// aria-keyshortcuts either way.
+let lastPointerType = null;
+const keyHintsWanted = () => !(window.matchMedia('(any-pointer: coarse)').matches
+  && !window.matchMedia('(any-pointer: fine)').matches)
+  && lastPointerType !== 'touch' && lastPointerType !== 'pen';
 function wireAppTooltips() {
+  // A touch fires pointerover before pointerdown, so a hint can open under a finger before the tap
+  // is known to be one; refreshing here withdraws it at once. Both listen on the document, before the
+  // tooltips' own capture listeners so they run first, because the iOS passive audit approves
+  // document listeners only and rejects any on the window.
+  document.addEventListener('pointerdown', (event) => {
+    lastPointerType = event.pointerType;
+    tooltips?.refresh();
+  }, { capture: true, passive: true });
+  document.addEventListener('keydown', () => { lastPointerType = null; }, { capture: true, passive: true });
   tooltips = wireTooltips({
     resolve(node) {
       const action = node.closest('.has-tooltip[data-tooltip]');
-      if (action) return { trigger: action, tip: $('#action-tip'), text: action.dataset.tooltip };
+      if (action) {
+        if (action.dataset.tooltip.startsWith('Keyboard shortcut:') && !keyHintsWanted()) return null;
+        return { trigger: action, tip: $('#action-tip'), text: action.dataset.tooltip };
+      }
       const trigger = node.closest('.ri, .brand, .pill, .rail-toggle');
       if (!trigger?.closest('#sidebar') || isNarrow || (!railed && !trigger.matches('.rail-toggle'))) return null;
       const text = (trigger.dataset.tip || trigger.querySelector('.lbl')?.textContent || trigger.textContent || '').trim();
@@ -4264,6 +4285,8 @@ const homeView = createHomeView({
     yoursSection: $('#home-yours'),
     yoursList: $('#home-yours-list'),
     firstRun: $('#home-first-run'),
+    startTimeline: $('#home-start-timeline'),
+    findStart: $('#home-find-start'),
     gateways: [...document.querySelectorAll('[data-category-gateway]')],
     copyrights: [...document.querySelectorAll('[data-marvel-copyright]')],
   }),
@@ -4662,6 +4685,14 @@ const catalogView = createCatalogView({
       description: $('#catalog-path-description'),
       source: $('#catalog-path-source'),
     }),
+    next: () => ({
+      section: $('#catalog-next'),
+      heading: $('#catalog-next-h'),
+      stop: $('#catalog-next-stop'),
+      progress: $('#catalog-next-progress'),
+      go: $('#catalog-next-go'),
+      browse: $('#catalog-next-browse'),
+    }),
   },
   getState: () => store.state,
   isCurrent: (key) => view === key,
@@ -4813,7 +4844,12 @@ const completionView = createCompletionView({
     recommendationStatus: $('#list-recommendation-status'),
     recommendationRetry: $('#btn-retry-recommendations'),
     recommendationBrowse: $('#btn-recommendation-browse'),
+    recommendationActions: $('#list-recommendations .cta'),
+    moreBody: $('#list-wrap-up-more > .cta'),
+    timelineBack: $('#list-timeline-back'),
+    timelineBackLink: $('#btn-back-to-timeline'),
     similar: $('#list-similar'),
+    similarHeading: $('#list-similar-h'),
     similarSuggestions: $('#list-similar-suggestions'),
     similarHint: $('#list-similar-hint'),
     collectionCount: $('#completed-count'),
@@ -4844,6 +4880,12 @@ const completionView = createCompletionView({
   resolveRecommendations: (options) => recommendationResolver.resolve(options),
   previewRecommendation: (entry) => {
     void previewView.open(entry);
+  },
+  // The whole Timeline, not a path followed earlier, opened at the stop "You are here" marks.
+  showTimelineStop: () => {
+    catalogView.setFollowedPath(null);
+    catalogView.landOnCurrentStop();
+    showView('catalog', { push: true });
   },
   askConfirm,
   backupFileRefusal,

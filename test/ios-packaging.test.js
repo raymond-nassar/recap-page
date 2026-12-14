@@ -811,7 +811,7 @@ test('iOS About states private app storage, device backups and what the requests
   assert.match(requestDetails, /What leaves this device, request by request/);
   assert.match(prose(requestDetails), /What leaves this device is the ordinary business/);
   const requestText = prose(requestDetails);
-  const readSentence = 'Read opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
+  const readSentence = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
   assert.equal(requestText.split(readSentence).length - 1, 1, 'the approved Read sentence appears exactly once');
   assert.doesNotMatch(requestText.replace(readSentence, ''), /Android|OneDrive|Microsoft|browser|cloud backup/i);
   const hasSplitWordComment = (html) => {
@@ -1912,8 +1912,8 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
   };
   const controls = [
     makeControl('back', 'Back'),
-    makeControl('btn-chero-read', 'Read', true),
-    makeControl('btn-chero-done', 'Done', true),
+    makeControl('btn-chero-read', 'Open in Marvel app', true),
+    makeControl('btn-chero-done', 'Mark read and go next', true),
     makeControl('btn-chero-open', 'Open the list: fixture'),
     makeControl('btn-chero-deferred', 'Deferred comics', true),
     makeControl('preview-copy', 'Use updated copy', true),
@@ -2128,7 +2128,7 @@ test('passive audit guard reviews every observed global listener that press feed
     'pointerdown document true true false /js/main.js boot',
     'keydown document true null false /js/main.js boot',
   ]) assert.ok(approved.includes(identity), `reviewed cloud activity: ${identity}`);
-  assert.equal(approved.length, 20, 'docs/IOS.md describes twenty reviewed handlers');
+  assert.equal(approved.length, 22, 'docs/IOS.md describes twenty-two reviewed handlers');
 });
 
 test('iOS backup controls keep file label activation and full-sized native summary targets', () => {

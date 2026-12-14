@@ -166,6 +166,7 @@ export default [
       'scripts/browser-reading-list-choices.mjs',
       'scripts/browser-source-credits.mjs',
       'scripts/browser-related-guide.mjs',
+      'scripts/browser-timeline-next.mjs',
       'scripts/browser-series-credits.mjs',
       'scripts/browser-critic-picks.mjs',
       'scripts/browser-dialog-announcements.mjs',

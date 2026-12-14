@@ -38,7 +38,7 @@ It is an image rather than text drawn in Android's system font, with an accessib
 for assistive technology and forced colors.
 
 Home's **New to comics?** card comes before **Explore** and opens a short starting-point guide.
-**Explore** marks **Modern Timeline** with **Marvel Knights to Present Day**, beside **Genres**, **Character
+**Explore** marks **Modern Timeline** with **Recommended start here**, beside **Genres**, **Character
 spotlights** and **MCU Prep**, followed by a **Discover More** group for Marvel Ages and Young readers.
 Search is in the navigation
 bar. The existing Setup guide remains on Modern Timeline and the other browse pages.
@@ -50,19 +50,19 @@ It replaces the full breadcrumb trail and current title. Android Back follows yo
 the parent link goes to its named destination.
 
 On a Reading List, open **Reading List options** below the comic up next to rename, edit notes, duplicate,
-export, manage metadata or delete. Every command shows at once in the bottom sheet, grouped, with **Mark as Completed**
+export, manage metadata or delete. Every command shows at once in the bottom sheet, grouped, with **Mark as completed**
 apart and first while comics are queued and **Remove from library** apart and last, so each is one
 tap. Choosing an action closes the sheet before opening its editor or confirmation. **Close**,
 Android Back, Escape or a tap outside dismisses the sheet without taking action.
 
-Read and **Done** stay together. **About this comic** opens the comic's own page, which leads with
+**Open in Marvel app** and **Mark read and go next** stay together. **About this comic** opens the comic's own page, which leads with
 its cover: centered above the title on an upright screen, and in a column beside the title and
-everything under it on a screen turned on its side or a wide one. **Read** follows the title, then
+everything under it on a screen turned on its side or a wide one. **Open in Marvel app** follows the title, then
 useful comic information, creators credited by role where the metadata records it, and any story
 summary loaded in this session, shown in full. With cover art off, the
 cover's stand-in takes the same place and size. A short split-screen window keeps the details card
-with **Read** first.
-**More comic actions** contains deferral and the external comic page.
+with **Open in Marvel app** first.
+**Skip, links and more** contains **Skip for now** and the external comic page.
 
 Search leads with one box and its result scopes, with **Import a Reading List** and **Add a comic by
 hand** beneath **Browse by**. An empty search offers **Add an issue by hand** directly. Settings put **Download backup** and restore first,
@@ -79,7 +79,7 @@ These phone navigation controls do not change desktop layout or saved data.
 
 ### Browser reading links
 
-**Read** opens the isolated local launcher immediately. A comic with a Marvel Comics app link opens
+**Open in Marvel app** and **Find on Marvel Comics** open the isolated local launcher immediately. A comic with a Marvel Comics app link opens
 that link; any other comic opens the general Marvel Comics website without a reader-link lookup. It
 is not a single-comic link. The destination choice lives in one shared helper so a separately
 verified future update can use new comic links without changing saved data. Marvel Unlimited app
@@ -104,7 +104,7 @@ destination never try the app.
 
 Recap Page does not sign in to Marvel, embed comic pages or verify what the external site displays.
 Opening the browser or issue page does not prove the comic loaded. Record progress manually with
-**Done**. Desktop uses the same validated issue-page fallback without a redundant metadata
+**Mark read and go next**. Desktop uses the same validated issue-page fallback without a redundant metadata
 lookup.
 
 Recap Page does not send lists, notes or progress to external reading services.
@@ -485,7 +485,7 @@ bundled recommendation, full catalog and Hickman minimal guide. Alongside the th
 sizes above, it adds a 1280x900 window and a 360x800 case with 130% text tokens.
 It checks recommendation geometry, touch and keyboard focus, parent links, filter scrolling,
 list-sheet dismissal and editor handoff, and that the list sheet shows every command at once, one
-tap each, with Mark as Completed first and Remove from library last, each set apart, and closes on
+tap each, with Mark as completed first and Remove from library last, each set apart, and closes on
 Escape from any of them. Once a list is marked as completed, Enjoyed and Did not enjoy must draw
 their names beside their icons at every size it checks, the wide one included, because each is a
 touch screen.

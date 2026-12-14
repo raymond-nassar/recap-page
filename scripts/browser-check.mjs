@@ -1532,6 +1532,15 @@ const MUTATIONS = [
     ),
   },
   {
+    id: 'catalog-card-preview-hidden',
+    breaks: 'preview-rows',
+    why: 'the visible Preview is dropped from the card actions, leaving the title as the only way to preview',
+    rewriteCatalogPresentation: (source) => source.replace(
+      '[primaryButton(list, reportTarget), previewAction]',
+      '[primaryButton(list, reportTarget)]',
+    ),
+  },
+  {
     id: 'modern-timeline-position-foreign-refresh-off',
     breaks: 'modern-timeline-position',
     why: 'foreign progress is adopted but the retained timeline marker is never repainted',
@@ -4099,7 +4108,7 @@ const SCENARIOS = [
       // #1617: MCU Prep moved from Discover More into Explore, once, with its own words and count.
       t.check('the four Explore paths carry compact labels and content counts',
         JSON.stringify(context.paths) === JSON.stringify([
-          { key: 'timeline', label: 'Marvel Knights to Present Day', title: 'Modern Timeline', count: '14 Reading Lists' },
+          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline', count: '14 Reading Lists' },
           { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages', count: '16 Reading Lists' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
           { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
@@ -5956,7 +5965,7 @@ const SCENARIOS = [
         recommendation: document.querySelector('#home-primary-paths [data-category="timeline"] .home-path-label')?.textContent.trim(),
       }));
       t.check('clean Home recommends Modern Timeline without redundant introduction or global Search',
-        !initial.intro && !initial.search && initial.recommendation === 'Marvel Knights to Present Day',
+        !initial.intro && !initial.search && initial.recommendation === 'Recommended start here',
         JSON.stringify(initial));
 
       await page.setViewport({ width: 390, height: 844 });
@@ -5984,7 +5993,7 @@ const SCENARIOS = [
         };
       });
       t.check('at 390 pixels Modern Timeline and bottom-bar Search are visible without opening Navigation',
-        intermediate.browseName.includes('Marvel Knights to Present Day. Modern Timeline.')
+        intermediate.browseName.includes('Recommended start here. Modern Timeline.')
         && intermediate.addName === 'Search'
         && [intermediate.browse, intermediate.add].every((rect) => rect
           && rect.top >= 0 && rect.bottom <= 844 && rect.left >= 0 && rect.right <= 390
@@ -6050,7 +6059,7 @@ const SCENARIOS = [
         t.check(`${theme} first-run actions retain visible boundaries and names`,
           await page.$eval('#home-primary-paths [data-category="timeline"]', (button) => {
             const style = getComputedStyle(button);
-            return !button.hidden && button.textContent.includes('Marvel Knights to Present Day')
+            return !button.hidden && button.textContent.includes('Recommended start here')
               && style.borderStyle !== 'none' && style.borderWidth !== '0px';
           }));
       }
@@ -6147,7 +6156,7 @@ const SCENARIOS = [
         const categories = document.querySelector('#home-categories');
         return {
           firstRunHidden: !firstRun,
-          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Marvel Knights to Present Day'),
+          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended start here'),
           continueHidden: continued.hidden,
           yoursHidden: yours.hidden,
           order: [continued, yours, categories].map((node) => Math.round(node.getBoundingClientRect().top)),
@@ -6324,6 +6333,11 @@ const SCENARIOS = [
             text: 'Add to library',
             name: 'Add to library: Setup to Modern Timeline',
             act: 'import',
+          },
+          {
+            text: 'Preview',
+            name: 'Preview Setup to Modern Timeline',
+            act: 'preview',
           },
         ])
         && timeline.featureImageSrc === null
@@ -6768,6 +6782,11 @@ const SCENARIOS = [
             name: 'Open: Setup to Modern Timeline',
             act: 'open',
           },
+          {
+            text: 'Preview',
+            name: 'Preview Setup to Modern Timeline',
+            act: 'preview',
+          },
         ])
         && ageFeature.imageSrc === null
         && ageFeature.imageHidden === true
@@ -6808,14 +6827,15 @@ const SCENARIOS = [
           };
         },
       );
-      // The title is the Preview control now (UX-11, #830), so the actions row holds the one Open,
-      // at the full target, and the title keeps at least the 24px minimum on a desktop window.
+      // The title is the Preview control now (UX-11, #830), so the actions row holds Open and the
+      // visible Preview (E4.9) at the full target, and the title keeps at least the 24px minimum on a
+      // desktop window.
       t.check('the age-page setup card stays one column, unclipped, and operable at 320 pixels',
         ageNarrow.documentWidth <= ageNarrow.viewport
         && ageNarrow.left >= 0
         && ageNarrow.right <= ageNarrow.viewport
         && ageNarrow.cardColumns === 1
-        && JSON.stringify(ageNarrow.actions) === '["open"]'
+        && JSON.stringify(ageNarrow.actions) === '["open","preview"]'
         && ageNarrow.actionHeight >= 44
         && ageNarrow.previewHeight >= 24,
         JSON.stringify(ageNarrow));
@@ -7664,7 +7684,8 @@ const SCENARIOS = [
       t.check('the timeline and setup card reflow without horizontal clipping at 320 pixels',
         narrow.documentWidth <= narrow.viewport
         && narrow.cardLeft >= 0 && narrow.cardRight <= narrow.viewport
-        && narrow.actionCount === 1 && narrow.actionTargets && narrow.previewHeight >= 24,
+        // The primary action and the visible Preview (E4.9).
+        && narrow.actionCount === 2 && narrow.actionTargets && narrow.previewHeight >= 24,
         JSON.stringify(narrow));
 
       await page.setViewport({ width: 1280, height: 900 });
@@ -10889,8 +10910,8 @@ const SCENARIOS = [
       }));
       const expected = 'https://www.marvelcomicsapp.com/issues/23890';
       const linkShown = (link) => !link.hidden && link.href === expected && link.target === '_blank'
-        && link.rel === 'noopener noreferrer' && link.text === 'Story Summary'
-        && link.label === `Story Summary: ${first.title} on Marvel Comics`;
+        && link.rel === 'noopener noreferrer' && link.text === 'Story summary'
+        && link.label === `Story summary: ${first.title} on Marvel Comics`;
       await page.evaluate(() => { location.hash = '#/read/fixture'; });
       await page.waitForFunction((title) => !document.querySelector('#view-read').hidden
         && document.querySelector('#hero-title').textContent === title, { timeout: 15000 }, first.title);
@@ -12294,7 +12315,7 @@ const SCENARIOS = [
       const unlinkedNote = await manualReport(page);
       t.check('an unlinked wiki match avoids obsolete reader-reference guidance',
         !unlinkedNote.includes('Read uses the recorded comic reference.')
-          && !unlinkedNote.includes('Read opens this comic in the Marvel Comics app.'), unlinkedNote);
+          && !unlinkedNote.includes('Open in Marvel app opens this comic in the Marvel Comics app.'), unlinkedNote);
       // #1785: the retired Marvel Unlimited record had the only availability display, so the
       // confirmation no longer explains an availability value nobody can see.
       t.check('and says nothing about the retired availability record',
@@ -12390,7 +12411,7 @@ const SCENARIOS = [
 
       for (const [url, id, note] of [
         ['https://www.marvel.com/comics/issue/7/fixture', '7', null],
-        ['', '12459', 'Read opens this comic in the Marvel Comics app. It does not mark the comic read.'],
+        ['', '12459', 'Open in Marvel app opens this comic in the Marvel Comics app. It does not mark the comic read.'],
       ]) {
         await page.evaluate(() => {
           window.__mrtWikiId = 12459;
@@ -12413,7 +12434,7 @@ const SCENARIOS = [
         const guidanceMatches = note
           ? report.includes(note)
           : !report.includes('Read uses the recorded comic reference.')
-            && !report.includes('Read opens this comic in the Marvel Comics app.');
+            && !report.includes('Open in Marvel app opens this comic in the Marvel Comics app.');
         t.check(`the saved issue ${id} determines its direct-link guidance`,
           Boolean(saved?.issues?.[id]) && guidanceMatches && !Object.hasOwn(saved?.read ?? {}, id), report);
       }
@@ -13173,11 +13194,11 @@ const SCENARIOS = [
         };
       });
       const enabled = (value) => value.checked && value.aria === 'd'
-        && value.tooltip === 'Mark as read and continue. Keyboard shortcut: D' && value.hook
-        && value.description === 'Mark as read and continue. Turn off in Backup & settings.';
+        && value.tooltip === 'Keyboard shortcut: D' && value.hook
+        && value.description === 'Mark read and go next. Turn off in Backup & settings.';
       const disabled = (value) => !value.checked && value.aria === null
         && value.tooltip === null && !value.hook
-        && value.description === 'Disabled. Turn on in Backup & settings to mark the current comic as read and continue.';
+        && value.description === 'Off. Turn on in Backup & settings to mark the current comic read and go next.';
       t.check('older preferences keep D enabled with accurate hints', enabled(await presentation()));
       await page.$eval('#btn-hero-done', (button) => { button.focus(); button.click(); });
       t.check('Done next keeps focus after the click',
@@ -14168,7 +14189,8 @@ const SCENARIOS = [
           }),
         }));
         t.check(`${theme} narrow stop actions wrap without overflow and retain labelled 44px targets`,
-          layout.width === layout.viewport && layout.controls.length === 12
+          // Twelve stops, each with its primary action and the visible Preview (E4.9).
+          layout.width === layout.viewport && layout.controls.length === 24
           && layout.controls.every((control) => control.left >= 0 && control.right <= layout.viewport
             && control.height >= 44 && control.fits && control.name.startsWith(control.text)
             && control.color !== control.background), JSON.stringify(layout.controls));
@@ -17232,8 +17254,8 @@ SCENARIOS.push({
       === `Moved ${title} to position 2 of 3.`, {}, second.title);
 
     const filters = await page.$$eval('input[name="filter"]', (inputs) => inputs.map((input) => input.parentElement.textContent.trim()));
-    t.check('the reading filters are All, Unread, Deferred and Read only (owner, 19 Nov 2026)',
-      filters.join('|') === 'All|Unread|Deferred|Read', filters.join('|'));
+    t.check('the reading filters are All, Unread, Skipped and Read only (owner, 19 Nov 2026; Skipped since 13 Dec 2026)',
+      filters.join('|') === 'All|Unread|Skipped|Read', filters.join('|'));
     // The owner retired every Marvel Unlimited reference on 2026-12-07, so a saved date shows nowhere.
     const retired = await page.evaluate(() => ({
       records: document.querySelectorAll('#rows .availability-record, #rows [data-act^="override"]').length,
@@ -17262,7 +17284,7 @@ SCENARIOS.push({
     const opened = await readState(page);
     await page.focus('#btn-issue-mark-read');
     await click(page, '#btn-issue-mark-read');
-    await page.waitForFunction(() => document.querySelector('#btn-issue-mark-read').textContent === 'Mark as unread');
+    await page.waitForFunction(() => document.querySelector('#btn-issue-mark-read').textContent === 'Mark unread');
     const marked = await readState(page);
     t.check('Issue read action changes only the actual comic shared marker and retains focus',
       Object.hasOwn(marked.read, first.issueId)
@@ -18230,7 +18252,7 @@ SCENARIOS.push({
       await page.keyboard.press('Tab');
       order.push(await page.evaluate(() => document.activeElement?.id));
     }
-    t.check('Tab moves from Find on Marvel Comics to Mark as read, Add note, then Rate',
+    t.check('Tab moves from Find on Marvel Comics to Mark read, Add note, then Rate',
       JSON.stringify(order) === JSON.stringify(['btn-issue-read', 'btn-issue-mark-read', 'btn-issue-note', 'issue-rating-trigger']),
       JSON.stringify(order));
 
@@ -18240,8 +18262,8 @@ SCENARIOS.push({
     const id = String(first.issueId);
     await page.$eval('#btn-issue-mark-read', (node) => node.click());
     await settle(id, true);
-    t.check('after the reload, Mark as read saves the comic as read and offers Mark as unread',
-      await isRead(id) && await page.$eval('#btn-issue-mark-read', (node) => node.checkVisibility() && node.textContent === 'Mark as unread'));
+    t.check('after the reload, Mark read saves the comic as read and offers Mark unread',
+      await isRead(id) && await page.$eval('#btn-issue-mark-read', (node) => node.checkVisibility() && node.textContent === 'Mark unread'));
 
     // Another tab writes the same comic back in new objects. A static file on this origin shares its
     // storage without booting a second copy of the app.
@@ -18259,7 +18281,7 @@ SCENARIOS.push({
     await settle(id, !before);
     t.check('after another tab\'s write, the same comic keeps live actions and pressing one still saves',
       await isRead(id) === !before && await page.$eval('#btn-issue-mark-read', (node, read) => node.checkVisibility()
-        && node.textContent === (read ? 'Mark as unread' : 'Mark as read'), !before), JSON.stringify({ before }));
+        && node.textContent === (read ? 'Mark unread' : 'Mark read'), !before), JSON.stringify({ before }));
 
     await page.setViewport({ width: 390, height: 844 });
     const narrow = await measure();
@@ -18273,7 +18295,7 @@ SCENARIOS.push({
       && document.querySelector('#issue-rating-trigger')?.checkVisibility(), { timeout: 15000 }, last.title);
     const unsaved = await page.evaluate(() => Object.fromEntries(['btn-issue-mark-read', 'btn-issue-note', 'issue-rating-trigger']
       .map((control) => [control, document.getElementById(control).checkVisibility()])));
-    t.check('a comic that is not saved shows no Mark as read or Add note, which could not act on it',
+    t.check('a comic that is not saved shows no Mark read or Add note, which could not act on it',
       JSON.stringify(unsaved) === JSON.stringify({ 'btn-issue-mark-read': false, 'btn-issue-note': false, 'issue-rating-trigger': true }),
       JSON.stringify(unsaved));
     t.check('the action row raises no page errors', errors.length === 0, errors.join('; '));
@@ -19480,7 +19502,7 @@ SCENARIOS.push({
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])
-        .filter((button) => button.getAttribute('aria-label')?.includes('Marvel Knights to Present Day')
+        .filter((button) => button.getAttribute('aria-label')?.includes('Recommended start here')
           || button.getAttribute('aria-label')?.includes('Browse')
           || button.getAttribute('aria-label')?.includes('Movies and streaming')
           || button.getAttribute('aria-label')?.includes('Publication history')
@@ -19903,6 +19925,9 @@ async function revealReadingControl(page, selector) {
         exports.querySelector('summary').click();
       }
     }
+    // Report a list problem and Completed lists wait in the wrap-up's More.
+    const more = target.closest('#list-wrap-up-more');
+    if (more && !more.open && !more.querySelector(':scope > summary').contains(target)) more.open = true;
     const row = target.closest('.ract')?.closest('.row-actions');
     if (row && !row.classList.contains('is-open')) row.querySelector('.row-actions-toggle').click();
     // Advanced and the danger zone start closed; a reader opens one before reaching inside it.
@@ -20158,6 +20183,7 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
     ['/js/views/library.js', mutation?.rewriteLibrary],
     ['/js/views/shared/collection-navigation.js', mutation?.rewriteCollectionNavigation],
     ['/js/views/shared/saved-lists.js', mutation?.rewriteSavedLists],
+    ['/js/views/shared/catalog-presentation.js', mutation?.rewriteCatalogPresentation],
     ['/js/cache.js', mutation?.rewriteCache],
     ['/js/api.js', mutation?.rewriteApi],
     ['/js/lib/catalog.js', mutation?.rewriteCatalog],
@@ -20893,7 +20919,7 @@ SCENARIOS.push(
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
       const first = await page.evaluate(() => {
         const browse = document.querySelector('#home-primary-paths [data-category="timeline"]');
-        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Marvel Knights to Present Day'),
+        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Recommended start here'),
           search: !!document.querySelector('#view-home [data-view="add"], #btn-home-add') };
       });
       t.check('first-run Home recommends the actual Timeline and leaves global Search to the bottom bar',
@@ -21208,7 +21234,7 @@ async function responsiveCard(page) {
     title: 'Avengers/Defenders War',
     description: firstSentence(RESPONSIVE_TITLE.description),
     credit: 'Source: Comic Book Reading Orders',
-    options: ['Add to library'],
+    options: ['Add to library', 'Preview'],
   };
   const qualified = title.text === expected.title
     && anatomy.display.description === expected.description
@@ -21438,7 +21464,7 @@ SCENARIOS.push(responsiveOwner({
     const expected = {
       description: firstSentence(RESPONSIVE_TITLE.description),
       credit: 'Source: Comic Book Reading Orders',
-      options: ['Add to library'],
+      options: ['Add to library', 'Preview'],
     };
     const qualified = title.text === 'Avengers/Defenders War'
       && JSON.stringify(display) === JSON.stringify(expected);
@@ -22136,6 +22162,7 @@ SCENARIOS.push(responsiveOwner({
       }));
     });
     await page.reload({ waitUntil: 'load' });
+    await revealReadingControl(page, '#btn-list-feedback-guide');
     await page.focus('#btn-list-feedback-guide');
     await click(page, '#btn-list-feedback-guide');
     await page.waitForSelector('#list-feedback[open]');
@@ -24005,6 +24032,11 @@ async function withStack(fn, { port = 0, onCleanupFailure = null } = {}) {
         '--no-default-browser-check',
         '--no-proxy-server',
         '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1',
+        // A desktop with a mouse, whatever the host's hardware: measured on this machine, headless
+        // Edge reported (any-pointer: fine) false and (any-pointer: coarse) true, which would hide
+        // the keyboard shortcut hints (E3) in every scenario. A check that needs a device with no
+        // fine pointer tells its page so itself.
+        '--blink-settings=availablePointerTypes=4,primaryPointerType=4,availableHoverTypes=2,primaryHoverType=2',
         ...(process.argv.includes('--forced-colors') ? ['--force-high-contrast'] : []),
       ],
     });
@@ -25207,7 +25239,7 @@ SCENARIOS.push({
     t.check('withdrawing a shortcut withdraws its visible hint and shortcut metadata',
       !(await tooltipVisual449(page, action.selector, action.tipId)).visible
       && await page.$eval(action.selector, (node) => !node.hasAttribute('aria-keyshortcuts')));
-    await page.$eval(action.selector, (node) => { node.dataset.tooltip = 'Mark as read and continue. Keyboard shortcut: D'; node.setAttribute('aria-keyshortcuts', 'd'); });
+    await page.$eval(action.selector, (node) => { node.dataset.tooltip = 'Keyboard shortcut: D'; node.setAttribute('aria-keyshortcuts', 'd'); });
     await reset();
 
     // The first Escape must not invoke the row menu's focus rescue; the second still must.
@@ -25242,9 +25274,11 @@ SCENARIOS.push({
 
     const client = await page.createCDPSession();
     for (const { name, selector, tipId } of families) {
-      await page.setViewport({ width: name === 'rail' ? 1000 : 390, height: 900 });
+      await page.setViewport({ width: name === 'rail' ? 1000 : 640, height: 900 });
       await reset();
-      // At 390px the actions share a row, leaving room above Done without covering Read or options.
+      // At 640px the actions share a row, leaving room above Done without covering Read or options.
+      // Narrower phones stack them full width since 2026-12-13, and a 324px Done can never fit whole
+      // inside the 195px visual viewport that 200 percent zoom leaves at 390px.
       await page.$eval(selector, (node, text) => {
         node.dataset[node.closest('#sidebar') ? 'tip' : 'tooltip'] = text;
         if (node.closest('#sidebar')) node.scrollIntoView({ block: 'center' });
@@ -25427,6 +25461,9 @@ SCENARIOS.push((await import('./browser-preview-scroll-452.mjs')).previewScroll4
 SCENARIOS.push((await import('./browser-preview-rows.mjs')).previewRows);
 SCENARIOS.push((await import('./browser-source-credits.mjs')).sourceCredits);
 SCENARIOS.push((await import('./browser-related-guide.mjs')).relatedGuide);
+const timelineNext = await import('./browser-timeline-next.mjs');
+SCENARIOS.push(timelineNext.timelineNextStop, timelineNext.sourceLinkReach, timelineNext.homeFrontDoor);
+MUTATIONS.push(...timelineNext.timelineNextMutations);
 SCENARIOS.push((await import('./browser-series-credits.mjs')).seriesCredits);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).criticPicks);
 SCENARIOS.push((await import('./browser-critic-picks.mjs')).essentialSpotlights);
@@ -25441,9 +25478,10 @@ SCENARIOS.push(...orderedImport.importScenarios({ preparePage }));
 MUTATIONS.push(...orderedImport.importMutations);
 const revisions = await import('./browser-list-revisions.mjs');
 SCENARIOS.push(revisions.listRevisions, revisions.legacyOffline);
-SCENARIOS.push(deferral.deferNext, deferral.deferLifecycle, deferral.deferPersistence);
+SCENARIOS.push(deferral.deferNext, deferral.deferUndo, deferral.firstRunHelpScenario, deferral.deferLifecycle, deferral.deferPersistence);
+MUTATIONS.push(...deferral.deferUndoMutations, ...deferral.firstRunHelpMutations);
 const completion = await import('./browser-completion.mjs');
-SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks, completion.completionOffTimeline);
+SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks, completion.completionOffTimeline, completion.completionBackToTimeline);
 MUTATIONS.push(...completion.completionMutations);
 const orderExports = await import('./browser-order-export.mjs');
 SCENARIOS.push(orderExports.orderOnlyExport, orderExports.legacyOrderExport);
@@ -25463,7 +25501,7 @@ MUTATIONS.push(...phoneLayout.phoneLayoutMutations);
 const readingCard = await import('./browser-reading-card.mjs');
 SCENARIOS.push(readingCard.readingCardFocus);
 SCENARIOS.push(readingCard.readingCardPhoneOverview);
-SCENARIOS.push(readingCard.readingCardPoster);
+SCENARIOS.push(readingCard.readingCardPoster, readingCard.readingCardStack);
 SCENARIOS.push(readingCard.readingCardNoFacts);
 SCENARIOS.push(readingCard.readingCardUndo);
 SCENARIOS.push(readingCard.readingCardUndoStill);

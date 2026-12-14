@@ -9,7 +9,7 @@ source can be reviewed alongside the prose.
 ## The three entry points
 
 The desktop source has three pages at one origin, each loading one module: the tracker at
-`src/index.html:1813`, the reader launch tab at `src/open.html:24`, and the development-only fault
+`src/index.html:1831`, the reader launch tab at `src/open.html:24`, and the development-only fault
 harness at `src/dev-faults.html:137`.
 
 The tracker entry calls `boot()`, then wires optional installation and the Store app's question
@@ -96,14 +96,14 @@ its queue and two rolling windows at `src/js/lib/limiter.js:11-20`, so separate 
 independent budgets. Save education state is instance-owned too.
 
 **Changing the API base replaces the client and cache.** The replacement goes to the Hydrator at
-`src/js/main.js:2758-2760`. The Store stays in place, as does the rate limiter: its budget belongs to the reader's
+`src/js/main.js:2779-2781`. The Store stays in place, as does the rate limiter: its budget belongs to the reader's
 connection, not the configured service.
 
 **The app supplies one limiter and cache.** `MarvelApi` can construct its own at `src/js/api.js:70-71`,
 but that fallback is for tests and other callers. The app supplies them to keep one request budget.
 
 **Story summaries are not loaded (#1789).** The app once fetched synopsis prose into tab memory on
-request; that loading is removed. A Story Summary link opens the comic's page in the Marvel Comics
+request; that loading is removed. A Story summary link opens the comic's page in the Marvel Comics
 app instead, built from the same verified viewer id as Read. The refusals that kept prose out of
 durable storage remain: normalization drops it at `src/js/lib/model.js:239-241`, API cache writes
 strip it at `src/js/api.js:121`, and the request uses `no-store`.
@@ -192,7 +192,7 @@ flowchart TD
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
 at `scripts/vendor-orders.mjs:1088-1210`. Runtime shares the same-origin catalog load and permits
-an explicit retry at `src/js/main.js:2384-2406`, independently of the metadata service.
+an explicit retry at `src/js/main.js:2405-2427`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics
 from the API into a read-only preview. Issue, series, and creator results share an in-memory selection;
@@ -267,7 +267,7 @@ sequenceDiagram
     end
 ```
 
-**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1407-1425` passes
+**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1415-1433` passes
 a function to the Store. That transform returns new state without side effects at
 `src/js/lib/model.js:841-843`. The write, result, and notification are handled together at
 `src/js/storage.js:816-843`.
@@ -283,7 +283,7 @@ The UI restores the row and shows a notice rather than making an unsaved change 
 offered only after the mark is saved. The next Done, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
-comic's read timestamp and the list's queue, at `src/js/views/reading.js:1758-1772`. The first
+comic's read timestamp and the list's queue, at `src/js/views/reading.js:1777-1791`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
@@ -292,13 +292,13 @@ and it shares the same single offer: the result goes under the card's commands, 
 stands only while Home is the view, so leaving Home or using Done in the reading view ends it.
 
 **Refreshing shared state does not mean rebuilding every view.** The callback runs the shared
-refresh fan-out at `src/js/main.js:3607-3636`, including the rail, reading view, Home, Library hub
+refresh fan-out at `src/js/main.js:3628-3657`, including the rail, reading view, Home, Library hub
 and detail, Progress, API queue, Add destination, blocked state, breadcrumbs and route
 synchronization. Catalog and generated publishing panels render when their routes need them. Inside
 the reading view, each row is compared against a cache key built from the whole item and its node is
 reused when nothing changed, while the full order is skipped entirely when its container is closed.
 Focus is captured before a rebuild and restored by identity afterwards, at
-`src/js/views/reading.js:932`, which is what keeps the keyboard where the reader left it. The row list is
+`src/js/views/reading.js:940`, which is what keeps the keyboard where the reader left it. The row list is
 committed by moving nodes rather than replacing the container, at
 `src/js/views/reading.js:55-63`.
 
@@ -871,7 +871,7 @@ change.
 
 **The transport.** Below the protocol is one transport per page, the only way the engine reaches a
 provider, and no token ever crosses it. It is installed through one registration point in the page's
-wiring, at `src/js/main.js:2911`: the Windows host's fetch transport, or the bridge the Android app or
+wiring, at `src/js/main.js:2932`: the Windows host's fetch transport, or the bridge the Android app or
 the iOS app (#949) supplies. Its four operations act on the app's own area of one account, and each
 names the connection the page's consent was for:
 
@@ -1050,35 +1050,35 @@ Modern Timeline follows a path rather than a page of its own, since #897 retired
 page. Since #1603 the whole Timeline offers no path chooser: a path is followed by its address or by
 a return from one of its stops, and following one narrows the Timeline to that path's stops in the
 path's own order, each led by the reading the path names, at
-`src/js/views/catalog.js:109-121`. The controller gives the catalog view the control's elements and
-its history effects rather than those concrete owners, at `src/js/main.js:4655-4664` and
-`src/js/main.js:4685-4686`. The followed id lives only in the validated `path` query of the
+`src/js/views/catalog.js:128-140`. The controller gives the catalog view the control's elements and
+its history effects rather than those concrete owners, at `src/js/main.js:4678-4687` and
+`src/js/main.js:4716-4717`. The followed id lives only in the validated `path` query of the
 Timeline's hash route, not in saved reader state, at `src/js/lib/route.js:339-341`. The retired
 page's addresses parse to the Timeline following the path they name, with the first path as the
 page's own fallback, at `src/js/lib/route.js:395-401`.
 
 The catalog view owns the followed path with the rest of its narrowing, under the async generation
-that rejects stale or hidden continuations at `src/js/views/catalog.js:503-506`. It lets a path that
+that rejects stale or hidden continuations at `src/js/views/catalog.js:576-579`. It lets a path that
 no longer resolves go, follows the first path for a retired address naming none, and asks the
-controller to canonically replace that route at `src/js/views/catalog.js:550-564`. Choosing **Show
+controller to canonically replace that route at `src/js/views/catalog.js:626-640`. Choosing **Show
 the whole timeline** instead lets the path and its narrowing go and asks the controller to push
-history, at `src/js/views/catalog.js:823-842`.
+history, at `src/js/views/catalog.js:901-920`.
 
 Progress is a projection of reader state and completion onto each stop, by the Timeline's own rule:
 a stop is finished when the saved copy it is counted by is marked completed or read in full, so
 unread or deferred comics never finish one. Each stop is counted and drawn by the imported list
 whose catalog id exactly matches the stop, then the first imported sibling in catalog order, then
-the reading the path names, at `src/js/views/catalog.js:51-65` and `src/js/views/catalog.js:85-107`. The
+the reading the path names, at `src/js/views/catalog.js:51-67` and `src/js/views/catalog.js:104-126`. The
 place and the path's own progress are repainted in place by the Timeline's position-only refresh,
-which every Store-driven render calls at `src/js/main.js:3618`, preserving the way back, the stops
+which every Store-driven render calls at `src/js/main.js:3639`, preserving the way back, the stops
 and their DOM identities.
 
 Each stop is the Timeline's own card, with its Preview and its Add or Open. A followed path keeps the
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
-**You are here**, at `src/js/views/catalog.js:464-488`; a jump opens, saves and marks nothing.
+**You are here**, at `src/js/views/catalog.js:537-561`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
-any selection has settled, while its source address is retained, at `src/js/main.js:4393-4412`. After Back renders that path,
-focus returns to the control and brings it into view at `src/js/views/catalog.js:490-501`; there is
+any selection has settled, while its source address is retained, at `src/js/main.js:4416-4435`. After Back renders that path,
+focus returns to the control and brings it into view at `src/js/views/catalog.js:563-574`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
 
@@ -1086,7 +1086,7 @@ Catalog shelves, Preview and generated publishing pages share one constructed pr
 contract for individually titled cards, exact-list inspection and source attribution.
 That internal module imports neither the controller nor another concrete view; the controller injects
 navigation, imports, Store effects and publishing-page orchestration at
-`src/js/main.js:4414-4783`.
+`src/js/main.js:4437-4814`.
 
 Closing an unchanged Preview leaves its source cards and focus intact. A changed library refreshes
 the source, including an Add that finishes after dismissal. Each refresh belongs to its specific
@@ -1097,7 +1097,7 @@ rendering and focus work.
 
 Modern Timeline stores no cursor. Its catalog view builds one first-match index from the saved
 Reading Lists' catalog identities, walks the canonical unfiltered story order and stops at the first
-representative list that is absent or neither explicitly completed nor wholly read, at `src/js/views/catalog.js:40-82`. Grouped
+representative list that is absent or neither explicitly completed nor wholly read, at `src/js/views/catalog.js:40-101`. Grouped
 stories retain their shallowest-owned representative for logical stop completion, but each
 alternative has its own card and the marker belongs to that specific list. A catalog with a
 dropped entry reports the position as unavailable because the parser no longer has enough identity
@@ -1105,16 +1105,16 @@ or order information to place that gap.
 
 Filtering changes only the visible list keys. The view retains canonical stories and visible keys
 from the current successful render, derives position from live Store state, and rejects marker
-refresh while a newer catalog render is pending, at `src/js/views/catalog.js:225-283`. A hidden
+refresh while a newer catalog render is pending, at `src/js/views/catalog.js:247-310`. A hidden
 current story is named rather than replaced, full completion sits after the unfiltered spine, and
 filtered completion is stated before the narrowed results.
 
 The shared presentation contract removes the previous positional state and paints exactly one
 current label, hidden message, completion state or unavailable message at
-`src/js/views/shared/catalog-presentation.js:381-446`. Only the visible current list receives
+`src/js/views/shared/catalog-presentation.js:391-456`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
-`src/js/main.js:4641-4687`, while the existing Store-driven render path calls the position-only
-refresh at `src/js/main.js:3607-3636`. That refresh leaves cards, controls, focus and scroll
+`src/js/main.js:4664-4718`, while the existing Store-driven render path calls the position-only
+refresh at `src/js/main.js:3628-3657`. That refresh leaves cards, controls, focus and scroll
 intact across same-tab and cross-tab state changes.
 
 ## Universes are a reviewed catalog projection
