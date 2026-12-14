@@ -27,6 +27,7 @@ export function createCompletionView({
   loadCatalog,
   resolveRecommendations,
   previewRecommendation,
+  showTimelineStop = null,
   askConfirm,
   backupFileRefusal,
   download,
@@ -142,7 +143,7 @@ export function createCompletionView({
     return history.isCompleted(getState(), list.id) || (total > 0 && read === total);
   }
 
-  function suggestionCard(suggestion, act, catalog, primary = false) {
+  function suggestionCard(suggestion, act, catalog) {
     const label = suggestion.savedListId ? 'Open saved Reading List' : 'Preview Reading List';
     const entry = catalog.lists.find((candidate) => candidate.id === suggestion.catalogId);
     if (!entry) throw new Error('A suggested Reading List is missing from the catalog.');
@@ -156,7 +157,7 @@ export function createCompletionView({
         text: reason.text,
       }))),
       el(href ? 'a' : 'button', {
-        ...(href ? { href } : { type: 'button' }), class: primary ? 'btn' : 'btn btn-g',
+        ...(href ? { href } : { type: 'button' }), class: 'btn btn-g',
         dataset: { recommendation: suggestion.catalogId },
         text: label,
         'aria-label': labelledName(label, suggestion.name),
@@ -168,6 +169,49 @@ export function createCompletionView({
       }),
       el('div', { class: 'rcov recommendation-cover' }, [image, fallback]),
     ]);
+  }
+
+  // The one Start reading card. A Timeline stop is named by its place, which the resolver already
+  // counts, so the card and the Continue bar on the Timeline agree on the number.
+  function startCard(suggestion, act, catalog) {
+    const label = suggestion.savedListId ? 'Open this list' : 'Preview this list';
+    const entry = catalog.lists.find((candidate) => candidate.id === suggestion.catalogId);
+    if (!entry) throw new Error('A suggested Reading List is missing from the catalog.');
+    const image = el('img', { class: 'rcov-i', alt: '', loading: 'lazy', decoding: 'async' });
+    const fallback = el('div', { class: 'rcov-f cover-fallback', 'aria-hidden': true });
+    paintCoverUrl(image, fallback, catalogCoverUrl(entry), 0, entry.name);
+    const stop = suggestion.reasons.find((reason) => reason.type === 'modern-timeline');
+    const sentence = (text) => (/[.!?]$/.test(text) ? text : `${text}.`);
+    const line = stop
+      ? `${Number.isInteger(stop.position) && Number.isInteger(stop.total) ? `Stop ${stop.position} of ${stop.total}: ` : ''}${suggestion.name}. Next on the Modern Timeline.`
+      : [suggestion.name, ...suggestion.reasons.map((reason) => reason.text)].map(sentence).join(' ');
+    const href = suggestion.savedListId ? formatRoute({ view: 'read', listId: suggestion.savedListId }) : null;
+    return el('li', { class: 'recommendation-card recommendation-start' }, [
+      el('p', { class: 'recommendation-line', text: line }),
+      el(href ? 'a' : 'button', {
+        ...(href ? { href } : { type: 'button' }), class: 'btn',
+        dataset: { recommendation: suggestion.catalogId },
+        text: label,
+        'aria-label': labelledName(label, suggestion.name),
+        onclick: (event) => {
+          if (href && !isPlainNavigation(event)) return;
+          event?.preventDefault();
+          act();
+        },
+      }),
+      el('div', { class: 'rcov recommendation-cover' }, [image, fallback]),
+    ]);
+  }
+
+  // Browse Reading Lists stands beside the message when there is no card to start, and waits in
+  // More when there is, so the card is the one obvious next step. One element, moved, so there is
+  // never a second copy for a screen reader to meet.
+  function placeBrowse(visible) {
+    const nodes = elements();
+    const home = visible ? nodes.recommendationActions : nodes.moreBody;
+    if (!home || nodes.recommendationBrowse.parentElement === home) return;
+    if (visible) home.append(nodes.recommendationBrowse);
+    else home.insertBefore(nodes.recommendationBrowse, nodes.feedbackGuide);
   }
 
   function recommendationCurrent(held) {
@@ -184,6 +228,7 @@ export function createCompletionView({
     if (!list || !finishedReading()) {
       cancelRecommendations();
       nodes.recommendations.hidden = true;
+      if (nodes.timelineBack) nodes.timelineBack.hidden = true;
       return;
     }
     if (!force && request && recommendationCurrent(request)) return request.promise;
@@ -194,11 +239,13 @@ export function createCompletionView({
     };
     request = held;
     nodes.recommendations.hidden = false;
-    nodes.recommendationHeading.hidden = false;
+    // Hidden until the answer is known, so the heading never names a card that is not coming.
+    nodes.recommendationHeading.hidden = true;
     nodes.suggestions.replaceChildren();
     nodes.recommendationStatus.textContent = 'Finding next reading...';
     nodes.recommendationStatus.hidden = false;
     nodes.recommendationRetry.hidden = true;
+    if (nodes.timelineBack) nodes.timelineBack.hidden = true;
     held.promise = (async () => {
       try {
         const catalog = await loadCatalog();
@@ -209,40 +256,48 @@ export function createCompletionView({
         // are not on the Modern Timeline, and the year alone gave each the Timeline heading and its
         // empty-continuation message in place of the suggestions the resolver had found.
         const timeline = modernTimelineLists(catalog.lists).some((entry) => entry.id === list.catalogId);
-        nodes.recommendationHeading.textContent = timeline ? 'Next on the Modern Timeline' : 'What to read next';
+        if (nodes.timelineBack) nodes.timelineBack.hidden = !timeline;
         const result = await resolveRecommendations({
           catalog, state: held.state, sourceListId: list.id,
           isCompleted: (state, id) => history.isCompleted(state, id),
           signal: held.abort.signal,
         });
         if (!recommendationCurrent(held) || result.cancelled) return;
-        const suggestions = timeline
-          ? result.suggestions.filter((suggestion) => suggestion.reasons.some((reason) => reason.type === 'modern-timeline')).slice(0, 1)
-          : result.suggestions;
-        nodes.suggestions.replaceChildren(...suggestions.map((suggestion) => {
-          const entry = catalog.lists.find((candidate) => candidate.id === suggestion.catalogId);
-          if (!entry) throw new Error('A suggested Reading List is missing from the catalog.');
-          return suggestionCard(suggestion, () => {
-            if (!recommendationCurrent(held)) return;
-            if (suggestion.savedListId) openList(suggestion.savedListId);
-            else previewRecommendation(entry, suggestion, catalog);
-          }, catalog, timeline);
-        }));
-        nextIds = new Set(suggestions.map((suggestion) => suggestion.catalogId));
+        // One card. On the Timeline only its next stop qualifies, so a same-writer list never stands
+        // in for the stop the Continue bar will name; elsewhere the resolver's first find leads.
+        const continuation = (timeline
+          ? result.suggestions.find((suggestion) => suggestion.reasons.some((reason) => reason.type === 'modern-timeline'))
+          : result.suggestions[0]) ?? null;
+        const entry = continuation ? catalog.lists.find((candidate) => candidate.id === continuation.catalogId) : null;
+        if (continuation && !entry) throw new Error('A suggested Reading List is missing from the catalog.');
+        nodes.suggestions.replaceChildren(...(continuation ? [startCard(continuation, () => {
+          if (!recommendationCurrent(held)) return;
+          if (continuation.savedListId) openList(continuation.savedListId);
+          else previewRecommendation(entry, continuation, catalog);
+        }, catalog)] : []));
+        nextIds = new Set(continuation ? [continuation.catalogId] : []);
         const failures = result.failures.map((failure) => failure.message);
+        // The resolver looks only at stops after this one, so the last line never says every stop is
+        // read: a stop skipped earlier may still be waiting, and Back to the Timeline shows it.
+        const caughtUp = timeline && !continuation && failures.length === 0;
+        nodes.recommendationHeading.textContent = caughtUp ? 'That was the last stop so far' : 'Start reading';
+        nodes.recommendationHeading.hidden = !continuation && !caughtUp;
         nodes.recommendationStatus.textContent = failures.length
           ? `Some suggestions could not be checked. ${failures.join(' ')}`
-          : timeline && suggestions.length === 0 ? 'No unread Modern Timeline continuation was found. Browse Reading Lists for another story.' : '';
+          : caughtUp ? 'The Modern Timeline ends here for now. Browse Reading Lists to keep reading.'
+            : continuation ? '' : 'We have no suggestion after this one yet. Browse Reading Lists to pick your next read.';
         nodes.recommendationStatus.hidden = !nodes.recommendationStatus.textContent;
         nodes.recommendationRetry.hidden = failures.length === 0;
-        // With no card and no message the heading would stand over nothing, as it did for Thor: The
-        // Mighty Avenger in the 5.4.0 design review. Browse Reading Lists below it stays as the next step.
-        nodes.recommendationHeading.hidden = !timeline && suggestions.length === 0 && failures.length === 0;
-      } catch (error) {
+        placeBrowse(!continuation);
+      } catch {
         if (!recommendationCurrent(held)) return;
-        nodes.recommendationStatus.textContent = `Next reading could not be checked (${error.message}). Browse Reading Lists or try again.`;
+        nodes.recommendationHeading.hidden = true;
+        nodes.suggestions.replaceChildren();
+        nextIds = new Set();
+        nodes.recommendationStatus.textContent = 'We could not look up what to read next. Try again, or browse Reading Lists.';
         nodes.recommendationStatus.hidden = false;
         nodes.recommendationRetry.hidden = false;
+        placeBrowse(true);
       } finally {
         if (recommendationCurrent(held)) {
           held.settled = true;
@@ -263,8 +318,8 @@ export function createCompletionView({
     const completed = !!progress && history.isCompleted(state, list.id);
     const finished = completed || (!!progress && progress.total > 0 && progress.read === progress.total);
     const nearEnd = !finished && !!progress && nearEndOf(progress);
-    // While "What to read next" is still resolving, its picks are unknown, so a similar card could
-    // repeat one of them; the section waits for it to settle rather than reshuffle in front of the reader.
+    // While Start reading is still resolving, its card is unknown, so a similar card could
+    // repeat it; the section waits for it to settle rather than reshuffle in front of the reader.
     const waiting = finished && request && !request.settled;
     let picks = [];
     if ((finished && !waiting) || nearEnd) {
@@ -295,6 +350,12 @@ export function createCompletionView({
       nodes.similarSuggestions.replaceChildren();
     }
     nodes.similar.hidden = !finished || waiting || picks.length === 0;
+    // "If you liked this" reads oddly over picks for a reader who said they did not, and the answer is
+    // already in the record this view reads, so the heading follows it.
+    if (nodes.similarHeading) {
+      nodes.similarHeading.textContent = list && history.getRecord(state, list.id)?.rating === 'down'
+        ? 'Other lists to try' : 'If you liked this';
+    }
     if (nearEnd && picks.length) {
       const [pick] = picks;
       nodes.similarHint.replaceChildren(
@@ -388,7 +449,7 @@ export function createCompletionView({
     nodes.collectionStatus.textContent = !counts
       ? `${history.lastError || 'Completion history could not be read.'} Open Backup & settings to retry or copy its saved value.`
       : !ids.length ? enjoyed ? 'No completed lists are marked enjoyed yet.' : 'No Reading Lists have been marked as completed yet.'
-        : 'Most recently completed first. Read and deferred counts remain actual comic progress.';
+        : 'Most recently completed first. Read and skipped counts remain actual comic progress.';
     renderSavedLists(nodes.collectionSection, nodes.collectionResults, {
       ids,
       status: () => ({ text: 'Completed', className: 'badge-done' }),
@@ -581,6 +642,11 @@ export function createCompletionView({
     nodes.recommendationRetry.addEventListener('click', () => {
       similarLoad = null;
       void refreshRecommendations({ force: true });
+    });
+    nodes.timelineBackLink?.addEventListener('click', (event) => {
+      if (!isPlainNavigation(event) || !showTimelineStop) return;
+      event.preventDefault();
+      showTimelineStop();
     });
     nodes.recommendationBrowse.addEventListener('click', (event) => {
       if (!isPlainNavigation(event)) return;

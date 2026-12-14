@@ -449,6 +449,21 @@ test('the Continue bar waits for some reading, names the next stop and its progr
   assert.equal(h.next.browse.hidden, false, 'Browse Reading Lists takes its place once every stop is read');
 });
 
+test('Back to the Timeline lands on the current stop once, and a later visit opens without moving focus', async () => {
+  const h = catalogHarness();
+  h.setState(savedState([{ id: 'saved-first', catalogId: 'first', itemIds: [1, 2] }], [1]));
+  const focused = [];
+  h.nodes.results.querySelector = (selector) => (selector.includes('[aria-current="step"]')
+    ? { focus: () => focused.push('current'), scrollIntoView() {} } : null);
+  await h.view.render('catalog');
+  assert.deepEqual(focused, [], 'an ordinary visit leaves focus where the view put it');
+  h.view.landOnCurrentStop();
+  await h.view.render('catalog');
+  assert.deepEqual(focused, ['current']);
+  await h.view.render('catalog');
+  assert.deepEqual(focused, ['current'], 'the landing is taken by one render only');
+});
+
 test('Timeline stops are numbered in the canonical order and say Read or how many are read, and nothing when unstarted', async () => {
   const h = catalogHarness();
   h.setState(savedState([

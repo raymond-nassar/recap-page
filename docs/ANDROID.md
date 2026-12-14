@@ -50,7 +50,7 @@ It replaces the full breadcrumb trail and current title. Android Back follows yo
 the parent link goes to its named destination.
 
 On a Reading List, open **Reading List options** below the comic up next to rename, edit notes, duplicate,
-export, manage metadata or delete. Every command shows at once in the bottom sheet, grouped, with **Mark as Completed**
+export, manage metadata or delete. Every command shows at once in the bottom sheet, grouped, with **Mark as completed**
 apart and first while comics are queued and **Remove from library** apart and last, so each is one
 tap. Choosing an action closes the sheet before opening its editor or confirmation. **Close**,
 Android Back, Escape or a tap outside dismisses the sheet without taking action.
@@ -499,7 +499,7 @@ bundled recommendation, full catalog and Hickman minimal guide. Alongside the th
 sizes above, it adds a 1280x900 window and a 360x800 case with 130% text tokens.
 It checks recommendation geometry, touch and keyboard focus, parent links, filter scrolling,
 list-sheet dismissal and editor handoff, and that the list sheet shows every command at once, one
-tap each, with Mark as Completed first and Remove from library last, each set apart, and closes on
+tap each, with Mark as completed first and Remove from library last, each set apart, and closes on
 Escape from any of them. Once a list is marked as completed, Enjoyed and Did not enjoy must draw
 their names beside their icons at every size it checks, the wide one included, because each is a
 touch screen.

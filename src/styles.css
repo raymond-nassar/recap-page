@@ -3197,6 +3197,12 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .recommendation-card h3 { margin-top: 0; overflow-wrap: anywhere; }
 .recommendation-reasons { padding-left: var(--space-7); color: var(--dim); }
 .recommendation-card .btn { white-space: normal; min-height: var(--target); }
+/* The Start reading card is one sentence and one button, so its sentence carries the card's weight. */
+.recommendation-line { margin-top: 0; font-weight: 600; overflow-wrap: anywhere; }
+.completion-back { margin: var(--space-7) 0 0; }
+.completion-back[hidden] { display: none; }
+.completion-more { flex: 1 1 12rem; border: 0; }
+.completion-more > .cta { padding-bottom: var(--space-4); }
 .yours-detail { color: var(--dim); font-size: var(--t-caption); }
 .completion-filters { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-4); }
 .list-feedback { overflow-wrap: anywhere; }

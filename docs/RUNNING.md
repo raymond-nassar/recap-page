@@ -451,7 +451,7 @@ importing a file with no issues does not create one.
 only when selected. Notes do not re-import from either Markdown format.
 On a narrow reading screen, open **Reading List options**, then **Export**. The same editing and fetch
 commands remain available there. Active fetch status/Stop controls stay outside the disclosure, and
-**Mark as Completed** is inside it while comics are queued. Widening the screen opens it without
+**Mark as completed** is inside it while comics are queued. Widening the screen opens it without
 moving focus; narrowing it returns focus to **Reading List options** before hiding a focused editing
 command.
 **Download JSON backup** preserves all reader data, including notes and progress. Use it to

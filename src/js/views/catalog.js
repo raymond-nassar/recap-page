@@ -168,6 +168,9 @@ export function createCatalogView({
   let announceTimer = null;
   let followFirst = false;
   let stopOpener = null;
+  // One-shot, set by Back to the Timeline and taken by the very next Timeline render, which that
+  // button starts at once, so it can never move focus on a later visit.
+  let landOnStop = false;
   let timelineContext = null;
   let timelinePendingGeneration = null;
   let timelinePositionSignature = null;
@@ -586,6 +589,8 @@ export function createCatalogView({
     // Taken by this render alone, so a later one, for a search typed meanwhile, cannot move focus.
     const opener = key === 'catalog' ? stopOpener : null;
     if (key === 'catalog') stopOpener = null;
+    const land = key === 'catalog' && landOnStop;
+    if (key === 'catalog') landOnStop = false;
     nodes.results.replaceChildren(el('p', { class: 'rail-hint', text: 'Loading the catalog…' }));
     presentation.setSetupGuideVisibility?.(key, false);
     clearLoadNotice();
@@ -864,6 +869,7 @@ export function createCatalogView({
       })
       : null;
     if (cards && opener) restoreStopOpener(opener, followed, cards);
+    if (land && current() && position?.position?.kind === 'current') await goToCurrentStop();
     if (!catalog.dropped) {
       const where = narrowingLabel(key, mine, state);
       const match = state.query ? ` matching “${state.query}”` : '';
@@ -959,6 +965,7 @@ export function createCatalogView({
 
   return {
     followedPath: () => stateByShelf.get('catalog').path,
+    landOnCurrentStop: () => { landOnStop = true; },
     refreshProgress,
     render,
     setFollowedPath,

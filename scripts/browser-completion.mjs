@@ -11,6 +11,8 @@ const SOURCE = 'completion-source-list';
 const NEXT = 'completion-next-list';
 const FEEDBACK_URL = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAEys2uVUMkJLVFlNTUhaUFk0NERQQzYxT0xSSDAwVy4u';
 const click = (page, selector) => page.$eval(selector, (element) => element.click());
+// Report a list problem and Completed lists wait in the wrap-up's More, so a reader opens it first.
+const openMore = (page) => page.$eval('#list-wrap-up-more', (details) => { details.open = true; });
 const raw = (page, key = KEY) => page.evaluate((name) => localStorage.getItem(name), key);
 const reader = async (page) => JSON.parse(await raw(page));
 const history = async (page) => JSON.parse(await raw(page, LIST_HISTORY_KEY));
@@ -341,6 +343,7 @@ export const completionLifecycle = {
     t.check('negative enjoyment saves without interrupting reading or opening reporting',
       !await page.$eval('#list-feedback', (dialog) => dialog.open)
       && (await history(page)).records[0].rating === 'down' && feedbackRequests.length === 0);
+    await openMore(page);
     await click(page, '#btn-list-feedback-guide');
     await page.waitForSelector('#list-feedback[open]');
     const feedback = await page.evaluate(() => ({
@@ -408,7 +411,7 @@ export const completionLifecycle = {
     await completionOperation('completed-filter', () => click(page, 'input[name="completed-filter"][value="enjoyed"]'));
     t.check('Enjoyed filters completed cards while showing actual partial comic progress',
       await page.$eval('#completed-list', (node) => node.querySelectorAll('a[href^="#/read/"]').length === 1
-        && node.textContent.includes('1 / 3') && node.textContent.includes('1 deferred')
+        && node.textContent.includes('1 / 3') && node.textContent.includes('1 skipped')
         && node.textContent.includes('Enjoyed')));
     await page.setViewport({ width: 320, height: 900 });
     t.check('narrow completed collection has no document-level horizontal overflow',
@@ -532,11 +535,11 @@ export const completionRecommendations = {
     const suggested = await page.$$eval('#list-suggestions [data-recommendation]', (nodes) => nodes.map((node) => node.dataset.recommendation));
     const reasons = await page.$eval('#list-suggestions', (node) => node.textContent);
     const loads = await page.evaluate(() => window.__completionLoads);
-    t.check('one Timeline continuation leads, with genre and tone suggestions below it',
+    t.check('one Start reading card names the next Timeline stop by number, with genre and tone suggestions below it',
       suggested.length === 1 && suggested[0] === 'completion-next'
       && !suggested.includes('completion-source') && !suggested.includes('completion-seen')
-      && reasons.includes('Fixture reading path')
-      && await page.$eval('#list-recommendations-h', (node) => node.textContent === 'Next on the Modern Timeline')
+      && /^Stop \d+ of \d+: .+\. Next on the Modern Timeline\.$/.test(reasons.split('Open this list')[0].trim())
+      && await page.$eval('#list-recommendations-h', (node) => node.textContent === 'Start reading')
       && await page.$eval('#list-similar-suggestions', (node) => node.textContent.includes('Same genre:')
         && node.textContent.includes('Same tone:')));
     t.check('cards and candidate file loads stay bounded, with an explicit optional failure and retry',
@@ -1150,7 +1153,7 @@ export const completionHomes = {
       const [review, complete] = ['#btn-review-deferred', '#btn-complete-list'].map((selector) => document.querySelector(selector).getBoundingClientRect());
       return { together: review.top < complete.bottom && complete.top < review.bottom, after: complete.left >= review.right };
     });
-    t.check('once nothing is queued and the rest is deferred, it moves into Nothing queued after Review deferred, and keeps focus',
+    t.check('once nothing is queued and the rest is deferred, it moves into Nothing queued after See skipped comics, and keeps focus',
       deferred.home === 'nothing-queued' && deferred.shown && deferred.focused && placement.together && placement.after,
       JSON.stringify({ deferred, placement }));
 
@@ -1186,7 +1189,8 @@ export const completionDestinationLinks = {
   async run(page, t) {
     await setup(page);
     await complete(page);
-    await page.waitForSelector('#btn-recommendation-browse');
+    await page.waitForFunction(() => !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
+    await openMore(page);
     const read = (selector) => page.$eval(selector, (node) => ({
       tag: node.tagName, href: node.getAttribute('href'), text: node.textContent.trim(),
     }));
@@ -1258,22 +1262,23 @@ const recommendationPanel = (page) => page.evaluate(() => {
     primary: document.querySelectorAll('#list-recommendations .btn:not(.btn-g)').length,
     status: status.hidden ? null : status.textContent,
     browse: document.querySelector('#btn-recommendation-browse').checkVisibility(),
+    back: document.querySelector('#list-timeline-back').checkVisibility(),
   };
 });
 
 export const completionOffTimeline = {
   id: 'completion-off-timeline',
-  title: 'A dated Reading List that is not on the Modern Timeline gets every next-reading suggestion',
+  title: 'A dated Reading List that is not on the Modern Timeline starts with the first suggestion the app finds',
   async run(page, t) {
     await setup(page, { sourceYear: 1971 });
     await complete(page);
     await page.waitForFunction(() => !document.querySelector('#list-recommendations').hidden
       && !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
     const found = await recommendationPanel(page);
-    t.check('a dated list off the Modern Timeline shows What to read next with every suggestion as an equal choice',
-      found.heading === 'What to read next' && found.headingShown
-      && found.cards.includes('completion-next') && found.cards.includes('completion-writer')
-      && found.primary === 0 && found.status === null, JSON.stringify(found));
+    t.check('a dated list off the Modern Timeline shows one Start reading card and no Back to the Timeline',
+      found.heading === 'Start reading' && found.headingShown && found.cards.length === 1
+      && ['completion-next', 'completion-writer'].includes(found.cards[0])
+      && found.primary === 1 && found.status === null && !found.back, JSON.stringify(found));
 
     await page.evaluate((key) => {
       const state = JSON.parse(localStorage.getItem(key));
@@ -1285,9 +1290,47 @@ export const completionOffTimeline = {
     await page.waitForFunction(() => !document.querySelector('#list-suggestions [data-recommendation]')
       && !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
     const empty = await recommendationPanel(page);
-    t.check('with every candidate read, the heading gives way and Browse Reading Lists stays',
-      empty.section && !empty.headingShown && empty.cards.length === 0 && empty.status === null && empty.browse,
+    t.check('with every candidate read, one plain line and Browse Reading Lists stand in for the card',
+      empty.section && !empty.headingShown && empty.cards.length === 0
+      && empty.status === 'We have no suggestion after this one yet. Browse Reading Lists to pick your next read.' && empty.browse,
       JSON.stringify(empty));
     t.check('the off-Timeline wrap-up has no uncaught browser errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
+  },
+};
+
+// Back to the Timeline is a plain link to the Timeline, so a new tab still works, and a plain click
+// lands on the stop "You are here" marks. The landing is one-shot: the next ordinary visit opens the
+// Timeline as any visit does, with focus on its heading.
+export const completionBackToTimeline = {
+  id: 'completion-back-to-timeline',
+  title: 'Back to the Timeline lands on the current stop once',
+  async run(page, t) {
+    await setup(page);
+    await complete(page);
+    await page.waitForFunction(() => !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding')
+      && document.querySelector('#list-timeline-back').checkVisibility());
+    const link = await page.$eval('#btn-back-to-timeline', (node) => ({
+      tag: node.tagName, href: node.getAttribute('href'), text: node.textContent.trim(),
+      height: node.getBoundingClientRect().height,
+    }));
+    t.check('Back to the Timeline is a link to the Timeline with a full-size target',
+      link.tag === 'A' && link.href === '#/catalog' && link.text === 'Back to the Timeline' && link.height >= 44,
+      JSON.stringify(link));
+    await click(page, '#btn-back-to-timeline');
+    await page.waitForFunction(() => document.querySelector('#view-catalog')?.hidden === false
+      && document.activeElement?.closest('[aria-current="step"]'), { timeout: 10000 }).catch(() => {});
+    const landed = await page.evaluate(() => ({
+      hash: location.hash,
+      onStop: Boolean(document.activeElement?.closest('[aria-current="step"]')),
+    }));
+    t.check('a plain click opens the Timeline with focus on the You are here stop',
+      landed.hash.startsWith('#/catalog') && landed.onStop, JSON.stringify(landed));
+    await go(page, 'home');
+    await go(page, 'catalog');
+    await page.waitForSelector('#view-catalog [aria-current="step"]');
+    await page.evaluate(() => new Promise((resolve) => setTimeout(resolve, 300)));
+    t.check('a later visit does not jump to the stop again',
+      await page.evaluate(() => !document.activeElement?.closest('[aria-current="step"]')));
+    t.check('Back to the Timeline raises no browser errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
   },
 };

@@ -266,6 +266,9 @@ async function click(page, selector) {
     if (section && !section.open && !section.querySelector(':scope > summary').contains(node)) {
       section.querySelector(':scope > summary').click();
     }
+    // Report a list problem and Completed lists wait in the wrap-up's More.
+    const more = node.closest('#list-wrap-up-more');
+    if (more && !more.open && !more.querySelector(':scope > summary').contains(node)) more.open = true;
   });
   await page.waitForSelector(selector, { visible: true });
   await page.$eval(selector, (node) => node.click());

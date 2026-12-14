@@ -4832,7 +4832,12 @@ const completionView = createCompletionView({
     recommendationStatus: $('#list-recommendation-status'),
     recommendationRetry: $('#btn-retry-recommendations'),
     recommendationBrowse: $('#btn-recommendation-browse'),
+    recommendationActions: $('#list-recommendations .cta'),
+    moreBody: $('#list-wrap-up-more > .cta'),
+    timelineBack: $('#list-timeline-back'),
+    timelineBackLink: $('#btn-back-to-timeline'),
     similar: $('#list-similar'),
+    similarHeading: $('#list-similar-h'),
     similarSuggestions: $('#list-similar-suggestions'),
     similarHint: $('#list-similar-hint'),
     collectionCount: $('#completed-count'),
@@ -4863,6 +4868,12 @@ const completionView = createCompletionView({
   resolveRecommendations: (options) => recommendationResolver.resolve(options),
   previewRecommendation: (entry) => {
     void previewView.open(entry);
+  },
+  // The whole Timeline, not a path followed earlier, opened at the stop "You are here" marks.
+  showTimelineStop: () => {
+    catalogView.setFollowedPath(null);
+    catalogView.landOnCurrentStop();
+    showView('catalog', { push: true });
   },
   askConfirm,
   backupFileRefusal,

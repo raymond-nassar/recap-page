@@ -17250,8 +17250,8 @@ SCENARIOS.push({
       === `Moved ${title} to position 2 of 3.`, {}, second.title);
 
     const filters = await page.$$eval('input[name="filter"]', (inputs) => inputs.map((input) => input.parentElement.textContent.trim()));
-    t.check('the reading filters are All, Unread, Deferred and Read only (owner, 19 Nov 2026)',
-      filters.join('|') === 'All|Unread|Deferred|Read', filters.join('|'));
+    t.check('the reading filters are All, Unread, Skipped and Read only (owner, 19 Nov 2026; Skipped since 13 Dec 2026)',
+      filters.join('|') === 'All|Unread|Skipped|Read', filters.join('|'));
     // The owner retired every Marvel Unlimited reference on 2026-12-07, so a saved date shows nowhere.
     const retired = await page.evaluate(() => ({
       records: document.querySelectorAll('#rows .availability-record, #rows [data-act^="override"]').length,
@@ -19914,6 +19914,9 @@ async function revealReadingControl(page, selector) {
         exports.querySelector('summary').click();
       }
     }
+    // Report a list problem and Completed lists wait in the wrap-up's More.
+    const more = target.closest('#list-wrap-up-more');
+    if (more && !more.open && !more.querySelector(':scope > summary').contains(target)) more.open = true;
     const row = target.closest('.ract')?.closest('.row-actions');
     if (row && !row.classList.contains('is-open')) row.querySelector('.row-actions-toggle').click();
     // Advanced and the danger zone start closed; a reader opens one before reaching inside it.
@@ -22148,6 +22151,7 @@ SCENARIOS.push(responsiveOwner({
       }));
     });
     await page.reload({ waitUntil: 'load' });
+    await revealReadingControl(page, '#btn-list-feedback-guide');
     await page.focus('#btn-list-feedback-guide');
     await click(page, '#btn-list-feedback-guide');
     await page.waitForSelector('#list-feedback[open]');
@@ -25398,7 +25402,7 @@ SCENARIOS.push(revisions.listRevisions, revisions.legacyOffline);
 SCENARIOS.push(deferral.deferNext, deferral.deferUndo, deferral.firstRunHelpScenario, deferral.deferLifecycle, deferral.deferPersistence);
 MUTATIONS.push(...deferral.deferUndoMutations, ...deferral.firstRunHelpMutations);
 const completion = await import('./browser-completion.mjs');
-SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks, completion.completionOffTimeline);
+SCENARIOS.push(completion.completionLifecycle, completion.completionKeyboard, completion.completionRecommendations, completion.completionPersistence, completion.completionRatingFocus, completion.completionCommandFocus, completion.completionHomes, completion.completionEnjoymentOffer, completion.completionDestinationLinks, completion.completionOffTimeline, completion.completionBackToTimeline);
 MUTATIONS.push(...completion.completionMutations);
 const orderExports = await import('./browser-order-export.mjs');
 SCENARIOS.push(orderExports.orderOnlyExport, orderExports.legacyOrderExport);

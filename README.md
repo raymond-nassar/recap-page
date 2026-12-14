@@ -107,7 +107,7 @@ available. You can still mark comics unread in Full Reading List.
 
 ### Finish a reading list without removing it
 
-Choose **Mark as Completed** when you are finished, even if you skipped or deferred comics.
+Choose **Mark as completed** when you are finished, even if you skipped some comics.
 While comics are still queued it waits in **Reading List options**. Once
 nothing is queued it moves onto the page, into the wrap-up or under **Only skipped comics left**.
 The list keeps its order, notes, and actual reading progress. It leaves active reading shelves,
@@ -120,16 +120,16 @@ OneDrive backup. On a touch screen or a narrow window each shows its name beside
 hover over or focus one for its name.
 **Enjoyed** filters your completed collection;
 clicking a selected thumb clears that choice. **Did not enjoy** saves only that preference.
-**Report a list problem** separately opens instructions for missing comics or a wrong order
+**More > Report a list problem** separately opens instructions for missing comics or a wrong order
 without changing your thumb choice. Desktop and Android use the same optional Microsoft Forms
 link, with no reader account, name or email required. Your saved data and thumb choice are not
 attached. Reports are reviewed privately; private data-loss or security concerns use the separate
 policy link. See [list-feedback privacy](PRIVACY.md#requests-the-app-makes-to-other-services).
 
-The wrap-up suggests later Reading Path or Modern Timeline stops, and lists with verified shared
-writers or later issues in the same series. Suggestions use bundled metadata, not an external
-recommendation service. A saved suggestion opens your existing copy; another opens Preview.
-When no relationship can be verified, browse for your next list instead.
+The wrap-up starts you on one next list: the next Modern Timeline stop, or the first later Reading Path
+stop, shared writer or later series it can verify. Up to three similar lists follow under **If you liked
+this**, and **Back to the Timeline** opens the Timeline at your place. Suggestions use bundled metadata,
+not an external recommendation service. When nothing can be verified, browse for your next list instead.
 
 **Remove from library** is a separate action. It removes your saved copy, including its personal
 note and custom order, but keeps shared comic progress and the bundled reading-list definition.
