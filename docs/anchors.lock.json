@@ -2034,13 +2034,13 @@
     "fp": "2f677131e0096b88",
     "head": "export function persistSearchSelection(readerStore, items, destination = {}, onSaved = () => null) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1404-1422|0": {
-    "anchor": "src/js/views/reading.js:1404-1422",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1407-1425|0": {
+    "anchor": "src/js/views/reading.js:1407-1425",
     "fp": "836cd067a6aef5d3",
     "head": "function toggleSavedRead(item, isCurrent = () => true) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1754-1768|0": {
-    "anchor": "src/js/views/reading.js:1754-1768",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1758-1772|0": {
+    "anchor": "src/js/views/reading.js:1758-1772",
     "fp": "c25557f274159486",
     "head": "function doneContext(listId, issueId, state = getState(), surface = 'hero') {"
   },
@@ -2049,8 +2049,8 @@
     "fp": "2ce9cb5e784ef76c",
     "head": "export function commitRows(container, desired) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:929|0": {
-    "anchor": "src/js/views/reading.js:929",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:932|0": {
+    "anchor": "src/js/views/reading.js:932",
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
@@ -6004,8 +6004,8 @@
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:235-243|0": {
-    "anchor": "test/modern-timeline.test.js:235-243",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:265-273|0": {
+    "anchor": "test/modern-timeline.test.js:265-273",
     "fp": "3e2554c968053418",
     "head": "for (const row of ledger.sourceRows) {"
   },
@@ -6079,8 +6079,8 @@
     "fp": "43630e5cc1345381",
     "head": "// #1789: story summaries are no longer loaded, so the description slot holds only the reason a comi"
   },
-  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:782|0": {
-    "anchor": "src/js/views/reading.js:782",
+  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:785|0": {
+    "anchor": "src/js/views/reading.js:785",
     "fp": "42086f8a6620293c",
     "head": "description: detailsHint(issue),"
   },
@@ -6409,8 +6409,8 @@
     "fp": "215f5b1a4ede1790",
     "head": "function render() {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1146-1147|0": {
-    "anchor": "src/js/views/reading.js:1146-1147",
+  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1149-1150|0": {
+    "anchor": "src/js/views/reading.js:1149-1150",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6439,8 +6439,8 @@
     "fp": "facef7270dd9a47e",
     "head": "// Each issue opens in its own tab. Single-tab reuse was tested on 2026-08-03 against a live"
   },
-  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1146-1147|0": {
-    "anchor": "src/js/views/reading.js:1146-1147",
+  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1149-1150|0": {
+    "anchor": "src/js/views/reading.js:1149-1150",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6569,8 +6569,8 @@
     "fp": "c2ca4aa4ff10907b",
     "head": "--target-min: 24px;"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1248-1401|0": {
-    "anchor": "src/js/views/reading.js:1248-1401",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1251-1404|0": {
+    "anchor": "src/js/views/reading.js:1251-1404",
     "fp": "14bfe778ef7ef450",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
@@ -6654,8 +6654,8 @@
     "fp": "0c13bbed47c568da",
     "head": "export function isTextEntry(el) {"
   },
-  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1481-1501|0": {
-    "anchor": "src/js/views/reading.js:1481-1501",
+  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1484-1504|0": {
+    "anchor": "src/js/views/reading.js:1484-1504",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6684,9 +6684,9 @@
     "fp": "b88dc597b86a6fbe",
     "head": "$('#btn-rename-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:550-564|0": {
-    "anchor": "src/js/views/reading.js:550-564",
-    "fp": "355fcaaa3ff55b6c",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:550-567|0": {
+    "anchor": "src/js/views/reading.js:550-567",
+    "fp": "02aaea237aeb98b8",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
   "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/shared/feedback.js:308-331|0": {
@@ -6699,9 +6699,9 @@
     "fp": "3b6c0c221341c6b6",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:550-564|0": {
-    "anchor": "src/js/views/reading.js:550-564",
-    "fp": "355fcaaa3ff55b6c",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:550-567|0": {
+    "anchor": "src/js/views/reading.js:550-567",
+    "fp": "02aaea237aeb98b8",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
   "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1506-1517|0": {
@@ -6714,8 +6714,8 @@
     "fp": "04989906fb44dcf9",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Mark as read an"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1481-1501|0": {
-    "anchor": "src/js/views/reading.js:1481-1501",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1484-1504|0": {
+    "anchor": "src/js/views/reading.js:1484-1504",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6744,8 +6744,8 @@
     "fp": "6d52a28c5333a94e",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1147|0": {
-    "anchor": "src/js/views/reading.js:1147",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1150|0": {
+    "anchor": "src/js/views/reading.js:1150",
     "fp": "bd66076a7b8dce19",
     "head": "item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,"
   },

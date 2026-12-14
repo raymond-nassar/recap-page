@@ -1077,7 +1077,7 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:782` and the issue-details view at
+interface in the reading hero at `src/js/views/reading.js:785` and the issue-details view at
 `src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:114-123`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
@@ -3212,7 +3212,7 @@ owner-confirmed evidence kind, so the app still treats the comic as having no pr
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
 shape (`test/helpers/owner-delivery-contract.mjs:146-174`). The Modern Timeline lead-up contract
-holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:235-243`).
+holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:265-273`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
