@@ -2552,8 +2552,11 @@ async function readingSemantics(page) {
     const selector = kind === 'completed' ? '#list-wrap-up' : kind === 'all-deferred' ? '#all-deferred'
       : kind === 'empty' ? '#reading-empty' : '#hero';
     await page.waitForSelector(selector, { visible: true });
-    check(await page.$eval('#btn-hero-read', (node) => node.getClientRects().length === 0),
-      `M01 ${kind}: no effective Read control`);
+    // #1817: since #1601 a titled hand-entered comic keeps Read, which opens the general Marvel
+    // Comics website rather than claiming a reader identity, so only the other three lose it.
+    check(await page.$eval('#btn-hero-read', (node, expected) => (node.getClientRects().length > 0
+      && !node.disabled) === expected, kind === 'manual'),
+    kind === 'manual' ? 'M01 manual: Read still offers the website fallback' : `M01 ${kind}: no effective Read control`);
     check(await page.$eval('#hero', (node, expected) => node.hidden === expected, kind !== 'manual'),
       `M01 ${kind}: intended hero visibility`);
     if (kind === 'manual') {
