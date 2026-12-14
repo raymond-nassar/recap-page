@@ -49,7 +49,7 @@ test('WACK and installed proof run when package behavior changes', () => {
     [
       '.github/workflows/wack.yml',
       '.github/workflows/microsoft-store-release.yml',
-      '.github/browser-proof/**',
+      'tools/browser-proof/**',
       'LICENSE',
       'package.json',
       'packaging/windows/**',
@@ -209,7 +209,7 @@ test('WACK proof lanes upload no package, certificate, installer, or raw report'
   assert.match(workflow, /Remove-Item -LiteralPath \$path -Recurse -Force/);
   assert.match(runner, /Remove-Item -LiteralPath \$reportRoot -Recurse -Force/);
   assert.doesNotMatch(runner, /Get-Content -LiteralPath .*(stdout|stderr)/);
-  assert.match(workflow, /\.github\/browser-proof/);
+  assert.match(workflow, /tools\/browser-proof/);
   assert.match(workflow, /npm ci --prefix \$root --ignore-scripts/);
   assert.doesNotMatch(workflow, /npm install .*puppeteer-core/);
   assert.match(workflow, /--scenario=certification-functionality/);
@@ -906,7 +906,7 @@ test('portable preparation runs the bounded release commands and cleans independ
   ]);
   assert.match(preparation, /node scripts\/release-cloud-client\.mjs windows-portable/);
   assert.match(preparation, /if: always\(\)[\s\S]*run: node scripts\/release-cloud-client\.mjs cleanup/);
-  assert.match(preparation, /\.github\/browser-proof/);
+  assert.match(preparation, /tools\/browser-proof/);
   assert.match(preparation, /npm ci --prefix \$root --ignore-scripts\r?\n\s*if \(\$LASTEXITCODE -ne 0\)/);
   const exports = [...preparation.matchAll(/"MRT_PUPPETEER=\$(\w+)" >> \$env:GITHUB_ENV/g)];
   assert.equal(exports.length, 1, 'preparation has one shared driver export');

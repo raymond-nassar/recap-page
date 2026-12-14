@@ -354,7 +354,7 @@ test('native evidence distinguishes late exit observation from disconnect before
 
 function diagnosticFixture(
   fault = '', args = ['--diagnostic=context-export-isolation'], expectedDownloads = 1,
-  lockText = readFileSync(new URL('../.github/browser-proof/package-lock.json', import.meta.url), 'utf8'),
+  lockText = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url), 'utf8'),
 ) {
   // The recorded Windows diagnostic hashes CRLF bytes; Linux CI checks out the same lock with LF.
   const lock = lockText.replace(/\r?\n/g, '\r\n');
@@ -643,7 +643,7 @@ test('context isolation fixes two fresh arms and four contexts without changing 
 });
 
 test('Windows diagnostic fixture retains exact hosted lock identity from LF and CRLF checkouts', () => {
-  const lf = readFileSync(new URL('../.github/browser-proof/package-lock.json', import.meta.url), 'utf8')
+  const lf = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url), 'utf8')
     .replace(/\r\n/g, '\n');
   for (const lock of [lf, lf.replace(/\n/g, '\r\n')]) {
     const result = diagnosticFixture('', ['--diagnostic=context-export-isolation'], 1, lock);

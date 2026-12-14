@@ -85,9 +85,9 @@ updates:
         patterns:
           - "*"
 
-  # Browser proofs install from this separate lockfile, not the root npm tooling graph.
+  # Keep the isolated browser tools outside .github: hosted npm PR creation rejects that path (#1827).
   - package-ecosystem: npm
-    directory: /.github/browser-proof
+    directory: /tools/browser-proof
     schedule:
       interval: weekly
       day: monday

@@ -208,3 +208,14 @@ test('the Node matrix install allows ten minutes for slow dependency installs', 
 
   assert.equal(installStep?.timeout, 10, 'the Node matrix install has enough time to finish on a slow registry');
 });
+
+test('the Node matrix has measured test headroom without moving timeouts to the job', () => {
+  const testJob = jobs.find((job) => job.name === 'test');
+  const runTests = testJob?.steps.find((step) => step.label === 'Run tests');
+  // First attempts of 16 CI runs on 2026-12-14 reached 372s on Node 20 and 352s on Node 24.
+  // The maximum is timeout-censored, so retain at least 50% headroom, rounded up to minutes.
+  const minimum = Math.ceil(372 * 1.5 / 60);
+  assert.ok(runTests?.timeout >= minimum, `Run tests needs at least ${minimum} minutes, not a limit inside the observed spread`);
+  const stepSum = testJob.steps.reduce((sum, step) => sum + step.timeout, 0);
+  assert.ok(testJob.timeout >= stepSum + 2, 'retain the two-minute setup and cleanup margin above the complete step sum');
+});

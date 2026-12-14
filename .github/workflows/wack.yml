@@ -29,7 +29,7 @@ on:
     paths:
       - .github/workflows/wack.yml
       - .github/workflows/microsoft-store-release.yml
-      - .github/browser-proof/**
+      - tools/browser-proof/**
       - LICENSE
       - package.json
       - packaging/windows/**
@@ -571,7 +571,7 @@ jobs:
         shell: pwsh
         run: |
           $root = Join-Path $env:RUNNER_TEMP 'recap-page-puppeteer'
-          Copy-Item -LiteralPath ./.github/browser-proof -Destination $root -Recurse
+          Copy-Item -LiteralPath ./tools/browser-proof -Destination $root -Recurse
           npm ci --prefix $root --ignore-scripts
           if ($LASTEXITCODE -ne 0) {
             throw 'The external browser driver could not be installed.'
@@ -789,7 +789,7 @@ jobs:
         shell: pwsh
         run: |
           $root = Join-Path $env:RUNNER_TEMP 'recap-release-puppeteer'
-          Copy-Item -LiteralPath ./.github/browser-proof -Destination $root -Recurse -ErrorAction Stop
+          Copy-Item -LiteralPath ./tools/browser-proof -Destination $root -Recurse -ErrorAction Stop
           npm ci --prefix $root --ignore-scripts
           if ($LASTEXITCODE -ne 0) { throw 'The release browser driver could not be installed.' }
           $entry = Join-Path $root 'node_modules\puppeteer-core\lib\puppeteer\puppeteer-core.js'
@@ -1113,7 +1113,7 @@ jobs:
         shell: pwsh
         run: |
           $root = Join-Path $env:RUNNER_TEMP 'recap-browser-diagnostic-driver'
-          Copy-Item -LiteralPath ./.github/browser-proof -Destination $root -Recurse -ErrorAction Stop
+          Copy-Item -LiteralPath ./tools/browser-proof -Destination $root -Recurse -ErrorAction Stop
           npm ci --prefix $root --ignore-scripts
           if ($LASTEXITCODE -ne 0) { throw 'The diagnostic browser driver could not be installed.' }
           $entry = Join-Path $root 'node_modules\puppeteer-core\lib\puppeteer\puppeteer-core.js'
@@ -1136,11 +1136,11 @@ jobs:
             const run = process.env.GITHUB_RUN_ID;
             const attempt = process.env.GITHUB_RUN_ATTEMPT;
             const driver = JSON.parse(readFileSync(join(process.env.MRT_PUPPETEER, 'node_modules', 'puppeteer-core', 'package.json'), 'utf8')).version;
-            const expectedDriver = JSON.parse(readFileSync('.github/browser-proof/package.json', 'utf8')).dependencies['puppeteer-core'];
+            const expectedDriver = JSON.parse(readFileSync('tools/browser-proof/package.json', 'utf8')).dependencies['puppeteer-core'];
             if (!/^[0-9a-f]{40}$/.test(source) || source !== process.env.GITHUB_SHA || source !== workflow
               || !/^[1-9]\d*$/.test(run) || !/^[1-9]\d*$/.test(attempt)
               || !/^\d+\.\d+\.\d+$/.test(driver) || driver !== expectedDriver) throw new Error();
-            const driverLockSha256 = createHash('sha256').update(readFileSync('.github/browser-proof/package-lock.json')).digest('hex');
+            const driverLockSha256 = createHash('sha256').update(readFileSync('tools/browser-proof/package-lock.json')).digest('hex');
             const diagnostic = process.env.DIAGNOSTIC_TARGET;
             if (!['ordinary-browser', 'ordinary-browser-context-isolation', 'ordinary-browser-download-completion', 'ordinary-browser-export-acceptance', 'ordinary-browser-recovery-completion', 'ordinary-browser-ratings-acceptance', 'ordinary-browser-interaction-acceptance'].includes(diagnostic)) throw new Error();
             console.log(JSON.stringify({ diagnostic, qualified: false, source, workflow, run, attempt, driver, driverLockSha256 }));
@@ -1244,7 +1244,7 @@ jobs:
         shell: pwsh
         run: |
           $root = Join-Path $env:RUNNER_TEMP 'recap-pwa-probe-driver'
-          Copy-Item -LiteralPath ./.github/browser-proof -Destination $root -Recurse -ErrorAction Stop
+          Copy-Item -LiteralPath ./tools/browser-proof -Destination $root -Recurse -ErrorAction Stop
           npm ci --prefix $root --ignore-scripts
           if ($LASTEXITCODE -ne 0) { throw 'The measurement browser driver could not be installed.' }
           "MRT_PUPPETEER=$root" >> $env:GITHUB_ENV
