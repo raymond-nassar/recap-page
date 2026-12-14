@@ -85,6 +85,21 @@ test('CBL search stops on a 429, streaming overflow or an invalid item without a
   }
 });
 
+test('a CBL reply that arrived but is refused is never reported as a connection failure', async () => {
+  const { friendly } = await import('../src/js/main.js');
+  const connection = friendly(new TypeError('Failed to fetch'));
+  for (const body of [
+    () => Response.json({ items: [{ ...rawIssue(7), title: '<script>unsafe</script>' }] }),
+    () => Response.json({ items: 'none' }),
+    () => new Response(new Uint8Array([0x7b, 0xff, 0x7d])),
+  ]) {
+    const api = new MarvelApi({ fetch: async () => body() });
+    const error = await api.searchCblIssues('Fixture (2021)').then(() => null, (caught) => caught);
+    assert.ok(error);
+    assert.notEqual(friendly(error), connection);
+  }
+});
+
 test('a CBL request deadline starts only once the rate limiter admits it, and queued cancellation still stops it', async (t) => {
   const { RateLimiter } = await import('../src/js/lib/limiter.js');
   const deadlines = [];

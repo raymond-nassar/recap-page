@@ -165,12 +165,18 @@ test('510 round-trip keeps schema3 intent including read members and migrates ol
 });
 
 test('510 new-schema malformed deferral is explicitly refused before state can be overwritten', () => {
-  for (const value of [null, {}, '1', [0], ['1'], [1.5], [999], Array(MAX_ISSUES + 1).fill(1)]) {
+  const unreadable = "A saved list's skipped comics can't be read.";
+  const tooMany = 'A saved list has too many skipped comics.';
+  const notMember = "A saved list skips a comic it doesn't have.";
+  for (const [value, message] of [
+    [null, unreadable], [{}, unreadable], ['1', unreadable], [[0], notMember], [['1'], notMember],
+    [[1.5], notMember], [[999], notMember], [Array(MAX_ISSUES + 1).fill(1), tooMany],
+  ]) {
     const backup = exportBackup(fixture());
     backup.lists.__proto__ = { ...backup.lists.__proto__, deferredIssueIds: value };
     const result = validateBackup(backup);
     assert.equal(result.ok, false);
-    assert.match(result.errors.join(' '), /deferred/i);
+    assert.deepEqual(result.errors, [message]);
   }
   const backup = exportBackup(fixture());
   backup.lists.__proto__ = { ...backup.lists.__proto__, deferredIssueIds: [3, 1, 3] };

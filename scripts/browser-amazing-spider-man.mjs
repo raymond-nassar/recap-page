@@ -158,7 +158,7 @@ export const amazingSpiderManActualData = {
     const notice = await page.$eval('#preview-body .preview-saved-difference', (node) => node.textContent);
     t.check('Preview distinguishes the older copy and describes how to preserve it',
       notice.includes('missing 103 comics') && notice.includes('Add an updated copy to keep both lists')
-      && notice.includes('read progress, comic notes') && notice.includes('deferred comics, customized editions')
+      && notice.includes('read progress, comic notes') && notice.includes('skipped comics, customized editions')
       && notice.includes('completion date or enjoyment choice'), notice);
     await page.setViewport({ width: 360, height: 800 });
     const phone = await page.evaluate(() => {

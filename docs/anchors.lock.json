@@ -1959,8 +1959,8 @@
     "fp": "f817aa9433de7dff",
     "head": "const h = document.getElementById('h');"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/api.js:226-277|0": {
-    "anchor": "src/js/api.js:226-277",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/api.js:231-282|0": {
+    "anchor": "src/js/api.js:231-282",
     "fp": "026cede90138464b",
     "head": "// Pages to completion. Guarded so a misbehaving `has_next` cannot loop forever."
   },
@@ -2009,8 +2009,8 @@
     "fp": "b2df7c6a7a91153d",
     "head": "export class ComicSearchRunner {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1616-1620|0": {
-    "anchor": "src/js/views/add.js:1616-1620",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1620-1624|0": {
+    "anchor": "src/js/views/add.js:1620-1624",
     "fp": "05a600aed3203ac7",
     "head": "globalThis.addEventListener('beforeunload', (event) => {"
   },
@@ -2019,13 +2019,13 @@
     "fp": "25b24212ed6208de",
     "head": "export function mergeSearchSelection(state, items, { listId = null, name = '' } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:397-440|0": {
-    "anchor": "src/js/views/add.js:397-440",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:399-442|0": {
+    "anchor": "src/js/views/add.js:399-442",
     "fp": "db2a727c16a4b4f7",
     "head": "function saveSelected(config) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:723-752|0": {
-    "anchor": "src/js/views/add.js:723-752",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:725-754|0": {
+    "anchor": "src/js/views/add.js:725-754",
     "fp": "955625acdb46c742",
     "head": "for (const config of searches) {"
   },
@@ -2324,8 +2324,8 @@
     "fp": "6f5b53c08e00b5f0",
     "head": "this.storage.setItem(KEY, narrowJson(JSON.stringify({ [WRITE_TOKEN]: token, ...exportBackup(state) }"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#sidebar-collapsed|src/js/main.js:1140-1146|0": {
-    "anchor": "src/js/main.js:1140-1146",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#sidebar-collapsed|src/js/main.js:1139-1145|0": {
+    "anchor": "src/js/main.js:1139-1145",
     "fp": "a4e3ad7b248cc5a0",
     "head": "railed = Boolean(next);"
   },
@@ -6874,8 +6874,8 @@
     "fp": "8455b6473b281f3f",
     "head": "// Removes one copy, at the reader's explicit request. Nothing else in this module removes one:"
   },
-  "src/styles.css|preamble|src/js/main.js:865|0": {
-    "anchor": "src/js/main.js:865",
+  "src/styles.css|preamble|src/js/main.js:864|0": {
+    "anchor": "src/js/main.js:864",
     "fp": "76452365625519e3",
     "head": "return hueOf(fallbackName || issue?.seriesName || issue?.title || '');"
   },
@@ -6889,8 +6889,8 @@
     "fp": "307982fb4a5a2d23",
     "head": "this.onProgress(this.status('running'));"
   },
-  "test/passive-announce.test.js|preamble|src/js/views/add.js:430-439|0": {
-    "anchor": "src/js/views/add.js:430-439",
+  "test/passive-announce.test.js|preamble|src/js/views/add.js:432-441|0": {
+    "anchor": "src/js/views/add.js:432-441",
     "fp": "ab21e79435cdec8a",
     "head": "notify(report, withSaveEducation(message, result.transition), result.added ? 'ok' : 'warn');"
   },

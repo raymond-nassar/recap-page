@@ -266,16 +266,22 @@ export function identityConflicts(state, { corrections = bundledCorrections, cat
 // Whether `after` holds a pair of usable checkmarks for one comic that `before` did not. A change
 // that would create one is refused whole, so nothing is written.
 export function addsIdentityConflict(before, after, options, priorConflicts = new Set()) {
+  return newIdentityConflict(before, after, options, priorConflicts) !== null;
+}
+
+function newIdentityConflict(before, after, options, priorConflicts = new Set()) {
   const prior = identityConflicts(before, options);
-  for (const pair of identityConflicts(after, options)) if (!prior.has(pair) && !priorConflicts.has(pair)) return true;
-  return false;
+  for (const pair of identityConflicts(after, options)) if (!prior.has(pair) && !priorConflicts.has(pair)) return pair;
+  return null;
 }
 
 // The curated importer uses this before its first write, so a conflict cannot leave a list shell
-// behind. Undo may also restore pairs that its removal hid, captured before that removal.
+// behind. Undo may also restore pairs that its removal hid, captured before that removal. `comic`
+// names the first newly conflicting comic, so the refusal can say which one (#1831).
 export function guardIdentityImport(before, candidate, options, priorConflicts) {
   const next = reconcileIdentities(candidate, options);
-  return addsIdentityConflict(before, next, options, priorConflicts)
-    ? { state: before, conflict: true }
-    : { state: next, conflict: false };
+  const pair = newIdentityConflict(before, next, options, priorConflicts);
+  if (pair === null) return { state: next, conflict: false };
+  const comic = pair.split('|').map((id) => next.issues?.[id]?.title).find(Boolean) ?? null;
+  return { state: before, conflict: true, comic };
 }

@@ -189,7 +189,7 @@ test('actual erase honors cache boolean policy and never reports unreadable fina
       assert.deepEqual(h.calls.cache, [[]], 'erase keeps the default cache-access policy');
     } else {
       assert.doesNotMatch(messages, /All local data erased/, outcome);
-      if (outcome === 'false' || outcome === 'throw') assert.match(messages, /Cached metadata could not be cleared/);
+      if (outcome === 'false' || outcome === 'throw') assert.match(messages, /Couldn't clear saved comic details\. Try again in Backup & settings\./);
       if (outcome === 'reader') assert.match(messages, /reading data could not be checked/i);
       if (outcome === 'history') assert.match(messages, /Completion history could not be checked/i);
       if (outcome === 'snapshot') assert.match(messages, /pre-restore copy could not be checked/i);
@@ -232,8 +232,8 @@ test('post-erase newer reader data and unconfirmed history or cache cleanup neve
   assert.match(changed, /saved reading-data copy controls/);
   assert.match(changed, /Copies kept after a failed read/);
   assert.doesNotMatch(changed, /All local data erased/);
-  const cache = eraseOutcome(false, [], { cacheFailure: 'Cached metadata could not be cleared.' });
-  assert.match(cache, /Cached metadata could not be cleared/);
+  const cache = eraseOutcome(false, [], { cacheFailure: "Couldn't clear saved comic details." });
+  assert.match(cache, /Couldn't clear saved comic details/);
   assert.doesNotMatch(cache, /All local data erased/);
   const unknownReader = eraseOutcome(false, [], { readerChanged: null });
   assert.match(unknownReader, /^Reading data could not be checked/);

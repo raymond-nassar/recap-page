@@ -6267,7 +6267,7 @@ try {
           startActions: [...document.querySelectorAll('#home-first-run :is(a[href], button)')]
             .map((action) => action.textContent.trim()),
           footer: footer.textContent.replace(/\s+/g, ' ').trim(),
-          expectedFooter: `Unofficial fan project. Metadata and links only. \u00a9 ${new Date().getFullYear()} MARVEL`,
+          expectedFooter: `Unofficial fan project. Comic details and links only. \u00a9 ${new Date().getFullYear()} MARVEL`,
           footerHeight: footer.getBoundingClientRect().height,
           aboutAction: !!footer.querySelector('a[href="#/about"][data-view="about"]'),
         };

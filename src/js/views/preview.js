@@ -378,7 +378,7 @@ export function createPreviewView({
         text: `Your saved list is missing ${missing} comic${missing === 1 ? '' : 's'} shown here. `
           + 'Add an updated copy to keep both lists. The copy shares saved comic details, read progress, comic notes, '
           + 'ratings and availability choices, '
-          + "but not the saved list's order, list note, deferred comics, customized editions, completion date or enjoyment choice.",
+          + "but not the saved list's order, list note, skipped comics, customized editions, completion date or enjoyment choice.",
       })] : [];
       // Read state is the shared one, so a comic read in another list, or at another of its
       // positions here, shows as read at every occurrence. The summary counts rows, repeats included,

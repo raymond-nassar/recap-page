@@ -43,7 +43,7 @@ test('the About view credits the exact Reading List guide sources', () => {
   );
   assert.match(
     credit,
-    /Reading Lists assembled in this project come from Marvel series metadata or are compiled by hand\./,
+    /Reading Lists made for this project use Marvel's series details or are put together by hand\./,
   );
 });
 

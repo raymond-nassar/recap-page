@@ -934,7 +934,7 @@ export class Store {
     } catch (err) {
       this.lastError =
         err?.name === 'QuotaExceededError'
-          ? 'Reading-data storage is full, so that change was not saved. Download and check a backup before removing unneeded recovery copies or reading lists in Backup & settings. Clearing cached metadata does not free this separate storage.'
+          ? "Reading-data storage is full, so that change was not saved. Download and check a backup before removing unneeded recovery copies or reading lists in Backup & settings. Clearing saved comic details doesn't free this space."
           : `Could not save that change (${err.message}). It has been undone.`;
       return false;
     }

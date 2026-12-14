@@ -230,8 +230,7 @@ test('the Grand Comics Database credit links its source and licence and appears 
 // badge beside it. Both halves are checked here because the wording is the whole of the feature.
 test('each details badge carries its reason in the half a screen reader gets', () => {
   assert.equal(DETAILS_BADGE.norecord.text, 'no details held');
-  assert.match(DETAILS_BADGE.norecord.hint, /no record of this comic/);
-  assert.match(DETAILS_BADGE.norecord.hint, /nothing to fetch|no details to fetch/);
+  assert.equal(DETAILS_BADGE.norecord.hint, 'Comic search has no record of this comic.');
   assert.equal(DETAILS_BADGE['owner-confirmed'].text, 'checked by hand');
   assert.equal(DETAILS_BADGE.pending.text, 'details pending');
   assert.match(DETAILS_BADGE.pending.hint, /have not been fetched yet/);

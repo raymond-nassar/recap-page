@@ -108,7 +108,7 @@ function claimSites(state = 'off') {
     ...releaseDocuments(),
     ['the Backup and settings subtitle', section(html, '<h1 id="data-h">', '</div></div>', state)],
     ['the Cover art card', section(html, '<h3>Cover art</h3>', '</div>', state)],
-    ['the metadata and links card', section(html, '<h3>Metadata and links only</h3>', '</p>', state)],
+    ['the comic details and links card', section(html, '<h3>Comic details and links only</h3>', '</p>', state)],
   ];
 }
 
@@ -136,8 +136,8 @@ const PROMISES = [
 // reads as complete and omits the largest item is the defect this whole item exists to undo, so
 // the clause is held by a rule rather than left as prose somebody can quietly drop.
 const REQUESTS = [
-  ['metadata is fetched', /(?:sends?|asks|downloads)[^.]*(?:metadata API|comics database)/i],
-  ['the app contacts the API on startup', /(?:starts|startup|opening (?:the app|it))[^.]*reachable/i],
+  ['metadata is fetched', /(?:sends?|asks|downloads)[^.]*(?:metadata API|comics database|comic search service)/i],
+  ['the app contacts the API on startup', /(?:starts|startup|opening (?:the app|it))[^.]*(?:reachable|is working)/i],
   ['covers are fetched from Marvel', /cover[^.]*Marvel'?s? (?:own )?image servers/i],
   [
     'browsing a series or a creator fetches its comics',

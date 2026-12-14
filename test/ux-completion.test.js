@@ -140,6 +140,8 @@ test('product labels use Reading List while authored guide titles retain their o
     // The owner approved the file import copy on #1433 word for word, lowercase included.
     // The owner approved The Maker's closing pointer word for word on 2026-12-01, lowercase included.
     .replace(/continue with the New Ultimate Universe reading list\./g, '')
+    // The owner approved the Marvel-only question's explanation word for word on 2026-12-13.
+    .replace(/from the app\\?'s reading lists for you/g, '')
     .replace(/This reading list couldn\\'t be opened|You can paste your reading list instead|from a pasted reading list on|Does this reading list contain only Marvel comics\?|Or paste your reading list below\./g, '')
     .match(/\breading (?:orders?|lists?)\b/gi) ?? [];
   assert.ok(terms.length > 0, 'the product no longer contains any Reading List labels to check');

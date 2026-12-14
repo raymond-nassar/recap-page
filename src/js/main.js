@@ -98,7 +98,7 @@ import { createDataView, createCompleteBackupView, eraseOutcome } from './views/
 import { createRecoveryView } from './views/recovery.js';
 import { wireTooltips } from './lib/tooltips.js';
 import { saveDownload, downloadMessage } from './lib/download.js';
-import { setIssueRating } from './lib/model.js';
+import { normalizeIssue, setIssueRating } from './lib/model.js';
 import { createIssueRatingView } from './views/issue-rating.js';
 import { holdDialogEdges } from './lib/dialogShell.js';
 import { CompleteRestore, PRIOR_COPY_FILENAME, RESTORE_MESSAGES, reconcileAtStart } from './lib/completeRestore.js';
@@ -617,16 +617,17 @@ export async function maintainCacheGeneration(
 
 export function cacheCleanupFailureMessage(result) {
   const failures = [];
-  if (!result.activeCleared) failures.push('Cached metadata used by this version could not be cleared.');
+  if (!result.activeCleared) failures.push("Couldn't clear saved comic details.");
   if (result.savedStateCleared === false) {
     failures.push(iosApp
       ? 'Saved issue summaries written by an older app version could not be removed.'
       : 'Saved issue summaries written by an older tab could not be removed.');
   }
   if (result.legacy.status === 'unavailable' && !result.storageUnavailable) {
-    failures.push(`Older cached metadata could not be checked because ${iosApp ? 'app' : 'browser'} storage is unavailable.`);
+    failures.push(`Couldn't check details saved by an older version because ${iosApp ? 'app' : 'browser'} storage isn't available.`);
   } else if (result.legacy.status === 'failed' && !result.storageUnavailable) {
-    failures.push(`Older cached metadata could not be removed (${result.legacy.error?.message ?? 'unknown error'}).`);
+    console.warn('Older saved comic details could not be removed.', result.legacy.error);
+    failures.push("Couldn't remove details saved by an older version.");
   }
   return failures.join(' ');
 }
@@ -752,11 +753,11 @@ function reportBlockedLegacyCleanup({ activeCleared }) {
     '#cache-report',
     activeCleared
       ? iosApp
-        ? 'Cached metadata used by this version is clear. Close other copies running an older version to finish removing their separate cached metadata.'
-        : 'Cached metadata used by this version is clear. Close other tabs running an older version to finish removing their separate cached metadata.'
+        ? 'Saved comic details cleared. To finish, close other copies of the app running an older version.'
+        : 'Saved comic details cleared. To finish, close other tabs running an older version.'
       : iosApp
-        ? 'Cached metadata used by this version could not be cleared, and an older copy of the app is also delaying removal of its separate cached metadata.'
-        : 'Cached metadata used by this version could not be cleared, and an older tab is also delaying removal of its separate cached metadata.',
+        ? "Couldn't clear saved comic details. Close the older copy of the app and try again."
+        : "Couldn't clear saved comic details. Close the older tab and try again.",
     'warn',
   );
 }
@@ -802,9 +803,7 @@ async function runCachePurge() {
   if (!mayRewrite && rawCarriesIssueDescriptions(localStorage.getItem(STATE_KEY))) return;
   await writeCachePurgeMark(localStorage, Math.max(marker, CACHE_PURGE_VERSION));
   if (result.legacy.blocked) {
-    notify('#cache-report', iosApp
-      ? 'Older cached metadata was removed after the other app copy closed.'
-      : 'Older cached metadata was removed after the other tab closed.', 'ok');
+    notify('#cache-report', 'Details saved by an older version were removed.', 'ok');
   }
   refreshCacheUsage();
 }
@@ -2474,10 +2473,15 @@ async function importCurated(list, btn, {
     // library saved before the update hold one checkmark for one comic. A change that would leave
     // two usable checkmarks for the same comic is refused whole, and nothing is written.
     let conflict = false;
+    // #1831: the refusal names its comic, so it is not mistaken for a storage failure.
+    let refusal = null;
     const settle = (before, after) => {
       if (conflict) return before;
       const guarded = guardIdentityImport(before, after);
-      if (guarded.conflict) conflict = true;
+      if (guarded.conflict) {
+        conflict = true;
+        refusal = `${order.name} wasn't added. ${guarded.comic} is saved as two copies that don't match. Remove one, then try again.`;
+      }
       return guarded.state;
     };
     const addCuratedIssues = (s, id) => {
@@ -2490,7 +2494,11 @@ async function importCurated(list, btn, {
       const r = addIssuesToList(s, id, order.items.map((i) => ({ ...i, source: 'curated' })), {
         preserveExisting: asCopy,
       });
-      if (r.collisions?.length) conflict = true;
+      if (r.collisions?.length) {
+        conflict = true;
+        const comic = normalizeIssue(order.items.find((i) => Number(i.issueId ?? i.id) === r.collisions[0]))?.title;
+        refusal ??= `${order.name} wasn't added. ${comic} uses the same number as another saved comic.`;
+      }
       added = r.added;
       return r.state;
     };
@@ -2502,7 +2510,7 @@ async function importCurated(list, btn, {
       return addCuratedIssues(next, next.listOrder[next.listOrder.length - 1]);
     };
     const refuseConflict = () => {
-      notify(report, `${order.name} could not be saved, so nothing was imported.`, 'error', importKey);
+      notify(report, refusal, 'error', importKey);
       return null;
     };
     // Checked on the whole order before the list record is written, because the two writes below
@@ -2527,7 +2535,7 @@ async function importCurated(list, btn, {
       // half-import is rolled back rather than left standing.
       store.update((s) => deleteList(s, listId));
       notify(report, store.lastUpdateOk
-        ? `${order.name} could not be saved, so nothing was imported.`
+        ? refusal ?? `${order.name} could not be saved, so nothing was imported.`
         : `${order.name} was created but its comics could not be saved.`, 'error', importKey);
       return null;
     }
@@ -2772,7 +2780,7 @@ const dataView = createDataView({
     api = new MarvelApi({ baseUrl: value, limiter, cache, onStatus: onApiStatus });
     hydrator.api = api;
     readingView.renderHero();
-    notify('#api-report', 'API URL saved. Cached data from the previous URL is kept separate.', 'ok');
+    notify('#api-report', 'Address saved. Details from the old address are kept separately.', 'ok');
     checkHealth();
   },
   onClearCache: async () => {
@@ -2784,11 +2792,12 @@ const dataView = createDataView({
       const failure = cacheCleanupFailureMessage(result);
       notify(
         '#cache-report',
-        failure || 'Cached metadata cleared. Lists and reading progress are untouched.',
+        failure || 'Saved comic details cleared. Your lists and progress are unchanged.',
         failure ? 'warn' : 'ok',
       );
     } catch (err) {
-      notify('#cache-report', `Cached metadata could not be cleared (${err?.message ?? err}).`, 'error');
+      console.warn('Saved comic details could not be cleared.', err);
+      notify('#cache-report', "Couldn't clear saved comic details. Try again.", 'error');
     }
   },
   getRecoveryCopy: () => completeRestore.recoveryCopyHeld(),
@@ -2827,10 +2836,11 @@ const dataView = createDataView({
       if (!draftRemoved.ok) notify('#save-report', `Reading data was erased, but import draft cleanup did not finish. ${draftRemoved.error}`, 'error', 'import-draft-save');
       try {
         if (await cache.clear() !== true) {
-          cacheFailure = 'Cached metadata could not be cleared. Try Clear cached metadata in Backup & settings.';
+          cacheFailure = "Couldn't clear saved comic details. Try again in Backup & settings.";
         }
       } catch (error) {
-        cacheFailure = `Cached metadata could not be cleared (${error.message}). Try Clear cached metadata in Backup & settings.`;
+        console.warn('Saved comic details could not be cleared.', error);
+        cacheFailure = "Couldn't clear saved comic details. Try again in Backup & settings.";
       }
       listHistory.load();
       historyKept = listHistory.known ? listHistory.seenRaw !== null : null;

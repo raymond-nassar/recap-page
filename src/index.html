@@ -1127,7 +1127,7 @@
             <div class="head"><div class="head-left"><h1 id="add-import-h">Import a Reading List</h1></div></div>
             <section class="card card-static addpri add-page" id="sec-import">
                 <p class="add-destination add-target"></p>
-                <p id="import-disclosure" class="rail-hint">Recap Page reads the file on this device. If you've turned on cloud backup, the list and any unfinished import can be included in your backup.</p>
+                <p id="import-disclosure" class="rail-hint">Recap Page reads the file on this device. Complete and cloud backups include it and any unfinished import.</p>
                 <div class="field-row">
                   <button type="button" class="btn btn-g" id="btn-import-cbl">Choose a .cbl file</button>
                   <input type="file" id="import-cbl-file" accept=".cbl" class="visually-hidden" tabindex="-1" aria-hidden="true" />
@@ -1221,7 +1221,7 @@
                 </section>
                 <details class="setting-more">
                   <summary>About complete backups</summary>
-                  <p class="rail-hint" id="complete-backup-contents">It holds everything the other backups hold, plus your cover art, theme, reading filter, reading shortcut and sidebar choices, but not the metadata source under Advanced.</p>
+                  <p class="rail-hint" id="complete-backup-contents">It holds everything the other backups hold, plus your cover art, theme, reading filter, reading shortcut and sidebar choices, but not the comic search address under Advanced.</p>
                   <p class="rail-hint">Close other Recap Page tabs before restoring. If a restore is interrupted, this card offers to finish it or put the earlier data back.</p>
                 </details>
               </div>
@@ -1428,7 +1428,7 @@
                     <details class="setting-more">
                       <summary>Why this can be changed</summary>
                       <p class="rail-hint">
-                        If the default community API goes away, you can point this at your own copy of it.
+                        If this free comic search goes away, point the app at your own copy.
                       </p>
                     </details>
                   </div>
@@ -1436,9 +1436,9 @@
                 <div id="api-report" class="results"></div>
               </div>
               <div class="card card-static setting">
-                <h3>Cached metadata</h3>
+                <h3>Saved comic details</h3>
                 <p id="cache-usage" class="rail-hint setting-desc">Checking cache size…</p>
-                <button type="button" id="btn-clear-cache" class="btn btn-g setting-ctl setting-action">Clear cached metadata</button>
+                <button type="button" id="btn-clear-cache" class="btn btn-g setting-ctl setting-action">Clear saved comic details</button>
                 <details class="setting-more">
                   <summary>What clearing removes</summary>
                   <p class="rail-hint">Clearing the cache never touches your lists or reading progress.</p>
@@ -1476,7 +1476,7 @@
                 of Marvel Characters, Inc.
               </p>
 
-              <h3>Metadata and links only</h3>
+              <h3>Comic details and links only</h3>
               <p class="rail-hint">
                 No comic content is stored, copied, proxied, or served. The app tracks which comics you
                 have read and links out to Marvel's own services. Open in Marvel app opens a comic directly in the
@@ -1488,15 +1488,14 @@
                 Switching cover art off stops them being requested.
               </p>
 
-              <h3>Where the metadata comes from</h3>
+              <h3>Where comic details come from</h3>
               <p class="rail-hint">
-                Comic, series, and creator metadata comes from the community
-                <a href="https://marvel.emreparker.com" target="_blank" rel="noopener noreferrer">marvel.emreparker.com</a>
-                API, built from
+                Comic, series and creator details come from
+                <a href="https://marvel.emreparker.com" target="_blank" rel="noopener noreferrer">marvel.emreparker.com</a>,
+                a free community service built from
                 <a href="https://github.com/emreparker/marvel-comics" target="_blank" rel="noopener noreferrer">emreparker/marvel-comics</a>
-                and originating with Marvel. The snapshot ends in 2025, so very recent comics may be
-                missing. You can still add those by hand. The API base URL is configurable under
-                Backup &amp; settings.
+                using Marvel's information. Its records end in 2025, so add newer comics by hand.
+                You can change the comic search address in Backup &amp; settings.
               </p>
 
               <h3>Reading List credits</h3>
@@ -1504,7 +1503,7 @@
                 Thank you to
                 <a href="https://www.comicbookherald.com/" target="_blank" rel="noopener noreferrer">Comic Book Herald</a> and
                 <a href="https://comicbookreadingorders.com/" target="_blank" rel="noopener noreferrer">Comic Book Reading Orders</a> for the guides used to compile many bundled Reading Lists. Every externally guided list names and links to the exact source it follows.
-                Reading Lists assembled in this project come from Marvel series metadata or are compiled by hand.
+                Reading Lists made for this project use Marvel's series details or are put together by hand.
               </p>
               <p class="rail-hint">Basics adapted from the r/Marvel wiki.</p>
 
@@ -1548,19 +1547,19 @@
                 <summary>What leaves this machine, request by request</summary>
                 <p class="rail-hint">
                   What does leave this machine is the ordinary business of fetching what is on
-                  screen. Opening the app asks the metadata API named above whether it is reachable,
-                  which is what the status pill reports. Searching for comics sends what you typed,
+                  screen. Opening the app checks that the comic search service above is working.
+                  The status label shows the result. Searching for comics sends what you typed,
                   and so does asking an imported line to find its own match; searching the catalog,
                   series or creators is answered from files already on this machine, but browsing a
-                  series or a creator's comics then asks the metadata API for the comics it
-                  lists. Selecting comics and choosing a list stays on this device. Filling in details sends
+                  series or a creator's comics then asks the comic search service for its comics.
+                  Selecting comics and choosing a list stays on this device. Filling in details sends
                   every comic number still missing them, across every list you keep, starting with
                   the one you are about to read. Cover art is
                   requested from Marvel's image servers as it appears, or for a few newer comics from
                   Penguin Random House, so those servers see which comics are on screen; switching
                   cover art off stops them being requested at all.
-                  Those are the only servers a cover is ever asked of: an address the metadata API
-                  reports on any other host is refused before anything is fetched.
+                  Those are the only servers a cover is ever asked of: cover addresses from comic search
+                  that point anywhere else are refused before anything is fetched.
                   Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
                   Opening a comic or the website does not send your lists, notes or reading progress to Marvel.
                   Adding a comic by hand sends the words in the title box to the Marvel Fandom wiki
@@ -1672,7 +1671,7 @@
           </section>
           <footer class="app-footer">
             <a href="#/about" class="linkish" data-view="about" aria-description="Read full disclaimers and credits">
-              Unofficial fan project. Metadata and links only. <span data-marvel-copyright>© MARVEL</span>
+              Unofficial fan project. Comic details and links only. <span data-marvel-copyright>© MARVEL</span>
             </a>
           </footer>
         </div>
@@ -1722,7 +1721,7 @@
       <div class="preview-notes">
         <div id="preview-offline-status"></div>
         <span class="grow"></span>
-        <span class="rail-hint">Marvel metadata via marvel.emreparker.com.</span>
+        <span class="rail-hint">Comic details from marvel.emreparker.com</span>
       </div>
       <div class="preview-foot dialog-foot">
         <div id="preview-add"><div id="preview-secondary" class="preview-offline"></div></div>
