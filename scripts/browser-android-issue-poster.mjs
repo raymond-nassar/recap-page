@@ -169,7 +169,7 @@ function coverWidth(shape, g) {
   if (shape === 'poster') {
     return Math.max(Math.min(0.4 * g.vw, 8 * g.rem), Math.min((g.vh - g.navHeight - 25 * g.em) * 2 / 3, 0.62 * g.vw, 20 * g.rem));
   }
-  if (shape === 'beside') return clamp(7 * g.rem, (g.vh - g.navHeight - 5 * g.em) * 2 / 3, 14 * g.rem);
+  if (shape === 'beside') return clamp(7 * g.rem, (g.vh - g.navHeight - 5.25 * g.em) * 2 / 3, 14 * g.rem);
   if (shape === 'wide') return clamp(13.5 * g.rem, (g.vh - 8 * g.rem) * 2 / 3, 20 * g.rem);
   return null;
 }
