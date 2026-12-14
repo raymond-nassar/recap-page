@@ -233,12 +233,12 @@ For the bounded context/export comparison, use `diagnostic_target=ordinary-brows
 with the same diagnostic-only flags. It runs two fresh Edge processes: blank context plus blank
 sentinel, then the unchanged reader round-trip plus blank sentinel. The limit is four explicit
 contexts and twelve create/page/close calls, with no retry. Edge 152.0.4191.66, Puppeteer 25.13.0,
-the recorded driver lock and supported Page download events are required; a mismatch aborts.
-Download observations retain pending, completed, canceled and unobserved states across navigation.
-They do not change download policy or wait for completion. Observation can affect timing and
-becomes partial after context close. Both arms passing cannot explain the late-suite failure.
-A reader-arm failure points to that full path, not export alone. This mode produces no qualifying
-artifact and does not replace the ordinary suite.
+the recorded CRLF lock and supported Page download events are required. The three historical modes
+use the current monitored lock and stop before launching Edge if the recorded setup does not match.
+Download observations track pending, completed, canceled and unobserved states without changing
+download policy or waiting. Timing can change and observations become partial after context close.
+Both arms passing cannot explain the late-suite failure. A reader-arm failure points to that full path,
+not export alone. This mode neither qualifies a release nor replaces the ordinary suite.
 
 The fixed `diagnostic_target=ordinary-browser-download-completion` uses the same diagnostic-only
 flags and exact toolchain gates. It compares the unchanged reader scenario without a completion
