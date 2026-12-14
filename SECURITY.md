@@ -106,11 +106,9 @@ Consider these safeguards when preparing a report:
   comics, from Penguin Random House. Those services see which
   issues you request; the reachability check names none. Background detail filling requests missing
   comics, with current unread issues first. The request order can hint at your reading progress.
-  Before December 7, 2026, **Read** opens the Marvel Unlimited web reader when a direct link is
-  known. Otherwise it looks up the missing link or opens the recorded comic details page.
-  From the start of December 7 on the device's local clock, it opens the general Marvel Comics
-  website without a reader-link lookup. This is not a single-comic link.
-  Android's Read uses an installed browser, not the Marvel Unlimited app. Recap Page no longer
+  **Read** opens a comic's Marvel Comics app link when one is known. Otherwise it opens the general
+  Marvel Comics website without a reader-link lookup. This is not a single-comic link.
+  Android's Read uses an installed browser. Recap Page no longer
   contacts Bifrost to resolve app links. **Open in browser** remains available if a browser does
   not open.
   The hand-entry lookup sends your title to the Marvel Fandom wiki only
