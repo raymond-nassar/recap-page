@@ -31941,13 +31941,13 @@
   },
   "relationshipReview": {
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-    "rationale": "Renewed for the #529 gap delta, which resolves source position 788 to provider issue 115803, X-Men: Hellfire Gala (2023) #1, the standard edition, and changes nothing else. Every comparison in the include-later report, which the gap-delta route requires, is reviewed at these exact digests. The 69 relationships carried from the September review keep their relationship, and only Wolverine's shared count changed, from 116 to 117, because Wolverine has since added Giant-Size Astonishing X-Men (2008) #1; the 46 new ones come from the wider scope and later lists, and none is exact. Shared issues stay at their source positions and every guide is retained.",
-    "reviewedAt": "2026-12-13T21:10:12Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "rationale": "Renewed for the #529 gap delta, which resolves source position 788 to provider issue 115803, X-Men: Hellfire Gala (2023) #1, the standard edition, and changes nothing else. Every comparison in the include-later report, which the gap-delta route requires, is reviewed at these exact digests. The 69 relationships carried from the September review keep their relationship, and only Wolverine's shared count changed, from 116 to 117, because Wolverine has since added Giant-Size Astonishing X-Men (2008) #1; the 46 new ones come from the wider scope and later lists, and none is exact. Shared issues stay at their source positions and every guide is retained. Renewed on 2026-12-14 for list names only, under the owner's decision of 2026-12-13 to rename the lead-up lists: every comparison, relationship, shared count and disposition in the include-later report is unchanged, and only its library and report digests and the names in 4 disposition rationales changed.",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "packetDigest": "6089b8d56105f1db31364e89e900c31b61b14d9e86932f29d73605366165c713",
     "mappingDigest": "edfc07544745feabce8c568c0e420aaf93bf1d7f0d5404a71edb1dfed688bf91",
-    "reportDigest": "d37ebf1ccf6fc857850f52b984822ba5e86edfde19404b6531dfec87aa81a995",
-    "libraryDigest": "3f6f424df84f2d07e14eb5ad8015e0b96c1083b182fe6247a75a2bc723119ee9",
+    "reportDigest": "64b6ec226390d0159dce46ab7215a89c4c74632f4678778316b913e4c8912ef2",
+    "libraryDigest": "4b7c7443d244ef3f3402f072a0b9cc912f705c8957ea828eb506c5ba76bddff6",
     "peerDigests": {},
     "sourceCounts": {
       "sourceOccurrenceCount": 802,
@@ -31965,7 +31965,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "absolute-carnage",
@@ -31974,7 +31974,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "acts-of-vengeance",
@@ -31983,7 +31983,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "adam-warlock-reading-order",
@@ -31992,7 +31992,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "agatha-harkness-reading-order",
@@ -32001,7 +32001,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "age-of-apocalypse-selected-stories",
@@ -32010,7 +32010,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "age-of-ultron",
@@ -32019,7 +32019,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "age-of-x-man",
@@ -32028,7 +32028,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "agents-of-atlas-reading-order",
@@ -32037,16 +32037,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "al-ewing-reading-list",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Al Ewing Reading List share 3 exact comics: Marvel Comics (2019) #1000 and #1001, and S.W.O.R.D. (2020) #5. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "aliens-vs-avengers",
@@ -32055,7 +32055,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "all-new-all-different-avengers",
@@ -32064,16 +32064,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "2 original comics are independently required by the Emma source selection and amazing-spider-man-reading-order-modern-marvel-era. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "annihilation",
@@ -32082,7 +32082,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "annihilation-conquest",
@@ -32091,16 +32091,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ant-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "10 original comics are independently required by the Emma source selection and ant-man-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "apocalypse-wars",
@@ -32109,7 +32109,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "atlantis-attacks",
@@ -32118,7 +32118,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-armageddon",
@@ -32127,7 +32127,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-before-heroes-reborn",
@@ -32136,7 +32136,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-before-infinity",
@@ -32145,7 +32145,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-defenders-war",
@@ -32154,7 +32154,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-disassembled",
@@ -32163,7 +32163,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-disassembled-tie-ins",
@@ -32172,7 +32172,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-doomsday-secret-wars",
@@ -32181,7 +32181,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-enemy-within",
@@ -32190,7 +32190,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-road-to-time-runs-out",
@@ -32199,7 +32199,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-standoff",
@@ -32208,7 +32208,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-time-runs-out",
@@ -32217,7 +32217,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-ultron-unlimited",
@@ -32226,16 +32226,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-vs-x-men",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Avengers vs. X-Men share 36 exact comics across nine series, led by Uncanny X-Men (2011), Avengers Vs. X-Men (2012) and Wolverine & the X-Men (2011). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "axis",
@@ -32244,7 +32244,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "best-ultron-reading-order",
@@ -32253,16 +32253,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "black-panther-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and black-panther-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "black-panther-reign-at-dusk",
@@ -32271,16 +32271,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "black-widow-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "7 original comics are independently required by the Emma source selection and black-widow-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blade-and-moon-knight-before-blood-hunt",
@@ -32289,7 +32289,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blade-best-of",
@@ -32298,7 +32298,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blood-and-thunder",
@@ -32307,7 +32307,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blood-hunt",
@@ -32316,7 +32316,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "bloodties",
@@ -32325,7 +32325,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-2025-dooms-shadow",
@@ -32334,7 +32334,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-2025-hells-angel",
@@ -32343,7 +32343,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-2025-our-secret-wars",
@@ -32352,7 +32352,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-best-of",
@@ -32361,7 +32361,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-by-ed-brubaker",
@@ -32370,7 +32370,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-reading-order-modern-marvel-era",
@@ -32379,7 +32379,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-stand",
@@ -32388,7 +32388,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-marvel-in-pursuit-of-flight",
@@ -32397,16 +32397,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-marvel-ms-marvel-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "5 original comics are independently required by the Emma source selection and captain-marvel-ms-marvel-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-marvel-re-entry",
@@ -32415,7 +32415,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "carnage-best-of",
@@ -32424,7 +32424,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "chaos-war",
@@ -32433,7 +32433,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "childs-play",
@@ -32442,43 +32442,43 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "chip-zdarsky-reading-list",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Chip Zdarsky Reading List share 2 exact comics: X-Men/Fantastic Four (2020) #2 and #4. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and civil-war. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "2 original comics are independently required by the Emma source selection and civil-war-avengers. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-essential",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "2 original comics are independently required by the Emma source selection and civil-war-essential. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-ii",
@@ -32487,16 +32487,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-to-secret-invasion",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Civil War to Secret Invasion share 29 exact comics: X-Men: Phoenix - Warsong (2006) #1 to #5, X-Men (2004) #200 to #207, New X-Men (2004) #33 to #36, #38, #39 and #41 to #43, X-Factor (2005) #27, Uncanny X-Men (1963) #495 to #499, and X-Men Legacy (2008) #210. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "clone-conspiracy",
@@ -32505,7 +32505,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "contest-of-champions",
@@ -32514,7 +32514,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "contest-of-chaos",
@@ -32523,7 +32523,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "damnation",
@@ -32532,16 +32532,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dan-slott-reading-list",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Dan Slott Reading List share 4 exact comics: Amazing Spider-Man (1999) #670 to #673. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-before-devils-reign",
@@ -32550,7 +32550,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-best-of",
@@ -32559,7 +32559,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-by-brian-michael-bendis",
@@ -32568,7 +32568,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-by-frank-miller",
@@ -32577,7 +32577,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-hell-breaks-loose",
@@ -32586,7 +32586,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-reading-order",
@@ -32595,34 +32595,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-phoenix-saga",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and dark-phoenix-saga. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-reign-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "8 original comics are independently required by the Emma source selection and dark-reign-avengers. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-reign-before-siege",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Dark Reign share 8 exact comics: Secret Invasion: Dark Reign (2008) #1, Dark Avengers (2009) #1, #7 and #8, Dark Avengers/Uncanny X-Men: Utopia (2009) #1, Uncanny X-Men (1963) #513 and #514, and Dark Avengers/Uncanny X-Men: Exodus (2009) #1. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-web",
@@ -32631,7 +32631,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "days-of-future-past",
@@ -32640,7 +32640,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "days-of-future-present",
@@ -32649,7 +32649,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dead-mans-hand",
@@ -32658,7 +32658,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "deadpool-best-of",
@@ -32667,7 +32667,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "deadpool-blood-bond",
@@ -32676,7 +32676,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "death-of-doctor-strange",
@@ -32685,25 +32685,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "decimation",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Decimation share 10 exact comics: Decimation: House of M, The Day After (2005) #1, X-Men (2004) #177 to #181, and New X-Men (2004) #20 to #23. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "devils-reign",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and devils-reign. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-doom-before-one-world-under-doom",
@@ -32712,16 +32712,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-doom-primer",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and doctor-doom-primer. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-octopus-otto-octavius-reading-order",
@@ -32730,7 +32730,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-before-the-death-of-doctor-strange",
@@ -32739,7 +32739,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-life",
@@ -32748,7 +32748,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-multiverse-of-madness",
@@ -32757,16 +32757,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and doctor-strange-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "donny-cates-marvel-universe-reading-order-2017",
@@ -32775,7 +32775,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doom-2024",
@@ -32784,7 +32784,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doomwar",
@@ -32793,7 +32793,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "eighth-day",
@@ -32802,7 +32802,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "empyre",
@@ -32811,7 +32811,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "essential-avengers",
@@ -32820,7 +32820,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "eternals-before-judgment-day",
@@ -32829,25 +32829,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "evolutionary-war",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and evolutionary-war. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "falcon-sam-wilson-captain-america-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "10 original comics are independently required by the Emma source selection and falcon-sam-wilson-captain-america-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fall-house-x-rise-powers-x",
@@ -32856,7 +32856,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fall-of-the-hulks",
@@ -32865,16 +32865,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fall-of-the-mutants",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and fall-of-the-mutants. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-and-power-pack",
@@ -32883,7 +32883,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-by-john-byrne",
@@ -32892,7 +32892,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-by-ryan-north",
@@ -32901,7 +32901,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-hickman",
@@ -32910,16 +32910,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "2 original comics are independently required by the Emma source selection and fantastic-four-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-whatever-happened",
@@ -32928,7 +32928,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fatal-attractions",
@@ -32937,16 +32937,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fear-itself",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Fear Itself share 4 exact comics: Uncanny X-Men (1963) #540 to #543. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "franklin-richards-one-shots",
@@ -32955,7 +32955,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "gang-war",
@@ -32964,7 +32964,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "generations",
@@ -32973,7 +32973,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ghost-rider-best-of",
@@ -32982,7 +32982,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "groot-reading-order",
@@ -32991,7 +32991,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
@@ -33000,16 +33000,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "guardians-of-the-galaxy-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and guardians-of-the-galaxy-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hawkeye-best-of",
@@ -33018,7 +33018,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hawkeye-by-matt-fraction",
@@ -33027,16 +33027,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hawkeye-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Hawkeye (Clint Barton and Kate Bishop) share 13 exact comics: House of M (2005) #1, #2 and #4 to #8, Secret Invasion (2008) #8, Avengers: The Children's Crusade (2010) #6 to #9, and Avengers Vs. X-Men: Versus (2011) #5. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hercules-before-chaos-war",
@@ -33045,7 +33045,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "heroes-reborn-2021",
@@ -33054,16 +33054,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "heroic-age-avengers",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and heroic-age-avengers. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hickman-full",
@@ -33072,7 +33072,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hickman-minimal",
@@ -33081,16 +33081,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hickman-x-men",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "19 original comics are independently required by the Emma source selection and hickman-x-men. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "history-of-the-marvel-universe-2019",
@@ -33099,34 +33099,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hope-summers-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Hope Summers share 104 exact comics across 29 series, led by Uncanny X-Men (1963). Neither guide contains the other, so both are retained and each shared comic keeps its place in both. The shared comics include X-Men: Hellfire Gala (2023) #1, the standard edition both guides now read.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "house-of-m",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "8 original comics are independently required by the Emma source selection and house-of-m. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "house-of-m-essential",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "7 original comics are independently required by the Emma source selection and house-of-m-essential. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hulk-best-of",
@@ -33135,7 +33135,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hulk-future-imperfect-1992",
@@ -33144,7 +33144,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hunt-for-wolverine",
@@ -33153,7 +33153,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hunt-for-xavier",
@@ -33162,7 +33162,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "immortal-hulk",
@@ -33171,7 +33171,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "immortal-thor-all-weather",
@@ -33180,7 +33180,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "imperial",
@@ -33189,7 +33189,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "incredible-hulk-age-of-monsters",
@@ -33198,16 +33198,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inferno",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and inferno. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "infinite-destinies",
@@ -33216,25 +33216,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "infinity",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Infinity share one exact comic, Uncanny X-Men (2013) #15. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "infinity-countdown-wars",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and infinity-countdown-wars. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inhumans-1998",
@@ -33243,34 +33243,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inhumans-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and inhumans-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inhumans-vs-x-men",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "8 original comics are independently required by the Emma source selection and inhumans-vs-x-men. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-fist-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Iron Fist share 6 exact comics: Defenders (2011) #7 to #12. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-2020",
@@ -33279,16 +33279,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "16 original comics are independently required by the Emma source selection and iron-man-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-stark-roxxon-war",
@@ -33297,7 +33297,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -33306,16 +33306,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "judgment-day",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "16 original comics are independently required by the Emma source selection and judgment-day. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "kang-best-of",
@@ -33324,88 +33324,88 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "king-in-black",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and king-in-black. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-before-fall-of-the-house-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Emma Frost and Krakoa before Fall of the House of X share 20 exact comics: Immortal X-Men (2022) #11 to #18, X-Men: Before The Fall - Sinister Four (2023) #1, X-Men (2021) #22, #23 and #26, X-Men: Hellfire Gala (2023) #1, and Invincible Iron Man (2022) #7 to #13. Neither guide contains the other, so both are retained and each shared comic keeps its place in both. X-Men: Hellfire Gala (2023) #1 is the standard edition both guides now read.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Emma Frost and Before the Fall share 20 exact comics: Immortal X-Men (2022) #11 to #18, X-Men: Before The Fall - Sinister Four (2023) #1, X-Men (2021) #22, #23 and #26, X-Men: Hellfire Gala (2023) #1, and Invincible Iron Man (2022) #7 to #13. Neither guide contains the other, so both are retained and each shared comic keeps its place in both. X-Men: Hellfire Gala (2023) #1 is the standard edition both guides now read.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-before-inferno",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Emma Frost and Krakoa before Inferno share 4 exact comics: Marauders (2019) #21, X-Force (2019) #20, X-Men (2019) #21, and Planet-Size X-Men (2021) #1. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Emma Frost and The Road to X-Men Inferno share 4 exact comics: Marauders (2019) #21, X-Force (2019) #20, X-Men (2019) #21, and Planet-Size X-Men (2021) #1. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-before-x-of-swords",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Emma Frost and Krakoa before X of Swords share 5 exact comics: House of X (2019) #3, #5 and #6, and Powers of X (2019) #5 and #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Emma Frost and The Road to X of Swords share 5 exact comics: House of X (2019) #3, #5 and #6, and Powers of X (2019) #5 and #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-dawn-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Krakoa Era: Dawn of X share 22 exact comics across eight series, led by Marauders (2019) and Cable (2020). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-destiny-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Krakoa Era: Destiny of X share 28 exact comics across nine series, led by X-Force (2019), Immortal X-Men (2022) and X-Men (2021). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Krakoa Era: Fall of X share 12 exact comics: Immortal X-Men (2022) #14 to #18, Invincible Iron Man (2022) #8 to #13, and X-Men (2021) #26. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-house-of-x-powers-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Krakoa Era: House of X and Powers of X share 5 exact comics: House of X (2019) #3, #5 and #6, and Powers of X (2019) #5 and #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-reign-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Krakoa Era: Reign of X share 41 exact comics across 14 series, led by Marauders (2019) and X-Men (2021). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "kravens-last-hunt",
@@ -33414,7 +33414,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "kree-skrull-war",
@@ -33423,7 +33423,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "last-annihilation",
@@ -33432,7 +33432,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "loki-best-of",
@@ -33441,34 +33441,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "loki-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and loki-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "magneto-best-of",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and The Best of Magneto share 9 exact comics: New Mutants (1983) #38 to #40, Uncanny X-Men (1963) #534.1, House of X (2019) #3, #5 and #6, and Powers of X (2019) #5 and #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "magneto-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "156 original comics are independently required by the Emma source selection and magneto-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "magneto-war",
@@ -33477,7 +33477,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-1602",
@@ -33486,7 +33486,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-2099",
@@ -33495,7 +33495,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-avengers",
@@ -33504,7 +33504,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-black-panther",
@@ -33513,7 +33513,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-captain-marvel",
@@ -33522,7 +33522,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-spider-man",
@@ -33531,7 +33531,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-adventures-the-avengers",
@@ -33540,7 +33540,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -33549,16 +33549,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-knights-to-planet-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "33 original comics are independently required by the Emma source selection and marvel-knights-to-planet-x. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-rising",
@@ -33567,7 +33567,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-super-hero-adventures",
@@ -33576,7 +33576,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-super-heroes-secret-wars",
@@ -33585,7 +33585,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
@@ -33594,7 +33594,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-what-if",
@@ -33603,16 +33603,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-zombies-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Marvel Zombies share 2 exact comics: Uncanny X-Men (2011) #9 and #10. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-1994",
@@ -33621,16 +33621,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-best-phoenix-comics",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "9 original comics are independently required by the Emma source selection and marvels-best-phoenix-comics. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
@@ -33639,7 +33639,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "maximum-security",
@@ -33648,7 +33648,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mc2",
@@ -33657,7 +33657,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-agatha-all-along",
@@ -33666,7 +33666,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-ant-man-2015",
@@ -33675,7 +33675,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-avengers-age-of-ultron-2015",
@@ -33684,7 +33684,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-avengers-infinity-war-endgame",
@@ -33693,7 +33693,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-black-panther-2018",
@@ -33702,7 +33702,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-brave-new-world",
@@ -33711,16 +33711,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-civil-war-2016",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and MCU Prep: Captain America: Civil War (2016) share 2 exact comics: Civil War (2006) #2 and #3. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
@@ -33729,7 +33729,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
@@ -33738,7 +33738,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-marvel-2019",
@@ -33747,7 +33747,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-daredevil-born-again",
@@ -33756,16 +33756,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-deadpool-and-wolverine",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and MCU Prep: Deadpool & Wolverine share 6 exact comics: Astonishing X-Men (2004) #1 to #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-doctor-strange-2016",
@@ -33774,7 +33774,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-eternals",
@@ -33783,7 +33783,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-fantastic-four-first-steps",
@@ -33792,7 +33792,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-guardians-of-the-galaxy",
@@ -33801,7 +33801,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-iron-man-2-2010",
@@ -33810,7 +33810,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-iron-man-2008",
@@ -33819,7 +33819,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-iron-man-3-2013",
@@ -33828,7 +33828,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-moon-knight",
@@ -33837,7 +33837,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-ms-marvel",
@@ -33846,7 +33846,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
@@ -33855,7 +33855,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-she-hulk",
@@ -33864,7 +33864,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-spider-man-brand-new-day",
@@ -33873,7 +33873,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-the-avengers-2012",
@@ -33882,7 +33882,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-the-incredible-hulk-2008",
@@ -33891,7 +33891,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thor-2011",
@@ -33900,7 +33900,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thor-ragnarok-2017",
@@ -33909,7 +33909,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thor-the-dark-world-2013",
@@ -33918,7 +33918,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thunderbolts",
@@ -33927,34 +33927,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-visionquest",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and VisionQuest share 4 exact comics: Avengers: The Children's Crusade (2010) #6 to #9. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mephisto-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "2 original comics are independently required by the Emma source selection and mephisto-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "messiah-complex",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "10 original comics are independently required by the Emma source selection and messiah-complex. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "messiah-war",
@@ -33963,7 +33963,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "midnight-massacre",
@@ -33972,7 +33972,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-best-of",
@@ -33981,16 +33981,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-spider-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and miles-morales-spider-man-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-straight-out-of-brooklyn",
@@ -33999,7 +33999,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "minimum-carnage",
@@ -34008,16 +34008,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "modern-x-men-fast-track",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "110 original comics are independently required by the Emma source selection and modern-x-men-fast-track. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "monsters-unleashed",
@@ -34026,7 +34026,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-girl-and-devil-dinosaur",
@@ -34035,7 +34035,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-best-of",
@@ -34044,7 +34044,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-fist-of-khonshu",
@@ -34053,7 +34053,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -34062,7 +34062,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ms-marvel-kamala-khan-reading-order",
@@ -34071,7 +34071,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ms-marvel-new-mutant",
@@ -34080,7 +34080,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "muir-island-saga",
@@ -34089,7 +34089,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mutant-massacre",
@@ -34098,7 +34098,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mys-tech-wars",
@@ -34107,16 +34107,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "namor-sub-mariner-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Namor (Sub-Mariner) share 45 exact comics across seven series, led by Uncanny X-Men (1963), Avengers Vs. X-Men (2012) and Defenders (2011). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nebula-reading-order",
@@ -34125,34 +34125,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "necrosha",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "6 original comics are independently required by the Emma source selection and necrosha. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-avengers-2004-by-brian-michael-bendis",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and New Avengers (2004) share 3 exact comics: New Avengers (2004) #8 to #10. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-avengers-2010-by-brian-michael-bendis",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and New Avengers (2010) share 2 exact comics: New Avengers (2010) #28 and #30. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-avengers-2013-by-jonathan-hickman",
@@ -34161,7 +34161,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-ultimate-universe",
@@ -34170,7 +34170,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-ultimate-universe-trades",
@@ -34179,16 +34179,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-x-men-by-grant-morrison",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and New X-Men by Grant Morrison share 26 exact comics: New X-Men (2001) #115 to #126, #128, #131, #134 to #141, #146, #147, #150 and #154. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nick-fury-reading-order",
@@ -34197,25 +34197,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nightcrawler-best-of",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Best Nightcrawler Comics Reading List share 7 exact comics: Uncanny X-Men (1963) #129 to #131, #151 and #152, Amazing X-Men (2013) #6, and Nightcrawler (2014) #5. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nova-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Nova share 7 exact comics: New Warriors (1990) #5 and #8 to #10, New Warriors Annual (1991) #1 and #2, and New Warriors (2014) #2. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "one-world-under-doom",
@@ -34224,7 +34224,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "operation-galactic-storm",
@@ -34233,16 +34233,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "operation-zero-tolerance",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and operation-zero-tolerance. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "original-clone-saga",
@@ -34251,34 +34251,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "original-sin",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Original Sin share 12 exact comics: Uncanny X-Men (2013) #23 to #25 and Original Sin (2014) #0 to #8. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "phalanx-covenant",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and phalanx-covenant. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "phalanx-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "6 original comics are independently required by the Emma source selection and phalanx-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "phoenix-saga",
@@ -34287,7 +34287,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "planet-hulk",
@@ -34296,7 +34296,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
@@ -34305,7 +34305,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "power-pack-pack-attack-and-team-ups",
@@ -34314,16 +34314,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "professor-x-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Professor X (Charles Xavier) share 5 exact comics: New Mutants (1983) #26, New X-Men (2001) #115, #116 and #121, and X-Men Legacy (2008) #210. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "punisher-by-garth-ennis",
@@ -34332,16 +34332,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "punisher-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "9 original comics are independently required by the Emma source selection and punisher-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
@@ -34350,7 +34350,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "realm-of-kings",
@@ -34359,7 +34359,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "reckoning-war",
@@ -34368,7 +34368,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "reed-richards-and-sue-storms-wedding",
@@ -34377,7 +34377,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "revolutionary-war",
@@ -34386,7 +34386,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "rise-of-the-midnight-sons",
@@ -34395,7 +34395,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "road-to-secret-empire",
@@ -34404,7 +34404,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "rocket-raccoon-reading-order",
@@ -34413,7 +34413,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "runaways-reading-order",
@@ -34422,7 +34422,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "sabretooth-war",
@@ -34431,16 +34431,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "scarlet-witch-best-of",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "5 original comics are independently required by the Emma source selection and scarlet-witch-best-of. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "scarlet-witch-last-door",
@@ -34449,7 +34449,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "second-clone-saga",
@@ -34458,43 +34458,43 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "second-coming",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "12 original comics are independently required by the Emma source selection and second-coming. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-empire-event",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Secret Empire share 10 exact comics: Secret Empire: United (2017) #1, Secret Empire: Brave New World (2017) #4 and #5, Secret Empire (2017) #5 and #9, Captain America: Steve Rogers (2016) #25, Secret Empire Omega (2017) #1, and X-Men: Blue (2017) #7 to #9. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-invasion",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "6 original comics are independently required by the Emma source selection and secret-invasion. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-invasion-essential",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and secret-invasion-essential. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-war",
@@ -34503,16 +34503,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-wars-2015-event-tie-ins",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Secret Wars (2015): Event and tie-ins share 4 exact comics: E Is for Extinction (2015) #1, and Civil War (2015) #1, #4 and #5. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-wars-ii",
@@ -34521,7 +34521,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "setup-to-modern-timeline",
@@ -34530,16 +34530,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "shadow-king-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Shadow King share one exact comic, New Mutants (2019) #19. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "shadowland",
@@ -34548,7 +34548,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "shang-chi-master-of-kung-fu-reading-order",
@@ -34557,16 +34557,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "siege-dark-reign-prelude",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Siege: Dark Reign Prelude and Essential Tie-Ins share 8 exact comics: Secret Invasion: Dark Reign (2008) #1, Dark Avengers (2009) #1, #7 and #8, Dark Avengers/Uncanny X-Men: Utopia (2009) #1, Uncanny X-Men (1963) #513 and #514, and Dark Avengers/Uncanny X-Men: Exodus (2009) #1. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "siege-tie-ins",
@@ -34575,7 +34575,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silent-war",
@@ -34584,7 +34584,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silk-cindy-moon-reading-order",
@@ -34593,7 +34593,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silver-surfer-by-dan-slott",
@@ -34602,16 +34602,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silver-surfer-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "7 original comics are independently required by the Emma source selection and silver-surfer-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silver-surfer-thanos-quest",
@@ -34620,7 +34620,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "sinister-six-best-of",
@@ -34629,16 +34629,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "sins-of-sinister",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "2 original comics are independently required by the Emma source selection and sins-of-sinister. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "skrulls-before-empyre",
@@ -34647,7 +34647,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-geddon",
@@ -34656,7 +34656,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-gwen-ghost-spider",
@@ -34665,7 +34665,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-gwen-reading-order",
@@ -34674,16 +34674,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-island",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and spider-island. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-2099-reading-order",
@@ -34692,16 +34692,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Emma Frost and Spider-Man and Madelyne Pryor before Dark Web share 5 exact comics: Hellions (2020) #1, #7 and #16 to #18. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Emma Frost and The Road to Dark Web share 5 exact comics: Hellions (2020) #1, #7 and #16 to #18. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-before-gang-war",
@@ -34710,7 +34710,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-best-of",
@@ -34719,7 +34719,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-far-from-home",
@@ -34728,7 +34728,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-identity-crisis",
@@ -34737,7 +34737,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-no-way-home",
@@ -34746,7 +34746,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-the-other",
@@ -34755,7 +34755,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-verse",
@@ -34764,7 +34764,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spidey",
@@ -34773,7 +34773,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "star-lord-reading-order",
@@ -34782,7 +34782,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "storm-earths-mightiest",
@@ -34791,7 +34791,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thanos-imperative",
@@ -34800,7 +34800,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thanos-reading-order",
@@ -34809,7 +34809,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thanos-war",
@@ -34818,25 +34818,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and The 25 Essential Trades to Marvel Comics From 1961 to 2000 share 3 exact comics: Uncanny X-Men (1963) #129 to #131. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-55-best-marvel-comics-of-the-1980s",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and The 55 Best Marvel Comics of the 1980s share 4 exact comics: Uncanny X-Men (1963) #129 to #131 and New Mutants (1983) #26. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-8-deaths-of-spider-man",
@@ -34845,7 +34845,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-best-marvel-cosmic-stories-of-all-time",
@@ -34854,16 +34854,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Apocalypse / X-Men: Age of Apocalypse share 2 exact comics: Uncanny Avengers (2012) #11 and #12. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
@@ -34872,7 +34872,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-death-of-ms-marvel",
@@ -34881,16 +34881,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-defenders-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "6 original comics are independently required by the Emma source selection and the-defenders-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-maker-reading-order",
@@ -34899,7 +34899,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-night-gwen-stacy-died",
@@ -34908,7 +34908,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-ultimates-by-deniz-camp",
@@ -34917,7 +34917,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-unbeatable-squirrel-girl",
@@ -34926,16 +34926,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-vision-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and the-vision-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-before-war-of-the-realms",
@@ -34944,7 +34944,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-best-of",
@@ -34953,7 +34953,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-by-walt-simonson",
@@ -34962,7 +34962,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-the-mighty-avenger",
@@ -34971,7 +34971,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thunderbolts-reading-order",
@@ -34980,7 +34980,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "time-and-time-again",
@@ -34989,7 +34989,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
@@ -34998,7 +34998,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-marvel-intro",
@@ -35007,7 +35007,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-spider-man-2024",
@@ -35016,7 +35016,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-spider-man-by-brian-michael-bendis",
@@ -35025,25 +35025,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-spider-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Ultimate Spider-Man share one exact comic, All-New X-Men (2012) #31. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "uncanny-avengers-before-axis",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Uncanny Avengers before AXIS share 2 exact comics: Uncanny Avengers (2012) #11 and #12. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-before-absolute-carnage",
@@ -35052,7 +35052,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-before-king-in-black",
@@ -35061,7 +35061,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-best-of",
@@ -35070,16 +35070,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "7 original comics are independently required by the Emma source selection and venom-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venomverse",
@@ -35088,7 +35088,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wandavision",
@@ -35097,7 +35097,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "war-of-kings",
@@ -35106,7 +35106,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "war-of-the-realms",
@@ -35115,7 +35115,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "weapon-x-1991",
@@ -35124,25 +35124,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "white-tiger-ava-ayala",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "3 original comics are independently required by the Emma source selection and white-tiger-ava-ayala. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "winter-soldier-bucky-barnes-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "19 original comics are independently required by the Emma source selection and winter-soldier-bucky-barnes-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-1982",
@@ -35151,7 +35151,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-1988-100",
@@ -35160,34 +35160,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-best-of",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and The Best of Wolverine share 3 exact comics: X-23 (2018) #1, #2 and #4. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-goes-to-hell",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "4 original comics are independently required by the Emma source selection and wolverine-goes-to-hell. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and Wolverine share 117 exact comics across 23 series, led by New X-Men (2001), Astonishing X-Men (2004) and Avengers Vs. X-Men (2012). Neither guide contains the other, so both are retained and each shared comic keeps its place in both. The count rose from 116 because Wolverine now also reads Giant-Size Astonishing X-Men (2008) #1.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "world-war-hulk",
@@ -35196,7 +35196,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "world-war-hulk-aftersmash",
@@ -35205,7 +35205,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wraith-war",
@@ -35214,16 +35214,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-23-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and X-23 (Laura Kinney) share 47 exact comics across seven series, led by New X-Men (2004) and X-Men (2021). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-cutioners-song",
@@ -35232,16 +35232,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-force-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "20 original comics are independently required by the Emma source selection and x-force-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-manhunt",
@@ -35250,7 +35250,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-age-of-revelation",
@@ -35259,7 +35259,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-age-of-x",
@@ -35268,70 +35268,70 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-battle-of-the-atom",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The 10-issue x-men-battle-of-the-atom event is fully included by the Emma source selection, but its event scope is distinct from this 792-issue character guide. Retain every source-selected shared original; do not trim either guide.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-curse-of-the-mutants",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "5 original comics are independently required by the Emma source selection and x-men-curse-of-the-mutants. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-divided-we-stand",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "8 original comics are independently required by the Emma source selection and x-men-divided-we-stand. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-extermination",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "1 original comics are independently required by the Emma source selection and x-men-extermination. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-inferno",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The 4-issue x-men-inferno event is fully included by the Emma source selection, but its event scope is distinct from this 792-issue character guide. Retain every source-selected shared original; do not trim either guide.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-manifest-destiny",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "6 original comics are independently required by the Emma source selection and x-men-manifest-destiny. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-nation-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "11 original comics are independently required by the Emma source selection and x-men-nation-x. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-red-2022",
@@ -35340,25 +35340,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-regenesis",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "6 original comics are independently required by the Emma source selection and x-men-regenesis. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-schism",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "5 original comics are independently required by the Emma source selection and x-men-schism. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-trial-of-jean-grey",
@@ -35367,25 +35367,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-utopia",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "10 original comics are independently required by the Emma source selection and x-men-utopia. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-of-swords",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "7 original comics are independently required by the Emma source selection and x-of-swords. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-termination",
@@ -35394,7 +35394,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-tinction-agenda",
@@ -35403,16 +35403,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "xmen-claremont-era",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Emma Frost and X-Men: Claremont Reading Order share 18 exact comics across three series, led by Uncanny X-Men (1963) and New Mutants (1983). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "xmen-silver-age",
@@ -35421,18 +35421,18 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained non-overlap policy",
         "rationale": "The complete current source-library comparison contains no shared issue identity.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "young-avengers-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "8 original comics are independently required by the Emma source selection and young-avengers-reading-order. Their different boundaries are not exact duplicates. Preserve all shared issues and the Emma-specific source sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
-    "approvalDigest": "5c6fc97edc333253c731fcc24b3693a621f531e4ee740856606c3a21e1c2cbc4"
+    "approvalDigest": "fdf5b04f44ff0f1b730dbc429327862f7006bb9681c6721aa9b32d725a89e4a7"
   }
 }

@@ -252,10 +252,10 @@
   "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-    "reviewedAt": "2026-12-13T07:29:00Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "venom-before-absolute-carnage",
       "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
@@ -3279,13 +3279,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Donny Cates' Marvel Universe is a separate list that also reads 17 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Donny Cates' Marvel Universe is a separate list that also reads 17 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Donny Cates' Marvel Universe is a separate list that also reads 17 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Donny Cates' Marvel Universe is a separate list that also reads 17 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-best-of",
@@ -3301,13 +3301,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Best Miles Morales Comics Reading List is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Best Miles Morales Comics Reading List is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Best Miles Morales Comics Reading List is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Best Miles Morales Comics Reading List is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-spider-man-reading-order",
@@ -3324,13 +3324,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Spider-Man: Miles Morales is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Spider-Man: Miles Morales is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Spider-Man: Miles Morales is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Spider-Man: Miles Morales is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-maker-reading-order",
@@ -3346,13 +3346,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Maker (Ultimate Reed Richards) is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Maker (Ultimate Reed Richards) is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Maker (Ultimate Reed Richards) is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Maker (Ultimate Reed Richards) is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-best-of",
@@ -3374,13 +3374,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Best of Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Best of Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Best of Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Best of Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-reading-order",
@@ -3408,13 +3408,13 @@
         "relationship": "candidate-subset",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
-        "proposedRationale": "Every comic in Venom before Absolute Carnage is also in Venom, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Absolute Carnage. Progress is saved per comic, so a reader who finishes one finds the shared 18 already marked in the other.",
+        "proposedRationale": "Every comic in Road To Absolute Carnage is also in Venom, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Absolute Carnage. Progress is saved per comic, so a reader who finishes one finds the shared 18 already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Every comic in Venom before Absolute Carnage is also in Venom, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Absolute Carnage. Progress is saved per comic, so a reader who finishes one finds the shared 18 already marked in the other. The Recap Page 5.4.0 coordinator gave central approval on 2026-12-12 to keep both: this list is a short Timeline stop of 18 comics and the other is a 643-comic guide. This review records that approval.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Every comic in Road To Absolute Carnage is also in Venom, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Absolute Carnage. Progress is saved per comic, so a reader who finishes one finds the shared 18 already marked in the other. The Recap Page 5.4.0 coordinator gave central approval on 2026-12-12 to keep both: this list is a short Timeline stop of 18 comics and the other is a 643-comic guide. This review records that approval.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3444,9 +3444,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Donny Cates' Marvel Universe is a separate list that also reads 17 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Donny Cates' Marvel Universe is a separate list that also reads 17 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
         "reportDigest": "9924b7498e5f09c826ec2bbbb1198e8c3c39619c8f3805634da9744cd77f4b68"
       },
@@ -3465,9 +3465,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Best Miles Morales Comics Reading List is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Best Miles Morales Comics Reading List is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
         "reportDigest": "9924b7498e5f09c826ec2bbbb1198e8c3c39619c8f3805634da9744cd77f4b68"
       },
@@ -3487,9 +3487,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Spider-Man: Miles Morales is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. Spider-Man: Miles Morales is a separate list that also reads 7 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
         "reportDigest": "9924b7498e5f09c826ec2bbbb1198e8c3c39619c8f3805634da9744cd77f4b68"
       },
@@ -3508,9 +3508,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Maker (Ultimate Reed Richards) is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Maker (Ultimate Reed Richards) is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
         "reportDigest": "9924b7498e5f09c826ec2bbbb1198e8c3c39619c8f3805634da9744cd77f4b68"
       },
@@ -3535,9 +3535,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Venom before Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Best of Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Road To Absolute Carnage is a focused Modern Timeline stop leading into Absolute Carnage. The Best of Venom is a separate list that also reads 12 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
         "reportDigest": "9924b7498e5f09c826ec2bbbb1198e8c3c39619c8f3805634da9744cd77f4b68"
       },
@@ -3568,13 +3568,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Every comic in Venom before Absolute Carnage is also in Venom, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Absolute Carnage. Progress is saved per comic, so a reader who finishes one finds the shared 18 already marked in the other. The Recap Page 5.4.0 coordinator gave central approval on 2026-12-12 to keep both: this list is a short Timeline stop of 18 comics and the other is a 643-comic guide. This review records that approval.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Every comic in Road To Absolute Carnage is also in Venom, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Absolute Carnage. Progress is saved per comic, so a reader who finishes one finds the shared 18 already marked in the other. The Recap Page 5.4.0 coordinator gave central approval on 2026-12-12 to keep both: this list is a short Timeline stop of 18 comics and the other is a 643-comic guide. This review records that approval.",
         "ledgerDigest": "a97b5a570810d4649c4c2c97befe99e24c02f7a54614c30f3639354228dbede8",
         "reportDigest": "9924b7498e5f09c826ec2bbbb1198e8c3c39619c8f3805634da9744cd77f4b68"
       }
     ],
-    "approvalDigest": "77053b593a6370bb4c7cc3bbfe7748c6645c0e8ee6c350f1b89b93f937e05409"
+    "approvalDigest": "12befa44f71574c0837c5bb1ec13b440ea0da06bc50c567c56f486076dfae4e2"
   }
 }

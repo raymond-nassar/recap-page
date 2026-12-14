@@ -10095,13 +10095,13 @@
   },
   "relationshipReview": {
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-    "rationale": "Renewed for the #563 gap delta, which resolves source position 241 to provider issue 115803, X-Men: Hellfire Gala (2023) #1, the standard edition, and changes nothing else. Every comparison in the include-later report, which the gap-delta route requires, is reviewed at these exact digests, with Emma Frost's corrected mapping as the one peer. The 19 relationships carried from the September review keep their relationship, and only Emma Frost's shared count changed, from 103 to 104, because both guides now read the Gala; the 18 new ones come from the wider scope and later lists, and none is exact. Shared issues stay at their source positions and every guide is retained.",
-    "reviewedAt": "2026-12-13T21:10:12Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "rationale": "Renewed for the #563 gap delta, which resolves source position 241 to provider issue 115803, X-Men: Hellfire Gala (2023) #1, the standard edition, and changes nothing else. Every comparison in the include-later report, which the gap-delta route requires, is reviewed at these exact digests, with Emma Frost's corrected mapping as the one peer. The 19 relationships carried from the September review keep their relationship, and only Emma Frost's shared count changed, from 103 to 104, because both guides now read the Gala; the 18 new ones come from the wider scope and later lists, and none is exact. Shared issues stay at their source positions and every guide is retained. Renewed on 2026-12-14 for list names only, under the owner's decision of 2026-12-13 to rename the lead-up lists: every comparison, relationship, shared count and disposition in the include-later report is unchanged, and only its library and report digests and the names in 3 disposition rationales changed.",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "packetDigest": "cb4b564fa158e3ac35ea26a9f2cf8990df38df05fa12d1d1983fda505763d186",
     "mappingDigest": "57582e3a5fa8176258aa7ef767ce75dd2c1b0b38e82e79dd03f921b1da938ed0",
-    "reportDigest": "76998ffab26e70152a028539f6ae57fa28a7f75271d0d6b580393c1ef0a926c1",
-    "libraryDigest": "a88098902cf1245b95e4a3b06859755a967a27e51e3ea1ec5e69e2b056b6ffca",
+    "reportDigest": "095ed0cb989a2990ffa58962323627d6c6f13995c36b113700f24316b9f1dc7f",
+    "libraryDigest": "2e7c04d4e2889f80b2a58e26d8346b0f01ed9661e71dff3cae3ad0052200a081",
     "peerDigests": {
       "emma-frost-reading-order": "edfc07544745feabce8c568c0e420aaf93bf1d7f0d5404a71edb1dfed688bf91"
     },
@@ -10121,7 +10121,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "absolute-carnage",
@@ -10130,7 +10130,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "acts-of-vengeance",
@@ -10139,7 +10139,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "adam-warlock-reading-order",
@@ -10148,7 +10148,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "agatha-harkness-reading-order",
@@ -10157,7 +10157,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "age-of-apocalypse-selected-stories",
@@ -10166,7 +10166,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "age-of-ultron",
@@ -10175,7 +10175,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "age-of-x-man",
@@ -10184,7 +10184,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "agents-of-atlas-reading-order",
@@ -10193,16 +10193,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "al-ewing-reading-list",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Al Ewing Reading List share 13 exact comics: S.W.O.R.D. (2020) #2, #4 and #5, and X-Men Red (2022) #1 to #10. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "aliens-vs-avengers",
@@ -10211,7 +10211,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "all-new-all-different-avengers",
@@ -10220,7 +10220,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
@@ -10229,7 +10229,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "annihilation",
@@ -10238,7 +10238,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "annihilation-conquest",
@@ -10247,7 +10247,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ant-man-reading-order",
@@ -10256,7 +10256,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "apocalypse-wars",
@@ -10265,7 +10265,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "atlantis-attacks",
@@ -10274,7 +10274,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-armageddon",
@@ -10283,7 +10283,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-before-heroes-reborn",
@@ -10292,7 +10292,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-before-infinity",
@@ -10301,7 +10301,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-defenders-war",
@@ -10310,7 +10310,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-disassembled",
@@ -10319,7 +10319,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-disassembled-tie-ins",
@@ -10328,7 +10328,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-doomsday-secret-wars",
@@ -10337,7 +10337,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-enemy-within",
@@ -10346,7 +10346,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-road-to-time-runs-out",
@@ -10355,7 +10355,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-standoff",
@@ -10364,7 +10364,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-time-runs-out",
@@ -10373,7 +10373,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-ultron-unlimited",
@@ -10382,16 +10382,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "avengers-vs-x-men",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Avengers vs. X-Men share 25 exact comics: Uncanny X-Men (2011) #10, #11, #13 and #19, Avengers: X-Sanction (2011) #1 to #4, Avengers Vs. X-Men (2012) #0 to #12, and AVX: Consequences (2012) #1 and #3 to #5. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "axis",
@@ -10400,7 +10400,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "best-ultron-reading-order",
@@ -10409,7 +10409,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "black-panther-reading-order",
@@ -10418,7 +10418,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "black-panther-reign-at-dusk",
@@ -10427,7 +10427,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "black-widow-reading-order",
@@ -10436,7 +10436,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blade-and-moon-knight-before-blood-hunt",
@@ -10445,7 +10445,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blade-best-of",
@@ -10454,7 +10454,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blood-and-thunder",
@@ -10463,7 +10463,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "blood-hunt",
@@ -10472,7 +10472,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "bloodties",
@@ -10481,7 +10481,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-2025-dooms-shadow",
@@ -10490,7 +10490,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-2025-hells-angel",
@@ -10499,7 +10499,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-2025-our-secret-wars",
@@ -10508,7 +10508,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-best-of",
@@ -10517,7 +10517,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-by-ed-brubaker",
@@ -10526,7 +10526,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-reading-order-modern-marvel-era",
@@ -10535,7 +10535,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-america-stand",
@@ -10544,7 +10544,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-marvel-in-pursuit-of-flight",
@@ -10553,7 +10553,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-marvel-ms-marvel-reading-order",
@@ -10562,7 +10562,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "captain-marvel-re-entry",
@@ -10571,7 +10571,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "carnage-best-of",
@@ -10580,7 +10580,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "chaos-war",
@@ -10589,7 +10589,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "childs-play",
@@ -10598,7 +10598,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "chip-zdarsky-reading-list",
@@ -10607,7 +10607,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war",
@@ -10616,7 +10616,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-avengers",
@@ -10625,7 +10625,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-essential",
@@ -10634,7 +10634,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-ii",
@@ -10643,16 +10643,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "civil-war-to-secret-invasion",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Civil War to Secret Invasion share 12 exact comics: X-Factor (2005) #25 to #27, X-Men (2004) #205 to #207, and Cable (2008) #1 to #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "clone-conspiracy",
@@ -10661,7 +10661,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "contest-of-champions",
@@ -10670,7 +10670,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "contest-of-chaos",
@@ -10679,7 +10679,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "damnation",
@@ -10688,7 +10688,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dan-slott-reading-list",
@@ -10697,7 +10697,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-before-devils-reign",
@@ -10706,7 +10706,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-best-of",
@@ -10715,7 +10715,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-by-brian-michael-bendis",
@@ -10724,7 +10724,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-by-frank-miller",
@@ -10733,7 +10733,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-hell-breaks-loose",
@@ -10742,7 +10742,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-reading-order",
@@ -10751,7 +10751,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-phoenix-saga",
@@ -10760,7 +10760,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-reign-avengers",
@@ -10769,7 +10769,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-reign-before-siege",
@@ -10778,7 +10778,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dark-web",
@@ -10787,7 +10787,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "days-of-future-past",
@@ -10796,7 +10796,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "days-of-future-present",
@@ -10805,7 +10805,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "dead-mans-hand",
@@ -10814,7 +10814,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "deadpool-best-of",
@@ -10823,7 +10823,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "deadpool-blood-bond",
@@ -10832,7 +10832,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "death-of-doctor-strange",
@@ -10841,7 +10841,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "decimation",
@@ -10850,7 +10850,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "devils-reign",
@@ -10859,7 +10859,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-doom-before-one-world-under-doom",
@@ -10868,7 +10868,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-doom-primer",
@@ -10877,7 +10877,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-octopus-otto-octavius-reading-order",
@@ -10886,7 +10886,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-before-the-death-of-doctor-strange",
@@ -10895,7 +10895,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-life",
@@ -10904,7 +10904,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-multiverse-of-madness",
@@ -10913,7 +10913,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doctor-strange-reading-order",
@@ -10922,7 +10922,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "donny-cates-marvel-universe-reading-order-2017",
@@ -10931,7 +10931,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doom-2024",
@@ -10940,7 +10940,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "doomwar",
@@ -10949,7 +10949,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "eighth-day",
@@ -10958,16 +10958,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "emma-frost-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Emma Frost share 104 exact comics across 29 series, led by Uncanny X-Men (1963). Neither guide contains the other, so both are retained and each shared comic keeps its place in both. The count rose from 103 because both guides now read X-Men: Hellfire Gala (2023) #1, the standard edition.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "empyre",
@@ -10976,7 +10976,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "essential-avengers",
@@ -10985,7 +10985,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "eternals-before-judgment-day",
@@ -10994,7 +10994,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "evolutionary-war",
@@ -11003,7 +11003,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "falcon-sam-wilson-captain-america-reading-order",
@@ -11012,7 +11012,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fall-house-x-rise-powers-x",
@@ -11021,7 +11021,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fall-of-the-hulks",
@@ -11030,7 +11030,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fall-of-the-mutants",
@@ -11039,7 +11039,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-and-power-pack",
@@ -11048,7 +11048,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-by-john-byrne",
@@ -11057,7 +11057,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-by-ryan-north",
@@ -11066,7 +11066,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-hickman",
@@ -11075,7 +11075,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-reading-order",
@@ -11084,7 +11084,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-whatever-happened",
@@ -11093,7 +11093,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fatal-attractions",
@@ -11102,16 +11102,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fear-itself",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Fear Itself share 3 exact comics: Uncanny X-Men (1963) #541 to #543. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "franklin-richards-one-shots",
@@ -11120,7 +11120,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "gang-war",
@@ -11129,7 +11129,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "generations",
@@ -11138,7 +11138,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ghost-rider-best-of",
@@ -11147,7 +11147,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "groot-reading-order",
@@ -11156,7 +11156,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
@@ -11165,7 +11165,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "guardians-of-the-galaxy-reading-order",
@@ -11174,7 +11174,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hawkeye-best-of",
@@ -11183,7 +11183,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hawkeye-by-matt-fraction",
@@ -11192,7 +11192,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hawkeye-reading-order",
@@ -11201,7 +11201,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hercules-before-chaos-war",
@@ -11210,7 +11210,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "heroes-reborn-2021",
@@ -11219,7 +11219,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "heroic-age-avengers",
@@ -11228,7 +11228,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hickman-full",
@@ -11237,7 +11237,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hickman-minimal",
@@ -11246,16 +11246,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hickman-x-men",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "House of X #5-6, Powers of X #6, X-Men (2019) #21 and Inferno #2 are the source's explicit Hope selections. Keep them within her wider pre-Krakoa and later reading sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "history-of-the-marvel-universe-2019",
@@ -11264,7 +11264,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "house-of-m",
@@ -11273,7 +11273,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "house-of-m-essential",
@@ -11282,7 +11282,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hulk-best-of",
@@ -11291,7 +11291,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hulk-future-imperfect-1992",
@@ -11300,7 +11300,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hunt-for-wolverine",
@@ -11309,7 +11309,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hunt-for-xavier",
@@ -11318,7 +11318,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "immortal-hulk",
@@ -11327,7 +11327,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "immortal-thor-all-weather",
@@ -11336,7 +11336,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "imperial",
@@ -11345,7 +11345,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "incredible-hulk-age-of-monsters",
@@ -11354,7 +11354,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inferno",
@@ -11363,7 +11363,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "infinite-destinies",
@@ -11372,7 +11372,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "infinity",
@@ -11381,7 +11381,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "infinity-countdown-wars",
@@ -11390,7 +11390,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inhumans-1998",
@@ -11399,7 +11399,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inhumans-reading-order",
@@ -11408,7 +11408,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "inhumans-vs-x-men",
@@ -11417,7 +11417,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-fist-reading-order",
@@ -11426,7 +11426,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-2020",
@@ -11435,16 +11435,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Invincible Iron Man (2022) #8 is explicitly included in the source's2023 Gala collection. Preserve the original despite its single overlap with Iron Man's guide.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-stark-roxxon-war",
@@ -11453,7 +11453,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -11462,16 +11462,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "judgment-day",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The source directly selects X-Men Red #5-7 and Immortal X-Men #3-5/#7 within numbered volumes. Retain those shared originals even though the unnumbered AXE event pointer itself is not expanded into a new inferred sequence.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "kang-best-of",
@@ -11480,7 +11480,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "king-in-black",
@@ -11489,79 +11489,79 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-before-fall-of-the-house-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Hope Summers and Krakoa before Fall of the House of X share 8 exact comics: X-Men: Hellfire Gala (2023) #1, Free Comic Book Day 2023: Avengers/X-Men (2023) #1, Invincible Iron Man (2022) #8, X-Men: Before The Fall - Sons Of X (2023) #1, X-Men: Before The Fall - Mutant First Strike (2023) #1, and Immortal X-Men (2022) #11 to #13. Neither guide contains the other, so both are retained and each shared comic keeps its place in both. X-Men: Hellfire Gala (2023) #1 is the standard edition both guides now read.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Hope Summers and Before the Fall share 8 exact comics: X-Men: Hellfire Gala (2023) #1, Free Comic Book Day 2023: Avengers/X-Men (2023) #1, Invincible Iron Man (2022) #8, X-Men: Before The Fall - Sons Of X (2023) #1, X-Men: Before The Fall - Mutant First Strike (2023) #1, and Immortal X-Men (2022) #11 to #13. Neither guide contains the other, so both are retained and each shared comic keeps its place in both. X-Men: Hellfire Gala (2023) #1 is the standard edition both guides now read.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-before-inferno",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Hope Summers and Krakoa before Inferno share 2 exact comics: X-Men (2019) #21 and Planet-Size X-Men (2021) #1. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Hope Summers and The Road to X-Men Inferno share 2 exact comics: X-Men (2019) #21 and Planet-Size X-Men (2021) #1. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-before-x-of-swords",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Hope Summers and Krakoa before X of Swords share 3 exact comics: House of X (2019) #5 and #6, and Powers of X (2019) #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Hope Summers and The Road to X of Swords share 3 exact comics: House of X (2019) #5 and #6, and Powers of X (2019) #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-dawn-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Krakoa Era: Dawn of X share 14 exact comics: X-Factor (2020) #1 to #3, and Marauders (2019) #1 to #5 and #7 to #12. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-destiny-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Krakoa Era: Destiny of X share 24 exact comics: X-Terminators (2022) #1 to #5, X-Men Red (2022) #1 to #4 and #8 to #10, X-Men: Before The Fall - Sons Of X (2023) #1, X-Men: Before The Fall - Mutant First Strike (2023) #1, and Immortal X-Men (2022) #1 to #4 and #8 to #13. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Krakoa Era: Fall of X share 2 exact comics: Free Comic Book Day 2023: Avengers/X-Men (2023) #1 and Invincible Iron Man (2022) #8. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-house-of-x-powers-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Krakoa Era: House of X and Powers of X share 3 exact comics: House of X (2019) #5 and #6, and Powers of X (2019) #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-reign-of-x",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Krakoa Era: Reign of X share 14 exact comics across seven series, led by Cable (2020), Way of X (2021) and X-Men: The Trial of Magneto (2021). Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "kravens-last-hunt",
@@ -11570,7 +11570,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "kree-skrull-war",
@@ -11579,7 +11579,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "last-annihilation",
@@ -11588,7 +11588,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "loki-best-of",
@@ -11597,7 +11597,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "loki-reading-order",
@@ -11606,25 +11606,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "magneto-best-of",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and The Best of Magneto share 3 exact comics: House of X (2019) #5 and #6, and Powers of X (2019) #6. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "magneto-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The selected Second Coming, post-event Uncanny, Schism/Regenesis, AVX consequences and Krakoa originals are required Hope context. Magneto's different character route is not a substitute for those explicit selections.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "magneto-war",
@@ -11633,7 +11633,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-1602",
@@ -11642,7 +11642,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-2099",
@@ -11651,7 +11651,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-avengers",
@@ -11660,7 +11660,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-black-panther",
@@ -11669,7 +11669,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-captain-marvel",
@@ -11678,7 +11678,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-action-spider-man",
@@ -11687,7 +11687,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-adventures-the-avengers",
@@ -11696,7 +11696,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -11705,7 +11705,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-knights-to-planet-x",
@@ -11714,7 +11714,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-rising",
@@ -11723,7 +11723,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-super-hero-adventures",
@@ -11732,7 +11732,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-super-heroes-secret-wars",
@@ -11741,7 +11741,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
@@ -11750,7 +11750,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-what-if",
@@ -11759,16 +11759,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvel-zombies-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Marvel Zombies share 2 exact comics: Uncanny X-Men (2011) #9 and #10. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-1994",
@@ -11777,7 +11777,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-best-phoenix-comics",
@@ -11786,7 +11786,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
@@ -11795,7 +11795,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "maximum-security",
@@ -11804,7 +11804,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mc2",
@@ -11813,7 +11813,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-agatha-all-along",
@@ -11822,7 +11822,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-ant-man-2015",
@@ -11831,7 +11831,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-avengers-age-of-ultron-2015",
@@ -11840,7 +11840,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-avengers-infinity-war-endgame",
@@ -11849,7 +11849,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-black-panther-2018",
@@ -11858,7 +11858,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-brave-new-world",
@@ -11867,7 +11867,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-civil-war-2016",
@@ -11876,7 +11876,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
@@ -11885,7 +11885,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
@@ -11894,7 +11894,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-captain-marvel-2019",
@@ -11903,7 +11903,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-daredevil-born-again",
@@ -11912,7 +11912,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-deadpool-and-wolverine",
@@ -11921,7 +11921,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-doctor-strange-2016",
@@ -11930,7 +11930,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-eternals",
@@ -11939,7 +11939,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-fantastic-four-first-steps",
@@ -11948,7 +11948,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-guardians-of-the-galaxy",
@@ -11957,7 +11957,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-iron-man-2-2010",
@@ -11966,7 +11966,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-iron-man-2008",
@@ -11975,7 +11975,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-iron-man-3-2013",
@@ -11984,7 +11984,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-moon-knight",
@@ -11993,7 +11993,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-ms-marvel",
@@ -12002,7 +12002,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
@@ -12011,7 +12011,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-she-hulk",
@@ -12020,7 +12020,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-spider-man-brand-new-day",
@@ -12029,7 +12029,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-the-avengers-2012",
@@ -12038,7 +12038,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-the-incredible-hulk-2008",
@@ -12047,7 +12047,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thor-2011",
@@ -12056,7 +12056,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thor-ragnarok-2017",
@@ -12065,7 +12065,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thor-the-dark-world-2013",
@@ -12074,7 +12074,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-thunderbolts",
@@ -12083,7 +12083,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-visionquest",
@@ -12092,7 +12092,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mephisto-reading-order",
@@ -12101,25 +12101,25 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "messiah-complex",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The source explicitly opens with the entire13-issue Messiah Complex interleave. The existing event guide is a proper subset of Hope's much wider character route; preserve every opening issue and approve that intentional containment.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "messiah-war",
         "relationship": "existing-subset",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The source requires the Lucas Bishop mini-series, Messiah War one-shot and Cable/X-Force interleave. The existing ten-issue event guide is intentionally contained within Hope's broader route, not an exact duplicate; no shared event issue is removed.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "midnight-massacre",
@@ -12128,7 +12128,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-best-of",
@@ -12137,7 +12137,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-spider-man-reading-order",
@@ -12146,7 +12146,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "miles-morales-straight-out-of-brooklyn",
@@ -12155,7 +12155,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "minimum-carnage",
@@ -12164,16 +12164,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "modern-x-men-fast-track",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The shared Messiah War, Hope one-shot, Second Coming and Schism/Regenesis originals are directly selected by the Hope page. Keep the full source sequence despite overlap with the broader fast-track route.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "monsters-unleashed",
@@ -12182,7 +12182,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-girl-and-devil-dinosaur",
@@ -12191,7 +12191,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-best-of",
@@ -12200,7 +12200,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-fist-of-khonshu",
@@ -12209,7 +12209,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -12218,7 +12218,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ms-marvel-kamala-khan-reading-order",
@@ -12227,7 +12227,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ms-marvel-new-mutant",
@@ -12236,7 +12236,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "muir-island-saga",
@@ -12245,7 +12245,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mutant-massacre",
@@ -12254,7 +12254,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mys-tech-wars",
@@ -12263,16 +12263,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "namor-sub-mariner-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Namor (Sub-Mariner) share 24 exact comics: Uncanny X-Men (1963) #523 to #529, Uncanny X-Men (2011) #1 to #4, and Avengers Vs. X-Men (2012) #0 to #12. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nebula-reading-order",
@@ -12281,7 +12281,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "necrosha",
@@ -12290,7 +12290,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-avengers-2004-by-brian-michael-bendis",
@@ -12299,7 +12299,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-avengers-2010-by-brian-michael-bendis",
@@ -12308,7 +12308,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-avengers-2013-by-jonathan-hickman",
@@ -12317,7 +12317,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-ultimate-universe",
@@ -12326,7 +12326,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-ultimate-universe-trades",
@@ -12335,7 +12335,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "new-x-men-by-grant-morrison",
@@ -12344,7 +12344,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nick-fury-reading-order",
@@ -12353,7 +12353,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nightcrawler-best-of",
@@ -12362,7 +12362,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "nova-reading-order",
@@ -12371,7 +12371,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "one-world-under-doom",
@@ -12380,7 +12380,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "operation-galactic-storm",
@@ -12389,7 +12389,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "operation-zero-tolerance",
@@ -12398,7 +12398,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "original-clone-saga",
@@ -12407,7 +12407,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "original-sin",
@@ -12416,7 +12416,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "phalanx-covenant",
@@ -12425,7 +12425,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "phalanx-reading-order",
@@ -12434,7 +12434,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "phoenix-saga",
@@ -12443,7 +12443,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "planet-hulk",
@@ -12452,7 +12452,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
@@ -12461,7 +12461,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "power-pack-pack-attack-and-team-ups",
@@ -12470,7 +12470,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "professor-x-reading-order",
@@ -12479,7 +12479,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "punisher-by-garth-ennis",
@@ -12488,7 +12488,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "punisher-reading-order",
@@ -12497,16 +12497,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Avengers: X-Sanction #1-4 is an explicit source collection before AVX. Retain all four originals in Hope's character route even though the Hulk guide also selects them.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "realm-of-kings",
@@ -12515,7 +12515,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "reckoning-war",
@@ -12524,7 +12524,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "reed-richards-and-sue-storms-wedding",
@@ -12533,7 +12533,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "revolutionary-war",
@@ -12542,7 +12542,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "rise-of-the-midnight-sons",
@@ -12551,7 +12551,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "road-to-secret-empire",
@@ -12560,7 +12560,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "rocket-raccoon-reading-order",
@@ -12569,7 +12569,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "runaways-reading-order",
@@ -12578,7 +12578,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "sabretooth-war",
@@ -12587,7 +12587,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "scarlet-witch-best-of",
@@ -12596,7 +12596,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "scarlet-witch-last-door",
@@ -12605,7 +12605,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "second-clone-saga",
@@ -12614,16 +12614,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "second-coming",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The source explicitly includes the Hope one-shot and the fourteen-issue Second Coming interleave. Preserve that source-defined event context rather than substituting the differently scoped existing event route.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-empire-event",
@@ -12632,7 +12632,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-invasion",
@@ -12641,7 +12641,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-invasion-essential",
@@ -12650,7 +12650,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-war",
@@ -12659,7 +12659,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-wars-2015-event-tie-ins",
@@ -12668,7 +12668,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "secret-wars-ii",
@@ -12677,7 +12677,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "setup-to-modern-timeline",
@@ -12686,7 +12686,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "shadow-king-reading-order",
@@ -12695,7 +12695,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "shadowland",
@@ -12704,7 +12704,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "shang-chi-master-of-kung-fu-reading-order",
@@ -12713,7 +12713,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "siege-dark-reign-prelude",
@@ -12722,7 +12722,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "siege-tie-ins",
@@ -12731,7 +12731,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silent-war",
@@ -12740,7 +12740,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silk-cindy-moon-reading-order",
@@ -12749,7 +12749,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silver-surfer-by-dan-slott",
@@ -12758,7 +12758,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silver-surfer-reading-order",
@@ -12767,7 +12767,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "silver-surfer-thanos-quest",
@@ -12776,7 +12776,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "sinister-six-best-of",
@@ -12785,16 +12785,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "sins-of-sinister",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Dominion #1 and Immortal X-Men #9-10 are directly selected by the source's later blocks. Keep those originals without inferring the remainder of the event.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "skrulls-before-empyre",
@@ -12803,7 +12803,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-geddon",
@@ -12812,7 +12812,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-gwen-ghost-spider",
@@ -12821,7 +12821,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-gwen-reading-order",
@@ -12830,7 +12830,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-island",
@@ -12839,7 +12839,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-2099-reading-order",
@@ -12848,7 +12848,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
@@ -12857,7 +12857,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-before-gang-war",
@@ -12866,7 +12866,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-best-of",
@@ -12875,7 +12875,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-far-from-home",
@@ -12884,7 +12884,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-identity-crisis",
@@ -12893,7 +12893,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-no-way-home",
@@ -12902,7 +12902,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-man-the-other",
@@ -12911,7 +12911,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spider-verse",
@@ -12920,7 +12920,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "spidey",
@@ -12929,7 +12929,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "star-lord-reading-order",
@@ -12938,7 +12938,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "storm-earths-mightiest",
@@ -12947,7 +12947,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thanos-imperative",
@@ -12956,7 +12956,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thanos-reading-order",
@@ -12965,7 +12965,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thanos-war",
@@ -12974,7 +12974,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
@@ -12983,7 +12983,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-55-best-marvel-comics-of-the-1980s",
@@ -12992,7 +12992,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-8-deaths-of-spider-man",
@@ -13001,7 +13001,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-best-marvel-cosmic-stories-of-all-time",
@@ -13010,16 +13010,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and Apocalypse / X-Men: Age of Apocalypse share 10 exact comics: X-Men: The Times and Life of Lucas Bishop (2009) #1 to #3, X-Force/Cable: Messiah War (2009) #1, Cable (2008) #13 to #15, and X-Force (2008) #14 to #16. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
@@ -13028,7 +13028,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-death-of-ms-marvel",
@@ -13037,7 +13037,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-defenders-reading-order",
@@ -13046,7 +13046,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-maker-reading-order",
@@ -13055,7 +13055,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-night-gwen-stacy-died",
@@ -13064,7 +13064,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-ultimates-by-deniz-camp",
@@ -13073,7 +13073,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-unbeatable-squirrel-girl",
@@ -13082,7 +13082,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "the-vision-reading-order",
@@ -13091,7 +13091,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-before-war-of-the-realms",
@@ -13100,7 +13100,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-best-of",
@@ -13109,7 +13109,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-by-walt-simonson",
@@ -13118,7 +13118,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thor-the-mighty-avenger",
@@ -13127,7 +13127,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "thunderbolts-reading-order",
@@ -13136,7 +13136,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "time-and-time-again",
@@ -13145,7 +13145,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
@@ -13154,7 +13154,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-marvel-intro",
@@ -13163,7 +13163,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-spider-man-2024",
@@ -13172,7 +13172,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-spider-man-by-brian-michael-bendis",
@@ -13181,7 +13181,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "ultimate-spider-man-reading-order",
@@ -13190,7 +13190,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "uncanny-avengers-before-axis",
@@ -13199,7 +13199,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-before-absolute-carnage",
@@ -13208,7 +13208,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-before-king-in-black",
@@ -13217,7 +13217,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-best-of",
@@ -13226,7 +13226,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venom-reading-order",
@@ -13235,7 +13235,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "venomverse",
@@ -13244,7 +13244,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wandavision",
@@ -13253,7 +13253,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "war-of-kings",
@@ -13262,16 +13262,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "war-of-the-realms",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "War of the Realms: Uncanny X-Men #1-3 is an explicit source mini-series. Retain all three in Hope's route despite their inclusion in the event guide.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "weapon-x-1991",
@@ -13280,7 +13280,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "white-tiger-ava-ayala",
@@ -13289,7 +13289,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "winter-soldier-bucky-barnes-reading-order",
@@ -13298,7 +13298,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-1982",
@@ -13307,7 +13307,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-1988-100",
@@ -13316,7 +13316,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-best-of",
@@ -13325,7 +13325,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-goes-to-hell",
@@ -13334,16 +13334,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wolverine-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The source's selected Messiah-era, Second Coming and AVX originals overlap Wolverine but remain necessary to Hope's own story sequence. Preserve the interleaves and deferred Consequences placement.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "world-war-hulk",
@@ -13352,7 +13352,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "world-war-hulk-aftersmash",
@@ -13361,7 +13361,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "wraith-war",
@@ -13370,16 +13370,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-23-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and X-23 (Laura Kinney) share 18 exact comics: X-Men: The Times and Life of Lucas Bishop (2009) #1 to #3, X-Force/Cable: Messiah War (2009) #1, Cable (2008) #13 to #15, X-Force (2008) #14 to #16 and #26 to #28, and X-Terminators (2022) #1 to #5. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-cutioners-song",
@@ -13388,16 +13388,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-force-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope's source explicitly selects the Messiah/Second Coming material, Cable and X-Force run, Vendetta interleave and2014 X-Force series. Retain all selected shared originals; the team-wide guide has a different boundary.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-manhunt",
@@ -13406,7 +13406,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-age-of-revelation",
@@ -13415,7 +13415,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-age-of-x",
@@ -13424,7 +13424,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-battle-of-the-atom",
@@ -13433,7 +13433,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-curse-of-the-mutants",
@@ -13442,16 +13442,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-divided-we-stand",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Cable #1-5 and the King-Size Spectacular are source-required early Hope material. Preserve them, including the Spectacular's directed placement between Cable #6 and #7.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-extermination",
@@ -13460,16 +13460,16 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-inferno",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Inferno (2021) #2 is Hope's explicit character cut. One shared event original does not duplicate the broader event guide or justify adding unselected issues.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-manifest-destiny",
@@ -13478,7 +13478,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-nation-x",
@@ -13487,34 +13487,34 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-red-2022",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Hope Summers and X-Men Red (2022) share 10 exact comics: X-Men Red (2022) #1 to #10. Neither guide contains the other, so both are retained and each shared comic keeps its place in both.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-regenesis",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "The selected Generation Hope, Regenesis and Uncanny originals are direct source references. Retain their first canonical occurrences and separately preserve the source's repeated Regenesis reference.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-schism",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Generation Hope #10-11 and Schism #1/#4-5 are explicitly selected within Hope's source cuts. Preserve them without broadening the cut to unselected Schism issues.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-trial-of-jean-grey",
@@ -13523,7 +13523,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-men-utopia",
@@ -13532,7 +13532,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-of-swords",
@@ -13541,7 +13541,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-termination",
@@ -13550,7 +13550,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "x-tinction-agenda",
@@ -13559,7 +13559,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "xmen-claremont-era",
@@ -13568,7 +13568,7 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "xmen-silver-age",
@@ -13577,18 +13577,18 @@
         "authorityType": "policy",
         "authorityIdentity": "Maintained CBH no-overlap policy",
         "rationale": "Verified no shared issue IDs in the complete source-library report.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "young-avengers-reading-order",
         "relationship": "partial",
         "decision": "approved",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "rationale": "Uncanny X-Men #526 and X-Factor (2020) #1-3/#5/#10 are explicit Hope selections. Their overlap with the separate Young Avengers route does not change her source boundary.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
-    "approvalDigest": "125256091817544237f7d3340cca1df13b827bea3378f46dca83ad484f84b4cf"
+    "approvalDigest": "43846ec71cac6fffd09e650dfff39b112a00ec342712b949213522e9907fb22f"
   }
 }

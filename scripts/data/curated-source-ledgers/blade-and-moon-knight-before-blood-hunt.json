@@ -440,13 +440,13 @@
   "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "blade-and-moon-knight-before-blood-hunt",
-      "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+      "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
       "candidateCount": 32,
       "comparisonCount": 497,
       "comparisons": [
@@ -3460,7 +3460,7 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+      "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
     },
     "decisions": [
       {
@@ -3487,13 +3487,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -3504,13 +3504,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -3527,13 +3527,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3562,11 +3562,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
-        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
+        "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -3578,11 +3578,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
-        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
+        "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
       },
       {
         "orderId": "moon-knight-reading-order",
@@ -3600,13 +3600,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Blade and Moon Knight before Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
-        "reportDigest": "bf49f122abe8112a8444f436690fefcd0630c13addce4843240c65a83133076b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
+        "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
       }
     ],
-    "approvalDigest": "c654a368e34dfa0f2d92b47f1f12f33f3b8e6cff915db4a5ffcee43c0dcb77c4"
+    "approvalDigest": "9088349e0d0bb7d7b00000b0b4dc44b219b2ecb1a948934bf5d0e0fdf8923e96"
   }
 }

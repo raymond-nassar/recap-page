@@ -810,10 +810,10 @@
   "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-    "reviewedAt": "2026-12-13T21:10:12Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "krakoa-before-fall-of-the-house-of-x",
       "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
@@ -3904,13 +3904,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "hope-summers-reading-order",
@@ -3928,13 +3928,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "iron-man-reading-order",
@@ -3953,13 +3953,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-destiny-of-x",
@@ -3978,13 +3978,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -4011,13 +4011,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "marvels-best-phoenix-comics",
@@ -4028,13 +4028,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T21:10:12Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -4067,9 +4067,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "reviewedAt": "2026-12-13T21:10:12Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Emma Frost is a separate list that also reads 20 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
         "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
         "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
@@ -4090,9 +4090,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "reviewedAt": "2026-12-13T21:10:12Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Hope Summers is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics now include X-Men: Hellfire Gala (2023) #1, the standard edition both lists read.",
         "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
         "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
@@ -4114,9 +4114,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "reviewedAt": "2026-12-13T21:10:12Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Iron Man is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
         "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
@@ -4138,9 +4138,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "reviewedAt": "2026-12-13T21:10:12Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Destiny of X is a separate list that also reads 9 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
         "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
@@ -4170,9 +4170,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "reviewedAt": "2026-12-13T21:10:12Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Krakoa Era: Fall of X is a separate list that also reads 17 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
         "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       },
@@ -4186,13 +4186,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a",
-        "reviewedAt": "2026-12-13T21:10:12Z",
-        "rationale": "Krakoa before Fall of the House of X is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Before the Fall is a focused Modern Timeline stop leading into Fall of the House of X & Rise of the Powers of X. Phoenix is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "93afebc560d27055e338b2f62feac0cbc574a8e1f29a1bfc5800209184fc6db2",
         "reportDigest": "ad4377544dc3564069e37f268629f7ce95e7c147d37d365d31f8d6a437e35815"
       }
     ],
-    "approvalDigest": "6159674611255e977bae29849492e2c956ed3310d0d99cc78dca8f3b7f4842a0"
+    "approvalDigest": "941e41b25537e733b1846b8fe0fcbf4a5a2980a822ba10fd513f8f543c780a05"
   }
 }

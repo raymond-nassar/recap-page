@@ -622,13 +622,13 @@
   "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "spider-man-and-madelyne-pryor-before-dark-web",
-      "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
+      "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
       "candidateCount": 48,
       "comparisonCount": 497,
       "comparisons": [
@@ -3676,7 +3676,7 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+      "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
     },
     "decisions": [
       {
@@ -3716,13 +3716,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Amazing Spider-Man is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Amazing Spider-Man is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Amazing Spider-Man is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Amazing Spider-Man is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "emma-frost-reading-order",
@@ -3737,13 +3737,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3756,13 +3756,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Jed MacKay Reading List is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Jed MacKay Reading List is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Jed MacKay Reading List is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Jed MacKay Reading List is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-dawn-of-x",
@@ -3776,13 +3776,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Dawn of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Dawn of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Dawn of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Dawn of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-destiny-of-x",
@@ -3796,13 +3796,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Destiny of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Destiny of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Destiny of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Destiny of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "krakoa-reign-of-x",
@@ -3822,13 +3822,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Reign of X is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Reign of X is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Reign of X is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Reign of X is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3870,11 +3870,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Amazing Spider-Man is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
-        "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Amazing Spider-Man is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
+        "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
       },
       {
         "orderId": "emma-frost-reading-order",
@@ -3890,11 +3890,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
-        "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Emma Frost is a separate list that also reads 5 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
+        "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3908,11 +3908,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Jed MacKay Reading List is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
-        "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Jed MacKay Reading List is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
+        "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
       },
       {
         "orderId": "krakoa-dawn-of-x",
@@ -3927,11 +3927,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Dawn of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
-        "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Dawn of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
+        "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
       },
       {
         "orderId": "krakoa-destiny-of-x",
@@ -3946,11 +3946,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Destiny of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
-        "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Destiny of X is a separate list that also reads 4 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
+        "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
       },
       {
         "orderId": "krakoa-reign-of-x",
@@ -3971,13 +3971,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Spider-Man and Madelyne Pryor before Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Reign of X is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
-        "reportDigest": "8ea1091fda15566dd6fedbf60090b9920e747601e894a929cb6e6dd67efe3a6b"
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Dark Web is a focused Modern Timeline stop leading into Dark Web. Krakoa Era: Reign of X is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
+        "reportDigest": "df3d9a20b7da80021a31f6228a429cd3d58a27c95f0613b7f39a7d2cd73d0f81"
       }
     ],
-    "approvalDigest": "52b6fd9345e11b71e3690c351d4b19a44c456c2a2c693ba7a751ced4af54c3ad"
+    "approvalDigest": "cc00c16958c0c0e0b328ca88c4e74f141c6f75f60b90e3309f8676791624421e"
   }
 }
