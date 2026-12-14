@@ -1332,9 +1332,10 @@ test('the bundled orders carry a gap the payload field never reported', () => {
   // provider refusals. Winter Soldier's Runaways (2015) #1 becomes viewer-only in a list that had no
   // empty record before. Issue 1257 resolves ten more Wolverine placeholders to provider issues.
   // The four reviewed published corrections replace or omit the placeholders their plans name.
+  // The owner-selected standard Gala replaces one remaining placeholder in each of Emma and Hope.
   const expectedPlaceholders = 1112 + xmenEraPlaceholderDelta - xgoldCorrections.length
     - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length
-    - publishedCorrectionDelta.placeholders;
+    - publishedCorrectionDelta.placeholders - 2;
   assert.equal(claimed, expectedPlaceholders, 'the payload placeholder total moved; re-derive the figures in the record');
   assert.equal(placeholders, expectedPlaceholders, 'the bundled unopenable-placeholder total moved; re-derive the figures in the record');
   assert.equal(empty, currentReadingCensus.emptyRecords);
@@ -1606,8 +1607,10 @@ test('the bundled orders really do contain issues no lookup can answer for', () 
   // exact identity without provider details, measured against the catalog before they were vendored.
   // The four reviewed published corrections replace each refused placeholder they retire with an
   // exact identity that also has no provider details, so they leave this total unchanged.
+  // Last Rites adds one detail-ineligible identity; the standard Hellfire Gala has provider details.
+  // Emma and Hope retire two distinct placeholders for that already-counted standard comic.
   assert.equal(refused.length, 1414 + xmenEraPlaceholderDelta + 36 + 41 - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8);
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8 + 1 - 2);
   assert.equal(s.issues[-8000000000013474].detailsRefused, true);
   const infinity = JSON.parse(readFileSync(join(dataDir,
     'marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json'), 'utf8'));

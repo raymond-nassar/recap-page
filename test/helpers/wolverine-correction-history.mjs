@@ -21,6 +21,7 @@ import {
   beforeWinterSoldierCorrectionCatalogEntry, beforeWinterSoldierCorrectionOrders,
   beforeWinterSoldierCorrectionPayloadText,
 } from './winter-soldier-correction-history.mjs';
+import { beforeGalaCatalogEntry, beforeGalaOrders, beforeGalaPayloadText } from './gala-correction-history.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 // Item F's Wolverine vector as signed in content-authority review a8ac8af0 (decision 1).
@@ -164,7 +165,7 @@ export function beforeWolverineCorrectionIssueIds(ids) {
 }
 
 export function beforeWolverineCorrectionOrders(orders) {
-  orders = beforeWinterSoldierCorrectionOrders(beforeUltimateSelectionOrders(orders));
+  orders = beforeGalaOrders(beforeWinterSoldierCorrectionOrders(beforeUltimateSelectionOrders(orders)));
   return orders.map((order) => (order.id ?? order.orderId) === ledger.id
     ? { ...order, issueIds: beforeWolverineCorrectionIssueIds(order.issueIds) } : order);
 }
@@ -178,8 +179,10 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
   };
   const current = (value) => value;
   if (matches(orders)) return { manifest, orders, projectOrders: current };
+  orders = beforeGalaOrders(orders);
+  if (matches(orders)) return { manifest, orders, projectOrders: beforeGalaOrders };
   // Every review recorded before issue 1257 saw its ten Wolverine slots as placeholders.
-  const beforeIssue1257 = (value) => value.map((order) => {
+  const beforeIssue1257 = (value) => beforeGalaOrders(value).map((order) => {
     if ((order.id ?? order.orderId) !== ledger.id) return order;
     const { xgoldIds, issue1257Ids } = correctionHistory();
     if (JSON.stringify(order.issueIds.map(String)) !== JSON.stringify(issue1257Ids)) return order;
@@ -220,7 +223,7 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
   // Every recorded review predates the Avengers Side trim, so one that saw the library after the
   // Wolverine correction also saw that list whole. Only its exact recorded digest selects this.
   const untrimmedManifest = { ...manifest, lists: manifest.lists.map(beforeAvengersSideTrimEntry) };
-  for (const project of [current, beforeXgold, (value) => beforeSuccessor(beforeXgold(value))]) {
+  for (const project of [beforeGalaOrders, beforeXgold, (value) => beforeSuccessor(beforeXgold(value))]) {
     const projectOrders = (value) => project(beforeAvengersSideTrimOrders(value));
     const untrimmed = projectOrders(orders);
     if (matches(untrimmed, untrimmedManifest)) return { manifest: untrimmedManifest, orders: untrimmed, projectOrders };
@@ -233,14 +236,14 @@ export function wolverineLibraryAtReview(manifest, orders, expectedDigest) {
 }
 
 export function beforeWolverineCorrectionPayloadText(file, text) {
-  text = beforeWinterSoldierCorrectionPayloadText(file, beforeUltimateSelectionPayloadText(file, text));
+  text = beforeGalaPayloadText(file, beforeWinterSoldierCorrectionPayloadText(file, beforeUltimateSelectionPayloadText(file, text)));
   if (path.basename(file) !== path.basename(prior.files.payload)) return text;
   beforeWolverineCorrectionIssueIds(JSON.parse(text).items.map(({ issueId }) => issueId));
   return correctionHistory().originalText;
 }
 
 export function beforeWolverineCorrectionCatalogEntry(entry) {
-  entry = beforeWinterSoldierCorrectionCatalogEntry(beforeUltimateSelectionCatalogEntry(entry));
+  entry = beforeGalaCatalogEntry(beforeWinterSoldierCorrectionCatalogEntry(beforeUltimateSelectionCatalogEntry(entry)));
   if (entry.id !== ledger.id) return entry;
   const { originalIds, currentIds } = correctionHistory();
   const catalog = JSON.parse(show('src/data/catalog.json'));

@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { digestCanonicalJson } from '../../scripts/lib/cbh-inventory.mjs';
 import { resolvedPlaceholderDescriptionLayer } from '../../scripts/lib/description-revisions.mjs';
 import { xmenEraReplacements } from './xmen-era-history.mjs';
+import { beforeGalaOrders } from './gala-correction-history.mjs';
 
 // Item F's four pinned plans change published payloads in place, so the library census moves by
 // exactly what their operations say. The X-Men era guides already measure their own placeholders
@@ -136,7 +137,7 @@ export function beforePublishedCorrectionIssueIds(id, current) {
 
 // Library orders keyed by either `id` or `orderId`, with each signed item F vector restored.
 export function beforePublishedCorrectionOrders(orders) {
-  return orders.map((order) => {
+  return beforeGalaOrders(orders).map((order) => {
     const id = order.orderId ?? order.id;
     const issueIds = beforePublishedCorrectionIssueIds(id, order.issueIds);
     return issueIds === order.issueIds ? order : { ...order, issueIds };

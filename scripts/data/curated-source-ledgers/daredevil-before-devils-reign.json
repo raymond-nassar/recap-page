@@ -495,10 +495,10 @@
   "ledgerDigest": "44e8aff48b9a3cd4737774adf42d051ef0793b5ff57764d0de16943766359ed2",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "daredevil-before-devils-reign",
       "ledgerDigest": "44e8aff48b9a3cd4737774adf42d051ef0793b5ff57764d0de16943766359ed2",
@@ -3632,13 +3632,13 @@
         "relationship": "candidate-subset",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
-        "proposedRationale": "Every comic in Daredevil before Devil's Reign is also in Chip Zdarsky Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other.",
+        "proposedRationale": "Every comic in The Road to Devil's Reign is also in Chip Zdarsky Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Every comic in Daredevil before Devil's Reign is also in Chip Zdarsky Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Chip Zdarsky Reading List payload of 176 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Every comic in The Road to Devil's Reign is also in Chip Zdarsky Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Chip Zdarsky Reading List payload of 176 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-best-of",
@@ -3656,13 +3656,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Daredevil before Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. The Best of Daredevil is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. The Best of Daredevil is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Daredevil before Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. The Best of Daredevil is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. The Best of Daredevil is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "daredevil-reading-order",
@@ -3709,13 +3709,13 @@
         "relationship": "candidate-subset",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lead-up is a short timeline stop inside a longer guide.",
-        "proposedRationale": "Every comic in Daredevil before Devil's Reign is also in Daredevil, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other.",
+        "proposedRationale": "Every comic in The Road to Devil's Reign is also in Daredevil, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Every comic in Daredevil before Devil's Reign is also in Daredevil, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Daredevil payload of 869 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "Every comic in The Road to Devil's Reign is also in Daredevil, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Daredevil payload of 869 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "mcu-prep-daredevil-born-again",
@@ -3735,13 +3735,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Daredevil before Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. MCU Prep: Daredevil: Born Again is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. MCU Prep: Daredevil: Born Again is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Daredevil before Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. MCU Prep: Daredevil: Born Again is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Daredevil (2019) #1 to #10, checked against both current payloads. The MCU Prep guide holds them for its own screen-companion purpose, and the lead-up continues the same run up to Devil's Reign.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. MCU Prep: Daredevil: Born Again is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Daredevil (2019) #1 to #10, checked against both current payloads. The MCU Prep guide holds them for its own screen-companion purpose, and the lead-up continues the same run up to Devil's Reign.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3791,9 +3791,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Every comic in Daredevil before Devil's Reign is also in Chip Zdarsky Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Chip Zdarsky Reading List payload of 176 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Every comic in The Road to Devil's Reign is also in Chip Zdarsky Reading List, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Chip Zdarsky Reading List payload of 176 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
         "ledgerDigest": "44e8aff48b9a3cd4737774adf42d051ef0793b5ff57764d0de16943766359ed2",
         "reportDigest": "344f75b9a5da2e1c3875dfff13dfbc70994dbbbe2081c62662b3acfbe706aee3"
       },
@@ -3814,9 +3814,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Daredevil before Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. The Best of Daredevil is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. The Best of Daredevil is a separate list that also reads 8 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "44e8aff48b9a3cd4737774adf42d051ef0793b5ff57764d0de16943766359ed2",
         "reportDigest": "344f75b9a5da2e1c3875dfff13dfbc70994dbbbe2081c62662b3acfbe706aee3"
       },
@@ -3866,9 +3866,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Every comic in Daredevil before Devil's Reign is also in Daredevil, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Daredevil payload of 869 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "Every comic in The Road to Devil's Reign is also in Daredevil, a longer guide that stays unchanged and off this part of the Modern Timeline. The lead-up gives the timeline a focused stop directly before Devil's Reign. Progress is saved per comic, so a reader who finishes one finds the shared 37 comics already marked in the other. This independent review checked that all 37 lead-up ids are in the current Daredevil payload of 869 comics, so the lead-up adds no comic that guide lacks; its value is the short stop directly before the event.",
         "ledgerDigest": "44e8aff48b9a3cd4737774adf42d051ef0793b5ff57764d0de16943766359ed2",
         "reportDigest": "344f75b9a5da2e1c3875dfff13dfbc70994dbbbe2081c62662b3acfbe706aee3"
       },
@@ -3891,13 +3891,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Daredevil before Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. MCU Prep: Daredevil: Born Again is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Daredevil (2019) #1 to #10, checked against both current payloads. The MCU Prep guide holds them for its own screen-companion purpose, and the lead-up continues the same run up to Devil's Reign.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to Devil's Reign is a focused Modern Timeline stop leading into Devil's Reign. MCU Prep: Daredevil: Born Again is a separate list that also reads 10 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. The shared comics are Daredevil (2019) #1 to #10, checked against both current payloads. The MCU Prep guide holds them for its own screen-companion purpose, and the lead-up continues the same run up to Devil's Reign.",
         "ledgerDigest": "44e8aff48b9a3cd4737774adf42d051ef0793b5ff57764d0de16943766359ed2",
         "reportDigest": "344f75b9a5da2e1c3875dfff13dfbc70994dbbbe2081c62662b3acfbe706aee3"
       }
     ],
-    "approvalDigest": "dcd926742061d4981badce9f34e4915e7b59db669cdd81ad14a45abfce9d9fca"
+    "approvalDigest": "e1c3f26adc2e1f6da5e9a3a0418ca0330bdd0a736a2e8c76f34a112bc68f6b48"
   }
 }

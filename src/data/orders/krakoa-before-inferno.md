@@ -1,4 +1,4 @@
-# Krakoa before Inferno: Issue-by-Issue Reading Checklist
+# The Road to X-Men Inferno: Issue-by-Issue Reading Checklist
 
 Project-curated selection from [Comic Book Herald's X-Men: Inferno guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/hickmans-x-men-inferno-reading-order/), section The Road to X-Men Inferno (2021), part Emma Frost's Grand Plan, retrieved 2026-12-12. Each source-occurrence number is the comic's position among that part's issue-bearing entries. Position 7, S.W.O.R.D. (2020) #6, is not repeated because another timeline list already reads it, and position 9, Giant-Size X-Men: Magneto (2020) #1, which the guide marks as optional, is left out. 7 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 

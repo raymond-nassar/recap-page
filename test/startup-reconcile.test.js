@@ -31,9 +31,11 @@ function priorState() {
   return checked.state;
 }
 
-async function incomingFile() {
-  let state = createList(createEmptyState(), { id: 'from-backup', name: 'Disposable restored list' });
-  state = addIssuesToList(state, 'from-backup', [{ issueId: 7, title: 'Seven' }]).state;
+async function incomingFile(state = null) {
+  if (!state) {
+    state = createList(createEmptyState(), { id: 'from-backup', name: 'Disposable restored list' });
+    state = addIssuesToList(state, 'from-backup', [{ issueId: 7, title: 'Seven' }]).state;
+  }
   const reader = exportBackup(state);
   delete reader.exportedAt;
   return createCompleteBackup({
@@ -43,6 +45,47 @@ async function incomingFile() {
     draft: null,
   }, { cryptoProvider: webcrypto });
 }
+
+test('a real old Gala complete backup restores its signed bytes before startup merges both placeholders', async () => {
+  const entries = identityCorrections.filter(({ sameEditionGroup }) => sameEditionGroup === 'x-men-hellfire-gala-2023-1');
+  let old = createEmptyState();
+  for (const { catalogId, from, legacyTitle } of entries) {
+    old = createList(old, { id: catalogId, catalogId, name: 'Renamed saved guide' });
+    old = addIssuesToList(old, catalogId, [{ issueId: from, title: legacyTitle }]).state;
+    old.read[from] = 1700000000123;
+    old.notes[from] = 'Same saved note';
+  }
+  const file = await incomingFile(old);
+  const storage = memoryStorage([]);
+  const locks = fakeLocks();
+  const journal = fakeJournal();
+  const make = () => new CompleteRestore({
+    storage, locks, journal, events: null, clock: () => 864000000,
+    cryptoProvider: webcrypto, reload: () => {}, lockAnswerMs: 200,
+  });
+  const first = make();
+  try {
+    await first.start();
+    await first.inspect();
+    const restored = await first.restore(file.text);
+    assert.equal(restored.ok, true, restored.error);
+    const raw = JSON.parse(storage.getItem(KEY));
+    for (const { catalogId, from } of entries) assert.deepEqual(raw.lists[catalogId].itemIds, [from]);
+  } finally { await first.releaseShared(); }
+  const restart = make();
+  try {
+    restart.start();
+    const store = new Store({ storage: restart.storage });
+    store.load();
+    assert.deepEqual(await reconcileAtStart(restart, store), { ok: true, changed: true });
+    for (const { catalogId, from, to } of entries) {
+      assert.deepEqual(store.state.lists[catalogId].itemIds, [to]);
+      assert.equal(store.state.notes[to], old.notes[from]);
+      assert.equal(store.state.read[from], undefined);
+    }
+    assert.deepEqual(await reconcileAtStart(restart, store), { ok: true, changed: false });
+  } finally { await restart.releaseShared(); }
+});
 
 function memoryStorage(entries) {
   const values = new Map(entries);

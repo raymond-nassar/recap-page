@@ -550,6 +550,11 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...leadUp2020sViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  const lastRites = 114387;
+  assert.ok(leadUp2020sIds.has(lastRites));
+  assert.deepEqual(links.links.filter(({ issueId }) => issueId === lastRites), [{
+    issueId: lastRites, viewer: 23332, basis: 'maintainer-supplied', source: 'maintainer-issue-1821',
+  }]);
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -559,7 +564,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
-    && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId));
+    && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites);
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -581,9 +586,11 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     42491, 42492, 47073, 47849, 47850, 50993, 50994, 50995, 81743, 126993, 126994, 126995, 126996,
   ];
   assert.ok(release530Pending.every((id) => release530Ids.has(id) && !release530Viewers.has(id)));
+  const hellfireGalaPending = [115803];
+  assert.ok(hellfireGalaPending.every((id) => leadUp2020sIds.has(id)));
   const laterPending = new Set([
     ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
-    ...release530Pending,
+    ...release530Pending, ...hellfireGalaPending,
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));

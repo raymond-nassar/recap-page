@@ -1,0 +1,12 @@
+Source approval: #563 gap delta, hope-summers-reading-order, source position 241
+
+Decision: approved
+Authority: stronger-model, Recap Page 5.4.0 coordinator, independent review subagent review-gala-bd701c9a. Not owner approval.
+Reviewed at: 2026-12-13T21:10:12Z
+Candidate commit: bd701c9a9e6bd44260740c8c2611638ebd328ebf (parent 393a00fd, base b26ab5cd)
+packetDigest: cb4b564fa158e3ac35ea26a9f2cf8990df38df05fa12d1d1983fda505763d186
+mappingDigest: 57582e3a5fa8176258aa7ef767ce75dd2c1b0b38e82e79dd03f921b1da938ed0
+evidenceDigest (position 241): 0a7c3a838b2de094c087ebad74b162194239851b83d17c316082a024e113489a
+transitionLedgerDigest: 3750dc17df05118dfdc2c33bf9e9b8b1d4ce1656c240566596d52c17417e0170
+
+Rationale: Comic Book Herald source position 241 names X-Men: Hellfire Gala (2023) #1 and resolves exact-issue to provider issue 115803, X-Men: Hellfire Gala (2023) #1 in series 36857, on sale 2023-07-26, 80 pages, digitalId 64741, whose retained metadata receipt body hashes to 71ac3903e143e657a5c952bcff66fdd17b8282905f5e2fc050249638b72b0f06. It is the standard edition the owner chose in #1821 comment 7675893341 and #563 comment 7679683854, not 106802, the vertical Infinity Comics edition. The transition changes only payload index 237, from placeholder -447689596 to 115803, so placeholders drop from 6 to 5 and every other row, gap and repeat keeps its source position. Source positions 244 to 248 stay recorded gaps and #563 stays open for them.
