@@ -615,7 +615,7 @@ function offerState(page) {
   });
 }
 
-async function checkPhoneUndo(page, t, { width, height, note = '', reduced = false, clearance = 8, opensClear = false }) {
+async function checkPhoneUndo(page, t, { width, height, note = '', reduced = false, clearance = 8 }) {
   await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: reduced ? 'reduce' : 'no-preference' }]);
   const clean = await setup(page, { width, height, theme: 'dark', note, touch: true });
   const name = `${width}x${height}${note ? ' with a list note' : ''}${reduced ? ' with reduced motion' : ''}`;
@@ -625,7 +625,7 @@ async function checkPhoneUndo(page, t, { width, height, note = '', reduced = fal
   if (before.reached) await page.touchscreen.tap(before.x, before.y);
   await settle(page);
   const offered = await offerState(page);
-  const covered = clearance === 8 && !opensClear;
+  const covered = clearance === 8;
   const expectedScroll = offered.inserted
     ? Math.max(0, offered.inserted.bottom - (height - offered.inserted.padding)) : 0;
   const minimal = offered.calls.length === 1 && offered.calls[0].options?.block === 'nearest'
@@ -659,9 +659,10 @@ export const readingCardUndo = {
     page.on('pageerror', (error) => errors.push(error.message));
     for (const [width, height] of phoneSizes) {
       for (const note of ['', 'Read the Avengers issues first.']) {
-        // This fixture has no second reading destination, so only the two shortest profiles
-        // still cover the offer without a Reading options row above Done.
-        await checkPhoneUndo(page, t, { width, height, note, opensClear: height > 800 });
+        // Every profile covers the offer now: the two-line Open in Marvel app and Mark read and go
+        // next labels made the shared row 84px tall at 390px, and the offer's bottom moved from
+        // 765 to 794 against a bar at 789. The uncovered case is reading-card-undo-still's.
+        await checkPhoneUndo(page, t, { width, height, note });
       }
     }
     await checkPhoneUndo(page, t, { width: 360, height: 800, reduced: true });
