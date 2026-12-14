@@ -4149,7 +4149,7 @@ and narrative prose are excluded, availability stays unknown, and existing saved
 
 ## Marvel Comics app links from Comic Book Reading Orders
 
-Read opens a comic in the Marvel Comics app when the app has a link for it ([#950](https://github.com/raymond-nassar/recap-page/issues/950)).
+**Open in Marvel app** opens a comic in the Marvel Comics app when the app has a link for it ([#950](https://github.com/raymond-nassar/recap-page/issues/950)).
 Those links come from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/event-timeline/),
 whose 2026-08-20 grant is quoted above. The owner reported on 2026-11-17 that the site had been
 updated to link its reading orders to the new app, and that it uses plain links with no identifiers

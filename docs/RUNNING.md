@@ -73,38 +73,6 @@ npm start
 
 You can also double-click **Start on Windows.cmd** on Windows or **Start on macOS.command** on a Mac.
 
-## When Read opens the wrong comic
-
-Open the saved comic's **Issue Details**, then **Edit temporary reader link**. Paste its exact
-Marvel Unlimited reader address. Review the normalized destination, then choose **Use temporarily**.
-
-Accepted addresses use http or https on `read.marvel.com` with a root `/#/book/` reference of up
-to 12 digits. Comic information pages, other hosts and custom ports are not accepted. Page
-position and extra query details are discarded. The app cannot verify the comic or subscription
-access. Applying the address does not open a reader tab.
-
-Read uses the temporary address across lists sharing that comic in the current tab.
-**Use original link** removes it. Another tab does not inherit it.
-
-Temporary links clear when you reload or close the document, replace saved data, or lose the
-comic's saved reference. Leaving the document and returning through browser history also clears
-them. Ordinary progress saves, including another tab's updates, keep valid links.
-
-An uncertain saved-data outcome withdraws links until the saved references can be trusted again.
-A failed replacement known to leave data unchanged keeps them. If the comic changes while you
-are editing, cancel and reopen the editor.
-
-Temporary links do not change comic identity, availability checks, progress, notes, original
-metadata or backups. There is no permanent link database.
-
-To report a correction, open the optional **Report details**. Review or edit the summary of the
-comic, original link and proposed link. Manually copy only what you want to share, then open the
-project's GitHub correction form. Opening it sends no report details. Review and submit on
-GitHub, which may require sign-in.
-
-Do not include private notes, lists, progress, credentials, local paths or logs. A report may help
-maintainers find a permanent fix, but does not correct Marvel data or prove access.
-
 ## The first-run warning
 
 Windows or macOS may ask you to confirm the first run because the files came from the internet.
@@ -159,9 +127,7 @@ In Edge and Chrome its title bar follows the **Theme** chosen in Backup & settin
 On Windows, launch it from Start like other apps. If Start shows two **Recap Page** entries, both
 open the same app window with the same progress: the Microsoft Store one also starts the local app
 first, while the browser-installed one opens only the app window. Keep using the same Edge profile
-and the exact
-local address. Read opens Marvel's site separately in that profile, using your existing Marvel
-Unlimited sign-in; Recap Page has no sign-in of its own.
+and the exact local address. Recap Page has no sign-in of its own.
 
 The installed app loads from the same local copy as the browser version. After updating that copy
 through Microsoft Store or replacing the downloaded files, keep its local server running and reload
@@ -322,11 +288,9 @@ remain unavailable until the local app connection returns. Follow the shell's co
 or open **Backup & settings**, **Local app connection**. Lists and progress stay in the browser
 while disconnected.
 
-### The Read button does nothing
+### The Open in Marvel app button does nothing
 
 Use a normal browser window, not an editor preview, and allow pop-ups for the local address.
-Reading comics requires your own Marvel Unlimited subscription. Recap Page opens the official
-reader when a direct link is available; otherwise it opens the issue's official page on marvel.com.
 
 ### Comic details and reading actions
 
@@ -339,9 +303,7 @@ the external issue-page link. A completed list offers **Browse Reading Lists**; 
 their separate review and put-back actions.
 
 Comic details put **Open in Marvel app** or **Find on Marvel Comics** near the title. Creator information, dates and any saved note remain
-in the main view. **Trouble opening this comic?** contains the full Unlimited availability status,
-temporary-link editor and optional correction-report tools. A temporary-link warning stays visible near that button even when help
-is closed. A reader link still does not establish availability or subscription access.
+in the main view. A reader link still does not establish availability or subscription access.
 
 Search has one box. Reading Lists, universes, series and creators match as you type, and Enter looks up
 comics online. **Top**, **Reading Lists**, **Universes**, **Series**, **Creators** and **Comics** show one kind of

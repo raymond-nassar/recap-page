@@ -13,7 +13,8 @@ export const IOS_OMITTED_FEATURES = new Set([
 ]);
 // OneDrive and a Microsoft account are offered on iPhone and iPad too since 4.5.0 (#1113), so only the
 // Microsoft Store still marks a line as another platform's.
-const OTHER_PLATFORM_NAMES = /\b(?:Android|Windows|Edge|Google(?: Drive| Play)?|Microsoft Store)\b/;
+// In the reading-list title Over the Edge, Edge does not refer to the browser.
+const OTHER_PLATFORM_NAMES = /\b(?:Android|Windows|(?<!\bOver the )Edge|Google(?: Drive| Play)?|Microsoft Store)\b/;
 const VIEWING_FAILURES = {
   unreadable: 'browser storage could not be read',
   'locks-unavailable': 'browser storage locking is unavailable',

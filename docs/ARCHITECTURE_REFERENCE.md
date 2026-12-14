@@ -104,7 +104,7 @@ but that fallback is for tests and other callers. The app supplies them to keep 
 
 **Story summaries are not loaded (#1789).** The app once fetched synopsis prose into tab memory on
 request; that loading is removed. A Story summary link opens the comic's page in the Marvel Comics
-app instead, built from the same verified viewer id as Read. The refusals that kept prose out of
+app instead, built from the same verified viewer id as **Open in Marvel app**. The refusals that kept prose out of
 durable storage remain: normalization drops it at `src/js/lib/model.js:239-241`, API cache writes
 strip it at `src/js/api.js:121`, and the request uses `no-store`.
 
@@ -183,7 +183,7 @@ flowchart TD
     details --> screen
 
     covers["Marvel image host"] --> screen
-    read["Read action"] --> launch["same-origin open.html tab"]
+    read["Open in Marvel app or Find on Marvel Comics"] --> launch["same-origin open.html tab"]
     launch --> reader["Marvel Comics app with a verified viewer link"]
     launch --> comics["General Marvel Comics website otherwise"]
   end
@@ -200,7 +200,7 @@ only an explicit save creates or fills the chosen Reading List. API responses us
 cache writes remove synopsis prose before IndexedDB sees them, at `src/js/api.js:83-122`. Hydration
 sends normalized factual metadata through the same Store boundary as a reader edit.
 
-A Read press opens the same-origin launch page synchronously so popup permission is not lost,
+**Open in Marvel app** and **Find on Marvel Comics** open the same-origin launch page synchronously so popup permission is not lost,
 at `src/js/reader.js:70-84`. A verified Marvel Comics app viewer opens its comic; without one,
 the launch page opens the general Marvel Comics website. Old issue IDs and Marvel Unlimited reader
 references are not used to select a comic or trigger a lookup, and the launch page never reads or
@@ -279,17 +279,17 @@ Announcements at `src/js/main.js:378-379` depend on save success, so a screen re
 **Failed writes repaint too.** The callback receives the previous state and failure reason.
 The UI restores the row and shows a notice rather than making an unsaved change look saved.
 
-**Done's Undo reverses one saved mark, and only while nothing it depends on has changed.** It is
-offered only after the mark is saved. The next Done, a change of view, and ten seconds
+**Undo after Mark read and go next reverses one saved mark, and only while nothing it depends on has changed.** It is
+offered only after the mark is saved. The next **Mark read and go next**, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
 comic's read timestamp and the list's queue, at `src/js/views/reading.js:1777-1791`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
-about the offer is saved. Home's Continue reading has a Done of its own for the list its card shows,
+about the offer is saved. Home's Continue reading has **Mark read and go next** for the list its card shows,
 and it shares the same single offer: the result goes under the card's commands, and that offer
-stands only while Home is the view, so leaving Home or using Done in the reading view ends it.
+stands only while Home is the view, so leaving Home or using **Mark read and go next** in the reading view ends it.
 
 **Refreshing shared state does not mean rebuilding every view.** The callback runs the shared
 refresh fan-out at `src/js/main.js:3628-3657`, including the rail, reading view, Home, Library hub
@@ -429,7 +429,7 @@ Every `localStorage` name the tracker writes, and why it exists:
 | `sidebar.collapsed` | deliberate desktop sidebar toggles, inside the persist guard at `src/js/main.js:1139-1145`, and a complete restore of a file that set it | a complete restore of a file made while it was unset | Whether the desktop rail is compact. Narrow open and closed state is ephemeral and never writes this key. Wrapped in its own try, because losing it is not worth an error. |
 | `mrt.saveEducation.v1` | the first nonempty saved list and first confirmed progress change, through `src/js/lib/saveEducation.js:25-74` | nothing | A one-way preference recording whether the reading screen still needs to explain where progress is saved. It is separate from reader data, reconciles across tabs, and a failed preference write never turns a successful progress write into a failure. |
 | `mrt.homeUpdates.seen.v1` | explicit opening of Home highlights or a quiet first-install acknowledgment, through `src/js/lib/homeUpdatesSeen.js` | actual browser app-storage or owned-key deletion | The highest acknowledged release batch on this device, held outside reading data and backups. First install requires no viewing record, no reading data and no earlier cache-cleanup launch mark, including the legacy settings mark. Browsing without saving therefore still counts as an update. Key-specific locking merges the durable maximum and verifies readback. Failed viewing writes clear New for this visit with a local warning, not a reading-save error. Reading erase, Start fresh, restore and undo keep this preference. Actual absence retires queued viewing requests; an explicit opening or a genuine first install can recreate it. |
-| `mrt.readerClosure.dismissed.v1` | dismissal of Home's Marvel Comics app notice, by its close button or by the first Read or Find on Marvel Comics that opens a comic, through `src/js/lib/noticeDismissal.js` | actual browser app-storage or owned-key deletion | The approved notice has one stable, date-independent identity (`src/js/lib/noticeDismissal.js:5-12`), so a dismissal remains in effect across dates. Like Home highlights, excluded from reading, complete and cloud backups. Reading erase, Start fresh, salvage, pre-restore, complete restore and undo leave it unchanged. Missing, malformed, different or unreadable values show the notice. Failed saves hide it for this page only without a reading-save warning. A materially new notice uses a new identity. |
+| `mrt.readerClosure.dismissed.v1` | dismissal of Home's Marvel Comics app notice, by its close button or by the first **Open in Marvel app** or **Find on Marvel Comics** that opens a comic, through `src/js/lib/noticeDismissal.js` | actual browser app-storage or owned-key deletion | The approved notice has one stable, date-independent identity (`src/js/lib/noticeDismissal.js:5-12`), so a dismissal remains in effect across dates. Like Home highlights, excluded from reading, complete and cloud backups. Reading erase, Start fresh, salvage, pre-restore, complete restore and undo leave it unchanged. Missing, malformed, different or unreadable values show the notice. Failed saves hide it for this page only without a reading-save warning. A materially new notice uses a new identity. |
 | `mrt.appWindowInvitation.dismissed.v1` | Not now on the app-window invitation, canceling the browser's install dialog on an installable Windows browser, or dismissing the unsupported-browser notice, through `src/js/lib/install.js:62-70` | actual browser app-storage or owned-key deletion; no in-app removal route | Remembers the answer in this browser without moving reading data. Ignoring the invitation does not write it. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. A failed write hides the invitation or notice only for this page and logs the failure. |
 | `mrt.startupConsent.declined.v1` | Not now on the automatic-startup question, through `src/js/lib/startupConsent.js:114-126` | Reconnect asks for consent again through `src/js/lib/startupConsent.js:132-141`, or actual browser app-storage or owned-key deletion | Remembers that this Windows account was not given automatic-startup consent, so the question waits for Reconnect. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. A failed write keeps the answer for this page only; failed writes and removals are logged. |
 | `mrt.reconnect.storeEngine.v1` | a ready health answer identifying a packaged engine, through `src/js/lib/reconnect.js:27-41` | a ready health answer with a development or missing generation, through the same observer, or actual browser app-storage or owned-key deletion | Remembers whether the last ready engine was the Store package, so an offline app window offers its Reconnect protocol only for that route. Failed or foreign health answers leave it unchanged. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. Failed preference access never changes the health answer. |
@@ -1025,7 +1025,7 @@ The stable boundaries in this document are behavioral:
 - Vendoring finishes before release and writes one atomic generated output set.
 - Cached factual metadata, the offline shell and reader data remain in
   separate stores with separate lifetimes.
-- A Read press opens its same-origin launch tab before any asynchronous lookup.
+- **Open in Marvel app** and **Find on Marvel Comics** open their same-origin launch tab before any asynchronous lookup.
 
 A future file split that preserves those contracts changes the ownership diagram's boxes, not the
 data flow. A change that introduces scheduling between a Store update and its repaint, moves
@@ -1348,9 +1348,9 @@ The control uses the existing hash-history position and scroll restoration. Andr
 iPhone and iPad rely on that Back control, with no edge-swipe gesture. Neither changes the storage origin or
 saved data.
 
-At 620px and below, Home's Continue card puts its cover above Read and Done, with the remaining actions
+At 620px and below, Home's Continue card puts its cover above **Open in Marvel app** and **Mark read and go next**, with the remaining actions
 as wrapping links. Wider screens, phones in landscape included, keep the cover beside the buttons.
-Action notices give their message a complete row above wrapping actions. The phone Done notice bounds
+Action notices give their message a complete row above wrapping actions. The phone **Mark read and go next** notice bounds
 its scrollable message to 30% of the content height above the bottom bar, keeping Undo visible; an
 overflowing message becomes keyboard-focusable without changing its announcement.
 
