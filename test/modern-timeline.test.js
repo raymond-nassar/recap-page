@@ -558,8 +558,9 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.ok(['list:one-world-under-doom', 'list:captain-america-2025-our-secret-wars',
     'list:avengers-armageddon']
     .every((key) => latestSection.stories.some((story) => story.key === key)));
-  // Weapon X (1991), authored from round R, is the fortieth event dated before the timeline starts.
-  assert.equal(olderEvents.length, 40);
+  // Weapon X (1991), authored from round R, was the fortieth event dated before the timeline starts;
+  // the eight Comic Book Reading Orders events of 5.4.0, dated 1991 to 1996, make 48.
+  assert.equal(olderEvents.length, 48);
   assert.deepEqual(
     selectedStories.slice(0, 2).map(({ lists: [first] }) => [first.name, first.timeline]),
     [

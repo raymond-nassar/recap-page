@@ -247,7 +247,9 @@ test('Onslaught authoring preserves all 74 positions ahead of Operation: Zero To
   assert.deepEqual(parseManifest(manifest).errors, []);
   assert.equal(manifest.lists.length, currentReadingCensus.sources);
   const position = manifest.lists.findIndex((entry) => entry.id === id);
-  assert.equal(manifest.lists[position + 1].id, 'operation-zero-tolerance');
+  // Heroes Reborn (1996) was later reviewed into the gap between the two (5.4.0).
+  assert.equal(manifest.lists[position + 1].id, 'heroes-reborn-1996-cbro');
+  assert.equal(manifest.lists[position + 2].id, 'operation-zero-tolerance');
   const { storylines, ...originalFields } = descriptionRevisions.undoEntry(manifest.lists[position]);
   assert.equal(storylines, true);
   assert.deepEqual(withoutDiscoveryTags(originalFields), packet.proposedManifest);
