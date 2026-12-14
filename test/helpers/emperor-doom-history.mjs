@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { copyFileSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import os from 'node:os';
@@ -18,6 +19,22 @@ const changes = new Map([
   ['moon-knight-reading-order', { insertAt: 94 }],
   ['namor-sub-mariner-reading-order', { replaceAt: 365, from: -1704765415 }],
 ]);
+// LF SHA-256 of each file's approved bytes after the change, as reviews 167f203f approved them.
+// A file absent here, such as a CBH checklist before its rebuild, maps back only from its
+// published bytes, so no unreviewed edit can disappear into the replay.
+const APPROVED = new Map([
+  ['src/data/orders/doctor-doom-primer.md', '698c5468ff6108dfea0d8c09ef07b3c4ad1e56faf399f9a7c06e49059a0f8987'],
+  ['scripts/data/cbh-packets/the-55-best-marvel-comics-of-the-1980s.json', 'd61893edf370f6d4a476d0f78e0ecdf683a5c90f08a881000ab1274abc52e64f'],
+  ['scripts/data/cbh-mappings/the-55-best-marvel-comics-of-the-1980s.json', '87d7757b854a54489de1470fd1ca68bbfb0f30011b409f312d01392a3ec37546'],
+  ['scripts/data/cbh-overlaps/the-55-best-marvel-comics-of-the-1980s.json', '807a7351b7cb14784a862fa02075d9653565d771f23d86ba1fbf2a59b5e6f4d1'],
+  ['scripts/data/cbh-packets/moon-knight-reading-order.json', '1b4ce90256724c6a86ad452e2a23ba1ff1510d2a8169dce91de7ffbcd3aa2848'],
+  ['scripts/data/cbh-mappings/moon-knight-reading-order.json', '342c170c88488ea67c4426936fdca970ea08ea515964bda14b249228ba0ef144'],
+  ['scripts/data/cbh-overlaps/moon-knight-reading-order.json', '39511fdda11a89c8d4c79b36a22a8aaf768335b2e0824cbf3a06d15a9ad8477b'],
+  ['scripts/data/cbh-packets/namor-sub-mariner-reading-order.json', '57a8f8a5de5b000944581494450759785a92492f9363cbc1de11feed536c1271'],
+  ['scripts/data/cbh-mappings/namor-sub-mariner-reading-order.json', 'b76ca7374526f18b3880603effcc348113b2903938142be94a47fc890519d3f6'],
+  ['scripts/data/cbh-overlaps/namor-sub-mariner-reading-order.json', '13d5835c60a4d6963590966cd89106cfa1bf6dd318dcee94ae79c9ed7fd56e41'],
+]);
+const lfSha256 = (text) => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
 const originals = new Map();
 function original(file) {
   if (!originals.has(file)) {
@@ -35,6 +52,13 @@ const priorCard = (id) => (catalogCards ??= new Map(JSON.parse(original('src/dat
   .lists.map((entry) => [entry.id, entry]))).get(id);
 const payloadFile = (id) => `src/data/${priorEntry(id).out}`;
 const priorIds = (id) => JSON.parse(original(payloadFile(id))).items.map(({ issueId }) => issueId);
+
+function publishedOrApproved(relative, text) {
+  const current = lfSha256(text);
+  assert.ok(current === lfSha256(original(relative)) || current === APPROVED.get(relative),
+    `${relative}: neither the published bytes nor the approved Emperor Doom change`);
+  return original(relative);
+}
 
 function afterIds(id) {
   const change = changes.get(id);
@@ -90,6 +114,11 @@ export function beforeEmperorDoomCatalogEntry(entry) {
   }
   assert.ok([prior.count, afterIds(entry.id).length].includes(entry.count),
     `${entry.id}: card count is not the approved Emperor Doom change`);
+  // Only Namor's slot was a placeholder; the other three insert a comic beside their gaps.
+  const placeholders = changes.get(entry.id).replaceAt == null ? [prior.placeholderCount]
+    : [prior.placeholderCount, prior.placeholderCount - 1];
+  assert.ok(placeholders.includes(entry.placeholderCount),
+    `${entry.id}: placeholder count is not the approved Emperor Doom change`);
   return restored;
 }
 
@@ -104,7 +133,7 @@ export function beforeEmperorDoomText(file, text) {
     if (relative === `src/data/orders/${id}.md`
       || ['cbh-packets', 'cbh-mappings', 'cbh-overlaps']
         .some((directory) => relative === `scripts/data/${directory}/${id}.json`)) {
-      return original(relative);
+      return publishedOrApproved(relative, text);
     }
   }
   if (relative === 'src/data/catalog.json') {
