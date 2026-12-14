@@ -6,9 +6,9 @@
   "sectionKind": "reading-blocks",
   "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
   "sourceLicense": null,
-  "generatedAt": "2026-12-14T07:58:04.653Z",
+  "generatedAt": "2026-12-14T15:36:18.636Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 56,
+  "count": 57,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
@@ -456,6 +456,42 @@
         },
         {
           "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Age of Apocalypse"
+    },
+    {
+      "issueId": 18797,
+      "title": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18797/tales_from_the_age_of_apocalypse_sinster_bloodlines_1997_1",
+      "seriesId": 3676,
+      "seriesName": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997)",
+      "onSale": "1997-12-01T00:00:00+0000",
+      "mu": "1997-12-01T00:00:00+0000",
+      "digitalId": 7090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/63d06b155b61a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Napolitano",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian K. Vaughan",
           "role": "writer"
         }
       ],

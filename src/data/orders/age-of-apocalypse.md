@@ -22,6 +22,7 @@ The [source ledger](../../../scripts/data/curated-source-ledgers/age-of-apocalyp
 ## Age of Apocalypse
 
 - [ ] [X-Men Chronicles (1995) #1 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1)
+- [ ] [Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/18797/tales_from_the_age_of_apocalypse_sinster_bloodlines_1997_1)
 - [ ] [X-Men Chronicles (1995) #2 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2)
 - [ ] [Blink (2001) #1 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/17870/blink_2001_1)
 - [ ] [Blink (2001) #2 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/17871/blink_2001_2)
@@ -72,6 +73,5 @@ These source references have no exact match in the recorded lookups. See the [ga
 
 | Source position | Source reference |
 | --- | --- |
-| 14 | Tales from the Age of Apocalypse: Sinister Bloodlines #1 (1997) |
 | 15 | Tales from the Age of Apocalypse #1 (1996) |
 | 17 | X-Man #-1 (1997) |
