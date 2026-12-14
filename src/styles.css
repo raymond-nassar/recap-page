@@ -101,6 +101,9 @@
   /* How far a card's "Source of" link reaches above and below its text so the link is a 44px target.
      Resolved where it is used, so 1em is the link's own text size. */
   --source-link-reach: calc((var(--target) - 1em) / 2);
+  /* How far a cover stand-in's second initial stops above the foot of its box, so its shadow is
+     drawn whole. Resolved where it is used, so 1em is the letter's own size. */
+  --initial-foot-room: .12em;
   /* See the note above `.wrap`. Two widths because "how wide may the page be" and "how wide may a
      line of text be" are different questions, and answering both with one number is what pinned
      the app to 940 on every display. */
@@ -3004,7 +3007,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   margin-block: calc(-1 * var(--space-3)) var(--space-3);
 }
 :is(.fallback, .tf, .of).cover-fallback.cover-fallback::before { align-items: flex-start; justify-content: flex-start; }
-:is(.fallback, .tf, .of).cover-fallback.cover-fallback::after { align-items: flex-end; justify-content: flex-end; line-height: 1; padding-block-end: .12em; }
+:is(.fallback, .tf, .of).cover-fallback.cover-fallback::after { align-items: flex-end; justify-content: flex-end; line-height: 1; padding-block-end: var(--initial-foot-room); }
 :is(.fallback, .tf, .of).cover-fallback.cover-fallback.one-initial::before { align-items: center; justify-content: center; }
 .fallback .fs, .tile .tf .s {
   grid-row: 1; margin-bottom: var(--space-3);
