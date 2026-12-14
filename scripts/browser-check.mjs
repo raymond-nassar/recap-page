@@ -24578,7 +24578,7 @@ async function galaRemovalUndo(page, t, kind) {
   await page.evaluate(() => { location.hash = '#/catalog'; });
   await page.waitForSelector('#catalog-q', { visible: true });
   await page.$eval('#catalog-q', (input) => {
-    input.value = 'Krakoa before Fall of the House of X';
+    input.value = 'Before the Fall';
     input.dispatchEvent(new Event('input', { bubbles: true }));
   });
   const add = '#catalog-results [data-story="list:krakoa-before-fall-of-the-house-of-x"] [data-act="import"]';
@@ -26120,7 +26120,7 @@ async function runLongCollectionNavigation(page, t) {
     // owner-selected Critic's Picks lists add six more to the current era. Weapon X, Hulk: Future
     // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era. The 5.4.0 event
     // lead-ups add four to Fresh Start (Thor, both Venom lists and Skrulls) and Eternals to the current era.
-    // The eleven 2020s lead-ups (5.4.0) add Krakoa before X of Swords to Fresh Start and ten to the current era.
+    // The eleven 2020s lead-ups (5.4.0) add The Road to X of Swords to Fresh Start and ten to the current era.
     for (const [key, count, last] of [
       ['fresh-start', 24, 'king-in-black'], ['current', 61, 'avengers-armageddon'],
       ['early-modern', 21, 'operation-zero-tolerance'],

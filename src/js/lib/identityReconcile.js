@@ -45,6 +45,7 @@ export function validateIdentityCorrections(entries, { viewerFor = appViewerFor 
     if (allowManyToOne !== undefined && allowManyToOne !== true) errors.push(`${where} has an invalid allowManyToOne.`);
     if (allowManyToOne && !sameEditionGroup) errors.push(`${where} authorizes merging without a sameEditionGroup.`);
     const mergeAllowed = allowManyToOne === true;
+    if (mergeAllowed && to < 0) errors.push(`${where} authorizes merging into a viewer-only record.`);
     const targetViewer = viewerNumber(appViewer ?? (to > 0 ? viewerFor(to) : null));
     if (typeof catalogId !== 'string' || !catalogId) errors.push(`${where} has no catalogId.`);
     if (!Number.isSafeInteger(from) || from === 0) errors.push(`${where} has an invalid from.`);
@@ -264,17 +265,17 @@ export function identityConflicts(state, { corrections = bundledCorrections, cat
 
 // Whether `after` holds a pair of usable checkmarks for one comic that `before` did not. A change
 // that would create one is refused whole, so nothing is written.
-export function addsIdentityConflict(before, after, options) {
+export function addsIdentityConflict(before, after, options, priorConflicts = new Set()) {
   const prior = identityConflicts(before, options);
-  for (const pair of identityConflicts(after, options)) if (!prior.has(pair)) return true;
+  for (const pair of identityConflicts(after, options)) if (!prior.has(pair) && !priorConflicts.has(pair)) return true;
   return false;
 }
 
 // The curated importer uses this before its first write, so a conflict cannot leave a list shell
-// behind. Tests exercise the same preflight with saved data held only in memory.
-export function guardIdentityImport(before, candidate, options) {
+// behind. Undo may also restore pairs that its removal hid, captured before that removal.
+export function guardIdentityImport(before, candidate, options, priorConflicts) {
   const next = reconcileIdentities(candidate, options);
-  return addsIdentityConflict(before, next, options)
+  return addsIdentityConflict(before, next, options, priorConflicts)
     ? { state: before, conflict: true }
     : { state: next, conflict: false };
 }

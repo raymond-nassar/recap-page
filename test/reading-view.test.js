@@ -16,6 +16,7 @@ import {
   setDeferred, isDeferred, listReadingProgress, deleteList, upNext,
 } from '../src/js/lib/model.js';
 import { Store, KEY } from '../src/js/storage.js';
+import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 import { DEFAULT_FILTER, READING_FILTERS } from '../src/js/lib/readingFilters.js';
 import { isLaunchable } from '../src/js/reader.js';
 import { eventReadingOrders, retainedEventReadingOrders } from '../src/data/eventReadingOrders.js';
@@ -2202,6 +2203,36 @@ function galaRemovalState() {
   }
   return setActive(state, 'list-a');
 }
+
+test('removal Undo preserves pre-existing conflicts and restores both removal kinds exactly', async () => {
+  for (const [catalogId, from, to, title, appViewer] of [
+    ['emma-frost-reading-order', -161133952, 115803, 'X-Men: Hellfire Gala (2023) #1'],
+    ['wolverine-reading-order', -1224479109, 16114, 'Cable & Deadpool #44'],
+    [null, viewerKey('9350'), 16114, 'Cable & Deadpool #44', '9350'],
+  ]) for (const kind of ['list', 'issue']) {
+    let state = createList(createEmptyState(), { id: 'source', name: 'Source', catalogId });
+    state = addIssuesToList(state, 'source', [{ issueId: from, title, appViewer }]).state;
+    state = createList(state, { id: 'mine', name: 'Mine' });
+    state = addIssuesToList(state, 'mine', [issue(to, title), issue(4, 'After')]).state;
+    state = markRead(markRead(state, from, true, 1700000000123), to, true, 1700000000456);
+    state = setListNote(state, 'mine', 'My saved list note');
+    state.lists.mine.collectedIn = { [to]: 'My book' };
+    state.lists.mine.deferredIssueIds = [to];
+    const h = removalHarness({ state: setActive(state, 'mine'), fullOpen: true });
+    try {
+      const before = h.state();
+      if (kind === 'list') await h.nodes.btnDeleteList.fire('click');
+      else removalAction(h, to).fire('click');
+      const noticeKey = kind === 'list' ? 'undo-delete' : 'undo-remove';
+      const offer = h.notices.get(noticeKey);
+      assert.ok(offer?.action);
+      offer.action.onClick();
+      assert.deepEqual(h.state(), before, `${kind} Undo preserves both conflicting records and the exact saved list`);
+      assert.equal(h.notices.has(noticeKey), false);
+      assert.match(h.calls.announce.at(-1), /is back/);
+    } finally { h.restore(); }
+  }
+});
 
 test('Gala removal Undo settles both buffer kinds, retains a failed save and restores canonical focus', async () => {
   for (const kind of ['list', 'issue']) {

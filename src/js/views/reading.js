@@ -20,7 +20,7 @@ import {
   OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, releaseDateLabel,
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
-import { guardIdentityImport } from '../lib/identityReconcile.js';
+import { guardIdentityImport, identityConflicts } from '../lib/identityReconcile.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
 import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
@@ -558,7 +558,10 @@ export function createReadingView({
       });
       if (!yes) return;
       const deleted = { list, index: getState().listOrder.indexOf(id), wasActive: getState().active === id };
-      const { ok } = updateState((state) => deleteList(state, id));
+      const { ok } = updateState((state) => {
+        deleted.priorConflicts = identityConflicts(state);
+        return deleteList(state, id);
+      });
       if (!ok) return;
       offerUndoDelete(deleted);
     });
@@ -647,7 +650,7 @@ export function createReadingView({
 
   function undoDelete() {
     if (!lastDeleted) return;
-    const { list, index, wasActive } = lastDeleted;
+    const { list, index, wasActive, priorConflicts } = lastDeleted;
     // Refuse both an exact ID collision and a catalog-equivalent list. Restoring either would make
     // navigation choose between two lists that claim the same source order.
     const blocker = getState().lists[list.id] ?? listForCatalogId(getState(), list.catalogId);
@@ -660,7 +663,7 @@ export function createReadingView({
     const { ok, state } = updateState((current) => {
       const next = restoreList(current, list, { index, active: wasActive });
       if (next === current) return current;
-      const guarded = guardIdentityImport(current, next);
+      const guarded = guardIdentityImport(current, next, undefined, priorConflicts);
       if (!guarded.conflict) restored = guarded.state.lists[list.id];
       return guarded.state;
     });
@@ -1607,6 +1610,7 @@ export function createReadingView({
       const next = removeFromList(current, listId, issueId);
       removed = {
         listId, issueId, index,
+        priorConflicts: identityConflicts(current),
         title: current.issues[issueId]?.title ?? `Issue ${issueId}`,
         collectedIn: list.collectedIn?.[issueId],
         deferred: isDeferred(current, listId, issueId),
@@ -1639,7 +1643,7 @@ export function createReadingView({
       if (!removalContextMatches(removed, current)) return current;
       const next = restoreRemovedIssue(current, removed.listId, removed.issueId, removed);
       if (next === current) return current;
-      const guarded = guardIdentityImport(current, next);
+      const guarded = guardIdentityImport(current, next, undefined, removed.priorConflicts);
       if (!guarded.conflict) restored = guarded.state.lists[removed.listId];
       return guarded.state;
     });

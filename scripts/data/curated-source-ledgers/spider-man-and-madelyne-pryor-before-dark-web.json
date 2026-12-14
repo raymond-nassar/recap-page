@@ -5,7 +5,7 @@
     "provider": "project-curated",
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/spider-man-dark-web/",
     "retrievedAt": "2026-12-12",
-    "boundary": "Project-curated selection from Comic Book Herald's Dark Web guide, section The Road to Dark Web, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries, with each printed range expanded. Mary Jane & Black Cat: Beyond (2022) #1, position 20, is read after Amazing Spider-Man (2018) #87, where the Spider-Man Beyond part of the Amazing Spider-Man guide, also retrieved 2026-12-12, places it. Hellions (2020) #5 and #6 at positions 25 and 26 and X-Men: Hellfire Gala (2022) #1 at position 47 are not repeated because other timeline lists already read them, and Hellions (2020) #15 at position 35 is read in Krakoa before Inferno. 48 exact issues are published.",
+    "boundary": "Project-curated selection from Comic Book Herald's Dark Web guide, section The Road to Dark Web, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries, with each printed range expanded. Mary Jane & Black Cat: Beyond (2022) #1, position 20, is read after Amazing Spider-Man (2018) #87, where the Spider-Man Beyond part of the Amazing Spider-Man guide, also retrieved 2026-12-12, places it. Hellions (2020) #5 and #6 at positions 25 and 26 and X-Men: Hellfire Gala (2022) #1 at position 47 are not repeated because other timeline lists already read them, and Hellions (2020) #15 at position 35 is read in The Road to X-Men Inferno. 48 exact issues are published.",
     "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
   },
   "counts": {
@@ -606,7 +606,7 @@
     {
       "sourcePosition": 35,
       "sourceRangeReference": "Hellions (2020) #15",
-      "reason": "Read in Krakoa before Inferno."
+      "reason": "Read in The Road to X-Men Inferno."
     },
     {
       "sourcePosition": 47,
@@ -619,7 +619,7 @@
       "reason": "Left out of the selection the coordinator approved on 2026-12-12."
     }
   ],
-  "ledgerDigest": "6cd38c344c32d5923e39ba6fc8bd9bb265d5299969f19ccff98c3d1281bf9d0c",
+  "ledgerDigest": "a911611d1f102733a3498cf772740153045cc80cad27f1a103b7abc61e9689a9",
   "relationshipReview": {
     "status": "approved",
     "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",

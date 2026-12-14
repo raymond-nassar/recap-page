@@ -7,7 +7,7 @@ import {
 } from '../src/js/lib/identityReconcile.js';
 import {
   addIssuesToList, createEmptyState, createList, deleteList, duplicateList, exportBackup, markRead, normalizeIssue,
-  setIssueNote, setIssueRating, setOverride, validateBackup,
+  setIssueNote, setIssueRating, setOverride, validateBackup, restoreList,
 } from '../src/js/lib/model.js';
 import { appViewerFor } from '../src/js/lib/marvelComicsApp.js';
 import { taggedViewer, viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
@@ -181,6 +181,47 @@ const galaSlots = [
 ];
 const GALA = 115803;
 const GALA_TITLE = 'X-Men: Hellfire Gala (2023) #1';
+
+test('removal Undo preserves pre-existing Gala, published-correction and viewer conflicts', () => {
+  for (const [catalogId, from, to, title, appViewer] of [
+    ['emma-frost-reading-order', -161133952, GALA, GALA_TITLE],
+    [WOLVERINE, OLD, PROVIDER, LEGACY_TITLE],
+    [null, viewerKey(VIEWER), PROVIDER, LEGACY_TITLE, VIEWER],
+  ]) {
+    let before = createList(createEmptyState(), { id: 'source', name: 'Source', catalogId });
+    before = addIssuesToList(before, 'source', [{ issueId: from, title, appViewer }]).state;
+    before = createList(before, { id: 'mine', name: 'Mine' });
+    before = addIssuesToList(before, 'mine', [{ issueId: to, title }, { issueId: 4, title: 'After' }]).state;
+    before = markRead(markRead(before, from, true, 1700000000123), to, true, 1700000000456);
+    before.lists.mine.collectedIn = { [to]: 'My book' };
+    before.lists.mine.deferredIssueIds = [to];
+    before.lists.mine.note = 'My saved list note';
+    const priorConflicts = identityConflicts(before);
+    assert.deepEqual([...priorConflicts], [`${from}|${to}`]);
+    assert.equal(reconcileIdentities(before), before);
+    const removed = deleteList(before, 'mine');
+    const candidate = restoreList(removed, before.lists.mine, { index: 1 });
+    assert.deepEqual(candidate, before);
+    assert.equal(guardIdentityImport(removed, candidate).conflict, true, 'an import gets no Undo exemption');
+    const restored = guardIdentityImport(removed, candidate, undefined, priorConflicts);
+    assert.equal(restored.conflict, false, 'Undo can put back the exact pair removal hid');
+    assert.deepEqual(restored.state, before, 'both saved values, positions and annotations survive exactly');
+  }
+});
+
+test('viewer-only many-to-one authorization is rejected before an untagged destination can be used', () => {
+  const to = viewerKey(VIEWER);
+  const entries = [OLD, -2345].map((from) => ({
+    ...corrections[0], from, to, appViewer: VIEWER,
+    sameEditionGroup: 'disposable-viewer-pair', allowManyToOne: true,
+  }));
+  const checked = validateIdentityCorrections(entries);
+  assert.equal(checked.ok, false);
+  assert.ok(checked.errors.some((error) => error.includes('viewer-only')));
+  const state = oldLibrary({ withCustom: false });
+  state.issues[to] = issue(to, 'An untagged saved record');
+  assert.equal(reconcileIdentities(state, { corrections: entries }), state);
+});
 
 function oldGalaLibrary(slots = galaSlots.slice(0, 1)) {
   const state = createEmptyState();

@@ -213,6 +213,36 @@ test('event lead-ups sit just before their events, keep their source positions a
   assert.doesNotMatch(fall, /Unresolved source positions|issues\/1821/);
 });
 
+test('lead-up names agree in discovery, payloads, checklists and the generated guide index', () => {
+  const manifest = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'curated-lists.json'), 'utf8'));
+  const index = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'rated-guide-index.json'), 'utf8'));
+  for (const [id, name] of [
+    ['krakoa-before-x-of-swords', 'The Road to X of Swords'],
+    ['avengers-before-heroes-reborn', 'Road to Heroes Reborn'],
+    ['doctor-strange-before-the-death-of-doctor-strange', 'Prelude to The Death of Doctor Strange'],
+    ['krakoa-before-inferno', 'The Road to X-Men Inferno'],
+    ['daredevil-before-devils-reign', "The Road to Devil's Reign"],
+    ['spider-man-and-madelyne-pryor-before-dark-web', 'The Road to Dark Web'],
+    ['spider-man-before-gang-war', 'The Road to Gang War'],
+    ['krakoa-before-fall-of-the-house-of-x', 'Before the Fall'],
+    ['blade-and-moon-knight-before-blood-hunt', 'The Road to Blood Hunt'],
+    ['doctor-doom-before-one-world-under-doom', 'The Road to One World Under Doom'],
+    ['venom-before-absolute-carnage', 'Road To Absolute Carnage'],
+  ]) {
+    const entry = catalog.lists.find((row) => row.id === id);
+    const source = manifest.lists.find((row) => row.id === id);
+    assert.equal(entry.name, name, `${id} discovery name`);
+    assert.equal(source.name, name, `${id} source name`);
+    assert.equal(JSON.parse(readFileSync(join(ROOT, 'src', 'data', entry.file), 'utf8')).name, name, `${id} saved-list name`);
+    assert.equal(readFileSync(join(ROOT, 'src', 'data', 'orders', source.sourceFile), 'utf8').split(/\r?\n/)[0],
+      `# ${name}: Issue-by-Issue Reading Checklist`, `${id} checklist heading`);
+    assert.equal(index.guides.find((row) => row[0] === id)[1], name, `${id} generated guide name`);
+  }
+  const darkWeb = readFileSync(join(ROOT, 'src', 'data', 'orders', 'spider-man-and-madelyne-pryor-before-dark-web.md'), 'utf8');
+  assert.ok(darkWeb.includes('The Road to X-Men Inferno'));
+  assert.ok(!darkWeb.includes('Krakoa before Inferno'));
+});
+
 // A ledger is the record its relationship review approves, so a payload that drifts from it, as the
 // Road ledger once did by holding 15 comics while the list published 16, would carry an approval for
 // a list nobody reads.

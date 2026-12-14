@@ -414,7 +414,7 @@
     {
       "sourcePosition": 6,
       "sourceRangeReference": "Avengers (2018) #32 and #45 (positions 6 to 7)",
-      "reason": "Read in Avengers before Heroes Reborn."
+      "reason": "Read in Road to Heroes Reborn."
     },
     {
       "sourcePosition": 35,
@@ -437,7 +437,7 @@
       "reason": "Read in Blood Hunt itself or after it."
     }
   ],
-  "ledgerDigest": "c37a6b9139ba64cc208fde7c8c4e8b21c1fe10e7ee351ce63af15ea6387210a5",
+  "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
   "relationshipReview": {
     "status": "approved",
     "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",

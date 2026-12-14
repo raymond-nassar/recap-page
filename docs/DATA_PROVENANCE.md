@@ -1857,6 +1857,7 @@ labels and deferred membership stay per list; two group identities in one list h
 Source metadata stays intact and moved source progress is removed in one save, without blending
 metadata. Repeated correction does not write again or resurrect cleared values. Both removal
 Undo paths settle their buffered identities before saving and retain the buffer on refusal.
+They preserve conflicts held before removal while still refusing newly introduced pairs.
 Reader restore and startup after complete or cloud restore use the same correction without
 rewriting signed backup data during validation. Other groups retain their previous refusal rule.
 No new prompt or saved-state format is added.
@@ -3186,7 +3187,7 @@ validator. Vendoring reads it only from that list's own ledger with an intact di
 the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
 provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1224-1262`).
 
-The first curated use is position 21 of Krakoa before Fall of the House of X, X-Men: Hellfire Gala
+The first curated use is position 21 of Before the Fall, X-Men: Hellfire Gala
 Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
 found nothing, and the provider answers HTTP 404 for marvel.com issue 114387 and its series 39211.
 On 2026-12-13 the owner named the comic and supplied its Marvel Comics app reader link in
@@ -4757,8 +4758,8 @@ publishes. Every comic resolved exactly by issue id against
 
 | List | Placed directly before | Source positions kept | Published |
 |---|---|---|---|
-| [Thor before War of the Realms](../src/data/orders/thor-before-war-of-the-realms.md) | Venom before Absolute Carnage, then War of the Realms | 1 to 51 | 51 |
-| [Venom before Absolute Carnage](../src/data/orders/venom-before-absolute-carnage.md) | War of the Realms | 1 to 18 | 18 |
+| [Thor before War of the Realms](../src/data/orders/thor-before-war-of-the-realms.md) | Road To Absolute Carnage, then War of the Realms | 1 to 51 | 51 |
+| [Road To Absolute Carnage](../src/data/orders/venom-before-absolute-carnage.md) | War of the Realms | 1 to 18 | 18 |
 | [Eternals before Judgment Day](../src/data/orders/eternals-before-judgment-day.md) | Judgment Day | 7 to 17 and 21 | 12 |
 | [Venom before King in Black](../src/data/orders/venom-before-king-in-black.md) | King in Black | 1, 2 and 4 to 26 | 25 |
 | [Uncanny Avengers before AXIS](../src/data/orders/uncanny-avengers-before-axis.md) | AXIS | 1 to 23 | 23 |
@@ -4835,17 +4836,17 @@ X lead-up's positions 21 and 22, described below.
 
 | List | Placed directly before | Source positions kept | Published |
 |---|---|---|---|
-| [Krakoa before X of Swords](../src/data/orders/krakoa-before-x-of-swords.md) | X-Men: X of Swords | 1 to 7 and 9 to 16 | 15 |
-| [Krakoa before Inferno](../src/data/orders/krakoa-before-inferno.md) | X-Men: Inferno | 1 to 6 and 8 | 7 |
-| [Krakoa before Fall of the House of X](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 29 positions from 1 to 146 | 29 |
-| [Daredevil before Devil's Reign](../src/data/orders/daredevil-before-devils-reign.md) | Devil's Reign | 14 to 50 | 37 |
-| [Avengers before Heroes Reborn](../src/data/orders/avengers-before-heroes-reborn.md) | Heroes Reborn | 7 to 12 and 21 to 45 | 31 |
-| [Doctor Strange before The Death of Doctor Strange](../src/data/orders/doctor-strange-before-the-death-of-doctor-strange.md) | The Death of Doctor Strange | 18 to 27 | 10 |
+| [The Road to X of Swords](../src/data/orders/krakoa-before-x-of-swords.md) | X-Men: X of Swords | 1 to 7 and 9 to 16 | 15 |
+| [The Road to X-Men Inferno](../src/data/orders/krakoa-before-inferno.md) | X-Men: Inferno | 1 to 6 and 8 | 7 |
+| [Before the Fall](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 29 positions from 1 to 146 | 29 |
+| [The Road to Devil's Reign](../src/data/orders/daredevil-before-devils-reign.md) | Devil's Reign | 14 to 50 | 37 |
+| [Road to Heroes Reborn](../src/data/orders/avengers-before-heroes-reborn.md) | Heroes Reborn | 7 to 12 and 21 to 45 | 31 |
+| [Prelude to The Death of Doctor Strange](../src/data/orders/doctor-strange-before-the-death-of-doctor-strange.md) | The Death of Doctor Strange | 18 to 27 | 10 |
 | [Guardians of the Galaxy before The Last Annihilation](../src/data/orders/guardians-of-the-galaxy-before-the-last-annihilation.md) | The Last Annihilation | 1 to 5 and 7 to 14 | 13 |
-| [Spider-Man and Madelyne Pryor before Dark Web](../src/data/orders/spider-man-and-madelyne-pryor-before-dark-web.md) | Dark Web | 1 to 24, 27 to 34, 36 to 46 and 48 to 52 | 48 |
-| [Spider-Man before Gang War](../src/data/orders/spider-man-before-gang-war.md) | Gang War | 11 to 20 | 10 |
-| [Blade and Moon Knight before Blood Hunt](../src/data/orders/blade-and-moon-knight-before-blood-hunt.md) | Blood Hunt | 8 to 34, 36 to 39 and 45 | 32 |
-| [Doctor Doom before One World Under Doom](../src/data/orders/doctor-doom-before-one-world-under-doom.md) | One World Under Doom | 1 to 3 and 5 | 4 |
+| [The Road to Dark Web](../src/data/orders/spider-man-and-madelyne-pryor-before-dark-web.md) | Dark Web | 1 to 24, 27 to 34, 36 to 46 and 48 to 52 | 48 |
+| [The Road to Gang War](../src/data/orders/spider-man-before-gang-war.md) | Gang War | 11 to 20 | 10 |
+| [The Road to Blood Hunt](../src/data/orders/blade-and-moon-knight-before-blood-hunt.md) | Blood Hunt | 8 to 34, 36 to 39 and 45 | 32 |
+| [The Road to One World Under Doom](../src/data/orders/doctor-doom-before-one-world-under-doom.md) | One World Under Doom | 1 to 3 and 5 | 4 |
 
 The eleven lists publish 236 comics and leave no source position open. Each sits in its
 event's year and repeats no comic another Modern Timeline list reads; the positions an event or an
@@ -4870,7 +4871,7 @@ the order it reads, so its positions are not ascending, and leaves out the four 
 #13, come from the same
 page's graphic novel reading order; its ledger records each row's own section.
 
-Three lists share comics with the owner's own guides: Krakoa before X of Swords and Avengers before
+Three lists share comics with the owner's own guides: The Road to X of Swords and Road to
 Heroes Reborn with the Namor guide, and the Guardians of the Galaxy lead-up with MCU Prep: Guardians
 of the Galaxy. All three are
 kept in both, and an independent stronger-model review on 2026-12-13 approved each decision, which

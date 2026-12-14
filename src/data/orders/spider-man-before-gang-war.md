@@ -1,4 +1,4 @@
-# Spider-Man before Gang War: Issue-by-Issue Reading Checklist
+# The Road to Gang War: Issue-by-Issue Reading Checklist
 
 Project-curated selection from [Comic Book Herald's Amazing Spider-Man guide](https://www.comicbookherald.com/amazing-spider-man-reading-order-modern-marvel-era/), section Zeb Wells and John Romita Jr on Amazing Spider-Man, retrieved 2026-12-12. Each source-occurrence number is the comic's position among that section's entries counted from The Amazing Spider-Man (2022) #19, with each printed range expanded. Positions 11 to 20 are #27 to #36. Positions 1 to 10 come earlier and are left out, #37 and #38 at positions 21 and 22 are not repeated because Gang War already reads them, and positions 23 to 29 belong to the event. 10 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 
