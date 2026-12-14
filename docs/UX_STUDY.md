@@ -111,7 +111,7 @@ Severity: 3, single-rater estimate
 Rationale: irreversible, affects data the reader curated by hand, and the inconsistency with
 restore makes the gap harder to anticipate
 Confidence: Observed
-Evidence: `src/js/views/reading.js:549-563`, `src/js/views/data.js:397-425`
+Evidence: `src/js/views/reading.js:550-567`, `src/js/views/data.js:397-425`
 Source: heuristic 3 sweep, code-only framing
 Impact: deletion is guarded only by a native `confirm()` and there is no undo afterwards. Read
 progress survives, because it is global, but the list name and its curated order do not. Restoring
@@ -796,7 +796,7 @@ Severity: 2, single-rater estimate
 Rationale: affects a control the reader is likely to set once and expect to keep, on every reload,
 though resetting to All is a safe default rather than a harmful one
 Confidence: Observed
-Evidence: `src/js/views/reading.js:185`, `src/js/lib/readingFilters.js:26-31`
+Evidence: `src/js/views/reading.js:186`, `src/js/lib/readingFilters.js:26-31`
 Source: Step 5 information architecture review, addressability
 Impact: the filter lives in a module-level variable initialised to `all` and is never persisted. A
 reader working through a long list with the Unread filter set loses it on every reload and silently

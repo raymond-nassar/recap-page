@@ -416,18 +416,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 499 pinned reading-order payloads under
+There are 502 pinned reading-order payloads under
 [`src/data/`](../src/data): 496 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 498 active files hold
-41,342 issue records covering 21,951 distinct tracked identities. The visible files hold 39,952 of those records;
+41,345 issue records covering 21,951 distinct tracked identities. The visible files hold 39,955 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,041
-records carry a cover URL and 31,878 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 498 active payloads, 34,046
+records carry a cover URL and 31,883 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -438,10 +438,10 @@ The key is `null` on every record, the vendoring script no longer writes it, and
 A further 41, 7,193 characters, were removed from the design mockups described below, which a
 first pass missed because it looked only at the files the catalog names.
 
-Of the visible records, 1,096 are unopenable placeholders for unresolved source positions and 317
+Of the visible records, 1,079 are unopenable placeholders for unresolved source positions and 317
 non-placeholder records lack optional provider metadata. Sparse records include upstream refusals,
 service-only viewer links and exact issue identities with absent optional fields but no recorded
-refusal. Those 1,413 gap positions affect 54 catalog entries: twenty-nine carry placeholders,
+refusal. Those 1,396 gap positions affect 52 catalog entries: twenty-seven carry placeholders,
 thirty-four carry empty records, and nine carry both kinds.
 One legacy item retains a placeholder flag alongside real identity and launch
 metadata, so it belongs to neither gap category. Placeholder
@@ -1208,7 +1208,7 @@ authored paths with 10, 12 and 4 stops from the curated manifest at
 `src/data/curated-lists.json:15270-15321`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:24929-25066`.
+`src/data/catalog.json:24931-25068`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -1674,8 +1674,8 @@ The [Emma Frost guide](https://www.comicbookherald.com/emma-frost-reading-order/
 The first cut explicitly identifies Emma's appearances; the broader collection contents remain
 evidence rather than a second reading sequence.
 
-The selected sequence preserves 802 whole-issue occurrences: 791 exact originals, two open
-metadata gaps and nine backward repeats. Its 793 canonical entries honor eleven explicit
+The selected sequence preserves 802 whole-issue occurrences: 792 exact originals, one open
+metadata gap and nine backward repeats. Its 793 canonical entries honor eleven explicit
 before, after, between or deferred-reading placements. The named original one-shots resolve
 from exact original-issue evidence, not a series-wide expansion. Generation X Ashcan Edition
 remains an unnumbered exclusion, and material from Generation X Collector's Preview is not
@@ -1690,21 +1690,25 @@ uses original issues rather than the supplied collection link. The Secret Empire
 pins Uncanny X-Men 15.Inh to issue 48673, whose metadata number is 15; no generic suffix removal
 is performed. Source labels and every correction remain in the ledger.
 
-[Issue #529](https://github.com/raymond-nassar/recap-page/issues/529) tracks Generation X Annual
-(1998) #1 and the ambiguous X-Men: Hellfire Gala (2023) #1 identity. The annual is absent from
-successful exact-year and broad-title searches; the Gala has two same-title, same-number
-provider candidates, and the source's Amazon link does not distinguish them. Neither is replaced
-by a neighboring year, a lower ID, or an availability
-assumption. Both remain visible negative-ID placeholders, and the guide is labeled `partial`
-and `other`.
+[Issue #529](https://github.com/raymond-nassar/recap-page/issues/529) retains Generation X Annual
+(1998) #1 as the remaining visible placeholder after successful exact-year and broad-title
+searches found no exact record. The owner selected the standard X-Men: Hellfire Gala (2023) #1
+for source position 788 in the
+[recorded decision](https://github.com/raymond-nassar/recap-page/issues/529#issuecomment-7679683415).
+Provider record 115803 replaces that slot alone, not the vertical Infinity edition 106802.
+The packet records the old gap and its exact transition; the original source ledger stays
+unchanged. The guide remains `partial` and `other`.
 
-The full source-library report covers 183 other orders: 69 partial relationships, two existing
-subsets and 112 without shared issues. All source-required shared comics remain. Metadata
-hydration reconstructs 417 pinned payloads and uses 374 fresh provider issue responses. Fifteen
+The original source-library report covered 183 other orders: 69 partial relationships, two existing
+subsets and 112 without shared issues. The renewed correction report covers 386 current source
+orders: 113 partial relationships, two existing subsets and 271 without shared issues.
+Independent review `review-gala-bd701c9a` approved every comparison. All source-required shared comics
+remain. Original metadata hydration reconstructed 417 pinned payloads and used 374 fresh provider
+issue responses; the correction reuses the genuine 115803 receipt recorded for Krakoa. Fifteen
 sparse pinned records regain titles and series names from separately pinned exact mapping
 facts, and one regains its issue-zero number. Reused files and supplemental fields have explicit
 hash provenance; reconstructed records are not fresh HTTP responses. No synopsis prose,
-artwork bytes, runtime dependency, origin or saved-state change is introduced.
+artwork bytes, runtime dependency, origin or saved-state format change is introduced.
 
 Emma's source-file fingerprints normalize CRLF to LF before hashing UTF-8 text so Windows
 and Linux verify the same committed content. The originally observed checkout-byte hashes
@@ -1808,7 +1812,7 @@ no editorial synopsis, comic image bytes, runtime dependency or saved-state form
 
 The [Hope Summers guide](https://www.comicbookherald.com/hope-summers-reading-order/) was
 retrieved on 2026-09-28. Its five selected sections contain 264 source positions and 261 canonical
-comic identities: 255 exact originals, six open metadata gaps and three backward repeats. The
+comic identities: 256 exact originals, five open metadata gaps and three backward repeats. The
 published Reading List contains the 261 canonical entries once each. The repeat ledger retains
 Cable (2008) #21, X-Men: Regenesis (2011) #1 and X-Men: The Onslaught Revelation (2021) #1 at
 their later source positions without duplicating any runtime row.
@@ -1820,18 +1824,43 @@ and Uncanny X-Force interleave. Jean Grey #1-6 remains the complete selected col
 does not infer an issue from the unnumbered 2022 Hellfire Gala collection pointer, and it does not
 fill Marauders #6 or Immortal X-Men #6.
 
-The six visible placeholders preserve X-Men: Hellfire Gala (2023) #1 and X-Men Unlimited Infinity
-Comic (2021) #101-105 at their exact source positions. The first remains ambiguous between two
-provider records, while a complete 47-record response for its Infinity Comic series contains only
-#100 among #100-105. No lower provider ID or adjacent issue was substituted. [Issue #563](https://github.com/raymond-nassar/recap-page/issues/563)
-is assigned to `raymond-nassar` and records the exact failed lookups. [Issue #562](https://github.com/raymond-nassar/recap-page/issues/562)
-records the guide scope and approvals.
+The five visible placeholders preserve X-Men Unlimited Infinity Comic (2021) #101-105 at their
+exact source positions. A complete 47-record response for its series contains only #100 among
+#100-105. No adjacent issue was substituted.
+[Issue #563](https://github.com/raymond-nassar/recap-page/issues/563) retains those failed lookups.
+Its [owner decision](https://github.com/raymond-nassar/recap-page/issues/563#issuecomment-7679683854)
+selects the standard X-Men: Hellfire Gala (2023) #1, provider 115803, for source position 241.
+Only that placeholder changes; the original source ledger and every other comic stay unchanged.
+[Issue #562](https://github.com/raymond-nassar/recap-page/issues/562) records the guide scope and approvals.
 
-The complete-library report compares all 188 other source orders. Seventeen partial relationships
+The original complete-library report compared all 188 other source orders. Seventeen partial relationships
 and two intentional existing subsets preserve every shared source-required comic; 169 comparisons
 have no shared issue. Nebula adds one verified none relationship and every earlier non-none
-shared-ID set is unchanged. The card is `partial` and `other`, credits and links Comic Book Herald,
-and introduces no source narrative, comic image bytes, runtime dependency or saved-state change.
+shared-ID set was unchanged. The renewed correction report covers 386 current source orders:
+35 partial relationships, two existing subsets and 349 with no shared issue. It binds Emma's
+corrected mapping as a peer; both directions share 104 comics. Independent review
+`review-gala-bd701c9a` approved every comparison. The card stays `partial` and `other` and credits Comic Book Herald.
+
+The independent source approvals for
+[Emma Frost](../scripts/data/cbh-source-ledgers/emma-frost-reading-order-identity-correction-v1/source-approval.txt)
+and [Hope Summers](../scripts/data/cbh-source-ledgers/hope-summers-reading-order-identity-correction-v1/source-approval.txt)
+are retained verbatim beside their approved gap-delta plans. Each plan binds its source approval's
+UTF-8 bytes with LF line endings, its relationship approval and its exact predecessor files.
+The reviewer used stronger-model authority, not owner approval.
+
+Both Gala corrections explicitly authorize a compatible merge to 115803 in the saved-identity
+table. Equal read timestamps, notes, ratings and availability overrides collapse; a value present
+on only one identity moves unchanged. Any differing value, including two timestamps on the same
+day, holds the entire group. An existing 115803 value has no priority. Exact reviewed source
+records permit renamed or copied lists and progress left after deletion. Positions, collection
+labels and deferred membership stay per list; two group identities in one list hold the group.
+Source metadata stays intact and moved source progress is removed in one save, without blending
+metadata. Repeated correction does not write again or resurrect cleared values. Both removal
+Undo paths settle their buffered identities before saving and retain the buffer on refusal.
+They preserve conflicts held before removal while still refusing newly introduced pairs.
+Reader restore and startup after complete or cloud restore use the same correction without
+rewriting signed backup data during validation. Other groups retain their previous refusal rule.
+No new prompt or saved-state format is added.
 
 ## Marvel Zombies source boundary
 
@@ -3151,8 +3180,30 @@ when it carries both a cover and credits, only when every field names exactly on
 URL and the wiki source is a pinned revision, and only when the cover is on the pinned host. A
 Grand Comics Database source, approved on 2026-11-16 and described below, may supply only the
 on-sale date and credits, never alongside a wiki source, and only values equal to its pinned record
-(`scripts/lib/owner-external-supplement.mjs:47-123`). The inventory refuses a supplement anywhere
-else (`scripts/lib/cbh-inventory.mjs:1379-1385`).
+(`scripts/lib/owner-external-supplement.mjs:47-123`). The inventory refuses a supplement on any
+other mapping row (`scripts/lib/cbh-inventory.mjs:1379-1385`). A curated list has no mapping, so
+since 2026-12-13 its reviewed source ledger row may carry the supplement instead, under the same
+validator. Vendoring reads it only from that list's own ledger with an intact digest, and only for
+the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
+provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1224-1262`).
+
+The first curated use is position 21 of Before the Fall, X-Men: Hellfire Gala
+Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
+found nothing, and the provider answers HTTP 404 for marvel.com issue 114387 and its series 39211.
+On 2026-12-13 the owner named the comic and supplied its Marvel Comics app reader link in
+[#1821](https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7675893341). The
+coordinator matched that exact title to marvel.com issue 114387 and recorded the match as its own,
+not the owner's, in
+[a later comment](https://github.com/raymond-nassar/recap-page/issues/1821#issuecomment-7677296812);
+the owner confirms it before delivery. The cover address comes from that issue's marvel.com page,
+after header-only requests, which read neither image, found the same two files on the page's host
+and the pinned host. The release date, August 14, 2023, and the writer, penciler and cover artist
+credits come from revision 11339234 of the Fandom page X-Men: Hellfire Gala Last Rites Infinity
+Comic Vol 1 1, retrieved on 2026-12-13. That revision leaves the page count blank, so the ledger
+records it as missing rather than guessed. The marvel.com page also names a digital comic number,
+which is not used, because a supplement never supplies an app link or availability (constraints 6
+and 7). The app link is the owner's reader link, viewer 23332, recorded as a maintainer-supplied
+pairing.
 
 The vendored item copies exactly those fields and adds `metadataSourceKind:
 "owner-external-supplement"`, a closed value recorded per comic. It still keeps `seriesId`,
@@ -3160,12 +3211,13 @@ The vendored item copies exactly those fields and adds `metadataSourceKind:
 owner-confirmed evidence kind, so the app still treats the comic as having no provider metadata and
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
-shape (`test/helpers/owner-delivery-contract.mjs:146-174`).
+shape (`test/helpers/owner-delivery-contract.mjs:146-174`). The Modern Timeline lead-up contract
+holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:265-273`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
 provider record after import and reload (`src/js/lib/model.js:266-268`,
-`src/js/views/reading.js:70-73`, `src/js/views/reading.js:84-95`). It keeps `metadataSourceKind` the
+`src/js/views/reading.js:71-74`, `src/js/views/reading.js:85-96`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
@@ -4706,15 +4758,15 @@ publishes. Every comic resolved exactly by issue id against
 
 | List | Placed directly before | Source positions kept | Published |
 |---|---|---|---|
-| [Thor before War of the Realms](../src/data/orders/thor-before-war-of-the-realms.md) | Venom before Absolute Carnage, then War of the Realms | 1 to 51 | 51 |
-| [Venom before Absolute Carnage](../src/data/orders/venom-before-absolute-carnage.md) | War of the Realms | 1 to 18 | 18 |
+| [Thor before War of the Realms](../src/data/orders/thor-before-war-of-the-realms.md) | Road To Absolute Carnage, then War of the Realms | 1 to 51 | 51 |
+| [Road To Absolute Carnage](../src/data/orders/venom-before-absolute-carnage.md) | War of the Realms | 1 to 18 | 18 |
 | [Eternals before Judgment Day](../src/data/orders/eternals-before-judgment-day.md) | Judgment Day | 7 to 17 and 21 | 12 |
 | [Venom before King in Black](../src/data/orders/venom-before-king-in-black.md) | King in Black | 1, 2 and 4 to 26 | 25 |
 | [Uncanny Avengers before AXIS](../src/data/orders/uncanny-avengers-before-axis.md) | AXIS | 1 to 23 | 23 |
-| [Hercules before Chaos War](../src/data/orders/hercules-before-chaos-war.md) | Chaos War | 13 to 44, with 38 open | 31 |
+| [Hercules before Chaos War](../src/data/orders/hercules-before-chaos-war.md) | Chaos War | 13 to 44 | 32 |
 | [Skrulls before Empyre](../src/data/orders/skrulls-before-empyre.md) | Empyre | 44 to 49 | 6 |
 
-The seven lists publish 166 exact comics, and one source position is an open gap. Each list sits
+The seven lists publish 167 exact comics and leave no source position open. Each list sits
 in its event's year and repeats no comic another Modern Timeline list reads, so positions an event
 or an earlier list already covers are left out and named in that checklist's introduction. Thor's
 lead-up comes before the Venom one because Venom (2018) #13 to #15 are read inside War of the Realms.
@@ -4746,9 +4798,16 @@ Position 38 of the Hercules section is printed as "Siege Of Olympus Prologue". T
 has no comic by that name. An authorized Grand Comics Database lookup on 2026-12-12 found no series by
 that name, and its only near match is the Assault on New Olympus Prologue (2010) #1 one-shot,
 [record 690447](https://www.comics.org/issue/690447/). These facts come from the Grand Comics Database
-under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The position is kept as an explicit gap, and
-[#1814](https://github.com/raymond-nassar/recap-page/issues/1814), assigned to the owner, records the
-failed lookups and asks which comic it means. Incredible Hercules (2008) #116, position 12, is read
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The position was kept as an
+explicit gap in [#1814](https://github.com/raymond-nassar/recap-page/issues/1814), assigned to the
+owner, which records the failed lookups. On 2026-12-13
+[the owner chose](https://github.com/raymond-nassar/recap-page/issues/1814#issuecomment-7679197870)
+Assault on New Olympus Prologue (2009) #1, which the metadata provider lists as
+[issue 29277](https://marvel.emreparker.com/v1/issues/29277), retrieved on 2026-12-13, and the
+checklist reads it at position 38, between Incredible Hercules #141 and Hercules: Fall of an Avenger
+#1. Its earlier on-sale date, 2009-11-04, does not move it, because the list keeps the source's order.
+[The Hercules ledger](../scripts/data/curated-source-ledgers/hercules-before-chaos-war.json) records
+the decision and the gap it replaced. Incredible Hercules (2008) #116, position 12, is read
 in the After World War Hulk storyline and is not repeated.
 
 Uncanny Avengers #1 to #23 are also all in the owner's Age of Apocalypse guide. The owner chose to
@@ -4772,23 +4831,24 @@ route: its checklist under `src/data/orders` names the Comic Book Herald page an
 order from, and keeps that section's position number for every comic it publishes. Section names were
 checked on the live pages on 2026-12-13 and are written as the pages print them, with the repository's
 straight apostrophe. Every comic resolved exactly by issue id against
-[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12.
+[the metadata provider](https://marvel.emreparker.com/v1), retrieved on 2026-12-12, except the Fall of
+X lead-up's positions 21 and 22, described below.
 
 | List | Placed directly before | Source positions kept | Published |
 |---|---|---|---|
-| [Krakoa before X of Swords](../src/data/orders/krakoa-before-x-of-swords.md) | X-Men: X of Swords | 1 to 7 and 9 to 16 | 15 |
-| [Krakoa before Inferno](../src/data/orders/krakoa-before-inferno.md) | X-Men: Inferno | 1 to 6 and 8 | 7 |
-| [Krakoa before Fall of the House of X](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 27 positions from 1 to 146, with 21 and 22 open | 27 |
-| [Daredevil before Devil's Reign](../src/data/orders/daredevil-before-devils-reign.md) | Devil's Reign | 14 to 50 | 37 |
-| [Avengers before Heroes Reborn](../src/data/orders/avengers-before-heroes-reborn.md) | Heroes Reborn | 7 to 12 and 21 to 45 | 31 |
-| [Doctor Strange before The Death of Doctor Strange](../src/data/orders/doctor-strange-before-the-death-of-doctor-strange.md) | The Death of Doctor Strange | 18 to 27 | 10 |
+| [The Road to X of Swords](../src/data/orders/krakoa-before-x-of-swords.md) | X-Men: X of Swords | 1 to 7 and 9 to 16 | 15 |
+| [The Road to X-Men Inferno](../src/data/orders/krakoa-before-inferno.md) | X-Men: Inferno | 1 to 6 and 8 | 7 |
+| [Before the Fall](../src/data/orders/krakoa-before-fall-of-the-house-of-x.md) | Fall of the House of X & Rise of the Powers of X | 29 positions from 1 to 146 | 29 |
+| [The Road to Devil's Reign](../src/data/orders/daredevil-before-devils-reign.md) | Devil's Reign | 14 to 50 | 37 |
+| [Road to Heroes Reborn](../src/data/orders/avengers-before-heroes-reborn.md) | Heroes Reborn | 7 to 12 and 21 to 45 | 31 |
+| [Prelude to The Death of Doctor Strange](../src/data/orders/doctor-strange-before-the-death-of-doctor-strange.md) | The Death of Doctor Strange | 18 to 27 | 10 |
 | [Guardians of the Galaxy before The Last Annihilation](../src/data/orders/guardians-of-the-galaxy-before-the-last-annihilation.md) | The Last Annihilation | 1 to 5 and 7 to 14 | 13 |
-| [Spider-Man and Madelyne Pryor before Dark Web](../src/data/orders/spider-man-and-madelyne-pryor-before-dark-web.md) | Dark Web | 1 to 24, 27 to 34, 36 to 46 and 48 to 52 | 48 |
-| [Spider-Man before Gang War](../src/data/orders/spider-man-before-gang-war.md) | Gang War | 11 to 20 | 10 |
-| [Blade and Moon Knight before Blood Hunt](../src/data/orders/blade-and-moon-knight-before-blood-hunt.md) | Blood Hunt | 8 to 34, 36 to 39 and 45 | 32 |
-| [Doctor Doom before One World Under Doom](../src/data/orders/doctor-doom-before-one-world-under-doom.md) | One World Under Doom | 1 to 3 and 5 | 4 |
+| [The Road to Dark Web](../src/data/orders/spider-man-and-madelyne-pryor-before-dark-web.md) | Dark Web | 1 to 24, 27 to 34, 36 to 46 and 48 to 52 | 48 |
+| [The Road to Gang War](../src/data/orders/spider-man-before-gang-war.md) | Gang War | 11 to 20 | 10 |
+| [The Road to Blood Hunt](../src/data/orders/blade-and-moon-knight-before-blood-hunt.md) | Blood Hunt | 8 to 34, 36 to 39 and 45 | 32 |
+| [The Road to One World Under Doom](../src/data/orders/doctor-doom-before-one-world-under-doom.md) | One World Under Doom | 1 to 3 and 5 | 4 |
 
-The eleven lists publish 234 exact comics, and two source positions are open gaps. Each sits in its
+The eleven lists publish 236 comics and leave no source position open. Each sits in its
 event's year and repeats no comic another Modern Timeline list reads; the positions an event or an
 earlier list already covers are left out and named in that checklist's introduction. Where two events
 share one run, each takes the part that leads into it: Hellions (2020) #15 is read before Inferno, and
@@ -4797,16 +4857,21 @@ Avengers (2018) #32 and #45 before Heroes Reborn rather than Blood Hunt.
 The Death of Doctor Strange page gives no road to the event. Its lead-up is a contextual catch-up from
 section VIII of the Comic Book Herald Doctor Strange guide: Doctor Strange (2018) #18 to #20, the
 2019 Annual and Dr. Strange (2019) #1 to #6. It is not a recommended build-up. The Fall of X lead-up is a trim of the page's
-much larger checklist. Its positions 21 and 22, the two Hellfire Gala 2023 entries, have no single
-exact metadata record and are kept as explicit gaps in
-[#1821](https://github.com/raymond-nassar/recap-page/issues/1821), which also points to
+much larger checklist. Its positions 21 and 22, the two Hellfire Gala 2023 entries, were open gaps
+until the owner resolved them in [#1821](https://github.com/raymond-nassar/recap-page/issues/1821) on
+2026-12-13. Position 22 is the standard X-Men: Hellfire Gala (2023) #1, provider record 115803, which
+the owner chose over its vertical Infinity Comics edition, 106802. Position 21 is the Last Rites
+Infinity Comic, an owner-confirmed comic whose details come from the owner-approved external
+supplement described earlier. Separate owner decisions also select the standard comic for Emma
+Frost and Hope Summers, as recorded in their source-boundary sections above. Their remaining
+gaps stay with [#529](https://github.com/raymond-nassar/recap-page/issues/529) and
 [#563](https://github.com/raymond-nassar/recap-page/issues/563). Dark Web follows the page's road in
 the order it reads, so its positions are not ascending, and leaves out the four Amazing Spider-Man
 (2018) .BEY specials. Blood Hunt names its page's road section, and five of its 32 comics, Doctor Strange (2023) #11 to #14 and Avengers (2023)
 #13, come from the same
 page's graphic novel reading order; its ledger records each row's own section.
 
-Three lists share comics with the owner's own guides: Krakoa before X of Swords and Avengers before
+Three lists share comics with the owner's own guides: The Road to X of Swords and Road to
 Heroes Reborn with the Namor guide, and the Guardians of the Galaxy lead-up with MCU Prep: Guardians
 of the Galaxy. All three are
 kept in both, and an independent stronger-model review on 2026-12-13 approved each decision, which

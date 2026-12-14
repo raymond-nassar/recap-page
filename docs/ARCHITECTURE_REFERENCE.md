@@ -300,7 +300,7 @@ reused when nothing changed, while the full order is skipped entirely when its c
 Focus is captured before a rebuild and restored by identity afterwards, at
 `src/js/views/reading.js:929`, which is what keeps the keyboard where the reader left it. The row list is
 committed by moving nodes rather than replacing the container, at
-`src/js/views/reading.js:54-62`.
+`src/js/views/reading.js:55-63`.
 
 **Background updates use the same path.** Hydration calls `update` at `src/js/hydrate.js:59`.
 Not every state replacement goes through that method, though: boot loads state through `Store.load`

@@ -84,10 +84,10 @@
   "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-    "reviewedAt": "2026-12-13T12:46:28Z",
+    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewedAt": "2026-12-14T02:03:07Z",
     "report": {
       "candidateId": "doctor-doom-before-one-world-under-doom",
       "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
@@ -3101,13 +3101,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "fantastic-four-reading-order",
@@ -3120,13 +3120,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3137,13 +3137,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
+        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T12:46:28Z"
+        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "reviewedAt": "2026-12-14T02:03:07Z"
       }
     ],
     "dispositions": [
@@ -3159,9 +3159,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
         "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
       },
@@ -3177,9 +3177,9 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
         "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
       },
@@ -3193,13 +3193,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent review-2020s-cce51ef7",
-        "reviewedAt": "2026-12-13T12:46:28Z",
-        "rationale": "Doctor Doom before One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewedAt": "2026-12-14T02:03:07Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
         "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
       }
     ],
-    "approvalDigest": "327f1d0e396efa96a7ffedc0bb37498d52889171c83638fb0acc99aff5f9e40c"
+    "approvalDigest": "253b65982c11e7718429ebd82be757b0791b10134454b5c65f332a0f28997c5a"
   }
 }

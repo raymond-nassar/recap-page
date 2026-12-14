@@ -1514,13 +1514,13 @@
     "fp": "8b1350d747d08b62",
     "head": "export const KEY = 'mrt.state.v2';"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-herald-source|docs/MAINTAINING.md:663|0": {
-    "anchor": "docs/MAINTAINING.md:663",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-herald-source|docs/MAINTAINING.md:676|0": {
+    "anchor": "docs/MAINTAINING.md:676",
     "fp": "e68c1d5b4a58f20e",
     "head": "## Build a Comic Book Herald packet"
   },
-  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-reading-orders-source-within-a|docs/MAINTAINING.md:840|0": {
-    "anchor": "docs/MAINTAINING.md:840",
+  ".github/skills/new-reading-list/SKILL.md|classify-the-request-before-authoring#actual-comic-book-reading-orders-source-within-a|docs/MAINTAINING.md:853|0": {
+    "anchor": "docs/MAINTAINING.md:853",
     "fp": "d8181dc2cde63c63",
     "head": "## Build a Comic Book Reading Orders historical event packet"
   },
@@ -1559,8 +1559,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:1997|0": {
-    "anchor": "docs/MAINTAINING.md:1997",
+  ".github/skills/new-reading-list/SKILL.md|preserve-the-source-while-preparing-delivery|docs/MAINTAINING.md:2010|0": {
+    "anchor": "docs/MAINTAINING.md:2010",
     "fp": "bc5ae9fc4df20cc3",
     "head": "## Place a new reading list in a Universe"
   },
@@ -1594,8 +1594,8 @@
     "fp": "6fde7f377cd6f228",
     "head": "Finish reads GitHub; it never requests a merge. It requires an actual merge event and the published"
   },
-  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1160-1166|0": {
-    "anchor": "docs/MAINTAINING.md:1160-1166",
+  ".github/skills/prepare-release/SKILL.md|classify-the-request|docs/MAINTAINING.md:1173-1179|0": {
+    "anchor": "docs/MAINTAINING.md:1173-1179",
     "fp": "69038f7c150c0982",
     "head": "## Cutting a release"
   },
@@ -2044,8 +2044,8 @@
     "fp": "c25557f274159486",
     "head": "function doneContext(listId, issueId, state = getState(), surface = 'hero') {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:54-62|0": {
-    "anchor": "src/js/views/reading.js:54-62",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:55-63|0": {
+    "anchor": "src/js/views/reading.js:55-63",
     "fp": "2ce9cb5e784ef76c",
     "head": "export function commitRows(container, desired) {"
   },
@@ -5929,9 +5929,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:24-162|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:24-162",
-    "fp": "19539d81e2e42fe6",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:24-163|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:24-163",
+    "fp": "5f45e862d481f797",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
@@ -5974,6 +5974,11 @@
     "fp": "e072367714219cf6",
     "head": "export function validateOwnerExternalSupplement(row, label = `Source position ${row?.sourcePosition}"
   },
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|scripts/vendor-orders.mjs:1224-1262|0": {
+    "anchor": "scripts/vendor-orders.mjs:1224-1262",
+    "fp": "299b58da37a23cf6",
+    "head": "export function curatedLedgerSupplements(orderId, ledger, entries) {"
+  },
   "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/lib/model.js:266-268|0": {
     "anchor": "src/js/lib/model.js:266-268",
     "fp": "9e30991e28d2bcea",
@@ -5984,13 +5989,13 @@
     "fp": "b285310487218f52",
     "head": "// as the closed value, so a hand-edited backup cannot make the app credit an unknown source."
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/views/reading.js:70-73|0": {
-    "anchor": "src/js/views/reading.js:70-73",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/views/reading.js:71-74|0": {
+    "anchor": "src/js/views/reading.js:71-74",
     "fp": "62be5c4ee7079332",
     "head": "if (item?.detailsRefused && item?.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/views/reading.js:84-95|0": {
-    "anchor": "src/js/views/reading.js:84-95",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/views/reading.js:85-96|0": {
+    "anchor": "src/js/views/reading.js:85-96",
     "fp": "1894fdf77af94db4",
     "head": "'owner-confirmed': {"
   },
@@ -5998,6 +6003,11 @@
     "anchor": "test/helpers/owner-delivery-contract.mjs:146-174",
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
+  },
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:265-273|0": {
+    "anchor": "test/modern-timeline.test.js:265-273",
+    "fp": "3e2554c968053418",
+    "head": "for (const row of ledger.sourceRows) {"
   },
   "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/lib/owner-guide.mjs:899-921|0": {
     "anchor": "scripts/lib/owner-guide.mjs:899-921",
@@ -6049,8 +6059,8 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:24929-25066|0": {
-    "anchor": "src/data/catalog.json:24929-25066",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:24931-25068|0": {
+    "anchor": "src/data/catalog.json:24931-25068",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
@@ -6064,8 +6074,8 @@
     "fp": "42086f8a6620293c",
     "head": "description: detailsHint(issue),"
   },
-  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:113-122|0": {
-    "anchor": "src/js/views/reading.js:113-122",
+  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:114-123|0": {
+    "anchor": "src/js/views/reading.js:114-123",
     "fp": "43630e5cc1345381",
     "head": "// #1789: story summaries are no longer loaded, so the description slot holds only the reason a comi"
   },
@@ -6404,8 +6414,8 @@
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
-  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:437-440|0": {
-    "anchor": "src/js/views/reading.js:437-440",
+  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:438-441|0": {
+    "anchor": "src/js/views/reading.js:438-441",
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
@@ -6669,14 +6679,14 @@
     "fp": "38cfb1c5d0e1620d",
     "head": "// `report` is where a failure is written. This used to be alert(), which was the only path in"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:524-532|0": {
-    "anchor": "src/js/views/reading.js:524-532",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:525-533|0": {
+    "anchor": "src/js/views/reading.js:525-533",
     "fp": "b88dc597b86a6fbe",
     "head": "$('#btn-rename-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:549-563|0": {
-    "anchor": "src/js/views/reading.js:549-563",
-    "fp": "355fcaaa3ff55b6c",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:550-567|0": {
+    "anchor": "src/js/views/reading.js:550-567",
+    "fp": "02aaea237aeb98b8",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
   "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/shared/feedback.js:308-331|0": {
@@ -6689,9 +6699,9 @@
     "fp": "3b6c0c221341c6b6",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:549-563|0": {
-    "anchor": "src/js/views/reading.js:549-563",
-    "fp": "355fcaaa3ff55b6c",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:550-567|0": {
+    "anchor": "src/js/views/reading.js:550-567",
+    "fp": "02aaea237aeb98b8",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
   "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1518-1529|0": {
@@ -6719,8 +6729,8 @@
     "fp": "4bb7c1d38dd9fdea",
     "head": "export const READING_FILTERS = ["
   },
-  "docs/UX_STUDY.md|ux-i-002-the-filter-selection-resets-on-every-re|src/js/views/reading.js:185|0": {
-    "anchor": "src/js/views/reading.js:185",
+  "docs/UX_STUDY.md|ux-i-002-the-filter-selection-resets-on-every-re|src/js/views/reading.js:186|0": {
+    "anchor": "src/js/views/reading.js:186",
     "fp": "b7554b1d675a5f56",
     "head": "let filter = DEFAULT_FILTER;"
   },
