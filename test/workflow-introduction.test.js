@@ -83,9 +83,10 @@ test('the project home and README distinguish shared progress and manual reading
   // elsewhere. The README keeps those explanations.
   const copy = text(readme);
   assert.match(copy, /(?:not|isn't) detected automatically|does not detect (?:it|your reading)/i);
-  assert.match(copy, /December 7, 2026/);
+  // #1785: Marvel Unlimited reading has ended, so the README describes only where Read opens now.
+  assert.doesNotMatch(copy, /December 7, 2026|Marvel Unlimited/);
   assert.match(copy, /When a comic has a Marvel Comics app link, Read opens that link in the Marvel Comics app or in your browser\./);
-  assert.match(copy, /From that date, Read opens the general Marvel Comics website for those comics, not a link to a single comic\./);
+  assert.match(copy, /For other comics, Read opens the general Marvel Comics website, not a link to a single comic\./);
   assert.match(copy, /Each installation saves separately|No automatic device sync/);
   assert.match(copy, /offline comic reading|(?:does not )?include offline comics/);
   assert.doesNotMatch(text(page), /December 7, 2026|Marvel's FAQ/);

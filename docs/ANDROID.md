@@ -63,10 +63,6 @@ summary loaded in this session, shown in full. With cover art off, the
 cover's stand-in takes the same place and size. A short split-screen window keeps the details card
 with **Open in Marvel app** first.
 **Skip, links and more** contains **Skip for now** and the external comic page.
-**Trouble opening this comic?** contains the full Unlimited status and reader-link help. The
-Marvel Unlimited record and the comic's position in the list appear in its details, not on the
-reading card. An active temporary-link warning stays
-visible outside that disclosure, and editing still requires a matching saved comic.
 
 Search leads with one box and its result scopes, with **Import a Reading List** and **Add a comic by
 hand** beneath **Browse by**. An empty search offers **Add an issue by hand** directly. Settings put **Download backup** and restore first,
@@ -81,23 +77,13 @@ Touch navigation keeps screen-reader heading focus without a focus rectangle. Ke
 stays visible. Wider Android windows keep inline list actions and the full breadcrumb trail.
 These phone navigation controls do not change desktop layout or saved data.
 
-### Browser reading links and the December 7 switch
+### Browser reading links
 
-**Read** opens the isolated local launcher immediately, after synchronously selecting its
-destination from the device's local clock. Before December 7, 2026, a known digital issue ID
-opens the exact Marvel Unlimited web comic in an installed browser. If no digital issue ID is recorded and
-metadata lookup was already refused for an exact matching Marvel issue page, it opens that page
-in a browser without another lookup. Otherwise, a missing digital issue ID is requested from the
-configured metadata service.
-
-The metadata lookup has an eight-second timeout. Invalid results and failed requests show an
-explanation and keep a comic-details fallback, not a guessed reader link.
-
-From the local start of December 7, Read opens the general Marvel Comics website without a
-reader-link lookup. It is not a single-comic link. The destination choice lives in one shared
-helper so a separately verified future update can use new comic links without changing saved data.
-The clock is not checked over the network. Marvel Unlimited app dispatch and Bifrost requests
-have been removed.
+**Read** opens the isolated local launcher immediately. A comic with a Marvel Comics app link opens
+that link; any other comic opens the general Marvel Comics website without a reader-link lookup. It
+is not a single-comic link. The destination choice lives in one shared helper so a separately
+verified future update can use new comic links without changing saved data. Marvel Unlimited app
+dispatch and Bifrost requests have been removed.
 
 Both destinations use the device's default browser when it is a verified browser, and ask only
 when there is no verified default and several are installed. It does not send the fallback to an
