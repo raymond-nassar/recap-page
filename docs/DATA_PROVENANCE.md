@@ -1033,7 +1033,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1481-1485`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1493-1497`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1077,7 +1077,7 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:774` and the issue-details view at
+interface in the reading hero at `src/js/views/reading.js:782` and the issue-details view at
 `src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:113-122`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
