@@ -1,4 +1,4 @@
-# Avengers before Heroes Reborn: Issue-by-Issue Reading Checklist
+# Road to Heroes Reborn: Issue-by-Issue Reading Checklist
 
 Project-curated selection from [Comic Book Herald's Heroes Reborn guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/heroes-reborn-2021/), section Road to Heroes Reborn, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries, Avengers (2018) #1 to #45. Positions 1 to 6 and 13 to 20 are not repeated because other timeline lists already read them. Positions 7 to 12 and 21 to 45 are kept. 31 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 

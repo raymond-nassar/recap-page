@@ -1,6 +1,6 @@
 # Hercules before Chaos War: Issue-by-Issue Reading Checklist
 
-Project-curated selection from [Comic Book Herald's Hercules guide](https://www.comicbookherald.com/hercules-marvel-reading-order/), section The Incredible Hercules, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries, with each printed range expanded. Positions 1 to 12, Incredible Hulk #106 to #112, Incredible Hercules #113 to #116 and Hulk vs. Hercules, are not repeated because the World War Hulk lists on the timeline already read that part of the story. Positions 13 to 44 run from Incredible Hercules #117 to Heroic Age: Prince of Power #4. Position 38 is an open gap. 31 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
+Project-curated selection from [Comic Book Herald's Hercules guide](https://www.comicbookherald.com/hercules-marvel-reading-order/), section The Incredible Hercules, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries, with each printed range expanded. Positions 1 to 12, Incredible Hulk #106 to #112, Incredible Hercules #113 to #116 and Hulk vs. Hercules, are not repeated because the World War Hulk lists on the timeline already read that part of the story. Positions 13 to 44 run from Incredible Hercules #117 to Heroic Age: Prince of Power #4. 32 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 
 - [ ] [Incredible Hercules (2008) #117 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/21175/incredible_hercules_2008_117)
 - [ ] [Incredible Hercules (2008) #118 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/21324/incredible_hercules_2008_118)
@@ -27,17 +27,10 @@ Project-curated selection from [Comic Book Herald's Hercules guide](https://www.
 - [ ] [Incredible Hercules (2008) #139 <!-- mrt:source-occurrence=35 -->](https://www.marvel.com/comics/issue/25439/incredible_hercules_2008_139)
 - [ ] [Incredible Hercules (2008) #140 <!-- mrt:source-occurrence=36 -->](https://www.marvel.com/comics/issue/25440/incredible_hercules_2008_140)
 - [ ] [Incredible Hercules (2008) #141 <!-- mrt:source-occurrence=37 -->](https://www.marvel.com/comics/issue/28315/incredible_hercules_2008_141)
+- [ ] [Assault on New Olympus Prologue One-Shot (2009) #1 <!-- mrt:source-occurrence=38 -->](https://www.marvel.com/comics/issue/29277/assault_on_new_olympus_prologue_one-shot_2009_1)
 - [ ] [Hercules: Fall of an Avenger (2010) #1 <!-- mrt:source-occurrence=39 -->](https://www.marvel.com/comics/issue/30722/hercules_fall_of_an_avenger_2010_1)
 - [ ] [Hercules: Fall of an Avenger (2010) #2 <!-- mrt:source-occurrence=40 -->](https://www.marvel.com/comics/issue/30723/hercules_fall_of_an_avenger_2010_2)
 - [ ] [Heroic Age: Prince of Power (2010) #1 <!-- mrt:source-occurrence=41 -->](https://www.marvel.com/comics/issue/32961/heroic_age_prince_of_power_2010_1)
 - [ ] [Heroic Age: Prince of Power (2010) #2 <!-- mrt:source-occurrence=42 -->](https://www.marvel.com/comics/issue/32962/heroic_age_prince_of_power_2010_2)
 - [ ] [Heroic Age: Prince of Power (2010) #3 <!-- mrt:source-occurrence=43 -->](https://www.marvel.com/comics/issue/32965/heroic_age_prince_of_power_2010_3)
 - [ ] [Heroic Age: Prince of Power (2010) #4 <!-- mrt:source-occurrence=44 -->](https://www.marvel.com/comics/issue/32967/heroic_age_prince_of_power_2010_4)
-
-## Unresolved source positions
-
-These exact source references had no single matching configured metadata record in recorded lookups. That is not a claim that the comic does not exist or cannot be read. Follow the [metadata gap Issue](https://github.com/raymond-nassar/recap-page/issues/1814) for the lookups.
-
-| Source position | Exact source reference |
-| --- | --- |
-| 38 | Siege Of Olympus Prologue |

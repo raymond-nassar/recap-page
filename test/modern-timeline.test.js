@@ -11,6 +11,7 @@ import { retiredXmenEntry, retiredXmenIds } from './helpers/xmen-era-history.mjs
 import { compareIssueSets, issueIdsFromValue } from '../scripts/lib/cbh-overlap.mjs';
 import { curatedLedgerDigestFor, curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
 import { validateApprovalDigest } from '../scripts/lib/cbh-inventory.mjs';
+import { supplementItemFields } from '../scripts/lib/owner-external-supplement.mjs';
 
 import {
   MODERN_TIMELINE_CHECKPOINTS,
@@ -165,7 +166,7 @@ test('event lead-ups sit just before their events, keep their source positions a
     ['eternals-before-judgment-day', 'judgment-day', [...span(7, 17), 21]],
     ['venom-before-king-in-black', 'king-in-black', [1, 2, ...span(4, 26)]],
     ['uncanny-avengers-before-axis', 'axis', span(1, 23)],
-    ['hercules-before-chaos-war', 'chaos-war', span(13, 44).filter((position) => position !== 38)],
+    ['hercules-before-chaos-war', 'chaos-war', span(13, 44)],
     ['skrulls-before-empyre', 'empyre', span(44, 49)],
     ['krakoa-before-x-of-swords', 'x-of-swords', span(1, 16).filter((position) => position !== 8)],
     ['avengers-before-heroes-reborn', 'heroes-reborn-2021', [...span(7, 12), ...span(21, 45)]],
@@ -179,7 +180,7 @@ test('event lead-ups sit just before their events, keep their source positions a
       [...span(1, 13), 20, ...span(14, 19), ...span(21, 24), ...span(27, 34), ...span(36, 46), ...span(48, 52)]],
     ['spider-man-before-gang-war', 'gang-war', span(11, 20)],
     ['krakoa-before-fall-of-the-house-of-x', 'fall-house-x-rise-powers-x',
-      [1, 2, 6, ...span(13, 20), 23, 26, 29, 34, 36, 37, 42, 100, 101, 113, 114, 116, 131, 141, 144, 146]],
+      [1, 2, 6, ...span(13, 23), 26, 29, 34, 36, 37, 42, 100, 101, 113, 114, 116, 131, 141, 144, 146]],
     ['blade-and-moon-knight-before-blood-hunt', 'blood-hunt', [...span(8, 34), ...span(36, 39), 45]],
     ['doctor-doom-before-one-world-under-doom', 'one-world-under-doom', [1, 2, 3, 5]],
   ];
@@ -199,12 +200,47 @@ test('event lead-ups sit just before their events, keep their source positions a
   assert.equal(selected[at('thor-before-war-of-the-realms')].timeline, selected[at('war-of-the-realms')].timeline);
   for (const [id, next] of leadUps.slice(1)) assert.equal(selected[at(id)].timeline, selected[at(next)].timeline, id);
   const hercules = readFileSync(join(ROOT, 'src', 'data', 'orders', 'hercules-before-chaos-war.md'), 'utf8');
-  assert.match(hercules, /\| 38 \| Siege Of Olympus Prologue \|/);
-  assert.match(hercules, /issues\/1814\)/);
+  // #1814: the owner chose record 29277 for the guide's "Siege Of Olympus Prologue" and kept it at
+  // position 38, between Incredible Hercules #141 and Fall of an Avenger #1, so no gap is left.
+  assert.match(hercules, /<!-- mrt:source-occurrence=38 -->\]\(https:\/\/www\.marvel\.com\/comics\/issue\/29277\//);
+  assert.deepEqual(items('hercules-before-chaos-war').slice(24, 27).map((item) => item.issueId), [28315, 29277, 30722]);
+  assert.doesNotMatch(hercules, /Unresolved source positions|issues\/1814/);
   const fall = readFileSync(join(ROOT, 'src', 'data', 'orders', 'krakoa-before-fall-of-the-house-of-x.md'), 'utf8');
-  assert.match(fall, /\| 21 \| X-Men: Hellfire Gala Last Rites Infinity Comic \(2023\) \|/);
-  assert.match(fall, /\| 22 \| X-Men: Hellfire Gala \(2023\) #1 \|/);
-  assert.match(fall, /issues\/1821\)/);
+  // #1821: the owner named the Last Rites Infinity Comic, and chose the standard Gala over its vertical
+  // Infinity Comics edition, 106802, so positions 21 and 22 are these two comics and no gap is left.
+  assert.match(fall, /<!-- mrt:source-occurrence=21 --> <!-- mrt:identity-evidence=owner-confirmed-identity -->\]\(https:\/\/www\.marvel\.com\/comics\/issue\/114387\//);
+  assert.deepEqual(items('krakoa-before-fall-of-the-house-of-x').slice(11, 13).map((item) => item.issueId), [114387, 115803]);
+  assert.doesNotMatch(fall, /Unresolved source positions|issues\/1821/);
+});
+
+test('lead-up names agree in discovery, payloads, checklists and the generated guide index', () => {
+  const manifest = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'curated-lists.json'), 'utf8'));
+  const index = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'rated-guide-index.json'), 'utf8'));
+  for (const [id, name] of [
+    ['krakoa-before-x-of-swords', 'The Road to X of Swords'],
+    ['avengers-before-heroes-reborn', 'Road to Heroes Reborn'],
+    ['doctor-strange-before-the-death-of-doctor-strange', 'Prelude to The Death of Doctor Strange'],
+    ['krakoa-before-inferno', 'The Road to X-Men Inferno'],
+    ['daredevil-before-devils-reign', "The Road to Devil's Reign"],
+    ['spider-man-and-madelyne-pryor-before-dark-web', 'The Road to Dark Web'],
+    ['spider-man-before-gang-war', 'The Road to Gang War'],
+    ['krakoa-before-fall-of-the-house-of-x', 'Before the Fall'],
+    ['blade-and-moon-knight-before-blood-hunt', 'The Road to Blood Hunt'],
+    ['doctor-doom-before-one-world-under-doom', 'The Road to One World Under Doom'],
+    ['venom-before-absolute-carnage', 'Road To Absolute Carnage'],
+  ]) {
+    const entry = catalog.lists.find((row) => row.id === id);
+    const source = manifest.lists.find((row) => row.id === id);
+    assert.equal(entry.name, name, `${id} discovery name`);
+    assert.equal(source.name, name, `${id} source name`);
+    assert.equal(JSON.parse(readFileSync(join(ROOT, 'src', 'data', entry.file), 'utf8')).name, name, `${id} saved-list name`);
+    assert.equal(readFileSync(join(ROOT, 'src', 'data', 'orders', source.sourceFile), 'utf8').split(/\r?\n/)[0],
+      `# ${name}: Issue-by-Issue Reading Checklist`, `${id} checklist heading`);
+    assert.equal(index.guides.find((row) => row[0] === id)[1], name, `${id} generated guide name`);
+  }
+  const darkWeb = readFileSync(join(ROOT, 'src', 'data', 'orders', 'spider-man-and-madelyne-pryor-before-dark-web.md'), 'utf8');
+  assert.ok(darkWeb.includes('The Road to X-Men Inferno'));
+  assert.ok(!darkWeb.includes('Krakoa before Inferno'));
 });
 
 // A ledger is the record its relationship review approves, so a payload that drifts from it, as the
@@ -220,10 +256,21 @@ test('each event lead-up publishes exactly its ledger vector and keeps every sha
     'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
     'spider-man-before-gang-war']) {
     const ledger = JSON.parse(readFileSync(join(ROOT, 'scripts', 'data', 'curated-source-ledgers', `${id}.json`), 'utf8'));
-    const vector = JSON.parse(readFileSync(join(ROOT, 'src', 'data',
-      catalog.lists.find((item) => item.id === id).file), 'utf8')).items.map((item) => item.issueId);
+    const payloadItems = JSON.parse(readFileSync(join(ROOT, 'src', 'data',
+      catalog.lists.find((item) => item.id === id).file), 'utf8')).items;
+    const vector = payloadItems.map((item) => item.issueId);
     assert.deepEqual(ledger.resolvedVector, vector, id);
     assert.deepEqual(ledger.sourceRows.map((row) => row.selectedIssueId), vector, id);
+    // An owner-confirmed row publishes only what its ledger records, never a provider detail.
+    for (const row of ledger.sourceRows) {
+      const item = payloadItems.find((candidate) => candidate.issueId === row.selectedIssueId);
+      assert.equal(item.identityEvidenceKind, row.identityEvidenceKind === 'owner-confirmed-identity'
+        ? 'owner-confirmed-identity' : undefined, `${id} ${row.selectedIssueId}`);
+      if (Object.hasOwn(row, 'externalMetadataSupplement')) {
+        assert.deepEqual(item, { ...item, ...supplementItemFields(row), mu: null, digitalId: null, url: row.marvelIssueUrl },
+          `${id} ${row.selectedIssueId}`);
+      }
+    }
     assert.equal(ledger.resolvedVectorSha256, createHash('sha256').update(JSON.stringify(vector)).digest('hex'), id);
     assert.equal(ledger.counts.resolved, vector.length, id);
     assert.equal(ledger.counts.intendedPositions, vector.length + ledger.sourceGaps.length, id);

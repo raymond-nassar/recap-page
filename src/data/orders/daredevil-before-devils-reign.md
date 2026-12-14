@@ -1,4 +1,4 @@
-# Daredevil before Devil's Reign: Issue-by-Issue Reading Checklist
+# The Road to Devil's Reign: Issue-by-Issue Reading Checklist
 
 Project-curated selection from [Comic Book Herald's Devil's Reign guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/), section The Road to Devil's Reign, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries, with each printed range expanded. Positions 14 to 50 are Daredevil (2019) #1 to #21, Daredevil Annual (2020) #1 and Daredevil (2019) #22 to #36. The earlier Daredevil runs at positions 1 to 13 and the older background at positions 54 to 61 are left out. Positions 51 to 53, King in Black: Thunderbolts (2021) #1 to #3, are not repeated because another timeline list already reads them. 37 exact issues are published. Factual identities and selected sequence only; no source commentary or comic images copied. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#modern-timeline-lead-ups-to-other-events).
 

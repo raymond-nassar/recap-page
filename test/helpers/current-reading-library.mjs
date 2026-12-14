@@ -138,6 +138,7 @@ export const currentReadingCensus = Object.freeze({
     + installmentStorylineIds.length,
   modernTimelineStories: 144 + registeredEventContracts.length + curatedEventCount - 1 + 2 - 1 - 2
     + installmentStorylineIds.length,
+  // The two Gala slots replace placeholders without adding any list item.
   complete: baseline.payloadCounts.complete + addedRows - addedPlaceholderRows - registeredCuratedEmptyRecords.rows
     + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
@@ -147,7 +148,7 @@ export const currentReadingCensus = Object.freeze({
     + identityRevisions.guides.filter((entry) => entry.placeholderReplacement)
       .reduce((total, entry) => total + entry.issueIds.length, 0) + installmentCompleteDelta - avengersSideTrim
       - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords) + publishedCorrectionDelta.complete
-    + venomChapterItemDelta,
+    + venomChapterItemDelta + 2,
   emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows
     + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
