@@ -555,6 +555,29 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.deepEqual(links.links.filter(({ issueId }) => issueId === lastRites), [{
     issueId: lastRites, viewer: 23332, basis: 'maintainer-supplied', source: 'maintainer-issue-1821',
   }]);
+  // The offline refresh after the Marvel Ages and Busiek guides (5.4.0) matched 49 of their comics
+  // to exact viewers from the owner's export; every one belongs to those nine new payloads.
+  const marvelAgesFiles = ['age_of_apocalypse.json', 'heroes_reborn_1996_cbro.json', 'infinity_crusade.json',
+    'infinity_gauntlet.json', 'infinity_war.json', 'maximum_carnage.json', 'over_the_edge.json',
+    'siege_of_darkness.json', 'avengers_by_kurt_busiek.json'];
+  const marvelAgesIds = new Set(marvelAgesFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  const marvelAgesViewers = new Map([
+    [7836, 20843], [7837, 20852], [7838, 20853], [7839, 20854], [7841, 20844], [7842, 20845],
+    [7843, 20847], [7844, 20846], [7845, 20848], [7846, 20849], [7847, 20850], [7848, 20851],
+    [12184, 7324], [12185, 7325], [14326, 20396], [14327, 20394], [17751, 20856], [17752, 20864],
+    [17753, 20866], [17754, 20865], [17756, 20857], [17757, 20855], [17758, 20858], [17759, 20859],
+    [17760, 20860], [17761, 20861], [17762, 20862], [17763, 20863], [22679, 20301], [22680, 20299],
+    [66234, 26991], [68435, 26576], [68436, 26577], [73587, 26597], [77215, 30990], [78162, 30983],
+    [79129, 10763], [80283, 30985], [80298, 30998], [81740, 30996], [83794, 35660], [84081, 31249],
+    [84082, 31248], [84083, 31250], [84084, 31251], [84085, 31252], [84086, 31253], [91781, 32926],
+    [91782, 32928],
+  ]);
+  assert.equal(marvelAgesViewers.size, 49);
+  assert.ok([...marvelAgesViewers.keys()].every((id) => marvelAgesIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => marvelAgesViewers.has(issueId)),
+    [...marvelAgesViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -564,7 +587,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !fullListViewers.has(issueId) && !wolverine1257Viewers.has(issueId) && !makerViewers.has(issueId)
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
-    && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites);
+    && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
+    && !marvelAgesViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -588,9 +612,12 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok(release530Pending.every((id) => release530Ids.has(id) && !release530Viewers.has(id)));
   const hellfireGalaPending = [115803];
   assert.ok(hellfireGalaPending.every((id) => leadUp2020sIds.has(id)));
+  // Four comics in the Marvel Ages and Busiek guides have no exact viewer yet; pending, not dropped.
+  const marvelAgesPending = [10061, 10062, 13860, 77246];
+  assert.ok(marvelAgesPending.every((id) => marvelAgesIds.has(id) && !marvelAgesViewers.has(id)));
   const laterPending = new Set([
     ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
-    ...release530Pending, ...hellfireGalaPending,
+    ...release530Pending, ...hellfireGalaPending, ...marvelAgesPending,
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));

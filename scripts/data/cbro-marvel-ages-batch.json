@@ -1,0 +1,2833 @@
+{
+  "schemaVersion": 1,
+  "sourcePositions": 328,
+  "resolved": 282,
+  "gaps": 46,
+  "sourceProvider": "comic-book-reading-orders",
+  "guideIssues": [
+    "https://github.com/raymond-nassar/recap-page/issues/1738",
+    "https://github.com/raymond-nassar/recap-page/issues/1739",
+    "https://github.com/raymond-nassar/recap-page/issues/1740",
+    "https://github.com/raymond-nassar/recap-page/issues/1741",
+    "https://github.com/raymond-nassar/recap-page/issues/1742",
+    "https://github.com/raymond-nassar/recap-page/issues/1743",
+    "https://github.com/raymond-nassar/recap-page/issues/1744",
+    "https://github.com/raymond-nassar/recap-page/issues/1745",
+    "https://github.com/raymond-nassar/recap-page/issues/1746",
+    "https://github.com/raymond-nassar/recap-page/issues/1747",
+    "https://github.com/raymond-nassar/recap-page/issues/1748"
+  ],
+  "reviewedBase": "964380483b77219fd9a468062dd69dab7815fcc3",
+  "reviewedLibraryDigest": "70ea0c4b33dd536e18a009af5a0e28bad07b046952f14b40d885423f4699aec8",
+  "reviewedPayloads": [
+    {
+      "id": "abomination-reading-order",
+      "file": "abomination_reading_order.json"
+    },
+    {
+      "id": "absolute-carnage",
+      "file": "absolute_carnage.json"
+    },
+    {
+      "id": "acts-of-vengeance",
+      "file": "acts_of_vengeance.json"
+    },
+    {
+      "id": "adam-warlock-reading-order",
+      "file": "adam_warlock_reading_order.json"
+    },
+    {
+      "id": "agatha-harkness-reading-order",
+      "file": "agatha_harkness_reading_order.json"
+    },
+    {
+      "id": "age-of-apocalypse-selected-stories",
+      "file": "age_of_apocalypse_selected_stories.json"
+    },
+    {
+      "id": "age-of-ultron",
+      "file": "age_of_ultron.json"
+    },
+    {
+      "id": "age-of-x-man",
+      "file": "age_of_x_man.json"
+    },
+    {
+      "id": "agents-of-atlas-reading-order",
+      "file": "agents_of_atlas_reading_order.json"
+    },
+    {
+      "id": "al-ewing-reading-list",
+      "file": "al_ewing_reading_list.json"
+    },
+    {
+      "id": "aliens-vs-avengers",
+      "file": "aliens_vs_avengers.json"
+    },
+    {
+      "id": "all-new-all-different-avengers",
+      "file": "all_new_all_different_avengers.json"
+    },
+    {
+      "id": "amazing-spider-man-reading-order-modern-marvel-era",
+      "file": "amazing_spider_man_reading_order_modern_marvel_era.json"
+    },
+    {
+      "id": "annihilation",
+      "file": "annihilation.json"
+    },
+    {
+      "id": "annihilation-conquest",
+      "file": "annihilation_conquest.json"
+    },
+    {
+      "id": "ant-man-reading-order",
+      "file": "ant_man_reading_order.json"
+    },
+    {
+      "id": "apocalypse-wars",
+      "file": "apocalypse_wars.json"
+    },
+    {
+      "id": "atlantis-attacks",
+      "file": "atlantis_attacks.json"
+    },
+    {
+      "id": "avengers-armageddon",
+      "file": "avengers_armageddon.json"
+    },
+    {
+      "id": "avengers-before-heroes-reborn",
+      "file": "avengers_before_heroes_reborn.json"
+    },
+    {
+      "id": "avengers-before-infinity",
+      "file": "avengers_before_infinity.json"
+    },
+    {
+      "id": "avengers-defenders-war",
+      "file": "avengers_defenders_war.json"
+    },
+    {
+      "id": "avengers-disassembled",
+      "file": "avengers_disassembled.json"
+    },
+    {
+      "id": "avengers-disassembled-tie-ins",
+      "file": "avengers_disassembled_tie_ins.json"
+    },
+    {
+      "id": "avengers-doomsday-secret-wars",
+      "file": "avengers_doomsday_secret_wars.json"
+    },
+    {
+      "id": "avengers-enemy-within",
+      "file": "avengers_enemy_within.json"
+    },
+    {
+      "id": "avengers-road-to-time-runs-out",
+      "file": "avengers_road_to_time_runs_out.json"
+    },
+    {
+      "id": "avengers-standoff",
+      "file": "avengers_standoff.json"
+    },
+    {
+      "id": "avengers-time-runs-out",
+      "file": "avengers_time_runs_out.json"
+    },
+    {
+      "id": "avengers-ultron-unlimited",
+      "file": "avengers_ultron_unlimited.json"
+    },
+    {
+      "id": "avengers-vs-x-men",
+      "file": "avengers_vs_x_men.json"
+    },
+    {
+      "id": "axis",
+      "file": "axis.json"
+    },
+    {
+      "id": "best-ultron-reading-order",
+      "file": "best_ultron_reading_order.json"
+    },
+    {
+      "id": "black-panther-reading-order",
+      "file": "black_panther_reading_order.json"
+    },
+    {
+      "id": "black-panther-reign-at-dusk",
+      "file": "black_panther_reign_at_dusk.json"
+    },
+    {
+      "id": "black-widow-reading-order",
+      "file": "black_widow_reading_order.json"
+    },
+    {
+      "id": "blade-and-moon-knight-before-blood-hunt",
+      "file": "blade_and_moon_knight_before_blood_hunt.json"
+    },
+    {
+      "id": "blade-best-of",
+      "file": "blade_best_of.json"
+    },
+    {
+      "id": "blood-and-thunder",
+      "file": "blood_and_thunder.json"
+    },
+    {
+      "id": "blood-hunt",
+      "file": "blood_hunt.json"
+    },
+    {
+      "id": "bloodties",
+      "file": "bloodties.json"
+    },
+    {
+      "id": "captain-america-2025-dooms-shadow",
+      "file": "captain_america_2025_dooms_shadow.json"
+    },
+    {
+      "id": "captain-america-2025-hells-angel",
+      "file": "captain_america_2025_hells_angel.json"
+    },
+    {
+      "id": "captain-america-2025-our-secret-wars",
+      "file": "captain_america_2025_our_secret_wars.json"
+    },
+    {
+      "id": "captain-america-best-of",
+      "file": "captain_america_best_of.json"
+    },
+    {
+      "id": "captain-america-by-ed-brubaker",
+      "file": "captain_america_by_ed_brubaker.json"
+    },
+    {
+      "id": "captain-america-reading-order-modern-marvel-era",
+      "file": "captain_america_reading_order_modern_marvel_era.json"
+    },
+    {
+      "id": "captain-america-stand",
+      "file": "captain_america_stand.json"
+    },
+    {
+      "id": "captain-marvel-in-pursuit-of-flight",
+      "file": "captain_marvel_in_pursuit_of_flight.json"
+    },
+    {
+      "id": "captain-marvel-ms-marvel-reading-order",
+      "file": "captain_marvel_ms_marvel_reading_order.json"
+    },
+    {
+      "id": "captain-marvel-re-entry",
+      "file": "captain_marvel_re_entry.json"
+    },
+    {
+      "id": "carnage-best-of",
+      "file": "carnage_best_of.json"
+    },
+    {
+      "id": "chaos-war",
+      "file": "chaos_war.json"
+    },
+    {
+      "id": "childs-play",
+      "file": "childs_play.json"
+    },
+    {
+      "id": "chip-zdarsky-reading-list",
+      "file": "chip_zdarsky_reading_list.json"
+    },
+    {
+      "id": "civil-war",
+      "file": "civil_war.json"
+    },
+    {
+      "id": "civil-war-avengers",
+      "file": "civil_war_avengers.json"
+    },
+    {
+      "id": "civil-war-essential",
+      "file": "civil_war_essential.json"
+    },
+    {
+      "id": "civil-war-ii",
+      "file": "civil_war_ii.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion",
+      "file": "civil_war_to_secret_invasion.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-after-world-war-hulk",
+      "file": "civil_war_to_secret_invasion_after_world_war_hulk.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-avengers-after-civil-war",
+      "file": "civil_war_to_secret_invasion_avengers_after_civil_war.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+      "file": "civil_war_to_secret_invasion_avengers_before_secret_invasion.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-cosmic-heroes",
+      "file": "civil_war_to_secret_invasion_cosmic_heroes.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+      "file": "civil_war_to_secret_invasion_daredevil_iron_fist_and_penance.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+      "file": "civil_war_to_secret_invasion_fantastic_four_black_panther_and_silver_surfer.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+      "file": "civil_war_to_secret_invasion_iron_man_and_captain_america_after_civil_war.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+      "file": "civil_war_to_secret_invasion_iron_man_and_captain_america_before_secret_invasion.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-new-heroes-and-teams",
+      "file": "civil_war_to_secret_invasion_new_heroes_and_teams.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-odd-ones-out",
+      "file": "civil_war_to_secret_invasion_odd_ones_out.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-other-worlds",
+      "file": "civil_war_to_secret_invasion_other_worlds.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-other-worlds-and-futures",
+      "file": "civil_war_to_secret_invasion_other_worlds_and_futures.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-1",
+      "file": "civil_war_to_secret_invasion_part_1.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-10",
+      "file": "civil_war_to_secret_invasion_part_10.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-11",
+      "file": "civil_war_to_secret_invasion_part_11.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-12",
+      "file": "civil_war_to_secret_invasion_part_12.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-13",
+      "file": "civil_war_to_secret_invasion_part_13.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-14",
+      "file": "civil_war_to_secret_invasion_part_14.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-2",
+      "file": "civil_war_to_secret_invasion_part_2.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-3",
+      "file": "civil_war_to_secret_invasion_part_3.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-4",
+      "file": "civil_war_to_secret_invasion_part_4.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-5",
+      "file": "civil_war_to_secret_invasion_part_5.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-6",
+      "file": "civil_war_to_secret_invasion_part_6.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-7",
+      "file": "civil_war_to_secret_invasion_part_7.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-8",
+      "file": "civil_war_to_secret_invasion_part_8.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-part-9",
+      "file": "civil_war_to_secret_invasion_part_9.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-road-to-messiah-complex",
+      "file": "civil_war_to_secret_invasion_road_to_messiah_complex.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+      "file": "civil_war_to_secret_invasion_spider_man_after_civil_war.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+      "file": "civil_war_to_secret_invasion_spider_man_brand_new_day.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-street-level-heroes",
+      "file": "civil_war_to_secret_invasion_street_level_heroes.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-teams-and-legends",
+      "file": "civil_war_to_secret_invasion_teams_and_legends.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-x-men-after-civil-war",
+      "file": "civil_war_to_secret_invasion_x_men_after_civil_war.json"
+    },
+    {
+      "id": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+      "file": "civil_war_to_secret_invasion_x_men_after_messiah_complex.json"
+    },
+    {
+      "id": "clone-conspiracy",
+      "file": "clone_conspiracy.json"
+    },
+    {
+      "id": "contest-of-champions",
+      "file": "contest_of_champions.json"
+    },
+    {
+      "id": "contest-of-chaos",
+      "file": "contest_of_chaos.json"
+    },
+    {
+      "id": "damnation",
+      "file": "damnation.json"
+    },
+    {
+      "id": "dan-slott-reading-list",
+      "file": "dan_slott_reading_list.json"
+    },
+    {
+      "id": "daredevil-before-devils-reign",
+      "file": "daredevil_before_devils_reign.json"
+    },
+    {
+      "id": "daredevil-best-of",
+      "file": "daredevil_best_of.json"
+    },
+    {
+      "id": "daredevil-by-brian-michael-bendis",
+      "file": "daredevil_by_brian_michael_bendis.json"
+    },
+    {
+      "id": "daredevil-by-frank-miller",
+      "file": "daredevil_by_frank_miller.json"
+    },
+    {
+      "id": "daredevil-hell-breaks-loose",
+      "file": "daredevil_hell_breaks_loose.json"
+    },
+    {
+      "id": "daredevil-reading-order",
+      "file": "daredevil_reading_order.json"
+    },
+    {
+      "id": "dark-phoenix-saga",
+      "file": "dark_phoenix_saga.json"
+    },
+    {
+      "id": "dark-reign-avengers",
+      "file": "dark_reign_avengers.json"
+    },
+    {
+      "id": "dark-reign-before-siege",
+      "file": "dark_reign_before_siege.json"
+    },
+    {
+      "id": "dark-web",
+      "file": "dark_web.json"
+    },
+    {
+      "id": "days-of-future-past",
+      "file": "days_of_future_past.json"
+    },
+    {
+      "id": "days-of-future-present",
+      "file": "days_of_future_present.json"
+    },
+    {
+      "id": "dead-mans-hand",
+      "file": "dead_mans_hand.json"
+    },
+    {
+      "id": "deadpool-best-of",
+      "file": "deadpool_best_of.json"
+    },
+    {
+      "id": "deadpool-blood-bond",
+      "file": "deadpool_blood_bond.json"
+    },
+    {
+      "id": "death-of-doctor-strange",
+      "file": "death_of_doctor_strange.json"
+    },
+    {
+      "id": "decimation",
+      "file": "decimation.json"
+    },
+    {
+      "id": "devils-reign",
+      "file": "devils_reign.json"
+    },
+    {
+      "id": "doctor-doom-before-one-world-under-doom",
+      "file": "doctor_doom_before_one_world_under_doom.json"
+    },
+    {
+      "id": "doctor-doom-primer",
+      "file": "doctor_doom_primer.json"
+    },
+    {
+      "id": "doctor-octopus-otto-octavius-reading-order",
+      "file": "doctor_octopus_otto_octavius_reading_order.json"
+    },
+    {
+      "id": "doctor-strange-before-the-death-of-doctor-strange",
+      "file": "doctor_strange_before_the_death_of_doctor_strange.json"
+    },
+    {
+      "id": "doctor-strange-life",
+      "file": "doctor_strange_life.json"
+    },
+    {
+      "id": "doctor-strange-multiverse-of-madness",
+      "file": "doctor_strange_multiverse_of_madness.json"
+    },
+    {
+      "id": "doctor-strange-reading-order",
+      "file": "doctor_strange_reading_order.json"
+    },
+    {
+      "id": "donny-cates-marvel-universe-reading-order-2017",
+      "file": "donny_cates_marvel_universe_reading_order_2017.json"
+    },
+    {
+      "id": "doom-2024",
+      "file": "doom_2024.json"
+    },
+    {
+      "id": "doomwar",
+      "file": "doomwar.json"
+    },
+    {
+      "id": "eighth-day",
+      "file": "eighth_day.json"
+    },
+    {
+      "id": "emma-frost-reading-order",
+      "file": "emma_frost_reading_order.json"
+    },
+    {
+      "id": "empyre",
+      "file": "empyre.json"
+    },
+    {
+      "id": "essential-avengers",
+      "file": "essential_avengers.json"
+    },
+    {
+      "id": "eternals-before-judgment-day",
+      "file": "eternals_before_judgment_day.json"
+    },
+    {
+      "id": "evolutionary-war",
+      "file": "evolutionary_war.json"
+    },
+    {
+      "id": "falcon-sam-wilson-captain-america-reading-order",
+      "file": "falcon_sam_wilson_captain_america_reading_order.json"
+    },
+    {
+      "id": "fall-house-x-rise-powers-x",
+      "file": "fall_house_x_rise_powers_x.json"
+    },
+    {
+      "id": "fall-of-the-hulks",
+      "file": "fall_of_the_hulks.json"
+    },
+    {
+      "id": "fall-of-the-mutants",
+      "file": "fall_of_the_mutants.json"
+    },
+    {
+      "id": "fantastic-four-and-power-pack",
+      "file": "fantastic_four_and_power_pack.json"
+    },
+    {
+      "id": "fantastic-four-by-john-byrne",
+      "file": "fantastic_four_by_john_byrne.json"
+    },
+    {
+      "id": "fantastic-four-by-ryan-north",
+      "file": "fantastic_four_by_ryan_north.json"
+    },
+    {
+      "id": "fantastic-four-hickman",
+      "file": "fantastic_four_hickman.json"
+    },
+    {
+      "id": "fantastic-four-reading-order",
+      "file": "fantastic_four_reading_order.json"
+    },
+    {
+      "id": "fantastic-four-whatever-happened",
+      "file": "fantastic_four_whatever_happened.json"
+    },
+    {
+      "id": "fatal-attractions",
+      "file": "fatal_attractions.json"
+    },
+    {
+      "id": "fear-itself",
+      "file": "fear_itself.json"
+    },
+    {
+      "id": "franklin-richards-one-shots",
+      "file": "franklin_richards_one_shots.json"
+    },
+    {
+      "id": "gang-war",
+      "file": "gang_war.json"
+    },
+    {
+      "id": "generations",
+      "file": "generations.json"
+    },
+    {
+      "id": "ghost-rider-best-of",
+      "file": "ghost_rider_best_of.json"
+    },
+    {
+      "id": "groot-reading-order",
+      "file": "groot_reading_order.json"
+    },
+    {
+      "id": "guardians-of-the-galaxy-before-the-last-annihilation",
+      "file": "guardians_of_the_galaxy_before_the_last_annihilation.json"
+    },
+    {
+      "id": "guardians-of-the-galaxy-reading-order",
+      "file": "guardians_of_the_galaxy_reading_order.json"
+    },
+    {
+      "id": "hawkeye-best-of",
+      "file": "hawkeye_best_of.json"
+    },
+    {
+      "id": "hawkeye-by-matt-fraction",
+      "file": "hawkeye_by_matt_fraction.json"
+    },
+    {
+      "id": "hawkeye-reading-order",
+      "file": "hawkeye_reading_order.json"
+    },
+    {
+      "id": "hercules-before-chaos-war",
+      "file": "hercules_before_chaos_war.json"
+    },
+    {
+      "id": "heroes-reborn-2021",
+      "file": "heroes_reborn_2021.json"
+    },
+    {
+      "id": "heroic-age-avengers",
+      "file": "heroic_age_avengers.json"
+    },
+    {
+      "id": "hickman-full",
+      "file": "hickman_full.json"
+    },
+    {
+      "id": "hickman-minimal",
+      "file": "hickman_minimal.json"
+    },
+    {
+      "id": "hickman-x-men",
+      "file": "hickman_x_men.json"
+    },
+    {
+      "id": "history-of-the-marvel-universe-2019",
+      "file": "history_of_the_marvel_universe_2019.json"
+    },
+    {
+      "id": "hope-summers-reading-order",
+      "file": "hope_summers_reading_order.json"
+    },
+    {
+      "id": "house-of-m",
+      "file": "house_of_m.json"
+    },
+    {
+      "id": "house-of-m-essential",
+      "file": "house_of_m_essential.json"
+    },
+    {
+      "id": "hulk-best-of",
+      "file": "hulk_best_of.json"
+    },
+    {
+      "id": "hulk-future-imperfect-1992",
+      "file": "hulk_future_imperfect_1992.json"
+    },
+    {
+      "id": "hunt-for-wolverine",
+      "file": "hunt_for_wolverine.json"
+    },
+    {
+      "id": "hunt-for-xavier",
+      "file": "hunt_for_xavier.json"
+    },
+    {
+      "id": "immortal-hulk",
+      "file": "immortal_hulk.json"
+    },
+    {
+      "id": "immortal-thor-all-weather",
+      "file": "immortal_thor_all_weather.json"
+    },
+    {
+      "id": "imperial",
+      "file": "imperial.json"
+    },
+    {
+      "id": "incredible-hulk-age-of-monsters",
+      "file": "incredible_hulk_age_of_monsters.json"
+    },
+    {
+      "id": "inferno",
+      "file": "inferno.json"
+    },
+    {
+      "id": "infinite-destinies",
+      "file": "infinite_destinies.json"
+    },
+    {
+      "id": "infinity",
+      "file": "infinity.json"
+    },
+    {
+      "id": "infinity-countdown-wars",
+      "file": "infinity_countdown_wars.json"
+    },
+    {
+      "id": "inhumans-1998",
+      "file": "inhumans_1998.json"
+    },
+    {
+      "id": "inhumans-reading-order",
+      "file": "inhumans_reading_order.json"
+    },
+    {
+      "id": "inhumans-vs-x-men",
+      "file": "inhumans_vs_x_men.json"
+    },
+    {
+      "id": "iron-fist-reading-order",
+      "file": "iron_fist_reading_order.json"
+    },
+    {
+      "id": "iron-man-2020",
+      "file": "iron_man_2020.json"
+    },
+    {
+      "id": "iron-man-reading-order",
+      "file": "iron_man_reading_order.json"
+    },
+    {
+      "id": "iron-man-stark-roxxon-war",
+      "file": "iron_man_stark_roxxon_war.json"
+    },
+    {
+      "id": "jed-mackay-reading-list",
+      "file": "jed_mackay_reading_list.json"
+    },
+    {
+      "id": "judgment-day",
+      "file": "judgment_day.json"
+    },
+    {
+      "id": "kang-best-of",
+      "file": "kang_best_of.json"
+    },
+    {
+      "id": "king-in-black",
+      "file": "king_in_black.json"
+    },
+    {
+      "id": "krakoa-before-fall-of-the-house-of-x",
+      "file": "krakoa_before_fall_of_the_house_of_x.json"
+    },
+    {
+      "id": "krakoa-before-inferno",
+      "file": "krakoa_before_inferno.json"
+    },
+    {
+      "id": "krakoa-before-x-of-swords",
+      "file": "krakoa_before_x_of_swords.json"
+    },
+    {
+      "id": "krakoa-dawn-of-x",
+      "file": "krakoa_dawn_of_x.json"
+    },
+    {
+      "id": "krakoa-destiny-of-x",
+      "file": "krakoa_destiny_of_x.json"
+    },
+    {
+      "id": "krakoa-fall-of-x",
+      "file": "krakoa_fall_of_x.json"
+    },
+    {
+      "id": "krakoa-house-of-x-powers-of-x",
+      "file": "krakoa_house_of_x_powers_of_x.json"
+    },
+    {
+      "id": "krakoa-reign-of-x",
+      "file": "krakoa_reign_of_x.json"
+    },
+    {
+      "id": "kravens-last-hunt",
+      "file": "kravens_last_hunt.json"
+    },
+    {
+      "id": "kree-skrull-war",
+      "file": "kree_skrull_war.json"
+    },
+    {
+      "id": "last-annihilation",
+      "file": "last_annihilation.json"
+    },
+    {
+      "id": "loki-best-of",
+      "file": "loki_best_of.json"
+    },
+    {
+      "id": "loki-reading-order",
+      "file": "loki_reading_order.json"
+    },
+    {
+      "id": "magneto-best-of",
+      "file": "magneto_best_of.json"
+    },
+    {
+      "id": "magneto-reading-order",
+      "file": "magneto_reading_order.json"
+    },
+    {
+      "id": "magneto-war",
+      "file": "magneto_war.json"
+    },
+    {
+      "id": "marvel-1602",
+      "file": "marvel_1602.json"
+    },
+    {
+      "id": "marvel-2099",
+      "file": "marvel_2099.json"
+    },
+    {
+      "id": "marvel-action-avengers",
+      "file": "marvel_action_avengers.json"
+    },
+    {
+      "id": "marvel-action-black-panther",
+      "file": "marvel_action_black_panther.json"
+    },
+    {
+      "id": "marvel-action-captain-marvel",
+      "file": "marvel_action_captain_marvel.json"
+    },
+    {
+      "id": "marvel-action-spider-man",
+      "file": "marvel_action_spider_man.json"
+    },
+    {
+      "id": "marvel-adventures-the-avengers",
+      "file": "marvel_adventures_the_avengers.json"
+    },
+    {
+      "id": "marvel-fresh-start-avengers",
+      "file": "marvel_fresh_start_avengers.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x",
+      "file": "marvel_knights_to_planet_x.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-01",
+      "file": "marvel_knights_to_planet_x_01.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-02",
+      "file": "marvel_knights_to_planet_x_02.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-03",
+      "file": "marvel_knights_to_planet_x_03.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-04",
+      "file": "marvel_knights_to_planet_x_04.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-05",
+      "file": "marvel_knights_to_planet_x_05.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-06",
+      "file": "marvel_knights_to_planet_x_06.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-07",
+      "file": "marvel_knights_to_planet_x_07.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-08",
+      "file": "marvel_knights_to_planet_x_08.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-09",
+      "file": "marvel_knights_to_planet_x_09.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-10",
+      "file": "marvel_knights_to_planet_x_10.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-11",
+      "file": "marvel_knights_to_planet_x_11.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-12",
+      "file": "marvel_knights_to_planet_x_12.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-13",
+      "file": "marvel_knights_to_planet_x_13.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-14",
+      "file": "marvel_knights_to_planet_x_14.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-15",
+      "file": "marvel_knights_to_planet_x_15.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-16",
+      "file": "marvel_knights_to_planet_x_16.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-17",
+      "file": "marvel_knights_to_planet_x_17.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-18",
+      "file": "marvel_knights_to_planet_x_18.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-19",
+      "file": "marvel_knights_to_planet_x_19.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-20",
+      "file": "marvel_knights_to_planet_x_20.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-21",
+      "file": "marvel_knights_to_planet_x_21.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-22",
+      "file": "marvel_knights_to_planet_x_22.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-23",
+      "file": "marvel_knights_to_planet_x_23.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-24",
+      "file": "marvel_knights_to_planet_x_24.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-25",
+      "file": "marvel_knights_to_planet_x_25.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-26",
+      "file": "marvel_knights_to_planet_x_26.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-27",
+      "file": "marvel_knights_to_planet_x_27.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-28",
+      "file": "marvel_knights_to_planet_x_28.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-29",
+      "file": "marvel_knights_to_planet_x_29.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-30",
+      "file": "marvel_knights_to_planet_x_30.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-31",
+      "file": "marvel_knights_to_planet_x_31.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-32",
+      "file": "marvel_knights_to_planet_x_32.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-33",
+      "file": "marvel_knights_to_planet_x_33.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-34",
+      "file": "marvel_knights_to_planet_x_34.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-35",
+      "file": "marvel_knights_to_planet_x_35.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-36",
+      "file": "marvel_knights_to_planet_x_36.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-37",
+      "file": "marvel_knights_to_planet_x_37.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-38",
+      "file": "marvel_knights_to_planet_x_38.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-39",
+      "file": "marvel_knights_to_planet_x_39.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-40",
+      "file": "marvel_knights_to_planet_x_40.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-41",
+      "file": "marvel_knights_to_planet_x_41.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-42",
+      "file": "marvel_knights_to_planet_x_42.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-43",
+      "file": "marvel_knights_to_planet_x_43.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-44",
+      "file": "marvel_knights_to_planet_x_44.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-45",
+      "file": "marvel_knights_to_planet_x_45.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-46",
+      "file": "marvel_knights_to_planet_x_46.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-47",
+      "file": "marvel_knights_to_planet_x_47.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-48",
+      "file": "marvel_knights_to_planet_x_48.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-49",
+      "file": "marvel_knights_to_planet_x_49.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-50",
+      "file": "marvel_knights_to_planet_x_50.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-51",
+      "file": "marvel_knights_to_planet_x_51.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-52",
+      "file": "marvel_knights_to_planet_x_52.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-53",
+      "file": "marvel_knights_to_planet_x_53.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-54",
+      "file": "marvel_knights_to_planet_x_54.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-55",
+      "file": "marvel_knights_to_planet_x_55.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-56",
+      "file": "marvel_knights_to_planet_x_56.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-57",
+      "file": "marvel_knights_to_planet_x_57.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-58",
+      "file": "marvel_knights_to_planet_x_58.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-59",
+      "file": "marvel_knights_to_planet_x_59.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-60",
+      "file": "marvel_knights_to_planet_x_60.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-61",
+      "file": "marvel_knights_to_planet_x_61.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-62",
+      "file": "marvel_knights_to_planet_x_62.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-63",
+      "file": "marvel_knights_to_planet_x_63.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-64",
+      "file": "marvel_knights_to_planet_x_64.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-65",
+      "file": "marvel_knights_to_planet_x_65.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-66",
+      "file": "marvel_knights_to_planet_x_66.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-67",
+      "file": "marvel_knights_to_planet_x_67.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-68",
+      "file": "marvel_knights_to_planet_x_68.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-69",
+      "file": "marvel_knights_to_planet_x_69.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-70",
+      "file": "marvel_knights_to_planet_x_70.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-71",
+      "file": "marvel_knights_to_planet_x_71.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-72",
+      "file": "marvel_knights_to_planet_x_72.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-73",
+      "file": "marvel_knights_to_planet_x_73.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-74",
+      "file": "marvel_knights_to_planet_x_74.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-75",
+      "file": "marvel_knights_to_planet_x_75.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-76",
+      "file": "marvel_knights_to_planet_x_76.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-77",
+      "file": "marvel_knights_to_planet_x_77.json"
+    },
+    {
+      "id": "marvel-knights-to-planet-x-78",
+      "file": "marvel_knights_to_planet_x_78.json"
+    },
+    {
+      "id": "marvel-rising",
+      "file": "marvel_rising.json"
+    },
+    {
+      "id": "marvel-super-hero-adventures",
+      "file": "marvel_super_hero_adventures.json"
+    },
+    {
+      "id": "marvel-super-heroes-secret-wars",
+      "file": "marvel_super_heroes_secret_wars.json"
+    },
+    {
+      "id": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+      "file": "marvel_universe_guardians_of_the_galaxy_infinite_comic.json"
+    },
+    {
+      "id": "marvel-what-if",
+      "file": "marvel_what_if.json"
+    },
+    {
+      "id": "marvel-zombies-reading-order",
+      "file": "marvel_zombies_reading_order.json"
+    },
+    {
+      "id": "marvels-1994",
+      "file": "marvels_1994.json"
+    },
+    {
+      "id": "marvels-best-phoenix-comics",
+      "file": "marvels_best_phoenix_comics.json"
+    },
+    {
+      "id": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+      "file": "marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json"
+    },
+    {
+      "id": "maximum-security",
+      "file": "maximum_security.json"
+    },
+    {
+      "id": "mc2",
+      "file": "mc2.json"
+    },
+    {
+      "id": "mcu-prep-agatha-all-along",
+      "file": "mcu_prep_agatha_all_along.json"
+    },
+    {
+      "id": "mcu-prep-ant-man-2015",
+      "file": "mcu_prep_ant_man_2015.json"
+    },
+    {
+      "id": "mcu-prep-avengers-age-of-ultron-2015",
+      "file": "mcu_prep_avengers_age_of_ultron_2015.json"
+    },
+    {
+      "id": "mcu-prep-avengers-infinity-war-endgame",
+      "file": "mcu_prep_avengers_infinity_war_endgame.json"
+    },
+    {
+      "id": "mcu-prep-black-panther-2018",
+      "file": "mcu_prep_black_panther_2018.json"
+    },
+    {
+      "id": "mcu-prep-captain-america-brave-new-world",
+      "file": "mcu_prep_captain_america_brave_new_world.json"
+    },
+    {
+      "id": "mcu-prep-captain-america-civil-war-2016",
+      "file": "mcu_prep_captain_america_civil_war_2016.json"
+    },
+    {
+      "id": "mcu-prep-captain-america-the-first-avenger-2011",
+      "file": "mcu_prep_captain_america_the_first_avenger_2011.json"
+    },
+    {
+      "id": "mcu-prep-captain-america-the-winter-soldier-2014",
+      "file": "mcu_prep_captain_america_the_winter_soldier_2014.json"
+    },
+    {
+      "id": "mcu-prep-captain-marvel-2019",
+      "file": "mcu_prep_captain_marvel_2019.json"
+    },
+    {
+      "id": "mcu-prep-daredevil-born-again",
+      "file": "mcu_prep_daredevil_born_again.json"
+    },
+    {
+      "id": "mcu-prep-deadpool-and-wolverine",
+      "file": "mcu_prep_deadpool_and_wolverine.json"
+    },
+    {
+      "id": "mcu-prep-doctor-strange-2016",
+      "file": "mcu_prep_doctor_strange_2016.json"
+    },
+    {
+      "id": "mcu-prep-eternals",
+      "file": "mcu_prep_eternals.json"
+    },
+    {
+      "id": "mcu-prep-fantastic-four-first-steps",
+      "file": "mcu_prep_fantastic_four_first_steps.json"
+    },
+    {
+      "id": "mcu-prep-guardians-of-the-galaxy",
+      "file": "mcu_prep_guardians_of_the_galaxy.json"
+    },
+    {
+      "id": "mcu-prep-iron-man-2-2010",
+      "file": "mcu_prep_iron_man_2_2010.json"
+    },
+    {
+      "id": "mcu-prep-iron-man-2008",
+      "file": "mcu_prep_iron_man_2008.json"
+    },
+    {
+      "id": "mcu-prep-iron-man-3-2013",
+      "file": "mcu_prep_iron_man_3_2013.json"
+    },
+    {
+      "id": "mcu-prep-moon-knight",
+      "file": "mcu_prep_moon_knight.json"
+    },
+    {
+      "id": "mcu-prep-ms-marvel",
+      "file": "mcu_prep_ms_marvel.json"
+    },
+    {
+      "id": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+      "file": "mcu_prep_shang_chi_and_the_legend_of_the_ten_rings.json"
+    },
+    {
+      "id": "mcu-prep-she-hulk",
+      "file": "mcu_prep_she_hulk.json"
+    },
+    {
+      "id": "mcu-prep-spider-man-brand-new-day",
+      "file": "mcu_prep_spider_man_brand_new_day.json"
+    },
+    {
+      "id": "mcu-prep-the-avengers-2012",
+      "file": "mcu_prep_the_avengers_2012.json"
+    },
+    {
+      "id": "mcu-prep-the-incredible-hulk-2008",
+      "file": "mcu_prep_the_incredible_hulk_2008.json"
+    },
+    {
+      "id": "mcu-prep-thor-2011",
+      "file": "mcu_prep_thor_2011.json"
+    },
+    {
+      "id": "mcu-prep-thor-ragnarok-2017",
+      "file": "mcu_prep_thor_ragnarok_2017.json"
+    },
+    {
+      "id": "mcu-prep-thor-the-dark-world-2013",
+      "file": "mcu_prep_thor_the_dark_world_2013.json"
+    },
+    {
+      "id": "mcu-prep-thunderbolts",
+      "file": "mcu_prep_thunderbolts.json"
+    },
+    {
+      "id": "mcu-prep-visionquest",
+      "file": "mcu_prep_visionquest.json"
+    },
+    {
+      "id": "mephisto-reading-order",
+      "file": "mephisto_reading_order.json"
+    },
+    {
+      "id": "messiah-complex",
+      "file": "messiah_complex.json"
+    },
+    {
+      "id": "messiah-war",
+      "file": "messiah_war.json"
+    },
+    {
+      "id": "midnight-massacre",
+      "file": "midnight_massacre.json"
+    },
+    {
+      "id": "miles-morales-best-of",
+      "file": "miles_morales_best_of.json"
+    },
+    {
+      "id": "miles-morales-spider-man-reading-order",
+      "file": "miles_morales_spider_man_reading_order.json"
+    },
+    {
+      "id": "miles-morales-straight-out-of-brooklyn",
+      "file": "miles_morales_straight_out_of_brooklyn.json"
+    },
+    {
+      "id": "minimum-carnage",
+      "file": "minimum_carnage.json"
+    },
+    {
+      "id": "modern-x-men-fast-track",
+      "file": "modern_x_men_fast_track.json"
+    },
+    {
+      "id": "monsters-unleashed",
+      "file": "monsters_unleashed.json"
+    },
+    {
+      "id": "moon-girl-and-devil-dinosaur",
+      "file": "moon_girl_and_devil_dinosaur.json"
+    },
+    {
+      "id": "moon-knight-best-of",
+      "file": "moon_knight_best_of.json"
+    },
+    {
+      "id": "moon-knight-fist-of-khonshu",
+      "file": "moon_knight_fist_of_khonshu.json"
+    },
+    {
+      "id": "moon-knight-reading-order",
+      "file": "moon_knight_reading_order.json"
+    },
+    {
+      "id": "ms-marvel-kamala-khan-reading-order",
+      "file": "ms_marvel_kamala_khan_reading_order.json"
+    },
+    {
+      "id": "ms-marvel-new-mutant",
+      "file": "ms_marvel_new_mutant.json"
+    },
+    {
+      "id": "muir-island-saga",
+      "file": "muir_island_saga.json"
+    },
+    {
+      "id": "mutant-massacre",
+      "file": "mutant_massacre.json"
+    },
+    {
+      "id": "mys-tech-wars",
+      "file": "mys_tech_wars.json"
+    },
+    {
+      "id": "namor-sub-mariner-reading-order",
+      "file": "namor_sub_mariner_reading_order.json"
+    },
+    {
+      "id": "nebula-reading-order",
+      "file": "nebula_reading_order.json"
+    },
+    {
+      "id": "necrosha",
+      "file": "necrosha.json"
+    },
+    {
+      "id": "new-avengers-2004-by-brian-michael-bendis",
+      "file": "new_avengers_2004_by_brian_michael_bendis.json"
+    },
+    {
+      "id": "new-avengers-2010-by-brian-michael-bendis",
+      "file": "new_avengers_2010_by_brian_michael_bendis.json"
+    },
+    {
+      "id": "new-avengers-2013-by-jonathan-hickman",
+      "file": "new_avengers_2013_by_jonathan_hickman.json"
+    },
+    {
+      "id": "new-ultimate-universe",
+      "file": "new_ultimate_universe.json"
+    },
+    {
+      "id": "new-ultimate-universe-trades",
+      "file": "new_ultimate_universe_trades.json"
+    },
+    {
+      "id": "new-x-men-by-grant-morrison",
+      "file": "new_x_men_by_grant_morrison.json"
+    },
+    {
+      "id": "nick-fury-reading-order",
+      "file": "nick_fury_reading_order.json"
+    },
+    {
+      "id": "nightcrawler-best-of",
+      "file": "nightcrawler_best_of.json"
+    },
+    {
+      "id": "nova-reading-order",
+      "file": "nova_reading_order.json"
+    },
+    {
+      "id": "one-world-under-doom",
+      "file": "one_world_under_doom.json"
+    },
+    {
+      "id": "operation-galactic-storm",
+      "file": "operation_galactic_storm.json"
+    },
+    {
+      "id": "operation-zero-tolerance",
+      "file": "operation_zero_tolerance.json"
+    },
+    {
+      "id": "original-clone-saga",
+      "file": "original_clone_saga.json"
+    },
+    {
+      "id": "original-sin",
+      "file": "original_sin.json"
+    },
+    {
+      "id": "phalanx-covenant",
+      "file": "phalanx_covenant.json"
+    },
+    {
+      "id": "phalanx-reading-order",
+      "file": "phalanx_reading_order.json"
+    },
+    {
+      "id": "phoenix-saga",
+      "file": "phoenix_saga.json"
+    },
+    {
+      "id": "planet-hulk",
+      "file": "planet_hulk.json"
+    },
+    {
+      "id": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+      "file": "planet_hulk_reading_order_and_greg_pak_hulk_comics_guide.json"
+    },
+    {
+      "id": "power-pack-pack-attack-and-team-ups",
+      "file": "power_pack_pack_attack_and_team_ups.json"
+    },
+    {
+      "id": "professor-x-reading-order",
+      "file": "professor_x_reading_order.json"
+    },
+    {
+      "id": "punisher-by-garth-ennis",
+      "file": "punisher_by_garth_ennis.json"
+    },
+    {
+      "id": "punisher-reading-order",
+      "file": "punisher_reading_order.json"
+    },
+    {
+      "id": "question-of-the-week-do-you-have-a-hulk-reading-order",
+      "file": "question_of_the_week_do_you_have_a_hulk_reading_order.json"
+    },
+    {
+      "id": "realm-of-kings",
+      "file": "realm_of_kings.json"
+    },
+    {
+      "id": "reckoning-war",
+      "file": "reckoning_war.json"
+    },
+    {
+      "id": "reed-richards-and-sue-storms-wedding",
+      "file": "reed_richards_and_sue_storms_wedding.json"
+    },
+    {
+      "id": "revolutionary-war",
+      "file": "revolutionary_war.json"
+    },
+    {
+      "id": "rise-of-the-midnight-sons",
+      "file": "rise_of_the_midnight_sons.json"
+    },
+    {
+      "id": "road-to-secret-empire",
+      "file": "road_to_secret_empire.json"
+    },
+    {
+      "id": "rocket-raccoon-reading-order",
+      "file": "rocket_raccoon_reading_order.json"
+    },
+    {
+      "id": "runaways-reading-order",
+      "file": "runaways_reading_order.json"
+    },
+    {
+      "id": "sabretooth-war",
+      "file": "sabretooth_war.json"
+    },
+    {
+      "id": "scarlet-witch-best-of",
+      "file": "scarlet_witch_best_of.json"
+    },
+    {
+      "id": "scarlet-witch-last-door",
+      "file": "scarlet_witch_last_door.json"
+    },
+    {
+      "id": "second-clone-saga",
+      "file": "second_clone_saga.json"
+    },
+    {
+      "id": "second-coming",
+      "file": "second_coming.json"
+    },
+    {
+      "id": "secret-empire-event",
+      "file": "secret_empire_event.json"
+    },
+    {
+      "id": "secret-invasion",
+      "file": "secret_invasion.json"
+    },
+    {
+      "id": "secret-invasion-essential",
+      "file": "secret_invasion_essential.json"
+    },
+    {
+      "id": "secret-war",
+      "file": "secret_war.json"
+    },
+    {
+      "id": "secret-wars-2015-event-tie-ins",
+      "file": "secret_wars_2015_event_tie_ins.json"
+    },
+    {
+      "id": "secret-wars-ii",
+      "file": "secret_wars_ii.json"
+    },
+    {
+      "id": "setup-to-modern-timeline",
+      "file": "setup_to_modern_timeline.json"
+    },
+    {
+      "id": "shadow-king-reading-order",
+      "file": "shadow_king_reading_order.json"
+    },
+    {
+      "id": "shadowland",
+      "file": "shadowland.json"
+    },
+    {
+      "id": "shang-chi-master-of-kung-fu-reading-order",
+      "file": "shang_chi_master_of_kung_fu_reading_order.json"
+    },
+    {
+      "id": "siege-dark-reign-prelude",
+      "file": "siege_dark_reign_prelude.json"
+    },
+    {
+      "id": "siege-tie-ins",
+      "file": "siege_tie_ins.json"
+    },
+    {
+      "id": "silent-war",
+      "file": "silent_war.json"
+    },
+    {
+      "id": "silk-cindy-moon-reading-order",
+      "file": "silk_cindy_moon_reading_order.json"
+    },
+    {
+      "id": "silver-surfer-by-dan-slott",
+      "file": "silver_surfer_by_dan_slott.json"
+    },
+    {
+      "id": "silver-surfer-reading-order",
+      "file": "silver_surfer_reading_order.json"
+    },
+    {
+      "id": "silver-surfer-thanos-quest",
+      "file": "silver_surfer_thanos_quest.json"
+    },
+    {
+      "id": "sinister-six-best-of",
+      "file": "sinister_six_best_of.json"
+    },
+    {
+      "id": "sins-of-sinister",
+      "file": "sins_of_sinister.json"
+    },
+    {
+      "id": "skrulls-before-empyre",
+      "file": "skrulls_before_empyre.json"
+    },
+    {
+      "id": "spider-geddon",
+      "file": "spider_geddon.json"
+    },
+    {
+      "id": "spider-gwen-ghost-spider",
+      "file": "spider_gwen_ghost_spider.json"
+    },
+    {
+      "id": "spider-gwen-reading-order",
+      "file": "spider_gwen_reading_order.json"
+    },
+    {
+      "id": "spider-island",
+      "file": "spider_island.json"
+    },
+    {
+      "id": "spider-man-2099-reading-order",
+      "file": "spider_man_2099_reading_order.json"
+    },
+    {
+      "id": "spider-man-and-madelyne-pryor-before-dark-web",
+      "file": "spider_man_and_madelyne_pryor_before_dark_web.json"
+    },
+    {
+      "id": "spider-man-before-gang-war",
+      "file": "spider_man_before_gang_war.json"
+    },
+    {
+      "id": "spider-man-best-of",
+      "file": "spider_man_best_of.json"
+    },
+    {
+      "id": "spider-man-far-from-home",
+      "file": "spider_man_far_from_home.json"
+    },
+    {
+      "id": "spider-man-identity-crisis",
+      "file": "spider_man_identity_crisis.json"
+    },
+    {
+      "id": "spider-man-no-way-home",
+      "file": "spider_man_no_way_home.json"
+    },
+    {
+      "id": "spider-man-the-other",
+      "file": "spider_man_the_other.json"
+    },
+    {
+      "id": "spider-verse",
+      "file": "spider_verse.json"
+    },
+    {
+      "id": "spidey",
+      "file": "spidey.json"
+    },
+    {
+      "id": "star-lord-reading-order",
+      "file": "star_lord_reading_order.json"
+    },
+    {
+      "id": "storm-earths-mightiest",
+      "file": "storm_earths_mightiest.json"
+    },
+    {
+      "id": "thanos-imperative",
+      "file": "thanos_imperative.json"
+    },
+    {
+      "id": "thanos-reading-order",
+      "file": "thanos_reading_order.json"
+    },
+    {
+      "id": "thanos-war",
+      "file": "thanos_war.json"
+    },
+    {
+      "id": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+      "file": "the_25_essential_trades_to_marvel_comics_from_1961_to_2000.json"
+    },
+    {
+      "id": "the-55-best-marvel-comics-of-the-1980s",
+      "file": "the_55_best_marvel_comics_of_the_1980s.json"
+    },
+    {
+      "id": "the-8-deaths-of-spider-man",
+      "file": "the_8_deaths_of_spider_man.json"
+    },
+    {
+      "id": "the-best-marvel-cosmic-stories-of-all-time",
+      "file": "the_best_marvel_cosmic_stories_of_all_time.json"
+    },
+    {
+      "id": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+      "file": "the_complete_marvel_reading_order_guide_age_of_apocalypse_reading_order.json"
+    },
+    {
+      "id": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+      "file": "the_complete_marvel_reading_order_guide_x_men_onslaught_reading_order.json"
+    },
+    {
+      "id": "the-death-of-ms-marvel",
+      "file": "the_death_of_ms_marvel.json"
+    },
+    {
+      "id": "the-defenders-reading-order",
+      "file": "the_defenders_reading_order.json"
+    },
+    {
+      "id": "the-maker-reading-order",
+      "file": "the_maker_reading_order.json"
+    },
+    {
+      "id": "the-night-gwen-stacy-died",
+      "file": "the_night_gwen_stacy_died.json"
+    },
+    {
+      "id": "the-ultimates-by-deniz-camp",
+      "file": "the_ultimates_by_deniz_camp.json"
+    },
+    {
+      "id": "the-unbeatable-squirrel-girl",
+      "file": "the_unbeatable_squirrel_girl.json"
+    },
+    {
+      "id": "the-vision-reading-order",
+      "file": "the_vision_reading_order.json"
+    },
+    {
+      "id": "thor-before-war-of-the-realms",
+      "file": "thor_before_war_of_the_realms.json"
+    },
+    {
+      "id": "thor-best-of",
+      "file": "thor_best_of.json"
+    },
+    {
+      "id": "thor-by-walt-simonson",
+      "file": "thor_by_walt_simonson.json"
+    },
+    {
+      "id": "thor-the-mighty-avenger",
+      "file": "thor_the_mighty_avenger.json"
+    },
+    {
+      "id": "thunderbolts-reading-order",
+      "file": "thunderbolts_reading_order.json"
+    },
+    {
+      "id": "time-and-time-again",
+      "file": "time_and_time_again.json"
+    },
+    {
+      "id": "ultimate-comics-spider-man-by-brian-michael-bendis",
+      "file": "ultimate_comics_spider_man_by_brian_michael_bendis.json"
+    },
+    {
+      "id": "ultimate-marvel-intro",
+      "file": "ultimate_marvel_intro.json"
+    },
+    {
+      "id": "ultimate-spider-man-2024",
+      "file": "ultimate_spider_man_2024.json"
+    },
+    {
+      "id": "ultimate-spider-man-by-brian-michael-bendis",
+      "file": "ultimate_spider_man_by_brian_michael_bendis.json"
+    },
+    {
+      "id": "ultimate-spider-man-reading-order",
+      "file": "ultimate_spider_man_reading_order.json"
+    },
+    {
+      "id": "uncanny-avengers-before-axis",
+      "file": "uncanny_avengers_before_axis.json"
+    },
+    {
+      "id": "venom-before-absolute-carnage",
+      "file": "venom_before_absolute_carnage.json"
+    },
+    {
+      "id": "venom-before-king-in-black",
+      "file": "venom_before_king_in_black.json"
+    },
+    {
+      "id": "venom-best-of",
+      "file": "venom_best_of.json"
+    },
+    {
+      "id": "venom-reading-order",
+      "file": "venom_reading_order.json"
+    },
+    {
+      "id": "venomverse",
+      "file": "venomverse.json"
+    },
+    {
+      "id": "wandavision",
+      "file": "wandavision.json"
+    },
+    {
+      "id": "war-of-kings",
+      "file": "war_of_kings.json"
+    },
+    {
+      "id": "war-of-the-realms",
+      "file": "war_of_the_realms.json"
+    },
+    {
+      "id": "weapon-x-1991",
+      "file": "weapon_x_1991.json"
+    },
+    {
+      "id": "white-tiger-ava-ayala",
+      "file": "white_tiger_ava_ayala.json"
+    },
+    {
+      "id": "winter-soldier-bucky-barnes-reading-order",
+      "file": "winter_soldier_bucky_barnes_reading_order.json"
+    },
+    {
+      "id": "wolverine-1982",
+      "file": "wolverine_1982.json"
+    },
+    {
+      "id": "wolverine-1988-100",
+      "file": "wolverine_1988_100.json"
+    },
+    {
+      "id": "wolverine-best-of",
+      "file": "wolverine_best_of.json"
+    },
+    {
+      "id": "wolverine-goes-to-hell",
+      "file": "wolverine_goes_to_hell.json"
+    },
+    {
+      "id": "wolverine-reading-order",
+      "file": "wolverine_reading_order.json"
+    },
+    {
+      "id": "world-war-hulk",
+      "file": "world_war_hulk.json"
+    },
+    {
+      "id": "world-war-hulk-aftersmash",
+      "file": "world_war_hulk_aftersmash.json"
+    },
+    {
+      "id": "wraith-war",
+      "file": "wraith_war.json"
+    },
+    {
+      "id": "x-23-reading-order",
+      "file": "x_23_reading_order.json"
+    },
+    {
+      "id": "x-cutioners-song",
+      "file": "x_cutioners_song.json"
+    },
+    {
+      "id": "x-force-reading-order",
+      "file": "x_force_reading_order.json"
+    },
+    {
+      "id": "x-manhunt",
+      "file": "x_manhunt.json"
+    },
+    {
+      "id": "x-men-age-of-revelation",
+      "file": "x_men_age_of_revelation.json"
+    },
+    {
+      "id": "x-men-age-of-x",
+      "file": "x_men_age_of_x.json"
+    },
+    {
+      "id": "x-men-battle-of-the-atom",
+      "file": "x_men_battle_of_the_atom.json"
+    },
+    {
+      "id": "x-men-curse-of-the-mutants",
+      "file": "x_men_curse_of_the_mutants.json"
+    },
+    {
+      "id": "x-men-divided-we-stand",
+      "file": "x_men_divided_we_stand.json"
+    },
+    {
+      "id": "x-men-extermination",
+      "file": "x_men_extermination.json"
+    },
+    {
+      "id": "x-men-inferno",
+      "file": "x_men_inferno.json"
+    },
+    {
+      "id": "x-men-manifest-destiny",
+      "file": "x_men_manifest_destiny.json"
+    },
+    {
+      "id": "x-men-nation-x",
+      "file": "x_men_nation_x.json"
+    },
+    {
+      "id": "x-men-red-2022",
+      "file": "x_men_red_2022.json"
+    },
+    {
+      "id": "x-men-regenesis",
+      "file": "x_men_regenesis.json"
+    },
+    {
+      "id": "x-men-schism",
+      "file": "x_men_schism.json"
+    },
+    {
+      "id": "x-men-trial-of-jean-grey",
+      "file": "x_men_trial_of_jean_grey.json"
+    },
+    {
+      "id": "x-men-utopia",
+      "file": "x_men_utopia.json"
+    },
+    {
+      "id": "x-of-swords",
+      "file": "x_of_swords.json"
+    },
+    {
+      "id": "x-termination",
+      "file": "x_termination.json"
+    },
+    {
+      "id": "x-tinction-agenda",
+      "file": "x_tinction_agenda.json"
+    },
+    {
+      "id": "xmen-claremont-era",
+      "file": "xmen_claremont_era.json"
+    },
+    {
+      "id": "xmen-silver-age",
+      "file": "xmen_silver_age.json"
+    },
+    {
+      "id": "young-avengers-reading-order",
+      "file": "young_avengers_reading_order.json"
+    }
+  ],
+  "peerOrders": [
+    {
+      "orderId": "infinity-gauntlet",
+      "issueIds": [
+        "15169",
+        "15170",
+        "15171",
+        "15172",
+        "15173",
+        "11448",
+        "11449",
+        "15176",
+        "15177",
+        "15178",
+        "15179",
+        "15180",
+        "15181",
+        "77246",
+        "63311",
+        "10775",
+        "15182",
+        "15183",
+        "15184",
+        "15185",
+        "15187",
+        "9286",
+        "18913",
+        "18914",
+        "20192",
+        "9194",
+        "15188",
+        "15189",
+        "9287",
+        "20193",
+        "15190",
+        "15191",
+        "9288",
+        "20194",
+        "15192",
+        "15193",
+        "9289",
+        "20195",
+        "9195",
+        "20196",
+        "15194",
+        "15195",
+        "9290",
+        "15196",
+        "9291",
+        "9196",
+        "71945",
+        "15198",
+        "20197",
+        "18413"
+      ]
+    },
+    {
+      "orderId": "infinity-war",
+      "issueIds": [
+        "7789",
+        "9292",
+        "13190",
+        "20204",
+        "15205",
+        "20205",
+        "10783",
+        "9293",
+        "12650",
+        "15206",
+        "15207",
+        "20206",
+        "13191",
+        "9294",
+        "10020",
+        "10021",
+        "10023",
+        "10024",
+        "69159",
+        "18261",
+        "13192",
+        "18453",
+        "68914",
+        "68915",
+        "18926",
+        "8308",
+        "20207",
+        "9295",
+        "12651",
+        "58025",
+        "58026",
+        "58027",
+        "18262",
+        "68916",
+        "18927",
+        "9296",
+        "18454",
+        "20208",
+        "20209",
+        "13193",
+        "18414",
+        "18263",
+        "9297",
+        "13195",
+        "68917",
+        "12652",
+        "18929"
+      ]
+    },
+    {
+      "orderId": "infinity-crusade",
+      "issueIds": [
+        "23307",
+        "9543",
+        "9544",
+        "18422",
+        "20217",
+        "11791",
+        "17838",
+        "11792",
+        "23483",
+        "23308",
+        "20218",
+        "11793",
+        "12665",
+        "80650",
+        "23484",
+        "18423",
+        "68930",
+        "23309",
+        "20219",
+        "17839",
+        "80651",
+        "23485",
+        "18425",
+        "15223",
+        "23310",
+        "23486",
+        "15224",
+        "15225",
+        "23311",
+        "79129",
+        "23487",
+        "11794",
+        "18426",
+        "18427",
+        "23312",
+        "11795"
+      ]
+    },
+    {
+      "orderId": "maximum-carnage",
+      "issueIds": [
+        "38033",
+        "11976",
+        "6791",
+        "10795",
+        "14656",
+        "11977",
+        "6792",
+        "10796",
+        "14657",
+        "11978",
+        "6794",
+        "10797",
+        "14658"
+      ]
+    },
+    {
+      "orderId": "siege-of-darkness",
+      "issueIds": [
+        "80298",
+        "22679",
+        "10059",
+        "73587",
+        "78162",
+        "10060",
+        "20224",
+        "68435",
+        "81740",
+        "22680",
+        "10061",
+        "77215",
+        "80283",
+        "10062",
+        "20225",
+        "68436",
+        "83794"
+      ]
+    },
+    {
+      "orderId": "over-the-edge",
+      "issueIds": [
+        "8345",
+        "20247",
+        "9244",
+        "9245"
+      ]
+    },
+    {
+      "orderId": "age-of-apocalypse",
+      "issueIds": [
+        "14326",
+        "12184",
+        "13860",
+        "14327",
+        "91781",
+        "91782",
+        "12185",
+        "13861",
+        "14329",
+        "13862",
+        "14330",
+        "7394",
+        "18172",
+        "18173",
+        "17870",
+        "17871",
+        "17872",
+        "17873",
+        "12386",
+        "17735",
+        "18253",
+        "16077",
+        "20038",
+        "18099",
+        "17731",
+        "20044",
+        "18177",
+        "17732",
+        "20045",
+        "18100",
+        "16078",
+        "18254",
+        "20039",
+        "17736",
+        "18188",
+        "17701",
+        "20046",
+        "17737",
+        "17733",
+        "18255",
+        "16079",
+        "20040",
+        "18199",
+        "18101",
+        "18165",
+        "18256",
+        "20041",
+        "17738",
+        "18210",
+        "20047",
+        "18102",
+        "18166",
+        "16080",
+        "17734",
+        "12370",
+        "1741"
+      ]
+    },
+    {
+      "orderId": "heroes-reborn-1996-cbro",
+      "issueIds": [
+        "7836",
+        "7841",
+        "7842",
+        "7843",
+        "7844",
+        "17751",
+        "13310",
+        "13311",
+        "17756",
+        "17757",
+        "13318",
+        "16328",
+        "16333",
+        "16334",
+        "16335",
+        "17758",
+        "17759",
+        "16336",
+        "13319",
+        "13320",
+        "13321",
+        "17760",
+        "16337",
+        "7845",
+        "13322",
+        "16338",
+        "16339",
+        "16340",
+        "16329",
+        "16330",
+        "17761",
+        "17762",
+        "7846",
+        "17763",
+        "17752",
+        "17753",
+        "7847",
+        "7848",
+        "7837",
+        "7838",
+        "13323",
+        "13324",
+        "13313",
+        "13314",
+        "13315",
+        "17754",
+        "16331",
+        "7839",
+        "29233",
+        "58427",
+        "58428",
+        "58429",
+        "84083",
+        "84081",
+        "84085",
+        "84084",
+        "66234",
+        "84086",
+        "84082"
+      ]
+    },
+    {
+      "orderId": "avengers-by-kurt-busiek",
+      "issueIds": [
+        "17490",
+        "17501",
+        "17512",
+        "17523",
+        "17534",
+        "17545",
+        "37835",
+        "12815",
+        "53686",
+        "17556",
+        "17567",
+        "17573",
+        "17491",
+        "17492",
+        "6946",
+        "12405",
+        "12406",
+        "12407",
+        "12408",
+        "12409",
+        "12410",
+        "12411",
+        "12412",
+        "12402",
+        "12403",
+        "12404",
+        "17493",
+        "17494",
+        "17495",
+        "17496",
+        "17497",
+        "20626",
+        "17498",
+        "17499",
+        "17500",
+        "17502",
+        "17503",
+        "17504",
+        "17505",
+        "20627",
+        "17506",
+        "17507",
+        "17508",
+        "17509",
+        "17510",
+        "17511",
+        "17513",
+        "17514",
+        "17515",
+        "17516",
+        "17517",
+        "19032",
+        "10284",
+        "10285",
+        "17518",
+        "10286",
+        "17519",
+        "17520",
+        "17521",
+        "17522",
+        "17524",
+        "17525",
+        "17526",
+        "17527",
+        "17528",
+        "17529",
+        "17530",
+        "17531",
+        "17532",
+        "17533",
+        "17535",
+        "17536",
+        "17537",
+        "17538",
+        "17539",
+        "17540",
+        "17541"
+      ]
+    },
+    {
+      "orderId": "heroes-reborn-1996",
+      "issueIds": [
+        "10453",
+        "13310",
+        "17751",
+        "16328",
+        "7836",
+        "13311",
+        "17756",
+        "16333",
+        "7841",
+        "13318",
+        "17757",
+        "16334",
+        "7842",
+        "13319",
+        "17758",
+        "16335",
+        "7843",
+        "13320",
+        "17759",
+        "16336",
+        "7844",
+        "13321",
+        "17760",
+        "16337",
+        "7845",
+        "13322",
+        "17761",
+        "16338",
+        "7846",
+        "13323",
+        "17762",
+        "16339",
+        "7847",
+        "13324",
+        "17763",
+        "16340",
+        "7848",
+        "13313",
+        "17752",
+        "16329",
+        "7837",
+        "13314",
+        "17753",
+        "16330",
+        "7838",
+        "13315",
+        "17754",
+        "16331",
+        "7839",
+        "29233",
+        "58427",
+        "58428",
+        "58429",
+        "84083",
+        "84081",
+        "84082",
+        "84085",
+        "84086",
+        "84084",
+        "66234"
+      ]
+    }
+  ],
+  "held": [
+    {
+      "id": "countdown",
+      "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1739",
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1730",
+      "disposition": "Held under the owner decision because no source position has an exact match; no card, alias or placeholder.",
+      "source": {
+        "url": "https://comicbookreadingorders.com/marvel/events/countdown-reading-order/",
+        "retrievedAt": "2026-12-13T21:51:17.5865094-08:00",
+        "contentSha256": "5a498777016c17771e31d92684f69128802c8589fc49e16d3924ba993239eaf6",
+        "boundary": "The visible Single Issues panel, in source order."
+      },
+      "sourceRows": [
+        {
+          "sourcePosition": 1,
+          "sourceTitle": "Punisher Vol. 2 #103",
+          "sourceIssueYearLabel": "(1995)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/21468/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:08.944Z",
+              "responseSha256": "061fe60392d4853e8f73bfd318eb6a586914bd797b5a065136c5ce95d28040bc",
+              "itemCount": 64,
+              "total": 64,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 2,
+          "sourceTitle": "Punisher War Journal #79",
+          "sourceIssueYearLabel": "(1995)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/5860/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:15.057Z",
+              "responseSha256": "efec000d7f29b3a75e72b2836b890dccb7f99a97befc8ca1d57123b131e536f1",
+              "itemCount": 30,
+              "total": 30,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 3,
+          "sourceTitle": "Punisher: War Zone #41",
+          "sourceIssueYearLabel": "(1995)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/2065/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:21.170Z",
+              "responseSha256": "02fe1867bec24287717d3e53ae5ec1daafdd06f47059f296e51d3f39de5c7c6f",
+              "itemCount": 21,
+              "total": 21,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 4,
+          "sourceTitle": "Punisher Vol. 2 #104",
+          "sourceIssueYearLabel": "(1995)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/21468/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:08.944Z",
+              "responseSha256": "061fe60392d4853e8f73bfd318eb6a586914bd797b5a065136c5ce95d28040bc",
+              "itemCount": 64,
+              "total": 64,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 5,
+          "sourceTitle": "Punisher War Journal #80",
+          "sourceIssueYearLabel": "(1995)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/5860/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:15.057Z",
+              "responseSha256": "efec000d7f29b3a75e72b2836b890dccb7f99a97befc8ca1d57123b131e536f1",
+              "itemCount": 30,
+              "total": 30,
+              "hasNext": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "for-love-nor-money",
+      "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1740",
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1728",
+      "disposition": "Held under the owner decision because no source position has an exact match; no card, alias or placeholder.",
+      "source": {
+        "url": "https://comicbookreadingorders.com/marvel/events/for-love-nor-money-reading-order/",
+        "retrievedAt": "2026-12-13T21:51:25.3729802-08:00",
+        "contentSha256": "139df2146239ee3e9cd66dbd6066f3f0ed44675b32704669003dd71ed8116a37",
+        "boundary": "The visible Single Issues panel, in source order."
+      },
+      "sourceRows": [
+        {
+          "sourcePosition": 1,
+          "sourceTitle": "Terror Inc. #11",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/search/issues?q=Terror%20Inc&limit=200",
+              "status": 200,
+              "fetchedAt": "2026-12-04T00:05:54.237Z",
+              "responseSha256": "e72d7df6cd02fb3bd6cc79f66b4376d9f29255c9c5432e7d6e20c7bd9aafe8a6",
+              "itemCount": 0
+            }
+          ]
+        },
+        {
+          "sourcePosition": 2,
+          "sourceTitle": "Cage #15",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/20944/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:33.373Z",
+              "responseSha256": "37a194bf1363e05010aae20c92d91c14d3bfe88c4ff65b116d920e15be5d159b",
+              "itemCount": 1,
+              "total": 1,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 3,
+          "sourceTitle": "Silver Sable #13",
+          "sourceIssueYearLabel": null,
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/16367/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:39.480Z",
+              "responseSha256": "82023131edc0c23734d4d3dcac4aaebcf53a39a5b28b8bb4b04f93fe7b3d81e4",
+              "itemCount": 2,
+              "total": 2,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 4,
+          "sourceTitle": "Terror Inc. #12",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/search/issues?q=Terror%20Inc&limit=200",
+              "status": 200,
+              "fetchedAt": "2026-12-04T00:05:54.237Z",
+              "responseSha256": "e72d7df6cd02fb3bd6cc79f66b4376d9f29255c9c5432e7d6e20c7bd9aafe8a6",
+              "itemCount": 0
+            }
+          ]
+        },
+        {
+          "sourcePosition": 5,
+          "sourceTitle": "Cage #16",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/20944/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:33.373Z",
+              "responseSha256": "37a194bf1363e05010aae20c92d91c14d3bfe88c4ff65b116d920e15be5d159b",
+              "itemCount": 1,
+              "total": 1,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 6,
+          "sourceTitle": "Silver Sable #14",
+          "sourceIssueYearLabel": null,
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/16367/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:39.480Z",
+              "responseSha256": "82023131edc0c23734d4d3dcac4aaebcf53a39a5b28b8bb4b04f93fe7b3d81e4",
+              "itemCount": 2,
+              "total": 2,
+              "hasNext": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "road-to-vengeance-missing-link",
+      "guideIssue": "https://github.com/raymond-nassar/recap-page/issues/1747",
+      "gapIssue": "https://github.com/raymond-nassar/recap-page/issues/1729",
+      "disposition": "Held under the owner decision because no source position has an exact match; no card, alias or placeholder.",
+      "source": {
+        "url": "https://comicbookreadingorders.com/marvel/events/road-to-vengeance-missing-link-reading-order/",
+        "retrievedAt": "2026-12-13T21:51:54.6851824-08:00",
+        "contentSha256": "2a374f81af4b37713c774a052d875b5b380d58e59bf7a98b3a38d3822cd66c82",
+        "boundary": "The visible Single Issues panel, in source order."
+      },
+      "sourceRows": [
+        {
+          "sourcePosition": 1,
+          "sourceTitle": "Ghost Rider Vol. 3 #41",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/6255/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:56:03.365Z",
+              "responseSha256": "8928352d2f973278a84170b758d68495123e1a0e45ffdb675d2d8fa1c88b320a",
+              "itemCount": 43,
+              "total": 43,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 2,
+          "sourceTitle": "Ghost Rider/Blaze: Spirits of Vengeance #14",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/22916/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:27.272Z",
+              "responseSha256": "86a495e7830d41749ec00f7acd07320a3255d921d2543076d83e1aaad2554db0",
+              "itemCount": 15,
+              "total": 15,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 3,
+          "sourceTitle": "Ghost Rider Vol. 3 #42",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/6255/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:56:03.365Z",
+              "responseSha256": "8928352d2f973278a84170b758d68495123e1a0e45ffdb675d2d8fa1c88b320a",
+              "itemCount": 43,
+              "total": 43,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 4,
+          "sourceTitle": "Ghost Rider/Blaze: Spirits of Vengeance #15",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/22916/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:27.272Z",
+              "responseSha256": "86a495e7830d41749ec00f7acd07320a3255d921d2543076d83e1aaad2554db0",
+              "itemCount": 15,
+              "total": 15,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 5,
+          "sourceTitle": "Ghost Rider Vol. 3 #43",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/6255/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:56:03.365Z",
+              "responseSha256": "8928352d2f973278a84170b758d68495123e1a0e45ffdb675d2d8fa1c88b320a",
+              "itemCount": 43,
+              "total": 43,
+              "hasNext": false
+            }
+          ]
+        },
+        {
+          "sourcePosition": 6,
+          "sourceTitle": "Ghost Rider/Blaze: Spirits of Vengeance #16",
+          "sourceIssueYearLabel": "(1993)",
+          "selectedIssueId": null,
+          "resolutionStatus": "metadata-gap",
+          "failedLookups": [
+            {
+              "url": "https://marvel.emreparker.com/v1/series/22916/issues?limit=200&offset=0",
+              "status": 200,
+              "fetchedAt": "2026-12-03T23:58:27.272Z",
+              "responseSha256": "86a495e7830d41749ec00f7acd07320a3255d921d2543076d83e1aaad2554db0",
+              "itemCount": 15,
+              "total": 15,
+              "hasNext": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

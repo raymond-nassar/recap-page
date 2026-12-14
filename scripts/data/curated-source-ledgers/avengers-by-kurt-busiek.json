@@ -1,0 +1,5423 @@
+{
+  "schemaVersion": 1,
+  "id": "avengers-by-kurt-busiek",
+  "status": "unsigned candidate source evidence",
+  "source": {
+    "provider": "Comic Book Herald",
+    "url": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
+    "section": "The Avengers: Where Do I Start?",
+    "retrievedAt": "2026-12-14T06:35:15Z",
+    "pageCaptureSha256": "93c4957700e133534c43a3dcaeca83ed9e4c6e27b83bd044eec581f325459846",
+    "boundary": "The Kurt Busiek and George Perez run: Avengers (1998) #1 to #56, as Avengers Assemble Vol 1 to Vol 5. The page names Avengers Forever only in prose, not as a reading entry.",
+    "selectionEvidence": {
+      "kind": "owner-supplied table",
+      "url": "https://github.com/raymond-nassar/recap-page/issues/1837#issuecomment-7689855253",
+      "receivedAt": "2026-12-13T22:02:00-08:00",
+      "contentSha256": "2efb3b221496af33e0a472b39ab481d983bf6acd58e657a50c052a96441767e9",
+      "ownerStatement": "I pulled the Busiek list from this guide [Avengers Reading Order: Where To Start With Avengers Comics!](https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/)",
+      "columns": [
+        "Order",
+        "Issue",
+        "Marvel.com link",
+        "Story arc",
+        "Collected in",
+        "Collection link",
+        "Writer"
+      ]
+    },
+    "reconciliation": {
+      "onSourcePage": 56,
+      "sameOrderAsSource": true,
+      "ownerAdditions": [
+        {
+          "sourcePosition": 7,
+          "issue": "Iron Man (1998) #7",
+          "storyArc": "Live Kree or Die"
+        },
+        {
+          "sourcePosition": 8,
+          "issue": "Captain America (1998) #8",
+          "storyArc": "Live Kree or Die"
+        },
+        {
+          "sourcePosition": 9,
+          "issue": "Quicksilver (1997) #10",
+          "storyArc": "Live Kree or Die"
+        },
+        {
+          "sourcePosition": 15,
+          "issue": "Avengers Forever (1998) #1",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 16,
+          "issue": "Avengers Forever (1998) #2",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 17,
+          "issue": "Avengers Forever (1998) #3",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 18,
+          "issue": "Avengers Forever (1998) #4",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 19,
+          "issue": "Avengers Forever (1998) #5",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 20,
+          "issue": "Avengers Forever (1998) #6",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 21,
+          "issue": "Avengers Forever (1998) #7",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 22,
+          "issue": "Avengers Forever (1998) #8",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 23,
+          "issue": "Avengers Forever (1998) #9",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 24,
+          "issue": "Avengers Forever (1998) #10",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 25,
+          "issue": "Avengers Forever (1998) #11",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 26,
+          "issue": "Avengers Forever (1998) #12",
+          "storyArc": "Avengers Forever"
+        },
+        {
+          "sourcePosition": 32,
+          "issue": "Avengers Annual (1999) #1",
+          "storyArc": null
+        },
+        {
+          "sourcePosition": 40,
+          "issue": "Avengers Annual (2000) #1",
+          "storyArc": null
+        },
+        {
+          "sourcePosition": 52,
+          "issue": "Maximum Security: Dangerous Planet (2000) #1",
+          "storyArc": "Maximum Security"
+        },
+        {
+          "sourcePosition": 53,
+          "issue": "Maximum Security (2000) #1",
+          "storyArc": "Maximum Security"
+        },
+        {
+          "sourcePosition": 54,
+          "issue": "Maximum Security (2000) #2",
+          "storyArc": "Maximum Security"
+        },
+        {
+          "sourcePosition": 56,
+          "issue": "Maximum Security (2000) #3",
+          "storyArc": "Maximum Security"
+        }
+      ],
+      "storyArcsOnSourcePage": false
+    },
+    "note": "The owner table is the selection and order. Story-arc names, writer credits and collection links come from the owner table and are source facts, not card text; the arcs become checklist sections and rows with no arc carry none."
+  },
+  "ownerDecision": "Guide Issue #1837. Owner request 2026-12-13 22:02 -08:00: \"I wanted to create a reading list for the Kurt Busiek era of Avengers.\" Ships in the Marvel Ages PR (pr=with_ages).",
+  "approvedCopy": {
+    "title": "Avengers by Kurt Busiek",
+    "description": "The Avengers reunite to face Morgan le Fay, Ultron's return and Kang's war to conquer Earth.",
+    "receipt": "Owner approved 2026-12-13 (approve=approve; scope 77; busiek_credit=approve), relayed by the delivery coordinator."
+  },
+  "counts": {
+    "sourcePositions": 77,
+    "resolved": 77,
+    "omitted": 0,
+    "unresolvedGaps": 0,
+    "repeats": 0
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "avengers-by-kurt-busiek-1",
+      "sourceIssueReference": "Avengers (1998) #1",
+      "sourceStoryArc": "Morgan Conquest",
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17490/",
+      "selectedIssueId": 17490,
+      "resolvedIssueTitle": "Avengers (1998) #1",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17490/avengers_1998_1",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "avengers-by-kurt-busiek-2",
+      "sourceIssueReference": "Avengers (1998) #2",
+      "sourceStoryArc": "Morgan Conquest",
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17501/",
+      "selectedIssueId": 17501,
+      "resolvedIssueTitle": "Avengers (1998) #2",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17501/avengers_1998_2",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "avengers-by-kurt-busiek-3",
+      "sourceIssueReference": "Avengers (1998) #3",
+      "sourceStoryArc": "Morgan Conquest",
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17512/",
+      "selectedIssueId": 17512,
+      "resolvedIssueTitle": "Avengers (1998) #3",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17512/avengers_1998_3",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "avengers-by-kurt-busiek-4",
+      "sourceIssueReference": "Avengers (1998) #4",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17523/",
+      "selectedIssueId": 17523,
+      "resolvedIssueTitle": "Avengers (1998) #4",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17523/avengers_1998_4",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "avengers-by-kurt-busiek-5",
+      "sourceIssueReference": "Avengers (1998) #5",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17534/",
+      "selectedIssueId": 17534,
+      "resolvedIssueTitle": "Avengers (1998) #5",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17534/avengers_1998_5",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "avengers-by-kurt-busiek-6",
+      "sourceIssueReference": "Avengers (1998) #6",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17545/",
+      "selectedIssueId": 17545,
+      "resolvedIssueTitle": "Avengers (1998) #6",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17545/avengers_1998_6",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "avengers-by-kurt-busiek-7",
+      "sourceIssueReference": "Iron Man (1998) #7",
+      "sourceStoryArc": "Live Kree or Die",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Kurt Busiek & Richard Howell",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 37835,
+      "resolvedIssueTitle": "Iron Man (1998) #7",
+      "seriesId": 2572,
+      "seriesName": "Iron Man (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/37835/iron_man_1998_7",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "avengers-by-kurt-busiek-8",
+      "sourceIssueReference": "Captain America (1998) #8",
+      "sourceStoryArc": "Live Kree or Die",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Mark Waid",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 12815,
+      "resolvedIssueTitle": "Captain America (1998) #8",
+      "seriesId": 1997,
+      "seriesName": "Captain America (1998 - 2002)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12815/captain_america_1998_8",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "avengers-by-kurt-busiek-9",
+      "sourceIssueReference": "Quicksilver (1997) #10",
+      "sourceStoryArc": "Live Kree or Die",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "John Ostrander & Joe Edkin",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 53686,
+      "resolvedIssueTitle": "Quicksilver (1997) #10",
+      "seriesId": 20086,
+      "seriesName": "Quicksilver (1997 - 1998)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/53686/quicksilver_1997_10",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "avengers-by-kurt-busiek-10",
+      "sourceIssueReference": "Avengers (1998) #7",
+      "sourceStoryArc": "Live Kree or Die",
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17556/",
+      "selectedIssueId": 17556,
+      "resolvedIssueTitle": "Avengers (1998) #7",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17556/avengers_1998_7",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "avengers-by-kurt-busiek-11",
+      "sourceIssueReference": "Avengers (1998) #8",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17567/",
+      "selectedIssueId": 17567,
+      "resolvedIssueTitle": "Avengers (1998) #8",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17567/avengers_1998_8",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "avengers-by-kurt-busiek-12",
+      "sourceIssueReference": "Avengers (1998) #9",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17573/",
+      "selectedIssueId": 17573,
+      "resolvedIssueTitle": "Avengers (1998) #9",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17573/avengers_1998_9",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "avengers-by-kurt-busiek-13",
+      "sourceIssueReference": "Avengers (1998) #10",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17491/",
+      "selectedIssueId": 17491,
+      "resolvedIssueTitle": "Avengers (1998) #10",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17491/avengers_1998_10",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/agatha_harkness_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "avengers-by-kurt-busiek-14",
+      "sourceIssueReference": "Avengers (1998) #11",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 1 (#1–#11)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785144986",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17492/",
+      "selectedIssueId": 17492,
+      "resolvedIssueTitle": "Avengers (1998) #11",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17492/avengers_1998_11",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/agatha_harkness_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "avengers-by-kurt-busiek-15",
+      "sourceIssueReference": "Avengers Forever (1998) #1",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/6946/",
+      "selectedIssueId": 6946,
+      "resolvedIssueTitle": "Avengers Forever (1998) #1",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6946/avengers_forever_1998_1",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "avengers-by-kurt-busiek-16",
+      "sourceIssueReference": "Avengers Forever (1998) #2",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12405/",
+      "selectedIssueId": 12405,
+      "resolvedIssueTitle": "Avengers Forever (1998) #2",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12405/avengers_forever_1998_2",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "avengers-by-kurt-busiek-17",
+      "sourceIssueReference": "Avengers Forever (1998) #3",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12406/",
+      "selectedIssueId": 12406,
+      "resolvedIssueTitle": "Avengers Forever (1998) #3",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12406/avengers_forever_1998_3",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "avengers-by-kurt-busiek-18",
+      "sourceIssueReference": "Avengers Forever (1998) #4",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12407/",
+      "selectedIssueId": 12407,
+      "resolvedIssueTitle": "Avengers Forever (1998) #4",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12407/avengers_forever_1998_4",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "avengers-by-kurt-busiek-19",
+      "sourceIssueReference": "Avengers Forever (1998) #5",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12408/",
+      "selectedIssueId": 12408,
+      "resolvedIssueTitle": "Avengers Forever (1998) #5",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12408/avengers_forever_1998_5",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "avengers-by-kurt-busiek-20",
+      "sourceIssueReference": "Avengers Forever (1998) #6",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12409/",
+      "selectedIssueId": 12409,
+      "resolvedIssueTitle": "Avengers Forever (1998) #6",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12409/avengers_forever_1998_6",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "avengers-by-kurt-busiek-21",
+      "sourceIssueReference": "Avengers Forever (1998) #7",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12410/",
+      "selectedIssueId": 12410,
+      "resolvedIssueTitle": "Avengers Forever (1998) #7",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12410/avengers_forever_1998_7",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "avengers-by-kurt-busiek-22",
+      "sourceIssueReference": "Avengers Forever (1998) #8",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek (co-writer not confirmed)",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12411/",
+      "selectedIssueId": 12411,
+      "resolvedIssueTitle": "Avengers Forever (1998) #8",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12411/avengers_forever_1998_8",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "avengers-by-kurt-busiek-23",
+      "sourceIssueReference": "Avengers Forever (1998) #9",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek & Roger Stern",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12412/",
+      "selectedIssueId": 12412,
+      "resolvedIssueTitle": "Avengers Forever (1998) #9",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12412/avengers_forever_1998_9",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "avengers-by-kurt-busiek-24",
+      "sourceIssueReference": "Avengers Forever (1998) #10",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek (co-writer not confirmed)",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12402/",
+      "selectedIssueId": 12402,
+      "resolvedIssueTitle": "Avengers Forever (1998) #10",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12402/avengers_forever_1998_10",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "avengers-by-kurt-busiek-25",
+      "sourceIssueReference": "Avengers Forever (1998) #11",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek & Roger Stern",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12403/",
+      "selectedIssueId": 12403,
+      "resolvedIssueTitle": "Avengers Forever (1998) #11",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12403/avengers_forever_1998_11",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "avengers-by-kurt-busiek-26",
+      "sourceIssueReference": "Avengers Forever (1998) #12",
+      "sourceStoryArc": "Avengers Forever",
+      "sourceCollectedIn": "Avengers Forever (#1–#12)",
+      "sourceCollectionLink": "https://www.marvel.com/comics/issue/72737/avengers_forever_trade_paperback",
+      "sourceWriterCredit": "Kurt Busiek (co-writer not confirmed)",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/12404/",
+      "selectedIssueId": 12404,
+      "resolvedIssueTitle": "Avengers Forever (1998) #12",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12404/avengers_forever_1998_12",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "avengers-by-kurt-busiek-27",
+      "sourceIssueReference": "Avengers (1998) #12",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17493/",
+      "selectedIssueId": 17493,
+      "resolvedIssueTitle": "Avengers (1998) #12",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17493/avengers_1998_12",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "avengers-by-kurt-busiek-28",
+      "sourceIssueReference": "Avengers (1998) #13",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17494/",
+      "selectedIssueId": 17494,
+      "resolvedIssueTitle": "Avengers (1998) #13",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17494/avengers_1998_13",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "avengers-by-kurt-busiek-29",
+      "sourceIssueReference": "Avengers (1998) #14",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17495/",
+      "selectedIssueId": 17495,
+      "resolvedIssueTitle": "Avengers (1998) #14",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17495/avengers_1998_14",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "avengers-by-kurt-busiek-30",
+      "sourceIssueReference": "Avengers (1998) #15",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17496/",
+      "selectedIssueId": 17496,
+      "resolvedIssueTitle": "Avengers (1998) #15",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17496/avengers_1998_15",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "avengers-by-kurt-busiek-31",
+      "sourceIssueReference": "Avengers (1998) #16",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Jerry Ordway (per Read Things Right)",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17497/",
+      "selectedIssueId": 17497,
+      "resolvedIssueTitle": "Avengers (1998) #16",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17497/avengers_1998_16",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "avengers-by-kurt-busiek-32",
+      "sourceIssueReference": "Avengers Annual (1999) #1",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Not confirmed",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 20626,
+      "resolvedIssueTitle": "Avengers Annual (1999) #1",
+      "seriesId": 22936,
+      "seriesName": "Avengers Annual (1999)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20626/avengers_annual_1999_1",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "avengers-by-kurt-busiek-33",
+      "sourceIssueReference": "Avengers (1998) #17",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Jerry Ordway (per Read Things Right)",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17498/",
+      "selectedIssueId": 17498,
+      "resolvedIssueTitle": "Avengers (1998) #17",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17498/avengers_1998_17",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "avengers-by-kurt-busiek-34",
+      "sourceIssueReference": "Avengers (1998) #18",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Jerry Ordway (per Read Things Right)",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17499/",
+      "selectedIssueId": 17499,
+      "resolvedIssueTitle": "Avengers (1998) #18",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17499/avengers_1998_18",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "avengers-by-kurt-busiek-35",
+      "sourceIssueReference": "Avengers (1998) #19",
+      "sourceStoryArc": "Ultron Unlimited",
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17500/",
+      "selectedIssueId": 17500,
+      "resolvedIssueTitle": "Avengers (1998) #19",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17500/avengers_1998_19",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "avengers-by-kurt-busiek-36",
+      "sourceIssueReference": "Avengers (1998) #20",
+      "sourceStoryArc": "Ultron Unlimited",
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17502/",
+      "selectedIssueId": 17502,
+      "resolvedIssueTitle": "Avengers (1998) #20",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17502/avengers_1998_20",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "avengers-by-kurt-busiek-37",
+      "sourceIssueReference": "Avengers (1998) #21",
+      "sourceStoryArc": "Ultron Unlimited",
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17503/",
+      "selectedIssueId": 17503,
+      "resolvedIssueTitle": "Avengers (1998) #21",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17503/avengers_1998_21",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "avengers-by-kurt-busiek-38",
+      "sourceIssueReference": "Avengers (1998) #22",
+      "sourceStoryArc": "Ultron Unlimited",
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17504/",
+      "selectedIssueId": 17504,
+      "resolvedIssueTitle": "Avengers (1998) #22",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17504/avengers_1998_22",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/ant_man_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "avengers-by-kurt-busiek-39",
+      "sourceIssueReference": "Avengers (1998) #23",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 2 (#12–#23)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161260",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17505/",
+      "selectedIssueId": 17505,
+      "resolvedIssueTitle": "Avengers (1998) #23",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17505/avengers_1998_23",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "avengers-by-kurt-busiek-40",
+      "sourceIssueReference": "Avengers Annual (2000) #1",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 20627,
+      "resolvedIssueTitle": "Avengers Annual (2000) #1",
+      "seriesId": 26449,
+      "seriesName": "Avengers Annual (2000)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/20627/avengers_annual_2000_1",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/hawkeye_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "avengers-by-kurt-busiek-41",
+      "sourceIssueReference": "Avengers (1998) #24",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17506/",
+      "selectedIssueId": 17506,
+      "resolvedIssueTitle": "Avengers (1998) #24",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17506/avengers_1998_24",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "avengers-by-kurt-busiek-42",
+      "sourceIssueReference": "Avengers (1998) #25",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17507/",
+      "selectedIssueId": 17507,
+      "resolvedIssueTitle": "Avengers (1998) #25",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17507/avengers_1998_25",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/the_vision_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "avengers-by-kurt-busiek-43",
+      "sourceIssueReference": "Avengers (1998) #26",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17508/",
+      "selectedIssueId": 17508,
+      "resolvedIssueTitle": "Avengers (1998) #26",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17508/avengers_1998_26",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "avengers-by-kurt-busiek-44",
+      "sourceIssueReference": "Avengers (1998) #27",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17509/",
+      "selectedIssueId": 17509,
+      "resolvedIssueTitle": "Avengers (1998) #27",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17509/avengers_1998_27",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "avengers-by-kurt-busiek-45",
+      "sourceIssueReference": "Avengers (1998) #28",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17510/",
+      "selectedIssueId": 17510,
+      "resolvedIssueTitle": "Avengers (1998) #28",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17510/avengers_1998_28",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "avengers-by-kurt-busiek-46",
+      "sourceIssueReference": "Avengers (1998) #29",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17511/",
+      "selectedIssueId": 17511,
+      "resolvedIssueTitle": "Avengers (1998) #29",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17511/avengers_1998_29",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "avengers-by-kurt-busiek-47",
+      "sourceIssueReference": "Avengers (1998) #30",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17513/",
+      "selectedIssueId": 17513,
+      "resolvedIssueTitle": "Avengers (1998) #30",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17513/avengers_1998_30",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "avengers-by-kurt-busiek-48",
+      "sourceIssueReference": "Avengers (1998) #31",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17514/",
+      "selectedIssueId": 17514,
+      "resolvedIssueTitle": "Avengers (1998) #31",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17514/avengers_1998_31",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "avengers-by-kurt-busiek-49",
+      "sourceIssueReference": "Avengers (1998) #32",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17515/",
+      "selectedIssueId": 17515,
+      "resolvedIssueTitle": "Avengers (1998) #32",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17515/avengers_1998_32",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 50,
+      "sourceKey": "avengers-by-kurt-busiek-50",
+      "sourceIssueReference": "Avengers (1998) #33",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17516/",
+      "selectedIssueId": 17516,
+      "resolvedIssueTitle": "Avengers (1998) #33",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17516/avengers_1998_33",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 51,
+      "sourceKey": "avengers-by-kurt-busiek-51",
+      "sourceIssueReference": "Avengers (1998) #34",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 3 (#24–#34)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/0785161961",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17517/",
+      "selectedIssueId": 17517,
+      "resolvedIssueTitle": "Avengers (1998) #34",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17517/avengers_1998_34",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/black_widow_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 52,
+      "sourceKey": "avengers-by-kurt-busiek-52",
+      "sourceIssueReference": "Maximum Security: Dangerous Planet (2000) #1",
+      "sourceStoryArc": "Maximum Security",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 19032,
+      "resolvedIssueTitle": "MAXIMUM SECURITY: DANGEROUS PLANET 1 (2000) #1",
+      "seriesId": 3706,
+      "seriesName": "MAXIMUM SECURITY: DANGEROUS PLANET 1 (2000)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/19032/maximum_security_dangerous_planet_1_2000_1",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/maximum_security.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 53,
+      "sourceKey": "avengers-by-kurt-busiek-53",
+      "sourceIssueReference": "Maximum Security (2000) #1",
+      "sourceStoryArc": "Maximum Security",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 10284,
+      "resolvedIssueTitle": "Maximum Security (2000) #1",
+      "seriesId": 2049,
+      "seriesName": "Maximum Security (2000 - 2001)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10284/maximum_security_2000_1",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/maximum_security.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 54,
+      "sourceKey": "avengers-by-kurt-busiek-54",
+      "sourceIssueReference": "Maximum Security (2000) #2",
+      "sourceStoryArc": "Maximum Security",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 10285,
+      "resolvedIssueTitle": "Maximum Security (2000) #2",
+      "seriesId": 2049,
+      "seriesName": "Maximum Security (2000 - 2001)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10285/maximum_security_2000_2",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/maximum_security.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 55,
+      "sourceKey": "avengers-by-kurt-busiek-55",
+      "sourceIssueReference": "Avengers (1998) #35",
+      "sourceStoryArc": "Maximum Security",
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17518/",
+      "selectedIssueId": 17518,
+      "resolvedIssueTitle": "Avengers (1998) #35",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17518/avengers_1998_35",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 56,
+      "sourceKey": "avengers-by-kurt-busiek-56",
+      "sourceIssueReference": "Maximum Security (2000) #3",
+      "sourceStoryArc": "Maximum Security",
+      "sourceCollectedIn": null,
+      "sourceCollectionLink": null,
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": null,
+      "selectedIssueId": 10286,
+      "resolvedIssueTitle": "Maximum Security (2000) #3",
+      "seriesId": 2049,
+      "seriesName": "Maximum Security (2000 - 2001)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10286/maximum_security_2000_3",
+      "identityBasis": "exact-title-in-shipped-payload",
+      "identityEvidence": "src/data/maximum_security.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": false
+    },
+    {
+      "sourcePosition": 57,
+      "sourceKey": "avengers-by-kurt-busiek-57",
+      "sourceIssueReference": "Avengers (1998) #36",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17519/",
+      "selectedIssueId": 17519,
+      "resolvedIssueTitle": "Avengers (1998) #36",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17519/avengers_1998_36",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 58,
+      "sourceKey": "avengers-by-kurt-busiek-58",
+      "sourceIssueReference": "Avengers (1998) #37",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17520/",
+      "selectedIssueId": 17520,
+      "resolvedIssueTitle": "Avengers (1998) #37",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17520/avengers_1998_37",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 59,
+      "sourceKey": "avengers-by-kurt-busiek-59",
+      "sourceIssueReference": "Avengers (1998) #38",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17521/",
+      "selectedIssueId": 17521,
+      "resolvedIssueTitle": "Avengers (1998) #38",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17521/avengers_1998_38",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 60,
+      "sourceKey": "avengers-by-kurt-busiek-60",
+      "sourceIssueReference": "Avengers (1998) #39",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17522/",
+      "selectedIssueId": 17522,
+      "resolvedIssueTitle": "Avengers (1998) #39",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17522/avengers_1998_39",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 61,
+      "sourceKey": "avengers-by-kurt-busiek-61",
+      "sourceIssueReference": "Avengers (1998) #40",
+      "sourceStoryArc": null,
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17524/",
+      "selectedIssueId": 17524,
+      "resolvedIssueTitle": "Avengers (1998) #40",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17524/avengers_1998_40",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 62,
+      "sourceKey": "avengers-by-kurt-busiek-62",
+      "sourceIssueReference": "Avengers (1998) #41",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17525/",
+      "selectedIssueId": 17525,
+      "resolvedIssueTitle": "Avengers (1998) #41",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17525/avengers_1998_41",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 63,
+      "sourceKey": "avengers-by-kurt-busiek-63",
+      "sourceIssueReference": "Avengers (1998) #42",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17526/",
+      "selectedIssueId": 17526,
+      "resolvedIssueTitle": "Avengers (1998) #42",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17526/avengers_1998_42",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 64,
+      "sourceKey": "avengers-by-kurt-busiek-64",
+      "sourceIssueReference": "Avengers (1998) #43",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17527/",
+      "selectedIssueId": 17527,
+      "resolvedIssueTitle": "Avengers (1998) #43",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17527/avengers_1998_43",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 65,
+      "sourceKey": "avengers-by-kurt-busiek-65",
+      "sourceIssueReference": "Avengers (1998) #44",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 4 (#35–#44)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516197X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17528/",
+      "selectedIssueId": 17528,
+      "resolvedIssueTitle": "Avengers (1998) #44",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17528/avengers_1998_44",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 66,
+      "sourceKey": "avengers-by-kurt-busiek-66",
+      "sourceIssueReference": "Avengers (1998) #45",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17529/",
+      "selectedIssueId": 17529,
+      "resolvedIssueTitle": "Avengers (1998) #45",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17529/avengers_1998_45",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 67,
+      "sourceKey": "avengers-by-kurt-busiek-67",
+      "sourceIssueReference": "Avengers (1998) #46",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17530/",
+      "selectedIssueId": 17530,
+      "resolvedIssueTitle": "Avengers (1998) #46",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17530/avengers_1998_46",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 68,
+      "sourceKey": "avengers-by-kurt-busiek-68",
+      "sourceIssueReference": "Avengers (1998) #47",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17531/",
+      "selectedIssueId": 17531,
+      "resolvedIssueTitle": "Avengers (1998) #47",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17531/avengers_1998_47",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 69,
+      "sourceKey": "avengers-by-kurt-busiek-69",
+      "sourceIssueReference": "Avengers (1998) #48",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17532/",
+      "selectedIssueId": 17532,
+      "resolvedIssueTitle": "Avengers (1998) #48",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17532/avengers_1998_48",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 70,
+      "sourceKey": "avengers-by-kurt-busiek-70",
+      "sourceIssueReference": "Avengers (1998) #49",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17533/",
+      "selectedIssueId": 17533,
+      "resolvedIssueTitle": "Avengers (1998) #49",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17533/avengers_1998_49",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 71,
+      "sourceKey": "avengers-by-kurt-busiek-71",
+      "sourceIssueReference": "Avengers (1998) #50",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17535/",
+      "selectedIssueId": 17535,
+      "resolvedIssueTitle": "Avengers (1998) #50",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17535/avengers_1998_50",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 72,
+      "sourceKey": "avengers-by-kurt-busiek-72",
+      "sourceIssueReference": "Avengers (1998) #51",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17536/",
+      "selectedIssueId": 17536,
+      "resolvedIssueTitle": "Avengers (1998) #51",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17536/avengers_1998_51",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 73,
+      "sourceKey": "avengers-by-kurt-busiek-73",
+      "sourceIssueReference": "Avengers (1998) #52",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17537/",
+      "selectedIssueId": 17537,
+      "resolvedIssueTitle": "Avengers (1998) #52",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17537/avengers_1998_52",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 74,
+      "sourceKey": "avengers-by-kurt-busiek-74",
+      "sourceIssueReference": "Avengers (1998) #53",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17538/",
+      "selectedIssueId": 17538,
+      "resolvedIssueTitle": "Avengers (1998) #53",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17538/avengers_1998_53",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 75,
+      "sourceKey": "avengers-by-kurt-busiek-75",
+      "sourceIssueReference": "Avengers (1998) #54",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17539/",
+      "selectedIssueId": 17539,
+      "resolvedIssueTitle": "Avengers (1998) #54",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17539/avengers_1998_54",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 76,
+      "sourceKey": "avengers-by-kurt-busiek-76",
+      "sourceIssueReference": "Avengers (1998) #55",
+      "sourceStoryArc": "The Kang Dynasty",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17540/",
+      "selectedIssueId": 17540,
+      "resolvedIssueTitle": "Avengers (1998) #55",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17540/avengers_1998_55",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    },
+    {
+      "sourcePosition": 77,
+      "sourceKey": "avengers-by-kurt-busiek-77",
+      "sourceIssueReference": "Avengers (1998) #56",
+      "sourceStoryArc": "Finale",
+      "sourceCollectedIn": "Avengers Assemble Vol 5 (#45–#56)",
+      "sourceCollectionLink": "http://www.amazon.com/Avengers-Assemble-Vol-Kurt-Busiek/dp/078516250X",
+      "sourceWriterCredit": "Kurt Busiek",
+      "sourceMarvelLink": "https://www.marvel.com/comics/issue/17541/",
+      "selectedIssueId": 17541,
+      "resolvedIssueTitle": "Avengers (1998) #56",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/17541/avengers_1998_56",
+      "identityBasis": "source-marvel-link",
+      "identityEvidence": "src/data/captain_marvel_ms_marvel_reading_order.json",
+      "resolutionStatus": "exact",
+      "onSourcePage": true
+    }
+  ],
+  "omittedSourcePositions": [],
+  "unresolvedGaps": [],
+  "resolvedVector": [
+    17490,
+    17501,
+    17512,
+    17523,
+    17534,
+    17545,
+    37835,
+    12815,
+    53686,
+    17556,
+    17567,
+    17573,
+    17491,
+    17492,
+    6946,
+    12405,
+    12406,
+    12407,
+    12408,
+    12409,
+    12410,
+    12411,
+    12412,
+    12402,
+    12403,
+    12404,
+    17493,
+    17494,
+    17495,
+    17496,
+    17497,
+    20626,
+    17498,
+    17499,
+    17500,
+    17502,
+    17503,
+    17504,
+    17505,
+    20627,
+    17506,
+    17507,
+    17508,
+    17509,
+    17510,
+    17511,
+    17513,
+    17514,
+    17515,
+    17516,
+    17517,
+    19032,
+    10284,
+    10285,
+    17518,
+    10286,
+    17519,
+    17520,
+    17521,
+    17522,
+    17524,
+    17525,
+    17526,
+    17527,
+    17528,
+    17529,
+    17530,
+    17531,
+    17532,
+    17533,
+    17535,
+    17536,
+    17537,
+    17538,
+    17539,
+    17540,
+    17541
+  ],
+  "resolvedVectorSha256": "407c9eb8155c32f30fcb85d30256dc150fc7e3d0a56651231621afaf5807a57a",
+  "repeats": [],
+  "placement": {
+    "type": "creator-run",
+    "surface": "creators",
+    "insertionAnchor": {
+      "append": true
+    },
+    "universeIds": []
+  },
+  "proposedManifest": {
+    "id": "avengers-by-kurt-busiek",
+    "name": "Avengers by Kurt Busiek",
+    "description": "The Avengers reunite to face Morgan le Fay, Ultron's return and Kang's war to conquer Earth.",
+    "type": "creator-run",
+    "depth": "selected",
+    "sourceFile": "avengers-by-kurt-busiek.md",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide, with owner-selected additions",
+    "sourceLicense": null,
+    "out": "avengers_by_kurt_busiek.json",
+    "expect": 77,
+    "characters": [
+      "Avengers"
+    ],
+    "keywords": [
+      "Kurt Busiek"
+    ],
+    "timeline": null,
+    "sourcePage": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/"
+  },
+  "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+  "relationshipReview": {
+    "status": "approved",
+    "report": {
+      "candidateId": "avengers-by-kurt-busiek",
+      "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+      "libraryDigest": "70ea0c4b33dd536e18a009af5a0e28bad07b046952f14b40d885423f4699aec8",
+      "peerVectorDigests": {
+        "age-of-apocalypse": "4eeb26591919990db715f7427e21d1c45cad56c7deb8459bc0dcab3dc9b98f32",
+        "heroes-reborn-1996-cbro": "a0a9a2232bf6b49fc01efaf015afc05a42f9e02fa2323b2d9eea27a91e4896be",
+        "infinity-crusade": "57e2c6d8fa68092c7d9afe7304bbe7a55d1a542865de675db21087d1d1a062b2",
+        "infinity-gauntlet": "b36bb79152ffd5c0d0e5b292ba7afb6846afc00a10d196e5b590d8c92548ce09",
+        "infinity-war": "cb421973a25156b2a813b338fe7840a3780adb65e7e383156c6585a686aea627",
+        "maximum-carnage": "e0ea89fed21b65b67a59a73452f88016c775790806d7fda67c4b83dc3b63c451",
+        "over-the-edge": "fd62fc7e84ce688194d2062767e9ca40ff05edd975bf10a881c60d11b1abe846",
+        "siege-of-darkness": "c3a09ceb6cea7d284e1a0f5063b1d347d0a4cc0605fd7b7ec9628068cf82f0a2"
+      },
+      "candidateCount": 77,
+      "comparisonCount": 506,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "17491",
+            "17492"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "age-of-apocalypse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse-selected-stories",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-ultron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "aliens-vs-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 16,
+          "sharedIds": [
+            "6946",
+            "12405",
+            "12406",
+            "12407",
+            "12408",
+            "12409",
+            "12410",
+            "12411",
+            "12412",
+            "12402",
+            "12403",
+            "12404",
+            "17500",
+            "17502",
+            "17503",
+            "17504"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-road-to-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-ultron-unlimited",
+          "sharedCount": 4,
+          "sharedIds": [
+            "17500",
+            "17502",
+            "17503",
+            "17504"
+          ],
+          "relationship": "existing-subset"
+        },
+        {
+          "orderId": "avengers-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 4,
+          "sharedIds": [
+            "17500",
+            "17502",
+            "17503",
+            "17504"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 18,
+          "sharedIds": [
+            "17490",
+            "17501",
+            "17512",
+            "17523",
+            "17534",
+            "17545",
+            "37835",
+            "12815",
+            "53686",
+            "17556",
+            "17567",
+            "17573",
+            "17491",
+            "17492",
+            "17514",
+            "17515",
+            "17516",
+            "17517"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-by-ed-brubaker",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 31,
+          "sharedIds": [
+            "17508",
+            "17509",
+            "17510",
+            "17511",
+            "17513",
+            "17514",
+            "17515",
+            "17516",
+            "17517",
+            "17518",
+            "17519",
+            "17520",
+            "17521",
+            "17522",
+            "17524",
+            "17525",
+            "17526",
+            "17527",
+            "17528",
+            "17529",
+            "17530",
+            "17531",
+            "17532",
+            "17533",
+            "17535",
+            "17536",
+            "17537",
+            "17538",
+            "17539",
+            "17540",
+            "17541"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-frank-miller",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "decimation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doom-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-john-byrne",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-ryan-north",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fear-itself",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-matt-fraction",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 5,
+          "sharedIds": [
+            "20627",
+            "17514",
+            "17515",
+            "17516",
+            "17517"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-future-imperfect-1992",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-1998",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "37835"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-best-of",
+          "sharedCount": 27,
+          "sharedIds": [
+            "6946",
+            "12405",
+            "12406",
+            "12407",
+            "12408",
+            "12409",
+            "12410",
+            "12411",
+            "12412",
+            "12402",
+            "12403",
+            "12404",
+            "17525",
+            "17526",
+            "17527",
+            "17528",
+            "17529",
+            "17530",
+            "17531",
+            "17532",
+            "17533",
+            "17535",
+            "17536",
+            "17537",
+            "17538",
+            "17539",
+            "17540"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 5,
+          "sharedIds": [
+            "19032",
+            "10284",
+            "10285",
+            "17518",
+            "10286"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "20627"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2004-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2010-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2013-by-jonathan-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-x-men-by-grant-morrison",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-sin",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-by-garth-ennis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 2,
+          "sharedIds": [
+            "17491",
+            "17492"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-by-dan-slott",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-thanos-quest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sinister-six-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-ghost-spider",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-55-best-marvel-comics-of-the-1980s",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-ultimates-by-deniz-camp",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 77,
+          "sharedIds": [
+            "17490",
+            "17501",
+            "17512",
+            "17523",
+            "17534",
+            "17545",
+            "37835",
+            "12815",
+            "53686",
+            "17556",
+            "17567",
+            "17573",
+            "17491",
+            "17492",
+            "6946",
+            "12405",
+            "12406",
+            "12407",
+            "12408",
+            "12409",
+            "12410",
+            "12411",
+            "12412",
+            "12402",
+            "12403",
+            "12404",
+            "17493",
+            "17494",
+            "17495",
+            "17496",
+            "17497",
+            "20626",
+            "17498",
+            "17499",
+            "17500",
+            "17502",
+            "17503",
+            "17504",
+            "17505",
+            "20627",
+            "17506",
+            "17507",
+            "17508",
+            "17509",
+            "17510",
+            "17511",
+            "17513",
+            "17514",
+            "17515",
+            "17516",
+            "17517",
+            "19032",
+            "10284",
+            "10285",
+            "17518",
+            "10286",
+            "17519",
+            "17520",
+            "17521",
+            "17522",
+            "17524",
+            "17525",
+            "17526",
+            "17527",
+            "17528",
+            "17529",
+            "17530",
+            "17531",
+            "17532",
+            "17533",
+            "17535",
+            "17536",
+            "17537",
+            "17538",
+            "17539",
+            "17540",
+            "17541"
+          ],
+          "relationship": "candidate-subset"
+        },
+        {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-walt-simonson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 6,
+          "sharedIds": [
+            "17493",
+            "20627",
+            "17514",
+            "17515",
+            "17516",
+            "17517"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "weapon-x-1991",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1982",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1988-100",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-red-2022",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de"
+    },
+    "sourceReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+      "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+      "rationale": "Decision 1 approved with fix M-1: 77 owner positions all exact with verified receipts; the 56 page comics in page order plus 21 owner additions; row 52 identity from the owner's own marvel.com link (19032), provider title differs only in case."
+    },
+    "insertionReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+      "reviewedAt": "2026-12-13T23:51:32-08:00",
+      "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+      "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rationale": "Decision 3 approved; condition C1 satisfied by the integration order."
+    },
+    "dispositions": [
+      {
+        "orderId": "agatha-harkness-reading-order",
+        "sharedCount": 2,
+        "sharedIds": [
+          "17491",
+          "17492"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "ant-man-reading-order",
+        "sharedCount": 16,
+        "sharedIds": [
+          "6946",
+          "12405",
+          "12406",
+          "12407",
+          "12408",
+          "12409",
+          "12410",
+          "12411",
+          "12412",
+          "12402",
+          "12403",
+          "12404",
+          "17500",
+          "17502",
+          "17503",
+          "17504"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "avengers-ultron-unlimited",
+        "sharedCount": 4,
+        "sharedIds": [
+          "17500",
+          "17502",
+          "17503",
+          "17504"
+        ],
+        "relationship": "existing-subset",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "best-ultron-reading-order",
+        "sharedCount": 4,
+        "sharedIds": [
+          "17500",
+          "17502",
+          "17503",
+          "17504"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "black-widow-reading-order",
+        "sharedCount": 18,
+        "sharedIds": [
+          "17490",
+          "17501",
+          "17512",
+          "17523",
+          "17534",
+          "17545",
+          "37835",
+          "12815",
+          "53686",
+          "17556",
+          "17567",
+          "17573",
+          "17491",
+          "17492",
+          "17514",
+          "17515",
+          "17516",
+          "17517"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "captain-marvel-ms-marvel-reading-order",
+        "sharedCount": 31,
+        "sharedIds": [
+          "17508",
+          "17509",
+          "17510",
+          "17511",
+          "17513",
+          "17514",
+          "17515",
+          "17516",
+          "17517",
+          "17518",
+          "17519",
+          "17520",
+          "17521",
+          "17522",
+          "17524",
+          "17525",
+          "17526",
+          "17527",
+          "17528",
+          "17529",
+          "17530",
+          "17531",
+          "17532",
+          "17533",
+          "17535",
+          "17536",
+          "17537",
+          "17538",
+          "17539",
+          "17540",
+          "17541"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "hawkeye-reading-order",
+        "sharedCount": 5,
+        "sharedIds": [
+          "20627",
+          "17514",
+          "17515",
+          "17516",
+          "17517"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "iron-man-reading-order",
+        "sharedCount": 1,
+        "sharedIds": [
+          "37835"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "kang-best-of",
+        "sharedCount": 27,
+        "sharedIds": [
+          "6946",
+          "12405",
+          "12406",
+          "12407",
+          "12408",
+          "12409",
+          "12410",
+          "12411",
+          "12412",
+          "12402",
+          "12403",
+          "12404",
+          "17525",
+          "17526",
+          "17527",
+          "17528",
+          "17529",
+          "17530",
+          "17531",
+          "17532",
+          "17533",
+          "17535",
+          "17536",
+          "17537",
+          "17538",
+          "17539",
+          "17540"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "maximum-security",
+        "sharedCount": 5,
+        "sharedIds": [
+          "19032",
+          "10284",
+          "10285",
+          "17518",
+          "10286"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "mephisto-reading-order",
+        "sharedCount": 1,
+        "sharedIds": [
+          "20627"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "scarlet-witch-best-of",
+        "sharedCount": 2,
+        "sharedIds": [
+          "17491",
+          "17492"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "the-vision-reading-order",
+        "sharedCount": 77,
+        "sharedIds": [
+          "17490",
+          "17501",
+          "17512",
+          "17523",
+          "17534",
+          "17545",
+          "37835",
+          "12815",
+          "53686",
+          "17556",
+          "17567",
+          "17573",
+          "17491",
+          "17492",
+          "6946",
+          "12405",
+          "12406",
+          "12407",
+          "12408",
+          "12409",
+          "12410",
+          "12411",
+          "12412",
+          "12402",
+          "12403",
+          "12404",
+          "17493",
+          "17494",
+          "17495",
+          "17496",
+          "17497",
+          "20626",
+          "17498",
+          "17499",
+          "17500",
+          "17502",
+          "17503",
+          "17504",
+          "17505",
+          "20627",
+          "17506",
+          "17507",
+          "17508",
+          "17509",
+          "17510",
+          "17511",
+          "17513",
+          "17514",
+          "17515",
+          "17516",
+          "17517",
+          "19032",
+          "10284",
+          "10285",
+          "17518",
+          "10286",
+          "17519",
+          "17520",
+          "17521",
+          "17522",
+          "17524",
+          "17525",
+          "17526",
+          "17527",
+          "17528",
+          "17529",
+          "17530",
+          "17531",
+          "17532",
+          "17533",
+          "17535",
+          "17536",
+          "17537",
+          "17538",
+          "17539",
+          "17540",
+          "17541"
+        ],
+        "relationship": "candidate-subset",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      },
+      {
+        "orderId": "thunderbolts-reading-order",
+        "sharedCount": 6,
+        "sharedIds": [
+          "17493",
+          "20627",
+          "17514",
+          "17515",
+          "17516",
+          "17517"
+        ],
+        "relationship": "partial",
+        "decision": "approved",
+        "authorityType": "stronger-model",
+        "authority": "Independent review subagent ea7221b4, model authority; report review-ages-busiek-96438048.md SHA-256 30A974090391DBA610E8E5D45DD856EB7170DA25EF31B85FD19FEABFDE5518F1, relayed by delivery coordinator session 0b64aff1.",
+        "reviewedAt": "2026-12-13T23:51:32-08:00",
+        "ledgerDigest": "8184ea97dbd41827d57e155f8512c2b9bb7b801c004157ade188c17f0ed2f470",
+        "reportDigest": "3a2c30de5a6bb023cfc74ff4d53ef612156f9bea3cf4daea129fa3513bce56de",
+        "rationale": "Decision 2 approved: exact direction, count and shared IDs match the recomputed comparison."
+      }
+    ],
+    "approvalDigest": "7d4e081f96abe15f9eb4b63dd365f34ef24280670d2805b99ab4b6abd97b3d27"
+  }
+}
