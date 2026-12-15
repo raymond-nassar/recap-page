@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { createHash, randomUUID } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { mkdir, rename, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,6 +14,7 @@ import {
   assertParentSourceMapping,
   canonicalJson,
   containedChildSourceIds,
+  digestCanonicalJson,
   libraryDigestExcludingOrders,
   validateApprovalDigest,
   validateFrozenPacket,
@@ -97,6 +99,35 @@ const GAP_DELTA_ROUTES = Object.freeze({
       'namor-sub-mariner-reading-order-identity-correction-v1', 'gap-delta-plan.json'),
     peerIds: Object.freeze([]),
     sourcePositions: Object.freeze([369]),
+  }),
+});
+// A reviewed gap delta rewrites published slots outside the packet routes. A route that rebuilds a
+// guide from its captured rows must see that the delta is in place and refuse, rather than revert it.
+export function hasAppliedGapDelta(payload, root = ROOT) {
+  const route = GAP_DELTA_ROUTES[payload?.id];
+  if (!route || !Array.isArray(payload.items)) return false;
+  const { planDigest, ...plan } = JSON.parse(readFileSync(path.join(root, route.plan), 'utf8'));
+  assert(digestCanonicalJson(plan) === planDigest, `${payload.id} gap-delta plan digest is stale`);
+  assert(plan.id === payload.id && plan.replacements.length > 0, `${payload.id} gap-delta plan names no replacement`);
+  return plan.replacements.every(({ index, issueId }) => payload.items[index]?.issueId === issueId);
+}
+
+// Republishing a guide re-inserts it before its packet's chronology anchor, which dates from first
+// publication. Moon Knight's names xmen-claremont, retired on 2026-11-21, and the 1980s list's
+// blood-hunt would move the card from slot 83 to 90. Each reviewed republication instead keeps its
+// published slot, bound to the exact published entry, both neighbors and the approved count.
+const PUBLISHED_REPUBLICATION_SLOTS = Object.freeze({
+  'moon-knight-reading-order': Object.freeze({
+    publishedEntrySha256: 'c596d21aedc1498b17f0fcaf2ee54ff6e13639273c9926280181468fec73ef65',
+    afterId: 'loki-reading-order',
+    beforeId: 'guardians-of-the-galaxy-reading-order',
+    expect: 383,
+  }),
+  'the-55-best-marvel-comics-of-the-1980s': Object.freeze({
+    publishedEntrySha256: 'c9cf2fe4512af6ccc07a91c77387202fb2dac3ef224447edba572027e744d9bd',
+    afterId: 'the-25-essential-trades-to-marvel-comics-from-1961-to-2000',
+    beforeId: 'the-best-marvel-cosmic-stories-of-all-time',
+    expect: 189,
   }),
 });
 const SHA256 = /^[a-f0-9]{64}$/u;
@@ -687,6 +718,31 @@ export function mergePublishedWolverineCorrection(current, entry, insertionAncho
   return next;
 }
 
+export function mergePublishedRepublication(current, entry, slots = PUBLISHED_REPUBLICATION_SLOTS) {
+  const slot = Object.hasOwn(slots, entry.id) ? slots[entry.id] : null;
+  assert(slot, `${entry.id} has no reviewed republication slot`);
+  const index = current.lists.findIndex((candidate) => candidate.id === entry.id);
+  assert(index >= 0, `${entry.id} has no published manifest entry to republish`);
+  const published = current.lists[index];
+  assert(createHash('sha256').update(canonicalJson(published)).digest('hex') === slot.publishedEntrySha256,
+    `${entry.id} published manifest entry differs from its reviewed preimage`);
+  assert(current.lists[index - 1]?.id === slot.afterId && current.lists[index + 1]?.id === slot.beforeId,
+    `${entry.id} published neighbors differ from its reviewed slot`);
+  assert(entry.expect === slot.expect, `${entry.id} authored count differs from its approved count`);
+  const tagged = withPublishedDiscoveryTags(entry, published);
+  // Later editorial layers rewrote some published descriptions, so compare against the fully
+  // undone entry and keep every published field byte for byte apart from the approved count.
+  const preimage = descriptionRevisions.undoEntry(published);
+  assert(isDeepStrictEqual({ ...tagged, expect: preimage.expect }, preimage),
+    `${entry.id} differs from its published manifest entry beyond its count`);
+  const revised = { ...published, expect: slot.expect };
+  const lists = mergePacketEntries(existingEntriesForPacket(current.lists, [entry.id]), [revised],
+    { [entry.id]: { beforeId: slot.beforeId } });
+  assert(isDeepStrictEqual(lists, current.lists.map((candidate, at) => (at === index ? revised : candidate))),
+    `${entry.id} republication moved a catalog entry`);
+  return { ...current, lists };
+}
+
 export function laterOrderIdsForAuthor(includeLater = false) {
   return includeLater ? [] : CBH_LATER_ORDER_IDS;
 }
@@ -1003,9 +1059,19 @@ export async function authorPacket(packetIds = FOURTH_PACKET_IDS, {
     assert(!existingSourceFiles.has(entry.sourceFile), `${entry.id} duplicates a shipped source file`);
   }
 
-  const nextManifest = wolverine18PeerEvidence || gapDeltaPaths
-    ? mergePublishedWolverineCorrection(current, entries[0], gapDeltaRoute?.insertionAnchor ?? insertionAnchors[entries[0].id])
-    : { ...current, lists: mergePacketEntries(existing, entries, insertionAnchors) };
+  const republished = !wolverine18PeerEvidence && !gapDeltaPaths
+    && packetIds.some((id) => Object.hasOwn(PUBLISHED_REPUBLICATION_SLOTS, id)
+      && currentLists.some((entry) => entry.id === id));
+  assert(!republished || packetIds.length === 1, 'A reviewed republication must be authored on its own');
+  let nextManifest;
+  if (wolverine18PeerEvidence || gapDeltaPaths) {
+    nextManifest = mergePublishedWolverineCorrection(current, entries[0],
+      gapDeltaRoute?.insertionAnchor ?? insertionAnchors[entries[0].id]);
+  } else if (republished) {
+    nextManifest = mergePublishedRepublication(current, entries[0]);
+  } else {
+    nextManifest = { ...current, lists: mergePacketEntries(existing, entries, insertionAnchors) };
+  }
   if (sectionalGuides.size) {
     nextManifest.sectionalGuides = [
       ...(current.sectionalGuides ?? []).filter(({ id }) => !sectionalGuides.has(id)),

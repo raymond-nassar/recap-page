@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:36:18.636Z",
+  "generatedAt": "2026-12-15T00:27:01.876Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -4165,10 +4165,10 @@
         "wolverine-1982",
         "marvel-super-heroes-secret-wars"
       ],
-      "count": 188,
+      "count": 189,
       "placeholderCount": 0,
-      "emptyRecordCount": 0,
-      "collections": 43,
+      "emptyRecordCount": 1,
+      "collections": 44,
       "characters": [
         "Daredevil",
         "X-Men",
@@ -4204,7 +4204,7 @@
       "source": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-04T04:59:43.881Z"
+      "updatedAt": "2026-12-15T00:27:01.876Z"
     },
     {
       "id": "the-best-marvel-cosmic-stories-of-all-time",
@@ -6653,8 +6653,8 @@
         "new-avengers-2013-by-jonathan-hickman"
       ],
       "count": 700,
-      "placeholderCount": 8,
-      "emptyRecordCount": 3,
+      "placeholderCount": 7,
+      "emptyRecordCount": 4,
       "collections": 85,
       "characters": [
         "Namor",
@@ -6686,7 +6686,7 @@
       "source": "https://www.comicbookherald.com/namor-sub-mariner-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-30T01:59:06.178Z"
+      "updatedAt": "2026-12-14T23:34:00.638Z"
     },
     {
       "id": "nebula-reading-order",
@@ -10341,10 +10341,10 @@
         "damnation",
         "mcu-prep-moon-knight"
       ],
-      "count": 382,
+      "count": 383,
       "placeholderCount": 0,
-      "emptyRecordCount": 8,
-      "collections": 67,
+      "emptyRecordCount": 9,
+      "collections": 68,
       "characters": [
         "Moon Knight",
         "Marc Spector",
@@ -10369,7 +10369,7 @@
       "source": "https://www.comicbookherald.com/moon-knight-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-04T07:14:21.222Z"
+      "updatedAt": "2026-12-15T00:23:30.556Z"
     },
     {
       "id": "guardians-of-the-galaxy-reading-order",
@@ -11168,10 +11168,10 @@
       "contains": [
         "marvel-super-heroes-secret-wars"
       ],
-      "count": 104,
+      "count": 105,
       "placeholderCount": 0,
-      "emptyRecordCount": 0,
-      "collections": 16,
+      "emptyRecordCount": 1,
+      "collections": 17,
       "characters": [
         "Doctor Doom",
         "Victor von Doom",
@@ -11205,7 +11205,7 @@
       "source": "https://www.comicbookherald.com/the-best-of-doctor-doom-comics/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-08-17T04:10:56.785Z"
+      "updatedAt": "2026-12-14T23:33:27.516Z"
     },
     {
       "id": "spider-man-best-of",

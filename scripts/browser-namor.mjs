@@ -5,6 +5,7 @@ import { buildMarkdown } from './author-cbh-packet.mjs';
 import { placeholderId } from './lib/placeholder-id.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { MAX_COLLECTION } from '../src/js/lib/model.js';
+import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 
 const id = 'namor-sub-mariner-reading-order';
 const name = 'Namor (Sub-Mariner)';
@@ -16,14 +17,20 @@ assert.equal(markdown.replace(/\r\n/g, '\n'), buildMarkdown(mapping));
 const parsed = parseChecklist(markdown);
 const source = ledger.blocks.flatMap((block) => block.originalIssueIds);
 assert.equal(source.length, 705);
+// The reviewed gap delta of 2026-12-14 adds source position 369 as a row: Emperor Doom has no
+// provider record, so its selected id stays null and the app viewer 36975 identifies it instead.
 assert.equal(createHash('sha256').update(JSON.stringify(mapping.rows.map((row) => row.selectedIssueId))).digest('hex'),
-  'f137877d574a6b77ee9a7d82711862d27dba3833727c0172e552c87a582c1034');
+  'a7c02eac66aa3f54a336a84794c70f974c82e7b42f737e26e7ed1401ced6d28e');
 const repeatPositions = new Set(mapping.repeatedSourceReferences.map((row) => row.sourcePosition));
 const gapByPosition = new Map(mapping.sourceGaps.map((row) => [row.sourcePosition, row]));
+const serviceKeys = new Map(mapping.rows.filter((row) => row.serviceIdentity)
+  .map((row) => [row.sourcePosition, viewerKey(row.serviceIdentity.appViewer)]));
+assert.deepEqual([...serviceKeys], [[369, -8000000000036975]]);
 const approvedIds = source.flatMap((issueId, index) => {
   const position = index + 1;
   if (repeatPositions.has(position)) return [];
-  return [issueId ?? placeholderId(id, gapByPosition.get(position).sourceIssueReference, String(position))];
+  return [issueId ?? serviceKeys.get(position)
+    ?? placeholderId(id, gapByPosition.get(position).sourceIssueReference, String(position))];
 });
 const checklist = [...parsed.entries, ...parsed.unresolved].sort((left, right) => left.index - right.index);
 assert.equal(approvedIds.length, 700);
@@ -42,11 +49,13 @@ const providerDetailTitleOverrides = new Map([
 const expected = checklist.map((row, index) => ({
   position: index + 1,
   issueId: approvedIds[index],
-  title: row.issueId == null ? row.title :
+  title: row.issueId == null || row.appViewer ? row.title :
     providerDetailTitleOverrides.get(row.issueId) ?? metadata.get(row.issueId)?.issueTitle,
   section: row.section ?? null,
   placeholder: row.issueId == null,
-  detailsRefused: row.issueId == null ? null : refused.has(row.issueId),
+  // A curated comic that arrives with no details at all is refused on import, which is how the
+  // viewer-only Emperor Doom row is saved; it is an empty record, not a placeholder.
+  detailsRefused: row.issueId == null ? null : Boolean(row.appViewer) || refused.has(row.issueId),
 }));
 assert.deepEqual(expected.map((row) => row.issueId),
   checklist.map((row) => row.issueId ?? placeholderId(id, row.title, row.sourceKey)));
@@ -69,10 +78,12 @@ const persistedGroups = groups.map((group) => group?.slice(0, MAX_COLLECTION) ??
 assert.equal(new Set(persistedGroups).size, groups.length);
 const gapIds = expected.filter((row) => row.placeholder).map((row) => row.issueId);
 const persistedGapIds = gapIds.filter((issueId) => issueId !== correctedGapId);
+const savedRefusedIds = expected.filter((row) => row.detailsRefused).map((row) => row.issueId);
+assert.deepEqual(savedRefusedIds, [56327, -8000000000036975, 64259, 64285]);
 assert.deepEqual(refusedIds, [56327, 64259, 64285]);
-assert.deepEqual([...gapByPosition.keys()], [153, 339, 340, 341, 342, 369, 626, 663]);
-assert.equal(gapIds.length, 8);
-assert.equal(persistedGapIds.length, 7);
+assert.deepEqual([...gapByPosition.keys()], [153, 339, 340, 341, 342, 626, 663]);
+assert.equal(gapIds.length, 7);
+assert.equal(persistedGapIds.length, 6);
 
 function checkVector(t, label, actual, wanted) {
   const mismatches = actual.flatMap((row, index) => (
@@ -113,11 +124,13 @@ async function savedRows(page) {
     const list = lists[0];
     const rows = (list?.itemIds ?? []).map((issueId, index) => {
       const issue = state.issues[issueId];
+      // A viewer-only comic also has a negative key, but it names an app viewer and is not a gap.
+      const placeholder = issueId < 0 && !issue?.appViewer;
       return {
         position: index + 1, issueId, title: issue?.title,
         section: list.collectedIn[issueId] ?? null,
-        placeholder: issueId < 0,
-        detailsRefused: issueId < 0 ? null : issue?.detailsRefused === true,
+        placeholder,
+        detailsRefused: placeholder ? null : issue?.detailsRefused === true,
       };
     });
     return {
@@ -176,7 +189,7 @@ export const namorActualData = {
         position: Number(node.closest('li')?.querySelector('.pn')?.textContent),
         href: node.getAttribute('href'),
       })), gapIds);
-    t.check('all eight unresolved Preview positions have no fabricated issue links',
+    t.check('all seven unresolved Preview positions have no fabricated issue links',
       JSON.stringify(previewGaps.map((row) => row.issueId)) === JSON.stringify(gapIds)
         && previewGaps.every((row) => row.position === expected.find((entry) =>
           entry.issueId === row.issueId)?.position && !/^https?:/.test(row.href ?? '')),
@@ -195,7 +208,7 @@ export const namorActualData = {
       imported.annual?.detailsRefused === true
       && [imported.annual.seriesId, imported.annual.digitalId, imported.annual.cover]
         .every((field) => field === null)
-      && JSON.stringify(imported.refused) === JSON.stringify(refusedIds),
+      && JSON.stringify(imported.refused) === JSON.stringify(savedRefusedIds),
       JSON.stringify({ annual: imported.annual?.issueId, refused: imported.refused }));
     await page.$eval('#preview-add [data-act="main"]', (node) => node.click());
     await page.waitForFunction((title) => !document.querySelector('#view-read')?.hidden
@@ -211,7 +224,7 @@ export const namorActualData = {
         action: node.closest('.row')?.querySelector('.ract button[data-act="open"]:not([hidden])')?.textContent.trim(),
         hasInfo: Boolean(node.closest('.row')?.querySelector('.ract a[data-act="info"]')),
       })), persistedGapIds);
-    t.check('the seven remaining Reading List gaps offer Find on Marvel Comics but no fabricated issue page',
+    t.check('the six remaining Reading List gaps offer Find on Marvel Comics but no fabricated issue page',
       JSON.stringify(gapActions.map((row) => row.issueId)) === JSON.stringify(persistedGapIds)
         && gapActions.every((row) => row.action === 'Find on Marvel Comics' && !row.hasInfo),
       JSON.stringify(gapActions));
@@ -228,7 +241,7 @@ export const namorActualData = {
     const persisted = await savedRows(page);
     checkVector(t, 'reload persists all original identities, group and refusal flags',
       persisted.rows, persistedExpected);
-    t.check('reload retains exactly the seven unresolved originals as placeholders',
+    t.check('reload retains exactly the six unresolved originals as placeholders',
       JSON.stringify(persisted.rows.filter((row) => row.placeholder).map((row) => row.issueId))
         === JSON.stringify(persistedGapIds), JSON.stringify(persistedGapIds));
     t.check('the complete actual-data journey makes no external request or browser error',

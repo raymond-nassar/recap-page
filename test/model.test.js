@@ -56,6 +56,7 @@ import { installmentStorylineEmpty } from './helpers/modern-timeline-installment
 import { wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
 import { publishedCorrectionDelta } from './helpers/published-correction-history.mjs';
+import { emperorDoomCensusDelta } from './helpers/emperor-doom-history.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -1333,13 +1334,15 @@ test('the bundled orders carry a gap the payload field never reported', () => {
   // empty record before. Issue 1257 resolves ten more Wolverine placeholders to provider issues.
   // The four reviewed published corrections replace or omit the placeholders their plans name.
   // The owner-selected standard Gala replaces one remaining placeholder in each of Emma and Hope.
+  // Emperor Doom, an app-only comic with no provider details, retires Namor's placeholder for it.
   const expectedPlaceholders = 1112 + xmenEraPlaceholderDelta - xgoldCorrections.length
     - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length
-    - publishedCorrectionDelta.placeholders - 2;
+    - publishedCorrectionDelta.placeholders - 2 - emperorDoomCensusDelta.placeholders;
   assert.equal(claimed, expectedPlaceholders, 'the payload placeholder total moved; re-derive the figures in the record');
   assert.equal(placeholders, expectedPlaceholders, 'the bundled unopenable-placeholder total moved; re-derive the figures in the record');
   assert.equal(empty, currentReadingCensus.emptyRecords);
-  assert.equal(affected, 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries);
+  assert.equal(affected, 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries
+    + emperorDoomCensusDelta.emptyEntries);
 });
 
 // Every check above passes with the import path reverted, because they all call the counter

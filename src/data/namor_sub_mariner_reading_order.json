@@ -5,11 +5,11 @@
   "source": "https://www.comicbookherald.com/namor-sub-mariner-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-09-30T01:59:06.178Z",
+  "generatedAt": "2026-12-14T23:34:00.638Z",
   "apiBase": "https://marvel.emreparker.com/v1",
   "count": 700,
   "collections": 85,
-  "placeholders": 8,
+  "placeholders": 7,
   "unresolved": [
     {
       "title": "Invaders (1975) #24",
@@ -50,14 +50,6 @@
       "index": 338,
       "section": "Collects: Prince Namor, The Sub-Mariner #1 To #4",
       "sourceKey": "342"
-    },
-    {
-      "title": "Marvel Graphic Novel (1982) #27",
-      "url": null,
-      "read": false,
-      "index": 365,
-      "section": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2",
-      "sourceKey": "369"
     },
     {
       "title": "Secret Wars (2015) #0",
@@ -11996,10 +11988,11 @@
       "collectedIn": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2"
     },
     {
-      "issueId": -1704765415,
+      "issueId": -8000000000036975,
+      "appViewer": "36975",
       "title": "Marvel Graphic Novel (1982) #27",
       "number": "27",
-      "url": null,
+      "url": "https://www.marvelcomicsapp.com/viewer/36975",
       "seriesId": null,
       "seriesName": null,
       "onSale": null,
@@ -12009,7 +12002,6 @@
       "description": null,
       "pageCount": null,
       "creators": [],
-      "placeholder": true,
       "collectedIn": "Collects: Avengers (1963) #278-285 And Avengers Annual #16; Plus: Marvel Graphic Novel #27: Emperor Doom; X-Men Vs. Avengers #1-4; And West Coast Avengers Annual #2"
     },
     {

@@ -6,6 +6,7 @@ import {
   applyVendorPayloadRevisions, cleanText, loadCachedMetadata, loadDateCorrections, vendorIssueItem,
 } from '../vendor-orders.mjs';
 import { parseChecklist } from '../../src/js/lib/markdown.js';
+import { appViewerUrl, viewerKey } from '../../src/js/lib/marvelComicsAppUrl.js';
 import { digestCanonicalJson } from './cbh-inventory.mjs';
 import { placeholderId } from './placeholder-id.mjs';
 import { legacyIdentityChecked, legacyIdentityKeyFor } from './wolverine-title-repairs.mjs';
@@ -45,10 +46,31 @@ export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
     count: 258,
     vectorDigest: '79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3',
   }),
+  // 5.4.0 adds Emperor Doom to two published guides. The comic exists only in the Marvel Comics
+  // app, so there is no provider lookup to record: each insert is bound instead to its reviewed
+  // mapping row, the route names the one viewer it may write, and the corrected checklist must be
+  // byte for byte what authoring the reviewed mapping writes.
+  'moon-knight-reading-order': Object.freeze({
+    plan: planPath('moon-knight-reading-order'),
+    planDigest: '4c2e0a25a89bd8d8af8728bbd5edec80262f3a4f128a4476ba292f1a2973c4c5',
+    count: 383,
+    vectorDigest: '440852e43c95a4f87e72572a43ea5c694d857bd7dc1151deb5808caeab1d87c7',
+    checklistSha256: '7f28a92f7fa3bd7384309caed5d9b7e233627ae12de7370db7cf13956987f535',
+    serviceViewers: Object.freeze(['36975']),
+  }),
+  'the-55-best-marvel-comics-of-the-1980s': Object.freeze({
+    plan: planPath('the-55-best-marvel-comics-of-the-1980s'),
+    planDigest: '8f2334d56f977c98266b4430cf39025ee425fce3632db96acfd9a502beff9351',
+    count: 189,
+    vectorDigest: '64297dc1b05ca3144fe7723a23eae98c153ed3ef1a555ac062ba7f52372f4df7',
+    checklistSha256: 'a3d1d95e4e35ecfe193191eff039a46b7507c5fc751859b3f6ab85f09a95f0bd',
+    serviceViewers: Object.freeze(['36975']),
+  }),
 });
 
 const OWNER_CONFIRMED = 'owner-confirmed-identity';
 const PROVIDER_DETAIL = 'provider-detail';
+const SERVICE_IDENTITY = 'service-identity';
 const DISPOSITIONS = new Set(['owner-removed', 'source-mistake']);
 const sha256 = (text) => createHash('sha256').update(text, 'utf8').digest('hex');
 // Checkouts differ only in line endings, so the pins hold the LF form a Linux checkout reads.
@@ -77,17 +99,49 @@ function assertMaintainedBaseline(published, parsed, rows) {
   }
 }
 
-function checkboxLine({ title, url, identityEvidence }, sourceKey) {
+function checkboxLine({ title, url, identityEvidence, appViewer }, sourceKey) {
   assert.ok(typeof title === 'string' && title === cleanText(title) && !/[[\]\\<>]/u.test(title),
     `Correction title cannot be written as a checklist link: ${title}`);
-  assert.match(url, /^https:\/\/www\.marvel\.com\/comics\/issue\/[1-9]\d*\/[a-z0-9_-]+$/u,
-    `Correction address is not an exact Marvel issue page: ${url}`);
+  if (identityEvidence === SERVICE_IDENTITY) {
+    assert.equal(url, appViewerUrl(appViewer), `Correction address is not the exact app viewer: ${url}`);
+  } else {
+    assert.match(url, /^https:\/\/www\.marvel\.com\/comics\/issue\/[1-9]\d*\/[a-z0-9_-]+$/u,
+      `Correction address is not an exact Marvel issue page: ${url}`);
+  }
   const occurrence = sourceKey == null ? '' : ` <!-- mrt:source-occurrence=${sourceKey} -->`;
   const evidence = identityEvidence === OWNER_CONFIRMED ? ` <!-- mrt:identity-evidence=${OWNER_CONFIRMED} -->` : '';
   return `- [ ] [${title}${occurrence}${evidence}](${url})`;
 }
 
-function assertTarget(row, label) {
+// An app-only comic has no provider record, so nothing stands in for a lookup. The row is believed
+// only when the route names its viewer, its key is the one derived from that viewer, and the
+// reviewed mapping, pinned by its bytes, selects exactly that viewer at the same source position.
+function assertServiceTarget(row, label, { route, mapping, mappingFile }) {
+  assert.ok(route.serviceViewers?.includes(row.appViewer), `${label} names a viewer its route does not allow`);
+  assert.ok(row.issueId === viewerKey(row.appViewer) && row.url === appViewerUrl(row.appViewer),
+    `${label} key or address is not the one its viewer derives`);
+  for (const field of ['providerLookup', 'metadataBodySha256']) {
+    assert.ok(!Object.hasOwn(row, field), `${label} is an app-only comic and cannot claim a provider ${field}`);
+  }
+  const binding = row.serviceMapping;
+  assert.ok(binding?.file === mappingFile && mapping, `${label} is not bound to its guide's reviewed mapping`);
+  assert.equal(sha256(lf(mapping)), binding.lfSha256, `${label} reviewed mapping bytes differ`);
+  const rows = JSON.parse(lf(mapping)).rows.filter((candidate) => candidate.sourcePosition === row.sourcePosition);
+  assert.equal(rows.length, 1, `${label} has no single reviewed mapping row`);
+  const [reviewed] = rows;
+  assert.ok(reviewed.resolutionStatus === 'exact' && reviewed.selectedIssueId === null
+    && reviewed.serviceIdentity?.appViewer === row.appViewer && reviewed.serviceIdentity.url === row.url
+    && reviewed.serviceIdentity.providerIssueId === null
+    && reviewed.serviceIdentity.evidenceSha256 === binding.evidenceSha256,
+  `${label} differs from its reviewed mapping row`);
+}
+
+function assertTarget(row, label, service) {
+  if (row.identityEvidence === SERVICE_IDENTITY) {
+    assert.ok(service, `${label} cannot be an app-only comic here`);
+    assertServiceTarget(row, label, service);
+    return;
+  }
   assert.ok(Number.isSafeInteger(row.issueId) && row.issueId > 0, `${label} needs a positive issue id`);
   assert.equal(new URL(row.url).pathname.split('/')[3], String(row.issueId), `${label} address names another issue`);
   assert.ok([OWNER_CONFIRMED, PROVIDER_DETAIL].includes(row.identityEvidence), `${label} has no identity evidence kind`);
@@ -117,7 +171,36 @@ export function assertRoutePlan(plan, route = PUBLISHED_CORRECTION_ROUTES[plan?.
   assert.equal(digestCanonicalJson(plan), route.planDigest, 'Published correction plan differs from review');
   assert.equal(plan.approved.vectorDigest, route.vectorDigest, 'Plan names a different approved vector');
   assert.equal(plan.approved.count, route.count, 'Plan names a different approved count');
+  assert.equal(plan.approved.checklistSha256 ?? null, route.checklistSha256 ?? null,
+    'Plan names a different approved checklist');
   return route;
+}
+
+// A plan can be checked and projected while its review is pending, but only an approved one is applied.
+export function assertApprovedForApply(plan) {
+  assert.equal(plan.approved?.decision, 'approved', `${plan?.id} published correction is not approved`);
+}
+
+// A correction whose checklist was already written by authoring the same reviewed mapping is
+// accepted in that exact form: the inserted rows are lifted back out, and what remains must be the
+// reviewed pre-image byte for byte, so the payload is still projected from the published state.
+export function publishedChecklistInput(plan, checklistBytes) {
+  const text = lf(checklistBytes);
+  if (sha256(text) === plan.before.checklistSha256) return { checklistBytes: Buffer.from(text), authored: false };
+  assert.ok(plan.approved.checklistSha256 && sha256(text) === plan.approved.checklistSha256,
+    'Stale published checklist bytes');
+  const lines = text.split('\n');
+  for (const op of plan.operations) {
+    assert.equal(op.kind, 'insert', 'Only an insertion can be lifted from an authored checklist');
+    const block = [`## ${op.section}`, ...op.rows.map((row) => checkboxLine(row, String(row.sourcePosition)))];
+    const at = lines.flatMap((_, index) => (
+      block.every((line, offset) => lines[index + offset] === line) ? [index] : []));
+    assert.equal(at.length, 1, `Authored checklist does not hold the reviewed insertion after ${op.afterIndex} once`);
+    lines.splice(at[0], block.length);
+  }
+  const preimage = lines.join('\n');
+  assert.equal(sha256(preimage), plan.before.checklistSha256, 'Authored checklist differs outside its insertion');
+  return { checklistBytes: Buffer.from(preimage), authored: true };
 }
 
 // True only when this guide's pinned plan validates and the published payload already holds that
@@ -134,9 +217,14 @@ export function hasAppliedPublishedCorrection(payload, root) {
 // Projects the approved corrected payload and checklist from the exact published pre-image.
 // Every position outside the plan's operations is carried over unchanged and asserted to be so.
 export async function preparePublishedCorrection({
-  payloadBytes, checklistBytes, plan, route, metadataCacheDir, generatedAt,
+  payloadBytes, checklistBytes, plan, route, metadataCacheDir, generatedAt, serviceMappingBytes = null,
 }) {
-  assertRoutePlan(plan, route ?? PUBLISHED_CORRECTION_ROUTES[plan.id]);
+  const routeEntry = assertRoutePlan(plan, route ?? PUBLISHED_CORRECTION_ROUTES[plan.id]);
+  const service = routeEntry.serviceViewers ? {
+    route: routeEntry,
+    mapping: serviceMappingBytes,
+    mappingFile: `scripts/data/cbh-mappings/${plan.id}.json`,
+  } : null;
   assert.equal(new Date(generatedAt).toISOString(), generatedAt, 'Correction requires an exact generation timestamp');
   const payloadText = lf(payloadBytes);
   const checklist = lf(checklistBytes);
@@ -162,7 +250,7 @@ export async function preparePublishedCorrection({
       assert.ok(Array.isArray(op.rows) && op.rows.length > 0, 'Insertion adds no rows');
       assert.ok(typeof op.section === 'string' && op.section === cleanText(op.section) && op.section.length > 0,
         'Inserted rows need their source section');
-      op.rows.forEach((row, at) => assertTarget(row, `Inserted row ${at} after index ${op.afterIndex}`));
+      op.rows.forEach((row, at) => assertTarget(row, `Inserted row ${at} after index ${op.afterIndex}`, service));
       insert.set(op.afterIndex, op);
       continue;
     }
@@ -231,6 +319,10 @@ export async function preparePublishedCorrection({
   }
   assert.equal(index, beforeRows.length, 'Could not address the published checklist line by line');
   const nextChecklist = out.join('\n');
+  if (plan.approved.checklistSha256) {
+    assert.equal(sha256(nextChecklist), plan.approved.checklistSha256,
+      'Correction does not write the approved authored checklist');
+  }
 
   // Build the expected successor rows, then hold the reparsed checklist to them exactly.
   const plannedRows = [];
@@ -259,6 +351,7 @@ export async function preparePublishedCorrection({
     }
     const { op } = planned;
     assert.ok(row.issueId === op.issueId && row.url === op.url && row.title === op.title
+      && (row.appViewer ?? null) === (op.identityEvidence === SERVICE_IDENTITY ? op.appViewer : null)
       && (row.section ?? null) === (planned.section ?? null)
       && (row.identityEvidenceKind ?? null) === (op.identityEvidence === OWNER_CONFIRMED ? OWNER_CONFIRMED : null),
     `Correction did not write the reviewed row at ${at}`);
@@ -276,7 +369,7 @@ export async function preparePublishedCorrection({
     if (planned.row) continue;
     const { op } = planned;
     const entry = afterRows[at];
-    if (op.identityEvidence === OWNER_CONFIRMED) {
+    if (op.identityEvidence === OWNER_CONFIRMED || op.identityEvidence === SERVICE_IDENTITY) {
       items[at] = vendorIssueItem(entry, {}, { orderId: plan.id });
       continue;
     }

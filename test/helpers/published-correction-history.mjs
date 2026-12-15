@@ -16,10 +16,22 @@ import {
 // Item F's four pinned plans change published payloads in place, so the library census moves by
 // exactly what their operations say. The X-Men era guides already measure their own placeholders
 // live, so a plan for one of them adds nothing here beyond the entry that stops carrying gaps.
+// Later plans, such as the Emperor Doom insertions, have their own history and are not item F.
+// Every plan directory must still belong to a known history, keyed by its directory name as well
+// as its id, so a stray copy or an unclassified plan fails here rather than dropping out unseen.
 const base = new URL('../../scripts/data/cbh-source-ledgers/', import.meta.url);
-const plans = readdirSync(base).filter((name) => name.endsWith('-published-correction-v1'))
-  .map((name) => JSON.parse(readFileSync(new URL(`${name}/correction-plan.json`, base), 'utf8')));
+const all = readdirSync(base).filter((name) => name.endsWith('-published-correction-v1'))
+  .map((name) => ({ name, plan: JSON.parse(readFileSync(new URL(`${name}/correction-plan.json`, base), 'utf8')) }));
+for (const { name, plan } of all) {
+  assert.equal(name, `${plan.id}-published-correction-v1`, `${name}: directory names its own plan`);
+}
+const plans = all.map(({ plan }) => plan).filter((plan) => plan.approved.reapproval === 'F-published-corrections');
 assert.equal(plans.length, 4, 'Item F carries exactly four pinned published corrections.');
+assert.deepEqual(all.filter(({ plan }) => !plans.includes(plan))
+  .map(({ name, plan }) => `${name}:${plan.id}:${plan.approved.reapproval}`).sort(), [
+  'moon-knight-reading-order-published-correction-v1:moon-knight-reading-order:emperor-doom-published-corrections',
+  'the-55-best-marvel-comics-of-the-1980s-published-correction-v1:the-55-best-marvel-comics-of-the-1980s:emperor-doom-published-corrections',
+], 'Every published correction plan belongs to a known history.');
 
 const eraIds = new Set(xmenEraReplacements.values());
 const kinds = (plan, kind) => plan.operations.filter((op) => op.kind === kind);

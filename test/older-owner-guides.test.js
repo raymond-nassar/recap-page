@@ -12,6 +12,7 @@ import { assertCbhBaselinePayload } from '../scripts/lib/owner-cbh-baseline.mjs'
 import { hasDedicatedCbhOwnerScenario } from '../scripts/browser-owner-guide.mjs';
 import { beforePublishedCorrectionText } from './helpers/published-correction-history.mjs';
 import { PUBLISHED_CORRECTION_ROUTES } from '../scripts/lib/published-corrections.mjs';
+import { hasAppliedGapDelta } from '../scripts/author-cbh-packet.mjs';
 
 const read = (file) => readFile(new URL(`../${file}`, import.meta.url), 'utf8');
 const json = async (file) => JSON.parse(await read(file));
@@ -56,6 +57,15 @@ for (const [index, id] of CBH_OWNER_BASELINE_IDS.entries()) {
       // rather than rebuild the guide from rows the signed correction removed.
       await assert.rejects(prepareOwnerGuideIdentityUpdate(request),
         /differs from its approved packet because a signed published correction was applied; change its identities through the published correction route\./);
+      assert.deepEqual(await Promise.all(protectedFiles.map(textHash)), before,
+        'A refused identity update must not write any captured input or shipped output.');
+      return;
+    }
+    if (hasAppliedGapDelta(payload)) {
+      // Namor's reviewed gap delta put Emperor Doom where its captured contract holds a placeholder,
+      // so rebuilding from that contract would revert it. The route refuses instead.
+      await assert.rejects(prepareOwnerGuideIdentityUpdate(request),
+        /holds a reviewed gap delta its captured contract predates; change its identities through the gap delta route\./);
       assert.deepEqual(await Promise.all(protectedFiles.map(textHash)), before,
         'A refused identity update must not write any captured input or shipped output.');
       return;
