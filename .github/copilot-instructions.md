@@ -729,6 +729,12 @@ Six notes on the table, none of which alter it.
   count and credits come from a pinned Marvel Fandom wiki revision instead, and each comic records
   both sources. `read.marvel.com` stays forbidden without exception. `docs/DATA_PROVENANCE.md`
   documents the field rules; the row is unchanged because it records the original constraint.
+  **Extended on 2026-12-14** by the owner ("gcd=new_route_tonight") to the own marvel.com issue
+  pages of two comics the provider lists without details, Incredible Hulk Annual (1976) #17 and
+  Warlock Chronicles (1993) #8, for the cover address only. Each page was read and no cover address
+  was recorded. Warlock Chronicles #8 shows no cover by the owner's choice
+  ("no_cover=note_without_cover"), and Incredible Hulk Annual #17 remains a gap ("hulk=skip"). The
+  extension names those two pages and nothing wider.
 
 **A hypothesis that was tested and refuted.** While 8 and 9 were unrecovered, the two rules below
 were the leading candidates for them, because exactly two were unmapped and exactly two numbers were

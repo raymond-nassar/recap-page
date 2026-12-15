@@ -21,6 +21,13 @@ export const SCHEMA_VERSION = 4;
 export const OWNER_EXTERNAL_SUPPLEMENT = 'owner-external-supplement';
 export const OWNER_GCD_SUPPLEMENT = 'owner-gcd-supplement';
 const OWNER_SUPPLEMENT_KINDS = new Set([OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT]);
+// A comic the provider does list, but with no cover, date or credits, filled from the same two outside
+// sources on the owner's decision of 2026-12-14 (scripts/lib/provider-gcd-details.mjs). Its own kind,
+// because this comic was not checked by hand, so nothing that counts or labels hand-checked comics
+// may count it.
+export const PROVIDER_GCD_SUPPLEMENT = 'provider-gcd-supplement';
+// Every kind whose release dates and credits carry the Grand Comics Database licence.
+export const GCD_SUPPLEMENT_KINDS = new Set([OWNER_GCD_SUPPLEMENT, PROVIDER_GCD_SUPPLEMENT]);
 
 // The list map is keyed by ids that come from a restored backup, so a reader whose file happens to
 // contain a list called `__proto__` or `constructor` used to lose it. An ordinary object answers
@@ -272,6 +279,13 @@ export function normalizeIssue(input) {
       && OWNER_SUPPLEMENT_KINDS.has(input.metadataSourceKind)
       ? { metadataSourceKind: input.metadataSourceKind }
       : {}),
+    // Kept only on a provider-backed comic shaped as the route leaves it, with a release date and
+    // credits and no cover, which is what its note says, so a forged kind elsewhere is dropped.
+    ...(input.metadataSourceKind === PROVIDER_GCD_SUPPLEMENT && issueId > 0 && !appViewer
+      && input.identityEvidenceKind !== 'owner-confirmed-identity' && input.cover == null
+      && (input.onSale ?? null) != null && Array.isArray(input.creators) && input.creators.length > 0
+      ? { metadataSourceKind: PROVIDER_GCD_SUPPLEMENT }
+      : {}),
     // #1601: kept only when the record's own key is the one derived from it, so a hand-edited or
     // older record cannot claim a viewer by carrying a number. See taggedViewer.
     ...(appViewer ? { appViewer } : {}),
@@ -378,9 +392,28 @@ function asFindOnly(issue) {
 
 export function mergeIssueMetadata(previous, issue) {
   if (!previous) return issue;
+  // Details from the provider replace the Grand Comics Database ones, together with the kind that
+  // credits that source, so a comic the provider later details never shows its details under the
+  // wrong source and licence. Whichever record arrives second, the provider's details win.
+  if (previous.metadataSourceKind === PROVIDER_GCD_SUPPLEMENT && providerDetailed(issue)) {
+    previous = withoutProviderGcd(previous);
+  } else if (issue.metadataSourceKind === PROVIDER_GCD_SUPPLEMENT && providerDetailed(previous)) {
+    issue = withoutProviderGcd(issue);
+  }
   const merged = { ...previous, ...stripNulls(issue), hydrated: issue.hydrated || previous.hydrated };
   // An ordinary metadata refresh can carry an address synthesized from the same provider key.
   return previous.findOnly === true || issue.findOnly === true ? asFindOnly(merged) : merged;
+}
+
+function providerDetailed(issue) {
+  return issue?.metadataSourceKind == null
+    && (issue.onSale != null || issue.cover != null || (Array.isArray(issue.creators) && issue.creators.length > 0));
+}
+
+function withoutProviderGcd(issue) {
+  const rest = { ...issue };
+  delete rest.metadataSourceKind;
+  return { ...rest, onSale: null, cover: null, creators: [] };
 }
 
 // #1601: a viewer key is an ordinary negative integer, and an older build or a hand-made list can

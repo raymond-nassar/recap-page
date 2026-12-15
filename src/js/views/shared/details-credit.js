@@ -1,4 +1,4 @@
-import { OWNER_GCD_SUPPLEMENT } from '../../lib/model.js';
+import { GCD_SUPPLEMENT_KINDS } from '../../lib/model.js';
 
 // The credit the Grand Comics Database's licence asks for, in the plain wording the owner approved
 // on 2026-11-16 (recorded on #1427). It names the source and links it, links the licence, and says
@@ -13,7 +13,7 @@ export const GCD_DETAILS_CREDIT = Object.freeze({
 });
 
 export function hasGcdDetails(items) {
-  return Array.isArray(items) && items.some((item) => item?.metadataSourceKind === OWNER_GCD_SUPPLEMENT);
+  return Array.isArray(items) && items.some((item) => GCD_SUPPLEMENT_KINDS.has(item?.metadataSourceKind));
 }
 
 export function gcdDetailsCredit(el) {
