@@ -1202,7 +1202,7 @@ test('platform-bound release notes name their platforms and nothing claims iPhon
   for (const { version, features } of selectRecentReleases(changelog, releaseDates)) {
     assert.deepEqual(releaseItems(version), features.map(expectedReleaseItem));
     for (const feature of features) {
-      if (/\b(?:Windows|Android|OneDrive|Edge|offline|install\w*)\b/i.test(feature)) {
+      if (/\b(?:Windows|Android|OneDrive|(?<!\bOver the )Edge|offline|install\w*)\b/i.test(feature)) {
         assert.ok(PLATFORM_LABELS.has(feature), `${version} names a platform without a label: ${feature}`);
       }
     }
@@ -1211,7 +1211,7 @@ test('platform-bound release notes name their platforms and nothing claims iPhon
 });
 
 test('a reviewed release stays unpublished until dated, then matches the in-app content', () => {
-  const features = [[...PLATFORM_LABELS.keys()][0]];
+  const features = [[...PLATFORM_LABELS.keys()][0], 'A new reading list covers Over the Edge.'];
   const app = { version: '9.0.0', batch: { features } };
   const input = syntheticChangelog([
     [app.version, features],
@@ -1225,7 +1225,7 @@ test('a reviewed release stays unpublished until dated, then matches the in-app 
   dates.set(app.version, '2030-01-03');
   const after = releasesPage(input, dates).html;
   assertCurrentReleaseMatchesApp(input, dates, app, after);
-  assert.deepEqual(releaseItems(app.version, after), features.map(expectedReleaseItem));
+  assert.deepEqual(releaseItems(app.version, after), [expectedReleaseItem(features[0]), features[1]]);
 });
 
 test('release notes are published as escaped text, never as markup', () => {
@@ -1239,10 +1239,12 @@ test('release notes are published as escaped text, never as markup', () => {
 });
 
 test('the What\'s new build refuses an unlabelled platform note and a stale label', () => {
-  assert.throws(
-    () => releasesPage(syntheticChangelog([['9.0.0', ['Sync to iCloud on iPad.']], ...labelledReleases]), new Map([['9.0.0', '2030-01-02']])),
-    /Release note needs a reviewed platform label .*Sync to iCloud on iPad\./,
-  );
+  for (const feature of ['Sync to iCloud on iPad.', 'Open Over the Edge in Edge.']) {
+    assert.throws(
+      () => releasesPage(syntheticChangelog([['9.0.0', [feature]], ...labelledReleases]), new Map([['9.0.0', '2030-01-02']])),
+      (error) => error.message.includes('Release note needs a reviewed platform label') && error.message.endsWith(feature),
+    );
+  }
   assert.throws(
     () => releasesPage(syntheticChangelog([['9.0.0', ['Read faster.']]]), new Map([['9.0.0', '2030-01-02']])),
     /Platform label names a release note the changelog no longer has/,

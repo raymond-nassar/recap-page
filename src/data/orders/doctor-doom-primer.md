@@ -31,8 +31,9 @@ Two rows cannot be shipped at all, and they were the whole of one section, which
 Marvel's index of Astonishing Tales (1970) runs #7, then #9 to #24, then #26, with no #8, so the
 Cynthia von Doom issue is not available to link. Marvel's only record of Doctor Strange & Doctor
 Doom: Triumph and Torment is a trade collection rather than an issue. Marvel Graphic Novel #27,
-Emperor Doom, is not in Marvel's catalogue either, only #1 of that series is, so that section is
-gone as well. The outline's Secret Wars III heading is its own invention, Marvel has no such event,
+Emperor Doom, is not in Marvel's catalogue either, only #1 of that series is, but the Marvel Comics
+app has it, listed there as Emperor Doom (2026) #1, so its section stays, between Doomquest and the
+Power Cosmic arc. The outline's Secret Wars III heading is its own invention, Marvel has no such event,
 and the issues under it are kept where the outline puts them.
 
 Because the selection cannot be verified against Marvel, the order says so on its catalog card
@@ -86,6 +87,10 @@ rather than presenting it as Marvel's own. See
 - [ ] [Iron Man (1968) #150](https://www.marvel.com/comics/issue/9384/iron_man_1968_150)
 - [ ] [Iron Man (1968) #249](https://www.marvel.com/comics/issue/9493/iron_man_1968_249)
 - [ ] [Iron Man (1968) #250](https://www.marvel.com/comics/issue/9495/iron_man_1968_250)
+
+## Emperor Doom (Graphic Novel)
+
+- [ ] [Marvel Graphic Novel (1982) #27](https://www.marvelcomicsapp.com/viewer/36975)
 
 ## Power Cosmic / Silver Surfer Arc
 

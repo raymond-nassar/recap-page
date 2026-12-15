@@ -383,6 +383,10 @@ test('the compatible catalog route remains Modern Timeline', () => {
   const markup = read('src/index.html');
   assert.equal(HOME_CATEGORIES.find(({ route }) => route === 'catalog')?.heading, 'Modern Timeline');
   has(markup, /id="catalog-h">Modern Timeline<\/h1>/, 'Modern Timeline page heading');
+  has(markup, /<p class="eyebrow">Marvel Knights to Present<\/p>\s*<h1 id="catalog-h">Modern Timeline<\/h1>/,
+    'era context precedes the unchanged Timeline heading');
+  has(markup, /<section id="view-catalog" class="view" hidden aria-labelledby="catalog-h">/,
+    'the region remains named only by the Timeline heading');
 });
 
 test('the library views are routable, not just the seven typed ones', () => {

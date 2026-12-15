@@ -11,6 +11,7 @@ import {
   approvalDigestFor,
   assertMappingMatchesPacketOccurrences,
   digestCanonicalJson,
+  libraryDigestExcludingOrders,
   libraryDigestFor,
   packetDigestFor,
   sourceGapResolutionDigestFor,
@@ -27,9 +28,14 @@ import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/auth
 
 import { CBH_LATER_ORDER_IDS } from '../scripts/lib/cbro-evidence.mjs';
 import { historicalAgathaLibrarySnapshot } from './helpers/agatha-historical-library.mjs';
+import {
+  buildReportForMapping as buildLiveReportForMapping, loadLibrarySnapshot,
+} from '../scripts/report-order-overlap.mjs';
+import { beforeEmperorDoomIssueIds, beforeEmperorDoomManifestEntry } from './helpers/emperor-doom-history.mjs';
 
 import { moonKnightSourceLedger } from '../scripts/data/cbh-source-ledgers/moon-knight-reading-order.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 import {
   addIssuesToList,
   createEmptyState,
@@ -45,6 +51,12 @@ import { beforeDeadpoolAdditionsPayloadText } from './helpers/deadpool-additions
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// A creator run reads one section of a guide's page, so it shares the guide's address. It came
+// after the guide's frozen packet, so that packet is checked against the library without it. The
+// same four are the only later guides Moon Knight's renewed review excludes.
+const laterCreatorRunIds = Object.freeze(['hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid',
+  'thor-by-jason-aaron']);
+const withoutLaterCreatorRuns = (lists) => lists.filter((entry) => !laterCreatorRunIds.includes(entry.id));
 const abominationCandidateId = 'abomination-reading-order';
 const candidateId = 'white-tiger-ava-ayala';
 const blackPantherCandidateId = 'black-panther-reading-order';
@@ -1039,7 +1051,9 @@ test('the character inventory preserves every central disposition, ships 75 char
   ]);
   assert.equal(shippedById.get('the-defenders-reading-order').overlapIds.length, 20);
   assert.deepEqual(shippedById.get(moonKnightCandidateId).catalogIds, [moonKnightCandidateId]);
-  assert.equal(shippedById.get(moonKnightCandidateId).overlapIds.length, 18);
+  // The Emperor Doom review renewed Moon Knight against the whole current library: 42 partial and
+  // two existing-subset relationships.
+  assert.equal(shippedById.get(moonKnightCandidateId).overlapIds.length, 44);
   assert.deepEqual(shippedById.get('daredevil-reading-order').catalogIds, ['daredevil-reading-order']);
   assert.deepEqual(shippedById.get(abominationCandidateId).catalogIds, [abominationCandidateId]);
   assert.deepEqual(shippedById.get(abominationCandidateId).overlapIds, [
@@ -1812,7 +1826,7 @@ test('Fantastic Four settles issue 324 with exact identities and availability ex
   assert.doesNotThrow(() => validateFrozenPacket(packet, {
     expectedId: id,
     inventoryRecord,
-    catalogEntries: manifest.lists,
+    catalogEntries: withoutLaterCreatorRuns(manifest.lists),
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
@@ -3586,7 +3600,7 @@ test('Hulk settles every reviewed source position without substituting excluded 
   assert.doesNotThrow(() => validateFrozenPacket(packet, {
     expectedId: hulkCandidateId,
     inventoryRecord: record,
-    catalogEntries: manifest.lists,
+    catalogEntries: withoutLaterCreatorRuns(manifest.lists),
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
@@ -3872,20 +3886,12 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   const record = inventory.find((entry) => entry.id === moonKnightCandidateId);
   const catalogEntry = catalog.lists.find((entry) => entry.id === moonKnightCandidateId);
   const parsed = parseChecklist(markdown);
-  const reviewedLibraryDigest = await libraryDigestForScope(manifest, [
-    'the-defenders-reading-order',
-    ironManCandidateId,
-    modernXMenCandidateId,
-    moonKnightCandidateId,
-    xForceCandidateId,
-    'nick-fury-reading-order',
-    inhumansCandidateId,
-    youngAvengersCandidateId,
-    'marvel-2099',
-    runawaysCandidateId,
-    'adam-warlock-reading-order',
-    guardiansCandidateId,
-  ], await historicalAgathaLibrarySnapshot());
+  // The Emperor Doom review (session 167f203f) renewed this approval against the whole current
+  // library, later guides included, so the report is rebuilt from that library rather than replayed.
+  const currentReport = await buildLiveReportForMapping(
+    path.join(root, `scripts/data/cbh-mappings/${moonKnightCandidateId}.json`), [],
+    { excludedOrderIds: laterCreatorRunIds },
+  );
 
   assert.equal(record.deliveryStatus, 'shipped');
   assert.equal(record.centralDisposition, 'pilot-approved');
@@ -3898,13 +3904,13 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
       .map((comparison) => comparison.orderId),
   );
   assert.equal(packet.sourceOccurrenceCount, 414);
-  assert.equal(packet.rows.length, 382);
+  assert.equal(packet.rows.length, 383);
   assert.equal(packet.repeatedSourceReferences.length, 11);
   assert.equal(Object.hasOwn(packet, 'sourceGaps'), false);
   assert.equal(Object.hasOwn(mapping, 'sourceGaps'), false);
   assert.equal(packet.sourceGapResolutions.length, 18);
   assert.equal(mapping.sourceGapResolutions.length, 18);
-  assert.equal(packet.excludedSourceRows.length, 21);
+  assert.equal(packet.excludedSourceRows.length, 20);
   const exactPositionMap = new Map([
     [74, 19813],
     [75, 19814],
@@ -3922,14 +3928,16 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
     })),
     [...exactPositionMap].map(([sourcePosition, selectedIssueId]) => ({ sourcePosition, selectedIssueId })),
   );
-  assert.equal(new Set(mapping.rows.map((row) => row.selectedIssueId)).size, 382);
-  assert.equal(generated.count, 382);
+  assert.equal(new Set(mapping.rows.map((row) => row.selectedIssueId)).size, 383);
+  assert.deepEqual(mapping.rows.find((row) => row.sourcePosition === 114).serviceIdentity.appViewer, '36975');
+  assert.equal(generated.count, 383);
   assert.equal(generated.placeholders, 0);
   assert.deepEqual(generated.unresolved, []);
-  assert.equal(manifest.lists.find((entry) => entry.id === moonKnightCandidateId).expect, 382);
-  assert.equal(catalogEntry.count, 382);
+  assert.equal(manifest.lists.find((entry) => entry.id === moonKnightCandidateId).expect, 383);
+  assert.equal(catalogEntry.count, 383);
   assert.equal(catalogEntry.placeholderCount, 0);
-  assert.equal(catalogEntry.emptyRecordCount, 8);
+  // Emperor Doom at source position 114 is app-only, with no provider details, so it is the ninth.
+  assert.equal(catalogEntry.emptyRecordCount, 9);
   assert.deepEqual(
     packet.sourceGapResolutions.map((resolution) => resolution.sourcePosition),
     [74, 75, 77, 97, 114, 119, 120, 121, 122, 124, 184, 185, 186, 187, 188, 190, 191, 192],
@@ -3937,7 +3945,7 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   assert.deepEqual(
     packet.sourceGapResolutions.filter((resolution) => resolution.resolutionKind === 'source-exclusion')
       .map((resolution) => resolution.sourcePosition),
-    [77, 114, 184, 185, 186, 187, 188, 190, 191, 192],
+    [77, 184, 185, 186, 187, 188, 190, 191, 192],
   );
   assert.deepEqual(
     packet.rows.map((row) => row.sourcePosition),
@@ -3983,7 +3991,9 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   );
   assert.deepEqual(
     parsed.entries.map((entry) => String(entry.issueId)),
-    mapping.rows.map((row) => String(row.selectedIssueId)),
+    // Emperor Doom's row has no provider id; its checklist entry names the app viewer's tagged key.
+    mapping.rows.map((row) => String(row.serviceIdentity
+      ? viewerKey(row.serviceIdentity.appViewer) : row.selectedIssueId)),
   );
   assert.doesNotThrow(() => validateFrozenPacket(packet, {
     expectedId: moonKnightCandidateId,
@@ -3992,11 +4002,43 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
+  assert.equal(report.libraryDigest, '6fb29d5606999bf91dd6ff2fd68efaf35f909ca566d93601f0fb776826523620');
+  // The 1980s correction was authored after this report, so it is the one later change the live
+  // library may hold: that comparison gains Emperor Doom and keeps its relationship. Anything else
+  // means the frozen review no longer describes the library and must be renewed.
+  const liveByOrder = new Map(currentReport.comparisons.map((comparison) => [comparison.orderId, comparison]));
+  assert.deepEqual([...liveByOrder.keys()], report.comparisons.map((comparison) => comparison.orderId));
+  for (const comparison of report.comparisons) {
+    const live = liveByOrder.get(comparison.orderId);
+    if (comparison.orderId !== 'the-55-best-marvel-comics-of-the-1980s') {
+      assert.deepEqual(live, comparison);
+      continue;
+    }
+    assert.deepEqual({ ...live, sharedCount: live.sharedCount - 1,
+      sharedIds: live.sharedIds.filter((issueId) => issueId !== '-8000000000036975') }, comparison);
+    assert.equal(live.sharedIds.includes('-8000000000036975'), true);
+  }
+  assert.deepEqual(
+    { ...currentReport, comparisons: null, libraryDigest: null, reportDigest: null },
+    { ...report, comparisons: null, libraryDigest: null, reportDigest: null },
+  );
+  // Comparisons cannot see a change to rows Moon Knight does not share, so the approval is checked
+  // against the actual library with only the 1980s Emperor Doom change undone by the history helper.
+  const eightiesId = 'the-55-best-marvel-comics-of-the-1980s';
+  const snapshot = await loadLibrarySnapshot();
+  const reviewedLibrary = {
+    ...snapshot,
+    manifest: { ...snapshot.manifest, lists: snapshot.manifest.lists.map((entry) => (
+      entry.id === eightiesId ? beforeEmperorDoomManifestEntry(entry) : entry)) },
+    orderIssueIds: snapshot.orderIssueIds.map((order) => (order.id === eightiesId
+      ? { ...order, issueIds: beforeEmperorDoomIssueIds(eightiesId, order.issueIds) } : order)),
+  };
   assert.doesNotThrow(() => assertApprovedRelationshipReview({
     packet,
     mapping,
     report,
-    currentLibraryDigest: reviewedLibraryDigest,
+    currentLibraryDigest: libraryDigestExcludingOrders(reviewedLibrary,
+      [moonKnightCandidateId, ...laterCreatorRunIds]),
     expectedOrderIds: report.comparisons.map((comparison) => comparison.orderId),
   }));
 });

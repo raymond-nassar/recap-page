@@ -20,6 +20,10 @@ export const GCD_LICENSED_FILES = Object.freeze([
   'src/data/chip_zdarsky_reading_list.json',
   // Its source rows record, as their ordering date, the on-sale date a lender took from the database.
   'scripts/data/curated-source-ledgers/chip-zdarsky-reading-list.json',
+  // Warlock Chronicles #8 takes its release date and credits from the database (provider-gcd-details.mjs).
+  'src/data/adam_warlock_reading_order.json',
+  'src/data/thanos_reading_order.json',
+  'src/data/jim_starlins_cosmic_saga.json',
 ]);
 export const GCD_ISSUE_URL = /^https:\/\/www\.comics\.org\/issue\/([1-9]\d*)\/$/;
 export const GCD_LICENSE = Object.freeze({
@@ -28,6 +32,8 @@ export const GCD_LICENSE = Object.freeze({
 });
 const FILE_KEYS = ['source', 'sourceUrl', 'license', 'licenseUrl', 'attribution', 'records'];
 const RECORD_KEYS = ['gcdIssueId', 'url', 'apiUrl', 'retrievedAt', 'seriesName', 'number', 'onSaleDate', 'sequences'];
+// Optional, and only where the owner chose which of an issue's stories its credits name.
+const OPTIONAL_RECORD_KEYS = ['creditSequences'];
 const SEQUENCE_KEYS = ['sequenceNumber', 'type', 'script', 'pencils'];
 const SEQUENCE_TYPES = new Set(['cover', 'comic story']);
 // The database's own spellings of "no credit": an empty field, "None", or "?" for unknown.
@@ -93,7 +99,7 @@ export function validateGcdRecords(file) {
   const seen = new Set();
   for (const record of file.records) {
     const label = `Grand Comics Database record ${record?.gcdIssueId}`;
-    sameKeys(record, RECORD_KEYS, label);
+    sameKeys(record, [...RECORD_KEYS, ...OPTIONAL_RECORD_KEYS.filter((key) => Object.hasOwn(record ?? {}, key))], label);
     assert.ok(Number.isSafeInteger(record.gcdIssueId) && record.gcdIssueId > 0, `${label}: needs a positive id.`);
     assert.ok(!seen.has(record.gcdIssueId), `${label}: appears twice.`);
     seen.add(record.gcdIssueId);
@@ -112,8 +118,26 @@ export function validateGcdRecords(file) {
       assert.equal(typeof sequence.pencils, 'string');
     }
     assert.ok(record.sequences.some((sequence) => sequence.type === 'comic story'), `${label}: needs a comic story.`);
+    if (Object.hasOwn(record, 'creditSequences')) validateCreditSequences(record, label);
   }
   return file;
+}
+
+// The record keeps every cover and comic story sequence as read, so it never misstates its source.
+// Where the owner chose that only some of them name the comic's credits, as for Warlock Chronicles
+// #8, whose Razorline preview is a comic story by other writers ("credits=main_story", 2026-12-14),
+// the choice is this list. Refused when empty, unordered, naming a sequence the record lacks,
+// leaving out every comic story, or naming every sequence, which would be a choice that chose nothing.
+function validateCreditSequences(record, label) {
+  const chosen = record.creditSequences;
+  const numbers = record.sequences.map((sequence) => sequence.sequenceNumber);
+  assert.ok(Array.isArray(chosen) && chosen.length > 0, `${label}: creditSequences must name sequences.`);
+  assert.ok(chosen.every((n, i) => Number.isSafeInteger(n) && (i === 0 || n > chosen[i - 1])),
+    `${label}: creditSequences must be ascending sequence numbers without repeats.`);
+  assert.ok(chosen.every((n) => numbers.includes(n)), `${label}: creditSequences names a sequence the record does not hold.`);
+  assert.ok(record.sequences.some((sequence) => chosen.includes(sequence.sequenceNumber) && sequence.type === 'comic story'),
+    `${label}: creditSequences must include a comic story.`);
+  assert.ok(chosen.length < numbers.length, `${label}: creditSequences that names every sequence chooses nothing.`);
 }
 
 let cached = null;
@@ -132,8 +156,11 @@ export function deriveGcdFields(record) {
       if (!credits.some((credit) => credit.name === name && credit.role === role)) credits.push({ name, role });
     }
   };
-  const covers = record.sequences.filter((sequence) => sequence.type === 'cover');
-  const stories = record.sequences.filter((sequence) => sequence.type === 'comic story');
+  const credited = Object.hasOwn(record, 'creditSequences')
+    ? record.sequences.filter((sequence) => record.creditSequences.includes(sequence.sequenceNumber))
+    : record.sequences;
+  const covers = credited.filter((sequence) => sequence.type === 'cover');
+  const stories = credited.filter((sequence) => sequence.type === 'comic story');
   for (const sequence of covers) add(gcdCreditNames(sequence.pencils), 'cover artist');
   for (const sequence of stories) add(gcdCreditNames(sequence.pencils), 'penciler');
   for (const sequence of stories) add(gcdCreditNames(sequence.script), 'writer');

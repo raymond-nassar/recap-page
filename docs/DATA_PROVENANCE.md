@@ -425,18 +425,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 511 pinned reading-order payloads under
-[`src/data/`](../src/data): 505 active visible catalog files, two active internal parents,
+There are 515 pinned reading-order payloads under
+[`src/data/`](../src/data): 509 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 507 active files hold
-41,705 issue records covering 22,004 distinct tracked identities. The visible files hold 40,315 of those records;
+discovery but stay readable for saved lists and offline copies. The 511 active files hold
+42,174 issue records covering 22,012 distinct tracked identities. The visible files hold 40,784 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 507 active payloads, 34,397
-records carry a cover URL and 32,197 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 511 active payloads, 34,861
+records carry a cover URL and 32,648 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1042,7 +1042,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1493-1497`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1496-1500`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1086,8 +1086,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:793` and the issue-details view at
-`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:114-123`,
+interface in the reading hero at `src/js/views/reading.js:801` and the issue-details view at
+`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:121-131`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
@@ -1214,10 +1214,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:15512-15563`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:15606-15657`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:25290-25427`.
+`src/data/catalog.json:25447-25584`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3156,12 +3156,12 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 [timeline decision](https://github.com/raymond-nassar/recap-page/issues/1543#issuecomment-7042912985). Original selection and approval records remain unchanged.
 
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
-confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:899-921`).
+confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:901-923`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:464-473`, `scripts/vendor-orders.mjs:979-989`).
+item mapper (`scripts/vendor-orders.mjs:465-474`, `scripts/vendor-orders.mjs:983-993`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:492-537`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:493-538`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -3194,7 +3194,7 @@ other mapping row (`scripts/lib/cbh-inventory.mjs:1379-1385`). A curated list ha
 since 2026-12-13 its reviewed source ledger row may carry the supplement instead, under the same
 validator. Vendoring reads it only from that list's own ledger with an intact digest, and only for
 the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
-provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1224-1262`).
+provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1241-1279`).
 
 The first curated use is position 21 of Before the Fall, X-Men: Hellfire Gala
 Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
@@ -3225,12 +3225,12 @@ holds a supplemented curated ledger row's item to the same rule (`test/modern-ti
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
-provider record after import and reload (`src/js/lib/model.js:266-268`,
-`src/js/views/reading.js:71-74`, `src/js/views/reading.js:85-96`). It keeps `metadataSourceKind` the
+provider record after import and reload (`src/js/lib/model.js:273-275`,
+`src/js/views/reading.js:73-76`, `src/js/views/reading.js:87-98`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
-comment stay in the repository evidence (`src/js/lib/model.js:270-277`). These additive markers do
+comment stay in the repository evidence (`src/js/lib/model.js:277-281`). These additive markers do
 not change saved-data version 4;
 existing saves need no migration, and older builds may discard the markers without changing reading
 progress or issue identity.
@@ -4149,7 +4149,7 @@ and narrative prose are excluded, availability stays unknown, and existing saved
 
 ## Marvel Comics app links from Comic Book Reading Orders
 
-Read opens a comic in the Marvel Comics app when the app has a link for it ([#950](https://github.com/raymond-nassar/recap-page/issues/950)).
+**Open in Marvel app** opens a comic in the Marvel Comics app when the app has a link for it ([#950](https://github.com/raymond-nassar/recap-page/issues/950)).
 Those links come from [Comic Book Reading Orders](https://comicbookreadingorders.com/marvel/event-timeline/),
 whose 2026-08-20 grant is quoted above. The owner reported on 2026-11-17 that the site had been
 updated to link its reading orders to the new app, and that it uses plain links with no identifiers
@@ -4932,7 +4932,7 @@ artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/serie
 Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
 names the two lists it applies to. The vendor uses a record only in those lists and only for a
 comic the provider refused, and fails if a record goes unused or the provider later answers for it
-(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:958-962`). These rows
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:959-964`). These rows
 keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
 availability stays unknown. The owner also supplied a cover address for each. Six are
 [Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only
@@ -5107,3 +5107,54 @@ This work is Part of [#630](https://github.com/raymond-nassar/recap-page/issues/
 [#1312](https://github.com/raymond-nassar/recap-page/issues/1312). Re-vendoring any of the four
 guides reverts its correction; the [maintainer instructions](MAINTAINING.md#reapply-a-published-correction)
 say how to reapply it. No source narrative or image bytes are copied.
+
+## Emperor Doom in four guides
+
+Marvel Graphic Novel (1982) #27, Emperor Doom, has no metadata provider record. On December 14,
+2026 the owner chose to identify it by Marvel Comics app viewer 36975, which the app lists as
+Emperor Doom (2026) #1. All four guides use the same tagged key, -8000000000036975, so a reader
+marks it read once for every guide that holds it. Its cover, release date, page count and
+credits remain recorded gaps; no detail is inferred.
+
+- The Doctor Doom primer grows from 104 to 105 comics, with Emperor Doom 34th, between Iron Man
+  (1968) #250 and Fantastic Four (1961) #57.
+- The Namor guide keeps 700 positions. Its placeholder at source position 369 becomes Emperor
+  Doom, leaving seven placeholders. An identity correction record carries a reader's saved
+  progress, notes and ratings from the placeholder to the comic.
+- The Moon Knight guide grows from 382 to 383 comics, with source position 114 inserted 95th.
+- The best Marvel comics of the 1980s grows from 188 to 189 comics, with source position 110
+  inserted 98th, between Thor (1966) #362 and #364.
+
+The Moon Knight and 1980s rows were added through the published-correction route under the
+owner's decision of December 14, 2026 and an independent review of both plans, without new
+provider requests. Every other row in those guides is unchanged. This work is Part of
+[#1752](https://github.com/raymond-nassar/recap-page/issues/1752) and
+[#622](https://github.com/raymond-nassar/recap-page/issues/622).
+
+## Warlock Chronicles #8 release date and credits
+
+The metadata provider lists Warlock Chronicles (1993) #8 (issue 23490) with no cover, release
+date or credits. On December 14, 2026 the owner chose to give it a release date and credits from
+the Grand Comics Database, crediting only its main story. The Adam Warlock guide (source position
+168), the Thanos guide (176) and Jim Starlin’s Cosmic Saga (152) show a release date of December 7, 1993 and
+credit Jim Starlin (writer), Andy Smith (penciler) and Tom Raney (cover artist). The comic's
+description reads "Its release date and credits come from the Grand Comics Database, shared under
+a Creative Commons license." It carries no label, and each list shows the linked Grand Comics
+Database credit.
+
+- The source is [Grand Comics Database issue 54629](https://www.comics.org/issue/54629/), the
+  Direct Edition, read on December 15, 2026 (UTC) and pinned in the separately licensed record
+  file with its other records. That record keeps its cover and both comic stories as read, and
+  names the cover and the main story, Reunion, as the sequences its credits come from. The
+  Razorline preview story and its writers are not credited on the comic.
+- No cover is shown. The comic's own marvel.com issue page was read twice under the constraint 2
+  extension of December 14, 2026, and neither read held a cover address on the pinned cover host.
+  The binding file records the second read's address, time, status and body hash, and a cover
+  address of none.
+- Its series and Marvel Unlimited fields stay exactly as the provider recorded them. The comic is
+  not counted as checked by hand, and the list's gap counts are unchanged.
+- Only the two published rows and Jim Starlin's creator list, at its source position 152, are
+  approved. The creator list's row keeps its provider's refusal and has no series. Incredible Hulk
+  Annual (1976) #17 remains a recorded gap in every list.
+- The payloads of all three lists are now named outside the MIT grant in LICENSE. The binding,
+  `scripts/data/owner-gcd/provider-rows.json`, holds no database data of its own.

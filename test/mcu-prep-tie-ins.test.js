@@ -578,6 +578,20 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...marvelAgesViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The refresh after the four 5.4.0 creator runs matched 8 of their comics to exact viewers from the
+  // owner's export: the Thor comics the owner's links bound, which no earlier list held.
+  const creatorRunFiles = ['hulk_by_peter_david.json', 'jim_starlins_cosmic_saga.json',
+    'fantastic_four_by_mark_waid.json', 'thor_by_jason_aaron.json'];
+  const creatorRunIds = new Set(creatorRunFiles.flatMap((file) => read(file).items.map(({ issueId }) => issueId)));
+  const creatorRunViewers = new Map([
+    [48850, 16816], [48851, 16818], [48852, 16819], [48853, 16820], [48854, 16822], [48855, 16824],
+    [48856, 16826], [52821, 12389],
+  ]);
+  assert.ok([...creatorRunViewers.keys()].every((id) => creatorRunIds.has(id)));
+  assert.deepEqual(links.links.filter(({ issueId }) => creatorRunViewers.has(issueId)),
+    [...creatorRunViewers].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -588,7 +602,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
-    && !marvelAgesViewers.has(issueId));
+    && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;

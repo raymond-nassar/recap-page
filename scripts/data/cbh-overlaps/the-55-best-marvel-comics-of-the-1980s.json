@@ -1,8 +1,8 @@
 {
   "candidateId": "the-55-best-marvel-comics-of-the-1980s",
-  "packetDigest": "19af5015013e2af5660234d3d2423e0e83808b1dd3342441b2e7af3d4ab7c4b2",
-  "mappingDigest": "bb19d93db20fe1207d10cf856504bfacf05a481b3d58f40b24629be9ab00326d",
-  "libraryDigest": "95efc1ec471a25200b4ca39eab964b9dd8d1bbee262d1f5b88bcc3bce1452ced",
+  "packetDigest": "b50eed1c9a10668bc23223e78daa3278582ffcfa7420f612b7173dd103d1c0a3",
+  "mappingDigest": "cbcddee207a4642160414414a56a100bfa9488bdea25abb7971765b53e0d152c",
+  "libraryDigest": "17cc82e2751ef15923b572461bc074484b3c1fcd948c424b13cc4a71e3ed661e",
   "peerDigests": {
     "the-25-essential-trades-to-marvel-comics-from-1961-to-2000": "2d4d1497b195b6b95626452aa81af4fd6ccc1c76b7aaf6fcdcb6a8181996e2e4",
     "the-best-marvel-cosmic-stories-of-all-time": "4b2c1a1e6b3396b8595a00f6069bd3df13af603c0c3b3c598069999ad1ad4c43"
@@ -10,12 +10,13 @@
   "sourceCounts": {
     "sourceOccurrenceCount": 207,
     "sourceIdentityCount": 207,
-    "includedIssueCount": 188,
-    "sourceGapCount": 19,
-    "repeatedSourceReferenceCount": 0
+    "includedIssueCount": 189,
+    "sourceGapCount": 18,
+    "repeatedSourceReferenceCount": 0,
+    "excludedSourceRowCount": 0
   },
-  "candidateCount": 188,
-  "comparisonCount": 318,
+  "candidateCount": 189,
+  "comparisonCount": 395,
   "comparisons": [
     {
       "orderId": "abomination-reading-order",
@@ -48,6 +49,24 @@
       "relationship": "none"
     },
     {
+      "orderId": "age-of-apocalypse",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "age-of-apocalypse-selected-stories",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "age-of-ultron",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "age-of-x-man",
       "sharedCount": 0,
       "sharedIds": [],
@@ -64,6 +83,12 @@
     },
     {
       "orderId": "al-ewing-reading-list",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "aliens-vs-avengers",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -125,6 +150,24 @@
       "relationship": "none"
     },
     {
+      "orderId": "avengers-before-heroes-reborn",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "avengers-before-infinity",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "avengers-by-kurt-busiek",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "avengers-defenders-war",
       "sharedCount": 0,
       "sharedIds": [],
@@ -168,7 +211,31 @@
       "relationship": "none"
     },
     {
+      "orderId": "avengers-road-to-time-runs-out",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "avengers-standoff",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "avengers-time-runs-out",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "avengers-ultron-unlimited",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "avengers-vs-x-men",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -234,6 +301,18 @@
       "relationship": "partial"
     },
     {
+      "orderId": "blade-and-moon-knight-before-blood-hunt",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "blade-best-of",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "blood-and-thunder",
       "sharedCount": 0,
       "sharedIds": [],
@@ -285,6 +364,12 @@
       "relationship": "partial"
     },
     {
+      "orderId": "captain-america-by-ed-brubaker",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "captain-america-reading-order-modern-marvel-era",
       "sharedCount": 0,
       "sharedIds": [],
@@ -332,6 +417,12 @@
     },
     {
       "orderId": "captain-marvel-re-entry",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "carnage-best-of",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -413,6 +504,85 @@
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
+    },
+    {
+      "orderId": "daredevil-before-devils-reign",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "daredevil-best-of",
+      "sharedCount": 27,
+      "sharedIds": [
+        "8160",
+        "8161",
+        "8163",
+        "8164",
+        "8165",
+        "8170",
+        "8171",
+        "8172",
+        "8149",
+        "8152",
+        "8153",
+        "8154",
+        "8215",
+        "8216",
+        "8217",
+        "8219",
+        "8220",
+        "8221",
+        "8222",
+        "8174",
+        "8175",
+        "8245",
+        "8246",
+        "8247",
+        "8248",
+        "8250",
+        "8252"
+      ],
+      "relationship": "partial"
+    },
+    {
+      "orderId": "daredevil-by-brian-michael-bendis",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "daredevil-by-frank-miller",
+      "sharedCount": 26,
+      "sharedIds": [
+        "8160",
+        "8161",
+        "8163",
+        "8164",
+        "8165",
+        "8166",
+        "8167",
+        "8168",
+        "8169",
+        "8170",
+        "8171",
+        "8172",
+        "8149",
+        "8150",
+        "8152",
+        "8153",
+        "8154",
+        "8215",
+        "8216",
+        "8217",
+        "8219",
+        "8220",
+        "8221",
+        "8222",
+        "8174",
+        "8175"
+      ],
+      "relationship": "partial"
     },
     {
       "orderId": "daredevil-hell-breaks-loose",
@@ -533,14 +703,26 @@
       "relationship": "none"
     },
     {
+      "orderId": "decimation",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "devils-reign",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
     },
     {
+      "orderId": "doctor-doom-before-one-world-under-doom",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "doctor-doom-primer",
-      "sharedCount": 17,
+      "sharedCount": 18,
       "sharedIds": [
         "10580",
         "10584",
@@ -554,6 +736,7 @@
         "10581",
         "10582",
         "10583",
+        "-8000000000036975",
         "13070",
         "13071",
         "13073",
@@ -569,6 +752,12 @@
         "6706"
       ],
       "relationship": "partial"
+    },
+    {
+      "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
     },
     {
       "orderId": "doctor-strange-life",
@@ -590,6 +779,12 @@
     },
     {
       "orderId": "donny-cates-marvel-universe-reading-order-2017",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "doom-2024",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -625,6 +820,12 @@
     },
     {
       "orderId": "essential-avengers",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "eternals-before-judgment-day",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -680,6 +881,30 @@
       "relationship": "none"
     },
     {
+      "orderId": "fantastic-four-by-john-byrne",
+      "sharedCount": 11,
+      "sharedIds": [
+        "13042",
+        "13043",
+        "13044",
+        "13045",
+        "13046",
+        "13069",
+        "13070",
+        "13071",
+        "13073",
+        "13074",
+        "13075"
+      ],
+      "relationship": "partial"
+    },
+    {
+      "orderId": "fantastic-four-by-ryan-north",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "fantastic-four-hickman",
       "sharedCount": 0,
       "sharedIds": [],
@@ -716,6 +941,12 @@
       "relationship": "none"
     },
     {
+      "orderId": "fear-itself",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "franklin-richards-one-shots",
       "sharedCount": 0,
       "sharedIds": [],
@@ -734,7 +965,19 @@
       "relationship": "none"
     },
     {
+      "orderId": "ghost-rider-best-of",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "groot-reading-order",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -746,7 +989,31 @@
       "relationship": "none"
     },
     {
+      "orderId": "hawkeye-best-of",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "hawkeye-by-matt-fraction",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "hawkeye-reading-order",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "hercules-before-chaos-war",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "heroes-reborn-1996-cbro",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -819,6 +1086,18 @@
       "relationship": "none"
     },
     {
+      "orderId": "hulk-best-of",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "hulk-future-imperfect-1992",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "hunt-for-wolverine",
       "sharedCount": 0,
       "sharedIds": [],
@@ -869,7 +1148,37 @@
       "relationship": "none"
     },
     {
+      "orderId": "infinity",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "infinity-countdown-wars",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "infinity-crusade",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "infinity-gauntlet",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "infinity-war",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "inhumans-1998",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -935,7 +1244,31 @@
       "relationship": "none"
     },
     {
+      "orderId": "kang-best-of",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "king-in-black",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-before-fall-of-the-house-of-x",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-before-inferno",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "krakoa-before-x-of-swords",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -989,6 +1322,17 @@
       "relationship": "none"
     },
     {
+      "orderId": "loki-best-of",
+      "sharedCount": 4,
+      "sharedIds": [
+        "11681",
+        "11692",
+        "11693",
+        "11694"
+      ],
+      "relationship": "partial"
+    },
+    {
       "orderId": "loki-reading-order",
       "sharedCount": 16,
       "sharedIds": [
@@ -1008,6 +1352,14 @@
         "11692",
         "11693",
         "11694"
+      ],
+      "relationship": "partial"
+    },
+    {
+      "orderId": "magneto-best-of",
+      "sharedCount": 1,
+      "sharedIds": [
+        "13691"
       ],
       "relationship": "partial"
     },
@@ -1174,6 +1526,12 @@
     },
     {
       "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "maximum-carnage",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -1478,6 +1836,16 @@
       "relationship": "none"
     },
     {
+      "orderId": "moon-knight-best-of",
+      "sharedCount": 3,
+      "sharedIds": [
+        "58130",
+        "58131",
+        "75649"
+      ],
+      "relationship": "partial"
+    },
+    {
       "orderId": "moon-knight-fist-of-khonshu",
       "sharedCount": 0,
       "sharedIds": [],
@@ -1485,12 +1853,13 @@
     },
     {
       "orderId": "moon-knight-reading-order",
-      "sharedCount": 4,
+      "sharedCount": 5,
       "sharedIds": [
         "58130",
         "58131",
         "75648",
-        "75649"
+        "75649",
+        "-8000000000036975"
       ],
       "relationship": "partial"
     },
@@ -1526,9 +1895,11 @@
     },
     {
       "orderId": "namor-sub-mariner-reading-order",
-      "sharedCount": 0,
-      "sharedIds": [],
-      "relationship": "none"
+      "sharedCount": 1,
+      "sharedIds": [
+        "-8000000000036975"
+      ],
+      "relationship": "partial"
     },
     {
       "orderId": "nebula-reading-order",
@@ -1543,6 +1914,24 @@
       "relationship": "none"
     },
     {
+      "orderId": "new-avengers-2004-by-brian-michael-bendis",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "new-avengers-2010-by-brian-michael-bendis",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "new-avengers-2013-by-jonathan-hickman",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "new-ultimate-universe",
       "sharedCount": 0,
       "sharedIds": [],
@@ -1550,6 +1939,12 @@
     },
     {
       "orderId": "new-ultimate-universe-trades",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "new-x-men-by-grant-morrison",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -1612,6 +2007,18 @@
       "relationship": "none"
     },
     {
+      "orderId": "original-sin",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "over-the-edge",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "phalanx-covenant",
       "sharedCount": 0,
       "sharedIds": [],
@@ -1661,6 +2068,12 @@
         "10364"
       ],
       "relationship": "partial"
+    },
+    {
+      "orderId": "punisher-by-garth-ennis",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
     },
     {
       "orderId": "punisher-reading-order",
@@ -1857,6 +2270,12 @@
       "relationship": "none"
     },
     {
+      "orderId": "siege-of-darkness",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "siege-tie-ins",
       "sharedCount": 0,
       "sharedIds": [],
@@ -1875,13 +2294,37 @@
       "relationship": "none"
     },
     {
+      "orderId": "silver-surfer-by-dan-slott",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "silver-surfer-reading-order",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
     },
     {
+      "orderId": "silver-surfer-thanos-quest",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "sinister-six-best-of",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "sins-of-sinister",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "skrulls-before-empyre",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -1912,6 +2355,18 @@
     },
     {
       "orderId": "spider-man-2099-reading-order",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "spider-man-before-gang-war",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -2113,6 +2568,12 @@
       "relationship": "none"
     },
     {
+      "orderId": "the-ultimates-by-deniz-camp",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "the-unbeatable-squirrel-girl",
       "sharedCount": 0,
       "sharedIds": [],
@@ -2128,6 +2589,12 @@
       "relationship": "partial"
     },
     {
+      "orderId": "thor-before-war-of-the-realms",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "thor-best-of",
       "sharedCount": 6,
       "sharedIds": [
@@ -2137,6 +2604,29 @@
         "11681",
         "11665",
         "11690"
+      ],
+      "relationship": "partial"
+    },
+    {
+      "orderId": "thor-by-walt-simonson",
+      "sharedCount": 16,
+      "sharedIds": [
+        "11678",
+        "11679",
+        "11680",
+        "11681",
+        "11665",
+        "11666",
+        "11667",
+        "11707",
+        "11708",
+        "11709",
+        "11710",
+        "11689",
+        "11690",
+        "11692",
+        "11693",
+        "11694"
       ],
       "relationship": "partial"
     },
@@ -2159,7 +2649,25 @@
       "relationship": "none"
     },
     {
+      "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "ultimate-marvel-intro",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "ultimate-spider-man-2024",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "ultimate-spider-man-by-brian-michael-bendis",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -2169,6 +2677,32 @@
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
+    },
+    {
+      "orderId": "uncanny-avengers-before-axis",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "venom-before-absolute-carnage",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "venom-before-king-in-black",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "venom-best-of",
+      "sharedCount": 1,
+      "sharedIds": [
+        "6706"
+      ],
+      "relationship": "partial"
     },
     {
       "orderId": "venom-reading-order",
@@ -2210,6 +2744,12 @@
       "relationship": "none"
     },
     {
+      "orderId": "weapon-x-1991",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "white-tiger-ava-ayala",
       "sharedCount": 0,
       "sharedIds": [],
@@ -2217,6 +2757,29 @@
     },
     {
       "orderId": "winter-soldier-bucky-barnes-reading-order",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "wolverine-1982",
+      "sharedCount": 4,
+      "sharedIds": [
+        "12168",
+        "12169",
+        "12170",
+        "12171"
+      ],
+      "relationship": "existing-subset"
+    },
+    {
+      "orderId": "wolverine-1988-100",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
+      "orderId": "wolverine-best-of",
       "sharedCount": 0,
       "sharedIds": [],
       "relationship": "none"
@@ -2336,6 +2899,12 @@
       "relationship": "none"
     },
     {
+      "orderId": "x-men-red-2022",
+      "sharedCount": 0,
+      "sharedIds": [],
+      "relationship": "none"
+    },
+    {
       "orderId": "x-men-regenesis",
       "sharedCount": 0,
       "sharedIds": [],
@@ -2429,5 +2998,5 @@
       "relationship": "none"
     }
   ],
-  "reportDigest": "9705a757ed351f8843ee1005502d4ea699321eafe01a029a39d926f3c8efa009"
+  "reportDigest": "58a24849181c336c2f6eac9ce7b2c843591d4871392d044636b932e64e31be9a"
 }

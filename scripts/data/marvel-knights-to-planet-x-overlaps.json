@@ -1,12 +1,12 @@
 {
   "parentId": "marvel-knights-to-planet-x",
-  "generatedAt": "2026-12-09T10:16:00.684Z",
-  "pairCount": 117,
+  "generatedAt": "2026-12-15T03:47:56.474Z",
+  "pairCount": 120,
   "chapterCountWithOverlap": 56,
-  "existingListCount": 32,
-  "sharedOccurrenceCount": 621,
+  "existingListCount": 33,
+  "sharedOccurrenceCount": 644,
   "internalChildOverlapCount": 0,
-  "matrixSha256": "8a486a732e19cf5587b89ec92801516392a29e14e42bd8208caca35b19cf88ce",
+  "matrixSha256": "e5facc1dc0c0c127d2feaf184200dfeb8dd1eaddc3b1727ea611fc1df4f803c2",
   "existingLists": [
     {
       "id": "amazing-spider-man-reading-order-modern-marvel-era",
@@ -35,6 +35,10 @@
     {
       "id": "emma-frost-reading-order",
       "sharedCount": 33
+    },
+    {
+      "id": "fantastic-four-by-mark-waid",
+      "sharedCount": 23
     },
     {
       "id": "fantastic-four-reading-order",
@@ -860,6 +864,20 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-34",
+      "existingListId": "fantastic-four-by-mark-waid",
+      "sharedCount": 7,
+      "sharedIssueIds": [
+        15583,
+        15584,
+        15585,
+        15586,
+        15587,
+        15588,
+        15589
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-34",
       "existingListId": "fantastic-four-reading-order",
       "sharedCount": 7,
       "sharedIssueIds": [
@@ -1085,6 +1103,20 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-49",
+      "existingListId": "fantastic-four-by-mark-waid",
+      "sharedCount": 7,
+      "sharedIssueIds": [
+        15590,
+        15591,
+        15592,
+        15594,
+        12854,
+        12855,
+        12856
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-49",
       "existingListId": "fantastic-four-reading-order",
       "sharedCount": 7,
       "sharedIssueIds": [
@@ -1260,6 +1292,22 @@
         15073,
         15074,
         15075
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-62",
+      "existingListId": "fantastic-four-by-mark-waid",
+      "sharedCount": 9,
+      "sharedIssueIds": [
+        12857,
+        12858,
+        385,
+        299,
+        283,
+        314,
+        343,
+        284,
+        417
       ]
     },
     {

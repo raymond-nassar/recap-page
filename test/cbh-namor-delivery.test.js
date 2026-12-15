@@ -13,11 +13,10 @@ import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/auth
 import { placeholderId } from '../scripts/lib/placeholder-id.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { parseCatalog } from '../src/js/lib/catalog.js';
-import {
-  buildHistoricalReadingChoiceReport as buildReportForMapping,
-  loadHistoricalReadingChoiceLibrary as loadLibrarySnapshot,
-} from './helpers/reading-choice-history.mjs';
+import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
+import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
+import { loadLibrarySnapshot as loadLiveLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
 
 const id = 'namor-sub-mariner-reading-order';
 const url = 'https://www.comicbookherald.com/namor-sub-mariner-reading-order/';
@@ -29,6 +28,12 @@ const report = await readJson(`scripts/data/cbh-overlaps/${id}.json`);
 const hash = (value) => createHash('sha256').update(JSON.stringify(value), 'utf8').digest('hex');
 const gaps = new Map(packet.sourceGaps.map((row) => [row.sourcePosition, row]));
 const repeats = new Map(packet.repeatedSourceReferences.map((row) => [row.sourcePosition, row]));
+// The owner approved Marvel Comics app viewer 36975 for source position 369 on 2026-12-14, so that
+// gap now resolves to the app identity while the ledger keeps the provider gap it recorded.
+const services = new Map(packet.sourceGapResolutions
+  .filter((row) => row.resolutionKind === 'exact-service-issue')
+  .map((row) => [row.sourcePosition, viewerKey(row.serviceIdentity.appViewer)]));
+const lfSha256 = (text) => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
 
 function sourceVector() {
   const result = [];
@@ -55,7 +60,7 @@ function sourceVector() {
 function expectedOutput(source) {
   return source.filter((row) => !repeats.has(row.position)).map((row) => ({
     position: row.position,
-    issueId: row.issueId ?? placeholderId(id,
+    issueId: row.issueId ?? services.get(row.position) ?? placeholderId(id,
       gaps.get(row.position).sourceIssueReference, String(row.position)),
   }));
 }
@@ -92,22 +97,24 @@ test('Namor source preserves all 88 blocks and 705 issue occurrences', () => {
   assert.equal(ledger.gapIssue, 'https://github.com/raymond-nassar/recap-page/issues/622');
 });
 
-test('Namor exact original vector, eight gaps and five backward references conserve every source position', () => {
+test('Namor exact original vector, seven gaps, one app identity and five backward references conserve every source position', () => {
   const source = sourceVector();
   const expected = expectedOutput(source);
   assert.equal(packet.sourceUrl, url);
   assert.equal(packet.sourceOccurrenceCount, 705);
   assert.equal(expected.length, 700);
-  assert.equal(mapping.rows.length, 692);
-  assert.equal(packet.sourceGaps.length, 8);
-  assert.deepEqual([...gaps.keys()], [153, 339, 340, 341, 342, 369, 626, 663]);
+  assert.equal(mapping.rows.length, 693);
+  assert.equal(packet.sourceGaps.length, 7);
+  assert.deepEqual([...gaps.keys()], [153, 339, 340, 341, 342, 626, 663]);
+  assert.deepEqual([...services], [[369, -8000000000036975]]);
+  assert.equal(packet.sourceGapResolutions.length, 1);
+  assert.equal(packet.sourceGapResolutions[0].previousSourceIssueReference, 'Marvel Graphic Novel (1982) #27');
   assert.deepEqual(packet.sourceGaps.map((row) => row.sourceIssueReference), [
     'Invaders (1975) #24',
     'Prince Namor, the Sub-Mariner (1984) #1',
     'Prince Namor, the Sub-Mariner (1984) #2',
     'Prince Namor, the Sub-Mariner (1984) #3',
     'Prince Namor, the Sub-Mariner (1984) #4',
-    'Marvel Graphic Novel (1982) #27',
     'Secret Wars (2015) #0',
     'Captain America #25',
   ]);
@@ -117,8 +124,10 @@ test('Namor exact original vector, eight gaps and five backward references conse
     [position, packet.rows[row.canonicalRow - 1].sourcePosition]);
   assert.deepEqual(repeatTargets,
     [[87, 86], [102, 96], [103, 97], [532, 530], [533, 531]]);
-  assert.equal(new Set(mapping.rows.map((row) => row.selectedIssueId)).size, 692);
-  assert.equal(hash(mapping.rows.map((row) => row.selectedIssueId)),
+  assert.equal(new Set(mapping.rows.map((row) => row.selectedIssueId
+    ?? viewerKey(row.serviceIdentity.appViewer))).size, 693);
+  // The 692 provider identities are the ones published before the app identity joined them.
+  assert.equal(hash(mapping.rows.filter((row) => !row.serviceIdentity).map((row) => row.selectedIssueId)),
     'f137877d574a6b77ee9a7d82711862d27dba3833727c0172e552c87a582c1034');
   for (const row of source) {
     if (repeats.has(row.position)) {
@@ -128,6 +137,13 @@ test('Namor exact original vector, eight gaps and five backward references conse
       continue;
     }
     const resolved = mapping.rows.find((item) => item.sourcePosition === row.position);
+    if (services.has(row.position)) {
+      assert.equal(row.issueId, null);
+      assert.equal(resolved.selectedIssueId, null);
+      assert.equal(viewerKey(resolved.serviceIdentity.appViewer), services.get(row.position));
+      assert.equal(gaps.has(row.position), false);
+      continue;
+    }
     assert.equal(resolved?.selectedIssueId ?? null, row.issueId,
       `Incorrect original at source position ${row.position}: ${row.sourceReference}`);
     assert.equal(gaps.has(row.position), row.issueId === null);
@@ -143,17 +159,17 @@ test('Namor exact original vector, eight gaps and five backward references conse
   assert.doesNotThrow(() => assertMappingMatchesPacketOccurrences(packet, mapping));
 });
 
-test('Namor independent approval covers every peer in its publication snapshot', async () => {
-  const library = await loadLibrarySnapshot();
-  const current = await buildReportForMapping(`scripts/data/cbh-mappings/${id}.json`, [], {
-    excludedOrderIds: ['iron-fist-reading-order', 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings', 'mcu-prep-thunderbolts', 'spider-man-no-way-home-owner-selected', 'mcu-prep-daredevil-born-again', 'mcu-prep-moon-knight', 'mcu-prep-deadpool-and-wolverine', 'mcu-prep-eternals', 'mcu-prep-fantastic-four-first-steps', 'mcu-prep-spider-man-brand-new-day', 'mcu-prep-she-hulk', 'mcu-prep-ms-marvel', 'mcu-prep-captain-america-brave-new-world'],
-  });
-  assert.deepEqual(current, report);
-  assert.equal(report.comparisonCount, 201);
+test('Namor binds the include-later relationship review and gap-delta plan approved for Emperor Doom', async () => {
+  // Review 167f203f approved this report against the library just before the gap delta, so the
+  // digest is pinned as the Winter Soldier delta's was, and the plan binds the reviewed bytes.
+  assert.equal(report.libraryDigest, '87526ce8d9c6e44d579142d0c13bfe9e64fb33535c077f156302a75b4f0c6a46');
+  assert.equal(report.comparisonCount, 395);
   assert.deepEqual(report.comparisons.reduce((count, row) => {
     count[row.relationship] = (count[row.relationship] ?? 0) + 1;
     return count;
-  }, {}), { partial: 55, none: 146 });
+  }, {}), { partial: 83, none: 311, 'existing-subset': 1 });
+  assert.deepEqual(report.comparisons.find((row) => row.orderId === 'doctor-doom-primer').sharedIds.slice(0, 1),
+    ['-8000000000036975']);
   assert.equal(report.comparisons.find((row) => row.orderId === 'ultimate-spider-man-reading-order')
     .relationship, 'none');
   assert.deepEqual(report.comparisons.filter((row) => [
@@ -172,10 +188,31 @@ test('Namor independent approval covers every peer in its publication snapshot',
   assert.equal(mapping.reviewStatus, 'approved');
   assert.equal(mapping.relationshipReview.reportDigest, report.reportDigest);
   assert.doesNotThrow(() => assertApprovedRelationshipReview({
-    packet, mapping, report, currentLibraryDigest: current.libraryDigest,
-    expectedOrderIds: library.lists.filter((row) =>
-      row.id !== id && row.id !== 'iron-fist-reading-order' && row.id !== 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings' && row.id !== 'mcu-prep-daredevil-born-again' && row.id !== 'mcu-prep-moon-knight' && row.id !== 'mcu-prep-deadpool-and-wolverine' && row.id !== 'mcu-prep-eternals' && row.id !== 'mcu-prep-fantastic-four-first-steps' && row.id !== 'mcu-prep-spider-man-brand-new-day' && row.id !== 'mcu-prep-she-hulk' && row.id !== 'mcu-prep-ms-marvel' && row.id !== 'mcu-prep-captain-america-brave-new-world' && row.id !== 'spider-man-no-way-home-owner-selected' && row.id !== 'mcu-prep-thunderbolts').map((row) => row.id),
+    packet, mapping, report, currentLibraryDigest: report.libraryDigest,
+    expectedOrderIds: report.comparisons.map((row) => row.orderId),
   }));
+  // The include-later scope compares Namor with every other order in the live library. The 5.4.0
+  // creator runs arrived after this review, so each carries its own reviewed comparison with Namor.
+  const laterCreatorRunIds = [
+    'hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid', 'thor-by-jason-aaron',
+  ];
+  for (const laterId of laterCreatorRunIds) {
+    const later = await readJson(`scripts/data/curated-source-ledgers/${laterId}.json`);
+    assert.ok(later.relationshipReview.report.comparisons.some((row) => row.orderId === id),
+      `${laterId} compares itself with Namor`);
+  }
+  const library = await loadLiveLibrarySnapshot();
+  assert.deepEqual(report.comparisons.map((row) => row.orderId).sort(),
+    library.lists.map((row) => row.id)
+      .filter((peer) => peer !== id && !laterCreatorRunIds.includes(peer)).sort());
+  const ledgerDir = `scripts/data/cbh-source-ledgers/${id}-identity-correction-v1`;
+  const { planDigest, ...plan } = await readJson(`${ledgerDir}/gap-delta-plan.json`);
+  assert.equal(planDigest, 'b75c4ee12ce5fe567c45f6f19674fc3e913405fbdc069adeec249649f200b666');
+  assert.equal(digestCanonicalJson(plan), planDigest);
+  assert.equal(lfSha256(await readFile(`${ledgerDir}/source-approval.txt`, 'utf8')),
+    '0a4d767597c1cbf630b5458ff4bdff8e739b2eeacd22e32e3936123c6c0584bd');
+  assert.equal(lfSha256(await readFile(`scripts/data/cbh-mappings/${id}.json`, 'utf8')),
+    'b76ca7374526f18b3880603effcc348113b2903938142be94a47fc890519d3f6');
   const ironFist = await readJson('src/data/iron_fist_reading_order.json');
   const shared = new Set(ironFist.items.filter((row) => row.issueId > 0).map((row) => row.issueId));
   assert.deepEqual((await readJson('src/data/namor_sub_mariner_reading_order.json')).items
@@ -189,7 +226,7 @@ test('Namor independent approval covers every peer in its publication snapshot',
   delete pending.approvedManifest;
   delete pending.relationshipReview;
   assert.throws(() => assertApprovedRelationshipReview({
-    packet, mapping: pending, report, currentLibraryDigest: current.libraryDigest,
+    packet, mapping: pending, report, currentLibraryDigest: report.libraryDigest,
     expectedOrderIds: report.comparisons.map((row) => row.orderId),
   }), /approved|review|pending/i);
 });
@@ -210,13 +247,13 @@ test('Namor checklist and pinned payload publish the complete source-grounded ou
     expected.map((row) => row.position));
   assert.deepEqual(checklist.map((row) => row.issueId ?? placeholderId(id, row.title, row.sourceKey)),
     expected.map((row) => row.issueId));
-  assert.equal(parsed.entries.length, 692);
-  assert.equal(parsed.unresolved.length, 8);
+  assert.equal(parsed.entries.length, 693);
+  assert.equal(parsed.unresolved.length, 7);
   assertOutputVector(payload, expected);
   assert.deepEqual(payload.items.map((row) => row.collectedIn),
     checklist.map((row) => row.section));
   assert.equal(payload.items.length, 700);
-  assert.equal(payload.items.filter((row) => row.placeholder).length, 8);
+  assert.equal(payload.items.filter((row) => row.placeholder).length, 7);
   assert.deepEqual(payload.items.filter((row) => row.detailsRefused).map((row) => row.issueId),
     [56327, 64259, 64285]);
   assert.ok(payload.items.filter((row) => row.detailsRefused).every((row) =>
@@ -240,7 +277,7 @@ test('Namor checklist and pinned payload publish the complete source-grounded ou
   assert.deepEqual(withoutDiscoveryTags(descriptionRevisions.undoEntry(manifest.lists[entryIndex])), mapping.approvedManifest);
   const card = parseCatalog(catalogRaw).lists.find((row) => row.id === id);
   assert.equal(card?.count, 700);
-  assert.equal(card?.placeholderCount, 8);
+  assert.equal(card?.placeholderCount, 7);
   assert.equal(card?.coverIssueId, 11184);
   assert.equal(card?.source, url);
   for (const value of [card, manifest.lists[entryIndex]]) {

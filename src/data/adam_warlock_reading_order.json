@@ -4783,14 +4783,28 @@
       "url": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
       "seriesId": 6686,
       "seriesName": "Warlock Chronicles (1993 - 1994)",
-      "onSale": null,
+      "onSale": "1993-12-07T00:00:00+0000",
       "mu": null,
       "digitalId": null,
       "cover": null,
       "description": null,
       "pageCount": null,
-      "creators": [],
-      "collectedIn": "Collects: Thor #468-471, Silver Surfer #86-88, Warlock Chronicles #6-8, Warlock And The Infinity Watch #23-25"
+      "creators": [
+        {
+          "name": "Tom Raney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ],
+      "collectedIn": "Collects: Thor #468-471, Silver Surfer #86-88, Warlock Chronicles #6-8, Warlock And The Infinity Watch #23-25",
+      "metadataSourceKind": "provider-gcd-supplement"
     },
     {
       "issueId": 18428,

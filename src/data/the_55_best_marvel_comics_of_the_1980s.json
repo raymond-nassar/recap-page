@@ -5,10 +5,10 @@
   "source": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-04T04:59:43.881Z",
+  "generatedAt": "2026-12-15T00:27:01.876Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 188,
-  "collections": 43,
+  "count": 189,
+  "collections": 44,
   "placeholders": 0,
   "unresolved": [],
   "items": [
@@ -2763,6 +2763,23 @@
         }
       ],
       "collectedIn": "Year: 1985; Issues: #361 to #362"
+    },
+    {
+      "issueId": -8000000000036975,
+      "appViewer": "36975",
+      "title": "Marvel Graphic Novel (1982) #27",
+      "number": "27",
+      "url": "https://www.marvelcomicsapp.com/viewer/36975",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "collectedIn": "Year: 1987; Issues: OGN"
     },
     {
       "issueId": 11692,

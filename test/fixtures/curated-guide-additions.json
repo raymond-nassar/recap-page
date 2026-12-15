@@ -1100,6 +1100,40 @@
       },
       "rowCount": 77,
       "surface": "creators"
+    },
+    {
+      "id": "hulk-by-peter-david",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 162,
+      "emptyRecordCount": 1,
+      "surface": "creators"
+    },
+    {
+      "id": "jim-starlins-cosmic-saga",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 145,
+      "emptyRecordCount": 1,
+      "surface": "creators"
+    },
+    {
+      "id": "fantastic-four-by-mark-waid",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 36,
+      "surface": "creators"
+    },
+    {
+      "id": "thor-by-jason-aaron",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 123,
+      "surface": "creators"
     }
   ]
 }

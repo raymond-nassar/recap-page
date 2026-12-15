@@ -565,11 +565,11 @@ every watched box within 1px (exactly, on About) and Home's group centered. CI's
 that baseline from the same tree, so its gate checks fit rather than movement; on pull requests, a
 record that never fails lists each element that moved against the base.
 
-`npm run android:browser -- --only=done-hint` checks that no visual hint covers Done's result
+`npm run android:browser -- --only=done-hint` checks that no visual hint covers the **Mark read and go next** result
 in the reading view at 412x915 and 360x800 with 200% text tokens, and at 360x800, 412x915 and
-800x360. It taps Done and Undo as a finger would, refuses one save to reach Try again, and raises
-Done's hint by keyboard focus with Done near the top of the screen, where the only room left for
-it is over the result. A first case without a result requires the hint to still show below Done.
+800x360. It taps **Mark read and go next** and Undo as a finger would, refuses one save to reach Try again, and raises
+the button's hint by keyboard focus with the button near the top of the screen, where the only room left for
+it is over the result. A first case without a result requires the hint to still show below the button.
 In the four portrait profiles it then raises each one's hint by
 keyboard focus at its natural place and near the top. It checks that neither hint covers the other
 button, and that a tap on the edge of either button nearest the other lands on that button.
@@ -627,24 +627,24 @@ native fontScale or TalkBack acceptance.
 `npm run android:browser -- --only=save-notice` opens a Reading List on a first visit, while the
 one-time note that saving is automatic still shows, at 360x800 in light, 412x915 in dark with cover
 art on, 800x360, 360x800 with 200% text tokens, and the shared desktop entry at 1280x900. The note
-must follow the reading card, so Read is fully above the bottom bar in the two portrait sizes, where
+must follow the reading card, so **Open in Marvel app** is fully above the bottom bar in the two portrait sizes, where
 the note used to put it under the bar. Tab must reach the note's Backup & settings link clear of the
-bar, and the first Done must retire the note without moving the card. These are Edge web checks, not
+bar, and the first **Mark read and go next** must retire the note without moving the card. These are Edge web checks, not
 a real keyboard, native fontScale or TalkBack acceptance.
 
 `npm run android:browser -- --only=home-continue` opens Home from the bottom bar with a Reading List
 under way, as a reader leaving it does, at 360x800, 412x915 in dark with cover art on, 320x740,
 800x600, 800x360, 732x412 in dark with cover art on, 640x360, 800x360 with a list name on two lines,
 800x360 and 360x800 with 200% text tokens, and the shared desktop entry at 1280x900. Wherever the
-card fits, Continue reading's Read must be fully above the bottom bar and Done must start above it,
-each taking a tap there. Done's result must then show in full just above the bottom bar, clear of
-Read and Done, moving nothing except at 320x740, where the page scrolls just enough to keep Done 8px
-clear of it. Tab on from Done must land clear of the result, which gives way while More is open, and
+card fits, Continue reading's **Open in Marvel app** must be fully above the bottom bar and **Mark read and go next** must start above it,
+each taking a tap there. The **Mark read and go next** result must then show in full just above the bottom bar, clear of
+both buttons, moving nothing except at 320x740, where the page scrolls just enough to keep **Mark read and go next** 8px
+clear of it. Tab on from **Mark read and go next** must land clear of the result, which gives way while More is open, and
 a tap on Undo where it shows must put the comic back. The desktop entry keeps the result inline. On a
 short landscape screen What's new must share the centered wordmark's row and open in place, its
 panel inside the screen and above the bar, with Close and Android Back returning focus to it; a
-taller screen keeps it on its own row. Tab must bring Read and Done into view clear of the bar in
-every case. The two-line name, 640px and 200% text cases report where Read ends as measured limits.
+taller screen keeps it on its own row. Tab must bring both buttons into view clear of the bar in
+every case. The two-line name, 640px and 200% text cases report where **Open in Marvel app** ends as measured limits.
 These are Edge web checks, not a real keyboard, native fontScale or TalkBack acceptance.
 
 `npm run android:browser -- --only=progress-glance` opens a Reading List with 3 of its 69 comics read
@@ -653,7 +653,7 @@ text tokens, then goes Home. On the reading card and on Continue reading, the re
 larger than its words, the slim bar under it filled to exactly 3 of 69, and both inside their card.
 The figure must clear 4.5:1 and the bar's fill and outline 3:1 against the pixels painted behind
 them. Each screen must read its progress out once, from the header on the reading screen and from the
-count on Home, with no progress bar of its own. Read must stay fully above the bottom bar on the
+count on Home, with no progress bar of its own. **Open in Marvel app** must stay fully above the bottom bar on the
 reading screen in the two portrait sizes and on Home there and at 800x360. These are Edge web checks,
 not native fontScale or TalkBack acceptance.
 

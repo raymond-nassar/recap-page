@@ -1,0 +1,32 @@
+{
+  "status": "pending-independent-review",
+  "baselineCommit": "998c29f2378c9bead2a38e90f26c76d234e8e5f5",
+  "id": "namor-sub-mariner-reading-order",
+  "sourcePosition": 369,
+  "packetDigest": "ac159bd9192cd22a9c777116915dec31fe373113f1ecd822e89bed3c7eb517fc",
+  "mappingDigest": "096a9a071601e71fa76992456bd4c4a4acdd56ce2ebaacc0d1a845369f5d3e29",
+  "transitionLedgerDigest": "4ed45d460c43d29c14f4f6f666be0d3a408cf328b312241c3ae925aecaa0f997",
+  "payloadSha256": "a49df64892b0cd1d08219943ef2a0bf180316e84f19efb929dbe377e85f6378b",
+  "checklistSha256": "519ddc13aa08ce1e4e4dc9d44bbbb9db71b9f27c90aa7a54d34c543d0b1bcf9b",
+  "vectorDigest": "902a15ec5f769eb03e8f13f2d19a7c94b1488128e53587d1687e63613bc98c65",
+  "proposedVectorDigest": "ceb2c7888b5fb6fbb5015effa4823fe5b288a0d6a150854e50f3493c8ab7552a",
+  "previousApprovalDigest": "d064a3f7936440d90c9732969c66491ff0b8c5d5237357e48024db181394a0bb",
+  "replacements": [
+    {
+      "index": 365,
+      "sourcePosition": 369,
+      "previousIssueId": -1704765415,
+      "issueId": -8000000000036975,
+      "previousSourceIssueReference": "Marvel Graphic Novel (1982) #27",
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      }
+    }
+  ]
+}

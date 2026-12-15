@@ -5,10 +5,10 @@
   "source": "https://www.comicbookherald.com/the-best-of-doctor-doom-comics/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-08-17T04:10:56.785Z",
+  "generatedAt": "2026-12-14T23:33:27.516Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 104,
-  "collections": 16,
+  "count": 105,
+  "collections": 17,
   "placeholders": 0,
   "unresolved": [],
   "items": [
@@ -955,6 +955,23 @@
         }
       ],
       "collectedIn": "Doomquest (Iron Man)"
+    },
+    {
+      "issueId": -8000000000036975,
+      "appViewer": "36975",
+      "title": "Marvel Graphic Novel (1982) #27",
+      "number": "27",
+      "url": "https://www.marvelcomicsapp.com/viewer/36975",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "collectedIn": "Emperor Doom (Graphic Novel)"
     },
     {
       "issueId": 13263,

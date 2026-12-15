@@ -108,7 +108,8 @@ export const PLATFORM_LABELS = new Map([
   ],
 ]);
 
-const PLATFORM_BOUND = /\b(?:Windows|Android|iPhone|iPad|iOS|macOS|Mac|Edge|Chrome|Safari|Firefox|OneDrive|Google Drive|iCloud|Microsoft|Google Play|App Store|TestFlight|offline|install\w*|cloud)\b/i;
+// In the reading-list title Over the Edge, Edge does not refer to the browser.
+const PLATFORM_BOUND = /\b(?:Windows|Android|iPhone|iPad|iOS|macOS|Mac|(?<!\bOver the )Edge|Chrome|Safari|Firefox|OneDrive|Google Drive|iCloud|Microsoft|Google Play|App Store|TestFlight|offline|install\w*|cloud)\b/i;
 
 const MONTHS = [
   'January', 'February', 'March', 'April', 'May', 'June',

@@ -29694,7 +29694,8 @@ SCENARIOS.push({
   id: 'creator-runs',
   title: 'One Home card opens Creators and every catalog creator run without changing saved reading data',
   async run(page, t) {
-    const lists = ACTUAL_CATALOG.lists.filter((list) => list.type === 'creator-run').map((list) => ({
+    const claremont = 'xmen-claremont-era';
+    const lists = ACTUAL_CATALOG.lists.filter((list) => list.type === 'creator-run' || list.id === claremont).map((list) => ({
       ...list, writers: list.writers.map((name) => ({ "Mike O'sullivan": "Mike O'Sullivan", 'Jed Mackay': 'Jed MacKay' })[name] ?? name),
     }));
     const writers = [...new Set(lists.flatMap((list) => list.writers))];
@@ -29763,6 +29764,27 @@ SCENARIOS.push({
     t.check('All creators restores every separate run and filtering never writes reading progress',
       (await cards()).length === lists.length
       && await page.evaluate((saved) => localStorage.getItem('mrt.state.v2') === saved, before));
+
+    await page.select(picker, 'Chris Claremont');
+    await click(page, `[data-creator-run="${claremont}"]`);
+    await page.waitForSelector('#preview[open]');
+    const creatorPreview = await page.$eval('#preview-h', (heading) => heading.textContent.trim());
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('#preview:not([open])');
+    await page.evaluate(() => { location.hash = '#/spotlights'; });
+    const spotlight = `#spotlights-results [data-story="list:${claremont}"] .catalog-card-preview`;
+    await page.waitForSelector(spotlight);
+    await click(page, spotlight);
+    await page.waitForSelector('#preview[open]');
+    t.check('Creators and Character spotlights both preview the same Claremont list without saving it',
+      creatorPreview === 'X-Men: Claremont Reading Order'
+      && await page.$eval('#preview-h', (heading, expected) => heading.textContent.trim() === expected, creatorPreview)
+      && await page.evaluate((saved) => localStorage.getItem('mrt.state.v2') === saved, before));
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('#preview:not([open])');
+    await page.evaluate(() => { location.hash = '#/creators'; });
+    await page.waitForSelector(picker);
+    await page.select(picker, '');
 
     const layouts = [];
     for (const theme of ['dark', 'light']) {

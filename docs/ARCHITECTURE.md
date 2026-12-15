@@ -1,7 +1,7 @@
 # How the app is put together
 
 Recap Page is a reading tracker, not a comic reader. It shows reading orders, saves your place
-on your device, and opens an external reader when you press Read.
+on your device, and opens an external reader when you press **Open in Marvel app**.
 
 The browser loads ordinary HTML, CSS and JavaScript modules directly. There is no browser
 framework, build step or runtime package dependency. Desktop uses a local Node.js server at
@@ -99,7 +99,7 @@ storage service is involved. See [backup, consent and provider contracts](ARCHIT
 ## What is intentionally centralized
 
 Keep shared coordination in the controller, screen-local work in views, and ordinary reading
-writes in the Store. A Read press must open its new tab before waiting for a metadata lookup.
+writes in the Store. **Open in Marvel app** must open its new tab before waiting for a metadata lookup.
 See [the boundaries to preserve](ARCHITECTURE_REFERENCE.md#what-is-intentionally-centralized).
 
 ## Reading Paths are a catalog projection

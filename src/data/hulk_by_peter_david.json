@@ -1,0 +1,5375 @@
+{
+  "id": "hulk-by-peter-david",
+  "name": "Hulk by Peter David",
+  "description": "Bruce Banner wrestles with different sides of the Hulk, including a gray Hulk who works as a Las Vegas enforcer. He also meets a future version of himself who rules as the Maestro.",
+  "source": "https://www.comicbookherald.com/question-of-the-week-do-you-have-a-hulk-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-15T03:09:29.206Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 162,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 9139,
+      "title": "Incredible Hulk (1962) #328",
+      "number": "328",
+      "url": "https://www.marvel.com/comics/issue/9139/incredible_hulk_1962_328",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-02-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32588,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/527baf2b9c00b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tony Dezuniga",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dwayne Turner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9142,
+      "title": "Incredible Hulk (1962) #331",
+      "number": "331",
+      "url": "https://www.marvel.com/comics/issue/9142/incredible_hulk_1962_331",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-05-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1985,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5b859aeb7a1c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kim Demulder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9143,
+      "title": "Incredible Hulk (1962) #332",
+      "number": "332",
+      "url": "https://www.marvel.com/comics/issue/9143/incredible_hulk_1962_332",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-06-01T00:00:00+0000",
+      "mu": "2008-06-20T00:00:00+0000",
+      "digitalId": 6090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5b85a660d9242",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9144,
+      "title": "Incredible Hulk (1962) #333",
+      "number": "333",
+      "url": "https://www.marvel.com/comics/issue/9144/incredible_hulk_1962_333",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-07-01T00:00:00+0000",
+      "mu": "2008-07-18T00:00:00+0000",
+      "digitalId": 6091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/5b8697d79317c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Pablo Marcos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9145,
+      "title": "Incredible Hulk (1962) #334",
+      "number": "334",
+      "url": "https://www.marvel.com/comics/issue/9145/incredible_hulk_1962_334",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-08-01T00:00:00+0000",
+      "mu": "2008-08-01T00:00:00+0000",
+      "digitalId": 6092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/5b86a7fdd9c69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9146,
+      "title": "Incredible Hulk (1962) #335",
+      "number": "335",
+      "url": "https://www.marvel.com/comics/issue/9146/incredible_hulk_1962_335",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-09-01T00:00:00+0000",
+      "mu": "2008-08-15T00:00:00+0000",
+      "digitalId": 6093,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5b86b2bcc940e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Ridgway",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9147,
+      "title": "Incredible Hulk (1962) #336",
+      "number": "336",
+      "url": "https://www.marvel.com/comics/issue/9147/incredible_hulk_1962_336",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-10-01T00:00:00+0000",
+      "mu": "2008-08-15T00:00:00+0000",
+      "digitalId": 6094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5b86bb26cc6f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9148,
+      "title": "Incredible Hulk (1962) #337",
+      "number": "337",
+      "url": "https://www.marvel.com/comics/issue/9148/incredible_hulk_1962_337",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-11-01T00:00:00+0000",
+      "mu": "2008-08-29T00:00:00+0000",
+      "digitalId": 6095,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5b86ca50c48ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9149,
+      "title": "Incredible Hulk (1962) #338",
+      "number": "338",
+      "url": "https://www.marvel.com/comics/issue/9149/incredible_hulk_1962_338",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1987-12-01T00:00:00+0000",
+      "mu": "2008-09-12T00:00:00+0000",
+      "digitalId": 6096,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/5b87f79274be4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9150,
+      "title": "Incredible Hulk (1962) #339",
+      "number": "339",
+      "url": "https://www.marvel.com/comics/issue/9150/incredible_hulk_1962_339",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-01-01T00:00:00+0000",
+      "mu": "2008-09-26T00:00:00+0000",
+      "digitalId": 6097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/5b88230c0b5aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9151,
+      "title": "Incredible Hulk (1962) #340",
+      "number": "340",
+      "url": "https://www.marvel.com/comics/issue/9151/incredible_hulk_1962_340",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-02-01T00:00:00+0000",
+      "mu": "2008-10-10T00:00:00+0000",
+      "digitalId": 4072,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b8836640ec1d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9152,
+      "title": "Incredible Hulk (1962) #341",
+      "number": "341",
+      "url": "https://www.marvel.com/comics/issue/9152/incredible_hulk_1962_341",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-03-01T00:00:00+0000",
+      "mu": "2008-10-20T00:00:00+0000",
+      "digitalId": 6099,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b8842ac5a193",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9153,
+      "title": "Incredible Hulk (1962) #342",
+      "number": "342",
+      "url": "https://www.marvel.com/comics/issue/9153/incredible_hulk_1962_342",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-04-01T00:00:00+0000",
+      "mu": "2008-10-21T00:00:00+0000",
+      "digitalId": 6100,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/5b884ca9b6d69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9154,
+      "title": "Incredible Hulk (1962) #343",
+      "number": "343",
+      "url": "https://www.marvel.com/comics/issue/9154/incredible_hulk_1962_343",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-05-01T00:00:00+0000",
+      "mu": "2008-10-21T00:00:00+0000",
+      "digitalId": 6101,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5b893eb394f38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9155,
+      "title": "Incredible Hulk (1962) #344",
+      "number": "344",
+      "url": "https://www.marvel.com/comics/issue/9155/incredible_hulk_1962_344",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-06-01T00:00:00+0000",
+      "mu": "2008-10-21T00:00:00+0000",
+      "digitalId": 6102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/5b894b7d8f194",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9156,
+      "title": "Incredible Hulk (1962) #345",
+      "number": "345",
+      "url": "https://www.marvel.com/comics/issue/9156/incredible_hulk_1962_345",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-07-01T00:00:00+0000",
+      "mu": "2008-10-21T00:00:00+0000",
+      "digitalId": 6103,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5b895a1c82b78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9157,
+      "title": "Incredible Hulk (1962) #346",
+      "number": "346",
+      "url": "https://www.marvel.com/comics/issue/9157/incredible_hulk_1962_346",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-08-01T00:00:00+0000",
+      "mu": "2008-10-22T00:00:00+0000",
+      "digitalId": 6104,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/5b896837adf8d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Erik Larsen",
+          "role": "penciler"
+        },
+        {
+          "name": "Todd Mcfarlane",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9158,
+      "title": "Incredible Hulk (1962) #347",
+      "number": "347",
+      "url": "https://www.marvel.com/comics/issue/9158/incredible_hulk_1962_347",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-09-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 6105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/5b8e7ffc5773a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Gustovich",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9159,
+      "title": "Incredible Hulk (1962) #348",
+      "number": "348",
+      "url": "https://www.marvel.com/comics/issue/9159/incredible_hulk_1962_348",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-10-01T00:00:00+0000",
+      "mu": "2008-10-24T00:00:00+0000",
+      "digitalId": 6106,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5b8e8a246f1e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Gustovich",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9160,
+      "title": "Incredible Hulk (1962) #349",
+      "number": "349",
+      "url": "https://www.marvel.com/comics/issue/9160/incredible_hulk_1962_349",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-11-01T00:00:00+0000",
+      "mu": "2008-11-07T00:00:00+0000",
+      "digitalId": 6107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5b8e94febf2c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9161,
+      "title": "Incredible Hulk (1962) #350",
+      "number": "350",
+      "url": "https://www.marvel.com/comics/issue/9161/incredible_hulk_1962_350",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1988-12-01T00:00:00+0000",
+      "mu": "2008-11-21T00:00:00+0000",
+      "digitalId": 6108,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/5b8e9e60b6669",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9162,
+      "title": "Incredible Hulk (1962) #351",
+      "number": "351",
+      "url": "https://www.marvel.com/comics/issue/9162/incredible_hulk_1962_351",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-01-01T00:00:00+0000",
+      "mu": "2008-12-05T00:00:00+0000",
+      "digitalId": 6109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5b8ea9ae5bab8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9163,
+      "title": "Incredible Hulk (1962) #352",
+      "number": "352",
+      "url": "https://www.marvel.com/comics/issue/9163/incredible_hulk_1962_352",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-02-01T00:00:00+0000",
+      "mu": "2008-12-19T00:00:00+0000",
+      "digitalId": 6110,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b8eb24941f36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9164,
+      "title": "Incredible Hulk (1962) #353",
+      "number": "353",
+      "url": "https://www.marvel.com/comics/issue/9164/incredible_hulk_1962_353",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-03-01T00:00:00+0000",
+      "mu": "2009-01-02T00:00:00+0000",
+      "digitalId": 6111,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5b8ec8655cbdb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9165,
+      "title": "Incredible Hulk (1962) #354",
+      "number": "354",
+      "url": "https://www.marvel.com/comics/issue/9165/incredible_hulk_1962_354",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-04-01T00:00:00+0000",
+      "mu": "2009-01-16T00:00:00+0000",
+      "digitalId": 6112,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5b8ed329ad8b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9166,
+      "title": "Incredible Hulk (1962) #355",
+      "number": "355",
+      "url": "https://www.marvel.com/comics/issue/9166/incredible_hulk_1962_355",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-05-01T00:00:00+0000",
+      "mu": "2009-02-13T00:00:00+0000",
+      "digitalId": 8263,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/5b8edca6f396c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Herb Trimpe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9167,
+      "title": "Incredible Hulk (1962) #356",
+      "number": "356",
+      "url": "https://www.marvel.com/comics/issue/9167/incredible_hulk_1962_356",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-06-01T00:00:00+0000",
+      "mu": "2009-02-27T00:00:00+0000",
+      "digitalId": 6113,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/d0/5b8ee6799f5c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9168,
+      "title": "Incredible Hulk (1962) #357",
+      "number": "357",
+      "url": "https://www.marvel.com/comics/issue/9168/incredible_hulk_1962_357",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-07-01T00:00:00+0000",
+      "mu": "2009-03-13T00:00:00+0000",
+      "digitalId": 6114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/5b8fd76284fd7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9169,
+      "title": "Incredible Hulk (1962) #358",
+      "number": "358",
+      "url": "https://www.marvel.com/comics/issue/9169/incredible_hulk_1962_358",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-08-01T00:00:00+0000",
+      "mu": "2009-03-27T00:00:00+0000",
+      "digitalId": 6115,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5b8fe347251df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9170,
+      "title": "Incredible Hulk (1962) #359",
+      "number": "359",
+      "url": "https://www.marvel.com/comics/issue/9170/incredible_hulk_1962_359",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-09-01T00:00:00+0000",
+      "mu": "2009-09-11T00:00:00+0000",
+      "digitalId": 6116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5b8febee04b66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9171,
+      "title": "Incredible Hulk (1962) #360",
+      "number": "360",
+      "url": "https://www.marvel.com/comics/issue/9171/incredible_hulk_1962_360",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-10-01T00:00:00+0000",
+      "mu": "2009-09-25T00:00:00+0000",
+      "digitalId": 6117,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/5b8ff6d499b3a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Reed",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 9172,
+      "title": "Incredible Hulk (1962) #361",
+      "number": "361",
+      "url": "https://www.marvel.com/comics/issue/9172/incredible_hulk_1962_361",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-11-01T00:00:00+0000",
+      "mu": "2009-09-25T00:00:00+0000",
+      "digitalId": 6118,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/5b90052964489",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9173,
+      "title": "Incredible Hulk (1962) #362",
+      "number": "362",
+      "url": "https://www.marvel.com/comics/issue/9173/incredible_hulk_1962_362",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-11-15T00:00:00+0000",
+      "mu": "2009-12-04T00:00:00+0000",
+      "digitalId": 6119,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5b901df51dc58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9174,
+      "title": "Incredible Hulk (1962) #363",
+      "number": "363",
+      "url": "https://www.marvel.com/comics/issue/9174/incredible_hulk_1962_363",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-12-01T00:00:00+0000",
+      "mu": "2010-01-15T00:00:00+0000",
+      "digitalId": 6120,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b90288ce9c7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9175,
+      "title": "Incredible Hulk (1962) #364",
+      "number": "364",
+      "url": "https://www.marvel.com/comics/issue/9175/incredible_hulk_1962_364",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1989-12-20T00:00:00+0000",
+      "mu": "2008-01-24T00:00:00+0000",
+      "digitalId": 9876,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5b90328c4ec82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9176,
+      "title": "Incredible Hulk (1962) #365",
+      "number": "365",
+      "url": "https://www.marvel.com/comics/issue/9176/incredible_hulk_1962_365",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-01-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/5b9122d12227d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9177,
+      "title": "Incredible Hulk (1962) #366",
+      "number": "366",
+      "url": "https://www.marvel.com/comics/issue/9177/incredible_hulk_1962_366",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5b9134a4c27bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9178,
+      "title": "Incredible Hulk (1962) #367",
+      "number": "367",
+      "url": "https://www.marvel.com/comics/issue/9178/incredible_hulk_1962_367",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-03-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5b913f6cc6c05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Marie Severin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9179,
+      "title": "Incredible Hulk (1962) #368",
+      "number": "368",
+      "url": "https://www.marvel.com/comics/issue/9179/incredible_hulk_1962_368",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-04-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10654,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b9148565fddc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kelley Jones",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sam Kieth",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12041,
+      "title": "Web of Spider-Man (1985) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/12041/web_of_spider-man_1985_44",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1988-11-01T00:00:00+0000",
+      "mu": "1988-11-01T00:00:00+0000",
+      "digitalId": 7551,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/4c36123cb1f22",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13140,
+      "title": "Fantastic Four (1961) #320",
+      "number": "320",
+      "url": "https://www.marvel.com/comics/issue/13140/fantastic_four_1961_320",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1988-11-01T00:00:00+0000",
+      "mu": "1988-11-01T00:00:00+0000",
+      "digitalId": 5929,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/4c366a3d1c5ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Pollard",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10104,
+      "title": "Marvel Comics Presents (1988) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/10104/marvel_comics_presents_1988_26",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1989-08-08T00:00:00+0000",
+      "mu": "1989-08-08T00:00:00+0000",
+      "digitalId": 6334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/10/5aa161cca9001",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Gulacy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gene Colan",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Purves",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Don Mcgregor",
+          "role": "writer"
+        },
+        {
+          "name": "Doug Moench",
+          "role": "writer"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10125,
+      "title": "Marvel Comics Presents (1988) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/10125/marvel_comics_presents_1988_45",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1990-02-12T00:00:00+0000",
+      "mu": "1990-02-12T00:00:00+0000",
+      "digitalId": 6335,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/65f1bc1291afc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Herb Trimpe",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Marzan Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Saltares",
+          "role": "penciler"
+        },
+        {
+          "name": "Jose Delbo",
+          "role": "penciler"
+        },
+        {
+          "name": "Marv Wolfman",
+          "role": "writer"
+        },
+        {
+          "name": "Michael Higgins",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Campanella",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9180,
+      "title": "Incredible Hulk (1962) #369",
+      "number": "369",
+      "url": "https://www.marvel.com/comics/issue/9180/incredible_hulk_1962_369",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-05-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5b9154cc3db33",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9181,
+      "title": "Incredible Hulk (1962) #370",
+      "number": "370",
+      "url": "https://www.marvel.com/comics/issue/9181/incredible_hulk_1962_370",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-06-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10656,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5b916cb15d920",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9182,
+      "title": "Incredible Hulk (1962) #371",
+      "number": "371",
+      "url": "https://www.marvel.com/comics/issue/9182/incredible_hulk_1962_371",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-07-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b929dcaec647",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9183,
+      "title": "Incredible Hulk (1962) #372",
+      "number": "372",
+      "url": "https://www.marvel.com/comics/issue/9183/incredible_hulk_1962_372",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "2008-10-23T00:00:00+0000",
+      "digitalId": 10658,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5b92aa7976a0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9184,
+      "title": "Incredible Hulk (1962) #373",
+      "number": "373",
+      "url": "https://www.marvel.com/comics/issue/9184/incredible_hulk_1962_373",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-09-01T00:00:00+0000",
+      "mu": "2010-01-29T00:00:00+0000",
+      "digitalId": 12073,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5b92c5c6d7d0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam De La Rosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9185,
+      "title": "Incredible Hulk (1962) #374",
+      "number": "374",
+      "url": "https://www.marvel.com/comics/issue/9185/incredible_hulk_1962_374",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-10-01T00:00:00+0000",
+      "mu": "2011-09-09T00:00:00+0000",
+      "digitalId": 12991,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5b92cf858853a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9186,
+      "title": "Incredible Hulk (1962) #375",
+      "number": "375",
+      "url": "https://www.marvel.com/comics/issue/9186/incredible_hulk_1962_375",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-11-01T00:00:00+0000",
+      "mu": "2011-09-09T00:00:00+0000",
+      "digitalId": 12992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5b92d89c9d5cd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9187,
+      "title": "Incredible Hulk (1962) #376",
+      "number": "376",
+      "url": "https://www.marvel.com/comics/issue/9187/incredible_hulk_1962_376",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1990-12-10T00:00:00+0000",
+      "mu": "2016-03-28T00:00:00+0000",
+      "digitalId": 12998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5b97bc6f08631",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9188,
+      "title": "Incredible Hulk (1962) #377",
+      "number": "377",
+      "url": "https://www.marvel.com/comics/issue/9188/incredible_hulk_1962_377",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-01-01T00:00:00+0000",
+      "mu": "2011-09-09T00:00:00+0000",
+      "digitalId": 12999,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5b97ccb0a8968",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9189,
+      "title": "Incredible Hulk (1962) #378",
+      "number": "378",
+      "url": "https://www.marvel.com/comics/issue/9189/incredible_hulk_1962_378",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-02-01T00:00:00+0000",
+      "mu": "2011-09-23T00:00:00+0000",
+      "digitalId": 13003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b97d616eec18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jeff Albrecht",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Jaaska",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9190,
+      "title": "Incredible Hulk (1962) #379",
+      "number": "379",
+      "url": "https://www.marvel.com/comics/issue/9190/incredible_hulk_1962_379",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-03-01T00:00:00+0000",
+      "mu": "2011-09-23T00:00:00+0000",
+      "digitalId": 13005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5b97df605d6e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9191,
+      "title": "Incredible Hulk (1962) #380",
+      "number": "380",
+      "url": "https://www.marvel.com/comics/issue/9191/incredible_hulk_1962_380",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-04-01T00:00:00+0000",
+      "mu": "2011-09-23T00:00:00+0000",
+      "digitalId": 13014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5b7ec0b9980e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jeff Albrecht",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Jaaska",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9192,
+      "title": "Incredible Hulk (1962) #381",
+      "number": "381",
+      "url": "https://www.marvel.com/comics/issue/9192/incredible_hulk_1962_381",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-05-01T00:00:00+0000",
+      "mu": "2011-09-23T00:00:00+0000",
+      "digitalId": 13016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/5b7ecc0f0fa08",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9193,
+      "title": "Incredible Hulk (1962) #382",
+      "number": "382",
+      "url": "https://www.marvel.com/comics/issue/9193/incredible_hulk_1962_382",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-06-01T00:00:00+0000",
+      "mu": "2009-07-14T00:00:00+0000",
+      "digitalId": 13017,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5b7ed44c772c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9194,
+      "title": "Incredible Hulk (1962) #383",
+      "number": "383",
+      "url": "https://www.marvel.com/comics/issue/9194/incredible_hulk_1962_383",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-07-01T00:00:00+0000",
+      "mu": "2010-01-26T00:00:00+0000",
+      "digitalId": 13768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5b7edfe9ed8f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9195,
+      "title": "Incredible Hulk (1962) #384",
+      "number": "384",
+      "url": "https://www.marvel.com/comics/issue/9195/incredible_hulk_1962_384",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22809,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5b7ef92c468b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9196,
+      "title": "Incredible Hulk (1962) #385",
+      "number": "385",
+      "url": "https://www.marvel.com/comics/issue/9196/incredible_hulk_1962_385",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5b7f022fe9990",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9197,
+      "title": "Incredible Hulk (1962) #386",
+      "number": "386",
+      "url": "https://www.marvel.com/comics/issue/9197/incredible_hulk_1962_386",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22839,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b7f0b18e7239",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9198,
+      "title": "Incredible Hulk (1962) #387",
+      "number": "387",
+      "url": "https://www.marvel.com/comics/issue/9198/incredible_hulk_1962_387",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22841,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5b7f1615ec5fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9199,
+      "title": "Incredible Hulk (1962) #388",
+      "number": "388",
+      "url": "https://www.marvel.com/comics/issue/9199/incredible_hulk_1962_388",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22849,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5b855313aac7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9200,
+      "title": "Incredible Hulk (1962) #389",
+      "number": "389",
+      "url": "https://www.marvel.com/comics/issue/9200/incredible_hulk_1962_389",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-01-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22859,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5b855d55e01f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Barker",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9201,
+      "title": "Incredible Hulk (1962) #390",
+      "number": "390",
+      "url": "https://www.marvel.com/comics/issue/9201/incredible_hulk_1962_390",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-02-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 8264,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b7adf628384f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9202,
+      "title": "Incredible Hulk (1962) #391",
+      "number": "391",
+      "url": "https://www.marvel.com/comics/issue/9202/incredible_hulk_1962_391",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-03-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 8265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/5b7aebd2dd2fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9203,
+      "title": "Incredible Hulk (1962) #392",
+      "number": "392",
+      "url": "https://www.marvel.com/comics/issue/9203/incredible_hulk_1962_392",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-04-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 8266,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5b7b0867c8edf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9204,
+      "title": "Incredible Hulk (1962) #393",
+      "number": "393",
+      "url": "https://www.marvel.com/comics/issue/9204/incredible_hulk_1962_393",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-05-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 30276,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5b7b16e108a06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Charles Barnett III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9205,
+      "title": "Incredible Hulk (1962) #394",
+      "number": "394",
+      "url": "https://www.marvel.com/comics/issue/9205/incredible_hulk_1962_394",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-06-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 30277,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5b7c177959fcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrew Wildman",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9206,
+      "title": "Incredible Hulk (1962) #395",
+      "number": "395",
+      "url": "https://www.marvel.com/comics/issue/9206/incredible_hulk_1962_395",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-07-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 30278,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b7c20f2474ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9207,
+      "title": "Incredible Hulk (1962) #396",
+      "number": "396",
+      "url": "https://www.marvel.com/comics/issue/9207/incredible_hulk_1962_396",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-08-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 30279,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/5b7c289792e8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9208,
+      "title": "Incredible Hulk (1962) #397",
+      "number": "397",
+      "url": "https://www.marvel.com/comics/issue/9208/incredible_hulk_1962_397",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-09-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32591,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5b7c32af9687d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9209,
+      "title": "Incredible Hulk (1962) #398",
+      "number": "398",
+      "url": "https://www.marvel.com/comics/issue/9209/incredible_hulk_1962_398",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-10-01T00:00:00+0000",
+      "mu": "2010-01-25T00:00:00+0000",
+      "digitalId": 13764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b7c3b509326d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9210,
+      "title": "Incredible Hulk (1962) #399",
+      "number": "399",
+      "url": "https://www.marvel.com/comics/issue/9210/incredible_hulk_1962_399",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-11-01T00:00:00+0000",
+      "mu": "2013-10-30T15:22:17+0000",
+      "digitalId": 32289,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5b7c44d1df9e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jan Duursema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9211,
+      "title": "Incredible Hulk (1962) #400",
+      "number": "400",
+      "url": "https://www.marvel.com/comics/issue/9211/incredible_hulk_1962_400",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1992-12-01T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 35493,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5b7c66540a4c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16873,
+      "title": "Incredible Hulk Annual (1976) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/16873/incredible_hulk_annual_1976_16",
+      "seriesId": 2983,
+      "seriesName": "Incredible Hulk Annual (1976 - 1994)",
+      "onSale": "1990-06-01T00:00:00+0000",
+      "mu": "1990-06-01T00:00:00+0000",
+      "digitalId": 10692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/603e6b586d0bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Herb Trimpe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Albrecht",
+          "role": "cover artist"
+        },
+        {
+          "name": "Larry Mahlstedt",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Dzon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Wozniak",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Reed",
+          "role": "penciler"
+        },
+        {
+          "name": "Alan Grant",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16874,
+      "title": "Incredible Hulk Annual (1976) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/16874/",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "detailsRefused": true
+    },
+    {
+      "issueId": 16875,
+      "title": "Incredible Hulk Annual (1976) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/16875/incredible_hulk_annual_1976_18",
+      "seriesId": 2983,
+      "seriesName": "Incredible Hulk Annual (1976 - 1994)",
+      "onSale": "1992-01-18T00:00:00+0000",
+      "mu": "2016-12-05T00:00:00+0000",
+      "digitalId": 39906,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/580685dfda2ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 68,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Josef Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Harris",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Barker",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Phillips",
+          "role": "penciler"
+        },
+        {
+          "name": "Karl Altstaetter",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Maguire",
+          "role": "penciler"
+        },
+        {
+          "name": "Travis Charest",
+          "role": "penciler"
+        },
+        {
+          "name": "Evan Skolnick",
+          "role": "writer"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        },
+        {
+          "name": "Mike Kanterovich",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Brevoort",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12297,
+      "title": "X-Factor (1986) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/12297/x-factor_1986_76",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1992-03-01T00:00:00+0000",
+      "mu": "1992-03-01T00:00:00+0000",
+      "digitalId": 7727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5955007f15a8b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin West",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9212,
+      "title": "Incredible Hulk (1962) #401",
+      "number": "401",
+      "url": "https://www.marvel.com/comics/issue/9212/incredible_hulk_1962_401",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-01-01T00:00:00+0000",
+      "mu": "2013-10-30T15:23:06+0000",
+      "digitalId": 32288,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5261648e4f9a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9213,
+      "title": "Incredible Hulk (1962) #402",
+      "number": "402",
+      "url": "https://www.marvel.com/comics/issue/9213/incredible_hulk_1962_402",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-02-01T00:00:00+0000",
+      "mu": "2013-10-30T15:27:04+0000",
+      "digitalId": 32287,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/526162e8c4fe0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9214,
+      "title": "Incredible Hulk (1962) #403",
+      "number": "403",
+      "url": "https://www.marvel.com/comics/issue/9214/incredible_hulk_1962_403",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-03-01T00:00:00+0000",
+      "mu": "2015-08-10T00:00:00+0000",
+      "digitalId": 32286,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/90/526162794901d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9215,
+      "title": "Incredible Hulk (1962) #404",
+      "number": "404",
+      "url": "https://www.marvel.com/comics/issue/9215/incredible_hulk_1962_404",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-04-01T00:00:00+0000",
+      "mu": "2013-10-30T15:28:16+0000",
+      "digitalId": 32285,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/526161f446812",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9216,
+      "title": "Incredible Hulk (1962) #405",
+      "number": "405",
+      "url": "https://www.marvel.com/comics/issue/9216/incredible_hulk_1962_405",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-05-01T00:00:00+0000",
+      "mu": "2015-08-10T00:00:00+0000",
+      "digitalId": 32412,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5266ddb17b2a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9217,
+      "title": "Incredible Hulk (1962) #406",
+      "number": "406",
+      "url": "https://www.marvel.com/comics/issue/9217/incredible_hulk_1962_406",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33063,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/50/5382c20ca2bcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9218,
+      "title": "Incredible Hulk (1962) #407",
+      "number": "407",
+      "url": "https://www.marvel.com/comics/issue/9218/incredible_hulk_1962_407",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "2013-10-30T15:28:56+0000",
+      "digitalId": 32282,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5261613cac57a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9219,
+      "title": "Incredible Hulk (1962) #408",
+      "number": "408",
+      "url": "https://www.marvel.com/comics/issue/9219/incredible_hulk_1962_408",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "2013-10-30T15:29:22+0000",
+      "digitalId": 32278,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/526160c8ab217",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9220,
+      "title": "Incredible Hulk (1962) #409",
+      "number": "409",
+      "url": "https://www.marvel.com/comics/issue/9220/incredible_hulk_1962_409",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-09-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5280fa811f2a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9221,
+      "title": "Incredible Hulk (1962) #410",
+      "number": "410",
+      "url": "https://www.marvel.com/comics/issue/9221/incredible_hulk_1962_410",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-10-01T00:00:00+0000",
+      "mu": "2013-10-30T15:34:33+0000",
+      "digitalId": 32277,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5261605c28cc9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9222,
+      "title": "Incredible Hulk (1962) #411",
+      "number": "411",
+      "url": "https://www.marvel.com/comics/issue/9222/incredible_hulk_1962_411",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "2013-10-30T15:35:07+0000",
+      "digitalId": 32276,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/52615fa17857c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9223,
+      "title": "Incredible Hulk (1962) #412",
+      "number": "412",
+      "url": "https://www.marvel.com/comics/issue/9223/incredible_hulk_1962_412",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "2013-10-30T15:35:37+0000",
+      "digitalId": 32274,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/52615f2eead65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9224,
+      "title": "Incredible Hulk (1962) #413",
+      "number": "413",
+      "url": "https://www.marvel.com/comics/issue/9224/incredible_hulk_1962_413",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "2013-10-30T15:36:19+0000",
+      "digitalId": 32269,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/52616066e9256",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9225,
+      "title": "Incredible Hulk (1962) #414",
+      "number": "414",
+      "url": "https://www.marvel.com/comics/issue/9225/incredible_hulk_1962_414",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-02-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/528103ab3b88e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9226,
+      "title": "Incredible Hulk (1962) #415",
+      "number": "415",
+      "url": "https://www.marvel.com/comics/issue/9226/incredible_hulk_1962_415",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-03-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32614,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5281036caacd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9227,
+      "title": "Incredible Hulk (1962) #416",
+      "number": "416",
+      "url": "https://www.marvel.com/comics/issue/9227/incredible_hulk_1962_416",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-04-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32629,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/5281032f1e369",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9228,
+      "title": "Incredible Hulk (1962) #417",
+      "number": "417",
+      "url": "https://www.marvel.com/comics/issue/9228/incredible_hulk_1962_417",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-05-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/528102f144f8c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9229,
+      "title": "Incredible Hulk (1962) #418",
+      "number": "418",
+      "url": "https://www.marvel.com/comics/issue/9229/incredible_hulk_1962_418",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-06-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/528102b41228a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9230,
+      "title": "Incredible Hulk (1962) #419",
+      "number": "419",
+      "url": "https://www.marvel.com/comics/issue/9230/incredible_hulk_1962_419",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-07-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/d0/52810964985c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9231,
+      "title": "Incredible Hulk (1962) #420",
+      "number": "420",
+      "url": "https://www.marvel.com/comics/issue/9231/incredible_hulk_1962_420",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-08-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32671,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/52810926b9019",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9232,
+      "title": "Incredible Hulk (1962) #421",
+      "number": "421",
+      "url": "https://www.marvel.com/comics/issue/9232/incredible_hulk_1962_421",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/528108e40fc83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9233,
+      "title": "Incredible Hulk (1962) #422",
+      "number": "422",
+      "url": "https://www.marvel.com/comics/issue/9233/incredible_hulk_1962_422",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-10-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32675,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/52810899d6ef1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9234,
+      "title": "Incredible Hulk (1962) #423",
+      "number": "423",
+      "url": "https://www.marvel.com/comics/issue/9234/incredible_hulk_1962_423",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32676,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/5281111167a7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9235,
+      "title": "Incredible Hulk (1962) #424",
+      "number": "424",
+      "url": "https://www.marvel.com/comics/issue/9235/incredible_hulk_1962_424",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/528110ce89553",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ron Boyd",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darick Robertson",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9236,
+      "title": "Incredible Hulk (1962) #425",
+      "number": "425",
+      "url": "https://www.marvel.com/comics/issue/9236/incredible_hulk_1962_425",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5382c1d78ad02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gary Frank",
+          "role": "penciler"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9237,
+      "title": "Incredible Hulk (1962) #426",
+      "number": "426",
+      "url": "https://www.marvel.com/comics/issue/9237/incredible_hulk_1962_426",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32698,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/538bfaa2e23a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9238,
+      "title": "Incredible Hulk (1962) #427",
+      "number": "427",
+      "url": "https://www.marvel.com/comics/issue/9238/incredible_hulk_1962_427",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/538bfa68b43fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Boyd",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darick Robertson",
+          "role": "penciler"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9239,
+      "title": "Incredible Hulk (1962) #428",
+      "number": "428",
+      "url": "https://www.marvel.com/comics/issue/9239/incredible_hulk_1962_428",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/52838f737e788",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9240,
+      "title": "Incredible Hulk (1962) #429",
+      "number": "429",
+      "url": "https://www.marvel.com/comics/issue/9240/incredible_hulk_1962_429",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32761,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/52936ff1a620d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9241,
+      "title": "Incredible Hulk (1962) #430",
+      "number": "430",
+      "url": "https://www.marvel.com/comics/issue/9241/incredible_hulk_1962_430",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "2015-08-06T10:29:31+0000",
+      "digitalId": 32756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5bbe2537b6b76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9242,
+      "title": "Incredible Hulk (1962) #431",
+      "number": "431",
+      "url": "https://www.marvel.com/comics/issue/9242/incredible_hulk_1962_431",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-07-01T00:00:00+0000",
+      "mu": "2014-06-02T00:00:00+0000",
+      "digitalId": 32758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/52937d911de76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9243,
+      "title": "Incredible Hulk (1962) #432",
+      "number": "432",
+      "url": "https://www.marvel.com/comics/issue/9243/incredible_hulk_1962_432",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-08-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33067,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5382c1a45a574",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Liam Sharp",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9244,
+      "title": "Incredible Hulk (1962) #433",
+      "number": "433",
+      "url": "https://www.marvel.com/comics/issue/9244/incredible_hulk_1962_433",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-09-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33069,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5382c17136c3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Gary Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9245,
+      "title": "Incredible Hulk (1962) #434",
+      "number": "434",
+      "url": "https://www.marvel.com/comics/issue/9245/incredible_hulk_1962_434",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-10-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33071,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5382c13d9f7c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Josue Justiniano",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9246,
+      "title": "Incredible Hulk (1962) #435",
+      "number": "435",
+      "url": "https://www.marvel.com/comics/issue/9246/incredible_hulk_1962_435",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-11-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33073,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5bbe29a441386",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Renaud",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16876,
+      "title": "Incredible Hulk Annual (1976) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/16876/incredible_hulk_annual_1976_19",
+      "seriesId": 2983,
+      "seriesName": "Incredible Hulk Annual (1976 - 1994)",
+      "onSale": "1993-01-01T00:00:00+0000",
+      "mu": "2016-12-05T00:00:00+0000",
+      "digitalId": 39907,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/580686ead02f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "penciler"
+        },
+        {
+          "name": "Kirk Jarvinen",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        },
+        {
+          "name": "Ron Fortier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16877,
+      "title": "Incredible Hulk Annual (1976) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/16877/incredible_hulk_annual_1976_20",
+      "seriesId": 2983,
+      "seriesName": "Incredible Hulk Annual (1976 - 1994)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 44195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5d4dd128aa4bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Lowe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Christian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Kobasic",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Felix",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Benefiel",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Barry Dutter",
+          "role": "writer"
+        },
+        {
+          "name": "Frank Lovece",
+          "role": "writer"
+        },
+        {
+          "name": "Jerry Novick",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65016,
+      "title": "INCREDIBLE HULK VS. VENOM 1 (1994) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/65016/incredible_hulk_vs_venom_1_1994_1",
+      "seriesId": 44660,
+      "seriesName": "INCREDIBLE HULK VS. VENOM 1 (1994 - Present)",
+      "onSale": "1994-04-01T00:00:00+0000",
+      "mu": "1994-04-01T00:00:00+0000",
+      "digitalId": 46188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5a306fcf20ced",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Anderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Day",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Day",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Craig",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16088,
+      "title": "Hulk: Future Imperfect (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16088/hulk_future_imperfect_1992_1",
+      "seriesId": 2582,
+      "seriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "onSale": "1992-12-01T00:00:00+0000",
+      "mu": "1992-12-01T00:00:00+0000",
+      "digitalId": 9862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb87f7a4cc30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16089,
+      "title": "Hulk: Future Imperfect (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16089/hulk_future_imperfect_1992_2",
+      "seriesId": 2582,
+      "seriesName": "Hulk: Future Imperfect (1992 - 1993)",
+      "onSale": "1993-01-01T00:00:00+0000",
+      "mu": "1993-01-01T00:00:00+0000",
+      "digitalId": 10662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4d2779861dfa3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66352,
+      "title": "Tales to Astonish (1994) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/66352/tales_to_astonish_1994_1",
+      "seriesId": 24038,
+      "seriesName": "Tales to Astonish (1994)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "1994-12-01T00:00:00+0000",
+      "digitalId": 47377,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/5a30703699927",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Estes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9247,
+      "title": "Incredible Hulk (1962) #436",
+      "number": "436",
+      "url": "https://www.marvel.com/comics/issue/9247/incredible_hulk_1962_436",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1995-12-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33075,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/5382c093a0651",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9248,
+      "title": "Incredible Hulk (1962) #437",
+      "number": "437",
+      "url": "https://www.marvel.com/comics/issue/9248/incredible_hulk_1962_437",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-01-01T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 35486,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5bbe2b80b6d66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9249,
+      "title": "Incredible Hulk (1962) #438",
+      "number": "438",
+      "url": "https://www.marvel.com/comics/issue/9249/incredible_hulk_1962_438",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-02-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33076,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/5382c05c9988b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9250,
+      "title": "Incredible Hulk (1962) #439",
+      "number": "439",
+      "url": "https://www.marvel.com/comics/issue/9250/incredible_hulk_1962_439",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-03-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33077,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/d0/5bbe2dcb8e31b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9251,
+      "title": "Incredible Hulk (1962) #440",
+      "number": "440",
+      "url": "https://www.marvel.com/comics/issue/9251/incredible_hulk_1962_440",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-04-01T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 33078,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5382bfe8afa12",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9252,
+      "title": "Incredible Hulk (1962) #441",
+      "number": "441",
+      "url": "https://www.marvel.com/comics/issue/9252/incredible_hulk_1962_441",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-05-01T00:00:00+0000",
+      "mu": "2014-05-19T12:55:46+0000",
+      "digitalId": 33286,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/d0/5bbe2fbf7c3a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9253,
+      "title": "Incredible Hulk (1962) #442",
+      "number": "442",
+      "url": "https://www.marvel.com/comics/issue/9253/incredible_hulk_1962_442",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-06-01T00:00:00+0000",
+      "mu": "2013-08-07T10:24:37+0000",
+      "digitalId": 24435,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5bbe30c66265f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9254,
+      "title": "Incredible Hulk (1962) #443",
+      "number": "443",
+      "url": "https://www.marvel.com/comics/issue/9254/incredible_hulk_1962_443",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-07-01T00:00:00+0000",
+      "mu": "2013-08-07T10:26:47+0000",
+      "digitalId": 24578,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/52025dcf9fffc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9255,
+      "title": "Incredible Hulk (1962) #444",
+      "number": "444",
+      "url": "https://www.marvel.com/comics/issue/9255/incredible_hulk_1962_444",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-08-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 8267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/4bb8717bcdd79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9256,
+      "title": "Incredible Hulk (1962) #445",
+      "number": "445",
+      "url": "https://www.marvel.com/comics/issue/9256/incredible_hulk_1962_445",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-09-01T00:00:00+0000",
+      "mu": "2008-10-27T00:00:00+0000",
+      "digitalId": 10690,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5b6a10a961dae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9257,
+      "title": "Incredible Hulk (1962) #446",
+      "number": "446",
+      "url": "https://www.marvel.com/comics/issue/9257/incredible_hulk_1962_446",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-10-01T00:00:00+0000",
+      "mu": "2013-08-07T10:28:27+0000",
+      "digitalId": 24580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/52025d9c0b615",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9258,
+      "title": "Incredible Hulk (1962) #447",
+      "number": "447",
+      "url": "https://www.marvel.com/comics/issue/9258/incredible_hulk_1962_447",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-11-01T00:00:00+0000",
+      "mu": "2014-05-16T13:55:44+0000",
+      "digitalId": 24417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5376563e7dedc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9259,
+      "title": "Incredible Hulk (1962) #448",
+      "number": "448",
+      "url": "https://www.marvel.com/comics/issue/9259/incredible_hulk_1962_448",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1996-12-01T00:00:00+0000",
+      "mu": "2014-05-16T13:57:42+0000",
+      "digitalId": 33290,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/537656083ccae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9260,
+      "title": "Incredible Hulk (1962) #449",
+      "number": "449",
+      "url": "https://www.marvel.com/comics/issue/9260/incredible_hulk_1962_449",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-01-01T00:00:00+0000",
+      "mu": "1997-01-01T00:00:00+0000",
+      "digitalId": 19745,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/50b3d6d681fa7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9261,
+      "title": "Incredible Hulk (1962) #450",
+      "number": "450",
+      "url": "https://www.marvel.com/comics/issue/9261/incredible_hulk_1962_450",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-02-01T00:00:00+0000",
+      "mu": "2012-08-20T00:00:00+0000",
+      "digitalId": 19746,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/50b3d699482be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Rebner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9262,
+      "title": "Incredible Hulk (1962) #451",
+      "number": "451",
+      "url": "https://www.marvel.com/comics/issue/9262/incredible_hulk_1962_451",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-03-01T00:00:00+0000",
+      "mu": "2012-08-20T00:00:00+0000",
+      "digitalId": 19752,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/50b3d65c63814",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9263,
+      "title": "Incredible Hulk (1962) #452",
+      "number": "452",
+      "url": "https://www.marvel.com/comics/issue/9263/incredible_hulk_1962_452",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-04-01T00:00:00+0000",
+      "mu": "2012-08-20T00:00:00+0000",
+      "digitalId": 19753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/50b3d61835490",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9264,
+      "title": "Incredible Hulk (1962) #453",
+      "number": "453",
+      "url": "https://www.marvel.com/comics/issue/9264/incredible_hulk_1962_453",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-05-10T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 19759,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b9182fcb44b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9265,
+      "title": "Incredible Hulk (1962) #454",
+      "number": "454",
+      "url": "https://www.marvel.com/comics/issue/9265/incredible_hulk_1962_454",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-06-01T00:00:00+0000",
+      "mu": "2013-08-07T10:30:04+0000",
+      "digitalId": 30296,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/52025d66901e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9266,
+      "title": "Incredible Hulk (1962) #455",
+      "number": "455",
+      "url": "https://www.marvel.com/comics/issue/9266/incredible_hulk_1962_455",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-08-01T00:00:00+0000",
+      "mu": "2013-08-07T10:31:32+0000",
+      "digitalId": 30297,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/03/52025d35735e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9267,
+      "title": "Incredible Hulk (1962) #456",
+      "number": "456",
+      "url": "https://www.marvel.com/comics/issue/9267/incredible_hulk_1962_456",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-09-01T00:00:00+0000",
+      "mu": "2012-08-21T00:00:00+0000",
+      "digitalId": 17158,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/594ae3777c458",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9268,
+      "title": "Incredible Hulk (1962) #457",
+      "number": "457",
+      "url": "https://www.marvel.com/comics/issue/9268/incredible_hulk_1962_457",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-10-01T00:00:00+0000",
+      "mu": "2012-08-21T00:00:00+0000",
+      "digitalId": 17159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/50/50b3d5510bb2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Brewer",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9269,
+      "title": "Incredible Hulk (1962) #458",
+      "number": "458",
+      "url": "https://www.marvel.com/comics/issue/9269/incredible_hulk_1962_458",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-11-01T00:00:00+0000",
+      "mu": "2012-08-21T00:00:00+0000",
+      "digitalId": 17135,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/50b3d514e743a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9270,
+      "title": "Incredible Hulk (1962) #459",
+      "number": "459",
+      "url": "https://www.marvel.com/comics/issue/9270/incredible_hulk_1962_459",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1997-12-01T00:00:00+0000",
+      "mu": "2012-08-21T00:00:00+0000",
+      "digitalId": 17140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/52025d0438244",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9271,
+      "title": "Incredible Hulk (1962) #460",
+      "number": "460",
+      "url": "https://www.marvel.com/comics/issue/9271/incredible_hulk_1962_460",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-01-01T00:00:00+0000",
+      "mu": "2014-05-16T13:58:12+0000",
+      "digitalId": 33292,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/537655c895729",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9272,
+      "title": "Incredible Hulk (1962) #461",
+      "number": "461",
+      "url": "https://www.marvel.com/comics/issue/9272/incredible_hulk_1962_461",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-02-01T00:00:00+0000",
+      "mu": "2013-08-07T10:34:59+0000",
+      "digitalId": 30299,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5b92978eb3d1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Brewer",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9273,
+      "title": "Incredible Hulk (1962) #462",
+      "number": "462",
+      "url": "https://www.marvel.com/comics/issue/9273/incredible_hulk_1962_462",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-03-01T00:00:00+0000",
+      "mu": "2013-08-07T10:36:50+0000",
+      "digitalId": 30300,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b929d4e4ad6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9274,
+      "title": "Incredible Hulk (1962) #463",
+      "number": "463",
+      "url": "https://www.marvel.com/comics/issue/9274/incredible_hulk_1962_463",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-04-01T00:00:00+0000",
+      "mu": "2013-08-07T10:38:48+0000",
+      "digitalId": 30303,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5b92bda7e4c15",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesse Delperdang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9275,
+      "title": "Incredible Hulk (1962) #464",
+      "number": "464",
+      "url": "https://www.marvel.com/comics/issue/9275/incredible_hulk_1962_464",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-05-01T00:00:00+0000",
+      "mu": "2013-08-07T10:40:14+0000",
+      "digitalId": 30301,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5b92c1f95639c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9276,
+      "title": "Incredible Hulk (1962) #465",
+      "number": "465",
+      "url": "https://www.marvel.com/comics/issue/9276/incredible_hulk_1962_465",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-06-01T00:00:00+0000",
+      "mu": "2013-08-07T10:41:48+0000",
+      "digitalId": 30304,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b92cebf6a892",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Brewer",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9277,
+      "title": "Incredible Hulk (1962) #466",
+      "number": "466",
+      "url": "https://www.marvel.com/comics/issue/9277/incredible_hulk_1962_466",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-07-01T00:00:00+0000",
+      "mu": "2012-08-21T00:00:00+0000",
+      "digitalId": 19766,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/50b529fbcfafe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9278,
+      "title": "Incredible Hulk (1962) #467",
+      "number": "467",
+      "url": "https://www.marvel.com/comics/issue/9278/incredible_hulk_1962_467",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1998-08-01T00:00:00+0000",
+      "mu": "2012-08-22T00:00:00+0000",
+      "digitalId": 19775,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5b92e3e006253",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Pulido",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Casey",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 100376,
+      "title": "Incredible Hulk Annual (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/100376/incredible_hulk_annual_1997_1",
+      "seriesId": 34462,
+      "seriesName": "Incredible Hulk Annual (1997)",
+      "onSale": "1997-01-01T00:00:00+0000",
+      "mu": "2022-01-13T00:00:00+0000",
+      "digitalId": 58880,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/61e04603e2e3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Irwin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Rebner",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Lau",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Rosemann",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 75663,
+      "title": "THE SAVAGE HULK 1 (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/75663/the_savage_hulk_1_1996_1",
+      "seriesId": 27203,
+      "seriesName": "THE SAVAGE HULK 1 (1996)",
+      "onSale": "1996-01-01T00:00:00+0000",
+      "mu": "1996-01-01T00:00:00+0000",
+      "digitalId": 50560,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5c7835fe95f2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Mceown",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Pasqual Ferry",
+          "role": "penciler"
+        },
+        {
+          "name": "Sam Kieth",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Wagner",
+          "role": "writer"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "William Messner-Loebs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 75495,
+      "title": "HULK: CUTTING EDGE 1 (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/75495/hulk_cutting_edge_1_1995_1",
+      "seriesId": 27142,
+      "seriesName": "HULK: CUTTING EDGE 1 (1995)",
+      "onSale": "1995-12-01T00:00:00+0000",
+      "mu": "1995-12-01T00:00:00+0000",
+      "digitalId": 50540,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5c783b9b67007",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Moncuse",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "William Messner-Loebs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7409,
+      "title": "Cable (1993) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/7409/cable_1993_34",
+      "seriesId": 1995,
+      "seriesName": "Cable (1993 - 2002)",
+      "onSale": "1996-08-01T00:00:00+0000",
+      "mu": "1996-08-01T00:00:00+0000",
+      "digitalId": 8053,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/4bb87fab88700",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10453,
+      "title": "Onslaught: Marvel Universe (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/10453/onslaught_marvel_universe_1996_1",
+      "seriesId": 2057,
+      "seriesName": "Onslaught: Marvel Universe (1996)",
+      "onSale": "1996-10-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 2332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/57dae7fc9caf2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesse Delperdang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 100377,
+      "title": "Incredible Hulk: Hercules Unleashed (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/100377/incredible_hulk_hercules_unleashed_1996_1",
+      "seriesId": 34463,
+      "seriesName": "Incredible Hulk: Hercules Unleashed (1996)",
+      "onSale": "1996-10-01T00:00:00+0000",
+      "mu": "2022-01-13T00:00:00+0000",
+      "digitalId": 58881,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/61e04607b48e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29233,
+      "title": "Heroes Reborn the Return (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29233/heroes_reborn_the_return_1997_1",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1997-12-01T00:00:00+0000",
+      "mu": "2009-08-12T00:00:00+0000",
+      "digitalId": 13235,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/5e29eba6d4add",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58427,
+      "title": "Heroes Reborn the Return (1997) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/58427/heroes_reborn_the_return_1997_2",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1997-12-15T00:00:00+0000",
+      "mu": "2015-11-02T00:00:00+0000",
+      "digitalId": 40528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5e29ebc1f1630",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58428,
+      "title": "Heroes Reborn the Return (1997) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/58428/heroes_reborn_the_return_1997_3",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1997-12-30T00:00:00+0000",
+      "mu": "2015-11-02T00:00:00+0000",
+      "digitalId": 40529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5e29ebb03a5a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Art Thibert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Prudeaux",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58429,
+      "title": "Heroes Reborn the Return (1997) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/58429/heroes_reborn_the_return_1997_4",
+      "seriesId": 30156,
+      "seriesName": "Heroes Reborn the Return (1997)",
+      "onSale": "1998-01-01T00:00:00+0000",
+      "mu": "2015-11-02T00:00:00+0000",
+      "digitalId": 40530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/5e29ebb98877d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

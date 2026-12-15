@@ -68,25 +68,19 @@ function harness({
   };
 }
 
-test('iOS projects platform-specific highlights without changing the generated source copy', () => {
+test('iOS and web show every shared highlight in the current release', () => {
   const sourceFeatures = homeUpdatesContent.batch.features.slice();
   const h = harness({ content: homeUpdatesContent, isIos: true });
   h.view.wire();
-  const text = walk(h.nodes.content).map((item) => item.textContent).join(' ');
   const features = walk(h.nodes.content).find((item) => item.dataset.homeUpdatesSection === 'features');
   const rendered = walk(features).filter((item) => item.tag === 'li').map((item) => item.textContent);
-  assert.deepEqual(rendered, sourceFeatures.filter((feature) => !/\bAndroid\b/.test(feature)),
+  assert.deepEqual(rendered, sourceFeatures,
     'every current highlight applies on iPhone and iPad');
-  assert.ok(!sourceFeatures.some((feature) => /\bAndroid\b/.test(feature)),
-    'the current release has no Android-only highlight to project out');
-  assert.match(text, /28 new reading lists: six Modern Timeline events/);
-  assert.match(text, /Search boxes have an X to clear them\./);
-  assert.doesNotMatch(text, /\b(?:Android|Windows|Edge|Google(?: Drive| Play)?|Microsoft Store)\b/);
   assert.deepEqual(homeUpdatesContent.batch.features, sourceFeatures);
   const web = harness({ content: homeUpdatesContent });
   web.view.wire();
-  const webText = walk(web.nodes.content).map((item) => item.textContent).join(' ');
-  assert.match(webText, /Story summaries now open on the publisher's site through a Story Summary link/);
+  const webFeatures = walk(web.nodes.content).find((item) => item.dataset.homeUpdatesSection === 'features');
+  assert.deepEqual(walk(webFeatures).filter((item) => item.tag === 'li').map((item) => item.textContent), sourceFeatures);
 });
 
 test('iOS retains the historical iCloud and Windows release-copy projections', () => {
@@ -114,6 +108,8 @@ test('iOS wiring omits unreviewed proper names but retains ordinary edge and win
   const features = [
     'Aligned along the bottom edge.',
     'Read in windows of time.',
+    'A new reading list covers Over the Edge.',
+    'Open Over the Edge from Edge.',
     'install the app from Edge',
     'Save a copy to Google Drive',
     'Use Google Play for comics',
@@ -123,7 +119,7 @@ test('iOS wiring omits unreviewed proper names but retains ordinary edge and win
   const ios = harness({ content, isIos: true });
   assert.doesNotThrow(() => ios.view.wire());
   const rendered = walk(ios.nodes.content).filter((item) => item.tag === 'li').map((item) => item.textContent);
-  assert.deepEqual(rendered, features.slice(0, 2));
+  assert.deepEqual(rendered, features.slice(0, 3));
   assert.equal(ios.nodes.details.listeners.toggle.length, 1, 'wiring continues after omission');
   const web = harness({ content });
   web.view.wire();

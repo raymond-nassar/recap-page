@@ -8,7 +8,7 @@
     "hulk-future-imperfect-1992": "a4f8198d9f42bde23bb511f1011821e8b2e2b0be9180a271225111253273f08b",
     "inhumans-1998": "e94635c281978911294ed31563b40bcf429b0b80ee072a82999c01092d9657de",
     "silver-surfer-thanos-quest": "09fb3c4e4d0914ca594dfcea862a7a710ea1fff436cfd4aae477a0e41f629860",
-    "wolverine-1982": "03cbba02c399000c99cb487ea50409d1805f9671c639289cbe048b2d939d775a",
+    "wolverine-1982": "f73c048816ccf1fc5aa7cb25f319368bed7004af1b4909242f31a19367546b2c",
     "wolverine-1988-100": "1266ebcc96b9864363e3e82ebce2a7b3d88f651c6cce84ec77ac968d4c337673"
   },
   "candidateCount": 13,
@@ -2206,5 +2206,5 @@
       "relationship": "none"
     }
   ],
-  "reportDigest": "565dba23a20a6fbc6831863f622682b6b8396d2c9af75c98d6f4ce78403e611e"
+  "reportDigest": "db2367991116f971e741888203c50d674b4425c360012124b3e6d074dca3943d"
 }
