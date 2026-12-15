@@ -26,10 +26,12 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 - Comic buttons now say what they do: Open in Marvel app, Find on Marvel Comics,
   Mark read and go next, and Skip for now. You can undo a skip or see the comics you've
   skipped. Source links are easier to tap, and keyboard hints no longer appear on touch screens.
-- There are 30 new reading lists. Twenty-one lead up to Modern Timeline events, including
-  Before the Fall and Hercules before Chaos War. The other nine are The Infinity Gauntlet,
-  Infinity War, Infinity Crusade, Maximum Carnage, Siege of Darkness, Over the Edge,
-  Age of Apocalypse, Heroes Reborn (1996), and Avengers by Kurt Busiek. King in Black now
+- There are 34 new reading lists. Twenty-one lead up to Modern Timeline events, including
+  Before the Fall and Hercules before Chaos War. Four follow creators: Thor by Jason Aaron,
+  Hulk by Peter David, Jim Starlin’s Cosmic Saga, and Fantastic Four by Mark Waid. The other
+  nine are The Infinity Gauntlet, Infinity War, Infinity Crusade, Maximum Carnage, Siege of
+  Darkness, Over the Edge, Age of Apocalypse, Heroes Reborn (1996), and Avengers by Kurt
+  Busiek. King in Black now
   includes its Venom chapters, and Absolute Carnage starts with the last two comics of its
   build-up. Before the Fall includes X-Men: Hellfire Gala (2023) #1 and its Last Rites
   Infinity Comic. Hercules before Chaos War includes Assault on New Olympus Prologue
@@ -69,7 +71,7 @@ reinstalling an older copy of the app.
 
 This is a compatible minor release. Reading data remains schema 4, the complete backup
 remains format 1, and storage keys and the import-draft format are unchanged. The catalog
-grows from 475 to 505 lists, with none removed.
+grows from 475 to 509 lists, with none removed.
 
 The merged records are [#1820](https://github.com/raymond-nassar/recap-page/pull/1820) and
 [#1824](https://github.com/raymond-nassar/recap-page/pull/1824) (Modern Timeline lead-ups and
