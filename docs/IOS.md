@@ -8,7 +8,7 @@ Store. Build 5 is the planned first external TestFlight build. Like the
 the shared app reaches iOS too, and it adds no account, server or upload.
 
 The shell is built and tested in the iOS Simulator on
-GitHub's macOS runners for every pull request. Files export and restore, Read, text size, iPad
+GitHub's macOS runners for every pull request. Files export and restore, reader handoff, text size, iPad
 windowing and the missing-data notice are under automated validation. The installed build starts
 offline and keeps progress across relaunch, as recorded on #949. Update-in-place and the remaining
 device checks wait for build 5 and later steps of #949.
@@ -32,15 +32,15 @@ headers are the Windows app's server's, with `frame-src 'none'` and `worker-src 
 content security policy, as the Android app serves it. There is no listening server and nothing to
 keep running.
 
-Only the app page loads in the web view. Read and other web links are handed to iOS to open outside
-Recap Page. Depending on the link and your device settings, iOS may open your browser or an installed
+Only the app page loads in the web view. **Open in Marvel app**, **Find on Marvel Comics**, and other
+web links are handed to iOS to open outside Recap Page. Depending on the link and your device settings, iOS may open your browser or an installed
 app. Recap Page does not choose which app receives the link or confirm that
 it opens the right comic. The one exception is a comic whose app link has the form
-`https://www.marvelcomicsapp.com/viewer/<number>`: Read first asks iOS to open
+`https://www.marvelcomicsapp.com/viewer/<number>`: **Open in Marvel app** first asks iOS to open
 `marvelcomicsapp://viewer?issueId=<number>`, which the owner confirmed opens that comic in the
 Marvel Comics app on an iPad on 19 November 2026. Marvel and WEBTOON do not document that address,
-and any app that claims the `marvelcomicsapp` scheme could receive it. If iOS cannot open it, Read
-hands the original web link to iOS as before. Other navigation inside the web view is refused.
+and any app that claims the `marvelcomicsapp` scheme could receive it. If iOS cannot open it,
+**Open in Marvel app** hands the original web link to iOS as before. Other navigation inside the web view is refused.
 
 If iOS ends the page's process, which it can do to an app in the background, the app reloads the page and says that
 saved reading progress is retained: saved data lives outside that process.
@@ -76,7 +76,7 @@ and to every page it loads afterward, without relaunching. At the largest access
 the iOS overlay gives the Home
 header one column with What's new in the second row, clear of the wordmark. This adjustment is confined
 to the iOS bundle; the shared Windows and Android styles do not change. The iOS skip link uses the
-shared `--target` token for a 44-point hit region, and the standalone Read links use the shared
+shared `--target` token for a 44-point hit region, and the standalone reader links use the shared
 `--target-touch` token for 48-point regions. The native shell gives each link its accessible name
 and hides its presentation-only text wrapper from assistive technology, so the link target is not
 represented by a smaller nested text element. First-run Home no longer has its own Start with
@@ -439,7 +439,7 @@ fails the export rather than falling back; [RELEASING](RELEASING.md) lists the p
 
 ## Known limits
 
-- Files export and restore, Read hand-off, Dynamic Type, iPad window sizing and the missing-data
+- Files export and restore, reader hand-off, Dynamic Type, iPad window sizing and the missing-data
   notice are implemented and under hosted Simulator validation. Actual Files picker, external-link
   hand-off and assistive-technology behavior remain device checks.
 - iOS can remove an app's website data when the device runs very low on space, and this app cannot
@@ -447,7 +447,7 @@ fails the export rather than falling back; [RELEASING](RELEASING.md) lists the p
   include progress and notes, and says that deleting the app does not remove exported files.
 - iPhone and iPad device backups, to iCloud or to a computer, include this app's saved data. The
   app's privacy text says so.
-- Checks that need a real device, such as Read opening the correct comic outside Recap Page, run on the owner's iPad
+- Checks that need a real device, such as **Open in Marvel app** opening the correct comic outside Recap Page, run on the owner's iPad
   with iOS 18; checks that need an iPhone stay unverified until one is available.
 
 ## App Store creative assets
@@ -558,8 +558,6 @@ Build 5 is planned from main at `6a3f6be7`. It combines the iOS file export and 
 handoff and presentation work with the shared 4.3.0 changes. These include the Professor X spotlight
 and reading path, marking a whole list as read with Undo, shorter Backup & settings help text, and a
 dismissible Marvel Unlimited notice on Home. The cloud backup card remains hidden in the iOS app.
-Before December 7, 2026, Read opens a recorded Marvel Unlimited reader link when one is available.
-From that date, Read opens the Marvel Comics website.
 
 After the build has been uploaded and processed, complete the external testing setup yourself in
 App Store Connect:

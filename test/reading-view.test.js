@@ -1573,6 +1573,36 @@ test('#1789 the hero hides an empty description, still shows a refusal, and link
   }
 });
 
+// Warlock Chronicles #8 as the Adam Warlock list publishes it: the provider lists it, the Grand
+// Comics Database supplies its date and credits, and the owner chose a note with no label.
+test('a comic with Grand Comics Database details shows its note in the description, no badge, and the linked credit', () => {
+  const published = JSON.parse(readFileSync(join(ROOT, 'src/data/adam_warlock_reading_order.json'), 'utf8')).items[140];
+  // The published shape, and the creator list's, where the provider refused the comic and gave no series.
+  for (const comic of [published, { ...published, seriesId: null, seriesName: null, detailsRefused: true }]) {
+    let state = createList(createEmptyState(), { id: 'gcd', name: 'Warlock' });
+    state = addIssuesToList(state, 'gcd', [{ ...comic, source: 'curated' }, issue(18428, 'Next Issue', { seriesId: 1 })], {}).state;
+    const h = harness({ state: setActive(state, 'gcd') });
+    try {
+      h.view.wire();
+      h.view.render();
+      assert.equal(h.nodes.heroTitle.textContent, 'Warlock Chronicles (1993) #8');
+      assert.equal(h.nodes.heroDesc.textContent,
+        'Its release date and credits come from the Grand Comics Database, shared under a Creative Commons license.');
+      assert.equal(h.nodes.heroDesc.hidden, false);
+      const badges = [];
+      const credits = [];
+      walk(h.nodes.rows, (entry) => {
+        if (/\bbadge-/.test(entry.className ?? '')) badges.push(entry.className);
+        if (entry.tag === 'a' && entry.href === 'https://creativecommons.org/licenses/by-sa/4.0/') credits.push(entry);
+      });
+      assert.deepEqual(badges, [], 'no badge and no tag');
+      assert.equal(credits.length, 1, 'the list carries the linked licence credit once');
+    } finally {
+      h.restore();
+    }
+  }
+});
+
 test('#1241 the reading card hides its facts list for a comic with none and shows it for the next', () => {
   let state = createList(createEmptyState(), { id: 'bare', name: 'Bare list' });
   state = addIssuesToList(state, 'bare', [

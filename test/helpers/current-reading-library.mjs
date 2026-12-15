@@ -13,6 +13,7 @@ import { xmenFirstClassDelta } from './xmen-first-class-history.mjs';
 import { ultimateIntroCorrectionDelta } from './ultimate-marvel-intro-history.mjs';
 import { tieInRevisions } from './mcu-tie-in-history.mjs';
 import { publishedCorrectionDelta } from './published-correction-history.mjs';
+import { emperorDoomCensusDelta } from './emperor-doom-history.mjs';
 import { deadpoolAdditionDelta } from './deadpool-additions-history.mjs';
 import { venomChapterItemDelta } from './venom-chapters-history.mjs';
 import { xmenEraItemDelta, xmenEraPlaceholderDelta, xmenEraReplacements } from './xmen-era-history.mjs';
@@ -150,13 +151,13 @@ export const currentReadingCensus = Object.freeze({
       - (roadReadElsewhere.rows - roadReadElsewhere.emptyRecords) + publishedCorrectionDelta.complete
     + venomChapterItemDelta + 2,
   emptyRecords: 229 + registeredCuratedEmptyRecords.rows + xgoldCorrections.length + installmentStorylineEmpty.rows
-    + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords,
+    + winterSoldierServiceRecords.length - roadReadElsewhere.emptyRecords + emperorDoomCensusDelta.emptyRecords,
   totalItems: baseline.payloadCounts.total + addedRows + spiderManSelectionItemDelta
     + amazingSpiderManSupplementDelta + wolverineCorrectionItemDelta + thorCorrectionItemDelta
     + ultimateSelectionDelta + xmenFirstClassDelta + ultimateIntroCorrectionDelta + tieInRows + deadpoolAdditionDelta
     - 2 + xmenEraItemDelta
     + installmentItemDelta - avengersSideTrim - roadReadElsewhere.rows + publishedCorrectionDelta.items
-    + venomChapterItemDelta,
+    + venomChapterItemDelta + emperorDoomCensusDelta.items,
   // The X-Men era guides replace the retired pair in discovery, but both retired payloads stay on
   // disk for saved lists, so each replacement adds an item file.
   itemFiles: 297 + rosterAdditionCount + xmenEraReplacements.size + installmentIds.size,

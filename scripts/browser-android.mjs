@@ -362,8 +362,17 @@ async function universesCheck(page, label) {
     if (value === null) document.documentElement.removeAttribute('data-theme');
     else document.documentElement.dataset.theme = value;
   }, original);
+  const claremont = '#view-creators [data-creator-run="xmen-claremont-era"]';
+  await page.waitForSelector(claremont);
+  const [writer] = await page.select('#creator-filter', 'Chris Claremont');
+  await click(page, claremont);
+  await page.waitForSelector('#preview[open]');
+  const previewTitle = await page.$eval('#preview-h', (heading) => heading.textContent.trim());
+  check(writer === 'Chris Claremont' && previewTitle === 'X-Men: Claremont Reading Order',
+    `${label}: Creators opens the existing Claremont list from its writer filter`);
+  await click(page, '#preview-close');
   check(JSON.stringify(await saved()) === JSON.stringify(before),
-    `${label}: Universe discovery leaves every saved-data byte unchanged`);
+    `${label}: Universe and Creator discovery leave every saved-data byte unchanged`);
 }
 async function backDialog(page) {
   await page.evaluate(() => new Promise((resolve, reject) => {

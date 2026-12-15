@@ -56,6 +56,7 @@ import { installmentStorylineEmpty } from './helpers/modern-timeline-installment
 import { wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
 import { publishedCorrectionDelta } from './helpers/published-correction-history.mjs';
+import { emperorDoomCensusDelta } from './helpers/emperor-doom-history.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -1333,13 +1334,15 @@ test('the bundled orders carry a gap the payload field never reported', () => {
   // empty record before. Issue 1257 resolves ten more Wolverine placeholders to provider issues.
   // The four reviewed published corrections replace or omit the placeholders their plans name.
   // The owner-selected standard Gala replaces one remaining placeholder in each of Emma and Hope.
+  // Emperor Doom, an app-only comic with no provider details, retires Namor's placeholder for it.
   const expectedPlaceholders = 1112 + xmenEraPlaceholderDelta - xgoldCorrections.length
     - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length
-    - publishedCorrectionDelta.placeholders - 2;
+    - publishedCorrectionDelta.placeholders - 2 - emperorDoomCensusDelta.placeholders;
   assert.equal(claimed, expectedPlaceholders, 'the payload placeholder total moved; re-derive the figures in the record');
   assert.equal(placeholders, expectedPlaceholders, 'the bundled unopenable-placeholder total moved; re-derive the figures in the record');
   assert.equal(empty, currentReadingCensus.emptyRecords);
-  assert.equal(affected, 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries);
+  assert.equal(affected, 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries
+    + emperorDoomCensusDelta.emptyEntries);
 });
 
 // Every check above passes with the import path reverted, because they all call the counter
@@ -1622,8 +1625,10 @@ test('the bundled orders really do contain issues no lookup can answer for', () 
   // exact identity that also has no provider details, so they leave this total unchanged.
   // Last Rites adds one detail-ineligible identity; the standard Hellfire Gala has provider details.
   // Emma and Hope retire two distinct placeholders for that already-counted standard comic.
+  // Jim Starlin's Cosmic Saga carries Warlock Chronicles #8 with the refusal its own provider
+  // lookup recorded, kept beside its database details; the two earlier copies recorded none.
   assert.equal(refused.length, 1414 + xmenEraPlaceholderDelta + 36 + 41 - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8 + 1 - 2);
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8 + 1 - 2 + 1);
   assert.equal(s.issues[-8000000000013474].detailsRefused, true);
   const infinity = JSON.parse(readFileSync(join(dataDir,
     'marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json'), 'utf8'));

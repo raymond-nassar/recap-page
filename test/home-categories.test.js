@@ -92,8 +92,13 @@ test('Creators adds one dedicated gateway without putting its runs on Home or mo
   const categories = availableHomeCategories(stories);
   const creators = categories.find(({ key }) => key === 'creators');
   assert.ok(creators);
-  // Seven creator runs predate the writer batch; each integrated writer guide registers for Creators.
-  assert.equal(creators.count, 7 + registeredCreatorGuides.length);
+  assert.equal(creators.count, 7 + registeredCreatorGuides.length + 1);
+  const selectedIds = (key) => HOME_CATEGORIES.find((category) => category.key === key).select(stories)
+    .flatMap(({ lists }) => lists.map(({ id }) => id));
+  const claremont = 'xmen-claremont-era';
+  assert.deepEqual(selectedIds('creators'), catalog.lists
+    .filter((list) => list.type === 'creator-run' || list.id === claremont).map(({ id }) => id));
+  assert.equal(selectedIds('character-spotlights').filter((id) => id === claremont).length, 1);
   assert.equal(creators.route, 'creators');
   assert.equal(creators.tier, 'secondary');
   assert.ok(!markup.includes('id="home-creator-runs"'));

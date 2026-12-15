@@ -385,8 +385,10 @@ async function assertCbhOwnerBaselineContract(contract, { root, text, json, peer
   const payload = await json(payloadFile);
   // The captured baseline predates item F, so only its signed result is mapped back for that check.
   const baselinePayload = JSON.parse(beforePublishedCorrectionText(payloadFile, JSON.stringify(payload)));
-  const originalPacket = await json(`scripts/data/cbh-packets/${id}.json`);
-  const originalMapping = await json(`scripts/data/cbh-mappings/${id}.json`);
+  // Emperor Doom later filled Namor's position 369 in the CBH files, after this baseline's approval.
+  const publishedJson = async (file) => JSON.parse(beforePublishedCorrectionText(file, await text(file)));
+  const originalPacket = await publishedJson(`scripts/data/cbh-packets/${id}.json`);
+  const originalMapping = await publishedJson(`scripts/data/cbh-mappings/${id}.json`);
   assert.deepEqual(packet.sourceReview, originalPacket.sourceReview);
   const identities = mapping.rows.filter((row) => row.identityEvidenceKind === 'owner-confirmed-identity');
   const identityPositions = new Set(identities.map((row) => row.sourcePosition));

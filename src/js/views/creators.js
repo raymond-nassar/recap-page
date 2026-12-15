@@ -1,4 +1,4 @@
-import { catalogCoverUrl } from '../lib/catalog.js';
+import { catalogCoverUrl, isCreatorBrowseList } from '../lib/catalog.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { createFilterSelect } from './shared/filter-select.js';
 
@@ -42,7 +42,7 @@ export function createCreatorsView({
   }
 
   function paint(nodes) {
-    const lists = catalog.lists.filter((list) => list.type === 'creator-run');
+    const lists = catalog.lists.filter(isCreatorBrowseList);
     const creators = [...new Set(lists.flatMap((list) => list.writers))];
     if (!creators.includes(creator)) creator = '';
     nodes.status.textContent = lists.length ? '' : 'No creator runs are bundled with this build.';

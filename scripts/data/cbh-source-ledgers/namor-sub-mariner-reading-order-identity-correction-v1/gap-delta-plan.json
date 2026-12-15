@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "status": "approved-gap-delta",
+  "id": "namor-sub-mariner-reading-order",
+  "sourceApprovalBodyDigest": "0a4d767597c1cbf630b5458ff4bdff8e739b2eeacd22e32e3936123c6c0584bd",
+  "transitionLedgerDigest": "4ed45d460c43d29c14f4f6f666be0d3a408cf328b312241c3ae925aecaa0f997",
+  "packetDigest": "ac159bd9192cd22a9c777116915dec31fe373113f1ecd822e89bed3c7eb517fc",
+  "mappingDigest": "096a9a071601e71fa76992456bd4c4a4acdd56ce2ebaacc0d1a845369f5d3e29",
+  "approvedMappingFileSha256": "b76ca7374526f18b3880603effcc348113b2903938142be94a47fc890519d3f6",
+  "authoringReportFileSha256": "13d5835c60a4d6963590966cd89106cfa1bf6dd318dcee94ae79c9ed7fd56e41",
+  "completeCatalogReportFileSha256": "13d5835c60a4d6963590966cd89106cfa1bf6dd318dcee94ae79c9ed7fd56e41",
+  "relationshipReportDigest": "6f4388365303d481d4681318d6b71f7a0eedbf9ea276a196ec6c32ce8bb00d99",
+  "relationshipApprovalDigest": "8fbde0419396e4fe995c9f930cd345d45426e94a8961da938e91f4810dc5cd0b",
+  "payloadSha256": "a49df64892b0cd1d08219943ef2a0bf180316e84f19efb929dbe377e85f6378b",
+  "checklistSha256": "519ddc13aa08ce1e4e4dc9d44bbbb9db71b9f27c90aa7a54d34c543d0b1bcf9b",
+  "vectorDigest": "902a15ec5f769eb03e8f13f2d19a7c94b1488128e53587d1687e63613bc98c65",
+  "replacements": [
+    {
+      "index": 365,
+      "sourcePosition": 369,
+      "previousIssueId": -1704765415,
+      "previousSourceIssueReference": "Marvel Graphic Novel (1982) #27",
+      "issueId": -8000000000036975,
+      "serviceIdentity": {
+        "appViewer": "36975",
+        "url": "https://www.marvelcomicsapp.com/viewer/36975",
+        "providerIssueId": null,
+        "normalizedSeriesTitle": "Marvel Graphic Novel",
+        "seriesYear": 1982,
+        "issueNumber": "27",
+        "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+      }
+    }
+  ],
+  "planDigest": "b75c4ee12ce5fe567c45f6f19674fc3e913405fbdc069adeec249649f200b666"
+}

@@ -549,12 +549,20 @@ test('the palette gate measures the tint and icon ink each category card actuall
   assert.match(css, /\.home-path-icon \{[^}]*color: var\(--home-path-ink, rgb\(var\(--home-path-line\)\)\);/);
 });
 
-test('category cards keep their edge and icon without a hue wash or a lift on hover', () => {
+test('category cards restore the bounded hue wash without a lift on hover', () => {
   const rule = (selector) => css.match(new RegExp(`\\n${selector.replace(/[.:]/g, (c) => `\\${c}`)} \\{([^}]*)\\}`))?.[1] ?? '';
-  assert.match(rule('.home-path'), /background: var\(--card\);/);
-  assert.doesNotMatch(rule('.home-path'), /gradient|transform/);
-  assert.equal(rule('.home-path:hover'), ' border-color: rgb(var(--home-path-line) / 68%); background: var(--card-2); ');
+  assert.match(rule('.home-path'), /background:\s*linear-gradient\(145deg, rgb\(var\(--home-path-line\) \/ 13%\), transparent 8rem\),\s*var\(--card\);/);
+  assert.match(rule('.home-path:hover'), /background:\s*linear-gradient\(145deg, rgb\(var\(--home-path-line\) \/ 19%\), transparent 8\.5rem\),\s*var\(--card-2\);/);
+  assert.match(rule('.home-path:hover'), /border-color: rgb\(var\(--home-path-line\) \/ 68%\);/);
+  assert.doesNotMatch(rule('.home-path') + rule('.home-path:hover'), /transform/);
   assert.match(rule('.home-path::before'), /height: 4px;\s*background: rgb\(var\(--home-path-line\)\);/);
+  // Every card and era tile icon is measured at the wash's first stop, where it is strongest.
+  const share = (selector) => Number(rule(selector).match(/linear-gradient\(145deg, rgb\(var\(--home-path-line\) \/ (\d+)%/)[1]) / 100;
+  for (const [surface, channel] of [...CATEGORY_CARDS.map(([card, line]) => [card, line]), ...ERA_TILES.map(([, tile, line]) => [tile, line])]) {
+    assert.deepEqual(SURFACES[surface], { layer: channel, fraction: share('.home-path'), on: '--card', css: `${channel} at 13% over the card` });
+    assert.deepEqual(SURFACES[`${surface} on hover`],
+      { layer: channel, fraction: share('.home-path:hover'), on: '--card-2', css: `${channel} at 19% over the raised card` });
+  }
 });
 
 test('every category card icon is measured on its own tint, so its colour cannot dim unnoticed', () => {

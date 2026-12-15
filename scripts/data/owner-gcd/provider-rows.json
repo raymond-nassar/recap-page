@@ -1,0 +1,58 @@
+{
+  "note": "Comics the metadata provider lists without a cover, date or credits, given a release date and credits from a pinned Grand Comics Database record in issues.json. This file holds no database data of its own: each row names its record and the read of the comic's own marvel.com page that found no cover address. See scripts/lib/provider-gcd-details.mjs.",
+  "approvedBy": "raymond-nassar",
+  "approvedAt": "2026-12-14",
+  "decisions": [
+    "gcd=new_route_tonight",
+    "credits=main_story",
+    "no_cover=note_without_cover",
+    "label=none"
+  ],
+  "rows": [
+    {
+      "listId": "adam-warlock-reading-order",
+      "sourcePosition": 168,
+      "issueId": 23490,
+      "gcdIssueUrl": "https://www.comics.org/issue/54629/",
+      "retrievedAt": "2026-12-15",
+      "coverRead": {
+        "url": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "retrievedAt": "2026-12-15T03:20:55.441Z",
+        "status": 200,
+        "finalUrl": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "bodySha256": "85a6e6e605e20aedb419542b0165b6303e31fd702a3a1f3318ed42439ed933ed",
+        "coverAddress": null
+      }
+    },
+    {
+      "listId": "thanos-reading-order",
+      "sourcePosition": 176,
+      "issueId": 23490,
+      "gcdIssueUrl": "https://www.comics.org/issue/54629/",
+      "retrievedAt": "2026-12-15",
+      "coverRead": {
+        "url": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "retrievedAt": "2026-12-15T03:20:55.441Z",
+        "status": 200,
+        "finalUrl": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "bodySha256": "85a6e6e605e20aedb419542b0165b6303e31fd702a3a1f3318ed42439ed933ed",
+        "coverAddress": null
+      }
+    },
+    {
+      "listId": "jim-starlins-cosmic-saga",
+      "sourcePosition": 152,
+      "issueId": 23490,
+      "gcdIssueUrl": "https://www.comics.org/issue/54629/",
+      "retrievedAt": "2026-12-15",
+      "coverRead": {
+        "url": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "retrievedAt": "2026-12-15T03:20:55.441Z",
+        "status": 200,
+        "finalUrl": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "bodySha256": "85a6e6e605e20aedb419542b0165b6303e31fd702a3a1f3318ed42439ed933ed",
+        "coverAddress": null
+      }
+    }
+  ]
+}

@@ -292,6 +292,39 @@
           "pencils": "Delio Diaz (credited); Ario Anindito (credited)"
         }
       ]
+    },
+    {
+      "gcdIssueId": 54629,
+      "url": "https://www.comics.org/issue/54629/",
+      "apiUrl": "https://www.comics.org/api/issue/54629/?format=json",
+      "retrievedAt": "2026-12-15",
+      "seriesName": "Warlock Chronicles (1993 series)",
+      "number": "8",
+      "onSaleDate": "1993-12-07",
+      "sequences": [
+        {
+          "sequenceNumber": 0,
+          "type": "cover",
+          "script": "None",
+          "pencils": "Tom Raney (signed as Raney)"
+        },
+        {
+          "sequenceNumber": 1,
+          "type": "comic story",
+          "script": "Jim Starlin (credited) (writer & creator)",
+          "pencils": "Andy Smith (credited)"
+        },
+        {
+          "sequenceNumber": 2,
+          "type": "comic story",
+          "script": "Clive Barker (credited); Fred Burke (credited); Frank Lovece (credited)",
+          "pencils": "?"
+        }
+      ],
+      "creditSequences": [
+        0,
+        1
+      ]
     }
   ]
 }

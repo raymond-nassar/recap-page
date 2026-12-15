@@ -117,7 +117,8 @@ test('historical review reconstruction preserves other changes and current appro
     'guardians-of-the-galaxy-before-the-last-annihilation', 'spider-man-and-madelyne-pryor-before-dark-web',
     'spider-man-before-gang-war',
     'infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage', 'siege-of-darkness',
-    'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro', 'avengers-by-kurt-busiek'];
+    'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro', 'avengers-by-kurt-busiek',
+    'hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid', 'thor-by-jason-aaron'];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,

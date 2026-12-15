@@ -409,7 +409,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Avengers (1963) #284 <!-- mrt:source-occurrence=366 -->](https://www.marvel.com/comics/issue/7157/avengers_1963_284)
 - [ ] [Avengers (1963) #285 <!-- mrt:source-occurrence=367 -->](https://www.marvel.com/comics/issue/7158/avengers_1963_285)
 - [ ] [Avengers Annual (1967) #16 <!-- mrt:source-occurrence=368 -->](https://www.marvel.com/comics/issue/6930/avengers_annual_1967_16)
-- [ ] Marvel Graphic Novel (1982) #27 <!-- mrt:source-occurrence=369 -->
+- [ ] [Marvel Graphic Novel (1982) #27 <!-- mrt:source-occurrence=369 -->](https://www.marvelcomicsapp.com/viewer/36975)
 - [ ] [The X-Men Vs. the Avengers (1987) #1 <!-- mrt:source-occurrence=370 -->](https://www.marvel.com/comics/issue/42807/the_x-men_vs_the_avengers_1987_1)
 - [ ] [The X-Men Vs. the Avengers (1987) #2 <!-- mrt:source-occurrence=371 -->](https://www.marvel.com/comics/issue/42808/the_x-men_vs_the_avengers_1987_2)
 - [ ] [The X-Men Vs. the Avengers (1987) #3 <!-- mrt:source-occurrence=372 -->](https://www.marvel.com/comics/issue/42809/the_x-men_vs_the_avengers_1987_3)

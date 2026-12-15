@@ -1592,10 +1592,10 @@ export function publishingAgeGroups(stories) {
 // on Home. `route` is explicit rather than inferred from `key`: current categories lead to shelves,
 // while a later overlapping category must have its own route without changing canonical placement.
 const shelfCategory = (key) => (stories) => shelfStories(stories, key);
-const typeCategory = (type) => (stories) => (Array.isArray(stories) ? stories : [])
+const listCategory = (matches) => (stories) => (Array.isArray(stories) ? stories : [])
   .filter((story) => {
     const lists = Array.isArray(story?.lists) ? story.lists : [];
-    return lists.length > 0 && lists.every((list) => list?.type === type);
+    return lists.length > 0 && lists.every(matches);
   });
 
 // Genres browse what a list is like rather than where it is filed (#1060). MCU Prep companions
@@ -1717,7 +1717,7 @@ export const HOME_CATEGORIES = [
     icon: 'E714',
     tier: 'primary',
     description: 'Comics to read alongside the Marvel movies and streaming series.',
-    select: typeCategory('screen-companion'),
+    select: listCategory((list) => list?.type === 'screen-companion'),
   },
   {
     key: STORY_TYPES_ROUTE,
@@ -1760,7 +1760,7 @@ export const HOME_CATEGORIES = [
     icon: 'creator',
     tier: 'secondary',
     kind: 'creator-index',
-    select: typeCategory('creator-run'),
+    select: listCategory(isCreatorBrowseList),
   },
 ];
 
@@ -2135,4 +2135,9 @@ export function catalogEntries(lists) {
     name: null,
     lists: [list],
   }));
+}
+
+export function isCreatorBrowseList(list) {
+  // Claremont stays on its current shelf but also needs to be discoverable by writer.
+  return list?.type === 'creator-run' || list?.id === 'xmen-claremont-era';
 }

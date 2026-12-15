@@ -125,9 +125,10 @@ test('every shipped order keeps its own editorial description', async () => {
 
 // The Grand Comics Database's data is CC BY-SA 4.0, and share-alike follows it wherever it is
 // copied. LICENSE carves out each file or folder that holds it by name, so a copy anywhere else
-// would sit under the MIT grant while saying nothing about it. The markers are the ones the owner
-// route writes: a mapping supplement's gcd-issue source, a payload item's owner-gcd-supplement kind
-// and a pinned issue record with its on-sale date, a shape the collected-editions check inputs share.
+// would sit under the MIT grant while saying nothing about it. The markers are the ones the routes
+// write: a mapping supplement's gcd-issue source, a payload item's owner-gcd-supplement or
+// provider-gcd-supplement kind and a pinned issue record with its on-sale date, a shape the
+// collected-editions check inputs share.
 // A comics.org page address on its own is a citation, which reading lists carry freely.
 function gcdMarkers(value, found = new Set()) {
   if (Array.isArray(value)) {
@@ -135,6 +136,7 @@ function gcdMarkers(value, found = new Set()) {
   } else if (value && typeof value === 'object') {
     if (value.kind === 'gcd-issue') found.add('gcd-issue source');
     if (value.metadataSourceKind === 'owner-gcd-supplement') found.add('owner-gcd-supplement item');
+    if (value.metadataSourceKind === 'provider-gcd-supplement') found.add('provider-gcd-supplement item');
     if (Number.isInteger(value.gcdIssueId) && 'onSaleDate' in value) found.add('dated GCD issue record');
     for (const entry of Object.values(value)) gcdMarkers(entry, found);
   }

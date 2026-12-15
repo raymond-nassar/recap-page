@@ -2,27 +2,37 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 import { resolvedPlaceholderDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
-import { PUBLISHED_CORRECTION_ROUTES, preparePublishedCorrection } from '../scripts/lib/published-corrections.mjs';
+import {
+  PUBLISHED_CORRECTION_ROUTES, assertApprovedForApply, preparePublishedCorrection, publishedChecklistInput,
+} from '../scripts/lib/published-corrections.mjs';
 
 // The published files every plan pins were last written before the corrections, at this commit.
 const PRE_IMAGE_COMMIT = '8add843a352b48b0d69810fc211715f3fb31c5bc';
+const MOON_KNIGHT = 'moon-knight-reading-order';
+const EIGHTIES = 'the-55-best-marvel-comics-of-the-1980s';
+// The two Emperor Doom insertions were planned from the state just before their rebuild.
+const PRE_IMAGE_COMMITS = { [MOON_KNIGHT]: 'a1faecb723be1ac1417d80d766c918b767f8b83f', [EIGHTIES]: 'a1faecb723be1ac1417d80d766c918b767f8b83f' };
 const AOA = 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order';
 const GENERATED_AT = '2026-12-09T00:00:00.000Z';
-const preImage = (file) => execFileSync('git', ['show', `${PRE_IMAGE_COMMIT}:${file}`], { maxBuffer: 64 * 1024 * 1024 });
+const preImage = (file, commit = PRE_IMAGE_COMMIT) => execFileSync('git', ['show', `${commit}:${file}`], { maxBuffer: 64 * 1024 * 1024 });
 const loadPlan = async (id) => JSON.parse(await readFile(PUBLISHED_CORRECTION_ROUTES[id].plan, 'utf8'));
 const cacheFor = (id) => path.join(path.dirname(PUBLISHED_CORRECTION_ROUTES[id].plan), 'metadata-cache');
+const mappingBytes = (id) => readFileSync(path.join('scripts', 'data', 'cbh-mappings', `${id}.json`));
 
 function inputFor(id, plan) {
+  const commit = PRE_IMAGE_COMMITS[id];
   return {
-    payloadBytes: preImage(plan.payloadFile),
-    checklistBytes: preImage(plan.checklistFile),
+    payloadBytes: preImage(plan.payloadFile, commit),
+    checklistBytes: preImage(plan.checklistFile, commit),
     plan,
     route: PUBLISHED_CORRECTION_ROUTES[id],
     metadataCacheDir: cacheFor(id),
     generatedAt: GENERATED_AT,
+    serviceMappingBytes: PUBLISHED_CORRECTION_ROUTES[id].serviceViewers ? mappingBytes(id) : null,
   };
 }
 
@@ -41,6 +51,8 @@ test('each published correction reproduces its approved count and vector from th
     'wolverine-reading-order': [1272, '374388a57a60586b711ae6829a194c20137ef24e3a73b55001aa8ac23900f74d'],
     'wolverine-best-of': [71, 'c55b8c4e03d317028d802f95779610e560c09cd77763b6f42171e6c39c641792'],
     'xmen-claremont-era': [258, '79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3'],
+    [MOON_KNIGHT]: [383, '440852e43c95a4f87e72572a43ea5c694d857bd7dc1151deb5808caeab1d87c7'],
+    [EIGHTIES]: [189, '64297dc1b05ca3144fe7723a23eae98c153ed3ef1a555ac062ba7f52372f4df7'],
   };
   assert.deepEqual(Object.keys(PUBLISHED_CORRECTION_ROUTES).sort(), Object.keys(expected).sort());
   for (const [id, [count, vector]] of Object.entries(expected)) {
@@ -126,4 +138,84 @@ test('published corrections refuse a stale pre-image', async () => {
   await assert.rejects(preparePublishedCorrection({
     ...input, checklistBytes: Buffer.concat([input.checklistBytes, Buffer.from('\n')]),
   }), /Stale published checklist bytes/);
+});
+
+test('the Emperor Doom insertions add only the app viewer row, with each list\'s own section', async () => {
+  for (const [id, at, section] of [
+    [MOON_KNIGHT, 94, 'Marvel Graphic Novel (1982) #27: Emperor Doom'],
+    [EIGHTIES, 97, 'Year: 1987; Issues: OGN'],
+  ]) {
+    const plan = await loadPlan(id);
+    const input = inputFor(id, plan);
+    const published = JSON.parse(input.payloadBytes.toString('utf8'));
+    const { payload } = await preparePublishedCorrection(input);
+    assert.deepEqual(payload.items.filter((_, index) => index !== at), published.items, id);
+    assert.deepEqual(payload.items[at], {
+      issueId: -8000000000036975, appViewer: '36975', title: 'Marvel Graphic Novel (1982) #27', number: '27',
+      url: 'https://www.marvelcomicsapp.com/viewer/36975', seriesId: null, seriesName: null, onSale: null, mu: null,
+      digitalId: null, cover: null, description: null, pageCount: null, creators: [], collectedIn: section,
+    }, id);
+  }
+});
+
+test('an app-only insertion is bound to its route, derived key and reviewed mapping, never a provider receipt', async () => {
+  const row = (p) => p.operations[0].rows[0];
+  const other = (p) => Object.assign(row(p), {
+    appViewer: '36976', issueId: -8000000000036976, url: 'https://www.marvelcomicsapp.com/viewer/36976',
+  });
+  await assert.rejects(preparePublishedCorrection(await tampered(MOON_KNIGHT, other)), /route does not allow/);
+  await assert.rejects(preparePublishedCorrection(await tampered(MOON_KNIGHT, (p) => {
+    row(p).issueId = -8000000000036976;
+  })), /key or address/);
+  await assert.rejects(preparePublishedCorrection(await tampered(MOON_KNIGHT, (p) => {
+    row(p).providerLookup = { url: 'https://marvel.emreparker.com/v1/issues/1', status: 404 };
+  })), /cannot claim a provider providerLookup/);
+  await assert.rejects(preparePublishedCorrection(await tampered(EIGHTIES, (p) => {
+    row(p).sourcePosition = 111;
+  })), /reviewed mapping row/);
+  const plan = await loadPlan(MOON_KNIGHT);
+  await assert.rejects(preparePublishedCorrection({
+    ...inputFor(MOON_KNIGHT, plan), serviceMappingBytes: Buffer.concat([mappingBytes(MOON_KNIGHT), Buffer.from(' ')]),
+  }), /reviewed mapping bytes differ/);
+  const unscoped = await tampered(MOON_KNIGHT, () => {});
+  await assert.rejects(preparePublishedCorrection({
+    ...unscoped, route: { ...unscoped.route, serviceViewers: undefined },
+  }), /cannot be an app-only comic here/);
+});
+
+test('an app-only correction must write exactly the authored checklist and wait for its review', async () => {
+  await assert.rejects(preparePublishedCorrection(await tampered(EIGHTIES, (p) => {
+    p.approved.checklistSha256 = '0'.repeat(64);
+  })), /different approved checklist/);
+  const both = await tampered(EIGHTIES, (p) => {
+    p.approved.checklistSha256 = '0'.repeat(64);
+  });
+  await assert.rejects(preparePublishedCorrection({
+    ...both, route: { ...both.route, checklistSha256: '0'.repeat(64) },
+  }), /approved authored checklist/);
+
+  for (const id of [MOON_KNIGHT, EIGHTIES]) {
+    const approved = await loadPlan(id);
+    assert.equal(approved.approved.decision, 'approved', id);
+    assert.doesNotThrow(() => assertApprovedForApply(approved), id);
+    const pending = { ...approved, approved: { ...approved.approved, decision: 'pending-independent-review' } };
+    assert.throws(() => assertApprovedForApply(pending), /not approved/);
+    const missing = { ...approved, approved: { ...approved.approved } };
+    delete missing.approved.decision;
+    assert.throws(() => assertApprovedForApply(missing), /not approved/);
+  }
+  assert.doesNotThrow(() => assertApprovedForApply({ id: 'wolverine-best-of', approved: { decision: 'approved' } }));
+});
+
+test('an already authored checklist is accepted only as the exact approved insertion over the pre-image', async () => {
+  const plan = await loadPlan(MOON_KNIGHT);
+  const pre = preImage(plan.checklistFile, PRE_IMAGE_COMMITS[MOON_KNIGHT]);
+  assert.equal(publishedChecklistInput(plan, pre).authored, false);
+  const { checklist } = await preparePublishedCorrection(inputFor(MOON_KNIGHT, plan));
+  const lifted = publishedChecklistInput(plan, Buffer.from(checklist.replace(/\n/g, '\r\n')));
+  assert.equal(lifted.authored, true);
+  assert.equal(lifted.checklistBytes.toString('utf8'), pre.toString('utf8').replace(/\r\n/g, '\n'));
+  assert.throws(() => publishedChecklistInput(plan, Buffer.from(`${checklist}\n`)), /Stale published checklist bytes/);
+  const wolverine = await loadPlan('wolverine-best-of');
+  assert.throws(() => publishedChecklistInput(wolverine, Buffer.from(checklist)), /Stale published checklist bytes/);
 });

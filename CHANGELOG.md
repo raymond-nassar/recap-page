@@ -13,6 +13,106 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 ## Unreleased
 
+## 5.4.0
+
+### What's new for readers
+
+- The Modern Timeline shows your next stop at the top, with its number, how much you've read,
+  and a button that takes you there. Stops are numbered and show your progress. If you're new,
+  Home points you to the Modern Timeline.
+- When you finish a reading list, you get one place to start reading, three picks if you liked
+  the list, and a way back to the Timeline. Lists outside the Timeline show reading suggestions
+  instead of saying there's no next Timeline stop.
+- Comic buttons now say what they do: Open in Marvel app, Find on Marvel Comics,
+  Mark read and go next, and Skip for now. You can undo a skip or see the comics you've
+  skipped. Source links are easier to tap, and keyboard hints no longer appear on touch screens.
+- There are 34 new reading lists. Twenty-one lead up to Modern Timeline events, including
+  Before the Fall and Hercules before Chaos War. Four follow creators: Thor by Jason Aaron,
+  Hulk by Peter David, Jim Starlin’s Cosmic Saga, and Fantastic Four by Mark Waid. The other
+  nine are The Infinity Gauntlet, Infinity War, Infinity Crusade, Maximum Carnage, Siege of
+  Darkness, Over the Edge, Age of Apocalypse, Heroes Reborn (1996), and Avengers by Kurt
+  Busiek. King in Black now
+  includes its Venom chapters, and Absolute Carnage starts with the last two comics of its
+  build-up. Before the Fall includes X-Men: Hellfire Gala (2023) #1 and its Last Rites
+  Infinity Comic. Hercules before Chaos War includes Assault on New Olympus Prologue
+  One-Shot (2009) #1. The Age of Apocalypse list includes one more comic.
+- The Emma Frost and Hope Summers lists now include X-Men: Hellfire Gala (2023) #1, which used
+  to show as a missing comic. If you saved either list, it updates the next time you open
+  the app, and any read mark, note, or rating you recorded for the missing comic moves to
+  the named comic.
+- Explore takes you straight to the sections on Home. Look for it in the sidebar on a
+  computer or at the top of More on a phone. Marvel Ages comes before Genres, completed
+  lists are in your Library, and the Timeline's jump and filter controls are under Filters.
+- Messages about importing and adding reading lists say what went wrong in plain words,
+  including naming the comic when a new list clashes with one you've saved. Comic search
+  messages are clearer too, with technical details under Show details.
+- Buttons, cards, and icons look more alike, dates are easier to read, and a list's preview
+  still names its source. On phones, the logo takes up less room and comic rows are shorter,
+  with unused rating and note actions tucked away. The reading notice goes away after you
+  first open a comic. The Theme setting's text has more room, and a comic's cover no longer
+  slips under the bottom bar on a phone turned on its side.
+
+### Saved data and upgrading
+
+Your saved lists, progress, notes, ratings, and backups carry forward from 5.3.0. You don't
+need to export, reinstall, or redo anything for this update.
+
+The Emma Frost and Hope Summers correction is automatic. If both lists have information for
+the missing comic that matches or appears in only one list, it combines. If you've saved
+different information, such as two different read dates, both stay exactly as they are until
+you clear the differences. A backup from before the update still restores, and the
+app makes the same correction after restoring it.
+
+This update uses the same saved-data and backup formats as 5.3.0. In a reading-data test, 5.3.0
+could still read both corrected lists and what was saved for that comic. We haven't tested
+reinstalling an older copy of the app.
+
+### Release scope
+
+This is a compatible minor release. Reading data remains schema 4, the complete backup
+remains format 1, and storage keys and the import-draft format are unchanged. The catalog
+grows from 475 to 509 lists, with none removed.
+
+The merged records are [#1820](https://github.com/raymond-nassar/recap-page/pull/1820) and
+[#1824](https://github.com/raymond-nassar/recap-page/pull/1824) (Modern Timeline lead-ups and
+Venom chapters), [#1836](https://github.com/raymond-nassar/recap-page/pull/1836) (completed
+source positions, final names, and saved Hellfire Gala correction),
+[#1843](https://github.com/raymond-nassar/recap-page/pull/1843) (eight Marvel Ages guides and
+Avengers by Kurt Busiek), [#1819](https://github.com/raymond-nassar/recap-page/pull/1819)
+(Home, Explore, and reading interface), [#1828](https://github.com/raymond-nassar/recap-page/pull/1828)
+(completion suggestions for lists outside the Timeline),
+[#1845](https://github.com/raymond-nassar/recap-page/pull/1845) (Timeline, completion, and comic
+actions), [#1840](https://github.com/raymond-nassar/recap-page/pull/1840) (sideways phone cover
+and test reliability), [#1841](https://github.com/raymond-nassar/recap-page/pull/1841)
+(retired Marvel Unlimited messages), [#1842](https://github.com/raymond-nassar/recap-page/pull/1842)
+(plainer import and saved-list messages), and [#1848](https://github.com/raymond-nassar/recap-page/pull/1848)
+(Sinister Bloodlines in Age of Apocalypse).
+
+After you add a comic by hand, the confirmation no longer mentions availability. Marvel
+Unlimited reading has ended, so the app no longer shows whether you could read a comic
+there.
+
+The project website shows a sample reading list before you start the demo, puts the store
+buttons near the top, has a smaller phone menu, and keeps text readable in light, dark and
+high-contrast settings. The guided demo starts correctly again
+([#1812](https://github.com/raymond-nassar/recap-page/pull/1812)).
+
+The iPhone and iPad build uses the iOS 27 SDK; that build change does not change how the
+app looks or works ([#1816](https://github.com/raymond-nassar/recap-page/pull/1816)).
+Store screenshots for 5.3.0, linter tooling, and the Android build tool were also updated
+([#1811](https://github.com/raymond-nassar/recap-page/pull/1811),
+[#1825](https://github.com/raymond-nassar/recap-page/pull/1825), and
+[#1826](https://github.com/raymond-nassar/recap-page/pull/1826)). The documentation changes
+for [#1844](https://github.com/raymond-nassar/recap-page/issues/1844) update button names,
+not the app.
+
+The Node 20 tests have more time to finish, and Dependabot can propose updates for the browser test
+tools. See [#1846](https://github.com/raymond-nassar/recap-page/pull/1846).
+
+This record prepares shared app version 5.4.0 and Windows package version 5.4.0.0.
+Android and iOS build numbers, exact packages, channel availability, and publication
+approvals are separate.
+
 ## 5.3.0
 
 ### What's new for readers

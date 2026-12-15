@@ -96,7 +96,7 @@ test('Grand Comics Database credits are read without their printing annotations'
   assert.throws(() => gcdCreditNames('Someone (credited'), /Unbalanced/);
   assert.throws(() => gcdCreditNames('Someone [as X'), /Unbalanced/);
   const file = loadGcdRecords();
-  assert.equal(file.records.length, 12);
+  assert.equal(file.records.length, 13);
   assert.throws(() => validateGcdRecords({ ...file, license: 'CC BY 4.0' }));
   const bad = structuredClone(file);
   bad.records[0].sequences[0].type = 'text story';
