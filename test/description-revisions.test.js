@@ -149,6 +149,8 @@ const CREATOR_LISTS = new Set([
   'hawkeye-by-matt-fraction', 'new-x-men-by-grant-morrison', 'daredevil-by-brian-michael-bendis',
   // The owner approved copy naming the writer whose Avengers run these two lead-ups read, on 2026-12-12.
   'avengers-before-infinity', 'avengers-time-runs-out',
+  // The 5.4.0 creator runs, each about its own writer's run.
+  'hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid', 'thor-by-jason-aaron',
 ]);
 // Named in descriptions before #1715 but credited in no list's writers field.
 const UNCREDITED_CREATORS = ['Walt Simonson', 'Kelly Thompson', 'Marv Wolfman', 'Tom Taylor', 'Mariko Tamaki',

@@ -425,18 +425,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 511 pinned reading-order payloads under
-[`src/data/`](../src/data): 505 active visible catalog files, two active internal parents,
+There are 515 pinned reading-order payloads under
+[`src/data/`](../src/data): 509 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 507 active files hold
-41,708 issue records covering 22,004 distinct tracked identities. The visible files hold 40,318 of those records;
+discovery but stay readable for saved lists and offline copies. The 511 active files hold
+42,174 issue records covering 22,012 distinct tracked identities. The visible files hold 40,784 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 507 active payloads, 34,397
-records carry a cover URL and 32,199 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 511 active payloads, 34,861
+records carry a cover URL and 32,648 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1214,10 +1214,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:15512-15563`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:15606-15657`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:25290-25427`.
+`src/data/catalog.json:25447-25584`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -5136,7 +5136,7 @@ provider requests. Every other row in those guides is unchanged. This work is Pa
 The metadata provider lists Warlock Chronicles (1993) #8 (issue 23490) with no cover, release
 date or credits. On December 14, 2026 the owner chose to give it a release date and credits from
 the Grand Comics Database, crediting only its main story. The Adam Warlock guide (source position
-168) and the Thanos guide (source position 176) now show a release date of December 7, 1993 and
+168), the Thanos guide (176) and Jim Starlin’s Cosmic Saga (152) show a release date of December 7, 1993 and
 credit Jim Starlin (writer), Andy Smith (penciler) and Tom Raney (cover artist). The comic's
 description reads "Its release date and credits come from the Grand Comics Database, shared under
 a Creative Commons license." It carries no label, and each list shows the linked Grand Comics
@@ -5154,7 +5154,7 @@ Database credit.
 - Its series and Marvel Unlimited fields stay exactly as the provider recorded them. The comic is
   not counted as checked by hand, and the list's gap counts are unchanged.
 - Only the two published rows and Jim Starlin's creator list, at its source position 152, are
-  approved. The creator list's row is added with that list. Incredible Hulk Annual (1976) #17
-  remains a recorded gap in every list.
-- The payloads of both guides are now named outside the MIT grant in LICENSE. The binding,
+  approved. The creator list's row keeps its provider's refusal and has no series. Incredible Hulk
+  Annual (1976) #17 remains a recorded gap in every list.
+- The payloads of all three lists are now named outside the MIT grant in LICENSE. The binding,
   `scripts/data/owner-gcd/provider-rows.json`, holds no database data of its own.

@@ -1,0 +1,3679 @@
+{
+  "id": "thor-by-jason-aaron",
+  "name": "Thor by Jason Aaron",
+  "description": "Thor faces a killer who hunts gods. Later, Jane Foster lifts the hammer as the realms head toward war.",
+  "source": "https://www.comicbookherald.com/thor-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-15T03:47:56.474Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 123,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 44198,
+      "title": "Thor: God of Thunder (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/44198/thor_god_of_thunder_2012_1",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2012-11-14T00:00:00+0000",
+      "mu": "2013-05-13T00:00:00+0000",
+      "digitalId": 27993,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/51646f6c2a712",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 44206,
+      "title": "Thor: God of Thunder (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/44206/thor_god_of_thunder_2012_2",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2012-11-28T00:00:00+0000",
+      "mu": "2013-05-27T00:00:00+0000",
+      "digitalId": 28079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/59f8af4d33d8c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 45371,
+      "title": "Thor: God of Thunder (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/45371/thor_god_of_thunder_2012_3",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "mu": "2013-06-24T13:46:16+0000",
+      "digitalId": 28080,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/04/59f8bfc6c79ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46502,
+      "title": "Thor: God of Thunder (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/46502/thor_god_of_thunder_2012_4",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-01-09T00:00:00+0000",
+      "mu": "2013-07-08T00:00:00+0000",
+      "digitalId": 28081,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/59f8c5e6bbcf2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46504,
+      "title": "Thor: God of Thunder (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/46504/thor_god_of_thunder_2012_5",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-02-20T00:00:00+0000",
+      "mu": "2013-08-19T00:00:00+0000",
+      "digitalId": 28417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/57855964e3488",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46506,
+      "title": "Thor: God of Thunder (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/46506/thor_god_of_thunder_2012_6",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-03-13T00:00:00+0000",
+      "mu": "2013-09-09T00:00:00+0000",
+      "digitalId": 28771,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/51412ad89f0bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46507,
+      "title": "Thor: God of Thunder (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/46507/thor_god_of_thunder_2012_7",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-04-10T00:00:00+0000",
+      "mu": "2013-10-14T00:00:00+0000",
+      "digitalId": 29235,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/59f8d5e91ce93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46508,
+      "title": "Thor: God of Thunder (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/46508/thor_god_of_thunder_2012_8",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-05-08T00:00:00+0000",
+      "mu": "2013-11-11T00:00:41+0000",
+      "digitalId": 29437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/59f8dcfba2daa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46509,
+      "title": "Thor: God of Thunder (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/46509/thor_god_of_thunder_2012_9",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-06-12T00:00:00+0000",
+      "mu": "2013-12-09T00:00:00+0000",
+      "digitalId": 29438,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/51acc5657cd9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46510,
+      "title": "Thor: God of Thunder (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/46510/thor_god_of_thunder_2012_10",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-07-17T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30494,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/51d72a892b71d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46511,
+      "title": "Thor: God of Thunder (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/46511/thor_god_of_thunder_2012_11",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-08-14T00:00:00+0000",
+      "mu": "2014-02-10T00:00:00+0000",
+      "digitalId": 31050,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/51fa84bf351fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46512,
+      "title": "Thor: God of Thunder (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/46512/thor_god_of_thunder_2012_12",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5213907407d18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46513,
+      "title": "Thor: God of Thunder (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/46513/thor_god_of_thunder_2012_13",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-09-18T00:00:00+0000",
+      "mu": "2014-03-24T00:00:00+0000",
+      "digitalId": 31503,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/522f481281347",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46514,
+      "title": "Thor: God of Thunder (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/46514/thor_god_of_thunder_2012_14",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-10-09T00:00:00+0000",
+      "mu": "2014-04-14T00:00:00+0000",
+      "digitalId": 31676,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/524ae7ee792a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46515,
+      "title": "Thor: God of Thunder (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/46515/thor_god_of_thunder_2012_15",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-11-13T00:00:00+0000",
+      "mu": "2014-05-12T00:00:00+0000",
+      "digitalId": 31988,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/527954ee1a927",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47766,
+      "title": "Thor: God of Thunder (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/47766/thor_god_of_thunder_2012_16",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32473,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/52a780e83895c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47767,
+      "title": "Thor: God of Thunder (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/47767/thor_god_of_thunder_2012_17",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-01-15T00:00:00+0000",
+      "mu": "2014-07-14T00:00:00+0000",
+      "digitalId": 32833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/52cee718957c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47781,
+      "title": "Thor: God of Thunder (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/47781/thor_god_of_thunder_2012_18",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/52ded9d028f2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48850,
+      "title": "Thor: God of Thunder (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48850/thor_god_of_thunder_2012_19",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-02-12T00:00:00+0000",
+      "mu": "2014-02-12T00:00:00+0000",
+      "digitalId": 33013,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5785593210af1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48851,
+      "title": "Thor: God of Thunder (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48851/thor_god_of_thunder_2012_20",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-03-19T00:00:00+0000",
+      "mu": "2014-09-15T00:00:00+0000",
+      "digitalId": 33362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/531de54f3a658",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48852,
+      "title": "Thor: God of Thunder (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/48852/thor_god_of_thunder_2012_21",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-04-16T00:00:00+0000",
+      "mu": "2014-10-20T00:00:00+0000",
+      "digitalId": 33559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/534bf1522de65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48853,
+      "title": "Thor: God of Thunder (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/48853/thor_god_of_thunder_2012_22",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-05-21T00:00:00+0000",
+      "mu": "2014-05-21T00:00:00+0000",
+      "digitalId": 33890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/536d0382b89ba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeehyung Lee",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48854,
+      "title": "Thor: God of Thunder (2012) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/48854/thor_god_of_thunder_2012_23",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-22T00:00:00+0000",
+      "digitalId": 33868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5397101deb912",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Agustin Alessio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48855,
+      "title": "Thor: God of Thunder (2012) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/48855/thor_god_of_thunder_2012_24",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-07-02T00:00:00+0000",
+      "mu": "2015-01-05T00:00:00+0000",
+      "digitalId": 34150,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/70/53adb1e3b0b91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Agustin Alessio",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48856,
+      "title": "Thor: God of Thunder (2012) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/48856/thor_god_of_thunder_2012_25",
+      "seriesId": 16729,
+      "seriesName": "Thor: God of Thunder (2012 - 2014)",
+      "onSale": "2014-09-17T00:00:00+0000",
+      "mu": "2015-03-23T00:00:00+0000",
+      "digitalId": 34786,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/541206ebb3461",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50888,
+      "title": "Original Sin (2014) #5.1",
+      "number": "5.1",
+      "url": "https://www.marvel.com/comics/issue/50888/original_sin_2014_5.1",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-09T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/53b2dcc52316c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50892,
+      "title": "Original Sin (2014) #5.2",
+      "number": "5.2",
+      "url": "https://www.marvel.com/comics/issue/50892/original_sin_2014_5.2",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34271,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/53c433b501e9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50926,
+      "title": "Original Sin (2014) #5.3",
+      "number": "5.3",
+      "url": "https://www.marvel.com/comics/issue/50926/original_sin_2014_5.3",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-06T00:00:00+0000",
+      "mu": "2015-02-02T00:00:00+0000",
+      "digitalId": 34652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/53d7ed270a097",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50927,
+      "title": "Original Sin (2014) #5.4",
+      "number": "5.4",
+      "url": "https://www.marvel.com/comics/issue/50927/original_sin_2014_5.4",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/53f7acaf77dd7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50928,
+      "title": "Original Sin (2014) #5.5",
+      "number": "5.5",
+      "url": "https://www.marvel.com/comics/issue/50928/original_sin_2014_5.5",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-09-17T00:00:00+0000",
+      "mu": "2015-03-23T00:00:00+0000",
+      "digitalId": 34655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/5411fe3a07b1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49491,
+      "title": "Original Sin (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/49491/original_sin_2014_1",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-05-07T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 33799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/53679929d330f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49498,
+      "title": "Original Sin (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/49498/original_sin_2014_2",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-05-21T00:00:00+0000",
+      "mu": "2014-11-17T00:00:00+0000",
+      "digitalId": 33970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/536d1a03d9287",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49505,
+      "title": "Original Sin (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/49505/original_sin_2014_3",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-06-04T00:00:00+0000",
+      "mu": "2014-12-08T00:00:00+0000",
+      "digitalId": 33833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/5388e50407113",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49512,
+      "title": "Original Sin (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/49512/original_sin_2014_4",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-15T00:00:00+0000",
+      "digitalId": 33896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5395df6268a3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49518,
+      "title": "Original Sin (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/49518/original_sin_2014_5",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-02T00:00:00+0000",
+      "mu": "2015-05-06T00:00:00+0000",
+      "digitalId": 34253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/53ad9d15a0019",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 49522,
+      "title": "Original Sin (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/49522/original_sin_2014_6",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/53bc0f07d3bba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49526,
+      "title": "Original Sin (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/49526/original_sin_2014_7",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-08-13T00:00:00+0000",
+      "mu": "2015-02-09T00:00:00+0000",
+      "digitalId": 34677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/53e11ee069ce0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49530,
+      "title": "Original Sin (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/49530/original_sin_2014_8",
+      "seriesId": 18681,
+      "seriesName": "Original Sin (2014)",
+      "onSale": "2014-09-03T00:00:00+0000",
+      "mu": "2015-03-02T00:00:00+0000",
+      "digitalId": 34719,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/55142ce66d72f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": []
+    },
+    {
+      "issueId": 50970,
+      "title": "Thor (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50970/thor_2014_1",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2014-10-01T00:00:00+0000",
+      "mu": "2015-04-06T00:00:00+0000",
+      "digitalId": 34966,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5ec67face2640",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51061,
+      "title": "Thor (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/51061/thor_2014_2",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2014-11-12T00:00:00+0000",
+      "mu": "2015-05-11T00:00:00+0000",
+      "digitalId": 35414,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5ec680342a906",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52812,
+      "title": "Thor (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/52812/thor_2014_3",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2014-12-10T00:00:00+0000",
+      "mu": "2015-06-08T00:00:00+0000",
+      "digitalId": 35841,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5ec680462e0c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52814,
+      "title": "Thor (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/52814/thor_2014_4",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2015-01-28T00:00:00+0000",
+      "mu": "2015-07-27T00:00:00+0000",
+      "digitalId": 36382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5ec67ef6b07c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52816,
+      "title": "Thor (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/52816/thor_2014_5",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2015-02-11T00:00:00+0000",
+      "mu": "2015-08-17T00:00:00+0000",
+      "digitalId": 36691,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/5ec6803d07122",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52821,
+      "title": "Thor Annual (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/52821/thor_annual_2015_1",
+      "seriesId": 19762,
+      "seriesName": "Thor Annual (2015)",
+      "onSale": "2015-02-25T00:00:00+0000",
+      "mu": "2015-08-31T00:00:00+0000",
+      "digitalId": 36756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/54e79a8e2b8a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rafael Albuquerque",
+          "role": "penciler"
+        },
+        {
+          "name": "Cm Punk",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Noelle Stevenson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52818,
+      "title": "Thor (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/52818/thor_2014_6",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2015-03-11T00:00:00+0000",
+      "mu": "2015-09-14T00:00:00+0000",
+      "digitalId": 36937,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5ec6e8691159d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52819,
+      "title": "Thor (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/52819/thor_2014_7",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2015-04-15T00:00:00+0000",
+      "mu": "2015-10-19T00:00:00+0000",
+      "digitalId": 37672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5ec6e87b05d60",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52820,
+      "title": "Thor (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/52820/thor_2014_8",
+      "seriesId": 19759,
+      "seriesName": "Thor (2014 - 2015)",
+      "onSale": "2015-05-13T00:00:00+0000",
+      "mu": "2015-11-16T00:00:00+0000",
+      "digitalId": 38267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/5ec6e8729a796",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52824,
+      "title": "Thors (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/52824/thors_2015_1",
+      "seriesId": 19765,
+      "seriesName": "Thors (2015)",
+      "onSale": "2015-06-17T00:00:00+0000",
+      "mu": "2015-12-14T00:00:00+0000",
+      "digitalId": 38895,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/566f23b569512",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52825,
+      "title": "Thors (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/52825/thors_2015_2",
+      "seriesId": 19765,
+      "seriesName": "Thors (2015)",
+      "onSale": "2015-07-29T00:00:00+0000",
+      "mu": "2016-01-25T00:00:00+0000",
+      "digitalId": 39441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/55aea7266ad73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52826,
+      "title": "Thors (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/52826/thors_2015_3",
+      "seriesId": 19765,
+      "seriesName": "Thors (2015)",
+      "onSale": "2015-09-02T00:00:00+0000",
+      "mu": "2016-03-07T00:00:00+0000",
+      "digitalId": 39853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/55e44a0737aa1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52827,
+      "title": "Thors (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/52827/thors_2015_4",
+      "seriesId": 19765,
+      "seriesName": "Thors (2015)",
+      "onSale": "2015-11-11T00:00:00+0000",
+      "mu": "2016-05-16T00:00:00+0000",
+      "digitalId": 40472,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5640d5ebc40a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55786,
+      "title": "Mighty Thor (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/55786/mighty_thor_2015_1",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2015-11-18T00:00:00+0000",
+      "mu": "2016-05-16T00:00:00+0000",
+      "digitalId": 40354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/564ca85300754",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55788,
+      "title": "Mighty Thor (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/55788/mighty_thor_2015_2",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2015-12-16T00:00:00+0000",
+      "mu": "2016-06-20T00:00:00+0000",
+      "digitalId": 40687,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5654d60b315b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55790,
+      "title": "Mighty Thor (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/55790/mighty_thor_2015_3",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-01-13T00:00:00+0000",
+      "mu": "2016-07-11T00:00:00+0000",
+      "digitalId": 40857,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/567ac35c27b8b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55791,
+      "title": "Mighty Thor (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/55791/mighty_thor_2015_4",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-02-17T00:00:00+0000",
+      "mu": "2016-08-22T00:00:00+0000",
+      "digitalId": 41189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/56bb68396147c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55792,
+      "title": "Mighty Thor (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/55792/mighty_thor_2015_5",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-03-09T00:00:00+0000",
+      "mu": "2016-09-12T00:00:00+0000",
+      "digitalId": 41364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/04/56d9b78fafaf6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55793,
+      "title": "Mighty Thor (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/55793/mighty_thor_2015_6",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-04-20T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 41896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/570ea5cdcb9ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafa Garres",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55794,
+      "title": "Mighty Thor (2015) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/55794/mighty_thor_2015_7",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-05-25T00:00:00+0000",
+      "mu": "2016-11-28T00:00:00+0000",
+      "digitalId": 39618,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/57362f49bcfe1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55795,
+      "title": "Mighty Thor (2015) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/55795/mighty_thor_2015_8",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-06-22T00:00:00+0000",
+      "mu": "2016-12-26T00:00:00+0000",
+      "digitalId": 41800,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5757320d607fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55796,
+      "title": "Mighty Thor (2015) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/55796/mighty_thor_2015_9",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-07-27T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 42121,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/579242154fcf2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55797,
+      "title": "Mighty Thor (2015) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/55797/mighty_thor_2015_10",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-08-17T00:00:00+0000",
+      "mu": "2017-02-20T00:00:00+0000",
+      "digitalId": 42305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/57a8baae856b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55798,
+      "title": "Mighty Thor (2015) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/55798/mighty_thor_2015_11",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-09-21T00:00:00+0000",
+      "mu": "2017-03-27T00:00:00+0000",
+      "digitalId": 42670,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/57d2c5575ee38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55799,
+      "title": "Mighty Thor (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/55799/mighty_thor_2015_12",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/57fe4f0111747",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55800,
+      "title": "Mighty Thor (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/55800/mighty_thor_2015_13",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-11-23T00:00:00+0000",
+      "mu": "2017-05-29T00:00:00+0000",
+      "digitalId": 43245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5820d430b03b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55801,
+      "title": "Mighty Thor (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/55801/mighty_thor_2015_14",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/584b10abed69b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55802,
+      "title": "Mighty Thor (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/55802/mighty_thor_2015_15",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/586ebba55a2e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55803,
+      "title": "Mighty Thor (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/55803/mighty_thor_2015_16",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44086,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/589deab91001f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61012,
+      "title": "Mighty Thor (2015) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/61012/mighty_thor_2015_17",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44297,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/58bf2b81235fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61013,
+      "title": "Mighty Thor (2015) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/61013/mighty_thor_2015_18",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-04-26T00:00:00+0000",
+      "digitalId": 44558,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58f7a3423ac55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61718,
+      "title": "The Unworthy Thor (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61718/the_unworthy_thor_2016_1",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2016-11-02T00:00:00+0000",
+      "mu": "2017-05-08T00:00:00+0000",
+      "digitalId": 43180,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5804f628f039a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61719,
+      "title": "The Unworthy Thor (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61719/the_unworthy_thor_2016_2",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2016-12-07T00:00:00+0000",
+      "mu": "2017-06-12T00:00:00+0000",
+      "digitalId": 43492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/583defbd3a23c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61720,
+      "title": "The Unworthy Thor (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61720/the_unworthy_thor_2016_3",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2017-01-04T00:00:00+0000",
+      "mu": "2017-07-10T00:00:00+0000",
+      "digitalId": 43861,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/585c29cea40ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Sook",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61721,
+      "title": "The Unworthy Thor (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61721/the_unworthy_thor_2016_4",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2017-02-08T00:00:00+0000",
+      "mu": "2017-08-14T00:00:00+0000",
+      "digitalId": 44046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5890ed5dbd1b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61722,
+      "title": "The Unworthy Thor (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61722/the_unworthy_thor_2016_5",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44326,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/58cbfd08511c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Pascal Alixe",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61014,
+      "title": "Mighty Thor (2015) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/61014/mighty_thor_2015_19",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-05-17T00:00:00+0000",
+      "mu": "2017-05-17T00:00:00+0000",
+      "digitalId": 44761,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/59121fd0439dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61015,
+      "title": "Mighty Thor (2015) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/61015/mighty_thor_2015_20",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5941aa9719d4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61016,
+      "title": "Mighty Thor (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/61016/mighty_thor_2015_21",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45280,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5967f3becb5b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61017,
+      "title": "Mighty Thor (2015) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/61017/mighty_thor_2015_22",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45475,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/597bbc160d2d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61018,
+      "title": "Mighty Thor (2015) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/61018/mighty_thor_2015_23",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2018-04-02T00:00:00+0000",
+      "digitalId": 45757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/59c2899d93f14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63967,
+      "title": "Generations: The Unworthy Thor & The Mighty Thor (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/63967/generations_the_unworthy_thor_the_mighty_thor_2017_1",
+      "seriesId": 24811,
+      "seriesName": "Generations: The Unworthy Thor & The Mighty Thor (2017)",
+      "onSale": "2017-08-23T00:00:00+0000",
+      "mu": "2018-02-26T00:00:00+0000",
+      "digitalId": 45428,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/5988dfcb28d53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64931,
+      "title": "Mighty Thor (2015) #700",
+      "number": "700",
+      "url": "https://www.marvel.com/comics/issue/64931/mighty_thor_2015_700",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-10-18T00:00:00+0000",
+      "mu": "2018-04-23T00:00:00+0000",
+      "digitalId": 46070,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/59dfddbb049bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Andrew Maclean",
+          "role": "cover artist"
+        },
+        {
+          "name": "Becky Cloonan",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Harren",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Burnham",
+          "role": "penciler"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Das Pastoras",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jill Thompson",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65086,
+      "title": "Mighty Thor (2015) #701",
+      "number": "701",
+      "url": "https://www.marvel.com/comics/issue/65086/mighty_thor_2015_701",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-11-15T00:00:00+0000",
+      "mu": "2018-05-21T00:00:00+0000",
+      "digitalId": 46397,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/5a034b51253fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "James Harren",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65293,
+      "title": "Mighty Thor (2015) #702",
+      "number": "702",
+      "url": "https://www.marvel.com/comics/issue/65293/mighty_thor_2015_702",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-12-20T00:00:00+0000",
+      "mu": "2018-06-25T00:00:00+0000",
+      "digitalId": 46807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5a3172aa937f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65917,
+      "title": "Mighty Thor (2015) #703",
+      "number": "703",
+      "url": "https://www.marvel.com/comics/issue/65917/mighty_thor_2015_703",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-01-17T00:00:00+0000",
+      "mu": "2018-07-23T00:00:00+0000",
+      "digitalId": 47103,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5a56681a30d9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66288,
+      "title": "Mighty Thor (2015) #704",
+      "number": "704",
+      "url": "https://www.marvel.com/comics/issue/66288/mighty_thor_2015_704",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-02-21T00:00:00+0000",
+      "mu": "2018-08-27T00:00:00+0000",
+      "digitalId": 47340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/20/5a84848024984",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66546,
+      "title": "Mighty Thor (2015) #705",
+      "number": "705",
+      "url": "https://www.marvel.com/comics/issue/66546/mighty_thor_2015_705",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-03-21T00:00:00+0000",
+      "mu": "2018-09-24T00:43:00+0000",
+      "digitalId": 47586,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5aa960c4c5e01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66851,
+      "title": "Mighty Thor (2015) #706",
+      "number": "706",
+      "url": "https://www.marvel.com/comics/issue/66851/mighty_thor_2015_706",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5ad7b086c5043",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67528,
+      "title": "Mighty Thor: At the Gates of Valhalla (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67528/mighty_thor_at_the_gates_of_valhalla_2018_1",
+      "seriesId": 24347,
+      "seriesName": "Mighty Thor: At the Gates of Valhalla (2018)",
+      "onSale": "2018-05-16T00:00:00+0000",
+      "mu": "2018-11-19T00:00:00+0000",
+      "digitalId": 47980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5af36a7ec325e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jen Bartel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ramon Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64417,
+      "title": "Marvel Legacy (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/64417/marvel_legacy_2017_1",
+      "seriesId": 23456,
+      "seriesName": "Marvel Legacy (2017)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2018-04-02T00:00:00+0000",
+      "digitalId": 45709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/59c281f4d6414",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Nowlan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69920,
+      "title": "Thor (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/69920/thor_2018_1",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-06-13T00:00:00+0000",
+      "mu": "2018-12-17T00:00:00+0000",
+      "digitalId": 48288,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5b17070d826eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69922,
+      "title": "Thor (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/69922/thor_2018_2",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-06-27T00:00:00+0000",
+      "mu": "2018-12-31T00:00:00+0000",
+      "digitalId": 48289,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/5b2c17100e1ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69925,
+      "title": "Thor (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/69925/thor_2018_3",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-07-18T00:00:00+0000",
+      "mu": "2019-01-21T00:00:00+0000",
+      "digitalId": 48602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5b4672dd3f19e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "James Harren",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69926,
+      "title": "Thor (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/69926/thor_2018_4",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-08-15T00:00:00+0000",
+      "mu": "2019-02-18T00:00:00+0000",
+      "digitalId": 48878,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5b6c82d424cb9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69927,
+      "title": "Thor (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/69927/thor_2018_5",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-09-19T00:00:00+0000",
+      "mu": "2019-03-25T00:00:00+0000",
+      "digitalId": 49190,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/5b999ac4ccc5a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "cover artist"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69928,
+      "title": "Thor (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/69928/thor_2018_6",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-10-17T00:00:00+0000",
+      "mu": "2019-04-22T00:00:00+0000",
+      "digitalId": 49530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5bbe666ad5a96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "cover artist"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67002,
+      "title": "Avengers (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67002/avengers_2018_1",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-05-02T00:00:00+0000",
+      "mu": "2018-11-05T00:00:00+0000",
+      "digitalId": 47926,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/5af0aacb41ae3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67311,
+      "title": "Avengers (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/67311/avengers_2018_2",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-05-16T00:00:00+0000",
+      "mu": "2018-11-19T00:00:00+0000",
+      "digitalId": 47972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5af369f557bc4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67756,
+      "title": "Avengers (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/67756/avengers_2018_3",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-06-20T00:00:00+0000",
+      "mu": "2018-12-24T00:00:00+0000",
+      "digitalId": 48299,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5b21858921f2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67760,
+      "title": "Avengers (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/67760/avengers_2018_4",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-07-04T00:00:00+0000",
+      "mu": "2019-01-07T00:00:00+0000",
+      "digitalId": 48535,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/5b3408c32920e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67762,
+      "title": "Avengers (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67762/avengers_2018_5",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-07-18T00:00:00+0000",
+      "mu": "2019-01-21T00:00:00+0000",
+      "digitalId": 48536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/5b4674595743e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67763,
+      "title": "Avengers (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/67763/avengers_2018_6",
+      "seriesId": 24229,
+      "seriesName": "Avengers (2018 - 2023)",
+      "onSale": "2018-08-22T00:00:00+0000",
+      "mu": "2019-02-25T00:00:00+0000",
+      "digitalId": 48863,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/5b748e48ef477",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66475,
+      "title": "Free Comic Book Day (Avengers) (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/66475/free_comic_book_day_avengers_2018_1",
+      "seriesId": 25688,
+      "seriesName": "Free Comic Book Day (Avengers) (2018)",
+      "onSale": "2018-05-05T00:00:00+0000",
+      "mu": "2020-03-03T17:39:00+0000",
+      "digitalId": 47543,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/604007a5321f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerry Alanguilan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69929,
+      "title": "Thor (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/69929/thor_2018_7",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2019-05-20T00:00:00+0000",
+      "digitalId": 49768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/30/5be370a010e32",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tony Moore",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69930,
+      "title": "Thor (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/69930/thor_2018_8",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2018-12-19T00:00:00+0000",
+      "mu": "2019-06-24T00:00:00+0000",
+      "digitalId": 50093,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5c12b4e9393c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69931,
+      "title": "Thor (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/69931/thor_2018_9",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-01-09T00:00:00+0000",
+      "mu": "2019-07-15T00:00:00+0000",
+      "digitalId": 50387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5c2f6b164ea37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69932,
+      "title": "Thor (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/69932/thor_2018_10",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-02-13T00:00:00+0000",
+      "mu": "2019-08-19T00:00:00+0000",
+      "digitalId": 50623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5c5c58822376d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69933,
+      "title": "Thor (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/69933/thor_2018_11",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-03-20T00:00:00+0000",
+      "mu": "2019-09-23T00:00:00+0000",
+      "digitalId": 50959,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5c881a44ac87b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Garbett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71271,
+      "title": "War of the Realms (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/71271/war_of_the_realms_2019_1",
+      "seriesId": 25991,
+      "seriesName": "War of the Realms (2019)",
+      "onSale": "2019-04-03T00:00:00+0000",
+      "mu": "2019-10-07T00:00:00+0000",
+      "digitalId": 51104,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5c9bfb02a9cb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71273,
+      "title": "War of the Realms (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/71273/war_of_the_realms_2019_2",
+      "seriesId": 25991,
+      "seriesName": "War of the Realms (2019)",
+      "onSale": "2019-04-17T00:00:00+0000",
+      "mu": "2019-10-21T00:00:00+0000",
+      "digitalId": 51105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5cacf763291b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71274,
+      "title": "War of the Realms (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71274/war_of_the_realms_2019_3",
+      "seriesId": 25991,
+      "seriesName": "War of the Realms (2019)",
+      "onSale": "2019-05-01T00:00:00+0000",
+      "mu": "2019-11-04T00:00:00+0000",
+      "digitalId": 51379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5cc2096883e3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71275,
+      "title": "War of the Realms (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/71275/war_of_the_realms_2019_4",
+      "seriesId": 25991,
+      "seriesName": "War of the Realms (2019)",
+      "onSale": "2019-05-15T00:00:00+0000",
+      "mu": "2019-11-18T00:00:00+0000",
+      "digitalId": 51380,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5cd470cabf760",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71276,
+      "title": "War of the Realms (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/71276/war_of_the_realms_2019_5",
+      "seriesId": 25991,
+      "seriesName": "War of the Realms (2019)",
+      "onSale": "2019-06-05T00:00:00+0000",
+      "mu": "2019-12-09T00:00:00+0000",
+      "digitalId": 51695,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5cf18c1a3992f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71277,
+      "title": "War of the Realms (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/71277/war_of_the_realms_2019_6",
+      "seriesId": 25991,
+      "seriesName": "War of the Realms (2019)",
+      "onSale": "2019-06-26T00:00:00+0000",
+      "mu": "2019-12-30T00:00:00+0000",
+      "digitalId": 51696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d08f3fc31186",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arthur Adams",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74814,
+      "title": "War Of The Realms Omega (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74814/war_of_the_realms_omega_2019_1",
+      "seriesId": 26914,
+      "seriesName": "War Of The Realms Omega (2019)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 51910,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5d1bc2f118f51",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Daniel Kibblesmith",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69934,
+      "title": "Thor (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/69934/thor_2018_12",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-04-17T00:00:00+0000",
+      "mu": "2019-10-21T00:00:00+0000",
+      "digitalId": 51156,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/5cacf425bade7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70791,
+      "title": "Thor (2018) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/70791/thor_2018_13",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-05-29T00:00:00+0000",
+      "mu": "2019-12-02T00:00:00+0000",
+      "digitalId": 51434,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5ce403265e78e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70792,
+      "title": "Thor (2018) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/70792/thor_2018_14",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-06-26T00:00:00+0000",
+      "mu": "2019-12-30T00:00:00+0000",
+      "digitalId": 51756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5d08f373e179b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Hepburn",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70793,
+      "title": "Thor (2018) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/70793/thor_2018_15",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 51962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5d1bc2e968168",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70794,
+      "title": "Thor (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/70794/thor_2018_16",
+      "seriesId": 24308,
+      "seriesName": "Thor (2018 - 2019)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52412,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5d5d4c3e97cd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78577,
+      "title": "King Thor (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/78577/king_thor_2019_1",
+      "seriesId": 27997,
+      "seriesName": "King Thor (2019)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52531,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/5d72a28867a68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 79407,
+      "title": "King Thor (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/79407/king_thor_2019_2",
+      "seriesId": 27997,
+      "seriesName": "King Thor (2019)",
+      "onSale": "2019-10-23T00:00:00+0000",
+      "mu": "2020-04-27T00:00:00+0000",
+      "digitalId": 52694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/5da4ca693ffa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 79408,
+      "title": "King Thor (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/79408/king_thor_2019_3",
+      "seriesId": 27997,
+      "seriesName": "King Thor (2019)",
+      "onSale": "2019-11-20T00:00:00+0000",
+      "mu": "2020-05-25T00:00:00+0000",
+      "digitalId": 53003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5dc98abb1011d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Das Pastoras",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 79409,
+      "title": "King Thor (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/79409/king_thor_2019_4",
+      "seriesId": 27997,
+      "seriesName": "King Thor (2019)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2019-12-18T00:00:00+0000",
+      "digitalId": 53265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5defb237c964e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Andrea Sorrentino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriel Hernandez Walta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Burnham",
+          "role": "penciler"
+        },
+        {
+          "name": "Esad Ribic",
+          "role": "penciler"
+        },
+        {
+          "name": "Nicholas Pitarra",
+          "role": "penciler"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

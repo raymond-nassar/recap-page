@@ -51,6 +51,12 @@ import { beforeDeadpoolAdditionsPayloadText } from './helpers/deadpool-additions
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// A creator run reads one section of a guide's page, so it shares the guide's address. It came
+// after the guide's frozen packet, so that packet is checked against the library without it. The
+// same four are the only later guides Moon Knight's renewed review excludes.
+const laterCreatorRunIds = Object.freeze(['hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid',
+  'thor-by-jason-aaron']);
+const withoutLaterCreatorRuns = (lists) => lists.filter((entry) => !laterCreatorRunIds.includes(entry.id));
 const abominationCandidateId = 'abomination-reading-order';
 const candidateId = 'white-tiger-ava-ayala';
 const blackPantherCandidateId = 'black-panther-reading-order';
@@ -1820,7 +1826,7 @@ test('Fantastic Four settles issue 324 with exact identities and availability ex
   assert.doesNotThrow(() => validateFrozenPacket(packet, {
     expectedId: id,
     inventoryRecord,
-    catalogEntries: manifest.lists,
+    catalogEntries: withoutLaterCreatorRuns(manifest.lists),
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
@@ -3594,7 +3600,7 @@ test('Hulk settles every reviewed source position without substituting excluded 
   assert.doesNotThrow(() => validateFrozenPacket(packet, {
     expectedId: hulkCandidateId,
     inventoryRecord: record,
-    catalogEntries: manifest.lists,
+    catalogEntries: withoutLaterCreatorRuns(manifest.lists),
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
@@ -3883,7 +3889,8 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   // The Emperor Doom review (session 167f203f) renewed this approval against the whole current
   // library, later guides included, so the report is rebuilt from that library rather than replayed.
   const currentReport = await buildLiveReportForMapping(
-    path.join(root, `scripts/data/cbh-mappings/${moonKnightCandidateId}.json`), [], { excludedOrderIds: [] },
+    path.join(root, `scripts/data/cbh-mappings/${moonKnightCandidateId}.json`), [],
+    { excludedOrderIds: laterCreatorRunIds },
   );
 
   assert.equal(record.deliveryStatus, 'shipped');
@@ -4030,7 +4037,8 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
     packet,
     mapping,
     report,
-    currentLibraryDigest: libraryDigestExcludingOrders(reviewedLibrary, [moonKnightCandidateId]),
+    currentLibraryDigest: libraryDigestExcludingOrders(reviewedLibrary,
+      [moonKnightCandidateId, ...laterCreatorRunIds]),
     expectedOrderIds: report.comparisons.map((comparison) => comparison.orderId),
   }));
 });

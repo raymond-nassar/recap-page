@@ -38,6 +38,21 @@
         "bodySha256": "85a6e6e605e20aedb419542b0165b6303e31fd702a3a1f3318ed42439ed933ed",
         "coverAddress": null
       }
+    },
+    {
+      "listId": "jim-starlins-cosmic-saga",
+      "sourcePosition": 152,
+      "issueId": 23490,
+      "gcdIssueUrl": "https://www.comics.org/issue/54629/",
+      "retrievedAt": "2026-12-15",
+      "coverRead": {
+        "url": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "retrievedAt": "2026-12-15T03:20:55.441Z",
+        "status": 200,
+        "finalUrl": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+        "bodySha256": "85a6e6e605e20aedb419542b0165b6303e31fd702a3a1f3318ed42439ed933ed",
+        "coverAddress": null
+      }
     }
   ]
 }

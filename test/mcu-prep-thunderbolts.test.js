@@ -441,6 +441,13 @@ test('Thunderbolts preserves frozen approval and rechecks the complete current v
   assert.deepEqual(current.comparisons.find((entry) => entry.orderId === 'captain-america-by-ed-brubaker').sharedIds,
     brubakerRow.sharedIds);
   laterGuidePartials.push(['captain-america-by-ed-brubaker', brubakerRow.sharedCount]);
+  // Peter David's Hulk run is likewise a later curated guide, approved in 5.4.0 with its own review.
+  const hulkRow = (await readJson('scripts/data/curated-source-ledgers/hulk-by-peter-david.json'))
+    .relationshipReview.report.comparisons.find((entry) => entry.orderId === id);
+  assert.equal(hulkRow.relationship, 'partial');
+  assert.deepEqual(current.comparisons.find((entry) => entry.orderId === 'hulk-by-peter-david').sharedIds,
+    hulkRow.sharedIds);
+  laterGuidePartials.push(['hulk-by-peter-david', hulkRow.sharedCount]);
   // #1594: the Road's six reviewed Thunderbolts comics are read in Avengers: Standoff instead, which
   // still shares every one of them.
   const roadRow = (await readJson('scripts/data/cbh-overlaps/road-to-secret-empire.json')).comparisons

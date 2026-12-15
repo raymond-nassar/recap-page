@@ -36,7 +36,8 @@ dates and credits in scripts/data/owner-gcd/issues.json,
 scripts/data/owner-mappings/avengers-armageddon.json,
 scripts/data/curated-source-ledgers/chip-zdarsky-reading-list.json,
 src/data/avengers_armageddon.json, src/data/chip_zdarsky_reading_list.json,
-src/data/adam_warlock_reading_order.json and src/data/thanos_reading_order.json.
+src/data/adam_warlock_reading_order.json, src/data/thanos_reading_order.json and
+src/data/jim_starlins_cosmic_saga.json.
 Those files are adaptations of Grand Comics
 Database data (https://www.comics.org/) licensed under Creative Commons
 Attribution-ShareAlike 4.0 International:

@@ -191,10 +191,20 @@ test('Namor binds the include-later relationship review and gap-delta plan appro
     packet, mapping, report, currentLibraryDigest: report.libraryDigest,
     expectedOrderIds: report.comparisons.map((row) => row.orderId),
   }));
-  // The include-later scope compares Namor with every other order in the live library.
+  // The include-later scope compares Namor with every other order in the live library. The 5.4.0
+  // creator runs arrived after this review, so each carries its own reviewed comparison with Namor.
+  const laterCreatorRunIds = [
+    'hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid', 'thor-by-jason-aaron',
+  ];
+  for (const laterId of laterCreatorRunIds) {
+    const later = await readJson(`scripts/data/curated-source-ledgers/${laterId}.json`);
+    assert.ok(later.relationshipReview.report.comparisons.some((row) => row.orderId === id),
+      `${laterId} compares itself with Namor`);
+  }
   const library = await loadLiveLibrarySnapshot();
   assert.deepEqual(report.comparisons.map((row) => row.orderId).sort(),
-    library.lists.map((row) => row.id).filter((peer) => peer !== id).sort());
+    library.lists.map((row) => row.id)
+      .filter((peer) => peer !== id && !laterCreatorRunIds.includes(peer)).sort());
   const ledgerDir = `scripts/data/cbh-source-ledgers/${id}-identity-correction-v1`;
   const { planDigest, ...plan } = await readJson(`${ledgerDir}/gap-delta-plan.json`);
   assert.equal(planDigest, 'b75c4ee12ce5fe567c45f6f19674fc3e913405fbdc069adeec249649f200b666');

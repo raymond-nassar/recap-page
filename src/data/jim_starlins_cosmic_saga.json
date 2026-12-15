@@ -1,0 +1,4774 @@
+{
+  "id": "jim-starlins-cosmic-saga",
+  "name": "Jim Starlin’s Cosmic Saga",
+  "description": "Follow Adam Warlock and Thanos from their early clashes through Infinity Gauntlet, Infinity War, and Infinity Crusade.",
+  "source": "https://www.comicbookherald.com/adam-warlock-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-15T03:09:30.040Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 145,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 22130,
+      "title": "Strange Tales (1951) #178",
+      "number": "178",
+      "url": "https://www.marvel.com/comics/issue/22130/strange_tales_1951_178",
+      "seriesId": 2076,
+      "seriesName": "Strange Tales (1951 - 1968)",
+      "onSale": "1975-02-01T00:00:00+0000",
+      "mu": "1975-02-01T00:00:00+0000",
+      "digitalId": 19529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/50b4317b11278",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22131,
+      "title": "Strange Tales (1951) #179",
+      "number": "179",
+      "url": "https://www.marvel.com/comics/issue/22131/strange_tales_1951_179",
+      "seriesId": 2076,
+      "seriesName": "Strange Tales (1951 - 1968)",
+      "onSale": "1975-04-01T00:00:00+0000",
+      "mu": "1975-04-01T00:00:00+0000",
+      "digitalId": 19533,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/50/50adc5b1c31a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 22132,
+      "title": "Strange Tales (1951) #180",
+      "number": "180",
+      "url": "https://www.marvel.com/comics/issue/22132/strange_tales_1951_180",
+      "seriesId": 2076,
+      "seriesName": "Strange Tales (1951 - 1968)",
+      "onSale": "1975-06-01T00:00:00+0000",
+      "mu": "1975-06-01T00:00:00+0000",
+      "digitalId": 19530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/50adc4bce466b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alan Weiss",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 50905,
+      "title": "Strange Tales (1951) #181",
+      "number": "181",
+      "url": "https://www.marvel.com/comics/issue/50905/strange_tales_1951_181",
+      "seriesId": 2076,
+      "seriesName": "Strange Tales (1951 - 1968)",
+      "onSale": "1975-08-01T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 34294,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/56940faf8b5ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11972,
+      "title": "Warlock (1972) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/11972/warlock_1972_9",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1975-10-01T00:00:00+0000",
+      "mu": "1975-10-01T00:00:00+0000",
+      "digitalId": 19639,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/50adbec800d4f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Leialoha",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11959,
+      "title": "Warlock (1972) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/11959/warlock_1972_10",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1975-12-01T00:00:00+0000",
+      "mu": "1975-12-01T00:00:00+0000",
+      "digitalId": 19640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/50adbd166cf45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Leialoha",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11960,
+      "title": "Warlock (1972) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/11960/warlock_1972_11",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1976-02-01T00:00:00+0000",
+      "mu": "1976-02-01T00:00:00+0000",
+      "digitalId": 19642,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5c9d0d561acfc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Leialoha",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 11961,
+      "title": "Warlock (1972) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/11961/warlock_1972_12",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1976-04-01T00:00:00+0000",
+      "mu": "1976-04-01T00:00:00+0000",
+      "digitalId": 19644,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/50b42c0fecac4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Leialoha",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11962,
+      "title": "Warlock (1972) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/11962/warlock_1972_13",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1976-06-01T00:00:00+0000",
+      "mu": "1976-06-01T00:00:00+0000",
+      "digitalId": 19645,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/5c9d1c8010512",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Leialoha",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11963,
+      "title": "Warlock (1972) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/11963/warlock_1972_14",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1976-08-01T00:00:00+0000",
+      "mu": "1976-08-01T00:00:00+0000",
+      "digitalId": 19646,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5c9d22ab970f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Leialoha",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 11964,
+      "title": "Warlock (1972) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/11964/warlock_1972_15",
+      "seriesId": 2091,
+      "seriesName": "Warlock (1972 - 1976)",
+      "onSale": "1976-11-01T00:00:00+0000",
+      "mu": "1976-11-01T00:00:00+0000",
+      "digitalId": 19647,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5c9d29256c960",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 6943,
+      "title": "Avengers Annual (1967) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/6943/avengers_annual_1967_7",
+      "seriesId": 1988,
+      "seriesName": "Avengers Annual (1967 - 1994)",
+      "onSale": "1977-01-07T00:00:00+0000",
+      "mu": "2013-08-20T14:34:16+0000",
+      "digitalId": 19365,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/5a218838a8075",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Josef Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 47961,
+      "title": "Marvel Two-in-One Annual (1976) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/47961/marvel_two-in-one_annual_1976_2",
+      "seriesId": 18135,
+      "seriesName": "Marvel Two-in-One Annual (1976)",
+      "onSale": "1977-04-06T00:00:00+0000",
+      "mu": "2017-01-17T10:25:00+0000",
+      "digitalId": 29620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5877fd5600bbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 15169,
+      "title": "Silver Surfer (1987) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/15169/silver_surfer_1987_34",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "1990-02-01T00:00:00+0000",
+      "digitalId": 3154,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/5c92865415542",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15170,
+      "title": "Silver Surfer (1987) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/15170/silver_surfer_1987_35",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-03-01T00:00:00+0000",
+      "mu": "1990-03-01T00:00:00+0000",
+      "digitalId": 6869,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5c92943c670f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15171,
+      "title": "Silver Surfer (1987) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/15171/silver_surfer_1987_36",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-04-01T00:00:00+0000",
+      "mu": "1990-04-01T00:00:00+0000",
+      "digitalId": 6870,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5c929b3d89d2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15172,
+      "title": "Silver Surfer (1987) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/15172/silver_surfer_1987_37",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-05-01T00:00:00+0000",
+      "mu": "1990-05-01T00:00:00+0000",
+      "digitalId": 6871,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/5c92a41780006",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15173,
+      "title": "Silver Surfer (1987) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/15173/silver_surfer_1987_38",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-06-01T00:00:00+0000",
+      "mu": "1990-06-01T00:00:00+0000",
+      "digitalId": 6872,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5c92a53d96b40",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15176,
+      "title": "Silver Surfer (1987) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/15176/silver_surfer_1987_40",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "1990-08-01T00:00:00+0000",
+      "digitalId": 48720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b2d5d4506fa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15180,
+      "title": "Silver Surfer (1987) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/15180/silver_surfer_1987_44",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1990-12-01T00:00:00+0000",
+      "mu": "1990-12-01T00:00:00+0000",
+      "digitalId": 48724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5b2d5e4e10875",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15181,
+      "title": "Silver Surfer (1987) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/15181/silver_surfer_1987_45",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-01-01T00:00:00+0000",
+      "mu": "1991-01-01T00:00:00+0000",
+      "digitalId": 48725,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b2d5e8f55037",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15182,
+      "title": "Silver Surfer (1987) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/15182/silver_surfer_1987_46",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-02-01T00:00:00+0000",
+      "mu": "1991-02-01T00:00:00+0000",
+      "digitalId": 48726,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5b2d5ed587d4f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15183,
+      "title": "Silver Surfer (1987) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/15183/silver_surfer_1987_47",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-03-01T00:00:00+0000",
+      "mu": "1991-03-01T00:00:00+0000",
+      "digitalId": 48727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/5b2d5f398b8df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15184,
+      "title": "Silver Surfer (1987) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/15184/silver_surfer_1987_48",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-04-01T00:00:00+0000",
+      "mu": "1991-04-01T00:00:00+0000",
+      "digitalId": 48728,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5b2d5f86c4be7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15185,
+      "title": "Silver Surfer (1987) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/15185/silver_surfer_1987_49",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-05-01T00:00:00+0000",
+      "mu": "1991-05-01T00:00:00+0000",
+      "digitalId": 48729,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/00/5b2d5fcc6cacd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15187,
+      "title": "Silver Surfer (1987) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/15187/silver_surfer_1987_50",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-06-01T00:00:00+0000",
+      "mu": "1991-06-01T00:00:00+0000",
+      "digitalId": 48730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/5b2d601852913",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15188,
+      "title": "Silver Surfer (1987) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/15188/silver_surfer_1987_51",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-07-01T00:00:00+0000",
+      "mu": "1991-07-01T00:00:00+0000",
+      "digitalId": 44893,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5b2d605d95c9f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15189,
+      "title": "Silver Surfer (1987) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/15189/silver_surfer_1987_52",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 45351,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b2d60b849b26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15190,
+      "title": "Silver Surfer (1987) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/15190/silver_surfer_1987_53",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 45352,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/5b2d610c07446",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15191,
+      "title": "Silver Surfer (1987) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/15191/silver_surfer_1987_54",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "1991-09-01T00:00:00+0000",
+      "digitalId": 45353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5b2d61552c3d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15192,
+      "title": "Silver Surfer (1987) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/15192/silver_surfer_1987_55",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "1991-09-01T00:00:00+0000",
+      "digitalId": 45354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5b2d619bb27b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15193,
+      "title": "Silver Surfer (1987) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/15193/silver_surfer_1987_56",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 45355,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5b2d6218d3aab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gavin Curtis",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15194,
+      "title": "Silver Surfer (1987) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/15194/silver_surfer_1987_57",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 45356,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b2d626287e4b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Brock",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15195,
+      "title": "Silver Surfer (1987) #58",
+      "number": "58",
+      "url": "https://www.marvel.com/comics/issue/15195/silver_surfer_1987_58",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 45357,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b2d6462b92cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15196,
+      "title": "Silver Surfer (1987) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/15196/silver_surfer_1987_59",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-11-15T00:00:00+0000",
+      "mu": "1991-11-15T00:00:00+0000",
+      "digitalId": 45358,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5b2d64fd8aa86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Witherby",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15198,
+      "title": "Silver Surfer (1987) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/15198/silver_surfer_1987_60",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1991-12-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32045,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/582379cfd44c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Jim Sanders",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11448,
+      "title": "Thanos Quest (1990) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/11448/thanos_quest_1990_1",
+      "seriesId": 2081,
+      "seriesName": "Thanos Quest (1990)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "1990-08-01T00:00:00+0000",
+      "digitalId": 1286,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/51f6a1e6d0128",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Beatty",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11449,
+      "title": "Thanos Quest (1990) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/11449/thanos_quest_1990_2",
+      "seriesId": 2081,
+      "seriesName": "Thanos Quest (1990)",
+      "onSale": "1990-11-01T00:00:00+0000",
+      "mu": "1990-11-01T00:00:00+0000",
+      "digitalId": 7114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/51f6a1f505402",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Beatty",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9286,
+      "title": "Infinity Gauntlet (1991) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/9286/infinity_gauntlet_1991_1",
+      "seriesId": 2023,
+      "seriesName": "Infinity Gauntlet (1991)",
+      "onSale": "1991-07-01T00:00:00+0000",
+      "mu": "1991-07-01T00:00:00+0000",
+      "digitalId": 2017,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51f6911ce3cc3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9287,
+      "title": "Infinity Gauntlet (1991) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/9287/infinity_gauntlet_1991_2",
+      "seriesId": 2023,
+      "seriesName": "Infinity Gauntlet (1991)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 3361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/51f691126c221",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9288,
+      "title": "Infinity Gauntlet (1991) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/9288/infinity_gauntlet_1991_3",
+      "seriesId": 2023,
+      "seriesName": "Infinity Gauntlet (1991)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "1991-09-01T00:00:00+0000",
+      "digitalId": 3362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/51f691085d7fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9289,
+      "title": "Infinity Gauntlet (1991) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/9289/infinity_gauntlet_1991_4",
+      "seriesId": 2023,
+      "seriesName": "Infinity Gauntlet (1991)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 3363,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/51f690fbd05fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bruce Solotoff",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9290,
+      "title": "Infinity Gauntlet (1991) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/9290/infinity_gauntlet_1991_5",
+      "seriesId": 2023,
+      "seriesName": "Infinity Gauntlet (1991)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 3364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/51f690f0e7b77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9291,
+      "title": "Infinity Gauntlet (1991) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/9291/infinity_gauntlet_1991_6",
+      "seriesId": 2023,
+      "seriesName": "Infinity Gauntlet (1991)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "1991-12-01T00:00:00+0000",
+      "digitalId": 3365,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/51f690e28c864",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63311,
+      "title": "The Mutant Misadventures of Cloak and Dagger (1988) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/63311/the_mutant_misadventures_of_cloak_and_dagger_1988_18",
+      "seriesId": 16368,
+      "seriesName": "The Mutant Misadventures of Cloak and Dagger (1988 - 1990)",
+      "onSale": "1991-06-01T00:00:00+0000",
+      "mu": "1991-06-01T00:00:00+0000",
+      "digitalId": 45153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/591c90899fb78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam De La Rosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10775,
+      "title": "Spider-Man (1990) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/10775/spider-man_1990_17",
+      "seriesId": 2069,
+      "seriesName": "Spider-Man (1990 - 1998)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "1991-12-01T00:00:00+0000",
+      "digitalId": 44443,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/5b6c49fc5cb8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Leonardi",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9194,
+      "title": "Incredible Hulk (1962) #383",
+      "number": "383",
+      "url": "https://www.marvel.com/comics/issue/9194/incredible_hulk_1962_383",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-07-01T00:00:00+0000",
+      "mu": "2010-01-26T00:00:00+0000",
+      "digitalId": 13768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5b7edfe9ed8f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9195,
+      "title": "Incredible Hulk (1962) #384",
+      "number": "384",
+      "url": "https://www.marvel.com/comics/issue/9195/incredible_hulk_1962_384",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22809,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5b7ef92c468b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9196,
+      "title": "Incredible Hulk (1962) #385",
+      "number": "385",
+      "url": "https://www.marvel.com/comics/issue/9196/incredible_hulk_1962_385",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 22813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5b7f022fe9990",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dale Keown",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20192,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/20192/doctor_strange_sorcerer_supreme_1988_31",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1991-07-01T00:00:00+0000",
+      "mu": "1991-07-01T00:00:00+0000",
+      "digitalId": 46714,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/59f0fbc3c6fd9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tony Dezuniga",
+          "role": "cover artist"
+        },
+        {
+          "name": "Larry Alexander",
+          "role": "penciler"
+        },
+        {
+          "name": "Jean-Marc Lofficier",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20193,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/20193/doctor_strange_sorcerer_supreme_1988_32",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 46715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/59f0fbd21d355",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Dzon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Marrinan",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Alexander",
+          "role": "penciler"
+        },
+        {
+          "name": "Jean-Marc Lofficier",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20194,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/20194/doctor_strange_sorcerer_supreme_1988_33",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "1991-09-01T00:00:00+0000",
+      "digitalId": 46716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/59f0fbea463b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Dzon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Marrinan",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Alexander",
+          "role": "penciler"
+        },
+        {
+          "name": "Jean-Marc Lofficier",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20195,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/20195/doctor_strange_sorcerer_supreme_1988_34",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 46717,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/59f0f96192afa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Ivy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Sanders III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Lawlis",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20196,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/20196/doctor_strange_sorcerer_supreme_1988_35",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 46718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/59f0f969ce02d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Donald Hudson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sam De La Rosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Lawlis",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20197,
+      "title": "Doctor Strange, Sorcerer Supreme (1988) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/20197/doctor_strange_sorcerer_supreme_1988_36",
+      "seriesId": 3741,
+      "seriesName": "Doctor Strange, Sorcerer Supreme (1988 - 1996)",
+      "onSale": "1991-12-10T00:00:00+0000",
+      "mu": "2016-12-12T00:00:00+0000",
+      "digitalId": 32191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/57ea79fa1247e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Andrew Pepoy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Lawlis",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18913,
+      "title": "Quasar (1989) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/18913/quasar_1989_26",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1991-09-10T00:00:00+0000",
+      "mu": "2018-07-09T00:00:00+0000",
+      "digitalId": 48810,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5b3fbcd800983",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Hoover",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18914,
+      "title": "Quasar (1989) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/18914/quasar_1989_27",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1991-10-10T00:00:00+0000",
+      "mu": "2018-07-09T00:00:00+0000",
+      "digitalId": 48811,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5b3bad73d3ca4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Hoover",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Capullo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71945,
+      "title": "Sleepwalker (1991) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/71945/sleepwalker_1991_7",
+      "seriesId": 21939,
+      "seriesName": "Sleepwalker (1991 - 1994)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "2023-04-27T00:00:00+0000",
+      "digitalId": 48825,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/644a6951d60fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Bair",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bret Blevins",
+          "role": "penciler"
+        },
+        {
+          "name": "Bob Budiansky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15199,
+      "title": "Silver Surfer (1987) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/15199/silver_surfer_1987_61",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1992-01-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/58237aa546d37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15200,
+      "title": "Silver Surfer (1987) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/15200/silver_surfer_1987_62",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1992-02-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32047,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/58237b0c2ec26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15201,
+      "title": "Silver Surfer (1987) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/15201/silver_surfer_1987_63",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1992-03-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32048,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/58237bc69fefd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15202,
+      "title": "Silver Surfer (1987) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/15202/silver_surfer_1987_64",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1992-04-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32049,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/58237c491d4ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15203,
+      "title": "Silver Surfer (1987) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/15203/silver_surfer_1987_65",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1992-05-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32050,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/58237caed5321",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15204,
+      "title": "Silver Surfer (1987) #66",
+      "number": "66",
+      "url": "https://www.marvel.com/comics/issue/15204/silver_surfer_1987_66",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1992-06-10T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 32051,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/58237d02c623c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Deryl Skelton",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Carr",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18413,
+      "title": "Warlock and the Infinity Watch (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18413/warlock_and_the_infinity_watch_1992_1",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-02-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 32052,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/584ac8f6de676",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18424,
+      "title": "Warlock and the Infinity Watch (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18424/warlock_and_the_infinity_watch_1992_2",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-03-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 32053,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/5bd34bdb6c63b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18435,
+      "title": "Warlock and the Infinity Watch (1992) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18435/warlock_and_the_infinity_watch_1992_3",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-04-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 32054,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/584aca4210469",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Leonardi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18446,
+      "title": "Warlock and the Infinity Watch (1992) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18446/warlock_and_the_infinity_watch_1992_4",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-05-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 32055,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/584acad8a7e3a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Leonardi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18450,
+      "title": "Warlock and the Infinity Watch (1992) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/18450/warlock_and_the_infinity_watch_1992_5",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-06-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 32056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/584acb5284024",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18451,
+      "title": "Warlock and the Infinity Watch (1992) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/18451/warlock_and_the_infinity_watch_1992_6",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-07-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 32057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/584acbd8e52d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9292,
+      "title": "Infinity War (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/9292/infinity_war_1992_1",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-06-01T00:00:00+0000",
+      "mu": "1992-06-01T00:00:00+0000",
+      "digitalId": 2018,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/51f696c2a1263",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9293,
+      "title": "Infinity War (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/9293/infinity_war_1992_2",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-07-01T00:00:00+0000",
+      "mu": "1992-07-01T00:00:00+0000",
+      "digitalId": 3366,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/51f696b5ab49e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9294,
+      "title": "Infinity War (1992) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/9294/infinity_war_1992_3",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-08-01T00:00:00+0000",
+      "mu": "1992-08-01T00:00:00+0000",
+      "digitalId": 3367,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/51f696aa57eb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9295,
+      "title": "Infinity War (1992) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/9295/infinity_war_1992_4",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-09-01T00:00:00+0000",
+      "mu": "1992-09-01T00:00:00+0000",
+      "digitalId": 3368,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/51f6969dce931",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9296,
+      "title": "Infinity War (1992) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/9296/infinity_war_1992_5",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-10-01T00:00:00+0000",
+      "mu": "1992-10-01T00:00:00+0000",
+      "digitalId": 3369,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/51f696959ffbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9297,
+      "title": "Infinity War (1992) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/9297/infinity_war_1992_6",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-11-01T00:00:00+0000",
+      "mu": "1992-11-01T00:00:00+0000",
+      "digitalId": 3370,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/51f69686e27c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18452,
+      "title": "Warlock and the Infinity Watch (1992) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/18452/warlock_and_the_infinity_watch_1992_7",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-08-01T00:00:00+0000",
+      "mu": "1992-08-01T00:00:00+0000",
+      "digitalId": 7505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4c35fad22ecd3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18453,
+      "title": "Warlock and the Infinity Watch (1992) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/18453/warlock_and_the_infinity_watch_1992_8",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-09-01T00:00:00+0000",
+      "mu": "1992-09-01T00:00:00+0000",
+      "digitalId": 7506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/4c36078543316",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18454,
+      "title": "Warlock and the Infinity Watch (1992) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/18454/warlock_and_the_infinity_watch_1992_9",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-10-01T00:00:00+0000",
+      "mu": "1992-10-01T00:00:00+0000",
+      "digitalId": 7507,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/4c35fa010ed36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18414,
+      "title": "Warlock and the Infinity Watch (1992) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/18414/warlock_and_the_infinity_watch_1992_10",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-11-01T00:00:00+0000",
+      "mu": "1992-11-01T00:00:00+0000",
+      "digitalId": 7504,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/4c35f9fb7ca4f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10020,
+      "title": "Marvel Comics Presents (1988) #108",
+      "number": "108",
+      "url": "https://www.marvel.com/comics/issue/10020/marvel_comics_presents_1988_108",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1992-03-18T00:00:00+0000",
+      "mu": "1992-03-18T00:00:00+0000",
+      "digitalId": 26012,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/50acf62f25b6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Branch",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Tuohy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gene Colan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Kolins",
+          "role": "penciler"
+        },
+        {
+          "name": "Shawn Mcmanus",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Eric Fein",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10021,
+      "title": "Marvel Comics Presents (1988) #109",
+      "number": "109",
+      "url": "https://www.marvel.com/comics/issue/10021/marvel_comics_presents_1988_109",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1992-03-25T00:00:00+0000",
+      "mu": "1992-03-25T00:00:00+0000",
+      "digitalId": 26014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/50b3feee2c5f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Branch",
+          "role": "cover artist"
+        },
+        {
+          "name": "Shawn Mcmanus",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Lightle",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Kolins",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Eric Fein",
+          "role": "writer"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10023,
+      "title": "Marvel Comics Presents (1988) #110",
+      "number": "110",
+      "url": "https://www.marvel.com/comics/issue/10023/marvel_comics_presents_1988_110",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1992-04-01T00:00:00+0000",
+      "mu": "1992-04-01T00:00:00+0000",
+      "digitalId": 26016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/50acf5383824b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Branch",
+          "role": "cover artist"
+        },
+        {
+          "name": "Shawn Mcmanus",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Lightle",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Tuohy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Runyan",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "Barry Dutter",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10024,
+      "title": "Marvel Comics Presents (1988) #111",
+      "number": "111",
+      "url": "https://www.marvel.com/comics/issue/10024/marvel_comics_presents_1988_111",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1992-04-08T00:00:00+0000",
+      "mu": "1992-04-08T00:00:00+0000",
+      "digitalId": 26018,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/50acf48f4b89e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Branch",
+          "role": "cover artist"
+        },
+        {
+          "name": "Shawn Mcmanus",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Lightle",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alexander Morrissey",
+          "role": "penciler"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        },
+        {
+          "name": "Joey Cavalieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18415,
+      "title": "Warlock and the Infinity Watch (1992) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/18415/warlock_and_the_infinity_watch_1992_11",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1992-12-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40202,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/584acd0ed07ba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Deryl Skelton",
+          "role": "penciler"
+        },
+        {
+          "name": "Karl Story",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Carr",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18416,
+      "title": "Warlock and the Infinity Watch (1992) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/18416/warlock_and_the_infinity_watch_1992_12",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-01-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40203,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/584acdb4cc80f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18417,
+      "title": "Warlock and the Infinity Watch (1992) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/18417/warlock_and_the_infinity_watch_1992_13",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-02-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40204,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/584ad1240c3fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18418,
+      "title": "Warlock and the Infinity Watch (1992) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/18418/warlock_and_the_infinity_watch_1992_14",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-03-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40205,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/584ad192d17f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18419,
+      "title": "Warlock and the Infinity Watch (1992) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/18419/warlock_and_the_infinity_watch_1992_15",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-04-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40206,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/584ad29d02d4f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18420,
+      "title": "Warlock and the Infinity Watch (1992) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/18420/warlock_and_the_infinity_watch_1992_16",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-05-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40207,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/584ad350d2a97",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18421,
+      "title": "Warlock and the Infinity Watch (1992) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/18421/warlock_and_the_infinity_watch_1992_17",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-06-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 40208,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/584ad56282a9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57827,
+      "title": "Silver Surfer/Warlock: Resurrection (1993) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/57827/silver_surferwarlock_resurrection_1993_1",
+      "seriesId": 21039,
+      "seriesName": "Silver Surfer/Warlock: Resurrection (1993)",
+      "onSale": "1993-03-01T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 40198,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/587fc560cb9c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57828,
+      "title": "Silver Surfer/Warlock: Resurrection (1993) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/57828/silver_surferwarlock_resurrection_1993_2",
+      "seriesId": 21039,
+      "seriesName": "Silver Surfer/Warlock: Resurrection (1993)",
+      "onSale": "1993-04-01T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 40199,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/587fc962be732",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 57829,
+      "title": "Silver Surfer/Warlock: Resurrection (1993) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/57829/silver_surferwarlock_resurrection_1993_3",
+      "seriesId": 21039,
+      "seriesName": "Silver Surfer/Warlock: Resurrection (1993)",
+      "onSale": "1993-05-01T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 40200,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/587fc93b9264e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 57830,
+      "title": "Silver Surfer/Warlock: Resurrection (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/57830/silver_surferwarlock_resurrection_1993_4",
+      "seriesId": 21039,
+      "seriesName": "Silver Surfer/Warlock: Resurrection (1993)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "2017-01-23T00:00:00+0000",
+      "digitalId": 40201,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/587fc9266ba22",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18930,
+      "title": "Quasar (1989) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/18930/quasar_1989_41",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1992-12-10T00:00:00+0000",
+      "mu": "2017-01-16T00:00:00+0000",
+      "digitalId": 40195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5820e0035beed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Ralph Cabrera",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18931,
+      "title": "Quasar (1989) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/18931/quasar_1989_42",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1993-01-10T00:00:00+0000",
+      "mu": "2017-01-16T00:00:00+0000",
+      "digitalId": 40196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/5820e1817891d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Ralph Cabrera",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18932,
+      "title": "Quasar (1989) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/18932/quasar_1989_43",
+      "seriesId": 3695,
+      "seriesName": "Quasar (1989 - 1994)",
+      "onSale": "1993-02-10T00:00:00+0000",
+      "mu": "2017-01-16T00:00:00+0000",
+      "digitalId": 40197,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5820e24e7c09a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Ralph Cabrera",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10025,
+      "title": "Marvel Comics Presents (1988) #112",
+      "number": "112",
+      "url": "https://www.marvel.com/comics/issue/10025/marvel_comics_presents_1988_112",
+      "seriesId": 2039,
+      "seriesName": "Marvel Comics Presents (1988 - 1995)",
+      "onSale": "1992-04-15T00:00:00+0000",
+      "mu": "2022-02-22T00:00:00+0000",
+      "digitalId": 59476,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/image_not_available",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Williamson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Branch",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Lightle",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gene Colan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Stanisci",
+          "role": "penciler"
+        },
+        {
+          "name": "Rita Fagiani",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "Chris Cooper",
+          "role": "writer"
+        },
+        {
+          "name": "Danny Fingeroth",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23307,
+      "title": "Infinity Crusade (1993) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/23307/infinity_crusade_1993_1",
+      "seriesId": 6673,
+      "seriesName": "Infinity Crusade (1993)",
+      "onSale": "1993-06-01T00:00:00+0000",
+      "mu": "1993-06-01T00:00:00+0000",
+      "digitalId": 11956,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/5ad8b6a1cb7ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23308,
+      "title": "Infinity Crusade (1993) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/23308/infinity_crusade_1993_2",
+      "seriesId": 6673,
+      "seriesName": "Infinity Crusade (1993)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 11957,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/5ad8c91e3cb9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23309,
+      "title": "Infinity Crusade (1993) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/23309/infinity_crusade_1993_3",
+      "seriesId": 6673,
+      "seriesName": "Infinity Crusade (1993)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 11958,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/5ad8c96d98d0e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23483,
+      "title": "Warlock Chronicles (1993) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/23483/warlock_chronicles_1993_1",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 12005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/00/5cba233b130bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23484,
+      "title": "Warlock Chronicles (1993) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/23484/warlock_chronicles_1993_2",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 12006,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5cbde7200e8df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23485,
+      "title": "Warlock Chronicles (1993) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/23485/warlock_chronicles_1993_3",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1993-09-10T00:00:00+0000",
+      "mu": "2017-03-13T00:00:00+0000",
+      "digitalId": 12007,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5cbdec79614f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18422,
+      "title": "Warlock and the Infinity Watch (1992) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/18422/warlock_and_the_infinity_watch_1992_18",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-07-01T00:00:00+0000",
+      "mu": "1993-07-01T00:00:00+0000",
+      "digitalId": 11753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4bb5059081a7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18423,
+      "title": "Warlock and the Infinity Watch (1992) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/18423/warlock_and_the_infinity_watch_1992_19",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-08-01T00:00:00+0000",
+      "mu": "1993-08-01T00:00:00+0000",
+      "digitalId": 11754,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/4bb4f74064d80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23310,
+      "title": "Infinity Crusade (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/23310/infinity_crusade_1993_4",
+      "seriesId": 6673,
+      "seriesName": "Infinity Crusade (1993)",
+      "onSale": "1993-09-01T00:00:00+0000",
+      "mu": "1993-09-01T00:00:00+0000",
+      "digitalId": 13019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5ad8da805a550",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23311,
+      "title": "Infinity Crusade (1993) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/23311/infinity_crusade_1993_5",
+      "seriesId": 6673,
+      "seriesName": "Infinity Crusade (1993)",
+      "onSale": "1993-10-01T00:00:00+0000",
+      "mu": "1993-10-01T00:00:00+0000",
+      "digitalId": 13021,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5ad8dc1556a77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23312,
+      "title": "Infinity Crusade (1993) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/23312/infinity_crusade_1993_6",
+      "seriesId": 6673,
+      "seriesName": "Infinity Crusade (1993)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 13030,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5ad8dc690ecd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23486,
+      "title": "Warlock Chronicles (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/23486/warlock_chronicles_1993_4",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1993-10-01T00:00:00+0000",
+      "mu": "1993-10-01T00:00:00+0000",
+      "digitalId": 13154,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/50b3fd324c8ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23487,
+      "title": "Warlock Chronicles (1993) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/23487/warlock_chronicles_1993_5",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 19652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/50b3fc3576199",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Renkewitz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18425,
+      "title": "Warlock and the Infinity Watch (1992) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/18425/warlock_and_the_infinity_watch_1992_20",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-09-01T00:00:00+0000",
+      "mu": "1993-09-01T00:00:00+0000",
+      "digitalId": 19648,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/50ac1d99b57c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18426,
+      "title": "Warlock and the Infinity Watch (1992) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/18426/warlock_and_the_infinity_watch_1992_21",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-10-01T00:00:00+0000",
+      "mu": "1993-10-01T00:00:00+0000",
+      "digitalId": 13152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/50b3fcf27446e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18427,
+      "title": "Warlock and the Infinity Watch (1992) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/18427/warlock_and_the_infinity_watch_1992_22",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 19649,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/50b3fbecd9386",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11796,
+      "title": "Thor (1966) #468",
+      "number": "468",
+      "url": "https://www.marvel.com/comics/issue/11796/thor_1966_468",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 29505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5180268bbce32",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bruce Zick",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11797,
+      "title": "Thor (1966) #469",
+      "number": "469",
+      "url": "https://www.marvel.com/comics/issue/11797/thor_1966_469",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 29552,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/40/5151bba723b13",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11798,
+      "title": "Thor (1966) #470",
+      "number": "470",
+      "url": "https://www.marvel.com/comics/issue/11798/thor_1966_470",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 29554,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/51812985a46e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11799,
+      "title": "Thor (1966) #471",
+      "number": "471",
+      "url": "https://www.marvel.com/comics/issue/11799/thor_1966_471",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1994-02-01T00:00:00+0000",
+      "mu": "1994-02-01T00:00:00+0000",
+      "digitalId": 29555,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5151c9c9514c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Decarlo",
+          "role": "cover artist"
+        },
+        {
+          "name": "M.C. Wyman",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15226,
+      "title": "Silver Surfer (1987) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/15226/silver_surfer_1987_86",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "1993-11-01T00:00:00+0000",
+      "digitalId": 48963,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5b33ec424892c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Anderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15227,
+      "title": "Silver Surfer (1987) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/15227/silver_surfer_1987_87",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 48964,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5b33ec2d9ff6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15228,
+      "title": "Silver Surfer (1987) #88",
+      "number": "88",
+      "url": "https://www.marvel.com/comics/issue/15228/silver_surfer_1987_88",
+      "seriesId": 2288,
+      "seriesName": "Silver Surfer (1987 - 1998)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 48965,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5b33ec1d2f1ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Christopher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Marz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23488,
+      "title": "Warlock Chronicles (1993) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/23488/warlock_chronicles_1993_6",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1993-12-10T00:00:00+0000",
+      "mu": "2016-06-27T00:00:00+0000",
+      "digitalId": 42198,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/5769976dd11f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Redding",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Renkewitz",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23489,
+      "title": "Warlock Chronicles (1993) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/23489/warlock_chronicles_1993_7",
+      "seriesId": 6686,
+      "seriesName": "Warlock Chronicles (1993 - 1994)",
+      "onSale": "1994-01-10T00:00:00+0000",
+      "mu": "2016-06-27T00:00:00+0000",
+      "digitalId": 42553,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5769973cbf1f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Raney",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23490,
+      "title": "Warlock Chronicles (1993) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/23490/warlock_chronicles_1993_8",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": "1993-12-07T00:00:00+0000",
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [
+        {
+          "name": "Tom Raney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ],
+      "detailsRefused": true,
+      "metadataSourceKind": "provider-gcd-supplement"
+    },
+    {
+      "issueId": 18428,
+      "title": "Warlock and the Infinity Watch (1992) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/18428/warlock_and_the_infinity_watch_1992_23",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "1993-12-01T00:00:00+0000",
+      "digitalId": 48966,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/10/5b3baf41a2c11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18429,
+      "title": "Warlock and the Infinity Watch (1992) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/18429/warlock_and_the_infinity_watch_1992_24",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 48967,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5b3baf5620c63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18430,
+      "title": "Warlock and the Infinity Watch (1992) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/18430/warlock_and_the_infinity_watch_1992_25",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-02-01T00:00:00+0000",
+      "mu": "1994-02-01T00:00:00+0000",
+      "digitalId": 48968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/5b3baf69b9c8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18431,
+      "title": "Warlock and the Infinity Watch (1992) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/18431/warlock_and_the_infinity_watch_1992_26",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-03-01T00:00:00+0000",
+      "mu": "1994-03-01T00:00:00+0000",
+      "digitalId": 42181,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5bd34c8546eff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18432,
+      "title": "Warlock and the Infinity Watch (1992) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/18432/warlock_and_the_infinity_watch_1992_27",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-04-01T00:00:00+0000",
+      "mu": "1994-04-01T00:00:00+0000",
+      "digitalId": 42182,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5bd37326bb86d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Grindberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18433,
+      "title": "Warlock and the Infinity Watch (1992) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/18433/warlock_and_the_infinity_watch_1992_28",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-05-01T00:00:00+0000",
+      "mu": "1994-05-01T00:00:00+0000",
+      "digitalId": 42183,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5bd34d5084017",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Dzon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18434,
+      "title": "Warlock and the Infinity Watch (1992) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/18434/warlock_and_the_infinity_watch_1992_29",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-06-01T00:00:00+0000",
+      "mu": "1994-06-01T00:00:00+0000",
+      "digitalId": 42184,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5bd34bf1c2d54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Pat Olliffe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18436,
+      "title": "Warlock and the Infinity Watch (1992) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/18436/warlock_and_the_infinity_watch_1992_30",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-07-01T00:00:00+0000",
+      "mu": "1994-07-01T00:00:00+0000",
+      "digitalId": 42185,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5bd34a63e45da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Pat Olliffe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18437,
+      "title": "Warlock and the Infinity Watch (1992) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/18437/warlock_and_the_infinity_watch_1992_31",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-08-01T00:00:00+0000",
+      "mu": "1994-08-01T00:00:00+0000",
+      "digitalId": 42186,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5bd34c097e3c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Art Nichols",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18438,
+      "title": "Warlock and the Infinity Watch (1992) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/18438/warlock_and_the_infinity_watch_1992_32",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "1994-09-01T00:00:00+0000",
+      "digitalId": 42187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5bd34b6df241e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Ashford",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18439,
+      "title": "Warlock and the Infinity Watch (1992) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/18439/warlock_and_the_infinity_watch_1992_33",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-10-01T00:00:00+0000",
+      "mu": "1994-10-01T00:00:00+0000",
+      "digitalId": 42188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5bd34ac1c36c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18440,
+      "title": "Warlock and the Infinity Watch (1992) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/18440/warlock_and_the_infinity_watch_1992_34",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "1994-11-01T00:00:00+0000",
+      "digitalId": 42189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/5bd34bc3c2207",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18441,
+      "title": "Warlock and the Infinity Watch (1992) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/18441/warlock_and_the_infinity_watch_1992_35",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "1994-12-01T00:00:00+0000",
+      "digitalId": 42190,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5bd34a92e5217",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Almond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18442,
+      "title": "Warlock and the Infinity Watch (1992) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/18442/warlock_and_the_infinity_watch_1992_36",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "1995-01-01T00:00:00+0000",
+      "digitalId": 42191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/5bdc61db3e7cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Lee Sullivan",
+          "role": "penciler"
+        },
+        {
+          "name": "Evan Skolnick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18443,
+      "title": "Warlock and the Infinity Watch (1992) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/18443/warlock_and_the_infinity_watch_1992_37",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 42192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/5bdc612061028",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18444,
+      "title": "Warlock and the Infinity Watch (1992) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/18444/warlock_and_the_infinity_watch_1992_38",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 42193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5bdc60c952b6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18445,
+      "title": "Warlock and the Infinity Watch (1992) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/18445/warlock_and_the_infinity_watch_1992_39",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 42194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5bdc60e8dc339",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18447,
+      "title": "Warlock and the Infinity Watch (1992) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/18447/warlock_and_the_infinity_watch_1992_40",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 42195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5bdc642ce755a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18448,
+      "title": "Warlock and the Infinity Watch (1992) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/18448/warlock_and_the_infinity_watch_1992_41",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 42196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5bdc84cecb551",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Gustovich",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18449,
+      "title": "Warlock and the Infinity Watch (1992) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/18449/warlock_and_the_infinity_watch_1992_42",
+      "seriesId": 3654,
+      "seriesName": "Warlock and the Infinity Watch (1992 - 1995)",
+      "onSale": "1995-07-01T00:00:00+0000",
+      "mu": "1995-07-01T00:00:00+0000",
+      "digitalId": 42197,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5bdc62a540379",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Gustovich",
+          "role": "penciler"
+        },
+        {
+          "name": "John Arcudi",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -23,6 +23,7 @@ export const GCD_LICENSED_FILES = Object.freeze([
   // Warlock Chronicles #8 takes its release date and credits from the database (provider-gcd-details.mjs).
   'src/data/adam_warlock_reading_order.json',
   'src/data/thanos_reading_order.json',
+  'src/data/jim_starlins_cosmic_saga.json',
 ]);
 export const GCD_ISSUE_URL = /^https:\/\/www\.comics\.org\/issue\/([1-9]\d*)\/$/;
 export const GCD_LICENSE = Object.freeze({

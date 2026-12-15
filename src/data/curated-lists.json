@@ -15507,6 +15507,100 @@
       ],
       "timeline": null,
       "sourcePage": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/"
+    },
+    {
+      "id": "hulk-by-peter-david",
+      "name": "Hulk by Peter David",
+      "description": "Bruce Banner wrestles with different sides of the Hulk, including a gray Hulk who works as a Las Vegas enforcer. He also meets a future version of himself who rules as the Maestro.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "hulk-by-peter-david.md",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "sourcePage": "https://www.comicbookherald.com/question-of-the-week-do-you-have-a-hulk-reading-order/",
+      "out": "hulk_by_peter_david.json",
+      "expect": 162,
+      "characters": [
+        "Hulk"
+      ],
+      "keywords": [
+        "Peter David"
+      ],
+      "writers": [
+        "Peter David"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "jim-starlins-cosmic-saga",
+      "name": "Jim Starlin’s Cosmic Saga",
+      "description": "Follow Adam Warlock and Thanos from their early clashes through Infinity Gauntlet, Infinity War, and Infinity Crusade.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "jim-starlins-cosmic-saga.md",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "sourcePage": "https://www.comicbookherald.com/adam-warlock-reading-order/",
+      "out": "jim_starlins_cosmic_saga.json",
+      "expect": 145,
+      "characters": [
+        "Adam Warlock",
+        "Thanos"
+      ],
+      "keywords": [
+        "Jim Starlin"
+      ],
+      "writers": [
+        "Jim Starlin"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "fantastic-four-by-mark-waid",
+      "name": "Fantastic Four by Mark Waid",
+      "description": "Mark Waid and artist Mike Wieringo put Marvel's first family up against Doctor Doom and send them on a rescue mission unlike any they've faced before.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "fantastic-four-by-mark-waid.md",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "sourcePage": "https://www.comicbookherald.com/fantastic-four-reading-order/",
+      "out": "fantastic_four_by_mark_waid.json",
+      "expect": 36,
+      "characters": [
+        "Fantastic Four"
+      ],
+      "keywords": [
+        "Mark Waid"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "timeline": null
+    },
+    {
+      "id": "thor-by-jason-aaron",
+      "name": "Thor by Jason Aaron",
+      "description": "Thor faces a killer who hunts gods. Later, Jane Foster lifts the hammer as the realms head toward war.",
+      "type": "creator-run",
+      "depth": "selected",
+      "sourceFile": "thor-by-jason-aaron.md",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "sourcePage": "https://www.comicbookherald.com/thor-reading-order/",
+      "out": "thor_by_jason_aaron.json",
+      "expect": 123,
+      "characters": [
+        "Thor",
+        "Jane Foster"
+      ],
+      "keywords": [
+        "Jason Aaron"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "timeline": null
     }
   ],
   "paths": [

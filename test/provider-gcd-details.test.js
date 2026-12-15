@@ -24,9 +24,14 @@ const CREDITS = [
   { name: 'Andy Smith', role: 'penciler' },
   { name: 'Jim Starlin', role: 'writer' },
 ];
+const SERIES = { seriesId: 6686, seriesName: 'Warlock Chronicles (1993 - 1994)' };
+// The creator list's provider record gave the comic no series, and the route never adds one.
+const NO_SERIES = { seriesId: null, seriesName: null };
+// Its provider refused details for it, and that refusal stays recorded beside the database's.
 const LISTS = [
-  { id: 'adam-warlock-reading-order', file: 'src/data/adam_warlock_reading_order.json', checklist: 'src/data/orders/adam-warlock-reading-order.md', at: 140 },
-  { id: 'thanos-reading-order', file: 'src/data/thanos_reading_order.json', checklist: 'src/data/orders/thanos-reading-order.md', at: 126 },
+  { id: 'adam-warlock-reading-order', file: 'src/data/adam_warlock_reading_order.json', checklist: 'src/data/orders/adam-warlock-reading-order.md', at: 140, rowIndex: 140, series: SERIES, refused: undefined },
+  { id: 'thanos-reading-order', file: 'src/data/thanos_reading_order.json', checklist: 'src/data/orders/thanos-reading-order.md', at: 126, rowIndex: 126, series: SERIES, refused: undefined },
+  { id: 'jim-starlins-cosmic-saga', file: 'src/data/jim_starlins_cosmic_saga.json', checklist: 'src/data/orders/jim-starlins-cosmic-saga.md', at: 124, rowIndex: null, series: NO_SERIES, refused: true },
 ];
 // The item as the provider left it: the route adds exactly these three fields and nothing else.
 const unapplied = ({ metadataSourceKind: _kind, ...item }) => ({ ...item, onSale: null, creators: [] });
@@ -69,9 +74,9 @@ test('a credit choice must choose: some sequences, in order, held by the record,
 test('each record is one approved binding at its reviewed row, with the read that found no cover', async () => {
   const rows = loadProviderGcdRows();
   assert.deepEqual([...rows.keys()], LISTS.map(({ id }) => id));
-  for (const { id, at } of LISTS) {
+  for (const { id, rowIndex } of LISTS) {
     const bound = rows.get(id).get('23490');
-    assert.equal(bound.rowIndex, at);
+    assert.equal(bound.rowIndex, rowIndex);
     assert.deepEqual(bound.fields, { onSale: '1993-12-07T00:00:00+0000', creators: CREDITS, metadataSourceKind: 'provider-gcd-supplement' });
   }
   assert.deepEqual(PROVIDER_GCD_BINDINGS.map(({ listId, sourcePosition }) => [listId, sourcePosition]),
@@ -105,7 +110,7 @@ test('each record is one approved binding at its reviewed row, with the read tha
 test('the published rows gain only a date, credits and their source, and a second apply refuses', async () => {
   const rows = loadProviderGcdRows();
   const manifest = await json('src/data/curated-lists.json');
-  for (const { id, file, checklist, at } of LISTS) {
+  for (const { id, file, checklist, at, series, refused } of LISTS) {
     const payload = await json(file);
     const item = payload.items[at];
     assert.equal(payload.items.filter((candidate) => candidate.issueId === 23490).length, 1);
@@ -114,9 +119,9 @@ test('the published rows gain only a date, credits and their source, and a secon
       cover: item.cover, pageCount: item.pageCount, onSale: item.onSale, creators: item.creators,
       metadataSourceKind: item.metadataSourceKind, detailsRefused: item.detailsRefused,
     }, {
-      seriesId: 6686, seriesName: 'Warlock Chronicles (1993 - 1994)', mu: null, digitalId: null,
+      ...series, mu: null, digitalId: null,
       cover: null, pageCount: null, onSale: '1993-12-07T00:00:00+0000', creators: CREDITS,
-      metadataSourceKind: 'provider-gcd-supplement', detailsRefused: undefined,
+      metadataSourceKind: 'provider-gcd-supplement', detailsRefused: refused,
     });
     const order = manifest.lists.find((entry) => entry.id === id);
     const text = await readFile(new URL(`../${checklist}`, import.meta.url), 'utf8');
