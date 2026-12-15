@@ -17,7 +17,7 @@ import {
   upNext,
   coverUrl,
   isDeferred, setDeferred, queuedIssueIds, listReadingProgress, issueRating,
-  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, releaseDateLabel,
+  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, PROVIDER_GCD_SUPPLEMENT, releaseDateLabel,
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
 import { guardIdentityImport, identityConflicts } from '../lib/identityReconcile.js';
@@ -68,6 +68,8 @@ export function rowCacheKey(item, currentId, today, covers) {
 
 export function detailsState(item) {
   if (item?.hydrated) return null;
+  // No visible label ("label=none"): the comic was not checked by hand, and its hint explains it.
+  if (item?.metadataSourceKind === PROVIDER_GCD_SUPPLEMENT) return null;
   if (item?.detailsRefused && item?.identityEvidenceKind === 'owner-confirmed-identity') {
     if (item.metadataSourceKind === OWNER_GCD_SUPPLEMENT) return 'owner-gcd-supplemented';
     return item.metadataSourceKind === OWNER_EXTERNAL_SUPPLEMENT ? 'owner-supplemented' : 'owner-confirmed';
@@ -111,9 +113,15 @@ function detailsBadge(el, item) {
   ]);
 }
 
+// The note for a comic the provider lists without details, given its release date and credits from
+// the Grand Comics Database. Plain wording approved by the owner on 2026-12-14, with no cover clause
+// because no cover was found ("no_cover=note_without_cover").
+export const PROVIDER_GCD_HINT = 'Its release date and credits come from the Grand Comics Database, shared under a Creative Commons license.';
+
 // #1789: story summaries are no longer loaded, so the description slot holds only the reason a comic
 // has no details, and is hidden whenever that is empty.
 export function detailsHint(issue) {
+  if (issue?.metadataSourceKind === PROVIDER_GCD_SUPPLEMENT) return PROVIDER_GCD_HINT;
   if (!issue?.hydrated && issue?.detailsRefused) {
     const state = detailsState(issue);
     if (state?.startsWith('owner-')) return DETAILS_BADGE[state].hint;

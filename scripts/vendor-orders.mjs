@@ -39,8 +39,9 @@ import { legacyIdentityChecked, legacyIdentityKeyFor, repairWolverineTitles } fr
 import { countOrderGaps } from '../src/js/lib/model.js';
 import { borrowedSupplement, supplementItemFields } from './lib/owner-external-supplement.mjs';
 import { APPROVED_OWNER_ADDITIONS, ownerAdditionNoteProblems } from './lib/cbh-owner-additions.mjs';
-import { OWNER_GCD_SUPPLEMENT } from '../src/js/lib/model.js';
+import { GCD_SUPPLEMENT_KINDS } from '../src/js/lib/model.js';
 import { GCD_LICENSED_FILES } from './lib/gcd-issue-records.mjs';
+import { isBoundLine, loadProviderGcdRows, withProviderGcdDetails } from './lib/provider-gcd-details.mjs';
 import {
   RATED_GUIDE_INDEX_FILE,
   buildRatedGuideIndex,
@@ -655,7 +656,7 @@ export function catalogWriters(payload) {
   const items = Array.isArray(payload?.items) ? payload.items : [];
   const counts = new Map();
   for (const item of items) {
-    if (item?.metadataSourceKind === OWNER_GCD_SUPPLEMENT) continue;
+    if (GCD_SUPPLEMENT_KINDS.has(item?.metadataSourceKind)) continue;
     const names = new Set((Array.isArray(item?.creators) ? item.creators : [])
       .filter((credit) => credit?.role === 'writer' && typeof credit.name === 'string' && credit.name.trim())
       .map((credit) => credit.name.trim()));
@@ -957,6 +958,7 @@ async function main() {
 
   const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribed-marvel-details.json'));
   const transcribedUsed = new Set();
+  const providerGcd = loadProviderGcdRows({ root: ROOT });
   for (const { order, parsedOrder } of parsed) {
     const { entries, unresolved } = parsedOrder;
     const transcribed = transcribedDetailsFor(transcribedDetails, order.id, entries, refused);
@@ -976,17 +978,29 @@ async function main() {
       return result.supplement;
     };
 
+    const providerRows = providerGcd.get(order.id) ?? new Map();
+    const providerUsed = new Set();
     const issueItems = entries.map((e) => {
       const ownerConfirmed = e.identityEvidenceKind === 'owner-confirmed-identity';
       const d = ownerConfirmed || taggedViewer(e) ? {}
         : (transcribed.get(e.issueId) ?? meta.get(e.issueId) ?? {});
       if (transcribed.has(e.issueId)) transcribedUsed.add(e.issueId);
-      const item = vendorIssueItem(e, d, {
+      let item = vendorIssueItem(e, d, {
         orderId: order.id,
         supplement: ownerConfirmed ? supplementFor(e.issueId) : undefined,
         correction: dateCorrections.get(e.issueId),
         refused: refused.has(e.issueId),
       });
+      const providerRow = providerRows.get(String(e.issueId));
+      if (providerRow) {
+        // Bound to one line, so a second occurrence of the comic, or a moved one, stops the run
+        // instead of gaining or losing details unseen.
+        if (!isBoundLine(e, entries, providerRow)) {
+          throw new Error(`${order.id}: issue ${e.issueId} at line ${e.index} does not match its Grand Comics Database record`);
+        }
+        providerUsed.add(e.issueId);
+        item = withProviderGcdDetails(item, providerRow.fields, { orderId: order.id, shareAlike });
+      }
       if (expectedCovers?.has(e.issueId)) {
         const cover = expectedCovers.get(e.issueId);
         if (cover.path !== item.cover?.path || cover.ext !== item.cover?.ext) {
@@ -997,6 +1011,9 @@ async function main() {
       if (!item.cover) missingCover += 1;
       return { at: e.index, item };
     });
+    if (providerUsed.size !== providerRows.size) {
+      throw new Error(`${order.id}: a Grand Comics Database record names a comic this list does not hold at its position`);
+    }
 
     const placeholderItems = unresolved.map((u) => ({
       at: u.index,
