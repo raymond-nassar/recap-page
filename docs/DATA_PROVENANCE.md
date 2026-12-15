@@ -430,7 +430,7 @@ There are 511 pinned reading-order payloads under
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
 discovery but stay readable for saved lists and offline copies. The 507 active files hold
-41,705 issue records covering 22,004 distinct tracked identities. The visible files hold 40,315 of those records;
+41,708 issue records covering 22,004 distinct tracked identities. The visible files hold 40,318 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
@@ -3156,7 +3156,7 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 [timeline decision](https://github.com/raymond-nassar/recap-page/issues/1543#issuecomment-7042912985). Original selection and approval records remain unchanged.
 
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
-confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:899-921`).
+confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:901-923`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
 item mapper (`scripts/vendor-orders.mjs:464-473`, `scripts/vendor-orders.mjs:979-989`).
 Unless a row carries the external supplement described below, the published rows carry only their
@@ -5107,3 +5107,26 @@ This work is Part of [#630](https://github.com/raymond-nassar/recap-page/issues/
 [#1312](https://github.com/raymond-nassar/recap-page/issues/1312). Re-vendoring any of the four
 guides reverts its correction; the [maintainer instructions](MAINTAINING.md#reapply-a-published-correction)
 say how to reapply it. No source narrative or image bytes are copied.
+
+## Emperor Doom in four guides
+
+Marvel Graphic Novel (1982) #27, Emperor Doom, has no metadata provider record. On December 14,
+2026 the owner chose to identify it by Marvel Comics app viewer 36975, which the app lists as
+Emperor Doom (2026) #1. All four guides use the same tagged key, -8000000000036975, so a reader
+marks it read once for every guide that holds it. Its cover, release date, page count and
+credits remain recorded gaps; no detail is inferred.
+
+- The Doctor Doom primer grows from 104 to 105 comics, with Emperor Doom 34th, between Iron Man
+  (1968) #250 and Fantastic Four (1961) #57.
+- The Namor guide keeps 700 positions. Its placeholder at source position 369 becomes Emperor
+  Doom, leaving seven placeholders. An identity correction record carries a reader's saved
+  progress, notes and ratings from the placeholder to the comic.
+- The Moon Knight guide grows from 382 to 383 comics, with source position 114 inserted 95th.
+- The best Marvel comics of the 1980s grows from 188 to 189 comics, with source position 110
+  inserted 98th, between Thor (1966) #362 and #364.
+
+The Moon Knight and 1980s rows were added through the published-correction route under the
+owner's decision of December 14, 2026 and an independent review of both plans, without new
+provider requests. Every other row in those guides is unchanged. This work is Part of
+[#1752](https://github.com/raymond-nassar/recap-page/issues/1752) and
+[#622](https://github.com/raymond-nassar/recap-page/issues/622).

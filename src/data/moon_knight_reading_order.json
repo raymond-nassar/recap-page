@@ -5,10 +5,10 @@
   "source": "https://www.comicbookherald.com/moon-knight-reading-order/",
   "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
   "sourceLicense": null,
-  "generatedAt": "2026-09-04T07:14:21.222Z",
+  "generatedAt": "2026-12-15T00:23:30.556Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 382,
-  "collections": 67,
+  "count": 383,
+  "collections": 68,
   "placeholders": 0,
   "unresolved": [],
   "items": [
@@ -3015,6 +3015,23 @@
         }
       ],
       "collectedIn": "Avengers Annual (1967) #16"
+    },
+    {
+      "issueId": -8000000000036975,
+      "appViewer": "36975",
+      "title": "Marvel Graphic Novel (1982) #27",
+      "number": "27",
+      "url": "https://www.marvelcomicsapp.com/viewer/36975",
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "collectedIn": "Marvel Graphic Novel (1982) #27: Emperor Doom"
     },
     {
       "issueId": 17918,

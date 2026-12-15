@@ -122,6 +122,8 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 ## Year: 1985; Issues: #361 to #362
 - [ ] [Thor (1966) #361 <!-- mrt:source-occurrence=107 -->](https://www.marvel.com/comics/issue/11689/thor_1966_361)
 - [ ] [Thor (1966) #362 <!-- mrt:source-occurrence=108 -->](https://www.marvel.com/comics/issue/11690/thor_1966_362)
+## Year: 1987; Issues: OGN
+- [ ] [Marvel Graphic Novel (1982) #27 <!-- mrt:source-occurrence=110 -->](https://www.marvelcomicsapp.com/viewer/36975)
 ## Year: 1986; Issues: #364 to #366
 - [ ] [Thor (1966) #364 <!-- mrt:source-occurrence=111 -->](https://www.marvel.com/comics/issue/11692/thor_1966_364)
 - [ ] [Thor (1966) #365 <!-- mrt:source-occurrence=112 -->](https://www.marvel.com/comics/issue/11693/thor_1966_365)

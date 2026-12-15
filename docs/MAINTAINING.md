@@ -233,12 +233,12 @@ For the bounded context/export comparison, use `diagnostic_target=ordinary-brows
 with the same diagnostic-only flags. It runs two fresh Edge processes: blank context plus blank
 sentinel, then the unchanged reader round-trip plus blank sentinel. The limit is four explicit
 contexts and twelve create/page/close calls, with no retry. Edge 152.0.4191.66, Puppeteer 25.13.0,
-the recorded driver lock and supported Page download events are required; a mismatch aborts.
-Download observations retain pending, completed, canceled and unobserved states across navigation.
-They do not change download policy or wait for completion. Observation can affect timing and
-becomes partial after context close. Both arms passing cannot explain the late-suite failure.
-A reader-arm failure points to that full path, not export alone. This mode produces no qualifying
-artifact and does not replace the ordinary suite.
+the recorded CRLF lock and supported Page download events are required. The three historical modes
+use the current monitored lock and stop before launching Edge if the recorded setup does not match.
+Download observations track pending, completed, canceled and unobserved states without changing
+download policy or waiting. Timing can change and observations become partial after context close.
+Both arms passing cannot explain the late-suite failure. A reader-arm failure points to that full path,
+not export alone. This mode neither qualifies a release nor replaces the ordinary suite.
 
 The fixed `diagnostic_target=ordinary-browser-download-completion` uses the same diagnostic-only
 flags and exact toolchain gates. It compares the unchanged reader scenario without a completion
@@ -2166,15 +2166,24 @@ current-library relationship reviews remain mandatory; an index record is not an
 
 ## Reapply a published correction
 
-Four published guides carry a reviewed correction plan in
+Six published guides carry a reviewed correction plan in
 `scripts/data/cbh-source-ledgers/<guide id>-published-correction-v1/`:
 `the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order`,
-`wolverine-reading-order`, `wolverine-best-of` and `xmen-claremont-era`. Running
+`wolverine-reading-order`, `wolverine-best-of`, `xmen-claremont-era`, `moon-knight-reading-order`
+and `the-55-best-marvel-comics-of-the-1980s`. Running
 `node scripts/apply-published-correction.mjs --only=<guide id>` applies one plan to its guide. It
 rewrites only that guide's payload and checklist, uses the provider records retained beside the
 plan, so it needs no network, and refuses a pre-image, position or target the review did not name.
+It also refuses a plan whose review has not approved it.
 
-Re-vendoring any of the four guides rebuilds its payload from the source packet and reverts the
+The last two insert Emperor Doom, a comic only the Marvel Comics app has, so there is no provider
+record to retain. Such a row is bound instead to its route's named viewer, the key that viewer
+derives, and the reviewed mapping row, pinned by the mapping's bytes. Its plan also pins the
+checklist that authoring the reviewed mapping writes: the route must write exactly that, and when
+authoring has already written it, the route lifts the insertion back out, checks the remainder is
+the pre-image and projects only the payload.
+
+Re-vendoring any of these guides rebuilds its payload from the source packet and reverts the
 correction without warning. After a re-vendor, reapply the route to the reviewed pre-image.
 `test/published-corrections.test.js` compares each shipped guide with the route's output, so it
 fails on a revert.

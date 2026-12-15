@@ -37,6 +37,7 @@ import { constants, homedir } from 'node:os';
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 
 import {
   LOCAL_SERVER_HEADER_NAME, LOCAL_SERVER_HEADER_VALUE, LOCAL_SERVER_HEALTH_PATH,
@@ -24431,6 +24432,41 @@ function observeNativeDownloads(arm, ordinal, common, blank, requireCompletion) 
   };
 }
 
+const HISTORICAL_EDGE_VERSION = '152.0.4191.66';
+const HISTORICAL_DRIVER_VERSION = '25.13.0';
+const HISTORICAL_LOCK_SHA256 = '46d0cc71e1bf3cb28dcd3e435e4b4babec58a57dad1cc3e1d1cdbcdc1e59631d';
+
+function installedDiagnosticEdgeVersion() {
+  const edge = resolveEdge();
+  if (!edge) return 'unknown';
+  try {
+    const version = execFileSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command',
+      '(Get-Item -LiteralPath $env:MRT_DIAGNOSTIC_EDGE -ErrorAction Stop).VersionInfo.ProductVersion'], {
+      env: { ...process.env, MRT_DIAGNOSTIC_EDGE: edge }, encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'pipe'], timeout: 5000, windowsHide: true,
+    });
+    return safeVersion(version.trim());
+  } catch {
+    return 'unknown';
+  }
+}
+
+function historicalDiagnosticMismatch() {
+  if (!/^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA ?? '')
+    || process.env.GITHUB_SHA !== process.env.GITHUB_WORKFLOW_SHA
+    || !/^[1-9]\d*$/.test(process.env.GITHUB_RUN_ID ?? '')
+    || !/^[1-9]\d*$/.test(process.env.GITHUB_RUN_ATTEMPT ?? '')) return 'source-identity';
+  const lock = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url));
+  if (createHash('sha256').update(lock).digest('hex') !== HISTORICAL_LOCK_SHA256) {
+    return `driver-lock expected=recorded-crlf-lock required-driver=${HISTORICAL_DRIVER_VERSION}`;
+  }
+  const driver = driverVersion(resolveDriver() ?? '');
+  if (driver !== HISTORICAL_DRIVER_VERSION) return `driver-version expected=${HISTORICAL_DRIVER_VERSION} actual=${driver}`;
+  const edge = installedDiagnosticEdgeVersion();
+  if (edge !== HISTORICAL_EDGE_VERSION) return `edge-version expected=${HISTORICAL_EDGE_VERSION} actual=${edge}`;
+  return null;
+}
+
 async function diagnosticBrowserIdentity(browser, driver, profiles, completionWait) {
   const { tmpdir } = await import('node:os');
   const { isAbsolute, relative } = await import('node:path');
@@ -24450,7 +24486,7 @@ async function diagnosticBrowserIdentity(browser, driver, profiles, completionWa
     distinctProfile: !!profile && !profiles.has(profile),
   };
   console.log(`DIAGNOSTIC identity=${JSON.stringify(facts)}`);
-  if (facts.browser !== 'Edg/152.0.4191.66' || facts.driver !== '25.13.0'
+  if (facts.browser !== `Edg/${HISTORICAL_EDGE_VERSION}` || facts.driver !== HISTORICAL_DRIVER_VERSION
     || facts.pipe || !facts.debuggingPort || !facts.webSocket || !facts.headless
     || !facts.temporaryProfile || !facts.distinctProfile) throw new Error('Diagnostic identity mismatch');
   profiles.add(profile);
@@ -24477,18 +24513,10 @@ async function runContextExportIsolation(mode) {
   const profiles = new Set();
   const arms = [];
   let exitCode = 0;
+  let mismatch;
   try {
-    const { createHash } = await import('node:crypto');
-    const lock = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url));
-    if (createHash('sha256').update(lock).digest('hex')
-      !== '46d0cc71e1bf3cb28dcd3e435e4b4babec58a57dad1cc3e1d1cdbcdc1e59631d'
-      || !/^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA ?? '')
-      || process.env.GITHUB_SHA !== process.env.GITHUB_WORKFLOW_SHA
-      || !/^[1-9]\d*$/.test(process.env.GITHUB_RUN_ID ?? '')
-      || !/^[1-9]\d*$/.test(process.env.GITHUB_RUN_ATTEMPT ?? '')
-      || driverVersion(resolveDriver() ?? '') !== '25.13.0') {
-      throw new Error('Diagnostic source or driver identity mismatch');
-    }
+    mismatch = historicalDiagnosticMismatch();
+    if (mismatch) throw new Error('Historical diagnostic setup mismatch');
     const recoveryComparison = mode === 'recovery-export-completion';
     const exportId = recoveryComparison ? 'restore-copy-workflow' : 'reader-round-trip';
     const exportScenario = SCENARIOS.find((scenario) => scenario.id === exportId);
@@ -24561,7 +24589,7 @@ async function runContextExportIsolation(mode) {
   } catch (error) {
     common.valid = false;
     exitCode = 1;
-    console.error(`FAIL diagnostic=${mode} stage=setup code=${failureCode(error)}`);
+    console.error(`FAIL diagnostic=${mode} stage=setup code=${failureCode(error)}${mismatch ? ` reason=${mismatch}` : ''}`);
   }
   const outcome = !common.valid ? 'setup-aborted'
     : arms.some((arm) => arm.sentinel?.status === 'not-run') ? 'comparison-incomplete'

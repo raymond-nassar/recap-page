@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "moon-knight-reading-order",
+  "payloadFile": "src/data/moon_knight_reading_order.json",
+  "checklistFile": "src/data/orders/moon-knight-reading-order.md",
+  "scope": "Published payload projection of one app-only comic insertion. The checklist must equal what authoring the reviewed mapping writes; authoring records, signed fields and relationship reports are not changed by this plan.",
+  "before": {
+    "count": 382,
+    "placeholders": 0,
+    "payloadSha256": "3f60b056256fb178fb76f0c01ccf3ea85a317d26f1f123105790fa93a7770985",
+    "checklistSha256": "1a3265dfcb0763a2993c714a2878c2da185d948b24cc45bd4eae26dd0a23c76d",
+    "vectorDigest": "6758de3356e13ac268a590514859f69f74ace4e077573d17055fe3d124eb54cc"
+  },
+  "approved": {
+    "count": 383,
+    "vectorDigest": "440852e43c95a4f87e72572a43ea5c694d857bd7dc1151deb5808caeab1d87c7",
+    "checklistSha256": "7f28a92f7fa3bd7384309caed5d9b7e233627ae12de7370db7cf13956987f535",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "preImageCommit": "a1faecb723be1ac1417d80d766c918b767f8b83f",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "reviewHead": "a1faecb723be1ac1417d80d766c918b767f8b83f",
+    "reviewedDiffSha256": "1b3c4c054ccbde907886715b9e0a785055985f4d5459cf46b79fd17b14881a7b",
+    "reviewRecordSha256": "edbcde8097b4a6d9af28da1a2b105610c35f09f526c42e9f5609218fcece1672",
+    "reviewedAt": "2026-12-14T16:15:42.7308581-08:00",
+    "reapproval": "emperor-doom-published-corrections"
+  },
+  "operations": [
+    {
+      "kind": "insert",
+      "afterIndex": 93,
+      "section": "Marvel Graphic Novel (1982) #27: Emperor Doom",
+      "rows": [
+        {
+          "sourcePosition": 114,
+          "issueId": -8000000000036975,
+          "appViewer": "36975",
+          "title": "Marvel Graphic Novel (1982) #27",
+          "url": "https://www.marvelcomicsapp.com/viewer/36975",
+          "identityEvidence": "service-identity",
+          "ownerApproval": "2026-12-14 11:19 identity=B_use_36975",
+          "serviceMapping": {
+            "file": "scripts/data/cbh-mappings/moon-knight-reading-order.json",
+            "lfSha256": "342c170c88488ea67c4426936fdca970ea08ea515964bda14b249228ba0ef144",
+            "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+          }
+        }
+      ]
+    }
+  ]
+}

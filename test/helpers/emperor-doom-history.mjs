@@ -13,11 +13,16 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const baseline = 'feb7cf5af67b9ff0ec5c790b171988d21350c515';
 export const emperorDoomIssueId = -8000000000036975;
+// Each card's published empty-record and placeholder counts are pinned so the census can import
+// without Git history; the replay checks them against the baseline card when it reads it. A new
+// group is a collection the comic added to its card.
 const changes = new Map([
-  ['doctor-doom-primer', { insertAt: 33 }],
-  ['the-55-best-marvel-comics-of-the-1980s', { insertAt: 97 }],
-  ['moon-knight-reading-order', { insertAt: 94 }],
-  ['namor-sub-mariner-reading-order', { replaceAt: 365, from: -1704765415 }],
+  ['doctor-doom-primer', { insertAt: 33, emptyRecords: 0, placeholders: 0, newGroups: 1 }],
+  ['the-55-best-marvel-comics-of-the-1980s', { insertAt: 97, emptyRecords: 0, placeholders: 0, newGroups: 1 }],
+  ['moon-knight-reading-order', { insertAt: 94, emptyRecords: 8, placeholders: 0, newGroups: 1 }],
+  ['namor-sub-mariner-reading-order', {
+    replaceAt: 365, from: -1704765415, emptyRecords: 3, placeholders: 8, newGroups: 0,
+  }],
 ]);
 // LF SHA-256 of each file's approved bytes after the change, as reviews 167f203f approved them.
 // A file absent here, such as a CBH checklist before its rebuild, maps back only from its
@@ -33,6 +38,11 @@ const APPROVED = new Map([
   ['scripts/data/cbh-packets/namor-sub-mariner-reading-order.json', '57a8f8a5de5b000944581494450759785a92492f9363cbc1de11feed536c1271'],
   ['scripts/data/cbh-mappings/namor-sub-mariner-reading-order.json', 'b76ca7374526f18b3880603effcc348113b2903938142be94a47fc890519d3f6'],
   ['scripts/data/cbh-overlaps/namor-sub-mariner-reading-order.json', '13d5835c60a4d6963590966cd89106cfa1bf6dd318dcee94ae79c9ed7fd56e41'],
+  // The three rebuilt CBH checklists: Namor's gap-delta output, and what authoring the reviewed
+  // Moon Knight and 1980s mappings writes, which their published corrections must also reproduce.
+  ['src/data/orders/namor-sub-mariner-reading-order.md', '4911a95570f08d01c663c972a04da6aa6ccf15917a8204d19fd1ade8d75de089'],
+  ['src/data/orders/moon-knight-reading-order.md', '7f28a92f7fa3bd7384309caed5d9b7e233627ae12de7370db7cf13956987f535'],
+  ['src/data/orders/the-55-best-marvel-comics-of-the-1980s.md', 'a3d1d95e4e35ecfe193191eff039a46b7507c5fc751859b3f6ab85f09a95f0bd'],
 ]);
 const lfSha256 = (text) => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
 const originals = new Map();
@@ -72,6 +82,26 @@ function afterIds(id) {
   return after;
 }
 
+// The app holds no provider details for the comic, so each of the four slots is one empty record.
+// Three are new rows and Namor's retires a placeholder. A list empty of such records before gains
+// its first one, and still has both kinds of gap if its placeholders remain.
+export const emperorDoomCensusDelta = (() => {
+  let items = 0;
+  let placeholders = 0;
+  let emptyEntries = 0;
+  let bothEntries = 0;
+  for (const change of changes.values()) {
+    const replaced = Object.hasOwn(change, 'replaceAt') ? 1 : 0;
+    items += 1 - replaced;
+    placeholders += replaced;
+    if (change.emptyRecords === 0) {
+      emptyEntries += 1;
+      if (change.placeholders - replaced > 0) bothEntries += 1;
+    }
+  }
+  return Object.freeze({ items, placeholders, emptyRecords: changes.size, emptyEntries, bothEntries });
+})();
+
 // Only the published vector or the exact approved change maps back; anything else is left for
 // the assertion that judges it.
 export function beforeEmperorDoomIssueIds(id, ids) {
@@ -103,10 +133,13 @@ export function beforeEmperorDoomManifest(manifest) {
   return { ...manifest, lists: manifest.lists.map(beforeEmperorDoomManifestEntry) };
 }
 
-const MOVED = ['count', 'placeholderCount', 'ownerConfirmedIdentityCount', 'updatedAt'];
+const MOVED = ['count', 'placeholderCount', 'emptyRecordCount', 'collections', 'ownerConfirmedIdentityCount', 'updatedAt'];
 export function beforeEmperorDoomCatalogEntry(entry) {
   if (!changes.has(entry.id)) return entry;
   const prior = priorCard(entry.id);
+  const change = changes.get(entry.id);
+  assert.deepEqual([prior.emptyRecordCount ?? 0, prior.placeholderCount ?? 0],
+    [change.emptyRecords, change.placeholders], `${entry.id}: pinned published counts differ from the baseline card`);
   const restored = { ...entry };
   for (const key of MOVED) {
     if (Object.hasOwn(prior, key)) restored[key] = prior[key];
@@ -119,6 +152,10 @@ export function beforeEmperorDoomCatalogEntry(entry) {
     : [prior.placeholderCount, prior.placeholderCount - 1];
   assert.ok(placeholders.includes(entry.placeholderCount),
     `${entry.id}: placeholder count is not the approved Emperor Doom change`);
+  assert.ok([change.emptyRecords, change.emptyRecords + 1].includes(entry.emptyRecordCount ?? 0),
+    `${entry.id}: empty record count is not the approved Emperor Doom change`);
+  assert.ok([prior.collections, prior.collections + change.newGroups].includes(entry.collections),
+    `${entry.id}: collection count is not the approved Emperor Doom change`);
   return restored;
 }
 

@@ -3,7 +3,9 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { assertApprovedRelationshipReview, mergePacketEntries, selectedIssueIds } from '../author-cbh-packet.mjs';
+import {
+  assertApprovedRelationshipReview, hasAppliedGapDelta, mergePacketEntries, selectedIssueIds,
+} from '../author-cbh-packet.mjs';
 import {
   preflightPublication, preflightPublicationWrites, readPublicationInputs, requireCleanPreflight,
 } from '../check-publication.mjs';
@@ -1425,6 +1427,8 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
   assert.equal(contract.approvalDigest, mapping.relationshipReview.approvalDigest);
   assertMappingMatchesPacketOccurrences(packet, mapping);
   if (cbhBaseline) {
+    assert.ok(!hasAppliedGapDelta(payload, root),
+      'The registered guide holds a reviewed gap delta its captured contract predates; change its identities through the gap delta route.');
     assertCbhBaselinePayload(contract, mapping, payload, inputs.contents.get(paths.markdown).toString('utf8'));
   } else {
     assert.equal(canonicalJson(payload.items.map((item) => item.issueId)),

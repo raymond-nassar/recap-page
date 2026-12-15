@@ -3149,7 +3149,7 @@
         "Classic Marvel",
         "Best of the decade"
       ],
-      "expect": 188,
+      "expect": 189,
       "timeline": 1980
     },
     {
@@ -7835,7 +7835,7 @@
         "Khonshu",
         "Comic Book Herald"
       ],
-      "expect": 382,
+      "expect": 383,
       "timeline": 1972,
       "coverIssueId": 51010
     },

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "the-55-best-marvel-comics-of-the-1980s",
+  "payloadFile": "src/data/the_55_best_marvel_comics_of_the_1980s.json",
+  "checklistFile": "src/data/orders/the-55-best-marvel-comics-of-the-1980s.md",
+  "scope": "Published payload projection of one app-only comic insertion. The checklist must equal what authoring the reviewed mapping writes; authoring records, signed fields and relationship reports are not changed by this plan.",
+  "before": {
+    "count": 188,
+    "placeholders": 0,
+    "payloadSha256": "3f3cac05608647c4233765c0e2929451336e82b1fb88cf0b8784337de84d401d",
+    "checklistSha256": "3f2796af2f3de9eac5b9bfbecdeb85a4bd490a6f06c8618abe6fd9160a40fee2",
+    "vectorDigest": "fb7879c0d979b6139029df231cf8dd669fe3ebb7c49c0568737898d3a256dc30"
+  },
+  "approved": {
+    "count": 189,
+    "vectorDigest": "64297dc1b05ca3144fe7723a23eae98c153ed3ef1a555ac062ba7f52372f4df7",
+    "checklistSha256": "a3d1d95e4e35ecfe193191eff039a46b7507c5fc751859b3f6ab85f09a95f0bd",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "preImageCommit": "a1faecb723be1ac1417d80d766c918b767f8b83f",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "reviewHead": "a1faecb723be1ac1417d80d766c918b767f8b83f",
+    "reviewedDiffSha256": "1b3c4c054ccbde907886715b9e0a785055985f4d5459cf46b79fd17b14881a7b",
+    "reviewRecordSha256": "edbcde8097b4a6d9af28da1a2b105610c35f09f526c42e9f5609218fcece1672",
+    "reviewedAt": "2026-12-14T16:15:42.7308581-08:00",
+    "reapproval": "emperor-doom-published-corrections"
+  },
+  "operations": [
+    {
+      "kind": "insert",
+      "afterIndex": 96,
+      "section": "Year: 1987; Issues: OGN",
+      "rows": [
+        {
+          "sourcePosition": 110,
+          "issueId": -8000000000036975,
+          "appViewer": "36975",
+          "title": "Marvel Graphic Novel (1982) #27",
+          "url": "https://www.marvelcomicsapp.com/viewer/36975",
+          "identityEvidence": "service-identity",
+          "ownerApproval": "2026-12-14 11:19 identity=B_use_36975",
+          "serviceMapping": {
+            "file": "scripts/data/cbh-mappings/the-55-best-marvel-comics-of-the-1980s.json",
+            "lfSha256": "87d7757b854a54489de1470fd1ca68bbfb0f30011b409f312d01392a3ec37546",
+            "evidenceSha256": "52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813"
+          }
+        }
+      ]
+    }
+  ]
+}

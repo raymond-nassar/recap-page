@@ -11,6 +11,7 @@ import {
   approvalDigestFor,
   assertMappingMatchesPacketOccurrences,
   digestCanonicalJson,
+  libraryDigestExcludingOrders,
   libraryDigestFor,
   packetDigestFor,
   sourceGapResolutionDigestFor,
@@ -27,10 +28,14 @@ import { assertApprovedRelationshipReview, buildMarkdown } from '../scripts/auth
 
 import { CBH_LATER_ORDER_IDS } from '../scripts/lib/cbro-evidence.mjs';
 import { historicalAgathaLibrarySnapshot } from './helpers/agatha-historical-library.mjs';
-import { buildReportForMapping as buildLiveReportForMapping } from '../scripts/report-order-overlap.mjs';
+import {
+  buildReportForMapping as buildLiveReportForMapping, loadLibrarySnapshot,
+} from '../scripts/report-order-overlap.mjs';
+import { beforeEmperorDoomIssueIds, beforeEmperorDoomManifestEntry } from './helpers/emperor-doom-history.mjs';
 
 import { moonKnightSourceLedger } from '../scripts/data/cbh-source-ledgers/moon-knight-reading-order.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 import {
   addIssuesToList,
   createEmptyState,
@@ -3924,7 +3929,8 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   assert.equal(manifest.lists.find((entry) => entry.id === moonKnightCandidateId).expect, 383);
   assert.equal(catalogEntry.count, 383);
   assert.equal(catalogEntry.placeholderCount, 0);
-  assert.equal(catalogEntry.emptyRecordCount, 8);
+  // Emperor Doom at source position 114 is app-only, with no provider details, so it is the ninth.
+  assert.equal(catalogEntry.emptyRecordCount, 9);
   assert.deepEqual(
     packet.sourceGapResolutions.map((resolution) => resolution.sourcePosition),
     [74, 75, 77, 97, 114, 119, 120, 121, 122, 124, 184, 185, 186, 187, 188, 190, 191, 192],
@@ -3978,7 +3984,9 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   );
   assert.deepEqual(
     parsed.entries.map((entry) => String(entry.issueId)),
-    mapping.rows.map((row) => String(row.selectedIssueId)),
+    // Emperor Doom's row has no provider id; its checklist entry names the app viewer's tagged key.
+    mapping.rows.map((row) => String(row.serviceIdentity
+      ? viewerKey(row.serviceIdentity.appViewer) : row.selectedIssueId)),
   );
   assert.doesNotThrow(() => validateFrozenPacket(packet, {
     expectedId: moonKnightCandidateId,
@@ -3987,13 +3995,42 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   }));
   assert.doesNotThrow(() => validateMappingDigest(mapping));
   assert.doesNotThrow(() => validateReportDigest(report));
-  assert.deepEqual(report, currentReport);
   assert.equal(report.libraryDigest, '6fb29d5606999bf91dd6ff2fd68efaf35f909ca566d93601f0fb776826523620');
+  // The 1980s correction was authored after this report, so it is the one later change the live
+  // library may hold: that comparison gains Emperor Doom and keeps its relationship. Anything else
+  // means the frozen review no longer describes the library and must be renewed.
+  const liveByOrder = new Map(currentReport.comparisons.map((comparison) => [comparison.orderId, comparison]));
+  assert.deepEqual([...liveByOrder.keys()], report.comparisons.map((comparison) => comparison.orderId));
+  for (const comparison of report.comparisons) {
+    const live = liveByOrder.get(comparison.orderId);
+    if (comparison.orderId !== 'the-55-best-marvel-comics-of-the-1980s') {
+      assert.deepEqual(live, comparison);
+      continue;
+    }
+    assert.deepEqual({ ...live, sharedCount: live.sharedCount - 1,
+      sharedIds: live.sharedIds.filter((issueId) => issueId !== '-8000000000036975') }, comparison);
+    assert.equal(live.sharedIds.includes('-8000000000036975'), true);
+  }
+  assert.deepEqual(
+    { ...currentReport, comparisons: null, libraryDigest: null, reportDigest: null },
+    { ...report, comparisons: null, libraryDigest: null, reportDigest: null },
+  );
+  // Comparisons cannot see a change to rows Moon Knight does not share, so the approval is checked
+  // against the actual library with only the 1980s Emperor Doom change undone by the history helper.
+  const eightiesId = 'the-55-best-marvel-comics-of-the-1980s';
+  const snapshot = await loadLibrarySnapshot();
+  const reviewedLibrary = {
+    ...snapshot,
+    manifest: { ...snapshot.manifest, lists: snapshot.manifest.lists.map((entry) => (
+      entry.id === eightiesId ? beforeEmperorDoomManifestEntry(entry) : entry)) },
+    orderIssueIds: snapshot.orderIssueIds.map((order) => (order.id === eightiesId
+      ? { ...order, issueIds: beforeEmperorDoomIssueIds(eightiesId, order.issueIds) } : order)),
+  };
   assert.doesNotThrow(() => assertApprovedRelationshipReview({
     packet,
     mapping,
     report,
-    currentLibraryDigest: currentReport.libraryDigest,
+    currentLibraryDigest: libraryDigestExcludingOrders(reviewedLibrary, [moonKnightCandidateId]),
     expectedOrderIds: report.comparisons.map((comparison) => comparison.orderId),
   }));
 });

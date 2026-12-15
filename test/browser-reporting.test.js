@@ -354,12 +354,11 @@ test('native evidence distinguishes late exit observation from disconnect before
 
 function diagnosticFixture(
   fault = '', args = ['--diagnostic=context-export-isolation'], expectedDownloads = 1,
-  lockText = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url), 'utf8'),
 ) {
-  // The recorded Windows diagnostic hashes CRLF bytes; Linux CI checks out the same lock with LF.
-  const lock = lockText.replace(/\r?\n/g, '\r\n');
+  const activeLock = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url));
   const script = `
     import assert from 'node:assert/strict';
+    import { createHash as hash } from 'node:crypto';
     import { EventEmitter } from 'node:events';
     import { constants, tmpdir } from 'node:os';
     import { dirname, join } from 'node:path';
@@ -413,12 +412,36 @@ function diagnosticFixture(
     };
     const clearTimeout = (timer) => timers.delete(timer);
     const events = [];
-    const readFileSync = (path) => String(path).endsWith('package-lock.json')
-      ? (fault === 'lock' ? 'wrong-lock' : ${JSON.stringify(lock)})
-      : JSON.stringify({ name: 'puppeteer-core', version: fault === 'driver' ? 'unknown' : '25.13.0' });
+    const activeLock = Buffer.from(${JSON.stringify(activeLock.toString('base64'))}, 'base64');
+    const recordedLock = Buffer.from('historical-lock-test-input\\r\\n');
+    const createHash = (algorithm) => {
+      assert.equal(algorithm, 'sha256');
+      return { update(bytes) {
+        assert.ok(Buffer.isBuffer(bytes), 'the lock must be hashed as raw bytes');
+        return bytes.equals(recordedLock)
+          ? { digest: () => '46d0cc71e1bf3cb28dcd3e435e4b4babec58a57dad1cc3e1d1cdbcdc1e59631d' }
+          : hash(algorithm).update(bytes);
+      } };
+    };
+    const readFileSync = (path, encoding) => {
+      if (String(path).endsWith('package-lock.json')) {
+        assert.equal(String(path), new URL('../tools/browser-proof/package-lock.json', import.meta.url).href);
+        assert.equal(encoding, undefined);
+        if (fault === 'active-lock') return activeLock;
+        if (fault === 'lock') return Buffer.from('historical-lock-test-input\\n');
+        return recordedLock;
+      }
+      return JSON.stringify({ name: 'puppeteer-core', version: fault === 'driver' ? '26.1.0' : '25.13.0' });
+    };
     const existsSync = () => true;
     const resolveDriver = () => secret;
     const resolveEdge = () => secret;
+    const execFileSync = (command, args, options) => {
+      assert.equal(command, 'powershell.exe');
+      assert.equal(options.env.MRT_DIAGNOSTIC_EDGE, secret);
+      assert.match(args.at(-1), /VersionInfo\\.ProductVersion/);
+      return fault === 'edge-version' ? '158.0.4370.61\\r\\n' : '152.0.4191.66\\r\\n';
+    };
     const pathToFileURL = () => ({ href: 'data:text/javascript,export default globalThis.fixtureDriver' });
     const prerequisiteFailure = () => { throw failure(); };
     const HOST = '127.0.0.1';
@@ -642,15 +665,23 @@ test('context isolation fixes two fresh arms and four contexts without changing 
   assert.equal(completed.pending, 0);
 });
 
-test('Windows diagnostic fixture retains exact hosted lock identity from LF and CRLF checkouts', () => {
-  const lf = readFileSync(new URL('../tools/browser-proof/package-lock.json', import.meta.url), 'utf8')
-    .replace(/\r\n/g, '\n');
-  for (const lock of [lf, lf.replace(/\n/g, '\r\n')]) {
-    const result = diagnosticFixture('', ['--diagnostic=context-export-isolation'], 1, lock);
-    assert.equal(result.status, 0, result.output);
-    assert.equal(result.facts.launches, 2);
-    assert.equal(result.facts.created, 4);
-    assert.equal(result.summary.outcome, 'both-passed-inconclusive');
+test('all fixed diagnostics refuse the active lock before launching', () => {
+  for (const mode of ['context-export-isolation', 'native-export-completion', 'recovery-export-completion']) {
+    const result = diagnosticFixture('active-lock', [`--diagnostic=${mode}`]);
+    assert.equal(result.status, 1, result.output);
+    assert.equal(result.facts.launches, 0);
+    assert.deepEqual(result.summary, { diagnostic: mode, qualified: false, outcome: 'setup-aborted', arms: [] });
+    assert.match(result.stderr, /reason=driver-lock\b/);
+  }
+});
+
+test('a different raw lock or tool version aborts with a reason before launch', () => {
+  for (const [fault, reason] of [['lock', 'driver-lock'], ['driver', 'driver-version'], ['edge-version', 'edge-version']]) {
+    const result = diagnosticFixture(fault);
+    assert.equal(result.status, 1, result.output);
+    assert.equal(result.facts.launches, 0);
+    assert.equal(result.summary.outcome, 'setup-aborted');
+    assert.ok(result.stderr.includes(`reason=${reason}`), result.stderr);
   }
 });
 

@@ -109,7 +109,7 @@ durable storage remain: normalization drops it at `src/js/lib/model.js:239-241`,
 strip it at `src/js/api.js:121`, and the request uses `no-store`.
 
 **Curated authoring is Node-only.** `src/js/lib/curated.js` parses the manifest for
-`scripts/vendor-orders.mjs:34` and `scripts/author-cbh-packet.mjs:8`. These never run in the browser.
+`scripts/vendor-orders.mjs:34` and `scripts/author-cbh-packet.mjs:9`. These never run in the browser.
 The Node-only `scripts/lib/chapter-orders.mjs` turns a noncatalog source order into ordinary child
 payloads, catalog entries, a reading path, and overlap evidence. The browser needs no partition
 model. Every other module under `src/js/lib/` is browser-reachable.

@@ -118,6 +118,8 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [West Coast Avengers Annual (1986) #2 <!-- mrt:source-occurrence=112 -->](https://www.marvel.com/comics/issue/17939/west_coast_avengers_annual_1986_2)
 ## Avengers Annual (1967) #16
 - [ ] [Avengers Annual (1967) #16 <!-- mrt:source-occurrence=113 -->](https://www.marvel.com/comics/issue/6930/avengers_annual_1967_16)
+## Marvel Graphic Novel (1982) #27: Emperor Doom
+- [ ] [Marvel Graphic Novel (1982) #27 <!-- mrt:source-occurrence=114 -->](https://www.marvelcomicsapp.com/viewer/36975)
 ## West Coast Avengers (1985) #38-46
 - [ ] [West Coast Avengers (1985) #38 <!-- mrt:source-occurrence=115 -->](https://www.marvel.com/comics/issue/17918/west_coast_avengers_1985_38)
 - [ ] [West Coast Avengers (1985) #39 <!-- mrt:source-occurrence=116 -->](https://www.marvel.com/comics/issue/17919/west_coast_avengers_1985_39)
