@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "puppeteer-core": "26.1.0"
+    "puppeteer-core": "26.3.0"
   }
 }
