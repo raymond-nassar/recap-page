@@ -9843,6 +9843,25 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelector('#restore-report').textContent.includes('Saved reading-data copy restored'));
       t.check('explicit saved-copy restoration deliberately recovers the two-list replacement',
         (await readState(page)).listOrder.length === 2 && !!(await readState(page)).lists.intervening);
+      const prior = await page.evaluate(() => {
+        const write = Storage.prototype.setItem;
+        let snapshots = 0;
+        Storage.prototype.setItem = function (key, text) {
+          if (key === 'mrt.state.v2' || (key === 'mrt.state.prerestore' && ++snapshots > 1)) {
+            throw new DOMException('Injected refusal', 'QuotaExceededError');
+          }
+          write.call(this, key, text);
+        };
+        return localStorage.getItem('mrt.state.prerestore');
+      });
+      await pick();
+      await click(page, '#ask-ok');
+      await page.waitForFunction(() => !document.querySelector('#restore-file').disabled);
+      t.check('if both restore and repair fail, the earlier copy is immediately offered for download',
+        await page.evaluate((expected) => {
+          const button = document.querySelector('#salvage-list [data-act="download"]');
+          return !!expected && !!button && localStorage.getItem(button.dataset.key) === expected;
+        }, prior));
     },
   },
   {

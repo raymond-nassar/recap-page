@@ -1153,6 +1153,8 @@ export class Store {
     if (recovering && (!expected.snapshot || sameReaderCopy(expected.snapshot, expected.main))) {
       return { ok: false, changed: false, errors: ['There is nothing to undo: the snapshot matches your saved data.'] };
     }
+    const conflict = this.restoreConflict(expected);
+    if (conflict) return conflict;
     const state = reconcileIdentities(checked.state);
     const serialized = serializeReader(state);
     const writes = [
@@ -1166,6 +1168,7 @@ export class Store {
         // The undo slot must change before the main swap. If quota also refuses a rewind,
         // keep a checked copy under the existing downloadable recovery list instead.
         const release = expected.snapshot && expected.snapshot !== expected.main
+          && this.storage.getItem(PRERESTORE_KEY) === expected.snapshot
           ? this.guardCopy(expected.snapshot) : null;
         started = true;
         const result = this.replace(state, { expected, recovering, serialized });
@@ -1187,14 +1190,18 @@ export class Store {
     return this.replace(reconcileIdentities(checked.state), { expected, recovering });
   }
 
-  replace(state, { expected, recovering, serialized = serializeReader(state) }) {
-    if (expected) {
-      const current = this.captureRestore();
-      if (!current.ok) return { ok: false, changed: false, errors: current.errors };
-      if (current.main !== expected.main || current.snapshot !== expected.snapshot) {
-        return { ok: false, changed: false, errors: ['Reading data or the saved copy changed while you were choosing. Review the current data and try again; nothing was overwritten.'] };
-      }
+  restoreConflict(expected) {
+    const current = this.captureRestore();
+    if (!current.ok) return { ok: false, changed: false, errors: current.errors };
+    if (current.main !== expected.main || current.snapshot !== expected.snapshot) {
+      return { ok: false, changed: false, errors: ['Reading data or the saved copy changed while you were choosing. Review the current data and try again; nothing was overwritten.'] };
     }
+    return null;
+  }
+
+  replace(state, { expected, recovering, serialized = serializeReader(state) }) {
+    const conflict = expected && this.restoreConflict(expected);
+    if (conflict) return conflict;
 
     // Stamped like an ordinary write, so what lands here is the same shape persist() writes and this
     // tab's next edit compares against its own restore rather than against what it read at boot.

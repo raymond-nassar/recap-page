@@ -157,6 +157,7 @@ export function createReadingStorage(raw, {
     const cached = cache.get(key);
     if (cached && cached.physical === physical && (!cached.local || loaded.has(cached.local.detailId))) return cached.logical;
     const local = reference(physical);
+    if (key === KEY && local && !local.writeToken) throw unavailable();
     const logical = local ? expand(local, loaded.get(local.detailId)) : physical;
     cache.set(key, { physical, logical, local });
     return logical;

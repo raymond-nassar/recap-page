@@ -330,7 +330,8 @@ test('every issue-bearing surface uses the shared focus route while retaining re
   assert.match(search, /if \(checkbox\.checked\) selectComics\(\[item\]\)/);
   assert.match(add, /selected\.set\(item\.issueId, mergeIssueMetadata\(selected\.get\(item\.issueId\), item\)\)/);
   assert.doesNotMatch(search, /saveSelection\(/);
-  assert.match(add, /result = saveSelection\(\[\.\.\.selected\.values\(\)\]/);
+  assert.match(add, /const submitted = \[\.\.\.selected\.values\(\)\]/);
+  assert.match(add, /result = await saveSelection\(submitted, destination\)/);
 
   const library = read('src/js/views/library.js');
   assert.match(library, /view\.value === 'library-read'/);

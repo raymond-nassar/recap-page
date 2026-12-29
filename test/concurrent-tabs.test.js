@@ -124,6 +124,7 @@ test('453 foreign adoption retains valid temporary links but actual erase and un
     assert.ok(match, `${name} composition callback exists`);
     return runInNewContext(`({${match[0]}})`, {
       store: readerStore,
+      recoveryView: { renderSalvage() {} },
       readerLinkView: { reconcile: (outcome) => links.reconcile(readerStore.state, outcome) },
       readingView: { forgetDeleted() {} },
       importDraft: { invalidate: async () => ({ ok: true }) },

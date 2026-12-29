@@ -186,6 +186,31 @@ test('a failed restore and failed rewind retain the earlier checked backup, with
   }
 });
 
+test('a stale confirmation cannot bring back a recovery copy removed in another tab', async () => {
+  const { disk, state, open } = fixture();
+  disk.set(PRERESTORE_KEY, JSON.stringify(exportBackup(state)));
+  const store = await open();
+  const expected = store.captureRestore();
+  disk.delete(PRERESTORE_KEY);
+  const result = await store.restorePrepared(JSON.stringify(exportBackup(createEmptyState())), expected);
+  assert.equal(result.ok, false);
+  assert.equal(result.changed, false);
+  assert.equal(disk.size, 0);
+});
+
+test('a recovery-only reference is not a main commit even when it holds a readable prior', async () => {
+  const { disk, state, open } = fixture();
+  disk.set(KEY, JSON.stringify(exportBackup(state)));
+  const store = await open();
+  await store.updatePrepared((s) => markRead(s, 1, true, 456));
+  const { schemaVersion, detailId } = JSON.parse(disk.get(KEY));
+  const ref = JSON.stringify({ schemaVersion, detailId });
+  disk.set(KEY, ref);
+  const second = await open();
+  assert.equal(second.detailsUnavailable, true);
+  assert.equal(disk.get(KEY), ref);
+});
+
 test('rechecking a version also detects removal after an earlier successful read', async () => {
   const { open, records, state, disk } = fixture();
   const store = await open();

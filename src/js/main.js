@@ -2754,6 +2754,7 @@ const dataView = createDataView({
   },
   onRestore: async (text, expected) => {
     const res = await store.restorePrepared(text, expected);
+    recoveryView.renderSalvage();
     readerLinkView.reconcile({ changed: res.changed });
     if (res.changed !== false) void importDraft.invalidate();
     if (res.ok) readingView.forgetDeleted();
@@ -2761,6 +2762,7 @@ const dataView = createDataView({
   },
   onUndoRestore: async (expected) => {
     const res = await store.restorePrepared(expected.snapshot, expected, true);
+    recoveryView.renderSalvage();
     readerLinkView.reconcile({ changed: res.changed });
     if (res.changed !== false) void importDraft.invalidate();
     if (res.ok) readingView.forgetDeleted();
@@ -2838,13 +2840,10 @@ const dataView = createDataView({
     let draftKept = null;
     if (result.readerErased === true) {
       if (!draftRemoved.ok) notify('#save-report', `Reading data was erased, but import draft cleanup did not finish. ${draftRemoved.error}`, 'error', 'import-draft-save');
-      try {
-        await readingStorage.collect();
-      } catch (error) {
-        console.warn('Saved comic details could not be cleared.', error);
-        cacheFailure = "Couldn't clear saved comic details. Try again in Backup & settings.";
-      }
-      if (await cache.clear() !== true) {
+      const [details, responses] = await Promise.allSettled([readingStorage.collect(), cache.clear()]);
+      if (details.status === 'rejected' || responses.status === 'rejected' || responses.value !== true) {
+        if (details.status === 'rejected') console.warn('Stored library details could not be cleared.', details.reason);
+        if (responses.status === 'rejected') console.warn('Cached details could not be cleared.', responses.reason);
         cacheFailure = "Couldn't clear saved comic details. Try again in Backup & settings.";
       }
       listHistory.load();
@@ -3805,6 +3804,8 @@ export function boot() {
     const aboutTraversal = typeof history.state?.aboutOpen === 'boolean';
     if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal, keepList });
     else showView('home', { focus: false, aboutTraversal });
+    // A followed path also carries the active list. Startup cleanup no longer redraws identical data.
+    if (bootRoute?.view === 'catalog' && bootRoute.pathId && !bootRoute.listId) syncHash();
   };
   // An address naming a list other than the active one saves that choice, so it waits for the startup
   // check like every other automatic write, with the address left exactly as it arrived until then. A
