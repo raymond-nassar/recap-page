@@ -874,6 +874,11 @@ bytes. It is not the binding limit here. There is no cover URL to store.
 Taking the missing records from each issue's own page on marvel.com is closed before it is
 evaluated, by Repository Constraint 2.
 
+On December 29, 2026 the owner chose to take cover addresses, and nothing else, from Comic Vine
+for comics that still have no cover, despite the reading of term 5 in the table above. The
+assessment above is left as it was written; the section "Comic Vine cover addresses" at the end of
+this document records the decision, its limits and the request to Comic Vine.
+
 ## The open question
 
 Every acceptance item of BL-099 is met except one, and it is the one that cannot be met by
@@ -1042,7 +1047,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1496-1500`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1500-1504`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1086,8 +1091,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:801` and the issue-details view at
-`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:121-131`,
+interface in the reading hero at `src/js/views/reading.js:807` and the issue-details view at
+`src/js/views/issue.js:93`. The function behind both is at `src/js/views/reading.js:121-131`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
@@ -5158,3 +5163,42 @@ Database credit.
   Annual (1976) #17 remains a recorded gap in every list.
 - The payloads of all three lists are now named outside the MIT grant in LICENSE. The binding,
   `scripts/data/owner-gcd/provider-rows.json`, holds no database data of its own.
+
+## Comic Vine cover addresses
+
+Issue #1862. Some comics the app knows exactly, by their Marvel issue number, have no cover in any
+bundled list. For those, the app may show Comic Vine's cover, with a "Cover from Comic Vine" link
+to that comic's Comic Vine page beside it.
+
+- **Owner decisions.** Approval to use Comic Vine's API with a credit link:
+  "comic_vine=proceed_with_credit". The decisions of December 29, 2026:
+  "permission=ask_first, deadline=December 30, default_setting=on_by_default, match_rule=standard,
+  credit_placement=start_three, credit_text=approve" and "permission_date=option_c_dec30,
+  wording=approve". The owner asks Comic Vine for written permission first. If Comic Vine has not
+  replied by December 30, 2026, the covers ship under its published API terms
+  (https://comicvine.gamespot.com/api/, read December 28, 2026): non-commercial use, a link back
+  to Comic Vine wherever its data is used, and access that Comic Vine may withdraw at any time.
+- **What is kept.** Two addresses per comic and nothing else: the tail of the cover image address
+  and the tail of the comic's Comic Vine page. They live in `src/data/comicVineCovers.js`, one row
+  per Marvel issue number. No title, date, credit, description, image or Comic Vine number beyond
+  the one inside the page address is stored, and no image bytes are kept anywhere (constraint 1).
+- **Where they show.** Only beside a link back: a comic's details, the Reading page's next comic
+  and its Coming up shelf, and a list's preview. Every other screen keeps the lettered tile.
+  Covers follow the existing Cover art setting, so turning covers off requests none.
+- **What never changes.** Saved data, imports, backups and comic search replies still refuse any
+  Comic Vine address, so the table is the only way one reaches the screen, and a comic's own cover
+  always wins. Removing the table removes every Comic Vine cover without touching anyone's data.
+- **The match rule** ("match_rule=standard"). The comic must carry a Marvel release date. Comic
+  Vine must have exactly one volume with the same name and starting year, and exactly one issue in
+  it with the same number. Its store date must fall within 7 days of Marvel's date, or its cover
+  month 0 to 3 months after it. Anything ambiguous stays blank. Comics with no provider details,
+  curated details, an app-only identity or no Marvel issue number are not candidates. On the pilot
+  of December 28, 2026 the rule accepted 206 of 209 missing covers in three volumes, and agreed
+  with 183 of 184 comics that already had a Marvel cover.
+- **How it is fetched.** `scripts/comic-vine-covers.mjs` runs by hand at maintenance time, never
+  in the app. It reads the maintainer's key from the environment, sends one request at a time at
+  least 31 seconds apart under a fixed cap, never retries, and stops at the first refusal,
+  throttling, challenge or unexpected reply. Replies are cached outside the repository with the
+  key removed. A test fails if any tracked file holds an API key.
+- **Not yet covered.** Comics added by lists published after the last run, and Android and iOS
+  behavior inside the apps, are not yet checked.

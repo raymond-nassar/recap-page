@@ -595,6 +595,8 @@ test('Android preparation copies shared feature modules with exact manifest dige
       ['js', 'views', 'shared', 'collected-editions.js'],
       ['data', 'marvelComicsAppLinks.js'],
       ['data', 'marvelComicsAppMuIssues.js'],
+      ['data', 'comicVineCovers.js'],
+      ['js', 'lib', 'comicVineCover.js'],
       ['js', 'lib', 'marvelComicsApp.js'],
       ['js', 'lib', 'marvelComicsAppUrl.js'],
     ]) {

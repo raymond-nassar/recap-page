@@ -44,6 +44,7 @@ export function createPreviewView({
   onIssueLoadFailure,
   onOpen,
   paintCover,
+  paintCreditedCover = null,
   presentation,
   restoreFocus,
 }) {
@@ -388,26 +389,36 @@ export function createPreviewView({
       const readCount = order.items.filter(readHere).length;
       const readSummary = readCount
         ? [el('p', { class: 'preview-read-summary', text: `${readCount} of ${order.items.length} read` })] : [];
-      const cover = (item) => {
+      const cover = (item, credit) => {
         if (!paintCover) return [];
         const img = el('img', { class: 'preview-cov-i', alt: '', loading: 'lazy', decoding: 'async' });
         const fallback = el('span', { class: 'preview-cov-f cover-fallback' });
-        paintCover(img, fallback, item, 'portrait_incredible');
+        if (paintCreditedCover) paintCreditedCover(img, fallback, credit, item, 'portrait_incredible');
+        else paintCover(img, fallback, item, 'portrait_incredible');
         return [el('span', { class: 'preview-cov', 'aria-hidden': true }, [img, fallback])];
       };
+      // The cover is hidden from assistive technology, so its Comic Vine link sits with the title
+      // rather than inside it, where it would be neither announced nor reachable.
+      const coverCredit = () => (paintCreditedCover
+        ? el('a', { class: 'cover-credit', target: '_blank', rel: 'noopener noreferrer', hidden: true })
+        : null);
       const readMark = (item) => (readHere(item)
         ? [el('span', { class: 'preview-read' }, [el('span', { 'aria-hidden': true, text: '\u2713' }), ' Read'])]
         : []);
-      const issueRow = (item, index) => el('li', sectional || eventLayout ? { dataset: { sectionalPosition: index } } : {}, [
-        el('span', { class: 'pn', text: String(index) }),
-        ...cover(item),
-        el('div', { class: 'preview-issue-info' }, [issueFocusAnchor(item, {
-          context: { kind: 'order', id: list.id },
-          surface: 'preview',
-          className: 'preview-issue-link',
-          children: item.title || 'Untitled comic',
-        }), ...readMark(item), tieInRatingLabels(el, list.id, item), collectedEditionLabels(el, list.id, item)]),
-      ]);
+      const issueRow = (item, index) => {
+        const credit = coverCredit();
+        return el('li', sectional || eventLayout ? { dataset: { sectionalPosition: index } } : {}, [
+          el('span', { class: 'pn', text: String(index) }),
+          ...cover(item, credit),
+          el('div', { class: 'preview-issue-info' }, [issueFocusAnchor(item, {
+            context: { kind: 'order', id: list.id },
+            surface: 'preview',
+            className: 'preview-issue-link',
+            children: item.title || 'Untitled comic',
+          }), ...readMark(item), tieInRatingLabels(el, list.id, item), collectedEditionLabels(el, list.id, item),
+          ...(credit ? [credit] : [])]),
+        ]);
+      };
       const credit = order.items.some((item) => editionRelations(list.id, item).length)
         ? [collectedEditionCredit(el)] : [];
       if (hasGcdDetails(order.items)) credit.push(gcdDetailsCredit(el));

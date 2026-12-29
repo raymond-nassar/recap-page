@@ -28,6 +28,7 @@ export function createIssueView({
   onStaleContext,
   paintBackground,
   paintCover,
+  paintCreditedCover = null,
   renderBreadcrumbs,
   readerPresentation = (issue) => ({ launchable: !!issuePresentation(issue)?.launchable, temporary: false }),
   seriesOnly,
@@ -98,8 +99,10 @@ export function createIssueView({
       : '';
     nodes.card.hidden = false;
     const variant = issueCoverVariant(nodes.image);
-    paintCover(nodes.image, nodes.fallback, issue, variant);
-    nodes.image.alt = coverUrl(issue, variant) ? `Cover of ${issue.title}` : '';
+    const shown = paintCreditedCover
+      ? paintCreditedCover(nodes.image, nodes.fallback, nodes.coverCredit, issue, variant)
+      : (paintCover(nodes.image, nodes.fallback, issue, variant), coverUrl(issue, variant));
+    nodes.image.alt = shown ? `Cover of ${issue.title}` : '';
     nodes.series.textContent = seriesOnly(issue.seriesName);
     nodes.number.textContent = presentation.number;
     paintBackground(nodes.background, issue);

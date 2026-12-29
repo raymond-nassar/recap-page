@@ -2722,6 +2722,150 @@ const SCENARIOS = [
     },
   },
   {
+    id: 'comic-vine-covers-1862',
+    title: '#1862 Comic Vine fills missing covers only beside its credit link, and only with covers on',
+    async run(page, t) {
+      const listId = 'cvlist';
+      const catalogId = 'civil-war-to-secret-invasion-cosmic-heroes';
+      const order = JSON.parse(readFileSync(new URL('../src/data/civil_war_to_secret_invasion_cosmic_heroes.json', import.meta.url), 'utf8'));
+      const pick = (id) => order.items.find((item) => item.issueId === id);
+      const owned = order.items.find((item) => item.issueId > 0 && item.cover);
+      const next = pick(20776);
+      const coming = pick(20775);
+      if (!next || !coming || next.cover || coming.cover || !owned) throw new Error('the #1862 fixture order changed');
+      const cv = (id) => [id, `0/4/${id}-cv.jpg`, `fixture-${id}/4000-${id}`];
+      page.__comicVineRows = [cv(next.issueId), cv(coming.issueId), cv(owned.issueId)];
+      page.__comicVineRequests = [];
+      const image = (id, size) => `https://comicvine.gamespot.com/a/uploads/${size}/0/4/${id}-cv.jpg`;
+      const issues = Object.fromEntries([next, coming, owned].map((item) => [item.issueId, { ...item, source: 'curated' }]));
+      const saved = {
+        schemaVersion: 2, issues, read: {}, overrides: {}, notes: {},
+        lists: { [listId]: { id: listId, name: 'Cosmic', description: '', note: '', created: 1234, catalogId,
+          itemIds: [next.issueId, coming.issueId, owned.issueId], collectedIn: {} } },
+        listOrder: [listId], active: listId,
+      };
+      const settings = (covers) => JSON.stringify({ filter: 'all', covers, theme: 'system', apiBase: '' });
+      await open(page, '/?catalog=actual');
+      await page.evaluate((state, prefs) => {
+        localStorage.setItem('mrt.state.v2', JSON.stringify(state));
+        localStorage.setItem('mrt.settings', prefs);
+      }, saved, settings(true));
+      await page.reload({ waitUntil: 'load' });
+      const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
+      const go = async (hash, selector) => {
+        await page.evaluate((h) => { location.hash = h; }, hash);
+        await page.waitForSelector(selector);
+        await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+      };
+      // A credit counts only if a reader can see it, reach it by keyboard and hear it, beside a cover
+      // that is actually showing, and it is a link of its own rather than part of another one.
+      const credit = (selector) => page.evaluate((s) => {
+        const link = document.querySelector(s);
+        if (!link) return { missing: s };
+        return {
+          shown: !link.hidden && getComputedStyle(link).display !== 'none',
+          href: link.getAttribute('href'),
+          name: link.getAttribute('aria-label'),
+          text: link.textContent.trim(),
+          target: link.target,
+          rel: link.rel,
+          nested: Boolean(link.parentElement.closest('a')),
+          silenced: Boolean(link.closest('[aria-hidden="true"]')),
+          focusable: link.tabIndex >= 0,
+        };
+      }, selector);
+      const goodCredit = (c, item) => c.shown && c.href === `https://comicvine.gamespot.com/fixture-${item.issueId}/4000-${item.issueId}/`
+        && c.name === `Cover from Comic Vine: ${item.title}` && c.text === 'Cover from Comic Vine'
+        && c.target === '_blank' && c.rel === 'noopener noreferrer' && !c.nested && !c.silenced && c.focusable;
+
+      await go(`#/read/${listId}`, '#view-read:not([hidden]) #hero:not([hidden])');
+      const hero = await page.evaluate(() => ({
+        src: document.querySelector('#hero-img').getAttribute('src'),
+        alt: document.querySelector('#hero-img').alt,
+        background: document.querySelector('#hero-bg').style.backgroundImage,
+      }));
+      const heroCredit = await credit('#hero-cover-credit');
+      t.check('the Reading page shows the next comic\'s Comic Vine cover with its credit link',
+        hero.src === image(next.issueId, 'scale_large') && hero.alt === `Cover of ${next.title}`
+        && hero.background.includes(image(next.issueId, 'scale_large')) && goodCredit(heroCredit, next),
+        JSON.stringify({ hero, heroCredit }));
+      const tiles = await page.evaluate(() => [...document.querySelectorAll('#shelf li.tile')].map((tile) => {
+        const link = tile.querySelector('.cover-credit');
+        return {
+          src: tile.querySelector('img').getAttribute('src'),
+          credit: link ? !link.hidden && getComputedStyle(link).display !== 'none' : null,
+          name: link?.getAttribute('aria-label') ?? null,
+          nested: link ? Boolean(link.parentElement.closest('a')) : null,
+        };
+      }));
+      const comingTile = tiles.find((tile) => tile.src === image(coming.issueId, 'scale_medium'));
+      const ownedTile = tiles.find((tile) => tile.src?.startsWith('https://i.annihil.us/'));
+      t.check('Coming up credits a Comic Vine cover and keeps a comic\'s own cover, uncredited',
+        comingTile?.credit === true && comingTile.name === `Cover from Comic Vine: ${coming.title}` && comingTile.nested === false
+        && ownedTile?.credit === false && tiles.length === 2, JSON.stringify(tiles));
+
+      await go(`#/issue/${next.issueId}?list=${listId}`, '#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
+      const detailSrc = await page.$eval('#issue-focus-img', (img) => img.getAttribute('src'));
+      const detailCredit = await credit('#issue-focus-credit');
+      t.check('a comic\'s details show its Comic Vine cover with the credit link',
+        detailSrc === image(next.issueId, 'scale_large') && goodCredit(detailCredit, next), JSON.stringify({ detailSrc, detailCredit }));
+
+      await go(`#/preview/${catalogId}`, '#preview-body li');
+      const previewRow = await page.evaluate((title) => {
+        const row = [...document.querySelectorAll('#preview-body li')]
+          .find((li) => li.querySelector('.preview-issue-link')?.textContent.trim() === title);
+        const link = row?.querySelector('.cover-credit');
+        return row ? {
+          src: row.querySelector('.preview-cov-i')?.getAttribute('src'),
+          shown: link ? !link.hidden && getComputedStyle(link).display !== 'none' : null,
+          name: link?.getAttribute('aria-label') ?? null,
+          inInfo: Boolean(link?.closest('.preview-issue-info')),
+          silenced: Boolean(link?.closest('[aria-hidden="true"]')),
+        } : null;
+      }, next.title);
+      t.check('a list preview credits each Comic Vine cover beside the comic\'s title',
+        previewRow?.src === image(next.issueId, 'scale_medium') && previewRow.shown && previewRow.inInfo && !previewRow.silenced
+        && previewRow.name === `Cover from Comic Vine: ${next.title}`, JSON.stringify(previewRow));
+
+      await go('#/home', '#view-home:not([hidden])');
+      await go('#/library', '#view-library:not([hidden])');
+      await go(`#/read/${listId}`, '#view-read:not([hidden]) #hero:not([hidden])');
+      const stray = await page.evaluate(() => [...document.querySelectorAll('img[src*="comicvine"]')]
+        .filter((img) => !img.closest('#hero, #shelf, #issue-focus-card, #preview'))
+        .map((img) => img.closest('[id]')?.id ?? img.className));
+      const sizes = [...new Set(page.__comicVineRequests)];
+      t.check('no other screen requests a Comic Vine cover, and the comic\'s own cover is never swapped for one',
+        stray.length === 0 && sizes.every((url) => [next, coming].some((item) => url.includes(`/${item.issueId}-cv.jpg`)))
+        && sizes.length > 0, JSON.stringify({ stray, sizes }));
+      t.check('showing Comic Vine covers changes nothing saved',
+        await page.evaluate((b) => localStorage.getItem('mrt.state.v2') === b, before));
+
+      page.__comicVineImage = () => ({ status: 404, contentType: 'text/html', body: 'Not found' });
+      await page.reload({ waitUntil: 'load' });
+      await go(`#/read/${listId}`, '#view-read:not([hidden]) #hero:not([hidden])');
+      await page.waitForFunction(() => document.querySelector('#hero-img').style.display === 'none', { timeout: 10000 }).catch(() => {});
+      const failed = await credit('#hero-cover-credit');
+      const fallback = await page.$eval('#hero-fb', (fb) => fb.classList.contains('show'));
+      t.check('a Comic Vine cover that fails to load takes its credit link with it',
+        !failed.shown && fallback, JSON.stringify({ failed, fallback }));
+      page.__comicVineImage = null;
+
+      await page.evaluate((prefs) => localStorage.setItem('mrt.settings', prefs), settings(false));
+      await page.reload({ waitUntil: 'load' });
+      page.__comicVineRequests = [];
+      await go(`#/read/${listId}`, '#view-read:not([hidden]) #hero:not([hidden])');
+      const offHero = await credit('#hero-cover-credit');
+      await go(`#/issue/${next.issueId}?list=${listId}`, '#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
+      const offDetail = await credit('#issue-focus-credit');
+      await go(`#/preview/${catalogId}`, '#preview-body li');
+      const offPreview = await page.$$eval('#preview-body .cover-credit', (links) => links
+        .filter((link) => !link.hidden && getComputedStyle(link).display !== 'none').length);
+      t.check('with cover art off, no Comic Vine cover is requested and no credit shows',
+        page.__comicVineRequests.length === 0 && !offHero.shown && !offDetail.shown && offPreview === 0,
+        JSON.stringify({ requests: page.__comicVineRequests, offHero, offDetail, offPreview }));
+    },
+  },
+  {
     id: 'iron-man-spotlight-cover-1289',
     title: '#1289 Iron Man shows its cover on the spotlight card, hero and row, from a saved list too',
     async run(page, t) {
@@ -20277,6 +20421,30 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
         contentType: request.url().endsWith('.css') ? 'text/css; charset=utf-8' : 'application/javascript; charset=utf-8',
         headers: { 'cache-control': 'no-store' },
         body: rewritten,
+      });
+      return;
+    }
+    // #1862: a scenario can stand its own Comic Vine table in, since the shipped one is empty until a
+    // maintainer run fills it.
+    if (page.__comicVineRows && request.url() === `${origin}/data/comicVineCovers.js`) {
+      await request.respond({
+        status: 200,
+        contentType: 'application/javascript; charset=utf-8',
+        headers: { 'cache-control': 'no-store' },
+        body: `export const comicVineCoverRows = ${JSON.stringify(page.__comicVineRows)};\n`,
+      });
+      return;
+    }
+    // Comic Vine is answered here and never reached: its terms limit requests, and a browser run has
+    // no lease to spend them. Every scenario gets the stub, so a filled table cannot leak a request.
+    if (new URL(request.url()).hostname === 'comicvine.gamespot.com') {
+      (page.__comicVineRequests ??= []).push(request.url());
+      await request.respond({
+        status: 200,
+        contentType: 'image/png',
+        headers: { 'cache-control': 'no-store' },
+        body: COVER_PIXEL,
+        ...(typeof page.__comicVineImage === 'function' ? page.__comicVineImage(request.url()) : {}),
       });
       return;
     }

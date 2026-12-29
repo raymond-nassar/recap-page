@@ -9,6 +9,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COVER_IMAGE_HOSTS } from './src/js/lib/coverHost.js';
+import { COMIC_VINE_IMAGE_SOURCE } from './src/js/lib/comicVineCover.js';
 import {
   LOCAL_SERVER_GENERATION_HEADER_NAME,
   LOCAL_SERVER_HEADER_NAME,
@@ -61,11 +62,17 @@ const TYPES = {
 // URLs may be built, so the directive and the URL policy cannot disagree. The favicon in
 // index.html is a data: SVG, which is what the data: source is for, and nothing else in the
 // app loads an image over the network.
+//
+// Comic Vine's covers (#1862) are listed as a path rather than a host, so the browser may fetch
+// images under its uploads directory and nothing else on that site. They are not in the cover
+// host module on purpose: that module also decides which saved or imported cover addresses are
+// kept, and no saved record may name Comic Vine. Its addresses come only from the table bundled
+// with the app, read by src/js/lib/comicVineCover.js.
 const CSP = [
   "default-src 'self'",
   "script-src 'self'",
   "style-src 'self'",
-  `img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} data:`,
+  `img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} ${COMIC_VINE_IMAGE_SOURCE} data:`,
   "font-src 'self'",
   "connect-src 'self' https: http://127.0.0.1:* http://localhost:*",
   "object-src 'none'",

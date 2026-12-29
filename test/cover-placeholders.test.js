@@ -49,11 +49,12 @@ test('every cover fallback opts into the shared split-initial artwork', () => {
 });
 
 test('reading surfaces identify fallbacks from each comic rather than the reading order', () => {
-  // #1061: the larger reading card cover uses the same detail image as its backdrop.
-  assert.match(readingView, /paintCover\(\$\('#hero-img'\), \$\('#hero-fb'\), issue, 'detail'\)/);
+  // #1061: the larger reading card cover uses the same detail image as its backdrop. #1862 paints it
+  // through the credited painter, which may fill it from Comic Vine with its link beside it.
+  assert.match(readingView, /paintCreditedCover\(\$\('#hero-img'\), \$\('#hero-fb'\), \$\('#hero-cover-credit'\), issue, 'detail'\)/);
   // The shelf and the full order each paint their own tile fallback rather than sharing one, so
-  // this call site is expected exactly twice: once per renderer.
-  const tileCalls = readingView.match(/paintCover\(img, fb, item, 'portrait_incredible'\)/g) ?? [];
+  // this call site is expected exactly twice: once per renderer. Only the shelf is credited.
+  const tileCalls = readingView.match(/paint(?:Credited)?Cover\(img, fb, (?:credit, )?item, 'portrait_incredible'\)/g) ?? [];
   assert.equal(tileCalls.length, 2, 'the shelf and the row renderer no longer both paint per-comic fallbacks');
   assert.doesNotMatch(readingView, /paintCover\(img, fb, item, 'portrait_incredible', (?:list|store\.state\.lists)/);
 });
