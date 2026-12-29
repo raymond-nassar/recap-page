@@ -584,8 +584,8 @@ export const SPOTLIGHT_POPULARITY_RANKS = [
   spotlightRank(4, 'Captain America', ['The Best of Captain America']),
   spotlightRank(5, 'Hulk', ['The Best of the Hulk']),
   spotlightRank(6, 'Thor', ['The Best of Thor']),
-  // Provisional until the owner decides: without this alias the 5.5.0 Deadpool spotlight alone took
-  // rank 7, and the starting point sent Deadpool readers to it instead of the starter list.
+  // Without this alias the 6.0.0 Deadpool spotlight alone took rank 7, and the starting point sent
+  // Deadpool readers to it instead of the starter list. The owner chose to rank both on 2026-12-29.
   spotlightRank(7, 'Deadpool', ['The Best Deadpool Comics To Start With!']),
   spotlightRank(8, 'Black Panther'),
   spotlightRank(9, 'Doctor Strange'),

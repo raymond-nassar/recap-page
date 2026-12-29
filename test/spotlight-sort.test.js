@@ -37,8 +37,8 @@ test('the shipped spotlight stories resolve the owner-supplied Top 30 ranks exac
     ['The Best of Captain America', 4],
     ['The Best of the Hulk', 5],
     ['The Best of Thor', 6],
-    // The 5.5.0 Deadpool and Jean Grey spotlights carry the canonical labels the Top 30 already named.
-    // The Deadpool starter list shares rank 7 provisionally, pending the owner's decision.
+    // The 6.0.0 Deadpool and Jean Grey spotlights carry the canonical labels the Top 30 already named.
+    // The Deadpool starter list shares rank 7 with the spotlight, as the owner chose on 2026-12-29.
     ['The Best Deadpool Comics To Start With!', 7],
     ['Deadpool', 7],
     ['Black Panther', 8],
@@ -178,7 +178,7 @@ test('popularity sorting keeps the ranked stories first and the rest in their cu
     'Nick Fury and S.H.I.E.L.D.',
     'Spider-Man: Miles Morales',
     'Age of Apocalypse: Selected stories',
-    // The unranked 5.5.0 spotlights keep their catalog position.
+    // The unranked 6.0.0 spotlights keep their catalog position.
     'Kingpin',
     'Elektra',
     'Bullseye',

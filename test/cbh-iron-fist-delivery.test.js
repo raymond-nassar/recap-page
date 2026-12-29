@@ -204,7 +204,7 @@ test('Iron Fist pinned payload and catalog retain all 414 original slots, cover 
     ['character-run', 'partial', 'other', null]);
   assert.equal(manifest.lists.length, currentReadingCensus.sources);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
-  // The 5.5.0 batch adds 28 Comic Book Reading Orders spotlights to the character runs.
+  // The 6.0.0 batch adds 28 Comic Book Reading Orders spotlights to the character runs.
   assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run').length, 108 + 28);
   assert.equal(catalog.lists.filter((entry) => entry.type === 'character-run'
     && entry.id !== id).length, 107 + 28);

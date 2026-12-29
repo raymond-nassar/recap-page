@@ -177,7 +177,7 @@ test('Miles Morales best-of classifies its relationships against the full curren
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'candidate-subset').length, 1);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 21 + 2);
   // The 5.3.0 Ultimate Comics Spider-Man by Bendis guide shares 15 of these comics, the twentieth partial,
-  // and the 5.4.0 Road To Absolute Carnage lead-up shares 6, the twenty-first. The 5.5.0 Cyclops and
+  // and the 5.4.0 Road To Absolute Carnage lead-up shares 6, the twenty-first. The 6.0.0 Cyclops and
   // Mysterio spotlights share 4 and 5, as their batch review approved.
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'none').length,
     report.comparisonCount - 22 - 2);

@@ -4822,7 +4822,7 @@ test('the first character batch stays exact through evidence, catalog, and gener
   assert.equal(new Set(allBatchIds).size, 81);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
   const characterRuns = catalog.lists.filter((entry) => entry.type === 'character-run');
-  // The 5.5.0 batch adds 28 Comic Book Reading Orders spotlights, none of them grouped.
+  // The 6.0.0 batch adds 28 Comic Book Reading Orders spotlights, none of them grouped.
   assert.equal(characterRuns.length, 108 + 28);
   // The retired X-Men pair shared one group; its replacements are two separately addable guides.
   assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 108 + 28);

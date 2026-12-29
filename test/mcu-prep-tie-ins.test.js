@@ -593,7 +593,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...creatorRunViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
-  // The refresh after the 5.5.0 spotlight batch and Queen in Black matched 1,462 comics to exact
+  // The refresh after the 6.0.0 spotlight batch and Queen in Black matched 1,462 comics to exact
   // viewers: 1,456 only the batch holds, and six Deadpool comics that Civil War to Secret Invasion
   // already listed with no viewer until the Deadpool spotlight brought them into the match.
   const batchOnly = new Set(cbroSpotlightBatchIds.flatMap((batchId) => read(read('catalog.json').lists
@@ -653,13 +653,13 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   const laterPending = new Set([
     ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
     ...release530Pending, ...hellfireGalaPending, ...marvelAgesPending,
-    // Comics only the 5.5.0 batch holds that have no exact viewer yet; pending, not dropped.
+    // Comics only the 6.0.0 batch holds that have no exact viewer yet; pending, not dropped.
     ...currentPending.filter((id) => batchOnly.has(id)),
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   // World War Hulk Prologue: World Breaker #1 left the pending list when it gained its viewer on
-  // 2026-12-07, and the six Civil War to Secret Invasion Deadpool comics left it in 5.5.0, so they
+  // 2026-12-07, and the six Civil War to Secret Invasion Deadpool comics left it in 6.0.0, so they
   // are restored here to reconstruct the earlier approval.
   const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507,
     ...deadpoolCivilWar.keys()].sort((a, b) => a - b);

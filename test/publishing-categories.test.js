@@ -120,7 +120,7 @@ test('every shared year belongs to the later period and never to both', () => {
 test('the shipped dated catalog partitions once by age and once by Modern subperiod', () => {
   const dated = stories.filter((story) => storyYear(story) !== null);
   const modern = publishingCategoryStories(stories, 'modern');
-  // The eight nonempty CBRO event guides add eight dated Early Modern stories. Queen in Black (5.5.0)
+  // The eight nonempty CBRO event guides add eight dated Early Modern stories. Queen in Black (6.0.0)
   // adds one dated Current story.
   assert.equal(dated.length, 312 + 1 + storylines);
   assert.equal(modern.length, 281 + 1 + storylines);

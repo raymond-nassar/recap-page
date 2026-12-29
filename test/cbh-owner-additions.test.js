@@ -175,7 +175,7 @@ test('the authoring route publishes the sealed 38 with the seven reviewed additi
     options.overlapsDir, options.ownerAdditionsDir].map((folder) => mkdir(folder, { recursive: true })));
   const real = (...parts) => path.join(ROOT, ...parts);
   const current = JSON.parse(await readFile(real('src', 'data', 'curated-lists.json'), 'utf8'));
-  // The 5.5.0 spotlight batch came after this review and shares some of the additions. Its own batch
+  // The 6.0.0 spotlight batch came after this review and shares some of the additions. Its own batch
   // review approved those shared comics, so the route runs against the library the additions saw.
   const batchShared = Object.fromEntries(cbroSpotlightBatchIds
     .map((laterId) => [laterId, cbroSpotlightBatchComparison(laterId, id).sharedIds

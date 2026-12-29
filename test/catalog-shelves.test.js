@@ -132,7 +132,7 @@ test('each bundled Reading List resolves through its grouped story to one canoni
 test('Character Spotlight taxonomy accounts for every reading and preserves grouped stories', () => {
   const spotlights = shelfLists(catalog.lists, 'spotlights');
   // #897: the fifteen young readers' lists moved to their own screen, so they are counted there.
-  // The 5.5.0 batch adds 28 Comic Book Reading Orders spotlights, every one of them "other".
+  // The 6.0.0 batch adds 28 Comic Book Reading Orders spotlights, every one of them "other".
   assert.equal(spotlights.length, 93 + 28);
   assert.equal(groupCatalog(spotlights).length, 93 + 28);
   assert.equal(spotlights.some((list) => list.audience === 'young-readers'), false);
