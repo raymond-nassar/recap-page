@@ -3164,10 +3164,10 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:901-923`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:467-476`, `scripts/vendor-orders.mjs:1001-1011`).
+item mapper (`scripts/vendor-orders.mjs:495-504`, `scripts/vendor-orders.mjs:1034-1044`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:495-540`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:523-570`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -3200,7 +3200,7 @@ other mapping row (`scripts/lib/cbh-inventory.mjs:1379-1385`). A curated list ha
 since 2026-12-13 its reviewed source ledger row may carry the supplement instead, under the same
 validator. Vendoring reads it only from that list's own ledger with an intact digest, and only for
 the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
-provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1262-1300`).
+provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1295-1333`).
 
 The first curated use is position 21 of Before the Fall, X-Men: Hellfire Gala
 Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
@@ -4441,9 +4441,12 @@ issue number, dates and unique viewer for each pair. The SHA-256 of the sorted J
 `[issueId, viewer]` pairs is `9806b905fe4c769b52845adc9b872c8a040d314538931ca7a99948498590bd72`.
 Earlier direct links and the frozen Marvel Unlimited number list are unchanged.
 
-The 25 explicitly held Secret Wars comics still use Find and have no classic issue address or
-entry in either reading-link table. The hold reflects the approved reading choice, not a claim
-that the export lacks matching viewers. Eight explicitly identified reader records are separate
+The 25 Secret Wars comics held to Find in that installment were lifted on December 29, 2026 by a
+published correction bound to the owner's table of their Marvel.com issue addresses. Each lifted
+comic keeps its identity, title, position and saved progress and gains only that address, and then
+its exact viewer from the same credited offline export. The SHA-256 of their sorted
+`[issueId, viewer]` pairs is `52b311eb74647d77f8f501f2af82e652e395fa7c66f689beaa435103d4a9aa5b`.
+No Marvel page or provider was contacted. Eight explicitly identified reader records are separate
 from the 189 ordinary matches.
 
 The Secret Wars book view includes a non-counting reference under Future Imperfect to Secret Wars:
@@ -5015,7 +5018,7 @@ artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/serie
 Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
 names the two lists it applies to. The vendor uses a record only in those lists and only for a
 comic the provider refused, and fails if a record goes unused or the provider later answers for it
-(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:977-982`). These rows
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:1010-1015`). These rows
 keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
 availability stays unknown. The owner also supplied a cover address for each. Six are
 [Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only

@@ -19,8 +19,15 @@
     "count": 226,
     "vectorDigest": "63f2284ebe7ec962fd8d337958e56a50628b6e48295978544149bc5bd00ab244",
     "checklistSha256": "304b377f14f2f3328b428a20924af36b0e97476a0fef3fb52a0c9817c5e90b24",
-    "decision": "pending-independent-review",
+    "decision": "approved",
     "scope": "published payload correction",
+    "preImageCommit": "0e598752a86c6343cea0886d3d172dbfba5c795c",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "reviewHead": "a0d23595856bec635d9699a0a960782c46983264",
+    "reviewedDiffSha256": "7d82935effb93a11047936f4df02c1d7c9fea21f182fb877a78138a0c4199d78",
+    "reviewRecordSha256": "b54e11dff35d02afd36296206b19e4316221ec1c141e18c2a71fd3754118c0c6",
+    "reviewedAt": "2026-12-29T15:26:18-08:00",
     "reapproval": "secret-wars-hold-lift"
   },
   "operations": [

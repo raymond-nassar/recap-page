@@ -2194,7 +2194,12 @@ applying it, run `node scripts/marvel-comics-app-links.mjs --import <private-exp
 then `node scripts/marvel-comics-app-links.mjs` and `--check`, so the comics receive their exact
 viewer links from the approved export.
 
-Re-vendoring any of these guides rebuilds its payload from the source packet and reverts the
+Vendoring reads that lift from the approved plan's route table, the one source of truth for it, so
+a vendor run of the Secret Wars guide reproduces the corrected guide rather than the holds. It
+refuses a checklist that lifts only some of the 25, or lifts one to a different address, so a
+half revert stops the run instead of shipping.
+
+Re-vendoring any of the other guides rebuilds its payload from the source packet and reverts the
 correction without warning. After a re-vendor, reapply the route to the reviewed pre-image.
 `test/published-corrections.test.js` compares each shipped guide with the route's output, so it
 fails on a revert.

@@ -1924,8 +1924,8 @@
     "fp": "c8320ca66b9a1b3f",
     "head": "static func marvelComicsAppAddress(for url: URL) -> URL? {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1123-1248|0": {
-    "anchor": "scripts/vendor-orders.mjs:1123-1248",
+  "docs/ARCHITECTURE_REFERENCE.md|how-reading-content-reaches-the-browser|scripts/vendor-orders.mjs:1156-1281|0": {
+    "anchor": "scripts/vendor-orders.mjs:1156-1281",
     "fp": "ce36909c2e8949d3",
     "head": "// Lists we did not rebuild still have to appear in the catalog, so their entries are derived"
   },
@@ -5944,8 +5944,8 @@
     "fp": "40c251c4ae5eb17d",
     "head": "async function assertRegisteredLaterPeer(id, later, { contracts, json, candidateIds, currentCandidat"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:860-881|0": {
-    "anchor": "scripts/vendor-orders.mjs:860-881",
+  "docs/BATCH_READING_LIST_DELIVERY.md|integrate-serially-against-fresh-evidence|scripts/vendor-orders.mjs:893-914|0": {
+    "anchor": "scripts/vendor-orders.mjs:893-914",
     "fp": "a134aada39ad4af0",
     "head": "if (metadataCacheDir && (catalogOnly || only.size === 0)) {"
   },
@@ -5979,8 +5979,8 @@
     "fp": "e072367714219cf6",
     "head": "export function validateOwnerExternalSupplement(row, label = `Source position ${row?.sourcePosition}"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|scripts/vendor-orders.mjs:1262-1300|0": {
-    "anchor": "scripts/vendor-orders.mjs:1262-1300",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|scripts/vendor-orders.mjs:1295-1333|0": {
+    "anchor": "scripts/vendor-orders.mjs:1295-1333",
     "fp": "299b58da37a23cf6",
     "head": "export function curatedLedgerSupplements(orderId, ledger, entries) {"
   },
@@ -6019,19 +6019,19 @@
     "fp": "ceccab946c09b48f",
     "head": "function ownerIdentityParts(identity) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:1001-1011|0": {
-    "anchor": "scripts/vendor-orders.mjs:1001-1011",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:1034-1044|0": {
+    "anchor": "scripts/vendor-orders.mjs:1034-1044",
     "fp": "9965335aa72fde29",
     "head": "const issueItems = entries.map((e) => {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:467-476|0": {
-    "anchor": "scripts/vendor-orders.mjs:467-476",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:495-504|0": {
+    "anchor": "scripts/vendor-orders.mjs:495-504",
     "fp": "77fdbd63627b9e30",
     "head": "export function providerIssueIdsFor(entries) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:495-540|0": {
-    "anchor": "scripts/vendor-orders.mjs:495-540",
-    "fp": "18d898560df689e1",
+  "docs/DATA_PROVENANCE.md|owner-confirmed-comic-identities-without-provide|scripts/vendor-orders.mjs:523-570|0": {
+    "anchor": "scripts/vendor-orders.mjs:523-570",
+    "fp": "dcc2419424840fc6",
     "head": "const ownerConfirmed = entry.identityEvidenceKind === 'owner-confirmed-identity';"
   },
   "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/lib/owner-transcribed-details.mjs:83-103|0": {
@@ -6039,8 +6039,8 @@
     "fp": "5fab7c189727dc6e",
     "head": "export function transcribedDetailsFor(details, orderId, entries, refused) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:977-982|0": {
-    "anchor": "scripts/vendor-orders.mjs:977-982",
+  "docs/DATA_PROVENANCE.md|owner-selected-critic-s-picks-additions|scripts/vendor-orders.mjs:1010-1015|0": {
+    "anchor": "scripts/vendor-orders.mjs:1010-1015",
     "fp": "25dd877d58cda003",
     "head": "const transcribedDetails = await loadOwnerTranscribedDetails(join(SCRIPT_DATA_DIR, 'owner-transcribe"
   },

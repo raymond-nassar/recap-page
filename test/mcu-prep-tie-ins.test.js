@@ -614,6 +614,17 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...deadpoolCivilWar].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The owner's Secret Wars (2015) table lifted 25 holds through a reviewed published correction,
+  // and the offline export supplied exactly one viewer for each.
+  const secretWarsLifted = new Map([[51403, 12565], [51405, 12569], [51406, 12568], [51407, 12571],
+    [51408, 12572], [51855, 12611], [51856, 12615], [51857, 12616], [51858, 12617], [52466, 12697],
+    [52467, 36659], [52964, 12574], [52965, 12579], [52966, 12581], [52967, 12580], [52977, 12588],
+    [52978, 12589], [52979, 12585], [52980, 12594], [53633, 12644], [53634, 12648], [53635, 12649],
+    [56003, 12548], [56306, 12549], [56326, 27294]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => secretWarsLifted.has(issueId)),
+    [...secretWarsLifted].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const release550Viewers = links.links.filter(({ issueId }) => batchOnly.has(issueId));
   const wrongVolume1864 = new Map([
     { issueId: 56214, viewer: 12286, basis: 'exact', pages: [7, 50, 91, 93, 96, 98, 119] },
@@ -641,7 +652,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
     && issueId !== queenInBlackThor
     && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId)
-    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId))
+    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId) && !secretWarsLifted.has(issueId))
     // #1864 corrected five wrong-volume links through the maintainer route, so the frozen digest is
     // checked against their exported records while the new test in marvel-comics-app-links pins
     // the corrections.
@@ -681,12 +692,13 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   // World War Hulk Prologue: World Breaker #1 left the pending list when it gained its viewer on
-  // 2026-12-07, and the six Civil War to Secret Invasion Deadpool comics left it in 6.0.0, so they
-  // are restored here to reconstruct the earlier approval.
+  // 2026-12-07, the six Civil War to Secret Invasion Deadpool comics left it in 6.0.0, and so did
+  // the 25 Secret Wars (2015) comics whose holds the owner's table lifted, so they are restored here
+  // to reconstruct the earlier approval.
   const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507,
-    ...deadpoolCivilWar.keys()].sort((a, b) => a - b);
+    ...deadpoolCivilWar.keys(), ...secretWarsLifted.keys()].sort((a, b) => a - b);
   assert.ok(!currentPending.includes(13507));
-  assert.ok([...deadpoolCivilWar.keys()].every((id) => !currentPending.includes(id)));
+  assert.ok([...deadpoolCivilWar.keys(), ...secretWarsLifted.keys()].every((id) => !currentPending.includes(id)));
   // Only these reviewed comics moved from MU to direct viewers; reconstruct the earlier approval
   // rather than replacing its digest with one that could hide an unrelated edit.
   assert.equal(new Set(mu.issueIds).size, mu.issueIds.length);
@@ -719,13 +731,14 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     17293, 42667, 42668, 51951, 51955, 55498, 55499, 55543, 57864, 57866, 57868, 57875,
     60666, 60667, 62843, 101513, 101520, 129237,
   ]);
-  const held = installmentRows.filter(({ findOnly }) => findOnly === true);
-  assert.deepEqual(held.map(({ issueId }) => issueId).sort((a, b) => a - b), [
-    51403, 51405, 51406, 51407, 51408, 51855, 51856, 51857, 51858, 52466, 52467, 52964, 52965,
-    52966, 52967, 52977, 52978, 52979, 52980, 53633, 53634, 53635, 56003, 56306, 56326,
-  ]);
+  // These were held without an address until the owner's table lifted them; each now carries its
+  // supplied Marvel.com page and its exact viewer, and none is held anywhere in the installments.
+  assert.equal(installmentRows.filter(({ findOnly }) => findOnly === true).length, 0);
+  const lifted = installmentRows.filter(({ issueId }) => secretWarsLifted.has(issueId));
+  assert.equal(lifted.length, 25);
   const linked = new Set([...links.links.map(({ issueId }) => issueId), ...mu.issueIds]);
-  assert.ok(held.every(({ issueId, url }) => url === null && !linked.has(issueId) && unapprovedIssueIds.includes(issueId)));
+  assert.ok(lifted.every(({ issueId, url }) => url === `https://www.marvel.com/comics/issue/${issueId}/`
+    && linked.has(issueId) && unapprovedIssueIds.includes(issueId)));
   for (const id of [42667, 42668, 60666, 60667]) {
     assert.ok(!links.links.some(({ issueId }) => issueId === id));
     assert.ok(!mu.issueIds.includes(id));

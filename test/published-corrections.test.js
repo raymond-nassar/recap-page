@@ -10,7 +10,8 @@ import {
   PUBLISHED_CORRECTION_ROUTES, assertApprovedForApply, hasAppliedPublishedCorrection, preparePublishedCorrection,
   publishedChecklistInput,
 } from '../scripts/lib/published-corrections.mjs';
-import { main as applyPublishedCorrection } from '../scripts/apply-published-correction.mjs';
+import { parseSourceOrder, restoreFindOnlyEntries, vendorIssueItem } from '../scripts/vendor-orders.mjs';
+import { parseChecklist } from '../src/js/lib/markdown.js';
 
 // The published files every plan pins were last written before the corrections, at this commit.
 const PRE_IMAGE_COMMIT = '8add843a352b48b0d69810fc211715f3fb31c5bc';
@@ -306,6 +307,48 @@ test('a hold is lifted only for a held comic in the owner\'s table, to exactly i
   await assert.rejects(preparePublishedCorrection(await tampered('xmen-claremont-era', (p) => {
     p.operations.push({ ...first(plan), index: 0 });
   })), /no owner table of held comics/);
-  assert.throws(() => assertApprovedForApply(plan), /not approved/);
-  await assert.rejects(applyPublishedCorrection([`--only=${SECRET_WARS}`]), /not approved/);
+  assert.doesNotThrow(() => assertApprovedForApply(plan));
+  const pending = { ...plan, approved: { ...plan.approved, decision: 'pending-independent-review' } };
+  assert.throws(() => assertApprovedForApply(pending), /not approved/);
+});
+
+test('vendoring reads the applied Secret Wars guide back as its 25 lifted comics, at the owner\'s addresses', async () => {
+  const route = PUBLISHED_CORRECTION_ROUTES[SECRET_WARS];
+  const order = { id: SECRET_WARS, sourceFile: `${SECRET_WARS}.md` };
+  const { parsedOrder } = await parseSourceOrder(order);
+  const shipped = JSON.parse(await readFile('src/data/secret_wars_2015_event_tie_ins.json', 'utf8'));
+  assert.equal(parsedOrder.unresolved.length, 0);
+  assert.deepEqual(parsedOrder.entries.map((entry) => entry.issueId), shipped.items.map((item) => item.issueId));
+  const lifted = parsedOrder.entries.filter((entry) => entry.heldLift === true);
+  assert.deepEqual(lifted.map((entry) => entry.issueId).sort((a, b) => a - b), [...OWNER_TABLE_IDS].sort((a, b) => a - b));
+  for (const entry of lifted) {
+    // A provider record names its own page address; the lifted comic keeps the owner's.
+    const item = vendorIssueItem(entry, { detailUrl: `https://www.marvel.com/comics/issue/${entry.issueId}/slug_1` });
+    assert.equal(item.url, route.heldLifts[entry.issueId]);
+    assert.equal(Object.hasOwn(item, 'findOnly'), false);
+    assert.equal(item.url, shipped.items[entry.index].url);
+  }
+  assert.ok(parsedOrder.entries.every((entry) => entry.findOnly !== true));
+});
+
+test('the restorer refuses a lifted line the approved table does not name, or a partial revert', async () => {
+  const mapping = JSON.parse(await readFile(`scripts/data/cbh-mappings/${SECRET_WARS}.json`, 'utf8'));
+  const checklist = await readFile(`src/data/orders/${SECRET_WARS}.md`, 'utf8');
+  const parsed = () => parseChecklist(checklist, { legacyIdentityKeys: true });
+  const lifts = new Map(Object.entries(PUBLISHED_CORRECTION_ROUTES[SECRET_WARS].heldLifts)
+    .map(([id, url]) => [Number(id), url]));
+  assert.equal(restoreFindOnlyEntries(SECRET_WARS, parsed(), mapping, lifts).unresolved.length, 0);
+  // Without an approved table the reviewed holds must still be plain lines, exactly as before.
+  assert.throws(() => restoreFindOnlyEntries(SECRET_WARS, parsed(), mapping), /not plain checklist lines/);
+  const wrong = new Map(lifts);
+  wrong.set(56003, 'https://www.marvel.com/comics/issue/56003/secret_wars_journal_2015_1');
+  assert.throws(() => restoreFindOnlyEntries(SECRET_WARS, parsed(), mapping, wrong), /differs from its approved correction/);
+  const short = new Map(lifts);
+  short.delete(56003);
+  assert.throws(() => restoreFindOnlyEntries(SECRET_WARS, parsed(), mapping, short), /differs from its approved correction/);
+  const half = parseChecklist(checklist.replace(
+    '- [ ] [Secret Wars Journal (2015) #1 <!-- mrt:source-occurrence=45 -->](https://www.marvel.com/comics/issue/56003/)',
+    '- [ ] Secret Wars Journal (2015) #1 <!-- mrt:source-occurrence=45 -->',
+  ), { legacyIdentityKeys: true });
+  assert.throws(() => restoreFindOnlyEntries(SECRET_WARS, half, mapping, lifts), /not lifted as its approved correction requires/);
 });

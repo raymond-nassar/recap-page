@@ -59,7 +59,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Old Man Logan (2015) #1 <!-- mrt:source-occurrence=42 -->](https://www.marvel.com/comics/issue/52303/old_man_logan_2015_1)
 - [ ] [Inferno (2015) #1 <!-- mrt:source-occurrence=43 -->](https://www.marvel.com/comics/issue/51971/inferno_2015_1)
 - [ ] [Secret Wars 2099 (2015) #1 <!-- mrt:source-occurrence=44 -->](https://www.marvel.com/comics/issue/52457/secret_wars_2099_2015_1)
-- [ ] Secret Wars Journal (2015) #1 <!-- mrt:source-occurrence=45 -->
+- [ ] [Secret Wars Journal (2015) #1 <!-- mrt:source-occurrence=45 -->](https://www.marvel.com/comics/issue/56003/)
 - [ ] [Where Monsters Dwell (2015) #1 <!-- mrt:source-occurrence=46 -->](https://www.marvel.com/comics/issue/56004/where_monsters_dwell_2015_1)
 ## The Main Event
 - [ ] [Secret Wars (2015) #3 <!-- mrt:source-occurrence=48 -->](https://www.marvel.com/comics/issue/52451/secret_wars_2015_3)
@@ -67,17 +67,17 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Master of Kung Fu (2015) #2 <!-- mrt:source-occurrence=50 -->](https://www.marvel.com/comics/issue/52208/master_of_kung_fu_2015_2)
 ## Warzones (Wave 3)
 - [ ] [Years of Future Past (2015) #1 <!-- mrt:source-occurrence=51 -->](https://www.marvel.com/comics/issue/52968/years_of_future_past_2015_1)
-- [ ] X-Tinction Agenda (2015) #1 <!-- mrt:source-occurrence=52 -->
-- [ ] Giant-Size Little Marvel: AVX (2015) #1 <!-- mrt:source-occurrence=53 -->
+- [ ] [X-Tinction Agenda (2015) #1 <!-- mrt:source-occurrence=52 -->](https://www.marvel.com/comics/issue/52964/)
+- [ ] [Giant-Size Little Marvel: AVX (2015) #1 <!-- mrt:source-occurrence=53 -->](https://www.marvel.com/comics/issue/52977/)
 - [ ] [Future Imperfect (2015) #1 <!-- mrt:source-occurrence=54 -->](https://www.marvel.com/comics/issue/51835/future_imperfect_2015_1)
 - [ ] [Amazing Spider-Man: Renew Your Vows (2015) #1 <!-- mrt:source-occurrence=55 -->](https://www.marvel.com/comics/issue/52375/amazing_spider-man_renew_your_vows_2015_1)
-- [ ] Armor Wars (2015) #1 <!-- mrt:source-occurrence=57 -->
+- [ ] [Armor Wars (2015) #1 <!-- mrt:source-occurrence=57 -->](https://www.marvel.com/comics/issue/51403/)
 ## Battleworlds (Wave 4)
 - [ ] [Ultimate End (2015) #2 <!-- mrt:source-occurrence=58 -->](https://www.marvel.com/comics/issue/52482/ultimate_end_2015_2)
 - [ ] [Inhumans: Attilan Rising (2015) #2 <!-- mrt:source-occurrence=59 -->](https://www.marvel.com/comics/issue/51996/inhumans_attilan_rising_2015_2)
-- [ ] Secret Wars Journal (2015) #2 <!-- mrt:source-occurrence=60 -->
+- [ ] [Secret Wars Journal (2015) #2 <!-- mrt:source-occurrence=60 -->](https://www.marvel.com/comics/issue/56306/)
 - [ ] [Marvel Zombies (2015) #1 <!-- mrt:source-occurrence=61 -->](https://www.marvel.com/comics/issue/51808/marvel_zombies_2015_1)
-- [ ] Ghost Racers (2015) #1 <!-- mrt:source-occurrence=62 -->
+- [ ] [Ghost Racers (2015) #1 <!-- mrt:source-occurrence=62 -->](https://www.marvel.com/comics/issue/51855/)
 ## Warzones (Wave 4)
 - [ ] [Inferno (2015) #2 <!-- mrt:source-occurrence=64 -->](https://www.marvel.com/comics/issue/51972/inferno_2015_2)
 - [ ] [Inferno (2015) #3 <!-- mrt:source-occurrence=65 -->](https://www.marvel.com/comics/issue/51973/inferno_2015_3)
@@ -98,7 +98,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Runaways (2015) #1 <!-- mrt:source-occurrence=79 -->](https://www.marvelcomicsapp.com/viewer/12618)
 ## Warzones (Wave 5)
 - [ ] [Old Man Logan (2015) #2 <!-- mrt:source-occurrence=80 -->](https://www.marvel.com/comics/issue/52307/old_man_logan_2015_2)
-- [ ] Armor Wars (2015) #2 <!-- mrt:source-occurrence=81 -->
+- [ ] [Armor Wars (2015) #2 <!-- mrt:source-occurrence=81 -->](https://www.marvel.com/comics/issue/51405/)
 - [ ] [Squadron Sinister (2015) #1 <!-- mrt:source-occurrence=82 -->](https://www.marvel.com/comics/issue/52593/squadron_sinister_2015_1)
 ## Battleworlds (Wave 6)
 - [ ] [Age of Ultron Vs. Zombies (2015) #1 <!-- mrt:source-occurrence=83 -->](https://www.marvel.com/comics/issue/51215/age_of_ultron_vs_zombies_2015_1)
@@ -111,17 +111,17 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 ## The Main Event
 - [ ] [Secret Wars (2015) #4 <!-- mrt:source-occurrence=90 -->](https://www.marvel.com/comics/issue/52452/secret_wars_2015_4)
 ## Battleworlds (Wave 7)
-- [ ] Secret Wars Journal (2015) #3 <!-- mrt:source-occurrence=91 -->
+- [ ] [Secret Wars Journal (2015) #3 <!-- mrt:source-occurrence=91 -->](https://www.marvel.com/comics/issue/56326/)
 - [ ] [Ultimate End (2015) #3 <!-- mrt:source-occurrence=92 -->](https://www.marvel.com/comics/issue/52483/ultimate_end_2015_3)
 - [ ] [Red Skull (2015) #1 <!-- mrt:source-occurrence=93 -->](https://www.marvel.com/comics/issue/54775/red_skull_2015_1)
 ## Warzones (Wave 7)
 - [ ] [A-Force (2015) #2 <!-- mrt:source-occurrence=94 -->](https://www.marvel.com/comics/issue/51204/a-force_2015_2)
-- [ ] X-Tinction Agenda (2015) #2 <!-- mrt:source-occurrence=95 -->
+- [ ] [X-Tinction Agenda (2015) #2 <!-- mrt:source-occurrence=95 -->](https://www.marvel.com/comics/issue/52965/)
 - [ ] [Years of Future Past (2015) #2 <!-- mrt:source-occurrence=96 -->](https://www.marvel.com/comics/issue/52971/years_of_future_past_2015_2)
 - [ ] [Future Imperfect (2015) #2 <!-- mrt:source-occurrence=97 -->](https://www.marvel.com/comics/issue/51837/future_imperfect_2015_2)
-- [ ] Giant-Size Little Marvel: AVX (2015) #2 <!-- mrt:source-occurrence=98 -->
+- [ ] [Giant-Size Little Marvel: AVX (2015) #2 <!-- mrt:source-occurrence=98 -->](https://www.marvel.com/comics/issue/52978/)
 ## Battleworlds (Wave 8)
-- [ ] Ghost Racers (2015) #2 <!-- mrt:source-occurrence=99 -->
+- [ ] [Ghost Racers (2015) #2 <!-- mrt:source-occurrence=99 -->](https://www.marvel.com/comics/issue/51856/)
 - [ ] [Master of Kung Fu (2015) #3 <!-- mrt:source-occurrence=100 -->](https://www.marvel.com/comics/issue/52209/master_of_kung_fu_2015_3)
 - [ ] [Runaways (2015) #2 <!-- mrt:source-occurrence=101 -->](https://www.marvel.com/comics/issue/51798/runaways_2015_2)
 ## Warzones (Wave 8)
@@ -139,8 +139,8 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Secret Wars: Battleworld (2015) #3 <!-- mrt:source-occurrence=113 -->](https://www.marvel.com/comics/issue/52488/secret_wars_battleworld_2015_3)
 - [ ] [Siege (2015) #1 <!-- mrt:source-occurrence=114 -->](https://www.marvel.com/comics/issue/52281/siege_2015_1)
 ## Warzones (Wave 9)
-- [ ] Korvac Saga (2015) #2 <!-- mrt:source-occurrence=115 -->
-- [ ] Armor Wars (2015) #3 <!-- mrt:source-occurrence=116 -->
+- [ ] [Korvac Saga (2015) #2 <!-- mrt:source-occurrence=115 -->](https://www.marvel.com/comics/issue/53633/)
+- [ ] [Armor Wars (2015) #3 <!-- mrt:source-occurrence=116 -->](https://www.marvel.com/comics/issue/51406/)
 - [ ] [Captain Marvel & The Carol Corps (2015) #2 <!-- mrt:source-occurrence=117 -->](https://www.marvel.com/comics/issue/51574/captain_marvel_the_carol_corps_2015_2)
 - [ ] [Planet Hulk (2015) #3 <!-- mrt:source-occurrence=118 -->](https://www.marvel.com/comics/issue/52336/planet_hulk_2015_3)
 - [ ] [Years of Future Past (2015) #3 <!-- mrt:source-occurrence=119 -->](https://www.marvel.com/comics/issue/52972/years_of_future_past_2015_3)
@@ -170,7 +170,7 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Amazing Spider-Man: Renew Your Vows (2015) #3 <!-- mrt:source-occurrence=139 -->](https://www.marvel.com/comics/issue/52378/amazing_spider-man_renew_your_vows_2015_3)
 - [ ] [Civil War (2015) #2 <!-- mrt:source-occurrence=140 -->](https://www.marvel.com/comics/issue/51579/civil_war_2015_2)
 - [ ] [Future Imperfect (2015) #4 <!-- mrt:source-occurrence=141 -->](https://www.marvel.com/comics/issue/51839/future_imperfect_2015_4)
-- [ ] Giant-Size Little Marvel: AVX (2015) #3 <!-- mrt:source-occurrence=142 -->
+- [ ] [Giant-Size Little Marvel: AVX (2015) #3 <!-- mrt:source-occurrence=142 -->](https://www.marvel.com/comics/issue/52979/)
 - [ ] [Guardians of Knowhere (2015) #2 <!-- mrt:source-occurrence=143 -->](https://www.marvel.com/comics/issue/53704/guardians_of_knowhere_2015_2)
 - [ ] [Infinity Gauntlet (2015) #3 <!-- mrt:source-occurrence=144 -->](https://www.marvel.com/comics/issue/51979/infinity_gauntlet_2015_3)
 ## The Main Event
@@ -179,11 +179,11 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 - [ ] [Secret Wars: Battleworld (2015) #4 <!-- mrt:source-occurrence=147 -->](https://www.marvel.com/comics/issue/52489/secret_wars_battleworld_2015_4)
 - [ ] [Star-Lord and Kitty Pryde (2015) #2 <!-- mrt:source-occurrence=148 -->](https://www.marvel.com/comics/issue/53712/star-lord_and_kitty_pryde_2015_2)
 - [ ] [Master of Kung Fu (2015) #4 <!-- mrt:source-occurrence=149 -->](https://www.marvel.com/comics/issue/52210/master_of_kung_fu_2015_4)
-- [ ] Ghost Racers (2015) #3 <!-- mrt:source-occurrence=150 -->
+- [ ] [Ghost Racers (2015) #3 <!-- mrt:source-occurrence=150 -->](https://www.marvel.com/comics/issue/51857/)
 - [ ] [Inhumans: Attilan Rising (2015) #4 <!-- mrt:source-occurrence=151 -->](https://www.marvel.com/comics/issue/51998/inhumans_attilan_rising_2015_4)
 ## Warzones (Wave 13)
 - [ ] [A-Force (2015) #3 <!-- mrt:source-occurrence=152 -->](https://www.marvel.com/comics/issue/51205/a-force_2015_3)
-- [ ] Korvac Saga (2015) #3 <!-- mrt:source-occurrence=153 -->
+- [ ] [Korvac Saga (2015) #3 <!-- mrt:source-occurrence=153 -->](https://www.marvel.com/comics/issue/53634/)
 - [ ] [Mrs. Deadpool and the Howling Commandos (2015) #3 <!-- mrt:source-occurrence=154 -->](https://www.marvel.com/comics/issue/52242/mrs_deadpool_and_the_howling_commandos_2015_3)
 - [ ] [Planet Hulk (2015) #4 <!-- mrt:source-occurrence=155 -->](https://www.marvel.com/comics/issue/52337/planet_hulk_2015_4)
 - [ ] [Secret Wars 2099 (2015) #4 <!-- mrt:source-occurrence=156 -->](https://www.marvel.com/comics/issue/52461/secret_wars_2099_2015_4)
@@ -191,16 +191,16 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 ## Battleworlds (Wave 14)
 - [ ] [Age of Ultron Vs. Zombies (2015) #3 <!-- mrt:source-occurrence=158 -->](https://www.marvel.com/comics/issue/51220/age_of_ultron_vs_zombies_2015_3)
 - [ ] [Runaways (2015) #3 <!-- mrt:source-occurrence=159 -->](https://www.marvel.com/comics/issue/51799/runaways_2015_3)
-- [ ] Secret Wars Journal (2015) #4 <!-- mrt:source-occurrence=160 -->
+- [ ] [Secret Wars Journal (2015) #4 <!-- mrt:source-occurrence=160 -->](https://www.marvel.com/comics/issue/52466/)
 ## Warzones (Wave 14)
 - [ ] [Weirdworld (2015) #3 <!-- mrt:source-occurrence=161 -->](https://www.marvel.com/comics/issue/52892/weirdworld_2015_3)
-- [ ] X-Tinction Agenda (2015) #3 <!-- mrt:source-occurrence=162 -->
+- [ ] [X-Tinction Agenda (2015) #3 <!-- mrt:source-occurrence=162 -->](https://www.marvel.com/comics/issue/52966/)
 - [ ] [Spider-Verse (2015) #4 <!-- mrt:source-occurrence=163 -->](https://www.marvel.com/comics/issue/52579/spider-verse_2015_4)
 - [ ] [Guardians of Knowhere (2015) #3 <!-- mrt:source-occurrence=164 -->](https://www.marvel.com/comics/issue/53705/guardians_of_knowhere_2015_3)
 - [ ] [Captain Britain and the Mighty Defenders (2015) #2 <!-- mrt:source-occurrence=165 -->](https://www.marvel.com/comics/issue/51568/captain_britain_and_the_mighty_defenders_2015_2)
 - [ ] [1872 (2015) #2 <!-- mrt:source-occurrence=166 -->](https://www.marvel.com/comics/issue/52074/1872_2015_2)
 - [ ] [Amazing Spider-Man: Renew Your Vows (2015) #4 <!-- mrt:source-occurrence=167 -->](https://www.marvel.com/comics/issue/52379/amazing_spider-man_renew_your_vows_2015_4)
-- [ ] Armor Wars (2015) #4 <!-- mrt:source-occurrence=168 -->
+- [ ] [Armor Wars (2015) #4 <!-- mrt:source-occurrence=168 -->](https://www.marvel.com/comics/issue/51407/)
 - [ ] [House of M (2015) #1 <!-- mrt:source-occurrence=169 -->](https://www.marvel.com/comics/issue/51947/house_of_m_2015_1)
 - [ ] [Howard the Human (2015) #1 <!-- mrt:source-occurrence=170 -->](https://www.marvel.com/comics/issue/51961/howard_the_human_2015_1)
 ## Battleworlds (Wave 15)
@@ -227,20 +227,20 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 ## Warzones (Wave 17)
 - [ ] [Amazing Spider-Man: Renew Your Vows (2015) #5 <!-- mrt:source-occurrence=191 -->](https://www.marvel.com/comics/issue/52380/amazing_spider-man_renew_your_vows_2015_5)
 - [ ] [Mrs. Deadpool and the Howling Commandos (2015) #4 <!-- mrt:source-occurrence=192 -->](https://www.marvel.com/comics/issue/52243/mrs_deadpool_and_the_howling_commandos_2015_4)
-- [ ] Korvac Saga (2015) #4 <!-- mrt:source-occurrence=193 -->
+- [ ] [Korvac Saga (2015) #4 <!-- mrt:source-occurrence=193 -->](https://www.marvel.com/comics/issue/53635/)
 - [ ] [Secret Wars 2099 (2015) #5 <!-- mrt:source-occurrence=194 -->](https://www.marvel.com/comics/issue/52462/secret_wars_2099_2015_5)
 - [ ] [Planet Hulk (2015) #5 <!-- mrt:source-occurrence=195 -->](https://www.marvel.com/comics/issue/52338/planet_hulk_2015_5)
-- [ ] Giant-Size Little Marvel: AVX (2015) #4 <!-- mrt:source-occurrence=196 -->
+- [ ] [Giant-Size Little Marvel: AVX (2015) #4 <!-- mrt:source-occurrence=196 -->](https://www.marvel.com/comics/issue/52980/)
 - [ ] [Civil War (2015) #4 <!-- mrt:source-occurrence=197 -->](https://www.marvel.com/comics/issue/51581/civil_war_2015_4)
 - [ ] [A-Force (2015) #4 <!-- mrt:source-occurrence=198 -->](https://www.marvel.com/comics/issue/51206/a-force_2015_4)
 - [ ] [1602 Witch Hunter Angela (2015) #3 <!-- mrt:source-occurrence=199 -->](https://www.marvel.com/comics/issue/51200/1602_witch_hunter_angela_2015_3)
 ## Battleworlds (Wave 18)
-- [ ] Secret Wars Journal (2015) #5 <!-- mrt:source-occurrence=200 -->
+- [ ] [Secret Wars Journal (2015) #5 <!-- mrt:source-occurrence=200 -->](https://www.marvel.com/comics/issue/52467/)
 ## Warzones (Wave 18)
 - [ ] [Guardians of Knowhere (2015) #4 <!-- mrt:source-occurrence=201 -->](https://www.marvel.com/comics/issue/53706/guardians_of_knowhere_2015_4)
 - [ ] [House of M (2015) #3 <!-- mrt:source-occurrence=202 -->](https://www.marvel.com/comics/issue/51949/house_of_m_2015_3)
 - [ ] [Infinity Gauntlet (2015) #4 <!-- mrt:source-occurrence=203 -->](https://www.marvel.com/comics/issue/51980/infinity_gauntlet_2015_4)
-- [ ] Armor Wars (2015) #5 <!-- mrt:source-occurrence=204 -->
+- [ ] [Armor Wars (2015) #5 <!-- mrt:source-occurrence=204 -->](https://www.marvel.com/comics/issue/51408/)
 - [ ] [Spider-Verse (2015) #5 <!-- mrt:source-occurrence=206 -->](https://www.marvel.com/comics/issue/52580/spider-verse_2015_5)
 ## Battleworlds (Wave 19)
 - [ ] [Inhumans: Attilan Rising (2015) #5 <!-- mrt:source-occurrence=207 -->](https://www.marvel.com/comics/issue/51999/inhumans_attilan_rising_2015_5)
@@ -248,11 +248,11 @@ See [the data provenance record](../../../docs/DATA_PROVENANCE.md) for the permi
 ## Warzones (Wave 19)
 - [ ] [Weirdworld (2015) #4 <!-- mrt:source-occurrence=209 -->](https://www.marvel.com/comics/issue/52893/weirdworld_2015_4)
 - [ ] [Years of Future Past (2015) #5 <!-- mrt:source-occurrence=210 -->](https://www.marvel.com/comics/issue/52974/years_of_future_past_2015_5)
-- [ ] X-Tinction Agenda (2015) #4 <!-- mrt:source-occurrence=211 -->
+- [ ] [X-Tinction Agenda (2015) #4 <!-- mrt:source-occurrence=211 -->](https://www.marvel.com/comics/issue/52967/)
 - [ ] [Captain Marvel & The Carol Corps (2015) #4 <!-- mrt:source-occurrence=212 -->](https://www.marvel.com/comics/issue/51576/captain_marvel_the_carol_corps_2015_4)
 - [ ] [1872 (2015) #3 <!-- mrt:source-occurrence=213 -->](https://www.marvel.com/comics/issue/52075/1872_2015_3)
 ## Battleworlds (Wave 20)
-- [ ] Ghost Racers (2015) #4 <!-- mrt:source-occurrence=214 -->
+- [ ] [Ghost Racers (2015) #4 <!-- mrt:source-occurrence=214 -->](https://www.marvel.com/comics/issue/51858/)
 ## Warzones (Wave 20)
 - [ ] [Hail Hydra (2015) #3 <!-- mrt:source-occurrence=215 -->](https://www.marvel.com/comics/issue/51937/hail_hydra_2015_3)
 - [ ] [Hail Hydra (2015) #4 <!-- mrt:source-occurrence=216 -->](https://www.marvel.com/comics/issue/51938/hail_hydra_2015_4)

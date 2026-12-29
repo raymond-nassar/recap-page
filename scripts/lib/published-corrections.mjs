@@ -73,7 +73,7 @@ export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
   // mapping and packet keep the holds and this route lifts exactly these rows to exactly these pages.
   'secret-wars-2015-event-tie-ins': Object.freeze({
     plan: planPath('secret-wars-2015-event-tie-ins'),
-    planDigest: 'b196274e2df1c4a19c08778397aa089f83356281eee2610ae80c2959b33065b7',
+    planDigest: '734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde',
     count: 226,
     vectorDigest: '63f2284ebe7ec962fd8d337958e56a50628b6e48295978544149bc5bd00ab244',
     checklistSha256: '304b377f14f2f3328b428a20924af36b0e97476a0fef3fb52a0c9817c5e90b24',
@@ -227,6 +227,18 @@ export function publishedChecklistInput(plan, checklistBytes) {
   const preimage = lines.join('\n');
   assert.equal(sha256(preimage), plan.before.checklistSha256, 'Authored checklist differs outside its insertion');
   return { checklistBytes: Buffer.from(preimage), authored: true };
+}
+
+// The holds an approved correction lifts, as issue id to address, for vendoring to accept. A guide
+// whose route lifts nothing, or whose plan is still awaiting review, gets null, so its held rows
+// must stay plain lines exactly as before.
+export function approvedHeldLifts(orderId, root = '.') {
+  const route = PUBLISHED_CORRECTION_ROUTES[orderId];
+  if (!route?.heldLifts) return null;
+  const plan = JSON.parse(readFileSync(path.join(root, route.plan), 'utf8'));
+  assertRoutePlan(plan, route);
+  if (plan.approved.decision !== 'approved') return null;
+  return new Map(Object.entries(route.heldLifts).map(([id, url]) => [Number(id), url]));
 }
 
 // True only when this guide's pinned plan validates and the published payload already holds that
