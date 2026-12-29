@@ -139,10 +139,19 @@ unique identity, passivity and the complete native no-op remain unchanged. A mis
 such as the separate minimum-iPhone "Reading data" finding, cannot use this allowance.
 
 The positive-fixture driver reveals each offscreen target before requesting that same strict
-proof. On narrow windows it also leaves 44 points above the bottom navigation's More target:
-a DOM-hit-tested passive-text tap near that navigation has navigated to Search natively on SE,
-and correctly failed the no-op proof. The guard itself still rejects an offscreen finding;
-scrolling is preparation for a fixture tap, not an audit exemption. Unmatched-text diagnostics
+proof. On narrow windows it also keeps the target above the bottom navigation's full measured
+height: a DOM-hit-tested passive-text tap near that navigation has navigated to Search natively
+on SE, and correctly failed the no-op proof. The guard itself still rejects an offscreen finding;
+scrolling is preparation for a fixture tap, not an audit exemption. An audit finding is scrolled
+in one case only, and is still proved. iOS WebKit sends a tap on passive text to an interactive
+element up to 15 points away, rounding to whole points, so in
+[run 52531797334](https://github.com/raymond-nassar/recap-page/actions/runs/52531797334) the SE
+proof tap on Search's comic count, 8.5 points above the bar, opened Home. When a finding lies
+wholly above the fixed bar and its proof tap would land within 16 points of it, the test lifts the
+page from its top with slow drags that keep the bar in view, runs the unchanged proof, then pulls
+the page back to exactly its top and requires the same view, address, page content, bar and text
+frame. A lift that cannot clear the bar fails the finding instead of tapping into the bar, and text
+the bar covers still goes to the occlusion classifier. Unmatched-text diagnostics
 record actual Range fragments and sampled DOM hit targets; those observations do not grant
 acceptance.
 
