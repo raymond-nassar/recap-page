@@ -220,6 +220,8 @@ async function pageHeaders(page) {
         edge: edge.content === 'none' ? 'none' : edge.backgroundColor,
         edgeHeight: edge.height,
         wash: getComputedStyle(head).backgroundImage,
+        tint: getComputedStyle(head).backgroundColor,
+        width: Math.round(head.getBoundingClientRect().width),
         title: getComputedStyle(head.querySelector('h1')).color,
         text: getComputedStyle(document.body).color,
         overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
@@ -241,10 +243,16 @@ export const categoryPageHeaders = {
         const keys = rows.map(({ key }) => key);
         t.check(`${width}px ${name}: Universes and Creators are among the Home category pages checked`,
           rows.length === 8 && keys.includes('universes') && keys.includes('creators'), JSON.stringify(keys));
-        const wrong = rows.filter(({ channel, edge, edgeHeight, wash }) => !channel
-          || edge !== `rgb(${channel})` || edgeHeight !== '4px' || !wash.includes(`rgba(${channel}, 0.13)`));
+        // The wash is one flat tint of the card's color across the header, not a diagonal fade from
+        // its corner, which left a smudge behind the start of the title.
+        const wrong = rows.filter(({ channel, edge, edgeHeight, wash, tint }) => !channel
+          || edge !== `rgb(${channel})` || edgeHeight !== '4px' || wash !== 'none' || tint !== `rgba(${channel}, 0.06)`);
         t.check(`${width}px ${name}: each category page draws its top bar and wash from its own card's color`,
           wrong.length === 0, JSON.stringify(wrong));
+        // Three category pages are wide views. Their headers stop at the same width as the rest, so
+        // the bar does not change length from one category to the next.
+        t.check(`${width}px ${name}: every category page header is the same width`,
+          new Set(rows.map(({ width: w }) => w)).size === 1, JSON.stringify(rows.map(({ key, width: w }) => [key, w])));
         t.check(`${width}px ${name}: the eight category pages show eight different top bars`,
           new Set(rows.map(({ edge }) => edge)).size === rows.length, JSON.stringify(rows.map(({ key, edge }) => [key, edge])));
         t.check(`${width}px ${name}: every category page title keeps the text color`,
@@ -258,8 +266,8 @@ export const categoryPageHeaders = {
     const forced = await pageHeaders(page);
     t.check('forced colors give every category page header one system color for its top bar and no wash',
       forced.length === 8 && new Set(forced.map(({ edge }) => edge)).size === 1 && forced[0].edge !== 'none'
-      && forced.every(({ wash }) => wash === 'none'),
-      JSON.stringify(forced.map(({ key, edge, wash }) => ({ key, edge, wash }))));
+      && forced.every(({ wash, tint, channel }) => wash === 'none' && !tint.includes(channel)),
+      JSON.stringify(forced.map(({ key, edge, wash, tint }) => ({ key, edge, wash, tint }))));
     await open(page, { width: 1280 });
   },
 };

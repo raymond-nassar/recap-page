@@ -3420,7 +3420,11 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 
 /* Each Discover More category's own page takes its Home card's color as a top bar over a soft
    wash, so the page is recognisably the one the card opened. The title keeps the text color: the
-   owner declined tinted titles. Other pages keep a plain header. */
+   owner declined tinted titles. Other pages keep a plain header. The header stops at the reading
+   column on every category page: three of them are wide views, so their bar ran to the canvas edge
+   while the others stopped at the column, and moving between categories made the bar jump in
+   length. The wash is one flat tint across the header rather than a diagonal fade from its corner,
+   which left a smudge behind the start of the title. */
 #view-catalog { --page-line: var(--accent-line); }
 #view-genres { --page-line: var(--amber-line); }
 #view-spotlights { --page-line: var(--teal-line); }
@@ -3434,7 +3438,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   /* Bleeds into the page gutter, never narrower than this padding, so the title keeps the left
      edge every other view's heading starts at (UX-21). */
   margin-inline: calc(-1 * var(--space-6));
-  background: linear-gradient(145deg, rgb(var(--page-line) / 13%), transparent 10rem);
+  max-width: calc(var(--column) + 2 * var(--space-6));
+  background: rgb(var(--page-line) / 6%);
 }
 :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head::before {
   content: ""; position: absolute; inset: 0 0 auto; height: 4px;
