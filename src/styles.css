@@ -3677,8 +3677,9 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 }
 @media (max-width: 620px) {
   #home-secondary-paths { grid-template-columns: 1fr; }
-  /* One column needs no shared height, and a fixed one left an empty band above each count. Discover
-     More's titles also ran a step larger than Explore's, so the secondary row outranked the first. */
+  /* One column needs no shared height: measured in Edge at 360 and 393px, the 9rem minimum above
+     only left 5.6px of empty card under each Explore icon. Discover More's titles also ran a step
+     larger than Explore's, 28px against 20px, so the secondary row outranked the first. */
   [data-category-gateway] .home-path { min-height: 0; }
   #home-secondary-paths .home-path-title { font-size: var(--t-subtitle); }
 }

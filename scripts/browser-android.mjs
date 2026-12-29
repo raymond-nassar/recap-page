@@ -1849,6 +1849,7 @@ async function categoryLabelReadability(page, label, viewport) {
         body: parseFloat(getComputedStyle(document.body).fontSize),
         root: parseFloat(getComputedStyle(document.documentElement).fontSize),
         overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
+        phone: matchMedia('(max-width: 620px)').matches,
         cards: [...document.querySelectorAll(`#view-${id} .home-path`)].map((card) => {
           const copy = card.querySelector('.home-path-copy');
           const outer = bounds(card);
@@ -1924,7 +1925,9 @@ async function categoryLabelReadability(page, label, viewport) {
       // its 2.4vw middle term wins only between the two, as at 1280px with 150% text (30.72px).
       // Since #1535 the Discover More cards across one desktop row take the subtitle size; once
       // text is too large for one row they fall back to two columns (#1565) and keep the full title size.
-      const title = category.tier === 'secondary' ? (oneRow ? 20 : 28) * scale
+      // On a one-column phone, up to 620px, they take Explore's size so the second row does not outrank
+      // the first (owner-approved visual fixes, 2026-12-28).
+      const title = category.tier === 'secondary' ? (oneRow || result.phone ? 20 : 28) * scale
         : Math.min(Math.max(20 * scale, viewport.width * 0.024), Math.max(28 * scale, 28.8));
       check((lead ? card.parts[0].font > title : Math.abs(card.parts[0].font - title) < 0.01)
         && card.parts[1].font === body && card.parts.every((part) => part.family === card.parts[0].family),
@@ -2999,6 +3002,9 @@ async function homeWordmark(page) {
       image: rect(artwork), fallbackColor: getComputedStyle(fallback).color,
       toggleLines: Math.max(...toggleRects.map((line) => line.top)) < Math.min(...toggleRects.map((line) => line.bottom)) ? 1 : 2, toggleRects: toggleRects.map((line) => line.toJSON()),
       box, top: box.top - view.getBoundingClientRect().top, offCenter: Math.abs((box.left + box.right) / 2 - center),
+      offStart: Math.abs(box.left - headBox.left - parseFloat(headStyle.paddingLeft)),
+      leftAligned: matchMedia('(min-width: 721px)').matches,
+      shortLandscape: matchMedia('(max-width: 880px) and (max-height: 500px)').matches,
       screen: document.documentElement.clientWidth, grid: headStyle.gridTemplateColumns, headWidth: headBox.width, toggle: rect(toggle),
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
       overlapping: nearby.filter((node) => {
@@ -3012,6 +3018,10 @@ async function homeWordmark(page) {
 async function homeWordmarkCheck(page, label, viewport) {
   await page.waitForSelector('#view-home:not([hidden])');
   const shown = await homeWordmark(page);
+  // From 721px the wordmark starts at the content's left edge (owner, 2026-12-28), as home-continue
+  // expects; narrower, and in the landscape phone's single row, where the overlay sets it between the
+  // menu and What's new, it is centered. The desktop entry loads no overlay, so it has no single row.
+  const leftAligned = shown.leftAligned && (viewport.desktop || !shown.shortLandscape);
   const misses = [
     JSON.stringify(shown.headings) !== '["home-h"]' && `page headings ${JSON.stringify(shown.headings)}`,
     shown.labelledBy !== 'home-h' && `Home named by ${shown.labelledBy}`,
@@ -3020,11 +3030,12 @@ async function homeWordmarkCheck(page, label, viewport) {
     (!shown.imageLoaded || !shown.imageShown || shown.visibleImages !== 1 || shown.fallbackShown) && 'artwork missing, duplicated or fallback exposed',
     shown.toggleLines !== 1 && `What's new has ${shown.toggleLines} lines ${JSON.stringify(shown)}`,
     (shown.box.left < 0 || shown.box.right > shown.screen || shown.overflow) && 'outside the screen',
-    shown.offCenter > 1 && `${shown.offCenter.toFixed(1)}px off center`,
+    leftAligned ? shown.offStart > 1 && `${shown.offStart.toFixed(1)}px from the content's left edge`
+      : shown.offCenter > 1 && `${shown.offCenter.toFixed(1)}px off center`,
     Math.abs((shown.image.left + shown.image.right - shown.box.left - shown.box.right) / 2) > 1 && 'artwork off center inside heading',
     shown.overlapping.length && `overlaps ${shown.overlapping.join(', ')}`,
   ].filter(Boolean);
-  check(!misses.length, `${label}: Home opens with centered artwork, its heading name and one-line What's new (${misses.join('; ')})`);
+  check(!misses.length, `${label}: Home opens with ${leftAligned ? 'left-aligned' : 'centered'} artwork, its heading name and one-line What's new (${misses.join('; ')})`);
   await screenshot(page, label, 'home-wordmark');
   if (viewport.forced) {
     const cdp = await page.createCDPSession();
