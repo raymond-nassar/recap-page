@@ -78,7 +78,7 @@ export async function prepare(page, { width = 393, theme = 'light', route = 'hom
   };
 }
 
-async function restore(page) {
+export async function restore(page) {
   if (page.__cdp) await page.__cdp.send('Emulation.setEmulatedMedia', { features: [] }).catch(() => {});
   await page.setViewport({ width: 1280, height: 900 });
 }

@@ -2083,9 +2083,12 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .catalog-card-preview { min-height: var(--target-min); }
 /* Where a phone sets a title beside its cover or across a search result's full row, the title is the
    row's main target and keeps 44px. The selector weighs the same as the rule above, so the Android
-   overlay's 48px still replaces it (owner-approved second review). */
+   overlay's 48px still replaces it (owner-approved second review). The browse pages, the Modern
+   Timeline and Character spotlights joined with the shared cover layout (third review); a
+   placement's options are not guide titles, so they keep their own size. */
 @media (max-width: 700px) {
-  :where(#search-lists-results, #young-readers-results) .catalog-card-preview { min-height: var(--target); }
+  :where(#search-lists-results, #young-readers-results, .publishing-view .results, #catalog-results, #spotlights-results)
+    .catalog-card-preview:where(:not(.placement-option-title)) { min-height: var(--target); }
 }
 .catalog-card-title .catalog-card-preview {
   display: inline-block; max-width: 100%; padding: var(--space-1) 0; border: 0; background: none;
@@ -3383,13 +3386,15 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   .timeline-year-marker::before { left: .6rem; }
   .timeline-year-marker::after, .timeline-year-marker.is-empty::after { left: .2rem; }
 }
-/* On a phone a Creators or Young readers guide spent a full row on its cover and left the space
-   beside it empty, so its title started 150px below the cover's top. The title and credit now sit
-   beside the cover whenever 12rem, and 12em at the reader's text size, remain for them; otherwise
-   the stack above stays (owner-approved second review). Only these two lists name the container,
-   so every other card, the desktop and the Android layout are untouched. */
+/* On a phone a guide card spent a full row on its cover and left the space beside it empty, so its
+   title started 150px below the cover's top. The title and credit now sit beside the cover whenever
+   12rem, and 12em at the reader's text size, remain for them; otherwise the stack above stays
+   (owner-approved second review). Creators and Young readers came first; the browse pages, the
+   Modern Timeline and Character spotlights follow (third review). Placement cards, universes and
+   search rows do not name the container, and the desktop and the Android layout are untouched. */
 @media (max-width: 700px) {
-  :is(#creator-run-results, #young-readers-results) .catalog-card { container: guide-card / inline-size; }
+  :is(#creator-run-results, #young-readers-results, .publishing-view .results, #catalog-results, #spotlights-results)
+    .catalog-card:not(.placement-card) { container: guide-card / inline-size; }
 }
 @container guide-card (min-width: 20rem) and (min-width: calc(8rem + 12em)) {
   .catalog-card-main { flex-direction: row; }
@@ -3725,8 +3730,6 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   [data-category-gateway] .home-path { min-height: 0; }
   #home-secondary-paths .home-path-title { font-size: var(--t-subtitle); }
 }
-#critics-picks-results .catalog-card-main { display: grid; grid-template-columns: minmax(0, 1fr); }
-#critics-picks-results .ocard-art { justify-self: center; }
 @media (max-width: 700px) {
   .search-scope, .order-choice { min-width: var(--target); padding-inline: var(--space-4); }
 }
