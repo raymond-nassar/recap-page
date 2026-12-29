@@ -1095,7 +1095,6 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 }
 .byline { color: var(--dim); margin: 0 0 var(--space-6); font-size: var(--t-body); }
 .desc { color: var(--dim); font-size: var(--t-body); margin: 0 0 var(--space-6); max-width: 58ch; }
-.hero-first-run { color: var(--dim); font-size: var(--t-body); margin: var(--space-5) 0 0; max-width: 58ch; }
 
 .facts { display: flex; gap: var(--space-8); flex-wrap: wrap; margin: 0 0 var(--space-7); } .facts[hidden] { display: none; }
 .facts > div { min-width: 0; }
@@ -1925,6 +1924,14 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .setup-guide-about { margin-top: var(--space-4); }
 .setup-guide-about > p { margin: 0; padding-bottom: var(--space-5); }
 .setup-guide-feature .setup-guide-grid { max-width: 48rem; }
+/* The Modern Timeline's earlier stories sit closed under one summary; open, the card keeps the gap
+   the intro used to give it from the stops below. */
+.setup-guide-disclosure > .setup-guide-grid { margin-block: var(--space-2) var(--space-5); }
+/* Under Filters the two disclosures read as one list of rows sharing a single rule, rather than two
+   ruled blocks with a gap between them. */
+.timeline-filter-panel:not([hidden]):has(+ .setup-guide-feature:not([hidden])) { margin-bottom: 0; }
+.timeline-filter-panel:not([hidden]) + .setup-guide-feature { margin-top: 0; }
+.timeline-filter-panel:not([hidden]) + .setup-guide-feature > .setup-guide-disclosure { border-top: 0; }
 
 .timeline-flow {
   --timeline-rail: 5rem;
@@ -2096,6 +2103,9 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 .universe-facts dt { color: var(--muted); font-size: var(--t-caption); font-weight: 600; }
 .universe-facts dd { margin: var(--space-1) 0 0; overflow-wrap: anywhere; }
 .universe-list-note { margin: var(--space-2) var(--space-1) 0; }
+/* Owner decision, 2026-12-29: in About this list the universe reads as part of the source credit,
+   in its caption size and color, rather than as a separate larger line set in from the edge. */
+.order-desc .universe-list-note { margin: var(--space-2) 0 0; font-size: var(--t-caption); color: var(--muted); }
 /* These links sit in running text, where an inline box is only one line tall; the same target
    rule as collected editions keeps each one tappable on a phone. */
 .universe-target { display: inline-flex; align-items: center; min-height: var(--target); }
@@ -2410,7 +2420,9 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 
 /* ---------------------------------------------------------- reading paths */
 
-.home-categories { max-width: 72rem; }
+/* New to comics? shares Explore's limit, so on a wide screen the two end on one edge, as Continue
+   does. Without it the card ran 132px past the Explore cards at 1600px. */
+.home-categories, #home-new-reader { max-width: 72rem; }
 /* The empty Library's guide invitation is a plain text link, the owner's choice on 2026-12-28, so
    the block offers one button and this reads as a pointer rather than a second action. It keeps
    the tap height every control holds, by its own minimum height rather than a fill, and the label
@@ -2954,7 +2966,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   }
   #hero-title { clear: both; }
   #hero .art .fallback { padding: var(--space-4); overflow-wrap: anywhere; }
-  #hero .cta, #hero-first-run, #hero-facts, #hero-desc, .reading-comic-actions { clear: both; }
+  #hero .cta, #hero-facts, #hero-desc, .reading-comic-actions { clear: both; }
   #hero-facts { gap: var(--space-4) var(--space-5); margin: var(--space-5) 0 var(--space-4); }
   /* #1061, the owner's decision on 2026-11-02: Read and Done share one row on a phone, so Done is in
      view wherever Read is. On 2026-12-13 the owner chose to stack them on narrow phones instead of
@@ -3545,11 +3557,11 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* The owner asked for the Visit button to stand out as the way to another website. It takes the link
    blue, so it reads as a link rather than as an action, and stays a tint and an outline rather than a
    fill so the purple Read button remains the strongest thing on the screen. */
-.btn:is(.list-source-link, .list-home-link, .list-character-link) {
+.btn:is(.list-source-link, .list-character-link) {
   border-radius: var(--radius-lg); max-width: 100%; overflow-wrap: anywhere;
   color: var(--blue); border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent);
 }
-.btn:is(.list-source-link, .list-home-link, .list-character-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
+.btn:is(.list-source-link, .list-character-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
 .list-visit-glyph { width: 1em; flex: none; }
 .catalog-add-glyph { width: 1em; flex: none; }
 /* A row's star is a mask traced from the sprite's star rather than a sprite reference. Measured in
@@ -3657,6 +3669,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .about-lockup .about-wm--light { display: var(--wordmark-light); }
 .about-lockup .about-wm--dark { display: var(--wordmark-dark); }
 .about-lockup .about-mission { margin: 0; max-width: 34rem; color: var(--muted); font-size: var(--t-body); }
+.about-lockup .about-home { margin: 0; font-size: var(--t-body); }
 @media (max-width: 600px) {
   .about-lockup .about-wm { width: min(100%, 200px); }
   .about-lockup .about-icon { width: 56px; height: 56px; }

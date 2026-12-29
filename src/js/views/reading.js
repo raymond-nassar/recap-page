@@ -31,7 +31,7 @@ import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/re
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
 import { paintGlance } from '../lib/progressGlance.js';
-import { characterPageButtons, homeButton, visitButton } from './shared/catalog-presentation.js';
+import { characterPageButtons, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import { positionProviders } from '../lib/libraryLinks.js';
@@ -273,9 +273,12 @@ export function createReadingView({
     const description = $('#order-desc-text');
     const source = $('#order-source');
     const visit = $('#order-visit');
+    // A list without a source has no Visit button since the website link moved to About this app,
+    // so its character pages must show on their own rather than only beside Visit.
     const showVisit = (button, ...pages) => {
-      visit.replaceChildren(...(button ? [button, ...pages] : []));
-      visit.hidden = !button;
+      const buttons = [...(button ? [button] : []), ...pages];
+      visit.replaceChildren(...buttons);
+      visit.hidden = !buttons.length;
     };
     const changed = aboutListId !== list?.id || aboutCatalogId !== list?.catalogId;
     description.textContent = list?.description || '';
@@ -289,8 +292,7 @@ export function createReadingView({
       aboutSectionalPart = null;
       aboutHostDividers = null;
       source.replaceChildren();
-      // A catalog list waits for its entry, so a project button never flashes before an outside one.
-      showVisit(list && (!list.catalogId || !loadCatalog) ? homeButton(el, createIcon) : null);
+      showVisit(null);
     }
     if (typeof open === 'boolean') disclosure.open = open;
     else if (changed || arrival) disclosure.open = true;
@@ -399,7 +401,7 @@ export function createReadingView({
     } else {
       $('#view-read > .head > .head-left').append(sub, visit, $('#reading-order'), description);
       $('#view-read > .head > .headright').append(ring);
-      $('#hero-first-run').after(progress);
+      $('#hero-primary-actions').after(progress);
       $('#reading-body > .list-work').after(note);
       note.after(similarHint);
     }
@@ -787,12 +789,9 @@ export function createReadingView({
     const completed = isCompleted(getState(), id);
     const issue = completed ? null : upNext(getState(), id);
     const empty = getState().lists[id]?.itemIds.length === 0;
-    const { deferred, read } = listReadingProgress(getState(), id);
+    const { deferred } = listReadingProgress(getState(), id);
 
     $('#hero').hidden = !issue;
-    // Derived on every render rather than stored, so marking the first comic read hides it and an
-    // unmark that leaves the list with nothing read brings it back.
-    $('#hero-first-run').hidden = read > 0;
     placeListOptions();
     syncReadingProgress();
     $('#reading-empty').hidden = !empty;

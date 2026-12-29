@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 import { createPreviewView } from '../src/js/views/preview.js';
 import { eventBookRows } from '../src/js/views/shared/event-reading-order.js';
-import { createCatalogPresentation, PROJECT_HOME } from '../src/js/views/shared/catalog-presentation.js';
+import { createCatalogPresentation } from '../src/js/views/shared/catalog-presentation.js';
 import { parseCatalog } from '../src/js/lib/catalog.js';
 import { SECTIONAL_GUIDE_COPY } from '../src/js/lib/sectionalGuide.js';
 import { eventReadingOrders } from '../src/data/eventReadingOrders.js';
@@ -353,9 +353,8 @@ test('Preview puts its visit button outside About on every list, and hides a gen
   await view.open(list('empty'));
   assert.equal(nodes.about.hidden, true);
   assert.equal(nodes.source.children.length, 0);
-  assert.equal(nodes.visit.children.length, 1, 'a list with no outside website still offers a visit');
-  assert.equal(nodes.visit.children[0].href, PROJECT_HOME);
-  assert.equal(nodes.visit.children[0]['aria-label'], 'Visit the Recap Page website (opens in your browser)');
+  assert.equal(nodes.visit.children.length, 0, 'a list with no outside website shows no Visit button');
+  assert.equal(nodes.visit.hidden, true);
 });
 
 test('Preview separates individual issues after an edition without changing original order', async () => {

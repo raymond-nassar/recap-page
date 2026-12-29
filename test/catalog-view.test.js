@@ -305,6 +305,7 @@ function catalogHarness({
     progress: node({ classList: { toggle(name, on) { this[name] = on; } } }),
   };
   const stopPaints = [];
+  const headerProgress = node({ hidden: true });
   let currentState = savedState();
   let active = true;
   let loads = 0;
@@ -317,6 +318,7 @@ function catalogHarness({
       spotlightKinds: () => [],
       spotlightSorts: () => [],
       next: () => next,
+      timelineProgress: () => headerProgress,
     },
     getState: () => currentState,
     isCurrent: (key) => active && key === 'catalog',
@@ -344,6 +346,7 @@ function catalogHarness({
   return {
     announcements,
     catalog,
+    headerProgress,
     loads: () => loads,
     next,
     nodes,
@@ -376,6 +379,14 @@ test('narrowed Timeline results lead while unrelated Setup returns only after cl
   assert.equal(h.setup.hidden, false);
   assert.equal(h.paints.at(-1)[2].narrowed, false);
   assert.equal(h.timelineOptions.at(-1).sectionHead, false);
+});
+
+test('the whole Timeline\'s count sits under the heading and leaves the current card', async () => {
+  const h = catalogHarness();
+  await h.view.render('catalog');
+  assert.equal(h.headerProgress.hidden, false);
+  assert.match(h.headerProgress.textContent, /^0 of \d+ timeline stops complete$/);
+  assert.equal(h.paints.at(-1)[2].progress, undefined);
 });
 
 test('Catalog derives before narrowing and refreshes only a changed position', async () => {

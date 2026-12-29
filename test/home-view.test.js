@@ -455,12 +455,12 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
   }
   const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
   // #905: the title and its subtitle in the order the card shows them, with no count (owner, 2026-12-28).
-  assert.equal(tile.attributes['aria-label'], 'Modern Timeline. Recommended start here.');
+  assert.equal(tile.attributes['aria-label'], 'Modern Timeline. Recommended journey.');
   // And the card's own text keeps them apart as words, which a reader of the text, the axe rules
-  // pass among them, would otherwise run together as "Modern TimelineRecommended start here".
+  // pass among them, would otherwise run together as "Modern TimelineRecommended journey".
   const text = (part) => (typeof part === 'string' ? part : part.textContent || part.children.map(text).join(''));
   const copy = tile.children.find((child) => child.classList?.contains('home-path-copy'));
-  assert.equal(text(copy), 'Modern Timeline Recommended start here');
+  assert.equal(text(copy), 'Modern Timeline Recommended journey');
   tile.onclick();
   assert.deepEqual(h.calls.navigate, ['catalog']);
 
@@ -632,7 +632,17 @@ test('446 Setup stays on contextual browse pages without gating direct entry fro
     paintCoverUrl: () => {},
     shortTitle: (title) => title,
   });
-  for (const surface of ['catalog', 'age-marvel-knights-heroes-return']) {
+  // Owner decision, 2026-12-29: on the Modern Timeline the earlier stories are one closed
+  // disclosure named "Earlier stories (optional)" that holds the card, with no intro or About.
+  presentation.ensureSetupGuideFeature([list], 'catalog', (lists) => lists[0]);
+  assert.equal(feature.children.length, 1);
+  const [disclosure] = feature.children;
+  assert.equal(disclosure.tag, 'details');
+  assert.notEqual(disclosure.open, true);
+  assert.equal(disclosure.children[0].textContent, 'Earlier stories (optional)');
+  assert.equal(disclosure.children.length, 2);
+  assert.equal(findById(disclosure, 'modern-timeline-feature-h').textContent, list.name);
+  for (const surface of ['age-marvel-knights-heroes-return']) {
     presentation.ensureSetupGuideFeature([list], surface, (lists) => lists[0]);
     const intro = feature.children[0].children[1].textContent;
     assert.match(intro, /^An optional guide to earlier stories\..*directly\./);
@@ -642,12 +652,8 @@ test('446 Setup stays on contextual browse pages without gating direct entry fro
     const copy = help.children[1].textContent;
     assert.match(copy, /^New to Marvel\? .*historical context.*characters and events/);
     assert.match(copy, /optional;/);
-    if (surface === 'catalog') {
-      assert.match(copy, /1998.*not an official Marvel editorial-era boundary/);
-    } else {
-      assert.match(copy, /you can enter this age directly\./);
-      assert.doesNotMatch(copy, /Read this orientation guide first/);
-    }
+    assert.match(copy, /you can enter this age directly\./);
+    assert.doesNotMatch(copy, /Read this orientation guide first/);
     assert.equal(feature.dataset.featuredList, list.id);
     assert.equal(findById(feature, `${feature.id}-h`).textContent, list.name);
   }

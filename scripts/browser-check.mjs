@@ -1003,24 +1003,6 @@ const MUTATIONS = [
     ),
   },
   {
-    id: 'first-stop-single-only',
-    breaks: 'first-stop-orientation',
-    why: 'the catalog returns only the first visible path start, so another start on the same shelf is omitted',
-    rewriteCatalog: (source) => source.replace(
-      '  return starts;',
-      '  return starts.slice(0, 1);',
-    ),
-  },
-  {
-    id: 'first-stop-hidden-marker-copy',
-    breaks: 'first-stop-orientation',
-    why: 'the sentence points to a Start here marker that no card shows',
-    rewriteCatalogView: (source) => source.replace(
-      "        text: `${directions.join('; ')}.`,",
-      '        text: `Start with ${firstStops[0].guide.name}, marked Start here below.`,',
-    ),
-  },
-  {
     id: 'path-strip',
     breaks: 'reading-path',
     why: 'the catalog arrives with no paths, so a Timeline that still offers a reading order is offering one it was not given',
@@ -2051,7 +2033,7 @@ const SCENARIOS = [
           open: about.open, hidden: about.hidden,
           summary: about.querySelector('summary')?.textContent,
           text: about.textContent,
-          inAbout: Boolean(about.querySelector('.list-source-link, .list-home-link')),
+          inAbout: Boolean(about.querySelector('.list-source-link')),
           shown: Boolean(rect?.width && rect?.height),
           label: link?.textContent,
           name: link?.getAttribute('aria-label'),
@@ -2268,11 +2250,22 @@ const SCENARIOS = [
       await page.evaluate(() => { location.hash = '#/read/custom-list'; });
       await page.waitForSelector('#view-read:not([hidden])');
       const custom = await readAbout('#order-desc', '#order-visit');
-      t.check('a custom list has no empty About and links the project home page without claiming it as a source',
-        custom.hidden && !custom.inAbout && custom.shown && custom.label === 'Visit the Recap Page website'
-        && custom.name === 'Visit the Recap Page website (opens in your browser)'
-        && custom.href === 'https://raymond-nassar.github.io/recap-page/'
-        && custom.target === '_blank' && custom.rel === 'noopener noreferrer', JSON.stringify(custom));
+      // Owner decision, 2026-12-29 ("visit_button=move"): the project's website is linked from About
+      // this app, so a list with no outside website shows no Visit button.
+      const customVisitHidden = await page.$eval('#order-visit', (node) => node.hidden && node.children.length === 0);
+      t.check('a custom list has no empty About and no Visit button',
+        custom.hidden && !custom.inAbout && !custom.shown && customVisitHidden, JSON.stringify(custom));
+      await page.evaluate(() => { location.hash = '#/about'; });
+      await page.waitForSelector('#view-about:not([hidden])');
+      const aboutHome = await page.$eval('#about-home-link', (link) => {
+        const rect = link.getBoundingClientRect();
+        return { label: link.textContent.trim(), href: link.getAttribute('href'), target: link.target, rel: link.rel,
+          shown: Boolean(rect.width && rect.height) };
+      });
+      t.check('About this app links the project website in a new browser tab',
+        aboutHome.shown && aboutHome.label === 'Visit the Recap Page website (opens in your browser)'
+        && aboutHome.href === 'https://raymond-nassar.github.io/recap-page/'
+        && aboutHome.target === '_blank' && aboutHome.rel === 'noopener noreferrer', JSON.stringify(aboutHome));
       await page.evaluate(() => {
         sessionStorage.setItem('about.fail', '1');
         sessionStorage.setItem('about.hold', '1');
@@ -4257,7 +4250,7 @@ const SCENARIOS = [
       // 2026-12-28: no card shows a count; the category page shows it beside the lists.
       t.check('the four Explore paths carry compact titles and labels and no counts',
         JSON.stringify(context.paths) === JSON.stringify([
-          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline' },
+          { key: 'timeline', label: 'Recommended journey', title: 'Modern Timeline' },
           { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights' },
           { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep' },
@@ -5915,6 +5908,19 @@ const SCENARIOS = [
     async run(page, t) {
       await openFresh(page, '/?catalog=actual');
       await page.waitForSelector('#home-new-reader a[href="#/new-to-comics"]', { timeout: 15000 });
+      // The owner saw this card run past the Explore cards on a wide screen: Explore stops at 72rem
+      // and the card had no limit, so at 1600px it ended 132px further right.
+      const edges = [];
+      for (const width of [1280, 1600, 1920]) {
+        await page.setViewport({ width, height: 900 });
+        edges.push(await page.evaluate((w) => {
+          const right = (selector) => Math.round(document.querySelector(selector).getBoundingClientRect().right);
+          return { w, card: right('#home-new-reader .card'), explore: right('#home-categories .home-paths-primary') };
+        }, width));
+      }
+      await page.setViewport({ width: 1280, height: 900 });
+      t.check('the New to comics? card ends where the Explore cards end at every desktop width',
+        edges.every(({ card, explore }) => Math.abs(card - explore) <= 1), JSON.stringify(edges));
       const saved = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       const answers = () => page.evaluate(() => {
         const visible = (id) => !document.getElementById(id).hidden;
@@ -6125,7 +6131,7 @@ const SCENARIOS = [
         recommendation: document.querySelector('#home-primary-paths [data-category="timeline"] .home-path-label')?.textContent.trim(),
       }));
       t.check('clean Home recommends Modern Timeline without redundant introduction or global Search',
-        !initial.intro && !initial.search && initial.recommendation === 'Recommended start here',
+        !initial.intro && !initial.search && initial.recommendation === 'Recommended journey',
         JSON.stringify(initial));
 
       await page.setViewport({ width: 390, height: 844 });
@@ -6153,7 +6159,7 @@ const SCENARIOS = [
         };
       });
       t.check('at 390 pixels Modern Timeline and bottom-bar Search are visible without opening Navigation',
-        intermediate.browseName.includes('Modern Timeline. Recommended start here.')
+        intermediate.browseName.includes('Modern Timeline. Recommended journey.')
         && intermediate.addName === 'Search'
         && [intermediate.browse, intermediate.add].every((rect) => rect
           && rect.top >= 0 && rect.bottom <= 844 && rect.left >= 0 && rect.right <= 390
@@ -6219,7 +6225,7 @@ const SCENARIOS = [
         t.check(`${theme} first-run actions retain visible boundaries and names`,
           await page.$eval('#home-primary-paths [data-category="timeline"]', (button) => {
             const style = getComputedStyle(button);
-            return !button.hidden && button.textContent.includes('Recommended start here')
+            return !button.hidden && button.textContent.includes('Recommended journey')
               && style.borderStyle !== 'none' && style.borderWidth !== '0px';
           }));
       }
@@ -6316,7 +6322,7 @@ const SCENARIOS = [
         const categories = document.querySelector('#home-categories');
         return {
           firstRunHidden: !firstRun,
-          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended start here'),
+          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended journey'),
           continueHidden: continued.hidden,
           yoursHidden: yours.hidden,
           order: [continued, yours, categories].map((node) => Math.round(node.getBoundingClientRect().top)),
@@ -6388,7 +6394,7 @@ const SCENARIOS = [
       );
       t.check(`Home omits Setup guidance and its Modern Timeline card shows no count of the ${timelineCount} Reading Lists, also through the Browse address`,
         !home.recommendation && !home.homeCount
-        && home.homeName === 'Modern Timeline. Recommended start here.'
+        && home.homeName === 'Modern Timeline. Recommended journey.'
         && browseName === home.homeName,
         JSON.stringify({ ...home, browseName }));
       await open(page, '/?catalog=actual#/home');
@@ -6424,7 +6430,9 @@ const SCENARIOS = [
           }));
         return {
           featureHeading: featureCard?.querySelector('.catalog-card-title')?.textContent.trim() ?? '',
-          featureCopy: feature?.querySelector('.setup-guide-context p:last-child')?.textContent.trim() ?? '',
+          featureSummary: feature?.querySelector('.setup-guide-disclosure > summary')?.textContent.trim() ?? '',
+          featureClosed: feature?.querySelector('.setup-guide-disclosure')?.open === false,
+          featureLoose: feature?.querySelectorAll(':scope > :not(.setup-guide-disclosure)').length ?? -1,
           featureIdentity: feature?.dataset.featuredList ?? '',
           featureStory: featureCard?.dataset.story ?? '',
           featureDescription: featureCard?.querySelector('.catalog-card-desc')?.textContent.trim() ?? '',
@@ -6475,10 +6483,10 @@ const SCENARIOS = [
       });
       t.check('Modern Timeline shows the existing setup guide as one shared rich card',
         timeline.featureHeading === 'Setup to Modern Timeline'
-        && timeline.featureCopy.startsWith('New to Marvel? Explore earlier stories for historical context on the characters and events ahead.')
-        && timeline.featureCopy.includes('Setup is optional; you can enter the Modern Timeline directly.')
-        && timeline.featureCopy.includes('This app chooses 1998 as the start of its Modern Timeline.')
-        && timeline.featureCopy.includes('It is not an official Marvel editorial-era boundary.')
+        // Owner decision, 2026-12-29: one closed disclosure named for the earlier stories holds the card.
+        && timeline.featureSummary === 'Earlier stories (optional)'
+        && timeline.featureClosed
+        && timeline.featureLoose === 0
         && timeline.featureIdentity === 'setup-to-modern-timeline'
         && timeline.featureStory === 'list:setup-to-modern-timeline'
         && timeline.featureDescription === setupDescription
@@ -6619,6 +6627,8 @@ const SCENARIOS = [
       }));
       const featurePreview =
         '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"] [data-act="preview"]';
+      // A reader opens the earlier stories before reaching the card inside them.
+      await click(page, '#modern-timeline-feature .setup-guide-disclosure > summary');
       await page.focus(featurePreview);
       await page.keyboard.press('Enter');
       await page.waitForFunction(() => document.querySelector('#preview')?.open
@@ -7103,6 +7113,13 @@ const SCENARIOS = [
       ]) {
         await open(page, `/?catalog=actual&covers=1#/${route}`);
         await page.waitForSelector(`#${featureId} .catalog-card`, { timeout: 15000 });
+        // The Modern Timeline keeps its setup guides in a closed disclosure, and a lazy cover inside
+        // one loads only once it is opened.
+        await page.$eval(`#${featureId}`, (feature) => {
+          const disclosure = feature.querySelector('.setup-guide-disclosure');
+          if (disclosure) disclosure.open = true;
+        });
+        await page.waitForFunction((id) => document.querySelector(`#${id} .ocard-art img`)?.complete, { timeout: 15000 }, featureId).catch(() => {});
         coveredRoutes.push(await page.$eval(`#${featureId}`, (feature) => {
           const image = feature.querySelector('.ocard-art img');
           const fallback = feature.querySelector('.ocard-art .of');
@@ -7296,7 +7313,9 @@ const SCENARIOS = [
           story: card?.dataset.story ?? '',
           title: heading?.textContent.trim() ?? '',
           label: marker?.querySelector('.timeline-position-label')?.textContent.trim() ?? '',
-          progress: marker?.querySelector('.timeline-position-progress')?.textContent.trim() ?? '',
+          // The whole timeline's count is under the page heading, not on the card (owner, 2026-12-29).
+          progress: document.querySelector('#catalog-progress:not([hidden])')?.textContent.trim() ?? '',
+          cardCount: marker?.querySelectorAll('.timeline-position-progress').length ?? -1,
           labelBeforeHeading: Boolean(
             marker?.compareDocumentPosition(heading) & Node.DOCUMENT_POSITION_FOLLOWING,
           ),
@@ -7312,6 +7331,7 @@ const SCENARIOS = [
           && initial.title === 'Browser Check Order'
           && initial.label === 'You are here'
           && initial.progress === '0 of 13 timeline stops complete'
+          && initial.cardCount === 0
           && initial.labelBeforeHeading
           && initial.setupCurrent === 0,
         JSON.stringify(initial));
@@ -7372,9 +7392,7 @@ const SCENARIOS = [
       const partial = await page.evaluate(() => ({
         story: document.querySelector('#catalog-results .catalog-card[aria-current="step"]')
           ?.dataset.story ?? '',
-        progress: document.querySelector(
-          '#catalog-results [data-timeline-position="current"] .timeline-position-progress',
-        )?.textContent.trim() ?? '',
+        progress: document.querySelector('#catalog-progress:not([hidden])')?.textContent.trim() ?? '',
       }));
       t.check('an in-progress first story remains the one current position',
         partial.story === 'list:browser-check'
@@ -7407,9 +7425,7 @@ const SCENARIOS = [
           story: document.querySelector('#catalog-results .catalog-card[aria-current="step"]')
             ?.dataset.story ?? '',
           announcement: document.querySelector('#announcer')?.textContent.trim() ?? '',
-          progress: document.querySelector(
-            '#catalog-results [data-timeline-position="current"] .timeline-position-progress',
-          )?.textContent.trim() ?? '',
+          progress: document.querySelector('#catalog-progress:not([hidden])')?.textContent.trim() ?? '',
           unexpectedStateKeys: Object.keys(state).filter((key) => (
             /cursor|position|timeline/i.test(key)
           )),
@@ -7821,6 +7837,9 @@ const SCENARIOS = [
       t.check('section jumps and reflow do not change card order or saved progress',
         isDeepStrictEqual(before, after), JSON.stringify(after));
 
+      // The setup card sits inside the closed earlier-stories disclosure (owner, 2026-12-29), so the
+      // reflow, keyboard and zoom checks below open it as a reader would.
+      await page.$eval('#modern-timeline-feature .setup-guide-disclosure', (details) => { details.open = true; });
       await page.setViewport({ width: 320, height: 900 });
       await page.waitForFunction(() => matchMedia('(max-width: 700px)').matches);
       const narrow = await page.evaluate(() => {
@@ -7878,7 +7897,7 @@ const SCENARIOS = [
       const zoom = await page.$eval('#modern-timeline-feature', (feature) => {
         const button = feature.querySelector('[data-act="import"]');
         const buttonRect = button.getBoundingClientRect();
-        const copy = feature.querySelector('.setup-guide-context > p:not(.eyebrow)');
+        const copy = feature.querySelector('.setup-guide-disclosure > summary');
         return {
           scale: visualViewport.scale,
           active: document.activeElement === button,
@@ -7886,7 +7905,9 @@ const SCENARIOS = [
           buttonRight: buttonRect.right,
           viewportLeft: visualViewport.offsetLeft,
           viewportRight: visualViewport.offsetLeft + visualViewport.width,
-          copyScroll: copy.scrollWidth,
+          // An open action disclosure's rotated chevron adds to scrollWidth on every summary in the
+          // app (11px measured on Backup's export options too), so measure the words themselves.
+          copyScroll: (() => { const range = document.createRange(); range.selectNodeContents(copy); return Math.ceil(range.getBoundingClientRect().right - copy.getBoundingClientRect().left); })(),
           copyClient: copy.clientWidth,
         };
       });
@@ -8392,7 +8413,8 @@ const SCENARIOS = [
         })));
       }
       t.check('browse headings carry no sentence that repeats the screen structure',
-        browse[0].subtitle === null && browse[2].subtitle === null
+        // The Timeline's one line under its heading is the reader's count, not a description.
+        /^\d+ of \d+ timeline stops complete$/.test(browse[0].subtitle ?? '') && browse[2].subtitle === null
         && browse[1].subtitle === 'Find a Reading List by the kind of story and the mood you want.',
         JSON.stringify(browse));
       t.check('Timeline omits old era explanations and Genres omits decade explanations',
@@ -8951,130 +8973,22 @@ const SCENARIOS = [
     },
   },
   {
+    // Owner decision, 2026-12-29: the timeline shows where each period starts by itself, so the
+    // sentence that named the first stops above it is gone.
     id: 'first-stop-orientation',
-    title: 'the visible shelf names independent first-stop guides as alternatives',
+    title: 'Modern Timeline draws its stops with no sentence naming where each path starts',
     async run(page, t) {
-      const alternatives = 'Start The Fixture Path with Browser Check Order or Browser Check Order: Complete.';
-      const multiple = 'Start The Fixture Path with Browser Check Order; start Parallel Fixture Path with Parallel First Stop.';
-      const readOrientation = () => page.evaluate(() => {
-        const orientation = document.querySelector('#catalog-results .shelf-orientation');
-        const shelf = document.querySelector('#catalog-results .timeline-flow');
-        const result = document.querySelector('#catalog-results');
-        if (!orientation || !shelf || !result) return null;
-        const rect = orientation.getBoundingClientRect();
-        const resultRect = result.getBoundingClientRect();
-        return {
-          count: document.querySelectorAll('#catalog-results .shelf-orientation').length,
-          text: orientation.textContent.trim(),
-          beforeShelf: Boolean(
-            orientation.compareDocumentPosition(shelf) & Node.DOCUMENT_POSITION_FOLLOWING,
-          ),
-          inCard: Boolean(orientation.closest('.catalog-card')),
-          focusable: orientation.matches('a, button, input, select, textarea, [tabindex]')
-            || Boolean(orientation.querySelector('a, button, input, select, textarea, [tabindex]')),
-          color: getComputedStyle(orientation).color,
-          inside: rect.left >= resultRect.left && rect.right <= resultRect.right,
-          overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
-        };
-      });
-
-      await open(page, '/?catalog=multiple-first-stops');
+      await open(page, '/');
       await openBrowseCategory(page, 'timeline');
-      await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
-
-      await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
-      const light = await readOrientation();
-      await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-      const dark = await readOrientation();
-      t.check('one sentence names the selected first-stop guide before the shelf',
-        light?.count === 1 && light.text === multiple && light.beforeShelf && !light.inCard,
-        JSON.stringify(light));
-      t.check('the sentence names the first stop by its card rather than by a marker no card shows',
-        light?.text.startsWith('Start The Fixture Path with ') && !light.text.includes('Start here'),
-        light?.text);
-      t.check('the sentence stays visible in light and dark themes without entering keyboard order',
-        light?.color && dark?.color && light.color !== dark.color && !light.focusable && !dark.focusable,
-        JSON.stringify({ light, dark }));
-
-      await page.setViewport({ width: 620, height: 900 });
-      await page.waitForFunction(() => matchMedia('(max-width: 700px)').matches);
-      const narrow = await readOrientation();
-      t.check('the sentence stays inside the shelf at the narrow layout',
-        narrow?.text === multiple && narrow.inside && !narrow.overflow,
-        JSON.stringify(narrow));
-
-      await page.focus('#catalog-q');
-      await page.$eval('#catalog-q', (input) => {
-        input.value = 'Second Stop';
-        input.dispatchEvent(new Event('input', { bubbles: true }));
-      });
-      await page.waitForFunction(() => document.querySelectorAll('#catalog-results .catalog-card').length === 1);
-      const searched = await page.evaluate(() => ({
-        sentence: document.querySelector('#catalog-results .shelf-orientation')?.textContent ?? null,
-        title: document.querySelector('#catalog-results .catalog-card-title')?.textContent.trim() ?? null,
-        focus: document.activeElement?.id ?? null,
+      await page.waitForSelector('#catalog-results .timeline-flow .catalog-card', { timeout: 15000 });
+      const shown = await page.evaluate(() => ({
+        sentences: document.querySelectorAll('#view-catalog .shelf-orientation').length,
+        starts: [...document.querySelectorAll('#view-catalog p')]
+          .filter((node) => /^Start .+ with /.test(node.textContent.trim())).length,
+        cards: document.querySelectorAll('#catalog-results .timeline-flow .catalog-card').length,
       }));
-      t.check('search removes the sentence when it hides the first stop and keeps focus in search',
-        searched.sentence === null && searched.title === 'Second Stop' && searched.focus === 'catalog-q',
-        JSON.stringify(searched));
-
-      await click(page, '#catalog-q ~ .field-clear');
-      await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
-      await page.select('#catalog-category', 'trade');
-      await page.waitForFunction(() => document.querySelectorAll('#catalog-results .catalog-card').length === 1);
-      const faceted = await page.evaluate(() => ({
-        sentence: document.querySelector('#catalog-results .shelf-orientation')?.textContent ?? null,
-        title: document.querySelector('#catalog-results .catalog-card-title')?.textContent.trim() ?? null,
-      }));
-      t.check('a facet also removes the sentence while another row remains',
-        faceted.sentence === null && faceted.title === 'Fixture Event 1',
-        JSON.stringify(faceted));
-
-      await page.select('#catalog-category', 'all');
-      await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
-      await page.$eval('#catalog-q', (input) => {
-        input.value = 'nothing-here';
-        input.dispatchEvent(new Event('input', { bubbles: true }));
-      });
-      await page.waitForFunction(() => document.querySelectorAll('#catalog-results .catalog-card').length === 0);
-      t.check('an empty result has no orientation sentence',
-        await page.$('#catalog-results .shelf-orientation') === null);
-
-      await open(page, '/?catalog=moved-first-stop');
-      await openBrowseCategory(page, 'timeline');
-      await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
-      t.check('the former shelf loses the sentence when catalog data moves the first stop',
-        await page.$('#catalog-results .shelf-orientation') === null);
-
-      // Only Modern Timeline, where paths are followed, says where one starts (UX-14, #830).
-      await openBrowseCategory(page, 'character-spotlights');
-      await page.waitForSelector('#spotlights-results [data-story="list:browser-check-complete"]', { timeout: 15000 });
-      t.check('Character spotlights names no path start, even for a first stop it shows',
-        await page.$('#spotlights-results .shelf-orientation') === null);
-
-      await open(page, '/?catalog=selectable-first-stop');
-      await openBrowseCategory(page, 'timeline');
-      await page.waitForSelector('#catalog-results .shelf-orientation', { timeout: 15000 });
-      const both = await page.$eval(
-        '#catalog-results .shelf-orientation',
-        (orientation) => orientation.textContent.trim(),
-      );
-      t.check('the Timeline sentence names both alternatives for its first stop', both === alternatives, both);
-
-      await click(page, '#catalog-results [data-story="list:browser-check-complete"] [data-act="preview"]');
-      await page.waitForSelector('#preview[open]');
-      t.check('the Complete card directly previews its own guide without switching alternatives',
-        await page.$eval('#preview-h', (heading) => heading.textContent) === 'Browser Check Order: Complete'
-        && await page.$eval('#preview-paths', (paths) => paths.hidden && paths.children.length === 0));
-      await click(page, '#preview-close');
-      await page.waitForFunction(() => !document.querySelector('#preview')?.open);
-      const selected = await page.$eval(
-        '#catalog-results .shelf-orientation',
-        (orientation) => orientation.textContent.trim(),
-      );
-      t.check('closing a guide Preview retains both first-stop alternatives in the sentence',
-        selected === alternatives,
-        selected);
+      t.check('no sentence names the first stops, and the stops themselves are drawn',
+        shown.sentences === 0 && shown.starts === 0 && shown.cards > 0, JSON.stringify(shown));
     },
   },
   {
@@ -9086,7 +9000,7 @@ const SCENARIOS = [
       await page.waitForSelector('#catalog-results .catalog-card', { timeout: 15000 });
 
       // The path disclosure left the cards (UX-11, #830). Each card keeps its story, its credit and
-      // one action, and the path is offered once, by the sentence above the shelf and Follow a path.
+      // one action, and the shelf itself shows where each period starts.
       const readCards = (selector) => page.$$eval(selector, (els) => els.map((e) => ({
         title: e.querySelector('.catalog-card-title')?.textContent.trim() ?? '',
         meta: e.querySelector('.catalog-card-meta')?.textContent.trim() ?? '',
@@ -9115,8 +9029,8 @@ const SCENARIOS = [
         follow: document.querySelector('#catalog-follow')?.hidden === false,
         selectors: document.querySelectorAll('#catalog-path').length,
       }));
-      t.check('the Timeline still says where the path starts',
-        offer.sentence === 'Start The Fixture Path with Browser Check Order.', JSON.stringify(offer));
+      t.check('the Timeline adds no sentence naming where the path starts',
+        offer.sentence === null, JSON.stringify(offer));
       // #1603 retired the Follow a path selector, so the whole timeline names no path and offers no
       // second chooser beside Jump to a section.
       t.check('and keeps no path selector beside the whole timeline',
@@ -14749,8 +14663,7 @@ const SCENARIOS = [
       await page.focus('#catalog-path-whole');
       await page.keyboard.press('Enter');
       await page.waitForFunction(() => window.__pathRoute().view === 'catalog' && window.__pathRoute().path === null
-        && document.querySelector('#catalog-results [data-story="list:browser-check"]')
-        && document.querySelector('#catalog-results .shelf-orientation'));
+        && document.querySelector('#catalog-results [data-story="list:browser-check"]'));
       const shelf = await page.$eval('#catalog-results [data-story="list:browser-check"]', (card) => ({
         sentence: document.querySelector('#catalog-results .shelf-orientation')?.textContent.trim(),
         meta: card.querySelector('.catalog-card-meta')?.textContent.replace(/\s+/g, ' ').trim(),
@@ -14765,8 +14678,8 @@ const SCENARIOS = [
         saved: localStorage.getItem('mrt.state.v2'),
         filter: document.querySelector('input[name="catalog-links-coverage"]:checked')?.value,
       }));
-      t.check('Show full timeline restores its start sentence, comic count and saved-copy count',
-        shelf.sentence === 'Start The Fixture Path with Browser Check Order.' && shelf.stops === 0
+      t.check('Show full timeline restores its comic count and saved-copy count, with no start sentence',
+        shelf.sentence === undefined && shelf.stops === 0
         && shelf.meta === '3 comics · Saved copy: 1 comic'         && shelf.follow === true && shelf.sections === false
                 && JSON.stringify(shelf.options) === '["entry:avengers-disassembled"]'
                 && shelf.focused === 'catalog-section-jump' && shelf.pushed === historyBefore + 1
@@ -19934,7 +19847,7 @@ SCENARIOS.push({
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])
-        .filter((button) => button.getAttribute('aria-label')?.includes('Recommended start here')
+        .filter((button) => button.getAttribute('aria-label')?.includes('Recommended journey')
           || button.getAttribute('aria-label')?.includes('Browse')
           || button.getAttribute('aria-label')?.includes('Movies and streaming')
           || button.getAttribute('aria-label')?.includes('Publication history')
@@ -21379,7 +21292,7 @@ SCENARIOS.push(
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
       const first = await page.evaluate(() => {
         const browse = document.querySelector('#home-primary-paths [data-category="timeline"]');
-        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Recommended start here'),
+        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Recommended journey'),
           search: !!document.querySelector('#view-home [data-view="add"], #btn-home-add') };
       });
       t.check('first-run Home recommends the actual Timeline and leaves global Search to the bottom bar',
@@ -27437,7 +27350,7 @@ SCENARIOS.push({
       for (const width of [375, 1032]) {
         await page.setViewport({ width, height: width === 375 ? 667 : 1376 });
         await open(page, `/?chevron-width=${width}#/catalog`);
-        await page.waitForSelector('.setup-guide-about > summary');
+        await page.waitForSelector('.setup-guide-disclosure > summary');
         for (const scale of [1, 3.117647]) {
           await page.evaluate((factor) => {
             const root = document.documentElement;
@@ -27452,15 +27365,15 @@ SCENARIOS.push({
             ] });
             await page.evaluate((theme) => { document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; }, mode);
             for (const expanded of [false, true]) {
-              await page.focus('.setup-guide-about > summary');
-              if (await page.$eval('.setup-guide-about', (node) => node.open) !== expanded) await page.keyboard.press('Enter');
+              await page.focus('.setup-guide-disclosure > summary');
+              if (await page.$eval('.setup-guide-disclosure', (node) => node.open) !== expanded) await page.keyboard.press('Enter');
               await responsiveFrames(page);
               const { root } = await client.send('DOM.getDocument');
-              const { nodeId } = await client.send('DOM.querySelector', { nodeId: root.nodeId, selector: '.setup-guide-about > summary' });
+              const { nodeId } = await client.send('DOM.querySelector', { nodeId: root.nodeId, selector: '.setup-guide-disclosure > summary' });
               const { node } = await client.send('DOM.describeNode', { nodeId });
               const marker = node.pseudoElements.find((element) => element.pseudoType === 'after');
               const { model } = await client.send('DOM.getBoxModel', { backendNodeId: marker.backendNodeId });
-              const geometry = await page.$eval('.setup-guide-about > summary', (summary) => {
+              const geometry = await page.$eval('.setup-guide-disclosure > summary', (summary) => {
                 const rect = summary.getBoundingClientRect();
                 const style = getComputedStyle(summary, '::after');
                 // CDP's quad is viewport-relative, and focusing the summary can scroll the page,
@@ -30740,6 +30653,71 @@ async function checkWebsiteDemo(page, t) {
   await page.waitForFunction(() => document.querySelector('[data-tour-start]').hidden, { timeout: 20000 });
   t.check('retry can reach the ready sample again', true);
 }
+
+// Owner decision, 2026-12-29 (d3=with_on): Genres keeps Genre and Tone in view and puts Library
+// links behind More filters, which says On while a library-links choice narrows the page.
+SCENARIOS.push({
+  id: 'genres-more-filters',
+  title: 'Genres keeps Library links behind More filters, marked On while they narrow the page',
+  async run(page, t) {
+    const client = await page.createCDPSession();
+    const read = () => page.evaluate(() => {
+      const panel = document.querySelector('#genres-more-filters');
+      const summary = panel?.querySelector('summary');
+      const on = document.querySelector('#genres-more-filters-on');
+      const rect = summary?.getBoundingClientRect();
+      const onStyle = on && getComputedStyle(on);
+      const controls = document.querySelector('#view-genres .story-type-controls, #view-genres select')?.getBoundingClientRect();
+      return {
+        open: panel?.open, summary: summary?.innerText.replace(/\s+/g, ' ').trim(), height: rect?.height ?? 0,
+        spoken: summary?.textContent.replace(/\s+/g, ' ').trim(),
+        onShown: Boolean(on && !on.hidden && on.getClientRects().length),
+        onBorder: onStyle ? parseFloat(onStyle.borderTopWidth) : 0,
+        linksInside: Boolean(panel?.contains(document.querySelector('#genres-links'))),
+        pageLinkInside: Boolean(panel?.querySelector('.link-filter-more a')),
+        controlsAbove: Boolean(controls && rect && controls.bottom <= rect.top + 1),
+        pointer: [...document.querySelectorAll('#view-genres p')].some((node) => /choose a genre or tone above/i.test(node.textContent)),
+        overflow: document.documentElement.scrollWidth - innerWidth,
+      };
+    });
+    try {
+      for (const [width, height] of [[1280, 900], [393, 852]]) {
+        await page.setViewport({ width, height });
+        await open(page, '/');
+        await openBrowseCategory(page, 'genres');
+        await page.waitForSelector('#genres-more-filters > summary', { visible: true, timeout: 15000 });
+        for (const theme of ['light', 'dark']) {
+          await page.evaluate((name) => { document.documentElement.dataset.theme = name; }, theme);
+          const closed = await read();
+          t.check(`${width} ${theme}: More filters starts closed below Genre and Tone, holding Library links and their page link`,
+            closed.open === false && closed.summary === 'More filters' && !closed.onShown
+            && closed.linksInside && closed.pageLinkInside && closed.controlsAbove
+            && closed.height >= 44 && !closed.pointer && closed.overflow <= 0, JSON.stringify(closed));
+        }
+        await page.$eval('#genres-more-filters > summary', (node) => node.click());
+        await page.$eval('input[name="genres-links-coverage"][value="any"]', (input) => input.click());
+        await page.waitForFunction(() => !document.querySelector('#genres-more-filters-on')?.hidden);
+        await page.$eval('#genres-more-filters > summary', (node) => node.click());
+        const on = await read();
+        t.check(`${width}: a closed More filters still says On while a library-links choice narrows the page`,
+          on.open === false && on.summary === 'More filters On' && on.spoken === 'More filters On' && on.onShown && on.onBorder > 0 && on.overflow <= 0,
+          JSON.stringify(on));
+        await client.send('Emulation.setEmulatedMedia', { features: [{ name: 'forced-colors', value: 'active' }] });
+        const forced = await read();
+        t.check(`${width}: forced colors keep On bordered and visible`, forced.onShown && forced.onBorder > 0, JSON.stringify(forced));
+        await client.send('Emulation.setEmulatedMedia', { features: [] });
+        await page.$eval('#genres-more-filters > summary', (node) => node.click());
+        await page.$eval('input[name="genres-links-coverage"][value="off"]', (input) => input.click());
+        await page.waitForFunction(() => document.querySelector('#genres-more-filters-on')?.hidden);
+        const off = await read();
+        t.check(`${width}: choosing All takes On away`, !off.onShown && off.summary === 'More filters', JSON.stringify(off));
+      }
+    } finally {
+      await client.send('Emulation.setEmulatedMedia', { features: [] }).catch(() => {});
+      await client.detach().catch(() => {});
+    }
+  },
+});
 
 // Without this an unexpected throw leaves an unhandled rejection, which Node reports as a bare
 // stack and exits 1 on. Exit 1 is this check's word for "an assertion failed", so an internal

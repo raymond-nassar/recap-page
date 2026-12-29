@@ -166,6 +166,8 @@ cannot be taken back, with no Undo and no kept copy, the danger appearance throu
 
 ### Layout, tokens and preferences
 
+- Give a page header its title and at most one short sentence. Add the small colored line above a
+  title only when it names something the title does not; the owner set this rule on 2026-12-29.
 - Put optional detail and advanced controls behind the existing native disclosure pattern.
   Use a meaningful `summary`, preserve draft state on expansion/collapse, and keep the task's
   required controls and essential feedback reachable without guessing where they went.

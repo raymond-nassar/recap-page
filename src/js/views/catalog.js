@@ -14,7 +14,6 @@ import {
   modernTimelineFeaturedCard,
   modernTimelineEntries,
   modernTimelineLists,
-  pathPlacements,
   resolveReadingPaths,
   searchCatalog,
   shelfLists,
@@ -26,7 +25,6 @@ import {
   timelineFamilyEraStops,
   timelineDrawOrder,
   timelineSectionStops,
-  visibleFirstStopGuides,
 } from '../lib/catalog.js';
 import { completionState, listForCatalogId, listProgress } from '../lib/model.js';
 import { coverageMatches, coverageText, DEFAULT_LINK_FILTER, storyCoverage } from '../lib/libraryLinks.js';
@@ -260,6 +258,7 @@ export function createCatalogView({
     const stops = context.follow ? [] : timelineStops(getState(), context.stories, { isCompleted });
     presentation.paintTimelineStops?.(context.root, stops);
     paintNextStop(context.follow ? null : position, stops);
+    paintTimelineProgress(context.follow ? null : position);
     const signature = timelineSignature(position, context);
     const message = timelinePositionMessage(position, context);
     if (announceChange && signature === timelinePositionSignature) {
@@ -339,6 +338,16 @@ export function createCatalogView({
   function hideNextStop() {
     const section = elements.next?.()?.section;
     if (section) section.hidden = true;
+  }
+
+  // The whole timeline's count sits once under the page heading, not on the card "You are here"
+  // marks (owner, 2026-12-29), so the card leads with where the reader is. A followed path keeps
+  // its own count on its card, because the heading names the whole timeline.
+  function paintTimelineProgress(position) {
+    const node = elements.timelineProgress?.();
+    if (!node) return;
+    node.hidden = position?.kind !== 'current';
+    node.textContent = node.hidden ? '' : timelineProgressText(position).replace(/\.$/, '');
   }
 
   // The stop the bar names is the card "You are here" marks. When a search or filter has hidden it,
@@ -606,6 +615,7 @@ export function createCatalogView({
         timelinePendingGeneration = null;
         paintSectionJump([]);
         hideNextStop();
+        paintTimelineProgress(null);
       }
       nodes.results.replaceChildren();
       nodes.filters.hidden = true;
@@ -780,26 +790,6 @@ export function createCatalogView({
       : entries;
     const stories = [...listed, ...placed];
     const shownLists = listed.length + placed.reduce((sum, placement) => sum + placement.options.length, 0);
-    // Paths live on Modern Timeline since #897, so only it says where one starts. Elsewhere the
-    // sentence named a path the page offers no way to follow (UX-14, #830).
-    const firstStops = followed || key !== 'catalog'
-      ? []
-      : visibleFirstStopGuides(listed, pathPlacements(catalog.paths, catalog.lists), presentation.chosenPath);
-    if (firstStops.length) {
-      const startsByPath = new Map();
-      for (const { guide, placement } of firstStops) {
-        const start = startsByPath.get(placement.pathId) ?? { name: placement.pathName, guides: [] };
-        start.guides.push(guide.name);
-        startsByPath.set(placement.pathId, start);
-      }
-      const directions = [...startsByPath.values()].map(({ name, guides }, index) => (
-        `${index === 0 ? 'Start' : 'start'} ${name} with ${guides.join(' or ')}`
-      ));
-      nodes.results.append(el('p', {
-        class: 'rail-hint shelf-orientation',
-        text: `${directions.join('; ')}.`,
-      }));
-    }
     const sections = shelf.sections === 'eras'
       ? eraSections(stories)
       : shelf.sections === 'decades'

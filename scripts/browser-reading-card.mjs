@@ -250,8 +250,11 @@ export const readingCardPhoneOverview = {
         width: 390, height: 844, theme, note: 'Read the Avengers issues first.',
       });
       const layout = await page.evaluate(() => {
+        // A list with no outside website has no Visit button (owner, 2026-12-29), so its empty slot
+        // stays hidden and takes no place in the order.
+        const visitHidden = document.querySelector('#order-visit').hidden;
         const selectors = [
-          '#order-name', '#hero', '#order-sub', '#order-visit', '#hero-progress', '#order-desc', '#list-note',
+          '#order-name', '#hero', '#order-sub', ...(visitHidden ? [] : ['#order-visit']), '#hero-progress', '#order-desc', '#list-note',
         ];
         const nodes = selectors.map((selector) => document.querySelector(selector));
         const boxes = nodes.map((node) => {
@@ -275,7 +278,7 @@ export const readingCardPhoneOverview = {
         return {
           dom: nodes.every((node, at) => at === 0 || !!(nodes[at - 1].compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING)),
           visual: boxes.every((box, at) => at === 0 || boxes[at - 1][0] <= box[0]),
-          boxes,
+          boxes, visitHidden,
           afterCard: boxes[2][0] >= boxes[1][1],
           // One progress display (owner, 2026-12-07): the comic panel's row stands in for the ring.
           ringHidden: !document.querySelector('#ring-wrap').checkVisibility(),
