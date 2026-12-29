@@ -900,8 +900,7 @@ export function createReadingView({
           el('span', { class: 's', text: seriesOnly(item.seriesName) }),
           el('span', { class: 'n', text: item.number ? `#${item.number}` : '?' }),
         ]);
-        const credit = el('a', { class: 'cover-credit', target: '_blank', rel: 'noopener noreferrer', hidden: true });
-        paintCreditedCover(img, fb, credit, item, 'portrait_incredible');
+        paintCover(img, fb, item, 'portrait_incredible');
 
         const short = shortTitle(item.title);
         const year = ymd(item.onSale).slice(0, 4);
@@ -924,7 +923,6 @@ export function createReadingView({
               ]),
             ],
           }),
-          credit,
           el('button', {
             type: 'button',
             class: 'tile-read',

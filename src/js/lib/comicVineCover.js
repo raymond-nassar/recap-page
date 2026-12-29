@@ -8,8 +8,8 @@
 //
 // The owner approved this on 2026-12-29 ("default_setting=on_by_default", "credit_placement=start_three"),
 // so a Comic Vine cover shows under the existing Cover art setting, and only where a "Cover from
-// Comic Vine" link can sit beside it: a comic's details, the Reading page's next comic and Coming up,
-// and a list's preview. Every other screen keeps the typographic tile it showed before.
+// Comic Vine" link can sit beside it: a comic's details, the Reading page's next comic, and a
+// list's preview. Every other screen, Coming up included, keeps the typographic tile until checked.
 import { comicVineCoverRows } from '../../data/comicVineCovers.js';
 
 export const COMIC_VINE_ORIGIN = 'https://comicvine.gamespot.com';

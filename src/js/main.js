@@ -873,7 +873,7 @@ function paintCover(img, fb, issue, variant, fallbackName = issue?.seriesName ||
 
 // The owner approved Comic Vine covers on 2026-12-29 only where a link back to Comic Vine can sit
 // beside the picture (#1862), so only the screens given this painter can show one: a comic's
-// details, the Reading page's next comic and Coming up, and a list's preview. The comic's own cover
+// details, the Reading page's next comic, and a list's preview, not Coming up. The comic's own cover
 // still wins, the link shows only while the borrowed cover is requested, and it goes with the cover
 // if that fails to load, so a reader never sees a credit for a picture that is not there.
 function paintCreditedCover(img, fb, credit, issue, variant, fallbackName = issue?.seriesName || issue?.title || '') {

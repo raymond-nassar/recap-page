@@ -2798,11 +2798,14 @@ const SCENARIOS = [
           nested: link ? Boolean(link.parentElement.closest('a')) : null,
         };
       }));
-      const comingTile = tiles.find((tile) => tile.src === image(coming.issueId, 'scale_medium'));
+      const comingTile = tiles.find((tile) => !tile.src?.startsWith('https://i.annihil.us/'));
       const ownedTile = tiles.find((tile) => tile.src?.startsWith('https://i.annihil.us/'));
-      t.check('Coming up credits a Comic Vine cover and keeps a comic\'s own cover, uncredited',
-        comingTile?.credit === true && comingTile.name === `Cover from Comic Vine: ${coming.title}` && comingTile.nested === false
-        && ownedTile?.credit === false && tiles.length === 2, JSON.stringify(tiles));
+      const comingAsked = page.__comicVineRequests.filter((url) => url.includes(`/${coming.issueId}-cv.jpg`));
+      // The owner's "credit_placement=start_three" leaves Coming up out until it is checked, so a comic
+      // whose only cover is Comic Vine's keeps its lettered tile there and nothing is asked for it.
+      t.check('Coming up keeps its lettered tile for a Comic Vine cover, asks for none, and keeps a comic\'s own cover',
+        tiles.length === 2 && comingTile && !comingTile.src?.includes('comicvine') && comingTile.credit === null
+        && ownedTile?.credit === null && comingAsked.length === 0, JSON.stringify({ tiles, comingAsked }));
 
       await go(`#/issue/${next.issueId}?list=${listId}`, '#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
       const detailSrc = await page.$eval('#issue-focus-img', (img) => img.getAttribute('src'));
@@ -2831,7 +2834,7 @@ const SCENARIOS = [
       await go('#/library', '#view-library:not([hidden])');
       await go(`#/read/${listId}`, '#view-read:not([hidden]) #hero:not([hidden])');
       const stray = await page.evaluate(() => [...document.querySelectorAll('img[src*="comicvine"]')]
-        .filter((img) => !img.closest('#hero, #shelf, #issue-focus-card, #preview'))
+        .filter((img) => !img.closest('#hero, #issue-focus-card, #preview'))
         .map((img) => img.closest('[id]')?.id ?? img.className));
       const sizes = [...new Set(page.__comicVineRequests)];
       t.check('no other screen requests a Comic Vine cover, and the comic\'s own cover is never swapped for one',

@@ -5183,7 +5183,7 @@ to that comic's Comic Vine page beside it.
   per Marvel issue number. No title, date, credit, description, image or Comic Vine number beyond
   the one inside the page address is stored, and no image bytes are kept anywhere (constraint 1).
 - **Where they show.** Only beside a link back: a comic's details, the Reading page's next comic
-  and its Coming up shelf, and a list's preview. Every other screen keeps the lettered tile.
+  and a list's preview. Every other screen, Coming up included, keeps the lettered tile.
   Covers follow the existing Cover art setting, so turning covers off requests none.
 - **What never changes.** Saved data, imports, backups and comic search replies still refuse any
   Comic Vine address, so the table is the only way one reaches the screen, and a comic's own cover
