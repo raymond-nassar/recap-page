@@ -5295,9 +5295,12 @@ to that comic's Comic Vine page beside it.
 - **The first run.** On December 29, 2026 the script sent 290 requests, none refused, and matched
   744 of the 1,201 candidate comics. After the reading lists of that day, 35 of those candidates
   gained a cover of their own, so the table was rebuilt from the cached replies without a request:
-  1,166 candidates, 722 rows. The other 444 stay blank: for 157 Comic Vine had no volume of that
-  name and year, for 39 more than one, for 204 no issue of that number, for 41 no usable cover, and
-  for 3 a date outside the rule.
+  1,166 candidates, 722 rows.
+- **The Secret Wars lift.** Lifting the 25 held Secret Wars (2015) comics made them candidates.
+  Later that day the script sent 10 more requests, none refused: 6 volume searches and 4 issue
+  lookups. 16 of the 25 matched. The table now has 1,191 candidates and 738 rows. The other 453
+  stay blank: for 161 Comic Vine had no volume of that name and year, for 43 more than one, for
+  204 no issue of that number, for 42 no usable cover, and for 3 a date outside the rule.
 - **Not yet covered.** Comics added by lists published after the last run, and Android and iOS
   behavior inside the apps, are not yet checked.
 
