@@ -13,8 +13,9 @@ field differs from the repository draft or the next release needs a separate cor
 
 **Before this copy is final:** The wording below names the in-app labels Open in Marvel app and
 Find on Marvel Comics. Other work in this release may rename them
-([#950](https://github.com/raymond-nassar/recap-page/issues/950)). Check them against the
-released app's labels and update every quoted block below to match.
+([#950](https://github.com/raymond-nassar/recap-page/issues/950)). Use the final labels from that
+work as the source of truth, even before they are released, and update every quoted block below
+to match before the copy is final.
 
 **App Store, Google Play, and Microsoft Store full descriptions:** Replace the old reading
 paragraph with:
