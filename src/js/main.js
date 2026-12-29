@@ -112,6 +112,7 @@ import { cloudEraseNote, cloudEraseOutcome, createCloudBackupView, createCloudSy
 import { isIosApp } from './lib/platform.js';
 import { shouldRevealMobileNavigation } from './lib/mobileNavigation.js';
 import { wirePressFeedback } from './lib/pressFeedback.js';
+import { removeRetiredDeviceKeys } from './lib/retiredKeys.js';
 export const CACHE_PURGE_KEY = 'mrt.cache-purge.v1';
 const iosApp = isIosApp();
 // Made before any owner of saved data, so the first write any of them attempts already passes its
@@ -3857,6 +3858,9 @@ export function boot() {
       'error',
     );
   });
+  // Here rather than in the page's entry file, because the Android and iOS apps call boot() from
+  // entry files of their own, and 5.4.0 saved this setting on all three.
+  removeRetiredDeviceKeys(globalThis.localStorage);
 
   // Nothing reports store.lastError here. Every writer of it calls onChange in the same step, and
   // that callback already notifies #save-report, so a line here can only repeat what is on screen.

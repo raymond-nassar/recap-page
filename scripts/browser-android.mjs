@@ -4486,8 +4486,8 @@ async function homeContinueCheck(page, label, viewport) {
   });
   const opened = await measure();
   await screenshot(page, name, 'home-continue');
-  // #985: on a phone the closure notice is the same element moved below the card, so the accessibility
-  // tree reads the card first; Windows keeps the notice first. Its words and class do not change.
+  // #985 moved Home's reading link notice below this card on phones. Home no longer has that notice
+  // (owner, 2026-12-28), so the accessibility tree reads the card with no notice at all.
   const tree = [];
   const walk = (node) => { if (!node) return; tree.push(node); (node.children || []).forEach(walk); };
   walk(await page.accessibility.snapshot());

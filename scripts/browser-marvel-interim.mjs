@@ -5,13 +5,19 @@ import { openIssueActions } from './browser-owner-guide.mjs';
 const APPROVED_NOTICE = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
 
 // Owner, 2026-12-28: "Remove it from Home, keep it in About and Privacy". Home carries no reading
-// link notice in any theme or width, opening a comic leaves the retired dismissal key alone, and
-// About still explains both reading actions.
+// link notice in any theme or width, a start deletes the dismissal 5.4.0 saved for it, nothing on
+// Home writes it again, and About still explains both reading actions.
 export async function homeWithoutReadingNotice(page, t, { seedFixtureState }) {
   await localClock(page);
   await seedFixtureState(page);
-  await route(page, '#/home', '#view-home:not([hidden])');
   const key = 'mrt.readerClosure.dismissed.v1';
+  // The value 5.4.0's close button saved. The owner chose "Delete the unused setting on upgrade to
+  // 6.0.0".
+  await page.evaluate((key) => localStorage.setItem(key, 'marvel-comics-app-viewer'), key);
+  await page.reload({ waitUntil: 'load' });
+  t.check('a start deletes the Home notice dismissal 5.4.0 saved', await page.waitForFunction(
+    (key) => localStorage.getItem(key) === null, { timeout: 15000 }, key).then(() => true, () => false));
+  await route(page, '#/home', '#view-home:not([hidden])');
   for (const theme of ['light', 'dark', 'system']) {
     for (const width of [1280, 320]) {
       await page.setViewport({ width, height: 900 });
