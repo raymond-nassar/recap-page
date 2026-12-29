@@ -305,6 +305,22 @@ test('new catalog import does not turn a Find-only comic into a direct or legacy
     /Find-only comic 2/);
 });
 
+test('new catalog import leaves a viewer already held by a viewer-only guide comic to that comic', () => {
+  // Blood Hunt lists Midnight Sons: Blood Hunt #1 by its viewer alone. Linking the same viewer to the
+  // provider number a later guide resolved would give that comic a second checkmark (#1601).
+  const base = inputFrom({ rows: [row(1, 'exact', [101])] });
+  const held = { issueId: viewerKey(102), appViewer: 102 };
+  const items = [{ issueId: 1 }, { issueId: 2 }, { issueId: 3 }, held];
+  const mu = { status: 'owner-approved', asOf: '2026-11-18', approvedGroups: ['unknown-unlimited'], issueIds: [] };
+  const rows = [exportRow(2, 'exact', [102]), exportRow(3, 'exact', [103])];
+  const result = importNewCatalog(base, mu, items, rows);
+  assert.deepEqual(result.input.links.map(({ issueId, viewer: number }) => [issueId, number]), [[1, 101], [3, 103]]);
+  assert.deepEqual(result.muInput.unapprovedIssueIds, [2]);
+  const untagged = importNewCatalog(base, mu, [{ issueId: 1 }, { issueId: 2 }, { issueId: 3 },
+    { issueId: viewerKey(102) }], rows);
+  assert.equal(untagged.added, 2, 'a key without its own viewer field holds nothing');
+});
+
 test('private export merges exact selections without extending the year-shift approval', () => {
   const base = inputFrom({ rows: [row(1, 'exact', [101]), row(2, 'exact', [102])] });
   const matches = {
@@ -581,4 +597,20 @@ test('1821 the Last Rites Infinity Comic opens the viewer the owner supplied fro
   assert.equal(appLinkFor(item), viewer(23332));
   assert.equal(appLinkFor('114387'), viewer(23332));
   assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=114387`)), viewer(23332));
+});
+
+// #1864: the export paired these five comics with the same-numbered issue of the other volume of
+// the same name. Each corrected viewer is the issue the comic's own Marvel Comics page redirects to,
+// checked 2026-12-28 and 2026-12-29 and recorded on the Issue before the table changed.
+test('the five #1864 comics open their own volume in the Marvel Comics app', () => {
+  const input = JSON.parse(readFileSync(new URL('../scripts/data/marvel-comics-app-links/links.json', import.meta.url), 'utf8'));
+  const corrected = [[56214, 27365], [56215, 27366], [76790, 32047], [76791, 32048], [76792, 32054]];
+  for (const [issueId, viewer] of corrected) {
+    assert.deepEqual(input.links.find((link) => link.issueId === issueId),
+      { issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1864' });
+    assert.equal(appViewerFor(issueId), String(viewer));
+  }
+  assert.equal(input.sources['maintainer-issue-1864'].issue, 'https://github.com/raymond-nassar/recap-page/issues/1864');
+  const wrongVolume = new Set([12286, 12288, 30317, 30318, 30319]);
+  assert.deepEqual(input.links.filter((link) => wrongVolume.has(link.viewer)), []);
 });

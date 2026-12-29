@@ -1,0 +1,7361 @@
+{
+  "id": "gambit-spotlight",
+  "name": "Gambit",
+  "description": "Remy LeBeau charms, steals and charges cards with energy, while his secrets follow him through the X-Men. Uncanny X-Men opens the journey, then his own series, All-New X-Factor, Excalibur and the latest Uncanny X-Men.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/gambit-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:49:01.899Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 225,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 13807,
+      "title": "Uncanny X-Men (1963) #266",
+      "number": "266",
+      "url": "https://www.marvel.com/comics/issue/13807/uncanny_x-men_1963_266",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1990-08-08T00:00:00+0000",
+      "mu": "2014-08-08T11:10:00+0000",
+      "digitalId": 19637,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/590cad0a92714",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Collins",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13808,
+      "title": "Uncanny X-Men (1963) #267",
+      "number": "267",
+      "url": "https://www.marvel.com/comics/issue/13808/uncanny_x-men_1963_267",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1990-09-01T00:00:00+0000",
+      "mu": "2014-08-08T11:11:16+0000",
+      "digitalId": 19638,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/50ad0762b3fe6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13814,
+      "title": "Uncanny X-Men (1963) #273",
+      "number": "273",
+      "url": "https://www.marvel.com/comics/issue/13814/uncanny_x-men_1963_273",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1991-02-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 7398,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/30/4c362eac1302a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "John Byrne",
+          "role": "penciler"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Stroman",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Silvestri",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Golden",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Leonardi",
+          "role": "penciler"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13820,
+      "title": "Uncanny X-Men (1963) #279",
+      "number": "279",
+      "url": "https://www.marvel.com/comics/issue/13820/uncanny_x-men_1963_279",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "2013-08-05T11:58:40+0000",
+      "digitalId": 30364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/5114203bc591d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14281,
+      "title": "X-Men (1991) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/14281/x-men_1991_1",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 3108,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/504fcabb26a68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14306,
+      "title": "X-Men (1991) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/14306/x-men_1991_2",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 3661,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/589cb70ca9e36",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14317,
+      "title": "X-Men (1991) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/14317/x-men_1991_3",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "1991-12-01T00:00:00+0000",
+      "digitalId": 3662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/589cc0bd9b99d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14328,
+      "title": "X-Men (1991) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/14328/x-men_1991_4",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1992-01-01T00:00:00+0000",
+      "mu": "1992-01-01T00:00:00+0000",
+      "digitalId": 3663,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/589ccd90ea77b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        },
+        {
+          "name": "John Byrne",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27631,
+      "title": "Gambit (1993) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27631/gambit_1993_1",
+      "seriesId": 8836,
+      "seriesName": "Gambit (1993)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "2011-04-28T00:00:00+0000",
+      "digitalId": 12395,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/50b3fb589a1d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27632,
+      "title": "Gambit (1993) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/27632/gambit_1993_2",
+      "seriesId": 8836,
+      "seriesName": "Gambit (1993)",
+      "onSale": "1994-01-01T00:00:00+0000",
+      "mu": "1994-01-01T00:00:00+0000",
+      "digitalId": 12392,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/50b3fabf48ff4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27633,
+      "title": "Gambit (1993) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/27633/gambit_1993_3",
+      "seriesId": 8836,
+      "seriesName": "Gambit (1993)",
+      "onSale": "1994-02-01T00:00:00+0000",
+      "mu": "1994-02-01T00:00:00+0000",
+      "digitalId": 12393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/50b3f9e338607",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27634,
+      "title": "Gambit (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/27634/gambit_1993_4",
+      "seriesId": 8836,
+      "seriesName": "Gambit (1993)",
+      "onSale": "1994-03-01T00:00:00+0000",
+      "mu": "1994-03-01T00:00:00+0000",
+      "digitalId": 12394,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/50b3f91e74649",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jason Gorder",
+          "role": "penciler"
+        },
+        {
+          "name": "Lee Weeks",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14316,
+      "title": "X-Men (1991) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/14316/x-men_1991_29",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-02-01T00:00:00+0000",
+      "mu": "1994-02-01T00:00:00+0000",
+      "digitalId": 35703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/70/5b1004eadc094",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14321,
+      "title": "X-Men (1991) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/14321/x-men_1991_33",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-06-01T00:00:00+0000",
+      "mu": "1994-06-01T00:00:00+0000",
+      "digitalId": 43129,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5b104e346f7bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14326,
+      "title": "X-Men (1991) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/14326/x-men_1991_38",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "1994-11-01T00:00:00+0000",
+      "digitalId": 33245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b1056e7c6b73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14330,
+      "title": "X-Men (1991) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/14330/x-men_1991_41",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5b1140bfb2c7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14334,
+      "title": "X-Men (1991) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/14334/x-men_1991_45",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-10-01T00:00:00+0000",
+      "mu": "1995-10-01T00:00:00+0000",
+      "digitalId": 35605,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/5b114a5e470b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13888,
+      "title": "Uncanny X-Men (1963) #347",
+      "number": "347",
+      "url": "https://www.marvel.com/comics/issue/13888/uncanny_x-men_1963_347",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1997-09-01T00:00:00+0000",
+      "mu": "2013-07-31T00:00:00+0000",
+      "digitalId": 30270,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/51a8d2815ac0c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13889,
+      "title": "Uncanny X-Men (1963) #348",
+      "number": "348",
+      "url": "https://www.marvel.com/comics/issue/13889/uncanny_x-men_1963_348",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1997-10-01T00:00:00+0000",
+      "mu": "2013-07-31T00:00:00+0000",
+      "digitalId": 30271,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/5aeccca94d503",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13890,
+      "title": "Uncanny X-Men (1963) #349",
+      "number": "349",
+      "url": "https://www.marvel.com/comics/issue/13890/uncanny_x-men_1963_349",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1997-11-01T00:00:00+0000",
+      "mu": "2013-09-09T00:00:00+0000",
+      "digitalId": 31293,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5266dcf6213e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Bachalo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13891,
+      "title": "Uncanny X-Men (1963) #350",
+      "number": "350",
+      "url": "https://www.marvel.com/comics/issue/13891/uncanny_x-men_1963_350",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1997-12-10T00:00:00+0000",
+      "mu": "2013-06-24T00:00:00+0000",
+      "digitalId": 30638,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/5852f5d470375",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 54,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Seagle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47791,
+      "title": "Gambit (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/47791/gambit_1997_1",
+      "seriesId": 18055,
+      "seriesName": "Gambit (1997)",
+      "onSale": "1997-01-01T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 29159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/57e19a160b556",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47792,
+      "title": "Gambit (1997) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/47792/gambit_1997_2",
+      "seriesId": 18055,
+      "seriesName": "Gambit (1997)",
+      "onSale": "1997-02-01T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 29161,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/57e19a93da427",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47793,
+      "title": "Gambit (1997) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/47793/gambit_1997_3",
+      "seriesId": 18055,
+      "seriesName": "Gambit (1997)",
+      "onSale": "1997-03-01T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 29162,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/57e19b16edced",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47794,
+      "title": "Gambit (1997) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/47794/gambit_1997_4",
+      "seriesId": 18055,
+      "seriesName": "Gambit (1997)",
+      "onSale": "1997-04-01T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 29163,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/57e19be0c8931",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13902,
+      "title": "Uncanny X-Men (1963) #361",
+      "number": "361",
+      "url": "https://www.marvel.com/comics/issue/13902/uncanny_x-men_1963_361",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1998-11-01T00:00:00+0000",
+      "mu": "2013-07-15T00:00:00+0000",
+      "digitalId": 30837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5919b6c75ae34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Seagle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14374,
+      "title": "X-Men (1991) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/14374/x-men_1991_81",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1998-11-01T00:00:00+0000",
+      "mu": "2017-04-03T00:00:00+0000",
+      "digitalId": 38904,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/587e891235c41",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 46,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59302,
+      "title": "Gambit (1999) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/59302/gambit_1999_1",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-02-01T00:00:00+0000",
+      "mu": "1999-02-01T00:00:00+0000",
+      "digitalId": 41137,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/56ce29bbeb0a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59305,
+      "title": "Gambit (1999) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/59305/gambit_1999_2",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-03-01T00:00:00+0000",
+      "mu": "1999-03-01T00:00:00+0000",
+      "digitalId": 41138,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/56ce315d468f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59306,
+      "title": "Gambit (1999) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/59306/gambit_1999_3",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-04-01T00:00:00+0000",
+      "mu": "1999-04-01T00:00:00+0000",
+      "digitalId": 41139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/56ce319e36d0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59307,
+      "title": "Gambit (1999) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/59307/gambit_1999_4",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-05-01T00:00:00+0000",
+      "mu": "1999-05-01T00:00:00+0000",
+      "digitalId": 41140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/56ce3210a72fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59308,
+      "title": "Gambit (1999) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/59308/gambit_1999_5",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-06-01T00:00:00+0000",
+      "mu": "1999-06-01T00:00:00+0000",
+      "digitalId": 41141,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/56ce326269b79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59309,
+      "title": "Gambit (1999) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/59309/gambit_1999_6",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-07-01T00:00:00+0000",
+      "mu": "1999-07-01T00:00:00+0000",
+      "digitalId": 41142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/56ce31ee3070e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59310,
+      "title": "Gambit (1999) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/59310/gambit_1999_7",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-08-01T00:00:00+0000",
+      "mu": "1999-08-01T00:00:00+0000",
+      "digitalId": 41143,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/56ce321170a07",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Stull",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Elmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59311,
+      "title": "Gambit (1999) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/59311/gambit_1999_8",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-09-01T00:00:00+0000",
+      "mu": "1999-09-01T00:00:00+0000",
+      "digitalId": 41144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/56ce31edea76c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mat Broome",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59312,
+      "title": "Gambit (1999) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/59312/gambit_1999_9",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-10-01T00:00:00+0000",
+      "mu": "1999-10-01T00:00:00+0000",
+      "digitalId": 41145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/56ce31c1c627f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Anthony Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Mat Broome",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59313,
+      "title": "Gambit (1999) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/59313/gambit_1999_10",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-11-01T00:00:00+0000",
+      "mu": "1999-11-01T00:00:00+0000",
+      "digitalId": 41146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/56ce31d139666",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Robert Hunter",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59314,
+      "title": "Gambit (1999) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/59314/gambit_1999_11",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "1999-12-01T00:00:00+0000",
+      "mu": "1999-12-01T00:00:00+0000",
+      "digitalId": 41147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/56ce328d29ecc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59681,
+      "title": "Gambit (1999) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/59681/gambit_1999_12",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-01-01T00:00:00+0000",
+      "mu": "2000-01-01T00:00:00+0000",
+      "digitalId": 41445,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/56cf556bad49d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Charlie Adlard",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kaare Andrews",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59682,
+      "title": "Gambit (1999) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/59682/gambit_1999_13",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-02-01T00:00:00+0000",
+      "mu": "2000-02-01T00:00:00+0000",
+      "digitalId": 41446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5c2a570188cec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Anthony Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59683,
+      "title": "Gambit (1999) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/59683/gambit_1999_14",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-03-01T00:00:00+0000",
+      "mu": "2000-03-01T00:00:00+0000",
+      "digitalId": 41447,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5c2a578c25176",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Anthony Williams",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59684,
+      "title": "Gambit (1999) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/59684/gambit_1999_15",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-04-01T00:00:00+0000",
+      "mu": "2000-04-01T00:00:00+0000",
+      "digitalId": 41448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5c2a579be50ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59685,
+      "title": "Gambit (1999) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/59685/gambit_1999_16",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-05-01T00:00:00+0000",
+      "mu": "2000-05-01T00:00:00+0000",
+      "digitalId": 50501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5c2a57e8b89b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59686,
+      "title": "Gambit (1999) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/59686/gambit_1999_17",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-06-01T00:00:00+0000",
+      "mu": "2000-06-01T00:00:00+0000",
+      "digitalId": 50502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5c2a57d9b9442",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rich Perrotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59687,
+      "title": "Gambit (1999) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/59687/gambit_1999_18",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-07-01T00:00:00+0000",
+      "mu": "2000-07-01T00:00:00+0000",
+      "digitalId": 50503,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5c2a57c9d2737",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59689,
+      "title": "Gambit (1999) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/59689/gambit_1999_19",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-08-01T00:00:00+0000",
+      "mu": "2000-08-01T00:00:00+0000",
+      "digitalId": 50504,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5c2a5779c4be8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59690,
+      "title": "Gambit (1999) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/59690/gambit_1999_20",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-09-01T00:00:00+0000",
+      "mu": "2000-09-01T00:00:00+0000",
+      "digitalId": 50505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5c2a5764bb7b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe St. Pierre",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59691,
+      "title": "Gambit (1999) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/59691/gambit_1999_21",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2000-10-01T00:00:00+0000",
+      "digitalId": 50506,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5c2a5713e88ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59692,
+      "title": "Gambit (1999) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/59692/gambit_1999_22",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-11-01T00:00:00+0000",
+      "mu": "2000-11-01T00:00:00+0000",
+      "digitalId": 50507,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5c2a572376c93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59693,
+      "title": "Gambit (1999) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/59693/gambit_1999_23",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "mu": "2000-12-01T00:00:00+0000",
+      "digitalId": 42421,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/59554281263f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Stanisci",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59694,
+      "title": "Gambit (1999) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/59694/gambit_1999_24",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 50508,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5c2a57323d6b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59695,
+      "title": "Gambit (1999) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/59695/gambit_1999_25",
+      "seriesId": 21593,
+      "seriesName": "Gambit (1999 - 2001)",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "mu": "2001-02-01T00:00:00+0000",
+      "digitalId": 43368,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/595542786105a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Pruett",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14292,
+      "title": "X-Men (1991) #109",
+      "number": "109",
+      "url": "https://www.marvel.com/comics/issue/14292/x-men_1991_109",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "mu": "2010-04-06T00:00:00+0000",
+      "digitalId": 7764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/4bb7b7e2b47ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Ketcham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Derenick",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 720,
+      "title": "X-Men (2004) #158",
+      "number": "158",
+      "url": "https://www.marvel.com/comics/issue/720/x-men_2004_158",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2004-06-16T00:00:00+0000",
+      "mu": "2010-01-13T00:00:00+0000",
+      "digitalId": 7770,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/58aeef3e4f3a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 799,
+      "title": "Gambit (2004) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/799/gambit_2004_1",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2004-09-01T00:00:00+0000",
+      "mu": "2004-09-01T00:00:00+0000",
+      "digitalId": 213,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/56b0ece2db462",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 856,
+      "title": "Gambit (2004) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/856/gambit_2004_2",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2004-09-29T00:00:00+0000",
+      "mu": "2004-09-29T00:00:00+0000",
+      "digitalId": 3353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/56b0ea3d3c183",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 881,
+      "title": "Gambit (2004) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/881/gambit_2004_3",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2004-10-20T00:00:00+0000",
+      "mu": "2004-10-20T00:00:00+0000",
+      "digitalId": 3354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/56b0eb3f1e1f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51,
+      "title": "Gambit (2004) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/51/gambit_2004_4",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2004-11-17T00:00:00+0000",
+      "mu": "2004-11-17T00:00:00+0000",
+      "digitalId": 3355,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6489dc6d3441a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1450,
+      "title": "Gambit (2004) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/1450/gambit_2004_5",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2004-12-29T00:00:00+0000",
+      "mu": "2004-12-29T00:00:00+0000",
+      "digitalId": 3356,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/56b0ed520ad77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1541,
+      "title": "Gambit (2004) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/1541/gambit_2004_6",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-01-12T00:00:00+0000",
+      "mu": "2005-01-12T00:00:00+0000",
+      "digitalId": 1916,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/56b0ee83109aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Pascoe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Robinson",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1688,
+      "title": "Gambit (2004) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/1688/gambit_2004_7",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-02-09T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1074,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/6489e85c4ba0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1787,
+      "title": "Gambit (2004) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/1787/gambit_2004_8",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-03-09T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1917,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/56b0fe1e4b961",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1895,
+      "title": "Gambit (2004) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/1895/gambit_2004_9",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-04-13T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1918,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/56b0ffb9ef30c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1991,
+      "title": "Gambit (2004) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/1991/gambit_2004_10",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-05-11T00:00:00+0000",
+      "mu": "2005-05-11T00:00:00+0000",
+      "digitalId": 1913,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/56b10078cebaa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Don Hillsman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Georges Jeanty",
+          "role": "penciler"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1992,
+      "title": "Gambit (2004) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/1992/gambit_2004_11",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-06-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/56b1014984696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2099,
+      "title": "Gambit (2004) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/2099/gambit_2004_12",
+      "seriesId": 777,
+      "seriesName": "Gambit (2004 - 2005)",
+      "onSale": "2005-06-15T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/56b1025000d49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3539,
+      "title": "X-Men (2004) #183",
+      "number": "183",
+      "url": "https://www.marvel.com/comics/issue/3539/x-men_2004_183",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2006-02-22T00:00:00+0000",
+      "mu": "2006-02-22T00:00:00+0000",
+      "digitalId": 7780,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/58b09689e248d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pasqual Ferry",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 3945,
+      "title": "X-Men (2004) #184",
+      "number": "184",
+      "url": "https://www.marvel.com/comics/issue/3945/x-men_2004_184",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 7781,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/58b43d4b2c2ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4068,
+      "title": "X-Men (2004) #185",
+      "number": "185",
+      "url": "https://www.marvel.com/comics/issue/4068/x-men_2004_185",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 7782,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/58b4454309a43",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Dave Meikis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Pelletier",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4181,
+      "title": "X-Men (2004) #186",
+      "number": "186",
+      "url": "https://www.marvel.com/comics/issue/4181/x-men_2004_186",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2006-05-17T00:00:00+0000",
+      "mu": "2006-05-17T00:00:00+0000",
+      "digitalId": 7783,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/58b45345bbe2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Vince Russell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Casey Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4281,
+      "title": "X-Men (2004) #187",
+      "number": "187",
+      "url": "https://www.marvel.com/comics/issue/4281/x-men_2004_187",
+      "seriesId": 403,
+      "seriesName": "X-Men (2004 - 2007)",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "mu": "2006-06-28T00:00:00+0000",
+      "digitalId": 7784,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/58b45ecc47bf0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42686,
+      "title": "Gambit (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/42686/gambit_2012_1",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-08-08T00:00:00+0000",
+      "mu": "2013-03-08T13:26:20+0000",
+      "digitalId": 27408,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5b2cfce119ac0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42694,
+      "title": "Gambit (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/42694/gambit_2012_2",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-03-08T13:26:47+0000",
+      "digitalId": 27575,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5b2d05f159fd6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42687,
+      "title": "Gambit (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/42687/gambit_2012_3",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-09-26T00:00:00+0000",
+      "mu": "2013-07-31T09:01:35+0000",
+      "digitalId": 27724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5b2d0e6f963b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42690,
+      "title": "Gambit (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/42690/gambit_2012_4",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-10-24T00:00:00+0000",
+      "mu": "2013-07-31T09:02:31+0000",
+      "digitalId": 27876,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5b2d184b58e1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42696,
+      "title": "Gambit (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/42696/gambit_2012_5",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-11-14T00:00:00+0000",
+      "mu": "2013-05-13T00:00:00+0000",
+      "digitalId": 27997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5b2d1f8f48288",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42688,
+      "title": "Gambit (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/42688/gambit_2012_6",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-11-28T00:00:00+0000",
+      "mu": "2013-05-27T00:00:00+0000",
+      "digitalId": 28148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/5b2d267eaccb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Raul Fernandez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Al Barrionuevo",
+          "role": "penciler"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42692,
+      "title": "Gambit (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/42692/gambit_2012_7",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "mu": "2013-06-24T00:00:00+0000",
+      "digitalId": 28279,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5b2d3ced39bc3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Raul Fernandez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Al Barrionuevo",
+          "role": "penciler"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42693,
+      "title": "Gambit (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/42693/gambit_2012_8",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-01-23T00:00:00+0000",
+      "mu": "2013-07-22T00:00:00+0000",
+      "digitalId": 28452,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5b2d4509880e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clay Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jordi Tarragona Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Baldeon",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42697,
+      "title": "Gambit (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/42697/gambit_2012_9",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-02-27T00:00:00+0000",
+      "mu": "2013-08-19T00:00:00+0000",
+      "digitalId": 28717,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5b2d4ef66f230",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42695,
+      "title": "Gambit (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/42695/gambit_2012_10",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-03-27T00:00:00+0000",
+      "mu": "2013-09-30T00:00:03+0000",
+      "digitalId": 29051,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5b2d559be81b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42691,
+      "title": "Gambit (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/42691/gambit_2012_11",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-04-24T00:00:00+0000",
+      "mu": "2013-10-28T00:00:00+0000",
+      "digitalId": 29567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5b30e097a6d92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 42689,
+      "title": "Gambit (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/42689/gambit_2012_12",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-05-15T00:00:00+0000",
+      "mu": "2013-11-11T00:00:00+0000",
+      "digitalId": 29892,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5b30e9ab4ad58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46944,
+      "title": "Gambit (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/46944/gambit_2012_13",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-05-29T00:00:00+0000",
+      "mu": "2013-11-25T00:00:00+0000",
+      "digitalId": 29853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/5b30f02ad7e33",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46945,
+      "title": "Gambit (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/46945/gambit_2012_14",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-06-26T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 30340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/51c1c2e445cf3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Thomas Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephane Roux",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46946,
+      "title": "Gambit (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/46946/gambit_2012_15",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-07-24T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/51dc6534eb67e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Seth Mann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46947,
+      "title": "Gambit (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/46947/gambit_2012_16",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/5212698971135",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46948,
+      "title": "Gambit (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/46948/gambit_2012_17",
+      "seriesId": 16287,
+      "seriesName": "Gambit (2012 - 2013)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31586,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/523222f828dcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47962,
+      "title": "All-New X-Factor (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/47962/all-new_x-factor_2014_1",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-01-08T00:00:00+0000",
+      "mu": "2014-06-30T00:00:00+0000",
+      "digitalId": 32792,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/52bc64fda5a7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47963,
+      "title": "All-New X-Factor (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/47963/all-new_x-factor_2014_2",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-14T00:00:00+0000",
+      "digitalId": 32793,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/52d460073fde5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47964,
+      "title": "All-New X-Factor (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/47964/all-new_x-factor_2014_3",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-02-12T00:00:00+0000",
+      "mu": "2014-02-12T00:00:00+0000",
+      "digitalId": 32961,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/52fa8520ed6f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47965,
+      "title": "All-New X-Factor (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/47965/all-new_x-factor_2014_4",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-03-12T00:00:00+0000",
+      "mu": "2014-09-01T00:00:00+0000",
+      "digitalId": 33342,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5314aa5b91eac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47966,
+      "title": "All-New X-Factor (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/47966/all-new_x-factor_2014_5",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-22T00:00:00+0000",
+      "digitalId": 33473,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/531f3340870a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47967,
+      "title": "All-New X-Factor (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/47967/all-new_x-factor_2014_6",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-04-09T00:00:00+0000",
+      "mu": "2014-10-06T00:00:00+0000",
+      "digitalId": 33531,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/533ec137641a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47968,
+      "title": "All-New X-Factor (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/47968/all-new_x-factor_2014_7",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-05-07T00:00:00+0000",
+      "mu": "2014-11-03T00:00:00+0000",
+      "digitalId": 33763,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/04/535fceddd7e93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47969,
+      "title": "All-New X-Factor (2014) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/47969/all-new_x-factor_2014_8",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-05-21T00:00:00+0000",
+      "mu": "2014-11-17T00:00:00+0000",
+      "digitalId": 33975,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/536cfad64dee4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47970,
+      "title": "All-New X-Factor (2014) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/47970/all-new_x-factor_2014_9",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-06-04T00:00:00+0000",
+      "mu": "2014-12-01T00:00:00+0000",
+      "digitalId": 33821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/537e1230c05d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47971,
+      "title": "All-New X-Factor (2014) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/47971/all-new_x-factor_2014_10",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-07-02T00:00:00+0000",
+      "mu": "2015-01-05T00:00:00+0000",
+      "digitalId": 34098,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/53a8588064834",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47972,
+      "title": "All-New X-Factor (2014) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/47972/all-new_x-factor_2014_11",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-07-16T00:00:00+0000",
+      "mu": "2015-01-12T00:00:00+0000",
+      "digitalId": 34117,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/53baed4833428",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47973,
+      "title": "All-New X-Factor (2014) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/47973/all-new_x-factor_2014_12",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-08-20T00:00:00+0000",
+      "mu": "2015-02-16T00:00:00+0000",
+      "digitalId": 34606,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/53f26ae43d878",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47974,
+      "title": "All-New X-Factor (2014) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/47974/all-new_x-factor_2014_13",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-09-03T00:00:00+0000",
+      "mu": "2015-03-02T00:00:00+0000",
+      "digitalId": 34720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/664e57c4ebe86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47975,
+      "title": "All-New X-Factor (2014) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/47975/all-new_x-factor_2014_14",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-09-17T00:00:00+0000",
+      "mu": "2015-03-16T00:00:00+0000",
+      "digitalId": 34773,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5410638b59b9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47976,
+      "title": "All-New X-Factor (2014) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/47976/all-new_x-factor_2014_15",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-10-22T00:00:00+0000",
+      "mu": "2015-04-20T00:00:00+0000",
+      "digitalId": 34892,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/543831dd22900",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47977,
+      "title": "All-New X-Factor (2014) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/47977/all-new_x-factor_2014_16",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-11-05T00:00:00+0000",
+      "mu": "2015-05-04T00:00:00+0000",
+      "digitalId": 35321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/544015052ec8b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47978,
+      "title": "All-New X-Factor (2014) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/47978/all-new_x-factor_2014_17",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-12-03T00:00:00+0000",
+      "mu": "2015-06-01T00:00:00+0000",
+      "digitalId": 35741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/54739f858e981",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 47979,
+      "title": "All-New X-Factor (2014) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/47979/all-new_x-factor_2014_18",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2014-12-24T00:00:00+0000",
+      "mu": "2015-06-22T00:00:00+0000",
+      "digitalId": 35743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5498760f209ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 53272,
+      "title": "All-New X-Factor (2014) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/53272/all-new_x-factor_2014_19",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2015-01-07T00:00:00+0000",
+      "mu": "2015-01-07T00:00:00+0000",
+      "digitalId": 36157,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/547e08daa69bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carmine DI Giandomenico",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51281,
+      "title": "All-New X-Factor (2014) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/51281/all-new_x-factor_2014_20",
+      "seriesId": 18136,
+      "seriesName": "All-New X-Factor (2014 - 2015)",
+      "onSale": "2015-01-21T00:00:00+0000",
+      "mu": "2015-07-20T00:00:00+0000",
+      "digitalId": 36353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/54b42668ec353",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jared K. Fletcher",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58985,
+      "title": "Deadpool V Gambit (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/58985/deadpool_v_gambit_2016_1",
+      "seriesId": 21488,
+      "seriesName": "Deadpool V Gambit (2016)",
+      "onSale": "2016-06-22T00:00:00+0000",
+      "mu": "2016-12-26T00:00:00+0000",
+      "digitalId": 41794,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/575725eb14c2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Ben Acker",
+          "role": "writer"
+        },
+        {
+          "name": "Ben Blacker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58986,
+      "title": "Deadpool V Gambit (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/58986/deadpool_v_gambit_2016_2",
+      "seriesId": 21488,
+      "seriesName": "Deadpool V Gambit (2016)",
+      "onSale": "2016-07-06T00:00:00+0000",
+      "mu": "2017-01-09T00:00:00+0000",
+      "digitalId": 42046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/57743a654f338",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Ben Acker",
+          "role": "writer"
+        },
+        {
+          "name": "Ben Blacker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58987,
+      "title": "Deadpool V Gambit (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/58987/deadpool_v_gambit_2016_3",
+      "seriesId": 21488,
+      "seriesName": "Deadpool V Gambit (2016)",
+      "onSale": "2016-08-03T00:00:00+0000",
+      "mu": "2017-02-06T00:00:00+0000",
+      "digitalId": 42262,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/579675f09f95b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Ben Acker",
+          "role": "writer"
+        },
+        {
+          "name": "Ben Blacker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58988,
+      "title": "Deadpool V Gambit (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/58988/deadpool_v_gambit_2016_4",
+      "seriesId": 21488,
+      "seriesName": "Deadpool V Gambit (2016)",
+      "onSale": "2016-08-31T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/57c0a169dc428",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Ben Acker",
+          "role": "writer"
+        },
+        {
+          "name": "Ben Blacker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58989,
+      "title": "Deadpool V Gambit (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/58989/deadpool_v_gambit_2016_5",
+      "seriesId": 21488,
+      "seriesName": "Deadpool V Gambit (2016)",
+      "onSale": "2016-09-21T00:00:00+0000",
+      "mu": "2017-03-27T00:00:00+0000",
+      "digitalId": 42666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/57d2c3bec0226",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Ben Acker",
+          "role": "writer"
+        },
+        {
+          "name": "Ben Blacker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63833,
+      "title": "Astonishing X-Men (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/63833/astonishing_x-men_2017_1",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2017-07-19T00:00:00+0000",
+      "digitalId": 45310,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/5967e7b0e9d5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Guillermo Ortego",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64205,
+      "title": "Astonishing X-Men (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/64205/astonishing_x-men_2017_2",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45468,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/597bbacfb6a00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64609,
+      "title": "Astonishing X-Men (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/64609/astonishing_x-men_2017_3",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2017-09-06T00:00:00+0000",
+      "mu": "2018-03-12T00:00:00+0000",
+      "digitalId": 45820,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/599afc8f55c31",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64883,
+      "title": "Astonishing X-Men (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/64883/astonishing_x-men_2017_4",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2017-10-04T00:00:00+0000",
+      "mu": "2018-04-09T00:00:00+0000",
+      "digitalId": 46042,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/59cc032178c90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael Fonteriz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65055,
+      "title": "Astonishing X-Men (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/65055/astonishing_x-men_2017_5",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2017-11-01T00:00:00+0000",
+      "mu": "2018-05-07T00:00:00+0000",
+      "digitalId": 46351,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/59f103ab80c6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ramon Rosanas",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65263,
+      "title": "Astonishing X-Men (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/65263/astonishing_x-men_2017_6",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2017-12-06T00:00:00+0000",
+      "mu": "2018-06-11T00:00:00+0000",
+      "digitalId": 46750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5a1f341a72b7b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65700,
+      "title": "Rogue & Gambit (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/65700/rogue_gambit_2018_1",
+      "seriesId": 23868,
+      "seriesName": "Rogue & Gambit (2018)",
+      "onSale": "2018-01-03T00:00:00+0000",
+      "mu": "2018-07-09T00:00:00+0000",
+      "digitalId": 47022,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5a382ea7da27d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66109,
+      "title": "Rogue & Gambit (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/66109/rogue_gambit_2018_2",
+      "seriesId": 23868,
+      "seriesName": "Rogue & Gambit (2018)",
+      "onSale": "2018-02-07T00:00:00+0000",
+      "mu": "2018-02-07T00:00:00+0000",
+      "digitalId": 47265,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5a7242b65926f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66452,
+      "title": "Rogue & Gambit (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/66452/rogue_gambit_2018_3",
+      "seriesId": 23868,
+      "seriesName": "Rogue & Gambit (2018)",
+      "onSale": "2018-03-07T00:00:00+0000",
+      "mu": "2018-09-10T00:00:00+0000",
+      "digitalId": 47482,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5a972b0ba34e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66697,
+      "title": "Rogue & Gambit (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/66697/rogue_gambit_2018_4",
+      "seriesId": 23868,
+      "seriesName": "Rogue & Gambit (2018)",
+      "onSale": "2018-04-04T00:00:00+0000",
+      "mu": "2018-10-08T00:00:00+0000",
+      "digitalId": 47702,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5abd65919a254",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67032,
+      "title": "Rogue & Gambit (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67032/rogue_gambit_2018_5",
+      "seriesId": 23868,
+      "seriesName": "Rogue & Gambit (2018)",
+      "onSale": "2018-05-02T00:00:00+0000",
+      "mu": "2018-11-05T00:00:00+0000",
+      "digitalId": 47933,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5ae0cdf66f2f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65405,
+      "title": "Astonishing X-Men (2017) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/65405/astonishing_x-men_2017_7",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2018-01-03T00:00:00+0000",
+      "mu": "2018-07-09T00:00:00+0000",
+      "digitalId": 47008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5a382df0b8ac9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Fonteriz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Ramon K. Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66265,
+      "title": "Astonishing X-Men (2017) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/66265/astonishing_x-men_2017_8",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2018-02-21T00:00:00+0000",
+      "mu": "2018-08-27T00:00:00+0000",
+      "digitalId": 47317,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5a84831f3a2e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Paulo Siqueira",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66481,
+      "title": "Astonishing X-Men (2017) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/66481/astonishing_x-men_2017_9",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2018-03-14T00:00:00+0000",
+      "mu": "2018-09-17T00:00:00+0000",
+      "digitalId": 47545,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/5aa062770c42c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Matteo Buffagni",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66666,
+      "title": "Astonishing X-Men (2017) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/66666/astonishing_x-men_2017_10",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2018-04-04T00:00:00+0000",
+      "mu": "2018-10-08T00:00:00+0000",
+      "digitalId": 47692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5abd6555535a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lorenzo Riveiro",
+          "role": "cover artist"
+        },
+        {
+          "name": "A CO",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67000,
+      "title": "Astonishing X-Men (2017) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/67000/astonishing_x-men_2017_11",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2018-05-02T00:00:00+0000",
+      "mu": "2018-11-05T00:00:00+0000",
+      "digitalId": 47925,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/5ae0ce3456ebc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67715,
+      "title": "Astonishing X-Men (2017) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/67715/astonishing_x-men_2017_12",
+      "seriesId": 23262,
+      "seriesName": "Astonishing X-Men (2017 - 2018)",
+      "onSale": "2018-06-06T00:00:00+0000",
+      "mu": "2018-12-10T00:00:00+0000",
+      "digitalId": 48236,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5b0f1666d99a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67592,
+      "title": "X-Men: The Wedding Special (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67592/x-men_the_wedding_special_2018_1",
+      "seriesId": 24374,
+      "seriesName": "X-Men: The Wedding Special (2018)",
+      "onSale": "2018-05-16T00:00:00+0000",
+      "mu": "2018-11-19T00:00:00+0000",
+      "digitalId": 47987,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5af36b26ece17",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "J. Scott Campbell",
+          "role": "penciler"
+        },
+        {
+          "name": "Marika Cresta",
+          "role": "penciler"
+        },
+        {
+          "name": "Todd Nauck",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66877,
+      "title": "X-Men: Gold (2017) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/66877/x-men_gold_2017_26",
+      "seriesId": 23016,
+      "seriesName": "X-Men: Gold (2017 - 2018)",
+      "onSale": "2018-04-18T00:00:00+0000",
+      "mu": "2018-10-22T00:00:00+0000",
+      "digitalId": 47762,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5ace6ac138b79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Yardin",
+          "role": "penciler"
+        },
+        {
+          "name": "Michele Bandini",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67058,
+      "title": "X-Men: Gold (2017) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/67058/x-men_gold_2017_27",
+      "seriesId": 23016,
+      "seriesName": "X-Men: Gold (2017 - 2018)",
+      "onSale": "2018-05-02T00:00:00+0000",
+      "mu": "2018-11-05T00:00:00+0000",
+      "digitalId": 47941,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/5ae0cee5ee8ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geraldo Borges",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67588,
+      "title": "X-Men: Gold (2017) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/67588/x-men_gold_2017_28",
+      "seriesId": 23016,
+      "seriesName": "X-Men: Gold (2017 - 2018)",
+      "onSale": "2018-05-23T00:00:00+0000",
+      "mu": "2018-11-26T00:00:00+0000",
+      "digitalId": 48001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5afc80e66292b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michele Bandini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70226,
+      "title": "X-Men: Gold (2017) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/70226/x-men_gold_2017_29",
+      "seriesId": 23016,
+      "seriesName": "X-Men: Gold (2017 - 2018)",
+      "onSale": "2018-06-06T00:00:00+0000",
+      "mu": "2018-12-10T00:00:00+0000",
+      "digitalId": 48252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5b0f17b6991c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geraldo Borges",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70227,
+      "title": "X-Men: Gold (2017) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/70227/x-men_gold_2017_30",
+      "seriesId": 23016,
+      "seriesName": "X-Men: Gold (2017 - 2018)",
+      "onSale": "2018-06-20T00:00:00+0000",
+      "mu": "2018-12-24T00:00:00+0000",
+      "digitalId": 48253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5b218704bb941",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Guggenheim",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69096,
+      "title": "Mr. and Mrs. X (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/69096/mr_and_mrs_x_2018_1",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2018-07-25T00:00:00+0000",
+      "mu": "2019-01-28T00:00:00+0000",
+      "digitalId": 48619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5b5226f08881a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69097,
+      "title": "Mr. and Mrs. X (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/69097/mr_and_mrs_x_2018_2",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2018-08-22T00:00:00+0000",
+      "mu": "2019-02-25T00:00:00+0000",
+      "digitalId": 48896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5b748eaea0bde",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69098,
+      "title": "Mr. and Mrs. X (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/69098/mr_and_mrs_x_2018_3",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2018-09-19T00:00:00+0000",
+      "mu": "2018-09-19T00:00:00+0000",
+      "digitalId": 48690,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5b99971c91fab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69099,
+      "title": "Mr. and Mrs. X (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/69099/mr_and_mrs_x_2018_4",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2018-10-17T00:00:00+0000",
+      "mu": "2019-09-21T00:00:00+0000",
+      "digitalId": 49523,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5bbe680de04d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69100,
+      "title": "Mr. and Mrs. X (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/69100/mr_and_mrs_x_2018_5",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2018-11-21T00:00:00+0000",
+      "mu": "2019-05-27T00:00:00+0000",
+      "digitalId": 48689,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/5becacb892d0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69101,
+      "title": "Mr. and Mrs. X (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/69101/mr_and_mrs_x_2018_6",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2018-12-12T00:00:00+0000",
+      "mu": "2019-06-17T00:00:00+0000",
+      "digitalId": 50045,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5c081c99247ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69102,
+      "title": "Mr. and Mrs. X (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/69102/mr_and_mrs_x_2018_7",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2019-01-02T00:00:00+0000",
+      "mu": "2019-07-08T00:00:00+0000",
+      "digitalId": 50344,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5c23ecfd93b1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69103,
+      "title": "Mr. and Mrs. X (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/69103/mr_and_mrs_x_2018_8",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2019-02-13T00:00:00+0000",
+      "mu": "2019-08-19T00:00:00+0000",
+      "digitalId": 50666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5c5c57c595ee2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69104,
+      "title": "Mr. and Mrs. X (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/69104/mr_and_mrs_x_2018_9",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2019-03-27T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 50978,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5c93f3b6ef356",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69105,
+      "title": "Mr. and Mrs. X (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/69105/mr_and_mrs_x_2018_10",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2019-04-24T00:00:00+0000",
+      "mu": "2019-04-24T00:00:00+0000",
+      "digitalId": 48736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/5cb897d8693da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74555,
+      "title": "Mr. and Mrs. X (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/74555/mr_and_mrs_x_2018_11",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2019-05-22T00:00:00+0000",
+      "mu": "2019-11-25T00:00:00+0000",
+      "digitalId": 51452,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5cd9ca230e472",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Bazaldua",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74556,
+      "title": "Mr. and Mrs. X (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/74556/mr_and_mrs_x_2018_12",
+      "seriesId": 25200,
+      "seriesName": "Mr. and Mrs. X (2018 - 2019)",
+      "onSale": "2019-06-26T00:00:00+0000",
+      "mu": "2019-12-30T00:00:00+0000",
+      "digitalId": 51772,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/5d08f2e43517c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Pina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76729,
+      "title": "Excalibur (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/76729/excalibur_2019_1",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2019-10-30T00:00:00+0000",
+      "mu": "2020-05-04T00:00:00+0000",
+      "digitalId": 52787,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5daf6a087a48d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76730,
+      "title": "Excalibur (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/76730/excalibur_2019_2",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2019-11-20T00:00:00+0000",
+      "mu": "2020-05-25T00:00:00+0000",
+      "digitalId": 52983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5dc98ac4ab068",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76731,
+      "title": "Excalibur (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/76731/excalibur_2019_3",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2019-12-04T00:00:00+0000",
+      "mu": "2020-06-08T00:00:00+0000",
+      "digitalId": 53233,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5ddc130e3c625",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76732,
+      "title": "Excalibur (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/76732/excalibur_2019_4",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53239,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5defb2d2228ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76733,
+      "title": "Excalibur (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/76733/excalibur_2019_5",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-01-08T00:00:00+0000",
+      "mu": "2020-07-13T00:00:00+0000",
+      "digitalId": 53548,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5e0a667d4f372",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 76734,
+      "title": "Excalibur (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/76734/excalibur_2019_6",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-01-22T00:00:00+0000",
+      "mu": "2020-07-27T00:00:00+0000",
+      "digitalId": 53549,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5e1c8cb368831",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78388,
+      "title": "Excalibur (2019) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/78388/excalibur_2019_7",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-02-12T00:00:00+0000",
+      "mu": "2020-08-17T00:00:00+0000",
+      "digitalId": 53954,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5e3b35d6a3af3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Wilton Santos",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78389,
+      "title": "Excalibur (2019) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/78389/excalibur_2019_8",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-03-04T00:00:00+0000",
+      "mu": "2020-09-07T00:00:00+0000",
+      "digitalId": 54255,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5e53eb4614a38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcus to",
+          "role": "penciler"
+        },
+        {
+          "name": "Wilton Santos",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78390,
+      "title": "Excalibur (2019) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/78390/excalibur_2019_9",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-03-18T00:00:00+0000",
+      "mu": "2020-09-21T00:00:00+0000",
+      "digitalId": 54256,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5e67aa7b96455",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78391,
+      "title": "Excalibur (2019) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/78391/excalibur_2019_10",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-06-10T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5e7e69d221326",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78392,
+      "title": "Excalibur (2019) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/78392/excalibur_2019_11",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-08-19T00:00:00+0000",
+      "mu": "2020-11-23T00:00:00+0000",
+      "digitalId": 54885,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/5f0cbd276cc12",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 84380,
+      "title": "Excalibur (2019) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/84380/excalibur_2019_12",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-09-16T00:00:00+0000",
+      "mu": "2020-12-21T00:00:00+0000",
+      "digitalId": 55084,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5f594325f18a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91508,
+      "title": "Excalibur (2019) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/91508/excalibur_2019_16",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2020-12-23T00:00:00+0000",
+      "mu": "2021-03-29T00:00:00+0000",
+      "digitalId": 55797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5fda7dd3c674d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91509,
+      "title": "Excalibur (2019) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/91509/excalibur_2019_17",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-01-27T00:00:00+0000",
+      "mu": "2021-05-03T00:00:00+0000",
+      "digitalId": 56016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/6009ea353b5c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91510,
+      "title": "Excalibur (2019) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/91510/excalibur_2019_18",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-02-10T00:00:00+0000",
+      "mu": "2021-05-17T00:00:00+0000",
+      "digitalId": 56147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/6019700b39373",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91511,
+      "title": "Excalibur (2019) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/91511/excalibur_2019_19",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-03-24T00:00:00+0000",
+      "mu": "2021-06-28T00:00:00+0000",
+      "digitalId": 56399,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/605cee7d063d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91512,
+      "title": "Excalibur (2019) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/91512/excalibur_2019_20",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-04-07T00:00:00+0000",
+      "mu": "2021-07-12T00:00:00+0000",
+      "digitalId": 56499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/605cee09b7b5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91513,
+      "title": "Excalibur (2019) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/91513/excalibur_2019_21",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-06-09T00:00:00+0000",
+      "mu": "2021-09-13T00:00:00+0000",
+      "digitalId": 56882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/60afe269775d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91514,
+      "title": "Excalibur (2019) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/91514/excalibur_2019_22",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-07-14T00:00:00+0000",
+      "mu": "2021-10-18T00:00:00+0000",
+      "digitalId": 57044,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/60e72a73b141e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91515,
+      "title": "Excalibur (2019) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/91515/excalibur_2019_23",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-09-08T00:00:00+0000",
+      "mu": "2021-12-13T00:00:00+0000",
+      "digitalId": 57658,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/612e8db116a6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91516,
+      "title": "Excalibur (2019) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/91516/excalibur_2019_24",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-10-06T00:00:00+0000",
+      "mu": "2022-01-10T00:00:00+0000",
+      "digitalId": 57782,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/614b3fbab7887",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91517,
+      "title": "Excalibur (2019) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/91517/excalibur_2019_25",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-11-10T00:00:00+0000",
+      "mu": "2022-02-14T00:00:00+0000",
+      "digitalId": 57900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/6169eeacd1298",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91518,
+      "title": "Excalibur (2019) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/91518/excalibur_2019_26",
+      "seriesId": 27547,
+      "seriesName": "Excalibur (2019 - Present)",
+      "onSale": "2021-12-15T00:00:00+0000",
+      "mu": "2022-03-21T00:00:00+0000",
+      "digitalId": 58176,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/61ae1ebd627ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98421,
+      "title": "Knights of X (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98421/knights_of_x_2022_1",
+      "seriesId": 33958,
+      "seriesName": "Knights of X (2022)",
+      "onSale": "2022-04-27T00:00:00+0000",
+      "mu": "2022-08-01T00:00:00+0000",
+      "digitalId": 59147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/6262ff702bc3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98422,
+      "title": "Knights of X (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/98422/knights_of_x_2022_2",
+      "seriesId": 33958,
+      "seriesName": "Knights of X (2022)",
+      "onSale": "2022-06-01T00:00:00+0000",
+      "mu": "2022-09-05T00:00:00+0000",
+      "digitalId": 59352,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/62b9e1b1baf19",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98423,
+      "title": "Knights of X (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/98423/knights_of_x_2022_3",
+      "seriesId": 33958,
+      "seriesName": "Knights of X (2022)",
+      "onSale": "2022-06-22T00:00:00+0000",
+      "mu": "2022-09-26T00:00:00+0000",
+      "digitalId": 59612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/62b9e120cf1e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98424,
+      "title": "Knights of X (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/98424/knights_of_x_2022_4",
+      "seriesId": 33958,
+      "seriesName": "Knights of X (2022)",
+      "onSale": "2022-07-20T00:00:00+0000",
+      "mu": "2022-10-24T00:00:00+0000",
+      "digitalId": 60003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/62d0454469143",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98425,
+      "title": "Knights of X (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/98425/knights_of_x_2022_5",
+      "seriesId": 33958,
+      "seriesName": "Knights of X (2022)",
+      "onSale": "2022-08-31T00:00:00+0000",
+      "mu": "2022-12-05T00:00:00+0000",
+      "digitalId": 60193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/63050715c953e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Tini Howard",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94959,
+      "title": "Gambit (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/94959/gambit_2022_1",
+      "seriesId": 32346,
+      "seriesName": "Gambit (2022)",
+      "onSale": "2022-07-27T00:00:00+0000",
+      "mu": "2022-10-31T00:00:00+0000",
+      "digitalId": 59345,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/62dab2cdb927d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sid Kotian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94960,
+      "title": "Gambit (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/94960/gambit_2022_2",
+      "seriesId": 32346,
+      "seriesName": "Gambit (2022)",
+      "onSale": "2022-08-31T00:00:00+0000",
+      "mu": "2022-12-05T00:00:00+0000",
+      "digitalId": 59601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/630507269b1a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sid Kotian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94961,
+      "title": "Gambit (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/94961/gambit_2022_3",
+      "seriesId": 32346,
+      "seriesName": "Gambit (2022)",
+      "onSale": "2022-09-28T00:00:00+0000",
+      "mu": "2023-01-02T00:00:00+0000",
+      "digitalId": 59995,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/631b35285e981",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sid Kotian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94962,
+      "title": "Gambit (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/94962/gambit_2022_4",
+      "seriesId": 32346,
+      "seriesName": "Gambit (2022)",
+      "onSale": "2022-10-12T00:00:00+0000",
+      "mu": "2023-01-16T00:00:00+0000",
+      "digitalId": 60183,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/634f663d01b78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sid Kotian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94963,
+      "title": "Gambit (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/94963/gambit_2022_5",
+      "seriesId": 32346,
+      "seriesName": "Gambit (2022)",
+      "onSale": "2022-11-16T00:00:00+0000",
+      "mu": "2023-02-20T00:00:00+0000",
+      "digitalId": 60741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/637255c44cab7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sid Kotian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95789,
+      "title": "Captain Marvel (2019) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/95789/captain_marvel_2019_43",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2022-11-02T00:00:00+0000",
+      "mu": "2023-02-06T00:00:00+0000",
+      "digitalId": 60730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/63613a50e4dbe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95790,
+      "title": "Captain Marvel (2019) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/95790/captain_marvel_2019_44",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2022-12-07T00:00:00+0000",
+      "mu": "2023-03-13T00:00:00+0000",
+      "digitalId": 61037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/63863d3b5db92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102509,
+      "title": "Captain Marvel (2019) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/102509/captain_marvel_2019_45",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2023-01-04T00:00:00+0000",
+      "mu": "2023-01-04T00:00:00+0000",
+      "digitalId": 61304,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/63b4782b236cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102510,
+      "title": "Captain Marvel (2019) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/102510/captain_marvel_2019_46",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2023-02-15T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/63ed38ac0eb52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Pina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102511,
+      "title": "Captain Marvel (2019) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/102511/captain_marvel_2019_47",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2023-03-15T00:00:00+0000",
+      "mu": "2023-02-23T13:48:00+0000",
+      "digitalId": 61965,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/64090651a4506",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102512,
+      "title": "Captain Marvel (2019) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/102512/captain_marvel_2019_48",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2023-04-12T00:00:00+0000",
+      "mu": "2023-03-30T17:29:00+0000",
+      "digitalId": 62187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/64346af93bcce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102513,
+      "title": "Captain Marvel (2019) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/102513/captain_marvel_2019_49",
+      "seriesId": 26673,
+      "seriesName": "Captain Marvel (2019 - 2023)",
+      "onSale": "2023-05-10T00:00:00+0000",
+      "mu": "2023-08-14T00:00:00+0000",
+      "digitalId": 62489,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/645110f0ce709",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Frigeri",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103023,
+      "title": "Rogue & Gambit (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/103023/rogue_gambit_2023_1",
+      "seriesId": 35522,
+      "seriesName": "Rogue & Gambit (2023)",
+      "onSale": "2023-03-01T00:00:00+0000",
+      "mu": "2023-02-09T17:53:00+0000",
+      "digitalId": 61996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/63f4e99578a76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Morris",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103024,
+      "title": "Rogue & Gambit (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/103024/rogue_gambit_2023_2",
+      "seriesId": 35522,
+      "seriesName": "Rogue & Gambit (2023)",
+      "onSale": "2023-04-05T00:00:00+0000",
+      "mu": "2023-04-05T00:00:00+0000",
+      "digitalId": 62223,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/641e085e60aed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Morris",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103025,
+      "title": "Rogue & Gambit (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/103025/rogue_gambit_2023_3",
+      "seriesId": 35522,
+      "seriesName": "Rogue & Gambit (2023)",
+      "onSale": "2023-05-10T00:00:00+0000",
+      "mu": "2023-08-14T00:00:00+0000",
+      "digitalId": 62526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/645110c8dd3cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Morris",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103026,
+      "title": "Rogue & Gambit (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/103026/rogue_gambit_2023_4",
+      "seriesId": 35522,
+      "seriesName": "Rogue & Gambit (2023)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T10:09:00+0000",
+      "digitalId": 62780,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/6487367d76699",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Morris",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103027,
+      "title": "Rogue & Gambit (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/103027/rogue_gambit_2023_5",
+      "seriesId": 35522,
+      "seriesName": "Rogue & Gambit (2023)",
+      "onSale": "2023-07-12T00:00:00+0000",
+      "mu": "2023-06-22T15:23:00+0000",
+      "digitalId": 63008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/649da298818e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Morris",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107150,
+      "title": "Dark X-Men (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/107150/dark_x-men_2023_1",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:37:00+0000",
+      "digitalId": 63144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/64ecae72b8069",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Daniel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107152,
+      "title": "Dark X-Men (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/107152/dark_x-men_2023_2",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:30:00+0000",
+      "digitalId": 63656,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/6529909b4ceae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107153,
+      "title": "Dark X-Men (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/107153/dark_x-men_2023_3",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:48:00+0000",
+      "digitalId": 63821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/654bb15caf40d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107154,
+      "title": "Dark X-Men (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/107154/dark_x-men_2023_4",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/654bb089894e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 107155,
+      "title": "Dark X-Men (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/107155/dark_x-men_2023_5",
+      "seriesId": 36993,
+      "seriesName": "Dark X-Men (2023)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64310,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/6596e27d8eaeb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonas Scharf",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Foxe",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111661,
+      "title": "Fall of the House of X (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/111661/fall_of_the_house_of_x_2024_1",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-01-03T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/6596e15532aa4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111662,
+      "title": "Fall of the House of X (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/111662/fall_of_the_house_of_x_2024_2",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-02-14T00:00:00+0000",
+      "mu": "2024-02-02T00:00:00+0000",
+      "digitalId": 64789,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/65b7df6b5082d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111663,
+      "title": "Fall of the House of X (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/111663/fall_of_the_house_of_x_2024_3",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-03-13T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 65672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/65e7391a480da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jethro Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111664,
+      "title": "Fall of the House of X (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/111664/fall_of_the_house_of_x_2024_4",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-04-17T00:00:00+0000",
+      "mu": "2024-04-03T00:00:00+0000",
+      "digitalId": 66118,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/6615414c565f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jethro Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 111665,
+      "title": "Fall of the House of X (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/111665/fall_of_the_house_of_x_2024_5",
+      "seriesId": 38458,
+      "seriesName": "Fall of the House of X (2024 - Present)",
+      "onSale": "2024-05-22T00:00:00+0000",
+      "mu": "2024-05-09T00:00:00+0000",
+      "digitalId": 66607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/663e5c3f0510d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115380,
+      "title": "Uncanny X-Men (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/115380/uncanny_x-men_2024_1",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-08-07T00:00:00+0000",
+      "mu": "2024-08-07T00:00:00+0000",
+      "digitalId": 68016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/66acfcb1a1463",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115381,
+      "title": "Uncanny X-Men (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/115381/uncanny_x-men_2024_2",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-09-11T00:00:00+0000",
+      "mu": "2024-09-11T00:00:00+0000",
+      "digitalId": 68524,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/66d0820c9304e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115382,
+      "title": "Uncanny X-Men (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/115382/uncanny_x-men_2024_3",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-09-25T00:00:00+0000",
+      "mu": "2024-09-25T00:00:00+0000",
+      "digitalId": 68526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/66e347bbe3ac2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115383,
+      "title": "Uncanny X-Men (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/115383/uncanny_x-men_2024_4",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-10-16T00:00:00+0000",
+      "mu": "2024-09-10T00:00:00+0000",
+      "digitalId": 68946,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/6706837ee6ac3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115384,
+      "title": "Uncanny X-Men (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/115384/uncanny_x-men_2024_5",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-11-13T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 69181,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/67337c6c16c21",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115385,
+      "title": "Uncanny X-Men (2024) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/115385/uncanny_x-men_2024_6",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-11-27T00:00:00+0000",
+      "mu": "2024-10-16T00:00:00+0000",
+      "digitalId": 69182,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/67337040e1910",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115386,
+      "title": "Uncanny X-Men (2024) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/115386/uncanny_x-men_2024_7",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2024-12-11T00:00:00+0000",
+      "mu": "2024-12-11T00:00:00+0000",
+      "digitalId": 69971,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/6750d4a2405bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Edgar Salazar",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115387,
+      "title": "Uncanny X-Men (2024) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/115387/uncanny_x-men_2024_8",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-01-08T00:00:00+0000",
+      "mu": "2025-01-08T00:00:00+0000",
+      "digitalId": 69972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/678035fa42151",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115388,
+      "title": "Uncanny X-Men (2024) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/115388/uncanny_x-men_2024_9",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-01-22T00:00:00+0000",
+      "mu": "2025-01-08T00:00:00+0000",
+      "digitalId": 71160,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/678030c916d0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrei Bressan",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115389,
+      "title": "Uncanny X-Men (2024) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/115389/uncanny_x-men_2024_10",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-02-19T00:00:00+0000",
+      "mu": "2025-02-05T00:00:00+0000",
+      "digitalId": 69594,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/67ab717b73289",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrei Bressan",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115390,
+      "title": "Uncanny X-Men (2024) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/115390/uncanny_x-men_2024_11",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-03-05T00:00:00+0000",
+      "mu": "2025-02-20T00:00:00+0000",
+      "digitalId": 72242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/67b74ad8bb4b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115391,
+      "title": "Uncanny X-Men (2024) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/115391/uncanny_x-men_2024_12",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-03-26T00:00:00+0000",
+      "mu": "2025-03-06T00:00:00+0000",
+      "digitalId": 71486,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/67d99ebe5e270",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gavin Guidry",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115392,
+      "title": "Uncanny X-Men (2024) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/115392/uncanny_x-men_2024_13",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-04-09T00:00:00+0000",
+      "mu": "2025-03-27T00:00:00+0000",
+      "digitalId": 71487,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/679156a066075",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115393,
+      "title": "Uncanny X-Men (2024) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/115393/uncanny_x-men_2024_14",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-05-14T00:00:00+0000",
+      "mu": "2025-05-01T00:00:00+0000",
+      "digitalId": 73143,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/680f870db0883",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115394,
+      "title": "Uncanny X-Men (2024) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/115394/uncanny_x-men_2024_15",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-05-28T00:00:00+0000",
+      "mu": "2025-05-15T00:00:00+0000",
+      "digitalId": 73144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/6849a2c867f8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115395,
+      "title": "Uncanny X-Men (2024) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/115395/uncanny_x-men_2024_16",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-06-25T00:00:00+0000",
+      "mu": "2025-06-25T00:00:00+0000",
+      "digitalId": 73887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/67dc3f5080585",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115396,
+      "title": "Uncanny X-Men (2024) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/115396/uncanny_x-men_2024_17",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-07-09T00:00:00+0000",
+      "mu": "2025-07-09T00:00:00+0000",
+      "digitalId": 74290,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/685d4d1178442",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115397,
+      "title": "Uncanny X-Men (2024) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/115397/uncanny_x-men_2024_18",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-07-23T00:00:00+0000",
+      "mu": "2025-07-10T00:00:00+0000",
+      "digitalId": 74291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/68767872a9521",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119441,
+      "title": "Uncanny X-Men (2024) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/119441/uncanny_x-men_2024_19",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-08-06T00:00:00+0000",
+      "mu": "2025-08-05T00:00:00+0000",
+      "digitalId": 75159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/688a5e7a782f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119442,
+      "title": "Uncanny X-Men (2024) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/119442/uncanny_x-men_2024_20",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-09-03T00:00:00+0000",
+      "mu": "2025-08-26T00:00:00+0000",
+      "digitalId": 75542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/68ae03d3ee326",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119443,
+      "title": "Uncanny X-Men (2024) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/119443/uncanny_x-men_2024_21",
+      "seriesId": 39425,
+      "seriesName": "Uncanny X-Men (2024 - Present)",
+      "onSale": "2025-09-17T00:00:00+0000",
+      "mu": "2025-09-04T00:00:00+0000",
+      "digitalId": 75543,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/68b9f0d0199d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123407,
+      "title": "X-MEN: HELLFIRE VIGIL (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/123407/x-men_hellfire_vigil_2025_1",
+      "seriesId": 42759,
+      "seriesName": "X-MEN: HELLFIRE VIGIL (2025 - Present)",
+      "onSale": "2025-07-02T00:00:00+0000",
+      "mu": "2025-07-02T00:00:00+0000",
+      "digitalId": 71256,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/20/685c541797370",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Declan Shalvey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Federica Mancin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Garron",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roi Mercado",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Paknadel",
+          "role": "writer"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Gail Simone",
+          "role": "writer"
+        },
+        {
+          "name": "Geoffrey Thorne",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Loo",
+          "role": "writer"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        },
+        {
+          "name": "Murewa Ayodele",
+          "role": "writer"
+        },
+        {
+          "name": "Stephanie Phillips",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

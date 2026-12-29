@@ -1,0 +1,2535 @@
+{
+  "id": "green-goblin-spotlight",
+  "name": "Green Goblin",
+  "description": "Norman Osborn becomes the Green Goblin, and his war with Spider-Man shapes Peter Parker's whole life. Amazing Spider-Man opens the journey, then Spectacular Spider-Man, Green Goblin, Goblin Nation and the latest Amazing Spider-Man.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/green-goblin-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:48:59.398Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 81,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 6527,
+      "title": "The Amazing Spider-Man (1963) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/6527/the_amazing_spider-man_1963_14",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1964-07-01T00:00:00+0000",
+      "mu": "1964-07-01T00:00:00+0000",
+      "digitalId": 1363,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5192b1494fda7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6560,
+      "title": "The Amazing Spider-Man (1963) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/6560/the_amazing_spider-man_1963_17",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1964-10-01T00:00:00+0000",
+      "mu": "1964-10-01T00:00:00+0000",
+      "digitalId": 1366,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/519645e98a233",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6627,
+      "title": "The Amazing Spider-Man (1963) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/6627/the_amazing_spider-man_1963_23",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1965-04-01T00:00:00+0000",
+      "mu": "1965-04-01T00:00:00+0000",
+      "digitalId": 1379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/519646fce0630",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6660,
+      "title": "The Amazing Spider-Man (1963) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/6660/the_amazing_spider-man_1963_26",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1965-07-01T00:00:00+0000",
+      "mu": "1965-07-01T00:00:00+0000",
+      "digitalId": 1383,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/f0/57aa2ec7efa30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6671,
+      "title": "The Amazing Spider-Man (1963) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/6671/the_amazing_spider-man_1963_27",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1965-08-01T00:00:00+0000",
+      "mu": "1965-08-01T00:00:00+0000",
+      "digitalId": 1384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/70/57aa3007dcda2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6782,
+      "title": "The Amazing Spider-Man (1963) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/6782/the_amazing_spider-man_1963_37",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1966-06-01T00:00:00+0000",
+      "mu": "1966-06-01T00:00:00+0000",
+      "digitalId": 1395,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/57a0faaa4e663",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6793,
+      "title": "The Amazing Spider-Man (1963) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/6793/the_amazing_spider-man_1963_38",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1966-07-01T00:00:00+0000",
+      "mu": "1966-07-01T00:00:00+0000",
+      "digitalId": 1396,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/57a0fb4325a81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6804,
+      "title": "The Amazing Spider-Man (1963) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/6804/the_amazing_spider-man_1963_39",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1966-08-01T00:00:00+0000",
+      "mu": "1966-08-01T00:00:00+0000",
+      "digitalId": 1397,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/537e08e70a9dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Sr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6816,
+      "title": "The Amazing Spider-Man (1963) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/6816/the_amazing_spider-man_1963_40",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1966-09-01T00:00:00+0000",
+      "mu": "1966-09-01T00:00:00+0000",
+      "digitalId": 1399,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/57a0fcdc36f11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Sr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6919,
+      "title": "The Amazing Spider-Man (1963) #96",
+      "number": "96",
+      "url": "https://www.marvel.com/comics/issue/6919/the_amazing_spider-man_1963_96",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1971-05-01T00:00:00+0000",
+      "mu": "1971-05-01T00:00:00+0000",
+      "digitalId": 5049,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/57b1ebffafa0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Sr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gil Kane",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6920,
+      "title": "The Amazing Spider-Man (1963) #97",
+      "number": "97",
+      "url": "https://www.marvel.com/comics/issue/6920/the_amazing_spider-man_1963_97",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1971-06-01T00:00:00+0000",
+      "mu": "1971-06-01T00:00:00+0000",
+      "digitalId": 5052,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/57b1f2465b335",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gil Kane",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6921,
+      "title": "The Amazing Spider-Man (1963) #98",
+      "number": "98",
+      "url": "https://www.marvel.com/comics/issue/6921/the_amazing_spider-man_1963_98",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1971-07-01T00:00:00+0000",
+      "mu": "1971-07-01T00:00:00+0000",
+      "digitalId": 5053,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/57b204e82b32f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gil Kane",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6507,
+      "title": "The Amazing Spider-Man (1963) #121",
+      "number": "121",
+      "url": "https://www.marvel.com/comics/issue/6507/the_amazing_spider-man_1963_121",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1973-06-01T00:00:00+0000",
+      "mu": "1973-06-01T00:00:00+0000",
+      "digitalId": 4966,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/57b71f662fdc8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Sr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gil Kane",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6508,
+      "title": "The Amazing Spider-Man (1963) #122",
+      "number": "122",
+      "url": "https://www.marvel.com/comics/issue/6508/the_amazing_spider-man_1963_122",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1973-07-01T00:00:00+0000",
+      "mu": "1973-07-01T00:00:00+0000",
+      "digitalId": 1359,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/57b72b0d9b47b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Sr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gil Kane",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6523,
+      "title": "The Amazing Spider-Man (1963) #136",
+      "number": "136",
+      "url": "https://www.marvel.com/comics/issue/6523/the_amazing_spider-man_1963_136",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1974-09-01T00:00:00+0000",
+      "mu": "1974-09-01T00:00:00+0000",
+      "digitalId": 1361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/57bdced66a357",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Hunt",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6524,
+      "title": "The Amazing Spider-Man (1963) #137",
+      "number": "137",
+      "url": "https://www.marvel.com/comics/issue/6524/the_amazing_spider-man_1963_137",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1974-10-01T00:00:00+0000",
+      "mu": "1974-10-01T00:00:00+0000",
+      "digitalId": 1362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/57bdd0b6b8e0c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Hunt",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6567,
+      "title": "The Amazing Spider-Man (1963) #176",
+      "number": "176",
+      "url": "https://www.marvel.com/comics/issue/6567/the_amazing_spider-man_1963_176",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1978-01-01T00:00:00+0000",
+      "mu": "1978-01-01T00:00:00+0000",
+      "digitalId": 7955,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4bb8895429d17",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tony Dezuniga",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Wein",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6568,
+      "title": "The Amazing Spider-Man (1963) #177",
+      "number": "177",
+      "url": "https://www.marvel.com/comics/issue/6568/the_amazing_spider-man_1963_177",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1978-02-01T00:00:00+0000",
+      "mu": "1978-02-01T00:00:00+0000",
+      "digitalId": 7956,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/57bf59dcbf925",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Wein",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6569,
+      "title": "The Amazing Spider-Man (1963) #178",
+      "number": "178",
+      "url": "https://www.marvel.com/comics/issue/6569/the_amazing_spider-man_1963_178",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1978-03-01T00:00:00+0000",
+      "mu": "1978-03-01T00:00:00+0000",
+      "digitalId": 7957,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/4c7d57f3ac2fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Mooney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Wein",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6570,
+      "title": "The Amazing Spider-Man (1963) #179",
+      "number": "179",
+      "url": "https://www.marvel.com/comics/issue/6570/the_amazing_spider-man_1963_179",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1978-04-01T00:00:00+0000",
+      "mu": "1978-04-01T00:00:00+0000",
+      "digitalId": 7958,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/4bb6621708f45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Wein",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6572,
+      "title": "The Amazing Spider-Man (1963) #180",
+      "number": "180",
+      "url": "https://www.marvel.com/comics/issue/6572/the_amazing_spider-man_1963_180",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1978-05-01T00:00:00+0000",
+      "mu": "1978-05-01T00:00:00+0000",
+      "digitalId": 7959,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/4bb871b6ef874",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Len Wein",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12044,
+      "title": "Web of Spider-Man (1985) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/12044/web_of_spider-man_1985_47",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1989-02-01T00:00:00+0000",
+      "mu": "1989-02-01T00:00:00+0000",
+      "digitalId": 23460,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5cbf3fbe4f73e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Keith Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Saviuk",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6719,
+      "title": "The Amazing Spider-Man (1963) #312",
+      "number": "312",
+      "url": "https://www.marvel.com/comics/issue/6719/the_amazing_spider-man_1963_312",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1989-02-01T00:00:00+0000",
+      "mu": "1989-02-01T00:00:00+0000",
+      "digitalId": 4996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/57f3d791008a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Todd Mcfarlane",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14630,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #179",
+      "number": "179",
+      "url": "https://www.marvel.com/comics/issue/14630/peter_parker_the_spectacular_spider-man_1976_179",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 75347,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/689cacdc679ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14632,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #180",
+      "number": "180",
+      "url": "https://www.marvel.com/comics/issue/14632/peter_parker_the_spectacular_spider-man_1976_180",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "1991-09-01T00:00:00+0000",
+      "digitalId": 75348,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/689cacdc671bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14633,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #181",
+      "number": "181",
+      "url": "https://www.marvel.com/comics/issue/14633/peter_parker_the_spectacular_spider-man_1976_181",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1991-10-01T00:00:00+0000",
+      "mu": "1991-10-01T00:00:00+0000",
+      "digitalId": 75349,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/689cacdc6f1fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14634,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #182",
+      "number": "182",
+      "url": "https://www.marvel.com/comics/issue/14634/peter_parker_the_spectacular_spider-man_1976_182",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1991-11-01T00:00:00+0000",
+      "mu": "1991-11-01T00:00:00+0000",
+      "digitalId": 75350,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/689cacdc6feb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14635,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #183",
+      "number": "183",
+      "url": "https://www.marvel.com/comics/issue/14635/peter_parker_the_spectacular_spider-man_1976_183",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1991-12-01T00:00:00+0000",
+      "mu": "1991-12-01T00:00:00+0000",
+      "digitalId": 75351,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/689cae6008a75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14636,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #184",
+      "number": "184",
+      "url": "https://www.marvel.com/comics/issue/14636/peter_parker_the_spectacular_spider-man_1976_184",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1992-01-01T00:00:00+0000",
+      "mu": "1992-01-01T00:00:00+0000",
+      "digitalId": 75352,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/689cada93b64d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14641,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #189",
+      "number": "189",
+      "url": "https://www.marvel.com/comics/issue/14641/peter_parker_the_spectacular_spider-man_1976_189",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1992-06-01T00:00:00+0000",
+      "mu": "1992-06-01T00:00:00+0000",
+      "digitalId": 3056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5cf17e577cb18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Mcleod",
+          "role": "penciler"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14643,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #190",
+      "number": "190",
+      "url": "https://www.marvel.com/comics/issue/14643/peter_parker_the_spectacular_spider-man_1976_190",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1992-07-01T00:00:00+0000",
+      "mu": "1992-07-01T00:00:00+0000",
+      "digitalId": 50252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/689cada932f14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14655,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #200",
+      "number": "200",
+      "url": "https://www.marvel.com/comics/issue/14655/peter_parker_the_spectacular_spider-man_1976_200",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1993-05-01T00:00:00+0000",
+      "mu": "1993-05-01T00:00:00+0000",
+      "digitalId": 3057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5cf18f6d4cf81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "J.M. DeMatteis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12002,
+      "title": "Web of Spider-Man (1985) #125",
+      "number": "125",
+      "url": "https://www.marvel.com/comics/issue/12002/web_of_spider-man_1985_125",
+      "seriesId": 2092,
+      "seriesName": "Web of Spider-Man (1985 - 1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 23512,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5cc1d7cd706b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tod Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Lackey",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14682,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #225",
+      "number": "225",
+      "url": "https://www.marvel.com/comics/issue/14682/peter_parker_the_spectacular_spider-man_1976_225",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 41466,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/575b30f6ed2fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68445,
+      "title": "Green Goblin (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/68445/green_goblin_1995_1",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1995-10-01T00:00:00+0000",
+      "mu": "1995-10-01T00:00:00+0000",
+      "digitalId": 48385,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b4e4f49616a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Mcdaniel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68446,
+      "title": "Green Goblin (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/68446/green_goblin_1995_2",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1995-11-01T00:00:00+0000",
+      "mu": "1995-11-01T00:00:00+0000",
+      "digitalId": 48386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5b4e4eeb45ab0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Mcdaniel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61240,
+      "title": "Green Goblin (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61240/green_goblin_1995_3",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1995-12-01T00:00:00+0000",
+      "mu": "1995-12-01T00:00:00+0000",
+      "digitalId": 42489,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5b4e4f0ca081a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Mcdaniel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68447,
+      "title": "Green Goblin (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/68447/green_goblin_1995_4",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-01-01T00:00:00+0000",
+      "mu": "1996-01-01T00:00:00+0000",
+      "digitalId": 48387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5b4e4fde862e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68448,
+      "title": "Green Goblin (1995) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/68448/green_goblin_1995_5",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-02-01T00:00:00+0000",
+      "mu": "1996-02-01T00:00:00+0000",
+      "digitalId": 48388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5b4e50bcd1d88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Kobasic",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68449,
+      "title": "Green Goblin (1995) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/68449/green_goblin_1995_6",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-03-01T00:00:00+0000",
+      "mu": "1996-03-01T00:00:00+0000",
+      "digitalId": 48389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5b4e5117b9f2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68450,
+      "title": "Green Goblin (1995) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/68450/green_goblin_1995_7",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-04-01T00:00:00+0000",
+      "mu": "1996-04-01T00:00:00+0000",
+      "digitalId": 48390,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5b4e51026904e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68451,
+      "title": "Green Goblin (1995) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/68451/green_goblin_1995_8",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-05-01T00:00:00+0000",
+      "mu": "1996-05-01T00:00:00+0000",
+      "digitalId": 48391,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5b4e4fffd3d04",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jeff Albrecht",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darick Robertson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68452,
+      "title": "Green Goblin (1995) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/68452/green_goblin_1995_9",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-06-01T00:00:00+0000",
+      "mu": "1996-06-01T00:00:00+0000",
+      "digitalId": 48392,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5b4e4fc44a022",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68453,
+      "title": "Green Goblin (1995) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/68453/green_goblin_1995_10",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-07-01T00:00:00+0000",
+      "mu": "1996-07-01T00:00:00+0000",
+      "digitalId": 48393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5b4e4ecbee6f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Mcdaniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68454,
+      "title": "Green Goblin (1995) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/68454/green_goblin_1995_11",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-08-01T00:00:00+0000",
+      "mu": "1996-08-01T00:00:00+0000",
+      "digitalId": 48394,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5b4e5163534d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Hood",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23910,
+      "title": "Green Goblin (1995) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/23910/green_goblin_1995_12",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-09-01T00:00:00+0000",
+      "mu": "1996-09-01T00:00:00+0000",
+      "digitalId": 12127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5b4e5195eea07",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Hood",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68455,
+      "title": "Green Goblin (1995) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/68455/green_goblin_1995_13",
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "onSale": "1996-10-01T00:00:00+0000",
+      "mu": "1996-10-01T00:00:00+0000",
+      "digitalId": 48384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5b4e5177ccd27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Derek Fisher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joshua Hood",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14718,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #258",
+      "number": "258",
+      "url": "https://www.marvel.com/comics/issue/14718/peter_parker_the_spectacular_spider-man_1976_258",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1998-06-01T00:00:00+0000",
+      "mu": "1998-06-01T00:00:00+0000",
+      "digitalId": 46649,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/5a21bb7043fee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Glenn Greenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14719,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #259",
+      "number": "259",
+      "url": "https://www.marvel.com/comics/issue/14719/peter_parker_the_spectacular_spider-man_1976_259",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1998-07-01T00:00:00+0000",
+      "mu": "2023-02-16T00:00:00+0000",
+      "digitalId": 45359,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/63ed4c5c62b30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Glenn Greenberg",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14721,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #260",
+      "number": "260",
+      "url": "https://www.marvel.com/comics/issue/14721/peter_parker_the_spectacular_spider-man_1976_260",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1998-08-01T00:00:00+0000",
+      "mu": "2023-02-16T00:00:00+0000",
+      "digitalId": 45360,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/63ed4c5be2ef7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Glenn Greenberg",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14722,
+      "title": "Peter Parker, the Spectacular Spider-Man (1976) #261",
+      "number": "261",
+      "url": "https://www.marvel.com/comics/issue/14722/peter_parker_the_spectacular_spider-man_1976_261",
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "onSale": "1998-09-01T00:00:00+0000",
+      "mu": "2023-02-16T00:00:00+0000",
+      "digitalId": 45361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/63ed4c5c01e52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Luke Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Glenn Greenberg",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18815,
+      "title": "Spider-Man: Revenge of the Green Goblin (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18815/spider-man_revenge_of_the_green_goblin_2000_1",
+      "seriesId": 3682,
+      "seriesName": "Spider-Man: Revenge of the Green Goblin (2000)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2000-10-01T00:00:00+0000",
+      "digitalId": 7012,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/4bb6700d5eb23",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Broderick Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Frenz",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18816,
+      "title": "Spider-Man: Revenge of the Green Goblin (2000) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18816/spider-man_revenge_of_the_green_goblin_2000_2",
+      "seriesId": 3682,
+      "seriesName": "Spider-Man: Revenge of the Green Goblin (2000)",
+      "onSale": "2000-11-01T00:00:00+0000",
+      "mu": "2000-11-01T00:00:00+0000",
+      "digitalId": 7013,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/4bb670083fe0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Broderick Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Frenz",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18817,
+      "title": "Spider-Man: Revenge of the Green Goblin (2000) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18817/spider-man_revenge_of_the_green_goblin_2000_3",
+      "seriesId": 3682,
+      "seriesName": "Spider-Man: Revenge of the Green Goblin (2000)",
+      "onSale": "2000-12-01T00:00:00+0000",
+      "mu": "2000-12-01T00:00:00+0000",
+      "digitalId": 7014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/4bb6700335d3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "George Broderick Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Olliffe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Frenz",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48521,
+      "title": "Amazing Spider-Man (1999) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/48521/amazing_spider-man_1999_25",
+      "seriesId": 454,
+      "seriesName": "Amazing Spider-Man (1999 - 2013)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 30205,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/57e2dbf9db270",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10534,
+      "title": "Peter Parker: Spider-Man (1999) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/10534/peter_parker_spider-man_1999_25",
+      "seriesId": 2060,
+      "seriesName": "Peter Parker: Spider-Man (1999 - 2003)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 2353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5bbe577ed72a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10914,
+      "title": "Spider-Man's Tangled Web (2001) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/10914/spider-mans_tangled_web_2001_13",
+      "seriesId": 2071,
+      "seriesName": "Spider-Man's Tangled Web (2001 - 2003)",
+      "onSale": "2002-06-01T00:00:00+0000",
+      "mu": "2002-06-01T00:00:00+0000",
+      "digitalId": 2529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/67e476e4c2809",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ron Zimmerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10555,
+      "title": "Peter Parker: Spider-Man (1999) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/10555/peter_parker_spider-man_1999_44",
+      "seriesId": 2060,
+      "seriesName": "Peter Parker: Spider-Man (1999 - 2003)",
+      "onSale": "2002-08-01T00:00:00+0000",
+      "mu": "2002-08-01T00:00:00+0000",
+      "digitalId": 2374,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/58248837460bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10556,
+      "title": "Peter Parker: Spider-Man (1999) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/10556/peter_parker_spider-man_1999_45",
+      "seriesId": 2060,
+      "seriesName": "Peter Parker: Spider-Man (1999 - 2003)",
+      "onSale": "2002-08-01T00:00:00+0000",
+      "mu": "2002-08-01T00:00:00+0000",
+      "digitalId": 2375,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58248bbf6bd47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10557,
+      "title": "Peter Parker: Spider-Man (1999) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/10557/peter_parker_spider-man_1999_46",
+      "seriesId": 2060,
+      "seriesName": "Peter Parker: Spider-Man (1999 - 2003)",
+      "onSale": "2002-09-01T00:00:00+0000",
+      "mu": "2002-09-01T00:00:00+0000",
+      "digitalId": 2376,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/58248ce0b75bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10558,
+      "title": "Peter Parker: Spider-Man (1999) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/10558/peter_parker_spider-man_1999_47",
+      "seriesId": 2060,
+      "seriesName": "Peter Parker: Spider-Man (1999 - 2003)",
+      "onSale": "2002-10-01T00:00:00+0000",
+      "mu": "2002-10-01T00:00:00+0000",
+      "digitalId": 2377,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/58248ddf7c353",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Jenkins",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48034,
+      "title": "Superior Spider-Man (2013) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/48034/superior_spider-man_2013_26",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32831,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/52ded58839768",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48829,
+      "title": "Superior Spider-Man Team-Up (2013) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/48829/superior_spider-man_team-up_2013_9",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-21T00:00:00+0000",
+      "digitalId": 32832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/52d7fa50bab48",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48830,
+      "title": "Superior Spider-Man Team-Up (2013) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/48830/superior_spider-man_team-up_2013_10",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2014-02-19T00:00:00+0000",
+      "mu": "2014-02-19T00:00:00+0000",
+      "digitalId": 33014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/52fa850a3b2c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Shinick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48035,
+      "title": "Superior Spider-Man (2013) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/48035/superior_spider-man_2013_27",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2014-02-12T00:00:00+0000",
+      "mu": "2014-02-12T00:00:00+0000",
+      "digitalId": 33015,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/57584aabce22f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48036,
+      "title": "Superior Spider-Man (2013) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/48036/superior_spider-man_2013_28",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2014-02-26T00:00:00+0000",
+      "mu": "2014-08-25T00:00:00+0000",
+      "digitalId": 33038,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/530bae2b34d27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48037,
+      "title": "Superior Spider-Man (2013) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/48037/superior_spider-man_2013_29",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2014-03-12T00:00:00+0000",
+      "mu": "2014-09-08T00:00:00+0000",
+      "digitalId": 33359,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/575847a14cc4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50435,
+      "title": "Superior Spider-Man Annual (2013) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/50435/superior_spider-man_annual_2013_2",
+      "seriesId": 17897,
+      "seriesName": "Superior Spider-Man Annual (2013 - 2014)",
+      "onSale": "2014-03-19T00:00:00+0000",
+      "mu": "2014-09-15T00:00:00+0000",
+      "digitalId": 33443,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/531ddfce9ac93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48831,
+      "title": "Superior Spider-Man Team-Up (2013) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/48831/superior_spider-man_team-up_2013_11",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33442,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/20/5328854069861",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Shinick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48038,
+      "title": "Superior Spider-Man (2013) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/48038/superior_spider-man_2013_30",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33455,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/532881d6e53e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48039,
+      "title": "Superior Spider-Man (2013) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/48039/superior_spider-man_2013_31",
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "onSale": "2014-04-16T00:00:00+0000",
+      "mu": "2014-10-20T00:00:00+0000",
+      "digitalId": 33560,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/534812b56826e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48832,
+      "title": "Superior Spider-Man Team-Up (2013) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/48832/superior_spider-man_team-up_2013_12",
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "onSale": "2014-04-23T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33572,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/53502d207eed7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Shinick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66388,
+      "title": "The Amazing Spider-Man (2017) #797",
+      "number": "797",
+      "url": "https://www.marvel.com/comics/issue/66388/the_amazing_spider-man_2017_797",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-03-07T00:00:00+0000",
+      "mu": "2018-09-10T00:00:00+0000",
+      "digitalId": 47486,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5a972a11195d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66663,
+      "title": "The Amazing Spider-Man (2017) #798",
+      "number": "798",
+      "url": "https://www.marvel.com/comics/issue/66663/the_amazing_spider-man_2017_798",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-04-04T00:00:00+0000",
+      "mu": "2018-10-08T00:00:00+0000",
+      "digitalId": 47706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/5abd6487e6598",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66825,
+      "title": "The Amazing Spider-Man (2017) #799",
+      "number": "799",
+      "url": "https://www.marvel.com/comics/issue/66825/the_amazing_spider-man_2017_799",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-04-18T00:00:00+0000",
+      "mu": "2018-10-22T00:00:00+0000",
+      "digitalId": 47757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5ace680a0e628",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67304,
+      "title": "The Amazing Spider-Man (2017) #800",
+      "number": "800",
+      "url": "https://www.marvel.com/comics/issue/67304/the_amazing_spider-man_2017_800",
+      "seriesId": 20432,
+      "seriesName": "The Amazing Spider-Man (2017 - 2018)",
+      "onSale": "2018-05-30T00:00:00+0000",
+      "mu": "2018-12-03T00:00:00+0000",
+      "digitalId": 48011,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/50/5b05c16121eda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcos Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109637,
+      "title": "The Amazing Spider-Man (2022) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/109637/the_amazing_spider-man_2022_50",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-05-22T00:00:00+0000",
+      "mu": "2024-05-09T00:00:00+0000",
+      "digitalId": 66584,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/663e5c5906239",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 80,
+      "creators": [
+        {
+          "name": "Chris Cross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Nauck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Marv Wolfman",
+          "role": "writer"
+        },
+        {
+          "name": "Nikesh Shukla",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109638,
+      "title": "The Amazing Spider-Man (2022) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/109638/the_amazing_spider-man_2022_51",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-06-05T00:00:00+0000",
+      "mu": "2024-05-21T00:00:00+0000",
+      "digitalId": 66995,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/66634dbf5c832",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109639,
+      "title": "The Amazing Spider-Man (2022) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/109639/the_amazing_spider-man_2022_52",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-06-19T00:00:00+0000",
+      "mu": "2024-06-07T00:00:00+0000",
+      "digitalId": 66996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/66634e2d94dec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109640,
+      "title": "The Amazing Spider-Man (2022) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/109640/the_amazing_spider-man_2022_53",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-07-10T00:00:00+0000",
+      "mu": "2024-06-27T00:00:00+0000",
+      "digitalId": 67535,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/667975081fbcf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Todd Nauck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109641,
+      "title": "The Amazing Spider-Man (2022) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/109641/the_amazing_spider-man_2022_54",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-07-31T00:00:00+0000",
+      "mu": "2024-07-24T00:00:00+0000",
+      "digitalId": 67536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/66212b8ccf76a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Mcguinness",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

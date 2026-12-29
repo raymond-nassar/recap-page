@@ -1134,6 +1134,219 @@
       },
       "rowCount": 123,
       "surface": "creators"
+    },
+    {
+      "id": "queen-in-black",
+      "insertionAnchor": {
+        "beforeId": "marvel-zombies-reading-order"
+      },
+      "rowCount": 18,
+      "emptyRecordCount": 18,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "kingpin-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 186
+    },
+    {
+      "id": "elektra-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 168
+    },
+    {
+      "id": "bullseye-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 138
+    },
+    {
+      "id": "ghost-rider-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 298
+    },
+    {
+      "id": "deadpool-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 540
+    },
+    {
+      "id": "jean-grey-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 415
+    },
+    {
+      "id": "kang-the-conqueror-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 215
+    },
+    {
+      "id": "galactus-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 245
+    },
+    {
+      "id": "carnage-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 258,
+      "emptyRecordCount": 2
+    },
+    {
+      "id": "green-goblin-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 81
+    },
+    {
+      "id": "mysterio-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 122
+    },
+    {
+      "id": "apocalypse-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 275
+    },
+    {
+      "id": "gambit-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 225
+    },
+    {
+      "id": "blink-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 207
+    },
+    {
+      "id": "rogue-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 273
+    },
+    {
+      "id": "magik-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 494
+    },
+    {
+      "id": "psylocke-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 297
+    },
+    {
+      "id": "cable-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 467
+    },
+    {
+      "id": "cyclops-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 525
+    },
+    {
+      "id": "kitty-pryde-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 481
+    },
+    {
+      "id": "mister-sinister-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 410
+    },
+    {
+      "id": "domino-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 337
+    },
+    {
+      "id": "juggernaut-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 228
+    },
+    {
+      "id": "daken-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 221
+    },
+    {
+      "id": "doop-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 67
+    },
+    {
+      "id": "legion-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 148
+    },
+    {
+      "id": "sabretooth-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 272
+    },
+    {
+      "id": "pete-wisdom-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 57
+    },
+    {
+      "id": "miracleman-reading-order",
+      "insertionAnchor": {
+        "beforeId": "moon-knight-reading-order"
+      },
+      "rowCount": 15
     }
   ]
 }
