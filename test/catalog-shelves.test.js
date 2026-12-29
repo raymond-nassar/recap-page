@@ -133,8 +133,9 @@ test('Character Spotlight taxonomy accounts for every reading and preserves grou
   const spotlights = shelfLists(catalog.lists, 'spotlights');
   // #897: the fifteen young readers' lists moved to their own screen, so they are counted there.
   // The 6.0.0 batch adds 28 Comic Book Reading Orders spotlights, every one of them "other".
-  assert.equal(spotlights.length, 93 + 28);
-  assert.equal(groupCatalog(spotlights).length, 93 + 28);
+  // Miracleman from Comic Book Herald joins them.
+  assert.equal(spotlights.length, 93 + 28 + 1);
+  assert.equal(groupCatalog(spotlights).length, 93 + 28 + 1);
   assert.equal(spotlights.some((list) => list.audience === 'young-readers'), false);
 
 
@@ -144,7 +145,7 @@ test('Character Spotlight taxonomy accounts for every reading and preserves grou
   const expected = [
     ['best-of', 23, 23],
     ['complete-guide', 38, 38],
-    ['other', 32 + 28, 32 + 28],
+    ['other', 32 + 28 + 1, 32 + 28 + 1],
 
   ];
   for (const [kind, readingCount, storyCount] of expected) {

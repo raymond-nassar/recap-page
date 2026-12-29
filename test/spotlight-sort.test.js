@@ -160,6 +160,7 @@ test('popularity sorting keeps the ranked stories first and the rest in their cu
     'Iron Fist',
     'The Maker (Ultimate Reed Richards)',
     'Ultimate Spider-Man',
+    'Miracleman',
     'Apocalypse / X-Men: Age of Apocalypse',
     'Shadow King',
     'Professor X (Charles Xavier)',
