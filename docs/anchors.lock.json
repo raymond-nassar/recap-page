@@ -1974,9 +1974,9 @@
     "fp": "d3c89ab1f16d81ee",
     "head": "export function toggleRead(state, issueId) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:3654-3687|0": {
-    "anchor": "src/js/main.js:3654-3687",
-    "fp": "4ef21d7067dc6285",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:3655-3690|0": {
+    "anchor": "src/js/main.js:3655-3690",
+    "fp": "502b6d6cecd0d1b7",
     "head": "function renderAll() {"
   },
   "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/main.js:384-385|0": {
@@ -2054,13 +2054,13 @@
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:3654-3687|0": {
-    "anchor": "src/js/main.js:3654-3687",
-    "fp": "4ef21d7067dc6285",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:3655-3690|0": {
+    "anchor": "src/js/main.js:3655-3690",
+    "fp": "502b6d6cecd0d1b7",
     "head": "function renderAll() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4700-4755|0": {
-    "anchor": "src/js/main.js:4700-4755",
+  "docs/ARCHITECTURE_REFERENCE.md|modern-timeline-position-is-a-store-projection|src/js/main.js:4703-4758|0": {
+    "anchor": "src/js/main.js:4703-4758",
     "fp": "41f54022a094605f",
     "head": "const catalogView = createCatalogView({"
   },
@@ -2094,8 +2094,8 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2046-2099|0": {
-    "anchor": "src/js/lib/catalog.js:2046-2099",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2048-2101|0": {
+    "anchor": "src/js/lib/catalog.js:2048-2101",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
@@ -2114,28 +2114,28 @@
     "fp": "8f74c324b23445e0",
     "head": "if (view === RETIRED_PATHS_SEGMENT) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:3665|0": {
-    "anchor": "src/js/main.js:3665",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:3666|0": {
+    "anchor": "src/js/main.js:3666",
     "fp": "ae55a874d470b605",
     "head": "catalogView.refreshProgress();"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4452-4471|0": {
-    "anchor": "src/js/main.js:4452-4471",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4455-4474|0": {
+    "anchor": "src/js/main.js:4455-4474",
     "fp": "361fd1a361de6372",
     "head": "function openSavedCatalogList(list, saved, report, { fromCard = false } = {}) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4473-4851|0": {
-    "anchor": "src/js/main.js:4473-4851",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4476-4854|0": {
+    "anchor": "src/js/main.js:4476-4854",
     "fp": "93dadc62da1a7c04",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4714-4723|0": {
-    "anchor": "src/js/main.js:4714-4723",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4717-4726|0": {
+    "anchor": "src/js/main.js:4717-4726",
     "fp": "ae86c075c4e06a0d",
     "head": "follow: () => ({"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4753-4754|0": {
-    "anchor": "src/js/main.js:4753-4754",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4756-4757|0": {
+    "anchor": "src/js/main.js:4756-4757",
     "fp": "2e75d57bd558e1f6",
     "head": "onFollowChange: () => syncHash({ push: true }),"
   },
@@ -2364,8 +2364,8 @@
     "fp": "215b776d62ddf598",
     "head": "export const CACHE_PURGE_KEY = 'mrt.cache-purge.v1';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/main.js:3892|0": {
-    "anchor": "src/js/main.js:3892",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/main.js:3895|0": {
+    "anchor": "src/js/main.js:3895",
     "fp": "85bf581749dfdb4a",
     "head": "removeRetiredDeviceKeys(globalThis.localStorage);"
   },
@@ -6299,8 +6299,8 @@
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/main.js:3370|0": {
-    "anchor": "src/js/main.js:3370",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/main.js:3371|0": {
+    "anchor": "src/js/main.js:3371",
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
@@ -6334,8 +6334,8 @@
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/main.js:3370|0": {
-    "anchor": "src/js/main.js:3370",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/main.js:3371|0": {
+    "anchor": "src/js/main.js:3371",
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
@@ -6669,9 +6669,9 @@
     "fp": "74773520541572a3",
     "head": "const store = new Store({"
   },
-  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:3654-3687|0": {
-    "anchor": "src/js/main.js:3654-3687",
-    "fp": "4ef21d7067dc6285",
+  "docs/UX_STUDY.md|ux-h-001-a-single-read-toggle-re-renders-the-ent|src/js/main.js:3655-3690|0": {
+    "anchor": "src/js/main.js:3655-3690",
+    "fp": "502b6d6cecd0d1b7",
     "head": "function renderAll() {"
   },
   "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/ask.js:98-194|0": {
