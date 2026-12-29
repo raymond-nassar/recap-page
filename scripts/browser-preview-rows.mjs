@@ -5,9 +5,18 @@ import { SCHEMA_VERSION } from '../src/js/lib/model.js';
 let visit = 0;
 const opener = '#modern-timeline-feature [data-story="list:setup-to-modern-timeline"] [data-act="preview"]';
 
+// The setup guide sits in a closed "Earlier stories (optional)" disclosure on the Modern Timeline
+// (owner decision, 2026-12-29), so a reader opens it before its card is reachable.
+async function openSetup(page) {
+  const summary = '#modern-timeline-feature .setup-guide-disclosure > summary';
+  await page.waitForSelector(summary, { visible: true });
+  await page.$eval(summary, (node) => { if (!node.parentElement.open) node.click(); });
+}
+
 async function openPreview(page, covers) {
   const response = await page.goto(`${page.__origin}/?rows=${covers ? 'on' : 'off'}&visit=${visit += 1}#/catalog`, { waitUntil: 'load' });
   if (!response?.ok()) throw new Error('Preview rows page did not load');
+  await openSetup(page);
   await page.waitForSelector(opener, { visible: true });
   await page.$eval(opener, (button) => button.click());
   await page.waitForFunction(() => document.querySelector('#preview')?.open
@@ -110,6 +119,7 @@ export const previewRows = {
       await page.setViewport({ width, height });
       const response = await page.goto(`${page.__origin}/?rows=on&visit=${visit += 1}#/catalog`, { waitUntil: 'load' });
       if (!response?.ok()) throw new Error('Visible Preview page did not load');
+      await openSetup(page);
       await page.waitForSelector(visible, { visible: true });
       const button = await page.$eval(visible, (node) => {
         const rect = node.getBoundingClientRect();

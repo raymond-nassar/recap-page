@@ -17,7 +17,7 @@ const LABELS = PAGES.map(({ name }) => `About ${name} on Marvel.com`);
 
 export const characterPages = {
   id: 'character-pages',
-  title: 'A character list links each character\'s Marvel.com page beside its Visit button, without loading it',
+  title: 'A character list links each character\'s Marvel.com page, even with no Visit button, without loading it',
   async run(page, t) {
     await page.setViewport({ width: 1280, height: 900 });
     const marvel = [];
@@ -48,8 +48,10 @@ export const characterPages = {
         top: Math.round(box.top), height: box.height,
       };
     }));
-    const matches = (links) => links.length === 4 && /list-(source|home)-link/.test(links[0].cls)
-      && JSON.stringify(links.slice(1).map((link) => [link.tag, link.text, link.label, link.href, link.target, link.rel]))
+    // House of M has no source, so since the website link moved to About this app it has no Visit button,
+    // and its character links must show on their own.
+    const matches = (links) => links.length === 3
+      && JSON.stringify(links.map((link) => [link.tag, link.text, link.label, link.href, link.target, link.rel]))
         === JSON.stringify(PAGES.map(({ url }, at) => ['A', LABELS[at], `${LABELS[at]} (opens in your browser)`, url,
           '_blank', 'noopener noreferrer']))
       && links.every((link) => link.visible && link.glyph && link.inside && link.cls.startsWith('btn btn-g '));
@@ -57,22 +59,23 @@ export const characterPages = {
     await page.goto(`${page.__origin}/?catalog=actual#/preview/${FIXTURE}`, { waitUntil: 'load' });
     await page.waitForSelector('#preview[open] #preview-visit .list-character-link');
     const preview = await readVisit('#preview-visit');
-    t.check('the preview shows the Visit button, then one link per character in order', matches(preview), JSON.stringify(preview));
+    t.check('the preview shows one link per character in order, with no Visit button for a list without a source', matches(preview), JSON.stringify(preview));
 
     await page.$eval('#preview-add button[data-act="main"]', (button) => button.click());
     await page.waitForSelector('#preview-add a[data-act="main"]');
     await page.$eval('#preview-add a[data-act="main"]', (link) => link.click());
     await page.waitForSelector('#view-read:not([hidden]) #order-visit .list-character-link');
     const saved = await readVisit('#order-visit');
-    t.check('the saved list shows the same links after its Visit button', matches(saved), JSON.stringify(saved));
+    t.check('the saved list shows the same links', matches(saved), JSON.stringify(saved));
 
     await page.focus('#order-visit > a:first-child');
     const order = [];
-    for (let step = 0; step < PAGES.length; step += 1) {
+    order.push(await page.evaluate(() => document.activeElement.textContent.trim()));
+    for (let step = 1; step < PAGES.length; step += 1) {
       await page.keyboard.press('Tab');
       order.push(await page.evaluate(() => document.activeElement.textContent.trim()));
     }
-    t.check('Tab moves from the Visit button through each character link', JSON.stringify(order) === JSON.stringify(LABELS),
+    t.check('Tab moves through each character link in order', JSON.stringify(order) === JSON.stringify(LABELS),
       JSON.stringify(order));
 
     const state = await page.evaluate(() => localStorage.getItem('mrt.state.v2') ?? '');

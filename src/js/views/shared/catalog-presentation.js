@@ -431,16 +431,14 @@ export function createCatalogPresentation({
         return;
       }
       card.setAttribute('aria-current', 'step');
-      const stop = position.total === 1 ? 'timeline stop' : 'timeline stops';
       const marker = el('p', {
         class: 'timeline-position timeline-position-current',
         dataset: { timelinePosition: 'current' },
       }, [
         el('span', { class: 'timeline-position-label', text: 'You are here' }),
-        el('span', {
-          class: 'timeline-position-progress',
-          text: progress ?? `${position.completed} of ${position.total} ${stop} complete`,
-        }),
+        // Only a followed path's count stays on the card; the whole timeline's is under the page
+        // heading (owner, 2026-12-29).
+        progress ? el('span', { class: 'timeline-position-progress', text: progress }) : null,
       ]);
       (card.querySelector('.catalog-card-text') ?? card).prepend(marker);
       return;
@@ -659,12 +657,40 @@ export function createCatalogPresentation({
     }
     const story = { key: `list:${list.id}`, name: list.name, lists: [list] };
     const titleId = `${featureId}-h`;
-    const intro = surface === 'catalog'
-      ? 'An optional guide to earlier stories. You can start the Modern Timeline directly.'
-      : 'An optional guide to earlier stories. You can start this age directly.';
-    const context = surface === 'catalog'
-      ? 'New to Marvel? Explore earlier stories for historical context on the characters and events ahead. Setup is optional; you can enter the Modern Timeline directly. This app chooses 1998 as the start of its Modern Timeline. It is not an official Marvel editorial-era boundary.'
-      : 'New to Marvel? Explore earlier stories for historical context on the characters and events ahead. Setup is optional; you can enter this age directly.';
+    const grid = el('div', { class: 'catalog-grid setup-guide-grid' }, [
+      catalogCard(story, {
+        surface,
+        report: `#${surface}-report`,
+        level: 'h2',
+        titleId,
+      }),
+    ]);
+    // Owner decision, 2026-12-29: on the Modern Timeline the earlier stories are one closed
+    // disclosure whose name already says they are optional, in place of an eyebrow, an intro
+    // sentence and a second disclosure. A redraw keeps it open if the reader opened it, so Back
+    // from the card's Preview still finds the card it left.
+    if (surface === 'catalog') {
+      const feature = el('section', {
+        id: featureId,
+        hidden,
+        class: 'setup-guide-feature',
+        'aria-labelledby': titleId,
+        dataset: { featuredList: list.id },
+      }, [
+        el('details', {
+          class: 'field-disclosure action-disclosure setup-guide-disclosure',
+          open: existing?.querySelector('.setup-guide-disclosure')?.open === true,
+        }, [
+          el('summary', { text: 'Earlier stories (optional)' }),
+          grid,
+        ]),
+      ]);
+      if (existing) existing.replaceWith(feature);
+      else elements.query(`#${surface}-results`).before(feature);
+      return;
+    }
+    const intro = 'An optional guide to earlier stories. You can start this age directly.';
+    const context = 'New to Marvel? Explore earlier stories for historical context on the characters and events ahead. Setup is optional; you can enter this age directly.';
     const feature = el('section', {
       id: featureId,
       hidden,
@@ -680,14 +706,7 @@ export function createCatalogPresentation({
           el('p', { text: context }),
         ]),
       ]),
-      el('div', { class: 'catalog-grid setup-guide-grid' }, [
-        catalogCard(story, {
-          surface,
-          report: `#${surface}-report`,
-          level: 'h2',
-          titleId,
-        }),
-      ]),
+      grid,
     ]);
     if (existing) existing.replaceWith(feature);
     else elements.query(`#${surface}-results`).before(feature);
@@ -730,23 +749,12 @@ export function sourceButton(el, list, createIcon = null) {
   }, visitContent(label, createIcon));
 }
 
-export const PROJECT_HOME = 'https://raymond-nassar.github.io/recap-page/';
-
-// The owner's decision on 2026-11-16: every Reading List screen carries a Visit button. A list with
-// no outside website (a project selection, a reader's own list, a retired one) links the project's
-// home page, and its name claims to be no list's source.
-export function homeButton(el, createIcon = null) {
-  return el('a', {
-    class: 'btn btn-g list-home-link',
-    href: PROJECT_HOME,
-    target: '_blank',
-    rel: 'noopener noreferrer',
-    'aria-label': 'Visit the Recap Page website (opens in your browser)',
-  }, visitContent('Visit the Recap Page website', createIcon));
-}
-
+// Owner decision, 2026-12-29 ("visit_button=move"): the project's own website is linked once, from
+// About this app, so a list with no outside website (a project selection, a reader's own list, a
+// retired one) shows no Visit button. This replaces the 2026-11-16 rule that every Reading List
+// screen carried one.
 export function visitButton(el, list, createIcon = null) {
-  return (list && sourceButton(el, list, createIcon)) || homeButton(el, createIcon);
+  return (list && sourceButton(el, list, createIcon)) || null;
 }
 
 // Owner decision on 2026-12-29: a character list links each character's own Marvel.com page, named

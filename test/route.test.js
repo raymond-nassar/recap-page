@@ -383,10 +383,22 @@ test('the compatible catalog route remains Modern Timeline', () => {
   const markup = read('src/index.html');
   assert.equal(HOME_CATEGORIES.find(({ route }) => route === 'catalog')?.heading, 'Modern Timeline');
   has(markup, /id="catalog-h">Modern Timeline<\/h1>/, 'Modern Timeline page heading');
-  has(markup, /<p class="eyebrow">Marvel Knights to Present<\/p>\s*<h1 id="catalog-h">Modern Timeline<\/h1>/,
-    'era context precedes the unchanged Timeline heading');
+  // The page header is the title and at most one short line (owner, 2026-12-29): no eyebrow above
+  // the title, and the whole timeline's progress is the one line under it.
+  has(markup, /<div class="head"><div class="head-left">\s*<h1 id="catalog-h">Modern Timeline<\/h1>\s*<!--[^>]*-->\s*<p class="sub" id="catalog-progress" hidden><\/p>\s*<\/div><\/div>/,
+    'the Timeline heading stands alone with one progress line under it');
   has(markup, /<section id="view-catalog" class="view" hidden aria-labelledby="catalog-h">/,
     'the region remains named only by the Timeline heading');
+});
+
+// One rule for every page header (owner, 2026-12-29): a title plus at most one short line, and no
+// colored eyebrow line above a title that already names the page.
+test('no page header puts an eyebrow above its title', () => {
+  const markup = read('src/index.html');
+  const heads = [...markup.matchAll(/<div class="head">([\s\S]*?)<h1 id="([^"]+)"/g)];
+  assert.ok(heads.length >= 10, `${heads.length} page headers found`);
+  const eyebrowed = heads.filter(([, before]) => /class="eyebrow"/.test(before)).map(([, , id]) => id);
+  assert.deepEqual(eyebrowed, []);
 });
 
 test('the library views are routable, not just the seven typed ones', () => {

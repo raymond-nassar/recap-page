@@ -1911,7 +1911,7 @@ async function categoryLabelReadability(page, label, viewport) {
     const widths = result.cards.map((card) => card.box.width);
     for (const [index, card] of result.cards.entries()) {
       const category = categories[index];
-      const categoryLabel = category.key === 'timeline' ? 'Recommended start here' : category.label;
+      const categoryLabel = category.key === 'timeline' ? 'Recommended journey' : category.label;
       // Owner, 2026-12-28: the title leads, the label follows as its subtitle, and no count is shown.
       check(card.key === category.key && card.name === `${category.heading}. ${categoryLabel}.`
         && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([category.heading, categoryLabel]),
@@ -2336,9 +2336,12 @@ async function readingEvidence(page, profile, id = profile.id) {
   `${id}: every exact factual value retained`);
   const scale = profile.textScale || 1;
   const compactHeading = profile.width <= 700 && profile.height <= 820;
+  // f4b36d1a, reading-journey item 1: at 700px and below the comic title uses the title size, so a
+  // phone measures 28px (mobile.css) where wider non-desktop screens keep the large 32px.
   check(result.body === (profile.desktop ? 14 : 16 * scale)
     && result.titleFont === (compactHeading ? 20 : 28) * scale
-    && result.issueFont === (profile.desktop ? 40 : 32 * scale) && result.android === !profile.desktop,
+    && result.issueFont === (profile.desktop ? 40 : (profile.width <= 700 ? 28 : 32) * scale)
+    && result.android === !profile.desktop,
   `${id}: actual platform and text scale, including the compact short-screen heading`);
   check(result.ranges > 15 && !result.clipped.length && !result.overlaps.length && !result.overflow,
     `${id}: measured text/control containment ${JSON.stringify({ clipped: result.clipped, overlaps: result.overlaps })}`);
@@ -3462,7 +3465,7 @@ async function mobileLayout(page, label, narrow) {
     await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
   }
   const home = await page.$eval('#view-home', (region) => ({
-    recommended: region.querySelector('[data-category="timeline"]')?.textContent.includes('Recommended start here'),
+    recommended: region.querySelector('[data-category="timeline"]')?.textContent.includes('Recommended journey'),
     intro: !!region.querySelector('#home-first-run'),
     search: !!region.querySelector('[data-view="add"], #btn-home-add'),
   }));
@@ -6275,7 +6278,7 @@ try {
       const sharedCopy = await page.evaluate(() => {
         const footer = document.querySelector('.app-footer');
         return {
-          recommendation: !!document.querySelector('#view-home [data-category="timeline"]')?.textContent.includes('Recommended start here'),
+          recommendation: !!document.querySelector('#view-home [data-category="timeline"]')?.textContent.includes('Recommended journey'),
           // Home's start actions and the footer About became native hash links so browser
           // navigation gestures work, so both are found as links; buttons are still collected
           // so an extra start action of either kind is reported.

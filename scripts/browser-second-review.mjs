@@ -3,7 +3,8 @@
 // 1280px desktop layout it was told to leave alone is unchanged. Runs on the ephemeral port.
 import { createEmptyState, createList, addIssuesToList, markRead, exportBackup, setDeferred } from '../src/js/lib/model.js';
 import { SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE } from '../src/js/lib/saveEducation.js';
-import { catalogCoverUrl } from '../src/js/lib/catalog.js';
+import { catalogCoverUrl, sourceLink } from '../src/js/lib/catalog.js';
+import { creditsOnlyOwnSite } from '../src/js/views/shared/catalog-presentation.js';
 import { readFileSync } from 'node:fs';
 import { ratio } from './check-palette.mjs';
 
@@ -12,12 +13,15 @@ const THEMES = ['light', 'dark', 'forced'];
 const rgb = (value) => (value.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
 const actualCatalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 // Both House of M lists carry a cover address, and one list with none is renamed to match the same
-// query, so a covers-on search is a mixed group.
-const uncovered = actualCatalog.lists.find((list) => !catalogCoverUrl(list));
+// query, so a covers-on search is a mixed group. Neither House of M list shows a source link in a
+// result, so the renamed list must: the first uncovered list once credited only this project's own
+// site, which results leave out, and the source check then found nothing to measure (#1895).
+const UNCOVERED_NAME = 'House of M without a cover';
+const uncovered = actualCatalog.lists.find((list) => !catalogCoverUrl(list) && sourceLink(list) && !creditsOnlyOwnSite(list));
 const searchCatalog = {
   lists: [
     ...actualCatalog.lists.filter((list) => list.id.startsWith('house-of-m')),
-    { ...uncovered, name: 'House of M without a cover' },
+    ...(uncovered ? [{ ...uncovered, name: UNCOVERED_NAME }] : []),
   ],
   paths: [],
 };
@@ -86,6 +90,9 @@ export const secondReviewSearch = {
   id: 'second-review-search',
   title: 'Search drops the repeated icon column only when no list has a cover, and gives a phone result its own row',
   async run(page, t) {
+    t.check('the fixture finds an uncovered list whose search result shows an outside source link',
+      Boolean(uncovered), 'no catalog list without a cover has a source link that results show');
+    if (!uncovered) return;
     try {
       for (const [width, theme, covers] of [[393, 'light', false], [393, 'dark', false], [393, 'forced', false], [393, 'light', true], [1280, 'light', false], [1280, 'dark', true]]) {
         const done = await prepare(page, { width, theme, route: 'add-search', covers, catalog: searchCatalog });
@@ -95,13 +102,15 @@ export const secondReviewSearch = {
         await page.waitForFunction(() => document.querySelectorAll('#search-lists-results .catalog-row').length >= 2, { timeout: 8000 })
           .catch(async (error) => { console.log('DEBUG', await page.evaluate(() => JSON.stringify({ hash: location.hash, q: document.querySelector('#search-q')?.value, parent: document.querySelector('#search-q')?.closest('.view')?.id, panes: document.querySelector('#search-panes')?.hidden, rows: document.querySelectorAll('#search-lists-results .catalog-row').length, lists: document.querySelector('#search-lists')?.hidden, count: document.querySelector('#search-count')?.textContent }))); throw error; });
         await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-        const m = await page.evaluate(() => {
+        const m = await page.evaluate((uncoveredName) => {
           const rect = (node) => { if (!node) return null; const r = node.getBoundingClientRect(); return { top: r.top, bottom: r.bottom, left: r.left, right: r.right, width: r.width, height: r.height }; };
           const row = document.querySelector('#search-lists-results .catalog-row');
+          const sourced = [...document.querySelectorAll('#search-lists-results .catalog-row')]
+            .find((card) => card.querySelector('.catalog-card-preview')?.textContent.trim() === uncoveredName);
           return {
             thumbs: [...document.querySelectorAll('#search-lists-results .search-thumb')].map((node) => node.getClientRects().length > 0),
             row: rect(row), main: rect(row.querySelector('.result-main')), action: rect(row.querySelector(':scope > .btn')),
-            title: rect(row.querySelector('.catalog-card-preview')), source: rect(document.querySelector('#search-lists-results .result-source a')),
+            title: rect(row.querySelector('.catalog-card-preview')), source: rect(sourced?.querySelector('.result-source a')),
             // iOS retargets a tap within 15 points of a control onto it, so each count and badge
             // under a title is measured from the center of its text, where the iOS check taps.
             passive: [...document.querySelectorAll('#search-lists-results .catalog-row')].flatMap((card) => {
@@ -123,7 +132,7 @@ export const secondReviewSearch = {
               + parseFloat(getComputedStyle(row).borderLeftWidth) * 2,
             overflow: document.documentElement.scrollWidth - innerWidth,
           };
-        });
+        }, UNCOVERED_NAME);
         const label = `${width}px ${theme} covers ${covers ? 'on' : 'off'}`;
         t.check(covers ? `${label}: every result keeps its cover column, loaded or not` : `${label}: no result draws the repeated icon column`,
           m.thumbs.length >= 2 && m.thumbs.every((shown) => shown === covers), JSON.stringify(m.thumbs));
