@@ -130,6 +130,7 @@
             <button type="button" class="btn btn-g btn-icon notice-dismiss has-tooltip" id="btn-cloud-sync-dismiss" aria-label="Dismiss the progress notice and keep this device's progress" data-tooltip="Dismiss the progress notice and keep this device's progress"><span aria-hidden="true">&times;</span></button>
           </div>
 
+          <p id="reader-save-paused" class="blocked" hidden role="alert"></p>
           <section id="list-revision-uncertain-banner" class="blocked" hidden role="alert">
             <h2>Could not verify the list update</h2>
             <p>Your list may or may not have changed. Saving is paused. Close and reopen the app to check your list.</p>
@@ -1159,8 +1160,7 @@
             <section class="card card-static addpri add-page" id="sec-manual">
                 <p class="add-destination add-target"></p>
                 <p class="rail-hint">
-                  For comics missing from search, including post-2025 releases; hand entries still
-                  track, with availability left unknown.
+                  For comics missing from search, including post-2025 releases.
                 </p>
                 <form id="form-manual" class="stack">
                   <label for="manual-title">Title</label>
@@ -1293,7 +1293,7 @@
                       <button type="button" id="btn-export-md-2" class="btn btn-g">Export personal checklist</button>
                       <button type="button" id="btn-export-order-2" class="btn btn-g" aria-describedby="export-order-hint">Export order only</button>
                     </div>
-                    <p class="rail-hint" id="export-order-hint">The order-only export leaves out notes, summaries, progress and availability overrides. The personal checklist includes notes and read marks, but notes do not import back.</p>
+                    <p class="rail-hint" id="export-order-hint">The order-only export leaves out notes, summaries and progress. The personal checklist includes notes and read marks, but notes do not import back.</p>
                   </div>
                 </details>
               </div>

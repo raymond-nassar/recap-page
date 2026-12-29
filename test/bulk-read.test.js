@@ -196,8 +196,8 @@ test('refused, silent and unknown writes never report success, and recovered sta
     if (mode === 'silent') {
       assert.deepEqual(h.store.state.read, { 1: 123 });
       assert.deepEqual(h.calls.paints.at(-1), { blocked: false, read: { 1: 123 } });
-      assert.equal(h.calls.reconciles, 1);
-      assert.equal(h.notice().message, 'Saved progress did not match the requested change. The outcome could not be verified. Review your saved progress before trying again.');
+      assert.equal(h.calls.reconciles, 0, 'the Store already rejected the write before publishing progress');
+      assert.equal(h.notice().message, 'No comics were marked read.');
     }
     if (mode === 'unknown') {
       assert.equal(h.store.blocked, true);
@@ -214,7 +214,6 @@ test('post-save verification exceptions report an uncertain result for mark and 
         const h = harness(t);
         if (operation === 'undo') await h.view.markAllRead();
         const previous = h.data.get(KEY);
-        h.storage.mode = persisted ? null : 'silent';
         const update = h.store.update.bind(h.store);
         const getItem = h.storage.getItem.bind(h.storage);
         let failNextRead = false;
@@ -229,6 +228,8 @@ test('post-save verification exceptions report an uncertain result for mark and 
         };
         h.store.update = (updater) => {
           const result = update(updater);
+          // A second writer can still replace the verified write before the bulk action checks it.
+          if (!persisted) h.data.set(KEY, previous);
           if (h.store.lastUpdateOk) failNextRead = true;
           return result;
         };
@@ -358,7 +359,7 @@ test('failed Undo retains a safe retry and silent Undo repaints saved progress',
       assert.equal(h.notice().action.label, 'Try Undo again');
       assert.equal(h.notice().dismiss.label, 'End Undo');
       if (mode === 'silent') {
-        assert.equal(h.notice().message, 'Saved progress did not match the requested change. The outcome could not be verified. Review your saved progress before trying again.');
+        assert.equal(h.notice().message, "That change wasn't saved. Try again.");
       }
       h.storage.mode = null;
       h.notice().action.onClick();

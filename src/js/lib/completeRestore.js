@@ -481,6 +481,8 @@ export class CompleteRestore {
     // Every owner of saved data writes through this. Only the keys a complete restore replaces are
     // guarded, so salvage copies, cache cleanup marks and acknowledgements are never refused.
     this.storage = raw ? {
+      prepare: raw.prepare,
+      needsMigration: raw.needsMigration,
       get length() { return raw.length; },
       key: (index) => raw.key(index),
       getItem: (key) => raw.getItem(key),
@@ -864,6 +866,13 @@ export class CompleteRestore {
   }
 
   async apply(found, record, direction, beforeStep = null, afterStep = null) {
+    if (!this.raw.prepare) return this.applySteps(found, record, direction, beforeStep, afterStep);
+    const writes = found.plan.components.find((component) => component.name === 'reader').effects
+      .map(({ key, value, before }) => ({ key, value: direction === 'forward' ? value : before }));
+    return this.raw.prepare(writes, () => this.applySteps(found, record, direction, beforeStep, afterStep));
+  }
+
+  async applySteps(found, record, direction, beforeStep, afterStep) {
     let current = record;
     const components = direction === 'forward' ? found.plan.components : [...found.plan.components].reverse();
     for (const component of components) {
@@ -1257,7 +1266,10 @@ export class CompleteRestore {
 export async function reconcileAtStart(restore, store) {
   await restore.checkedAtStart();
   if (restore.startCheckError) throw restore.startCheckError;
-  return restore.mayRewriteAtStart() ? store.reconcileIdentities() : null;
+  if (!restore.mayRewriteAtStart()) return null;
+  const result = store.reconcileIdentities();
+  if (result.ok) await store.moveDetailsAtStart?.(() => restore.mayRewriteAtStart());
+  return result;
 }
 
 export { NO_ID as NO_RESTORE_ID };

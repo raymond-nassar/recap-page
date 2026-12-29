@@ -2539,7 +2539,7 @@ test('a stuck probe cleanup does not hide a journal open deadline (#1249)', asyn
     let timer;
     return Promise.race([
       window.recapRestoreTargetJournal.completeRestore(
-        [{ KEY: 'reader', PRERESTORE_KEY: 'undo' }, model, complete, engine],
+        [{ KEY: 'reader', PRERESTORE_KEY: 'undo' }, model, complete, engine, { ...localStorage, open: async () => {} }],
         { targetChars: 0, cjk: false },
       ),
       new Promise((_, reject) => {

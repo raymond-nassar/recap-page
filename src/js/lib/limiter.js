@@ -57,7 +57,9 @@ export class RateLimiter {
       const secs = Number(retry);
       if (Number.isFinite(secs)) this.pausedUntil = Math.max(this.pausedUntil, this.now() + secs * 1000);
     }
-    const remaining = Number(get('x-ratelimit-remaining'));
+    const count = get('x-ratelimit-remaining');
+    if (count == null || String(count).trim() === '') return;
+    const remaining = Number(count);
     if (Number.isFinite(remaining) && remaining <= 1) {
       this.pausedUntil = Math.max(this.pausedUntil, this.now() + 2000);
     }

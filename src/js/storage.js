@@ -6,7 +6,7 @@
 
 import {
   createEmptyState, migrate, exportBackup, validateBackup, withoutIssueDescriptions,
-  normalizeIssue, MAX_BACKUP_BYTES, publishImportOccurrences,
+  normalizeIssue, MAX_BACKUP_BYTES, MAX_READER_BYTES, publishImportOccurrences,
 } from './lib/model.js';
 import {
   DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences, listSignature, occurrenceIssue,
@@ -20,7 +20,7 @@ export const KEY = 'mrt.state.v2';
 export const IMPORT_DRAFT_KEY = 'mrt.import.draft.v1';
 const TEMP_KEY = 'mrt.state.restore.tmp';
 export const PRERESTORE_KEY = 'mrt.state.prerestore';
-const SALVAGE_KEY = 'mrt.state.salvage';
+export const SALVAGE_KEY = 'mrt.state.salvage';
 const platformText = (web, ios) => isIosApp() ? ios : web;
 
 // Recovery values preserve the exact bytes that existed when something went wrong. They can be
@@ -39,6 +39,8 @@ const platformText = (web, ios) => isIosApp() ? ios : web;
 // surface is untouched. coerce() rebuilds state from keys it names, so a token that does arrive in
 // a hand-edited file is dropped on the way in rather than trusted.
 const WRITE_TOKEN = 'writeToken';
+const SAVE_UNCERTAIN = "We couldn't check whether your change was saved. Reopen the app before making more changes.";
+const SAVE_REFUSED = "That change wasn't saved. Try again.";
 const TOKEN_PREFIX_CHARS = 128;
 const TOKEN_PATTERN = /^\s*\{\s*"writeToken"\s*:\s*"([^"]*)"/;
 
@@ -59,6 +61,10 @@ function tokenOf(raw) {
   if (typeof raw !== 'string' || raw === '') return null;
   const found = TOKEN_PATTERN.exec(raw.slice(0, TOKEN_PREFIX_CHARS));
   return found ? found[1] : null;
+}
+
+function serializeReader(state) {
+  return narrowJson(JSON.stringify({ [WRITE_TOKEN]: newToken(), ...exportBackup(state) }));
 }
 
 // Reading data is stored as JSON, which may spell any character as \uXXXX, and on iOS that spelling
@@ -188,7 +194,7 @@ export class ImportDraftStore {
       ),
     };
     try {
-      return await this.locks.request(IMPORT_DRAFT_KEY, () => {
+      return await this.locks.request(IMPORT_DRAFT_KEY, async () => {
         if (this.uncertain) throw new Error(platformText(
           'Draft storage outcome is unknown. Export the retained source before reloading; further changes are paused.',
           'Draft storage outcome is unknown. Export the retained source before closing the app; further changes are paused.',
@@ -198,7 +204,7 @@ export class ImportDraftStore {
           'The import draft changed in another copy of the app. Reopen Search to review the current draft.',
         ));
         if (this.blocked) throw new Error(this.error);
-        const result = operation();
+        const result = await operation();
         this.error = result.ok ? null : result.error;
         return result;
       });
@@ -312,7 +318,7 @@ export class ImportDraftStore {
     });
   }
 
-  publish() {
+  async publish() {
     const draft = this.draft;
     const readerRaw = this.storage.getItem(KEY);
     if (this.reader.blocked || this.reader.foreignWriteSince()
@@ -336,7 +342,7 @@ export class ImportDraftStore {
     };
     const prepared = this.write({ ...draft, pending });
     if (!prepared.ok) return prepared;
-    this.reader.update(() => operation.state);
+    const saved = await this.reader.updatePrepared(() => operation.state);
     let actualRaw;
     let actualState;
     try {
@@ -345,7 +351,7 @@ export class ImportDraftStore {
     } catch (error) {
       return { ok: false, readerSaved: null, error: `Reading-data verification failed (${error.message}). Source and pending choice are saved; no automatic retry.` };
     }
-    if (!this.reader.lastUpdateOk || tokenOf(actualRaw) !== this.reader.seenToken
+    if (!saved.ok || tokenOf(actualRaw) !== saved.token
       || importProjection(actualState, draft, indices) !== pending.after) {
       this.reader.load();
       const outcome = pendingOutcome(this.draft, actualState, tokenOf(actualRaw), actualRaw === null);
@@ -471,6 +477,10 @@ export class ImportDraftStore {
 }
 
 export class Store {
+  get saveUncertain() {
+    return this.blocked && this.blockedReason === SAVE_UNCERTAIN;
+  }
+
   constructor({ storage = globalThis.localStorage, onChange = () => {}, blockedMessage = () => null } = {}) {
     this.storage = storage;
     this.onChange = onChange;
@@ -506,6 +516,7 @@ export class Store {
   // likely to happen on a schema downgrade, which migrate() deliberately throws on. Now the
   // raw value is copied aside and the store is latched read-only until the user decides.
   load() {
+    this.detailsUnavailable = false;
     try {
       const raw = this.storage?.getItem(KEY);
       // Recorded before the parse, and deliberately outside the failure it can raise. The token
@@ -514,6 +525,7 @@ export class Store {
       // success path would have left the one escape from a blocked store comparing against null and
       // refusing itself.
       this.seenToken = tokenOf(raw);
+      this.loadedRaw = raw;
       this.state = raw ? migrate(JSON.parse(raw)) : createEmptyState();
       this.blocked = false;
       // A read that works is a genuine resolution, so the reason goes with the latch rather than
@@ -524,6 +536,11 @@ export class Store {
     } catch (err) {
       this.state = createEmptyState();
       this.blocked = true;
+      if (err?.name === 'SavedDetailsError') {
+        this.detailsUnavailable = true;
+        this.blockedReason = err.message;
+        return this.state;
+      }
       this.salvage();
       // The reason and nothing else. What to do about it is the banner's own paragraph, which
       // said the same three sentences over again: measured in Edge against a schema-version
@@ -607,8 +624,7 @@ export class Store {
   //
   // Asking storage rather than tracking the answer in a slot of its own is deliberate: a pointer
   // is bookkeeping that can drift from what is actually there, and this question has a true answer
-  // storage can be asked directly. Only the salvage family is considered, because nothing but
-  // salvage() writes those keys, whereas restore() overwrites the pre-restore slot.
+  // storage can be asked directly. Only retained copies count, not a replaceable Undo slot.
   //
   // The caller checks the main slot before calling this, and must keep doing so. A storage that
   // cannot be enumerated, or that throws part way through, answers "none" here, and "none" is only
@@ -814,14 +830,80 @@ export class Store {
   // so the UI never displays progress that was not actually saved. lastUpdateOk lets callers
   // gate their success messages and navigation on the write actually having happened.
   update(fn) {
+    return this.commit(withoutIssueDescriptions(fn(this.state), 'State update'));
+  }
+
+  async moveDetailsAtStart(mayRewrite) {
+    if (this.blocked || !this.storage?.needsMigration) return;
+    const original = this.loadedRaw;
+    try {
+      if (!this.storage.needsMigration() || this.storage.getItem(IMPORT_DRAFT_KEY)
+        || this.storage.getItem(KEY) !== original) return;
+    } catch (error) {
+      console.warn(SAVE_REFUSED, error);
+      return;
+    }
+    await this.updatePrepared((state) => ({ ...state }), () => mayRewrite()
+      && !this.storage.getItem(IMPORT_DRAFT_KEY) && this.storage.getItem(KEY) === original);
+  }
+
+  async updatePrepared(fn, current = () => true) {
+    // Another action can change the store's flags before the awaiting caller resumes.
+    const outcome = (state) => ({
+      state, ok: this.lastUpdateOk, error: this.lastError, token: this.seenToken, uncertain: this.saveUncertain,
+      conflicted: this.conflicted, conflictRaw: this.conflictRaw,
+    });
+    if (!this.storage?.prepare || this.blocked) return outcome(this.update(fn));
+    const before = this.state;
+    const next = withoutIssueDescriptions(fn(before), 'State update');
+    if (next === before) return outcome(this.commit(next));
+    const value = serializeReader(next);
+    let started = false;
+    try {
+      return await this.storage.prepare([{ key: KEY, value }], (prior) => {
+        // Startup cleanup can adopt an identical copy while the details transaction is pending.
+        if (!current() || (this.state !== before && JSON.stringify(this.state) !== JSON.stringify(before))) {
+          throw new Error(SAVE_REFUSED);
+        }
+        const release = prior ? this.guardCopy(prior) : null;
+        started = true;
+        return outcome(this.commit(next, value, release));
+      });
+    } catch (error) {
+      if (started) throw error;
+      console.warn(SAVE_REFUSED, error);
+      this.lastUpdateOk = false;
+      this.conflicted = false;
+      this.conflictRaw = undefined;
+      this.lastError = SAVE_REFUSED;
+      this.onChange(this.state, this.lastError);
+      return outcome(this.state);
+    }
+  }
+
+  guardCopy(raw) {
+    const key = this.freeArchiveKey();
+    this.storage.setItem(key, raw);
+    if (this.storage.getItem(key) !== raw) throw new Error(SAVE_REFUSED);
+    return () => {
+      try {
+        if (this.storage.getItem(key) === raw) {
+          this.storage.removeItem(key);
+          if (this.storage.getItem(key) !== null) throw new Error(SAVE_REFUSED);
+        }
+      } catch (error) { console.warn('Recovery copy retained.', error); }
+    };
+  }
+
+  commit(next, serialized, release) {
     const previous = this.state;
-    const next = withoutIssueDescriptions(fn(previous), 'State update');
     if (next === previous) {
       this.lastUpdateOk = true;
       return previous;
     }
     this.state = next;
-    if (!this.persist(next)) {
+    if (!this.persist(next, undefined, serialized)) {
+      if (!this.saveUncertain && this.conflictRaw !== null) release?.();
       // A conflict is the one rollback that must not restore the previous state. That state is the
       // stale snapshot the refusal was about, so putting it back on screen would show the reader
       // data this tab has just established is not what is saved, and the next edit would be refused
@@ -836,6 +918,7 @@ export class Store {
       this.onChange(this.state, this.lastError);
       return this.state;
     }
+    release?.();
     this.lastError = null;
     this.lastUpdateOk = true;
     this.onChange(next, null);
@@ -878,20 +961,21 @@ export class Store {
     }
   }
 
-  persist(state = this.state, expectedRaw = undefined) {
+  persist(state = this.state, expectedRaw = undefined, serialized = undefined) {
     // Cleared on entry so it can only ever describe the call that just ran. It used to be cleared
     // only in update()'s conflict branch, so a refusal raised for startFresh() outlived that call,
     // and the next ordinary edit, refused by the blocked latch for an entirely unrelated reason,
     // read the stale true and rolled back by re-reading. That cleared the latch and tore the
     // recovery banner down from a call that had nothing to do with it.
     this.conflicted = false;
+    this.conflictRaw = undefined;
     if (this.blocked) {
       // The news, and not the two steps out, which the banner states already. It goes to the
       // save report alone now: the banner carries the reason saving is paused, which this is
       // not, and which a refused write must no longer be able to overwrite. Saying the pause
       // ends on a choice is what this one adds and the standing copy cannot: it answers what
       // happened to the change that was just attempted.
-      this.lastError = this.blockedMessage() ||
+      this.lastError = ((this.saveUncertain || this.detailsUnavailable) && this.blockedReason) || this.blockedMessage() ||
         'That change was not saved. Choose what to do about the data that could not be read, '
         + 'and saving will start again.';
       return false;
@@ -904,6 +988,12 @@ export class Store {
     try {
       held = this.storage.getItem(KEY);
     } catch (err) {
+      if (err?.name === 'SavedDetailsError') {
+        this.blocked = true;
+        this.detailsUnavailable = true;
+        this.blockedReason = this.lastError = err.message;
+        return false;
+      }
       // A read that fails is not a licence to write. What is on disk is unknown, and the one thing
       // known about the write is that it would replace it, so this refuses in the same direction
       // load() latches in.
@@ -926,18 +1016,40 @@ export class Store {
       );
       return false;
     }
-    const token = newToken();
+    let failure;
     try {
-      this.storage.setItem(KEY, narrowJson(JSON.stringify({ [WRITE_TOKEN]: token, ...exportBackup(state) })));
-      this.seenToken = token;
-      return true;
+      serialized ??= serializeReader(state);
+      this.storage.setItem(KEY, serialized);
     } catch (err) {
-      this.lastError =
-        err?.name === 'QuotaExceededError'
-          ? "Reading-data storage is full, so that change was not saved. Download and check a backup before removing unneeded recovery copies or reading lists in Backup & settings. Clearing saved comic details doesn't free this space."
-          : `Could not save that change (${err.message}). It has been undone.`;
-      return false;
+      failure = err;
     }
+    let actual;
+    try {
+      actual = this.storage.getItem(KEY);
+    } catch (err) {
+      console.warn(SAVE_UNCERTAIN, err);
+    }
+    const token = tokenOf(serialized);
+    if (typeof serialized === 'string' && actual === serialized) {
+      this.seenToken = token;
+      this.loadedRaw = serialized;
+      return true;
+    }
+    if (actual === held) {
+      this.lastError = failure?.name === 'QuotaExceededError'
+        ? "Reading-data storage is full, so that change was not saved. Download and check a backup before removing unneeded recovery copies or reading lists in Backup & settings. Clearing saved comic details doesn't free this space."
+        : failure ? `Could not save that change (${failure.message}). It has been undone.` : SAVE_REFUSED;
+    } else if (actual === null || (tokenOf(actual) && tokenOf(actual) !== token && tokenOf(actual) !== this.seenToken
+      && this.inspectBackup(actual).ok)) {
+      this.conflicted = true;
+      this.conflictRaw = actual;
+      this.lastError = SAVE_REFUSED;
+    } else {
+      this.blocked = true;
+      this.blockedReason = SAVE_UNCERTAIN;
+      this.lastError = SAVE_UNCERTAIN;
+    }
+    return false;
   }
 
   // Another tab wrote the shared key. Adopting is what makes two tabs ordinary rather than merely
@@ -955,6 +1067,7 @@ export class Store {
       // adopting it is what stops this tab writing its pre-erase snapshot back over the erase.
       this.state = createEmptyState();
       this.seenToken = null;
+      this.loadedRaw = null;
       this.onChange(this.state, this.lastError);
       return true;
     }
@@ -971,6 +1084,7 @@ export class Store {
     }
     this.state = next;
     this.seenToken = tokenOf(raw);
+    this.loadedRaw = raw;
     this.onChange(this.state, this.lastError);
     return true;
   }
@@ -1032,12 +1146,48 @@ export class Store {
     };
   }
 
+  async restorePrepared(rawJson, expected, recovering = false) {
+    if (!this.storage?.prepare) return recovering ? this.undoRestore(expected) : this.restore(rawJson, { expected });
+    const checked = this.inspectBackup(rawJson);
+    if (!checked.ok) return { ok: false, changed: false, invalid: true, errors: checked.errors };
+    if (recovering && (!expected.snapshot || sameReaderCopy(expected.snapshot, expected.main))) {
+      return { ok: false, changed: false, errors: ['There is nothing to undo: the snapshot matches your saved data.'] };
+    }
+    const state = reconcileIdentities(checked.state);
+    const serialized = serializeReader(state);
+    const writes = [
+      { key: KEY, value: serialized },
+      { key: PRERESTORE_KEY, value: narrowCopy(expected.main) },
+      { key: PRERESTORE_KEY, value: expected.snapshot },
+    ];
+    let started = false;
+    try {
+      return await this.storage.prepare(writes, () => {
+        // The undo slot must change before the main swap. If quota also refuses a rewind,
+        // keep a checked copy under the existing downloadable recovery list instead.
+        const release = expected.snapshot && expected.snapshot !== expected.main
+          ? this.guardCopy(expected.snapshot) : null;
+        started = true;
+        const result = this.replace(state, { expected, recovering, serialized });
+        if (release && (result.ok || this.captureRestore().snapshot === expected.snapshot)) release();
+        return result;
+      });
+    } catch (error) {
+      if (started) throw error;
+      console.warn(SAVE_REFUSED, error);
+      return { ok: false, changed: false, errors: [SAVE_REFUSED] };
+    }
+  }
+
   restore(rawJson, { expected, recovering = false } = {}) {
     const checked = this.inspectBackup(rawJson);
     if (!checked.ok) return { ok: false, changed: false, invalid: true, errors: checked.errors };
     // Validated as it was saved, then moved to this release's identities before it is written, so
     // a backup from before #1601 restores to the same single checkmarks the reader's data now has.
-    const state = reconcileIdentities(checked.state);
+    return this.replace(reconcileIdentities(checked.state), { expected, recovering });
+  }
+
+  replace(state, { expected, recovering, serialized = serializeReader(state) }) {
     if (expected) {
       const current = this.captureRestore();
       if (!current.ok) return { ok: false, changed: false, errors: current.errors };
@@ -1053,7 +1203,6 @@ export class Store {
     // dialog. Any change after that capture refuses the replacement. Calls without a capture retain
     // the legacy deliberate-overwrite behavior and preserve the current durable bytes, not this
     // tab's stale in-memory view.
-    const serialized = narrowJson(JSON.stringify({ [WRITE_TOKEN]: newToken(), ...exportBackup(state) }));
     // Read before anything is written, because a restore that turns out not to have happened has
     // to put this slot back as it found it, and a slot cannot be put back to a value nobody read.
     // undefined is that third answer, "this storage would not say", and rewindSnapshot() declines
@@ -1098,7 +1247,9 @@ export class Store {
         let copyStatus = '';
         if (preservationReached) {
           try {
-            if (typeof heldSnapshot === 'string') this.storage?.setItem(PRERESTORE_KEY, heldSnapshot);
+            if (typeof heldSnapshot === 'string' && this.storage?.getItem(PRERESTORE_KEY) === writtenSnapshot) {
+              this.storage.setItem(PRERESTORE_KEY, heldSnapshot);
+            }
             copyStatus = (this.storage?.getItem(PRERESTORE_KEY) ?? null) === heldSnapshot
               ? ' The earlier recovery copy is unchanged.'
               : ' Check and download the retained recovery copy before trying again.';
@@ -1169,12 +1320,13 @@ export class Store {
       // The token that is now on disk, taken from what was read back rather than from what was
       // written, because this branch exists precisely because the two can differ.
       this.seenToken = tokenOf(durable);
+      this.loadedRaw = durable;
       this.undoSnapshot = recovering ? null : writtenSnapshot || null;
       this.undoMain = recovering ? null : durable;
       return this.adoptRestored(state);
     }
 
-    this.rewindSnapshot(heldSnapshot);
+    this.rewindSnapshot(heldSnapshot, writtenSnapshot);
     // Reconciled from storage rather than assumed to be the state this instance already held: the
     // swap is known not to have produced the backup, which is not the same as knowing it produced
     // nothing. load() re-reads, and latches if what it finds cannot be read.
@@ -1196,6 +1348,7 @@ export class Store {
   // A successful restore is a deliberate overwrite, so it also clears the block.
   adoptRestored(state) {
     this.blocked = false;
+    this.detailsUnavailable = false;
     this.lastError = null;
     this.blockedReason = null;
     this.state = state;
@@ -1222,9 +1375,10 @@ export class Store {
   // leaves live data in the slot, which is that same false offer arriving by another route, so the
   // slot is emptied instead. An offer withdrawn is worse than one honoured and better than one that
   // would do nothing while announcing that it had.
-  rewindSnapshot(held) {
+  rewindSnapshot(held, written) {
     if (held === undefined) return;
     try {
+      if (this.storage?.getItem(PRERESTORE_KEY) !== written) return;
       if (held === null) this.storage?.removeItem(PRERESTORE_KEY);
       else this.storage?.setItem(PRERESTORE_KEY, held);
       if ((this.storage?.getItem(PRERESTORE_KEY) ?? null) === held) return;
@@ -1233,7 +1387,7 @@ export class Store {
       // success it did not have leave the same thing in the slot: the live data.
     }
     try {
-      this.storage?.removeItem(PRERESTORE_KEY);
+      if (this.storage?.getItem(PRERESTORE_KEY) === written) this.storage.removeItem(PRERESTORE_KEY);
     } catch {
       // Even the withdrawal was refused, so the slot still holds live data. undoRestore() compares
       // it against the main key and declines a snapshot that would change nothing, which is the
@@ -1352,7 +1506,7 @@ export const CLOUD_SYNC_PENDING_KEY = 'mrt.cloud-backup.sync-pending.v1';
 export const LIBRARY_LINKS_KEY = 'mrt.library-links.v1';
 
 // Prior values are only kept, never parsed or restored by the single-kind paths, so they are held to
-// the complete file's ceiling rather than the 8 MiB one. A restore must never be refused because the
+// the complete file's ceiling rather than the single-file one. A restore must never be refused because the
 // data it is about to replace is large.
 const PRIOR_VALUE_LIMIT = 4 * MAX_BACKUP_BYTES;
 
@@ -1379,12 +1533,12 @@ export function prepareReaderRestore(candidate, before) {
   }
   const prior = Object.fromEntries(Object.entries(before).map(([key, value]) =>
     [key, preparedText(value, 'Prior reading data', PRIOR_VALUE_LIMIT)]));
-  const raw = preparedText(typeof candidate === 'string' ? candidate : JSON.stringify(candidate), 'Restored reading data');
+  const raw = preparedText(typeof candidate === 'string' ? candidate : JSON.stringify(candidate), 'Restored reading data', MAX_READER_BYTES);
   const checked = validateBackup(JSON.parse(raw));
   if (!checked.ok) throw new Error(checked.errors.join(' '));
   const value = narrowJson(preparedText(JSON.stringify({
     [WRITE_TOKEN]: newToken(), ...exportBackup(checked.state),
-  }), 'Prepared reading data'));
+  }), 'Prepared reading data', PRIOR_VALUE_LIMIT));
   return {
     owner: 'reader', before: prior, value,
     effects: [

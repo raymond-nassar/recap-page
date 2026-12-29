@@ -214,6 +214,7 @@ export const moonKnightActualData = {
 
     await page.evaluate(() => {
       window.__opened = [];
+      document.querySelector('#rows .row-actions-toggle[data-key="49078"]').click();
       const button = document.querySelector('#rows [data-act="open"][data-key="49078"]');
       window.__dispatching = true;
       try {

@@ -288,6 +288,11 @@ On a Mac, run `npm run ios:prepare` and open `packaging/ios/RecapPage.xcodeproj`
 
 ## Storage capacity
 
+Large libraries now keep a checked version of their comic details in a separate on-device
+database. The capacity and restore probes measure the local commit but reopen the complete
+library to compare its contents. Backups and journal comparisons use the complete reading
+data, never an on-device reference. See the [storage map](ARCHITECTURE_REFERENCE.md#where-a-readers-data-lives).
+
 WebKit gives each origin 5 MiB of storage for saved reading data, and charges a stored string by the
 form the engine holds it in: one byte per character for a string held in its one-byte form, two for one
 held in its two-byte form. On iOS the app's saved reading data was held in the two-byte form even when

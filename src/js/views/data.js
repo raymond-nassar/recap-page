@@ -21,7 +21,7 @@ import { isIosApp } from '../lib/platform.js';
 // restoring an older backup could lose ratings the question never mentioned. The card and all three
 // questions read this string now, as do the erase question and the line beside its button, and the
 // data view tests hold it to the keys a backup carries.
-const READING_DATA_CONTENTS = 'lists, notes, comic ratings, reading progress, deferrals, availability overrides and comics added by hand';
+const READING_DATA_CONTENTS = 'lists, notes, comic ratings, reading progress, deferrals, choices saved in older versions and comics added by hand';
 
 // ------------------------------------------------------------------ erase policy
 //
@@ -378,7 +378,7 @@ export function createDataView({
         if (!yes) { cancelled = true; return; }
         restoreValidation.clear();
         replacementReached = true;
-        const res = onRestore(text, expected);
+        const res = await onRestore(text, expected);
         reportRestore(res, 'Reading data restored. Check the saved-copy summary for recovery. Completion history is unchanged.');
         if (!getRestoreOffer) nodes.undoRestore.hidden = !hasPreRestoreSnapshot();
       } catch (error) {
@@ -411,7 +411,7 @@ export function createDataView({
           confirmLabel: offer?.kind === 'undo' ? 'Undo restore' : 'Restore saved copy',
         });
         if (!yes) { cancelled = true; return; }
-        const res = onUndoRestore(offer);
+        const res = await onUndoRestore(offer);
         reportRestore(res, offer?.kind === 'undo'
           ? 'Restore undone. The replaced reading data is retained as a saved copy, not another Undo.'
           : 'Saved reading-data copy restored. The replaced data is retained as the next saved copy.');

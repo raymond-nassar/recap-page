@@ -55,8 +55,11 @@ const oldHistory = {
 };
 
 async function saved(page) {
-  return page.evaluate((catalogId, manualId) => {
-    const state = JSON.parse(localStorage.getItem('mrt.state.v2'));
+  return page.evaluate(async (catalogId, manualId) => {
+    const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+    const storage = createReadingStorage(localStorage);
+    await storage.open();
+    const state = JSON.parse(storage.getItem('mrt.state.v2'));
     const lists = Object.values(state.lists).filter((list) => list.catalogId === catalogId);
     const history = JSON.parse(localStorage.getItem('mrt.list-history.v1'));
     return {
@@ -313,7 +316,7 @@ export const amazingSpiderManActualData = {
       return Object.values(state.lists).some((list) => list.name === 'Amazing Spider-Man (copy)'
         && list.itemIds.length === 2144);
     });
-    const copyLink = await page.$('#preview-add [data-act="open-copy"]');
+    const copyLink = await page.waitForSelector('#preview-add [data-act="open-copy"]', { visible: true });
     t.check('retry reports the saved updated copy and offers to open it', copyLink !== null);
     if (!copyLink) return;
     t.check('a keyboard user reaches the updated copy after retry succeeds',

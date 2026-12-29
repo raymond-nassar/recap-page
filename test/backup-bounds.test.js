@@ -534,20 +534,27 @@ test('a tracker the app agreed to hold can still be recovered after a restore', 
     'the ceiling refused the reader their own data back, which is the loss it was raised to prevent');
 });
 
-test('the file-size ceiling sits well above the largest backup this app can write', () => {
-  // 1,560,536 characters, measured with all twelve orders imported, every issue read and every
-  // issue annotated to the note cap. Four-byte characters throughout make that 6,242,144 bytes.
-  assert.ok(MAX_BACKUP_BYTES > 1560536 * 4, 'the ceiling must clear the worst honest backup in four-byte characters');
-  assert.ok(MAX_BACKUP_BYTES <= 16 * 1024 * 1024, 'a ceiling this generous stops being a bound');
+test('a portable download drops indentation, never content, and refuses when even compact UTF-8 exceeds the limit', async () => {
+  const { readingBackupText } = await import('../src/js/main.js');
+  const state = createEmptyState();
+  state.notes[25] = '\u2605'.repeat(100);
+  const backup = exportBackup(state);
+  const limit = Buffer.byteLength(JSON.stringify(backup));
+  assert.ok(readingBackupText(backup).includes('\n'));
+  assert.equal(readingBackupText(backup, limit), JSON.stringify(backup));
+  assert.equal(readingBackupText(backup, limit - 1), null);
 });
 
-test('a file at the ceiling is read and one above it is refused by name and size', () => {
-  assert.equal(backupFileRefusal({ size: MAX_BACKUP_BYTES }), null);
-  assert.equal(backupFileRefusal({ size: 1560536 }), null, 'the worst honest backup must still be read');
-  const refusal = backupFileRefusal({ size: MAX_BACKUP_BYTES + 1 });
+test('a reading file larger than the history limit is read up to its own ceiling', () => {
+  const limit = 24 * 1024 * 1024;
+  assert.equal(backupFileRefusal({ size: limit }), null);
+  const medium = { size: MAX_BACKUP_BYTES + 1 };
+  assert.equal(backupFileRefusal(medium), null);
+  assert.match(backupFileRefusal(medium, MAX_BACKUP_BYTES), /8\.0 MB/);
+  const refusal = backupFileRefusal({ size: limit + 1 });
   assert.ok(refusal, 'a file over the ceiling must be refused');
-  assert.match(refusal, /8\.0 MB/);
-  assert.match(refusal, /nothing was changed/);
+  assert.match(refusal, /24\.0 MB/);
+  assert.match(refusal, /nothing was changed/i);
 });
 
 test('a file whose size the browser will not report is read rather than refused', () => {

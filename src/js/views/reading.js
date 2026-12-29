@@ -1273,6 +1273,32 @@ export function createReadingView({
       'aria-controls': panelId, 'aria-label': `More actions for ${item.title}`,
       text: 'More actions', dataset: { key: item.issueId, act: 'more' },
     });
+    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } });
+    const root = el('div', { class: 'row-actions' }, [toggle, panel]);
+    let options = null;
+    const setOpen = (open) => {
+      if (open && !panel.childNodes.length) {
+        options = fillRowActions(panel, toggle, item, listId, optionsExpanded);
+      }
+      root.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      if (!open) options?.setOpen(false);
+    };
+    if (expanded) setOpen(true);
+    toggle.addEventListener('click', () => setOpen(!root.classList.contains('is-open')));
+    root.addEventListener('focusout', (event) => {
+      if (!root.contains(event.relatedTarget)) setOpen(false);
+    });
+    root.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !root.classList.contains('is-open')) return;
+      event.preventDefault();
+      setOpen(false);
+      focusRemovalTarget(toggle, { avoidFilters: true });
+    });
+    return root;
+  }
+
+  function fillRowActions(panel, toggle, item, listId, optionsExpanded) {
     const reader = readerPresentation(item, 'saved');
     const app = Boolean(appLinkFor(item));
     const rating = issueRating(getState(), item.issueId);
@@ -1302,16 +1328,12 @@ export function createReadingView({
       });
       options.wire();
       options.paint(item, choices);
-      options.setOpen(expanded && optionsExpanded);
+      options.setOpen(optionsExpanded);
     }
-    // UX-13 (#830): the commands come in groups set apart by a rule: opening the comic, its place in
-    // the order and its availability, each a group named for assistive technology, then deferral,
-    // then removal last and alone. As nine equal buttons in one grid, Remove carried the weight of
-    // Move up and no availability choice showed which one was in force.
     const group = (name, children, props = {}) => el('div', {
       class: 'ract-group', role: name ? 'group' : null, 'aria-label': name, ...props,
     }, children);
-    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } }, [
+    const groups = [
       group('Open', [
         el('button', {
           type: 'button', class: 'mini',
@@ -1399,25 +1421,9 @@ export function createReadingView({
         el('span', { class: 'mini-icon', 'aria-hidden': 'true', text: '✕' }),
         el('span', { class: 'mini-label', text: 'Remove from list' }),
       ])]),
-    ]);
-    const root = el('div', { class: 'row-actions' }, [toggle, panel]);
-    const setOpen = (open) => {
-      root.classList.toggle('is-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      if (!open) options?.setOpen(false);
-    };
-    setOpen(expanded);
-    toggle.addEventListener('click', () => setOpen(!root.classList.contains('is-open')));
-    root.addEventListener('focusout', (event) => {
-      if (!root.contains(event.relatedTarget)) setOpen(false);
-    });
-    root.addEventListener('keydown', (event) => {
-      if (event.key !== 'Escape' || !root.classList.contains('is-open')) return;
-      event.preventDefault();
-      setOpen(false);
-      focusRemovalTarget(toggle, { avoidFilters: true });
-    });
-    return root;
+    ];
+    panel.append(...groups.filter(Boolean));
+    return options;
   }
 
   function toggleSavedRead(item, isCurrent = () => true) {

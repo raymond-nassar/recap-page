@@ -312,6 +312,49 @@ function goodBackup() {
   return JSON.stringify(exportBackup(s));
 }
 
+test('ordinary edits need the exact saved bytes, not just a successful setItem', () => {
+  const storage = fakeStorage({ [KEY]: goodBackup() });
+  const store = new Store({ storage });
+  const before = store.load();
+  storage.silentKey = KEY;
+  store.update((s) => markRead(s, 2, true));
+  assert.equal(store.lastUpdateOk, false);
+  assert.equal(store.state, before);
+  assert.equal(store.blocked, false);
+  assert.match(store.lastError, /wasn't saved/);
+  storage.silentKey = null;
+  const write = storage.setItem.bind(storage);
+  storage.setItem = (key, value) => { write(key, value); throw new Error('after write'); };
+  store.update((s) => markRead(s, 2, true));
+  assert.equal(store.lastUpdateOk, true);
+  assert.equal(store.seenToken, JSON.parse(storage.getItem(KEY)).writeToken);
+});
+
+test('a changed or unreadable ordinary save never overwrites an intervening edit', () => {
+  for (const mode of ['foreign', 'unreadable', 'damaged']) {
+    const storage = fakeStorage({ [KEY]: goodBackup() });
+    const store = new Store({ storage });
+    const before = store.load();
+    const write = storage.setItem.bind(storage);
+    storage.setItem = (key, value) => {
+      if (mode === 'foreign') write(key, JSON.stringify({ writeToken: 'other', ...exportBackup(createEmptyState()) }));
+      else if (mode === 'damaged') write(key, value.slice(0, -1));
+      else { write(key, value); storage.failReadKey = key; }
+    };
+    store.update((s) => markRead(s, 2, true));
+    assert.equal(store.lastUpdateOk, false, mode);
+    if (mode === 'foreign') {
+      assert.equal(store.seenToken, 'other');
+      assert.equal(store.state.listOrder.length, 0);
+    } else {
+      assert.equal(store.blocked, true);
+      assert.equal(store.state, before);
+      store.update((s) => createList(s, { name: 'Must not overwrite' }));
+    }
+    assert.deepEqual(storage.writes, [KEY]);
+  }
+});
+
 // ---------------------------------------------------------------- the data-loss regression
 
 // This is the defect that mattered most: a failed load fell back to empty state, and the very

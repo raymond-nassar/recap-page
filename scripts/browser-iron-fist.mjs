@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { openIssueActions } from './browser-owner-guide.mjs';
 
 import { buildMarkdown } from './author-cbh-packet.mjs';
 import { digestCanonicalJson } from './lib/cbh-inventory.mjs';
@@ -221,6 +222,7 @@ export const ironFistActualData = {
       JSON.stringify(rendered.headings) === JSON.stringify(savedGroups)
         && rendered.headings.every((section) => section.length <= MAX_COLLECTION),
       JSON.stringify({ count: rendered.headings.length }));
+    await openIssueActions(page, gapIds);
     const gapActions = await page.$$eval('#rows .row .rt', (nodes, ids) =>
       nodes.filter((node) => ids.includes(Number(node.dataset.issueId))).map((node) => ({
         issueId: Number(node.dataset.issueId),

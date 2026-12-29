@@ -253,16 +253,18 @@ sequenceDiagram
     alt the transform returned the same object
         Store-->>View: nothing is written, nothing repaints
     else a new state object
-        Store->>LS: write the whole state under one key
-        alt the write succeeded
+        Store->>LS: write the local commit and read it back
+        alt the exact result was confirmed
             Store->>View: change callback, carrying the new state
             View->>View: repaint every surface
             View-->>Reader: announce the change
-        else the write failed
+        else the previous value is unchanged
             Store->>Store: put the previous state back
             Store->>View: change callback, carrying the previous state and a reason
             View->>View: repaint every surface
             View-->>Reader: report why it was not saved, and claim no success
+        else a different or unreadable value
+            Store->>View: adopt a verified newer save or pause saving
         end
     end
 ```
@@ -276,8 +278,10 @@ a function to the Store. That transform returns new state without side effects a
 Announcements at `src/js/main.js:378-379` depend on save success, so a screen reader does not hear
 "marked read" after a rollback.
 
-**Failed writes repaint too.** The callback receives the previous state and failure reason.
-The UI restores the row and shows a notice rather than making an unsaved change look saved.
+**Failed writes repaint too.** Even after a thrown write the Store checks the exact bytes,
+including the token. An unchanged value restores the previous row. An intervening save is
+read again rather than overwritten. An unknown outcome pauses saving and ordinary export.
+This checks the browser's current value, not whether it has reached disk.
 
 **Undo after Mark read and go next reverses one saved mark, and only while nothing it depends on has changed.** It is
 offered only after the mark is saved. The next **Mark read and go next**, a change of view, and ten seconds
@@ -366,8 +370,28 @@ at `src/js/lib/saveEducation.js:1`. The library-link browsing choice is device-l
 key at `src/js/storage.js:1352`, which no backup, restore or cloud copy names. The companion history
 store owns completion and enjoyment at
 `src/js/lib/listHistory.js:8`. Home highlights viewing belongs to `src/js/lib/homeUpdatesSeen.js`.
-Metadata uses IndexedDB, a complete restore's journal uses a second IndexedDB database and cloud
-backup's record a third, offline app files use the Cache API.
+Saved comic details, cached responses, the complete restore journal and cloud backup's record
+use separate IndexedDB databases. Offline app files use the Cache API.
+
+**Large libraries.** `src/js/lib/savedDetails.js` gives the Store, journal and backup readers
+one complete schema 4 value. Small libraries keep it inline. The local schema 5 commit keeps
+the write token first, the reading data and a reference to a checked version of the comic
+details in `mrt-saved-details-v1`. The commit can carry changes and removals since that version,
+so a read mark needs no database transaction. Adding a list prepares a new base. The same
+storage can hold exact prior, staging and recovery copies. Neither a response-cache clear nor
+an updated catalog replaces a reader's saved details.
+
+At startup the restore check runs before the move. A held restore, draft, unreadable data or
+an intervening edit prevents it. Preparation takes a Web Lock, commits the version and original
+inline bytes with strict durability, reads them back and checks exact reconstruction before
+publishing. A temporary recovery copy protects the switch. Unused versions get a day's grace
+from first observed disuse because localStorage can reach disk later than IndexedDB. Erase
+collects unused versions immediately; a retained recovery copy still owns its version.
+Missing or altered details pause saving rather than creating a writable empty library.
+
+An older app such as 5.4.0 refuses the newer local format. Do not start fresh in it or treat
+the local key as a backup. Reopen the current app to keep later edits. A pre-change backup
+can only restore what it held, within the older app's limits.
 
 Backup staging and undo are separate from failed-read salvage. They serve different recovery paths:
 
@@ -375,6 +399,7 @@ Backup staging and undo are separate from failed-read salvage. They serve differ
 flowchart TD
   subgraph ordinary["Ordinary saving"]
     change["reading-data edits"] --> live["mrt.state.v2"]
+    live -->|"large library"| details["IndexedDB mrt-saved-details-v1, store versions"]
     completion["intentional completion and optional enjoyment"] --> historyKey["mrt.list-history.v1"]
     prefs["cover art, theme, D shortcut, API base, chosen filter"] --> settings["mrt.settings"]
     purge["completed cache cleanup generation"] --> marker["mrt.cache-purge.v1"]
@@ -392,7 +417,8 @@ flowchart TD
   subgraph bootpath["Boot, and the one path where something has gone wrong"]
     boot["read mrt.state.v2"] --> readable{"readable?"}
     readable -->|"yes"| running["app runs, saving allowed"]
-    readable -->|"no"| aside["the unreadable bytes must be kept safe"]
+    readable -->|"missing saved details"| unavailable["pause saving and ordinary export"]
+    readable -->|"unreadable inline data"| aside["the unreadable bytes must be kept safe"]
     aside --> slot{"does a salvage copy already hold these exact bytes?"}
     slot -->|"yes"| adopt["adopt the copy already on disk; write nothing"]
     slot -->|"no, and the plain slot is free"| s1["mrt.state.salvage"]
@@ -421,9 +447,9 @@ Every `localStorage` name the tracker writes, and why it exists:
 | `mrt.list-history.v1` | the companion history store, with read-back verified writes at `src/js/lib/listHistory.js:374-405`, and a complete restore | verified reader erase followed by checked history cleanup | Exact saved-list identities, completion dates, and optional enjoyment. It has a separate backup and no automatic expiry or orphan pruning. |
 | `mrt.import.draft.v1` | checked source, choices and checkpoints through ImportDraftStore, and a complete restore of a file holding a draft | confirmed draft discard, verified reader erase plus unchanged captured draft/reader cleanup, or a complete restore of a file holding no draft, which its question names | Exact pasted source and positions, explicit matches, pending outcome evidence and retained previous source snapshots. Separate versioned backup; no automatic expiry. Start fresh/cache cleanup preserve it. Reading restore/Undo pause rather than replay it. |
 | `mrt.state.restore.tmp` | a non-iOS reading-data file restore before the swap, at `src/js/storage.js:1078-1094`. Complete restore and iOS file restore remove any leftover stage instead of writing a third copy | the same restore, after the swap and on failure; any later restore and the reader's erase | Legacy staging, never read or offered as recovery. The main swap is reconciled by reading back the main key. A refused cleanup can leave a whole tracker here until the next restore or erase clears it. Erasing discards it because that dialog says this browser has nothing left. |
-| `mrt.state.prerestore` | the same restore, verified before reader replacement; a complete restore writes it too | the reader's erase, and `rewindSnapshot()` at `src/js/storage.js:1225-1242`, in two of its four routes | Prior reader bytes, including legacy raw copies, from a reading-data file restore. On iOS both ordinary and complete restore keep the prior data in the narrower stored form `mrt.state.v2` describes, which can differ from its exact bytes but parses to the same content. Other platforms keep the exact prior bytes. The copy outlives reload and Start fresh. A tab identifies one Undo by the exact snapshot it wrote; Undo consumes that identity without deleting recovery bytes. After Undo, reload or snapshot replacement, restoration is neutrally labeled as a saved-copy replacement. Both actions confirm replacement and reject changed captured reader/snapshot values. The replaced data becomes the next raw copy, not an automatic Redo. Download preserves the held bytes even if validation refuses them. `undoRestore()` at `src/js/storage.js:1244-1261` validates promotion and refuses an identical live copy, including equivalent narrow spellings on iOS. Failed swaps rewind the earlier snapshot when possible; existing rewind withdrawal applies when no earlier copy exists or repair fails, while an unreadable earlier slot is not guessed. Erasing is the deliberate removal route. No persistent direction metadata, combined backup envelope or new reader schema is introduced. |
-| `mrt.state.salvage` | a failed read, and only when the slot is empty or already holds the same bytes | the reader, from Backup and settings | A copy of data that could not be read, kept because saving is paused and the original must not be overwritten. |
-| `mrt.state.salvage.TIMESTAMP` | a failed read when the slot already holds a different incident, at `src/js/storage.js:598-604` | the reader, from Backup and settings | So a second corruption months later cannot clobber the copy taken for the first one. A `.N` is appended when that name is taken too, which one boot can reach on its own, because starting fresh salvages before it clears. |
+| `mrt.state.prerestore` | the same restore, verified before reader replacement; a complete restore writes it too | the reader's erase, and `rewindSnapshot()` at `src/js/storage.js:1225-1242` when the attempted copy is still in place | Prior reader data, including legacy raw copies. On iOS ordinary and complete restore can keep the narrower spelling described above. Other platforms keep the exact prior bytes. The copy outlives reload and Start fresh. A tab identifies one Undo by the exact snapshot it wrote; Undo consumes that identity without deleting recovery bytes. After Undo, reload or snapshot replacement, restoration is labeled as a saved-copy replacement. Both actions confirm replacement and reject changed captured reader/snapshot values. The replaced data becomes the next copy, not an automatic Redo. Download preserves the held bytes even if validation refuses them. The prepared path and `undoRestore()` at `src/js/storage.js:1244-1261` refuse an identical live copy, including equivalent narrow spellings on iOS. Failed swaps rewind the earlier snapshot when possible without overwriting another writer's replacement. |
+| `mrt.state.salvage` | a failed read or a temporary guard in a free slot | the reader for retained copies; the writer for its own temporary guard | Keeps unreadable data, or protects an earlier value until its replacement is verified. |
+| `mrt.state.salvage.TIMESTAMP` | a failed read or temporary guard when the plain slot is occupied, at `src/js/storage.js:598-604` | the same rules as the plain slot | A second incident must not overwrite an earlier copy. A `.N` is appended when the timestamped name is taken too. |
 | `mrt.settings` | the settings form, cover art, theme, D shortcut and reading filter controls, at `src/js/main.js:550-562`, and a complete restore, which replaces the portable settings and keeps every other stored field | nothing | Preferences, not data, and excluded from reading-progress backups and restores. A complete backup carries cover art, theme, reading filter, D shortcut and description hiding, never the API base, and its restore keeps the saved API base. The current interface ignores description hiding; settings saves and new backups write it as false so older versions restore the same visible summaries. Deliberately outside the state so a settings write can never fail a progress write. The D shortcut defaults on; failed saves apply to this tab with a visible reload warning. An older `cachePurge` field is read once as migration input but is no longer authoritative or written by current code. |
 | `mrt.cache-purge.v1` | successful cache cleanup, at `src/js/main.js:505-524` | nothing | A monotonic cleanup generation held apart from settings so an older tab cannot lower it by serializing the settings shape it knows. Current tabs serialize its read-max-write step through one origin-wide browser lock. |
 | `sidebar.collapsed` | deliberate desktop sidebar toggles, inside the persist guard at `src/js/main.js:1139-1145`, and a complete restore of a file that set it | a complete restore of a file made while it was unset | Whether the desktop rail is compact. Narrow open and closed state is ephemeral and never writes this key. Wrapped in its own try, because losing it is not worth an error. |
@@ -444,7 +470,10 @@ alone misses them. One route
 crosses every row a complete restore writes: Restore prior data, offered when a complete restore is
 interrupted, puts each key back exactly as it was, so it removes a key that did not exist before.
 
-Only the reader removes salvage copies, one at a time in Backup and settings. The app cannot decide
+Preparation also uses a free salvage slot to protect an inline migration or an earlier Undo
+copy during replacement. The writer releases its own unchanged temporary guard after success
+or a confirmed safe refusal. A failed repair leaves a downloadable copy. Only the reader
+removes retained copies, one at a time in Backup and settings. The app cannot decide
 that unreadable data is no longer wanted. A copy protecting an active saving block remains listed
 but cannot be removed: downloading or starting fresh still needs it. Removal becomes available after
 the block is resolved.
@@ -465,8 +494,8 @@ Protection compares the copy with the main storage slot at `src/js/storage.js:74
 one tab's blocked flags. Another tab may have opened before the corruption and still consider
 itself writable; it must not be allowed to remove the copy protecting the unreadable data.
 
-**Metadata has separate storage.** IndexedDB database `mrt-cache-v2`, at `src/js/cache.js:9-12`,
-keeps its quota separate from reading progress. Older code writes only to legacy `mrt-cache`.
+**Response caching is independent.** IndexedDB database `mrt-cache-v2`, at `src/js/cache.js:9-12`,
+holds disposable responses, not the durable detail versions. Older code writes only to legacy `mrt-cache`.
 Startup and manual clearing request that database's deletion and report partial cleanup while an
 older tab blocks it. IndexedDB restrictions and the separate `file://`, `localhost`, and
 `127.0.0.1` storage buckets are documented at `src/js/cache.js:3-5`. The server fixes the origin at
@@ -535,7 +564,11 @@ sidebar choice, and the import draft or an explicit null. The metadata service a
 it, so a file from anyone cannot redirect the app's metadata requests. The file is canonical JSON with
 no timestamp and a SHA-256 digest of its contents, so the same data always makes the same bytes, and
 it is refused above 32 MiB before it is read. Each component still passes its own single-kind
-validator. Every single-kind restore refuses the complete file with nothing written, which is also all
+validator. Reading data includes the exact comic details and has a 24 MiB file limit. Drafts
+and completion history retain their 8 MiB limits. Reading-data downloads use compact JSON
+when indentation alone would exceed the limit. Journal replay still compares logical bytes,
+including both the older staged restore and the later narrow iOS spelling.
+Every single-kind restore refuses the complete file with nothing written, which is also all
 an earlier version of the app can do with one.
 
 Import drafts saved before reader-link intake was withdrawn retain their original source positions,

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
-import { waitForSavedPreviewLink } from './browser-owner-guide.mjs';
+import { openIssueActions, waitForSavedPreviewLink } from './browser-owner-guide.mjs';
 import { KEY } from '../src/js/storage.js';
 
 const json = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
@@ -137,6 +137,7 @@ export const youngReadersActualData = {
       await page.$eval('#full', (node) => { node.open = true; });
       await page.waitForFunction((count) => document.querySelectorAll('#rows .row').length === count, {}, total);
       t.check(`${guide.name} Reading List renders every position in order`, matches(guide, await rendered()));
+      await openIssueActions(page, imported.rows.filter((row) => row.issueId < 0).map((row) => row.issueId));
       const gapActions = await page.$$eval('#rows .row', (nodes) => nodes
         .filter((node) => Number(node.querySelector('.rt')?.dataset.issueId) < 0)
         .map((node) => ({

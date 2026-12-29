@@ -576,6 +576,21 @@ test('boot sanitation resynchronizes the live store so the first real edit is no
   assert.equal(JSON.parse(storage.getItem(KEY)).read[7], true);
 });
 
+test('a late startup cleanup rereading our own edit preserves the list used by removal Undo', () => {
+  const storage = memoryStorage({});
+  const reader = new Store({ storage });
+  reader.load();
+  reader.update((state) => ({
+    ...state,
+    lists: { fixture: { id: 'fixture', name: 'Fixture', itemIds: [7], collectedIn: {} } },
+    listOrder: ['fixture'], active: 'fixture',
+  }));
+  const { itemIds, collectedIn } = reader.state.lists.fixture;
+  sanitizeStoredIssueDescriptions(reader, storage.getItem(KEY), { adoptCurrent: true });
+  assert.equal(reader.state.lists.fixture.itemIds, itemIds);
+  assert.equal(reader.state.lists.fixture.collectedIn, collectedIn);
+});
+
 test('foreign saved-state prose is sanitized without disturbing a blocked recovery incident', () => {
   const recoveryRaw = JSON.stringify({ schemaVersion: 99, marker: 'recovery bytes' });
   const storage = memoryStorage({ [KEY]: recoveryRaw });
@@ -638,7 +653,7 @@ test('a silently ignored saved-state sanitation is detected by reading durable s
     }),
     { needed: true, cleared: false },
   );
-  assert.deepEqual(failures, ['The saved-state cleanup write could not be verified.']);
+  assert.deepEqual(failures, ["That change wasn't saved. Try again."]);
   assert.equal(JSON.parse(storage.getItem(KEY)).issues[7].description, 'Legacy synopsis.');
 });
 

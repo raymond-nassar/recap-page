@@ -34,6 +34,13 @@ function savedFixture() {
   return savedCopy;
 }
 const click = (page, selector) => page.$eval(selector, (node) => node.click());
+const savedContents = (page) => page.evaluate(async () => {
+  const { createReadingStorage } = await import('/js/lib/savedDetails.js');
+  const storage = createReadingStorage(localStorage);
+  await storage.open();
+  const { issues, lists } = JSON.parse(storage.getItem('mrt.state.v2'));
+  return JSON.stringify({ issues, lists });
+});
 const civilWarLinks = (page, selector) => page.$$eval(selector, (nodes) =>
   nodes.length === 7 && nodes.every((node) => node.textContent.includes('Collected in Civil War')
     && JSON.stringify([...node.querySelectorAll('a')].map((link) => link.href)) === JSON.stringify([
@@ -399,7 +406,7 @@ export const collectedEditions = {
       const civilWarVariant = ['civil-war-essential', 'civil-war'].includes(list.id);
       await page.goto(`${page.__origin}/#/preview/${list.id}`, { waitUntil: 'load' });
       await page.waitForSelector('#preview[open] .preview-list li');
-      const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
+      const before = await savedContents(page);
       t.check(`${list.id}: Preview labels exactly the eligible issue count`,
         await page.$$eval('#preview .collected-edition', (nodes) => nodes.length) === expected.length);
       if (civilWarVariant) {
@@ -516,12 +523,7 @@ export const collectedEditions = {
         }
       }
       // Route traversal may change the active list, but rendering must not change its contents.
-      const changed = await page.evaluate((snapshot) => {
-        const a = JSON.parse(snapshot), b = JSON.parse(localStorage.getItem('mrt.state.v2'));
-        return JSON.stringify(a.issues) !== JSON.stringify(b.issues)
-          || JSON.stringify(a.lists) !== JSON.stringify(b.lists);
-      }, before);
-      t.check(`${list.id}: inspecting labels preserves saved comics and custom headings`, !changed);
+      t.check(`${list.id}: inspecting labels preserves saved comics and custom headings`, await savedContents(page) === before);
     }
 
     const list = lists.find((entry) => entry.id === 'civil-war-avengers');

@@ -58,6 +58,8 @@ async function saved(page) {
 
 async function launch(page, issueId) {
   return page.evaluate((key) => {
+    const toggle = document.querySelector(`#rows .row-actions-toggle[data-key="${key}"]`);
+    if (toggle.getAttribute('aria-expanded') !== 'true') toggle.click();
     const button = document.querySelector(`#rows button[data-act="open"][data-key="${key}"]`);
     if (!button) throw new Error(`Missing Read control for original issue ${key}`);
     window.__opened = [];

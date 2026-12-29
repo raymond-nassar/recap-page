@@ -64,7 +64,7 @@ function reconcile(store, raw, previous, attemptedWrite = true) {
   return pauseForUnknown(store, store.state, 'The saved data changed again while it was being checked. Saving is paused; reopen the app to check your list.', { attemptedWrite });
 }
 
-export function saveListRevision(store, listId, expectedList, items, apply = applyListRevision) {
+export async function saveListRevision(store, listId, expectedList, items, apply = applyListRevision) {
   if (!store.storage) return { ok: false, changed: false, error: 'Reading-data storage is unavailable. Nothing was changed.', reason: 'unavailable' };
   if (store.blocked) return { ok: false, changed: false, error: 'Saving is paused. Your list was not changed.', reason: 'blocked' };
   let before;
@@ -93,10 +93,11 @@ export function saveListRevision(store, listId, expectedList, items, apply = app
   }
   const previous = store.state;
   let state;
+  let savedResult;
   let revisionError = null;
   let updateException = null;
   try {
-    state = store.update((current) => {
+    savedResult = await store.updatePrepared((current) => {
       try {
         return apply(current, listId, expectedList, items);
       } catch (error) {
@@ -104,19 +105,24 @@ export function saveListRevision(store, listId, expectedList, items, apply = app
         throw error;
       }
     });
+    state = savedResult.state;
   } catch (error) {
     updateException = error;
     state = store.state;
   }
   // The revision check can throw before update() refreshes its write flags, and a no-op never persists.
-  const updateOk = !revisionError && store.lastUpdateOk;
+  const updateOk = !revisionError && (savedResult?.ok ?? store.lastUpdateOk);
   const attemptedWrite = !revisionError && Boolean(updateException || !updateOk || state !== previous);
-  const conflicted = attemptedWrite && store.conflicted;
+  const conflicted = attemptedWrite && (savedResult?.conflicted ?? store.conflicted);
+  const conflictRaw = savedResult ? savedResult.conflictRaw : store.conflictRaw;
   let durable;
   try {
     durable = store.storage.getItem(KEY);
   } catch (error) {
     return pauseForUnknown(store, previous, `The update could not be verified (${error.message}). Saving is paused; reopen the app to check your list.`, { attemptedWrite });
+  }
+  if (conflicted && conflictRaw !== undefined && conflictRaw !== durable) {
+    return pauseForUnknown(store, store.state, 'The saved data changed again while it was being checked. Saving is paused; reopen the app to check your list.');
   }
   let actual = null;
   try {
@@ -124,7 +130,8 @@ export function saveListRevision(store, listId, expectedList, items, apply = app
   } catch {
     // The value may be a concurrent writer's unreadable data, not this update's output.
   }
-  if (updateOk && actual && (actual.writeToken === store.seenToken || (state === previous && durable === before))) {
+  if (updateOk && actual && (actual.writeToken === (savedResult ? savedResult.token : store.seenToken)
+    || (state === previous && durable === before))) {
     delete actual.writeToken;
     delete actual.exportedAt;
     if (JSON.stringify(actual) === comparableBackup(state)) {
@@ -143,16 +150,17 @@ export function saveListRevision(store, listId, expectedList, items, apply = app
     }
   }
   const changed = !attemptedWrite || durable === before ? false : null;
+  const beforeWriteConflict = conflicted && conflictRaw === undefined;
   const message = revisionError
     ? revisionError.message
-    : conflicted
+    : beforeWriteConflict
       ? 'Saved data changed elsewhere. Compare the list again before updating.'
       : durable === before
         ? 'The update was not saved. Your list is unchanged.'
         : 'The saved data changed while the update was being verified. Check your list before trying again.';
   const reason = revisionError
     ? revisionError.reason === 'too-large' ? 'too-large' : 'rejected'
-    : conflicted ? 'conflict' : durable === before ? 'not-saved' : 'changed-while-saving';
+    : beforeWriteConflict ? 'conflict' : durable === before ? 'not-saved' : 'changed-while-saving';
   if (attemptedWrite) store.lastError ||= message;
   else store.lastError = message;
   store.lastUpdateOk = false;

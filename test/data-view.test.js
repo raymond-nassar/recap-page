@@ -341,7 +341,7 @@ const REPLACED = {
   active: ['lists'],
   issues: ['comics added by hand'],
   read: ['reading progress'],
-  overrides: ['availability overrides'],
+  overrides: ['choices saved in older versions'],
   notes: ['notes'],
   ratings: ['comic ratings'],
 };

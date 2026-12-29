@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { HOME_UPDATES_SEEN_KEY } from '../src/js/lib/homeUpdatesSeen.js';
+import { openIssueActions } from './browser-owner-guide.mjs';
 
 const APPROVED_NOTICE = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
 
@@ -311,6 +312,7 @@ async function singlePlaceReadingOptions(page, t, { listId, unlinkedId }) {
     }));
   await page.$eval('#full > summary', (node) => { if (!node.parentElement.open) node.click(); });
   await page.waitForSelector('#rows [data-key="12459"][data-act="more"]');
+  await openIssueActions(page, [12459, unlinkedId]);
   t.check('linked and unlinked rows without a library book add no Reading options',
     await page.evaluate((unlinked) => [12459, unlinked].every((id) => document.querySelector(`#rows [data-key="${id}"]`)
       && !document.querySelector(`#rows [data-key="${id}"][data-act="reading-options"]`)), unlinkedId));
@@ -462,6 +464,7 @@ async function listReadingOptions(page, t, { listId, unlinkedId }) {
   t.check('moving within More actions closes only Reading options', await page.evaluate(() =>
     document.querySelector('#row-reading-options-list-71308').hidden
       && document.querySelector('#rows [data-key="71308"][data-act="more"]').getAttribute('aria-expanded') === 'true'));
+  await openIssueActions(page, [12459, unlinkedId]);
   t.check('rows without a library book, shelf tiles and the Continue card add no Reading options',
     await page.evaluate((unlinked) => [12459, unlinked].every((id) => !document.querySelector(`#rows [data-key="${id}"][data-act="reading-options"]`))
       && !document.querySelector('#shelf .reading-options, #home-continue .reading-options'), unlinkedId));

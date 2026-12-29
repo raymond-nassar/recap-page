@@ -389,7 +389,7 @@ test('a real destination named like an object prototype remains selectable', () 
   assert.deepEqual(result.state.lists.__proto__.itemIds, [1]);
 });
 
-test('a refused selection rolls new-list creation and comics back in one write', () => {
+test('a refused selection rolls new-list creation and comics back in one write', async () => {
   const saved = new Map();
   let writes = 0;
   let education = 0;
@@ -410,7 +410,7 @@ test('a refused selection rolls new-list creation and comics back in one write',
   const store = new Store({ storage });
   store.load();
 
-  const result = persistSearchSelection(
+  const result = await persistSearchSelection(
     store,
     [issue(1)],
     { name: 'Brubaker picks' },
@@ -427,7 +427,23 @@ test('a refused selection rolls new-list creation and comics back in one write',
   assert.match(result.error, /full|storage/i);
 });
 
-test('a successful selection records education only after its one durable write', () => {
+test('an unreadable save result does not claim the selection was refused', async () => {
+  let written = false;
+  const store = new Store({ storage: {
+    getItem() {
+      if (written) throw new Error('unreadable');
+      return null;
+    },
+    setItem() { written = true; },
+  } });
+  store.load();
+  const result = await persistSearchSelection(store, [issue(2)], { name: 'My comics' });
+  assert.equal(result.ok, false);
+  assert.equal(result.uncertain, true);
+  assert.match(result.error, /couldn't check whether/);
+});
+
+test('a successful selection records education only after its one durable write', async () => {
   const saved = new Map();
   let writes = 0;
   const store = new Store({ storage: {
@@ -435,7 +451,7 @@ test('a successful selection records education only after its one durable write'
     setItem: (key, value) => { writes += 1; saved.set(key, value); },
   } });
   store.load();
-  const result = persistSearchSelection(store, [issue(2), issue(1)], { name: 'My comics' }, (status) => {
+  const result = await persistSearchSelection(store, [issue(2), issue(1)], { name: 'My comics' }, (status) => {
     const onDisk = JSON.parse(saved.get(KEY));
     assert.deepEqual(onDisk.lists[status.listId].itemIds, [1, 2]);
     assert.equal(status.added, 2);
@@ -446,7 +462,7 @@ test('a successful selection records education only after its one durable write'
   assert.equal(result.transition, 'recorded');
 });
 
-test('a stale tab refuses its selection and adopts the other tab without a phantom list', () => {
+test('a stale tab refuses its selection and adopts the other tab without a phantom list', async () => {
   const saved = new Map();
   const storage = {
     getItem: (key) => saved.get(key) ?? null,
@@ -456,9 +472,9 @@ test('a stale tab refuses its selection and adopts the other tab without a phant
   const current = new Store({ storage });
   stale.load();
   current.load();
-  const other = persistSearchSelection(current, [issue(1)], { name: 'Other tab' });
+  const other = await persistSearchSelection(current, [issue(1)], { name: 'Other tab' });
   let education = 0;
-  const refused = persistSearchSelection(stale, [issue(2)], { name: 'Not saved' }, () => { education += 1; });
+  const refused = await persistSearchSelection(stale, [issue(2)], { name: 'Not saved' }, () => { education += 1; });
 
   assert.equal(refused.ok, false);
   assert.equal(refused.added, 0);
@@ -623,7 +639,7 @@ test('the selection bar keeps the page order: results, then count, Clear, Save a
   // On Search the bar follows every scope's results rather than the comics pane alone (#1204).
   assert.match(add, /barAfter: '#search-panes'/);
   // A failed name reveals the form before focusing its field, as the Add view's other fields do.
-  const save = add.slice(add.indexOf('  function saveSelected'), add.indexOf('  function createBuilder'));
+  const save = add.slice(add.indexOf('async function saveSelected'), add.indexOf('  function createBuilder'));
   assert.match(save, /setSaveOpen\(builder, true\);\s*builder\.validation\.fail/);
 });
 
@@ -716,12 +732,7 @@ test('the manual page keeps the 2025 boundary in one compact sentence', () => {
     /missing from search[^.]*post-2025|post-2025[^.]*missing from search/i,
     'the hand-entry card no longer says search misses issues beyond the snapshot',
   );
-  assert.match(manual, /still track/i, 'the hand-entry card no longer says a hand entry still tracks');
-  assert.match(
-    manual,
-    /availability[^.]*unknown|unknown[^.]*availability/i,
-    'the hand-entry card no longer says a newer hand entry keeps unknown availability',
-  );
+  assert.doesNotMatch(manual, /availability/i);
 });
 
 test('the manual lookup names Marvel Fandom and keeps its privacy detail behind a disclosure', () => {

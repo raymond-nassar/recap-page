@@ -28,9 +28,8 @@ test('responsive read boxes allocate real nonoverlapping row space', () => {
   const tokens = rootTokens(css);
   assert.equal(tokens.get('--target-min'), '24px');
   assert.equal(tokens.get('--target'), '44px');
-  assert.match(css, /\.cb \{[^}]*width: var\(--target-min\); height: var\(--target-min\)/);
+  assert.match(css, /\.cb \{[^}]*width: var\(--target\); height: var\(--target\)/);
   assert.match(css, /grid-template-columns: var\(--target\) 44px minmax\(0, 1fr\) auto/);
-  assert.match(css, /\.row \.cb \{ width: var\(--target\); height: var\(--target\); \}/);
 });
 
 test('narrow hero prose and idle list commands use their available width', () => {

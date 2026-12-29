@@ -84,7 +84,7 @@ export function createBulkReadView({
 
   function save(updater) {
     const state = store.update(updater);
-    if (!store.lastUpdateOk) return { ok: false, storeReported: true };
+    if (!store.lastUpdateOk) return { ok: false, storeReported: !store.saveUncertain, error: store.lastError };
     let error;
     try {
       if (canonicalReaderValue(store.storage.getItem(KEY), state, store.seenToken)) return { ok: true, state };

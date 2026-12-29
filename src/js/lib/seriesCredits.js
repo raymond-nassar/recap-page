@@ -181,25 +181,47 @@ export async function loadSeriesCredits({ api, seriesId, signal, onProgress = ()
   let cancelled = false;
   onProgress({ phase: 'credits', loaded: 0, total });
 
-  for (let i = 0; i < issues.length; i += 1) {
+  // A miss can evict the next hit, turning a nearly warm series into a full download. Keep
+  // just the credit rows before the first miss writes anything back to the cache.
+  let loaded = 0;
+  const keep = (index, detail) => {
+    const listed = issues[index];
+    rows[index] = creditRow({ ...listed, ...detail, number: detail?.number ?? listed.number });
+    onProgress({ phase: 'credits', loaded: ++loaded, total });
+  };
+  if (api.cachedIssue) {
+    for (let i = 0; i < issues.length && !signal?.aborted; i += 1) {
+      try {
+        const hit = await api.cachedIssue(issues[i].issueId);
+        if (hit) keep(i, hit);
+      } catch (error) {
+        if (isAbort(error) || signal?.aborted) cancelled = true;
+        else stopError = error;
+        break;
+      }
+    }
+  }
+
+  for (let i = 0; i < issues.length && !cancelled && !stopError; i += 1) {
     const listed = issues[i];
     if (signal?.aborted) { cancelled = true; break; }
+    if (rows[i]) continue;
     try {
       const detail = await api.issue(listed.issueId, { signal });
-      rows.push(creditRow({ ...listed, ...detail, number: detail?.number ?? listed.number }));
+      keep(i, detail);
     } catch (error) {
       if (isAbort(error) || signal?.aborted) { cancelled = true; break; }
       if (error?.transient !== false) { stopError = error; break; }
       // A permanent failure for one issue, such as a 404, does not stop the rest.
       failedCount += 1;
-      rows.push(creditRow(listed, ROW_STATUS.failed));
+      rows[i] = creditRow(listed, ROW_STATUS.failed);
+      onProgress({ phase: 'credits', loaded: ++loaded, total });
     }
-    onProgress({ phase: 'credits', loaded: i + 1, total });
   }
 
   // Issues never reached stay in the table as pending rows, so a partial table still shows the
   // whole volume's numbering and says which issues it could not check.
-  for (const listed of issues.slice(rows.length)) rows.push(creditRow(listed, ROW_STATUS.pending));
+  issues.forEach((listed, i) => { rows[i] ??= creditRow(listed, ROW_STATUS.pending); });
 
   const whole = list.complete && !cancelled && !stopError && failedCount === 0;
   return {

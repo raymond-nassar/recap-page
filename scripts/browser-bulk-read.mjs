@@ -212,11 +212,12 @@ export const bulkRead = {
     await page.evaluate(() => { window.__bulkSilent = true; });
     await question(page);
     await click(page, '#ask-ok');
-    await page.waitForFunction(() => document.querySelector('#app-report').textContent.includes('could not be verified'));
+    await page.waitForFunction(() => document.querySelector('#app-report').textContent.includes('No comics were marked read.'));
     t.check('silent apply repaints actual saved progress rather than optimistic success',
       Object.keys((await saved(page)).read).length === 1
       && await page.$eval('#ring-sub', (node) => node.textContent.includes('1 of 3'))
-      && await page.$eval('#app-report', (node) => node.textContent.includes('could not be verified')
+      && await page.$eval('#save-report', (node) => node.textContent.includes("That change wasn't saved. Try again."))
+      && await page.$eval('#app-report', (node) => node.textContent.includes('No comics were marked read.')
         && !node.textContent.includes('Undo mark all read')));
     await page.evaluate(() => { window.__bulkSilent = false; });
     await page.setViewport({ width: 390, height: 844 });

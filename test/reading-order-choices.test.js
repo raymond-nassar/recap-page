@@ -6,7 +6,7 @@ import { applyListRevision, readingOrderArrangement, switchReadingOrder } from '
 import { saveListRevision } from '../src/js/lib/listRevisionSave.js';
 import { switchProblem } from '../src/js/views/reading-order-switch.js';
 import {
-  addIssuesToList, createEmptyState, createList, exportBackup, markRead, MAX_BACKUP_BYTES, MAX_DESCRIPTION, removeFromList,
+  addIssuesToList, createEmptyState, createList, exportBackup, markRead, MAX_READER_BYTES, MAX_DESCRIPTION, removeFromList,
   setDeferred, setIssueNote, setIssueRating, upNext,
 } from '../src/js/lib/model.js';
 import {
@@ -245,9 +245,9 @@ function storeFixture() {
   return { store, storage };
 }
 
-test('a switch is reported only once its saved state reads back, and a failed save changes nothing', () => {
+test('a switch is reported only once its saved state reads back, and a failed save changes nothing', async () => {
   const ok = storeFixture();
-  const result = saveListRevision(ok.store, 'wotr', signature(ok.store.state), 'book', switchReadingOrder);
+  const result = await saveListRevision(ok.store, 'wotr', signature(ok.store.state), 'book', switchReadingOrder);
   assert.equal(result.ok, true);
   assert.equal(result.changed, true);
   const saved = JSON.parse(ok.storage.getItem(KEY));
@@ -259,7 +259,7 @@ test('a switch is reported only once its saved state reads back, and a failed sa
     const before = storage.getItem(KEY);
     const list = structuredClone(store.state.lists.wotr);
     storage.mode = mode;
-    const failed = saveListRevision(store, 'wotr', signature(store.state), 'book', switchReadingOrder);
+    const failed = await saveListRevision(store, 'wotr', signature(store.state), 'book', switchReadingOrder);
     assert.equal(failed.ok, false, mode);
     assert.equal(failed.changed, false, mode);
     assert.equal(storage.getItem(KEY), before, mode);
@@ -297,7 +297,7 @@ function faultyStore({ pad = false } = {}) {
   return { store, storage, values };
 }
 
-const backupSize = (state) => new TextEncoder().encode(JSON.stringify(exportBackup(state), null, 2)).length;
+const backupSize = (state) => new TextEncoder().encode(JSON.stringify(exportBackup(state))).length;
 
 // Fills the reader's saved reading with lists of the same shape until one byte below the backup
 // limit, so the book titles a switch adds are the only thing that can push it over.
@@ -318,16 +318,16 @@ function nearlyFull(state) {
   };
   const one = backupSize(withFillers(1, MAX_DESCRIPTION));
   const each = backupSize(withFillers(2, MAX_DESCRIPTION)) - one;
-  let count = Math.floor((MAX_BACKUP_BYTES - one) / each);
+  let count = Math.floor((MAX_READER_BYTES - one) / each);
   let last;
   do {
     count += 1;
-    last = MAX_BACKUP_BYTES - 1 - backupSize(withFillers(count, 0));
+    last = MAX_READER_BYTES - 1 - backupSize(withFillers(count, 0));
   } while (last > MAX_DESCRIPTION);
   return withFillers(count, last);
 }
 
-test('every way a switch can fail to save shows its own plain message', () => {
+test('every way a switch can fail to save shows its own plain message', async () => {
   const cases = [
     ['not saved', 'The new order could not be saved. Your list is just as it was.', ({ storage }) => { storage.mode = 'silent'; }],
     ['cleared elsewhere', 'Your saved reading was cleared in another window. The order was not changed.',
@@ -349,20 +349,20 @@ test('every way a switch can fail to save shows its own plain message', () => {
     const fixture = faultyStore();
     const listSignature = signature(fixture.store.state);
     prepare(fixture);
-    const result = saveListRevision(fixture.store, 'wotr', listSignature, 'book', switchReadingOrder);
+    const result = await saveListRevision(fixture.store, 'wotr', listSignature, 'book', switchReadingOrder);
     assert.equal(result.ok, false, name);
     assert.equal(switchProblem(result), message, name);
   }
   const stale = faultyStore();
-  const rejected = saveListRevision(stale.store, 'wotr', '{}', 'book', switchReadingOrder);
+  const rejected = await saveListRevision(stale.store, 'wotr', '{}', 'book', switchReadingOrder);
   assert.equal(switchProblem(rejected), 'The order could not be changed. Your list is just as it was.');
 });
 
-test('a switch that would take saved reading past its size limit says so and changes nothing', () => {
+test('a switch that would take saved reading past its size limit says so and changes nothing', async () => {
   const { store, storage } = faultyStore({ pad: true });
-  assert.equal(backupSize(store.state), MAX_BACKUP_BYTES - 1);
+  assert.equal(backupSize(store.state), MAX_READER_BYTES - 1);
   const before = storage.getItem(KEY);
-  const result = saveListRevision(store, 'wotr', signature(store.state), 'book', switchReadingOrder);
+  const result = await saveListRevision(store, 'wotr', signature(store.state), 'book', switchReadingOrder);
   assert.equal(result.ok, false);
   assert.equal(switchProblem(result), 'Your saved reading is too large to change the order. Nothing was changed.');
   assert.equal(storage.getItem(KEY), before);

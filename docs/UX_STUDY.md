@@ -355,10 +355,10 @@ the AAA criterion 2.5.5 both use.
 Recommendation: grow the hit area of the read toggle and the row actions using padding, keeping the
 visual size if the density matters, and add a regression check on the 26 pixel gap
 Backlog item: BL-028
-Current responsive behavior: the read toggle is now 24 by 24 pixels, and 44 by 44 at the narrow
-row breakpoint, with matching allocated grid space and no overlap. The measurements above remain
-the original audit baseline, not the current target size. The current rules are
-`src/styles.css:1280-1283` and `src/styles.css:3160-3161`, sizing both from `src/styles.css:81-82`.
+Current responsive behavior: the read toggle and its grid column use the same target at both
+desktop and phone widths, at least 44 by 44 pixels. The measurements above remain the
+original audit baseline, not the current target size. The current rules are
+`src/styles.css:1281-1284` and `src/styles.css:1250-1253`, sizing both from `src/styles.css:81-82`.
 
 #### UX-A-005: Row actions are invisible until hover, so a touch user cannot see them
 
@@ -379,9 +379,10 @@ Recommendation: reveal the row actions at rest on pointer-coarse devices and bel
 breakpoint, keeping the hover reveal only where a fine pointer is present
 Backlog item: BL-028
 Resolved: all screen sizes now show a visible More actions control, and opening it reveals full text
-labels for every row action. Closed actions take no layout space; hover alone does not reveal them.
+labels for every row action. Commands are built on first open, keeping all titles searchable.
+Closed actions take no layout space; hover alone does not reveal them.
 The responsive presentation is defined at `src/styles.css:1324-1372`, and the disclosure preserves
-keyboard focus and Escape handling at `src/js/views/reading.js:1267-1420`.
+keyboard focus and Escape handling at `src/js/views/reading.js:1267-1299`.
 
 #### UX-A-006: Status messages are announced twice
 

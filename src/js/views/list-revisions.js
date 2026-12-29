@@ -293,7 +293,7 @@ export function createListRevisions({ $, el, getState, activeListId, isCurrent, 
       const restoreOfferFocus = document.activeElement === $('#list-revision-review');
       let result;
       try {
-        result = saveRevision(held.id, held.signature, items);
+        result = await saveRevision(held.id, held.signature, items);
       } catch {
         status('We couldn\'t confirm the list update. Reopen the app to check your list.');
         return;

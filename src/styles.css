@@ -884,6 +884,8 @@ main { min-width: 0; }
 .breadcrumb li { display: flex; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 .breadcrumb li + li::before { content: "/"; content: "/" / ""; margin-right: var(--space-4); color: var(--dim); }
 .breadcrumb a { color: var(--blue); text-underline-offset: .16em; }
+#view-issue .breadcrumb { margin-bottom: var(--space-4); }
+#view-issue .breadcrumb a { display: inline-flex; align-items: center; min-width: var(--target); min-height: var(--target); }
 .breadcrumb [aria-current="page"] { color: var(--text); font-weight: 600; }
 
 .ring { display: flex; align-items: center; gap: var(--space-4); color: var(--muted); font-size: var(--t-caption); font-variant-numeric: tabular-nums; }
@@ -1105,7 +1107,7 @@ kbd { font: inherit; font-size: var(--t-caption); border: var(--stroke-1) solid 
 .tile { display: flex; flex-direction: column; min-width: 0; max-width: 168px; }
 .tile-focus { display: block; margin-bottom: var(--space-3); color: inherit; text-decoration: none; border-radius: var(--radius-md); }
 .tile-read {
-  width: 100%; margin-top: auto; padding: var(--space-3) var(--space-4); border: var(--stroke-1) solid var(--line-2);
+  width: 100%; min-height: var(--target); margin-top: auto; padding: var(--space-3) var(--space-4); border: var(--stroke-1) solid var(--line-2);
   border-radius: var(--radius-md); background: rgb(var(--tint-base) / 5.882%); color: var(--text);
   font: inherit; font-size: var(--t-caption); font-weight: 600;
 }
@@ -1247,8 +1249,8 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 .row-group progress { width: 90px; }
 .row-group.is-done .rg-name { color: var(--read-fg); }
 .row {
-  display: grid; grid-template-columns: 26px 44px minmax(0, 1fr) auto; gap: var(--space-5);
-  align-items: center; padding: var(--space-4) var(--space-4); border-radius: var(--radius-md); border: var(--stroke-1) solid transparent;
+  display: grid; grid-template-columns: var(--target) 44px minmax(0, 1fr) auto; gap: var(--space-5);
+  align-items: center; padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); border: var(--stroke-1) solid transparent;
 }
 .row:hover { background: rgb(var(--tint-base) / 2.745%); border-color: var(--line); }
 /* The row you are on. Selection, not danger, though until `--accent-line` existed it was drawn in
@@ -1267,7 +1269,7 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 
 .row .thumb { position: relative; }
 .row-focus-cover { display: block; border-radius: var(--radius-compact); }
-.row-focus-title { display: inline-block; }
+.row-focus-title { display: flex; align-items: center; width: fit-content; min-width: var(--target); min-height: var(--target); }
 .row img { width: 44px; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-compact); border: var(--stroke-1) solid var(--line); display: block; }
 body.nocovers .row img, .row img[hidden] { display: none; }
 .row .rf {
@@ -1278,7 +1280,7 @@ body.nocovers .row img, .row img[hidden] { display: none; }
 body.nocovers .row .rf, .row .rf.show { display: flex; }
 
 .cb {
-  width: var(--target-min); height: var(--target-min); border-radius: var(--radius-compact); border: var(--stroke-checkbox) solid var(--cb-line);
+  width: var(--target); height: var(--target); border-radius: var(--radius-compact); border: var(--stroke-checkbox) solid var(--cb-line);
   background: none; display: grid; place-items: center; color: var(--on-accent); font-size: var(--t-caption); padding: 0;
 }
 .row.is-read .cb { background: var(--teal); border-color: var(--teal); color: var(--bg); }
@@ -1291,24 +1293,23 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    the editor shows all of it. `text-align: left` is set because a button centres by default and
    a centred paragraph of prose reads as a label rather than as the reader's own writing. */
 .rnote {
-  margin-top: var(--space-2); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
+  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-width: var(--target); min-height: var(--target);
   color: var(--muted); font: inherit; font-size: var(--t-caption); text-align: left; cursor: pointer;
   max-width: 60ch; white-space: pre-wrap;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  display: -webkit-inline-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; vertical-align: middle;
 }
 .rnote:hover { color: var(--text); }
 .rnote.has-note { color: var(--text); border-left: var(--stroke-2) solid var(--line-2); padding-left: var(--space-4); }
-/* Rating from the list sits under the note in the note's own quiet register, so a row gains a line of
-   text rather than a second button outline. `display: flex` puts it on its own line below the note
-   whether or not a note is clamped beside it. */
+/* Let the two prompts share a line so larger targets don't add a row of empty space per comic. */
 .rrate {
-  display: flex; gap: var(--space-2); align-items: center; width: fit-content;
-  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
+  display: inline-flex; gap: var(--space-2); align-items: center; width: fit-content; vertical-align: middle;
+  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target);
   color: var(--muted); font: inherit; font-size: var(--t-caption); cursor: pointer;
 }
 .rrate:hover { color: var(--text); }
 .rrate.is-rated { color: var(--text); font-variant-numeric: tabular-nums; }
 .rrate:disabled { cursor: default; color: var(--muted); }
+.rnote + .rrate { margin-inline-start: var(--space-5); }
 
 .list-note {
   margin: 0 0 var(--space-6); padding: var(--space-4) var(--space-5); border-left: var(--stroke-2) solid var(--line);
@@ -2829,6 +2830,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 
 /* The expanded command group owns the edge; individual commands gain weight only when reached.
    Their names, tab order and confirmations do not depend on the disclosure's presentation. */
+.list-tools .quiet, .completion-wrapup .quiet { min-height: var(--target); min-width: var(--target); }
 .list-tools .quiet { border-color: transparent; padding: var(--space-3) var(--space-4); }
 .list-tools .quiet:hover, .list-tools .quiet:focus-visible { border-color: var(--line-2); }
 .list-tools .quiet-danger:hover { border-color: rgb(var(--red-line) / 40%); }
@@ -3157,8 +3159,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .row-info .badge { max-width: 100%; white-space: normal; }
 .row-actions > .ract { gap: var(--space-4); }
 @media (max-width: 700px) {
-  .row { grid-template-columns: var(--target) 44px minmax(0, 1fr) auto; }
-  .row .cb { width: var(--target); height: var(--target); }
+  .row { row-gap: var(--space-3); }
   .row-info, .row-actions { grid-column: 1 / -1; }
   .row-actions { justify-self: stretch; min-width: 0; }
   .row-actions > .ract { flex-wrap: wrap; }

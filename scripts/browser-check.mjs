@@ -5655,6 +5655,7 @@ const SCENARIOS = [
       const gapActions = await page.$$eval('#rows .row', (nodes) => nodes
         .filter((node) => Number(node.querySelector('.rt')?.dataset.issueId) < 0)
         .map((node) => {
+          node.querySelector('.row-actions-toggle').click();
           const button = node.querySelector('.ract button[data-act="open"]:not([hidden])');
           return {
             position: nodes.indexOf(node) + 1,
@@ -10651,6 +10652,7 @@ const SCENARIOS = [
         JSON.stringify({ noticeBefore, noticeAfter, noticeReturned }));
 
       // The second issue has no digitalId. It must still open synchronously, the same way.
+      await revealReadingControl(page, 'button.mini[data-act="open"][data-key="900002"]');
       await page.evaluate(() => {
         window.__opened = [];
         const btn = document.querySelector('button.mini[data-act="open"][data-key="900002"]');
@@ -12786,6 +12788,12 @@ const SCENARIOS = [
         link.click();
       });
       await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
+      for (const width of [390, 1280]) {
+        await page.setViewport({ width, height: 900 });
+        const rect = await page.$eval('#view-issue .breadcrumb a', (link) => link.getBoundingClientRect().toJSON());
+        t.check(`${width}: Home in the comic breadcrumb has a full touch target`,
+          rect.width >= 44 && rect.height >= 44, JSON.stringify(rect));
+      }
       const focused = await page.evaluate(() => ({
         hash: location.hash,
         title: document.querySelector('#issue-focus-h')?.textContent.trim(),
@@ -13438,6 +13446,7 @@ const SCENARIOS = [
       await openFullOrder(page);
       for (const id of ids) {
         const selector = `#rows button[data-act="remove"][data-key="${id}"]`;
+        await revealReadingControl(page, selector);
         await page.focus(selector);
         await click(page, selector);
       }
@@ -14642,7 +14651,7 @@ const SCENARIOS = [
         reference.wrap.join('/') === '24/32/48/32'
         && reference.rail.join('/') === '12/12/16/12'
         && reference.row.gap === 12
-        && reference.row.padding.join('/') === '8/8/8/8'
+        && reference.row.padding.join('/') === '4/8/4/8'
         && reference.button.join('/') === '12/24/12/24'
         && reference.card.join('/') === '16/16/16/16',
         JSON.stringify(reference));
@@ -17871,6 +17880,107 @@ SCENARIOS.push({
 });
 
 SCENARIOS.push({
+  id: 'large-library-offline',
+  title: 'a library larger than local storage reopens with exact saved details after clearing the response cache',
+  async run(page, t) {
+    const orders = [...ACTUAL_CATALOG.lists].sort((a, b) => b.count - a.count).slice(0, 25);
+    await open(page, '/#/data');
+    const measured = await page.evaluate(async (orders) => {
+      const model = await import('./js/lib/model.js');
+      const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+      const { Store, KEY } = await import('./js/storage.js');
+      const { captureCompleteBackup } = await import('./js/lib/completeBackup.js');
+      const { ResponseCache } = await import('./js/cache.js');
+      let state = model.createEmptyState();
+      for (const { id, name, description, file } of orders) {
+        const order = await (await fetch(`./data/${file}`)).json();
+        state = model.createList(state, { name, id, catalogId: id, description });
+        state = model.addIssuesToList(state, id, order.items.map((item) => ({ ...item, source: 'curated' }))).state;
+      }
+      const storage = createReadingStorage(localStorage);
+      const store = new Store({ storage });
+      store.load();
+      const initial = await store.updatePrepared(() => state);
+      if (!initial.ok) throw new Error(initial.error);
+      const first = state.lists[orders[0].id].itemIds[0];
+      const started = performance.now();
+      store.update((s) => model.markRead(s, first, true, 1234));
+      const elapsed = performance.now() - started;
+      if (!store.lastUpdateOk) throw new Error(store.lastError);
+      const captured = await captureCompleteBackup({ storage });
+      const reader = captured.backup.components.reader;
+      const old = new Store({ storage: localStorage });
+      old.load();
+      const cleared = await new ResponseCache({ baseUrl: 'https://example.test' }).clear();
+      localStorage.setItem('mrt.settings', JSON.stringify({ covers: false }));
+      return {
+        first, title: state.issues[first].title, chars: localStorage.getItem(KEY).length,
+        bytes: new Blob([captured.text]).size, exact: JSON.stringify(reader.issues) === JSON.stringify(state.issues),
+        count: Object.keys(reader.issues).length, elapsed, cleared, downgradeBlocked: old.blocked,
+      };
+    }, orders);
+    t.check('25 orders exceed the old file and storage limits but still have complete portable details',
+      measured.exact && measured.bytes > 8 * 1024 * 1024 && measured.chars < 1024 * 1024
+        && measured.downgradeBlocked && measured.cleared, JSON.stringify(measured));
+    await openFresh(page, `/#/read/${orders[0].id}`);
+    await page.waitForSelector('#view-read:not([hidden])');
+    await page.setViewport({ width: 390, height: 844 });
+    await page.emulateCPUThrottling(4);
+    const rows = await page.evaluate(async (first) => {
+      const start = performance.now();
+      document.querySelector('#full').open = true;
+      await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      return {
+        ms: performance.now() - start, count: document.querySelectorAll('#rows .row').length,
+        nodes: document.querySelectorAll('#rows *').length, unused: document.querySelectorAll('#rows .ract *').length,
+        title: document.querySelector(`#rows .rt[data-issue-id="${first}"]`)?.textContent.trim(),
+        read: JSON.parse(localStorage.getItem('mrt.state.v2')).read[first],
+      };
+    }, measured.first);
+    await page.emulateCPUThrottling(1);
+    t.check('the longest order exposes all titles without the closed action contents, preserving the checkmark',
+      rows.count === orders[0].count && rows.unused === 0 && rows.title === measured.title && rows.read === 1234,
+      JSON.stringify(rows));
+    console.log('Large library:', JSON.stringify({ ...measured, rows }));
+    const result = await page.evaluate(async () => {
+      const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+      const { Store, KEY } = await import('./js/storage.js');
+      const { exportBackup, createEmptyState } = await import('./js/lib/model.js');
+      const storage = createReadingStorage(localStorage);
+      await storage.open();
+      const store = new Store({ storage });
+      store.load();
+      const before = storage.getItem(KEY);
+      const empty = JSON.stringify(exportBackup(createEmptyState()));
+      const restored = await store.restorePrepared(empty, store.captureRestore());
+      const fresh = createReadingStorage(localStorage);
+      await fresh.open();
+      const reopened = new Store({ storage: fresh });
+      reopened.load();
+      const expected = reopened.captureRestore();
+      const undo = await reopened.restorePrepared(expected.snapshot, expected, true);
+      const exact = JSON.stringify(reopened.state.issues) === JSON.stringify(JSON.parse(before).issues);
+      const raw = localStorage.getItem(KEY);
+      await new Promise((resolve, reject) => {
+        const deletion = indexedDB.deleteDatabase('mrt-saved-details-v1');
+        deletion.onsuccess = resolve;
+        deletion.onerror = () => reject(deletion.error);
+        deletion.onblocked = () => reject(new Error('Details database still open'));
+      });
+      return { restored: restored.ok, undo: undo.ok, kept: expected.snapshot === before, exact, raw };
+    });
+    t.check('a large saved copy survives closure of the original store and restores every saved comic',
+      result.restored && result.undo && result.kept && result.exact);
+    await openFresh(page, '/#/data');
+    await page.waitForSelector('#reader-save-paused:not([hidden])');
+    t.check('a missing database pauses saving, preserves the main value and refuses an empty file export',
+      await page.evaluate((prior) => document.querySelector('#btn-export-json').disabled
+        && document.querySelector('#reader-save-paused').textContent.includes('saved comic details')
+        && localStorage.getItem('mrt.state.v2') === prior, result.raw));
+  },
+});
+
+SCENARIOS.push({
   id: 'issue-443-row-actions',
   title: 'Reading List rows and first/last actions remain unobscured at narrow and desktop sizes',
   async run(page, t) {
@@ -17892,6 +18002,26 @@ SCENARIOS.push({
     t.check('the reproduction has all 20 House of M issues with covers off',
       await page.evaluate(() => document.querySelectorAll('#rows .row').length === 20
         && document.body.classList.contains('nocovers')));
+    t.check('closed rows expose every title but build no unused command groups',
+      await page.evaluate(() => document.querySelectorAll('#rows .row-focus-title').length === 20
+        && document.querySelectorAll('#rows .ract:empty').length === 20));
+    for (const width of [1280, 390]) {
+      await page.setViewport({ width, height: 900 });
+      const small = await page.evaluate(() => {
+        const options = document.querySelector('#list-actions');
+        options.open = true;
+        const selectors = '#rows .row:first-child :is(.cb,.rt,.rnote,.rrate), .list-tools .quiet, #shelf .tile-read';
+        const targets = [...document.querySelectorAll(selectors)].filter((node) => node.checkVisibility());
+        const short = targets.filter((node) => {
+          const rect = node.getBoundingClientRect();
+          return rect.width < 44 || rect.height < 44;
+        }).map((node) => node.id || node.className);
+        options.open = false;
+        return { short, count: targets.length };
+      });
+      t.check(`${width}: visible row, list and upcoming comic controls have 44px targets`,
+        small.count >= 9 && small.short.length === 0, JSON.stringify(small));
+    }
     const savedState = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
     // Observe real trusted activation at capture, without launching external sites or mutating
     // progress. This scenario owns layout and targeting; existing journeys own action semantics.
@@ -19853,6 +19983,7 @@ SCENARIOS.push({
       await page.evaluate(() => {
         window.__opened = [];
         for (const issueId of [20751, 20752]) {
+          document.querySelector(`.row-actions-toggle[data-key="${issueId}"]`).click();
           const button = document.querySelector(`button.mini[data-act="open"][data-key="${issueId}"]`);
           if (!button) throw new Error(`missing Read button for ${issueId}`);
           window.__dispatching = true;
@@ -19915,6 +20046,13 @@ async function openFresh(page, path) {
 // not clickable while it is perfectly present and wired. Dispatching the click from inside the
 // page is what the app's own handlers see anyway.
 async function revealReadingControl(page, selector) {
+  if ((selector.startsWith('#rows ') || selector.startsWith('button.mini['))
+    && /\[data-act="(?:open|info|up|down|defer|remove|reading-options)"\]/.test(selector)) {
+    const key = selector.match(/\[data-key="-?\d+"\]/)?.[0];
+    const toggle = key ? `#rows .row-actions-toggle${key}` : `${selector.split(' .ract')[0].split(' [data-act=')[0]} .row-actions-toggle`;
+    await page.waitForSelector(toggle);
+    await page.$eval(toggle, (button) => { if (button.getAttribute('aria-expanded') !== 'true') button.click(); });
+  }
   await page.waitForSelector(selector, { timeout: 15000 });
   await page.evaluate((s) => {
     const target = document.querySelector(s);
@@ -24655,8 +24793,11 @@ async function galaRemovalUndo(page, t, kind) {
   const add = '#catalog-results [data-story="list:krakoa-before-fall-of-the-house-of-x"] [data-act="import"]';
   await page.waitForSelector(add);
   await click(page, add);
-  await page.waitForFunction(() => Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
-    .some((list) => list.catalogId === 'krakoa-before-fall-of-the-house-of-x'));
+  await page.waitForFunction(() => {
+    const { lists, active } = JSON.parse(localStorage.getItem('mrt.state.v2'));
+    return lists[active]?.catalogId === 'krakoa-before-fall-of-the-house-of-x'
+      && !document.querySelector('#view-read').hidden;
+  });
   const merged = await readState(page);
   t.check(`Gala ${kind} Undo: adding Krakoa settles both source identities while the buffer is held`,
     merged.read[canonical] === saved.read[emma] && !merged.read[emma] && !merged.read[hope]
