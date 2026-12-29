@@ -31,7 +31,7 @@ import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/re
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
 import { paintGlance } from '../lib/progressGlance.js';
-import { homeButton, visitButton } from './shared/catalog-presentation.js';
+import { characterPageButtons, homeButton, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import { positionProviders } from '../lib/libraryLinks.js';
@@ -269,8 +269,8 @@ export function createReadingView({
     const description = $('#order-desc-text');
     const source = $('#order-source');
     const visit = $('#order-visit');
-    const showVisit = (button) => {
-      visit.replaceChildren(...(button ? [button] : []));
+    const showVisit = (button, ...pages) => {
+      visit.replaceChildren(...(button ? [button, ...pages] : []));
       visit.hidden = !button;
     };
     const changed = aboutListId !== list?.id || aboutCatalogId !== list?.catalogId;
@@ -333,7 +333,7 @@ export function createReadingView({
         ...(entry.universeIds?.length ? listUniverseLines(entry) : []),
       ].filter(Boolean) : [];
       source.replaceChildren(...content);
-      showVisit(visitButton(el, entry, createIcon));
+      showVisit(visitButton(el, entry, createIcon), ...characterPageButtons(el, entry, createIcon));
       aboutHasSource = content.length > 0;
       const part = entry?.sectionalPart ?? entry?.readElsewherePart ?? entry?.relatedGuidePart ?? null;
       const hosts = entry?.hostDividerPart ?? null;

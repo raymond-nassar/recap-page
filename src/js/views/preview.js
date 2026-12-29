@@ -8,7 +8,7 @@ import { labelledName } from '../lib/accname.js';
 import { isRead } from '../lib/model.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { isIosApp } from '../lib/platform.js';
-import { addContent, visitButton } from './shared/catalog-presentation.js';
+import { addContent, characterPageButtons, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import {
@@ -338,7 +338,7 @@ export function createPreviewView({
       ...(list.universeIds?.length ? presentation.listUniverseLines(list) : []),
     ].filter(Boolean);
     nodes.source.replaceChildren(...source);
-    nodes.visit?.replaceChildren(visitButton(el, list, createIcon));
+    nodes.visit?.replaceChildren(visitButton(el, list, createIcon), ...characterPageButtons(el, list, createIcon));
     if (nodes.about) nodes.about.hidden = !list.description && !source.length;
     paintAdd(list);
     const offline = elements().offline;

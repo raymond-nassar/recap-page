@@ -2457,8 +2457,10 @@ async function readingAccessibility(page, result, id) {
   await page.focus('#order-name');
   const controls = ['#hero-title-link', ...result.controls.map((control) => control.selector)];
   const phone = await page.evaluate(() => matchMedia('(max-width: 700px)').matches);
-  // The visit button follows the list's introduction, ahead of About, on every Reading List.
-  const visit = await page.$eval('#order-visit', (node) => !node.hidden && node.querySelector('a') ? ['#order-visit a'] : []);
+  // The visit button follows the list's introduction, ahead of About, on every Reading List, and any
+  // character page links follow it in the same row.
+  const visit = await page.$eval('#order-visit', (node) => (node.hidden ? []
+    : [...node.querySelectorAll(':scope > a')].map((_, at) => `#order-visit > a:nth-child(${at + 1})`)));
   const aboutLinks = await page.evaluate(() => ['#order-source a']
     .filter((selector) => document.querySelector(selector)?.checkVisibility()));
   check(await page.$$eval('#order-desc .app-link-credit', (nodes) => nodes.length === 0),

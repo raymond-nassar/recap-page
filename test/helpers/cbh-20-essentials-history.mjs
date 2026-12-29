@@ -4,6 +4,7 @@ import { copyFileSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFile
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { withoutCharacterPages } from './character-pages-history.mjs';
 
 // On 2026-12-29 the owner extended four Modern Timeline stops with comics from Comic Book Herald's
 // 20 Essential Marvel Comics Since Secret Wars article and credited that article on the lists it
@@ -136,7 +137,7 @@ export function withoutCbh20Credit(entry) {
 
 const CARD_MOVED = ['count', 'updatedAt', 'picksSource', 'description', 'writers'];
 export function beforeCbh20CatalogEntry(later) {
-  const entry = withoutCbh20Credit(later);
+  const entry = withoutCbh20Credit(withoutCharacterPages(later));
   if (!EXTENSIONS.has(entry.id)) return entry;
   const prior = base().catalog.get(entry.id);
   if (entry.count === prior.count && !Object.hasOwn(entry, 'picksSource')) return entry;

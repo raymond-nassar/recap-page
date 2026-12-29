@@ -12,6 +12,7 @@ import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
 import { readElsewherePart, relatedGuidePart, sectionalCatalogGroups } from './sectionalGuide.js';
 import { hostDividerPart } from './hostDividers.js';
+import { characterPagesOf } from './characterPages.js';
 import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
@@ -335,6 +336,7 @@ function normalizeEntry(raw, invalid = () => {}) {
     ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
     ...(recommendedByEntries(raw.recommendedBy).length
       ? { recommendedBy: recommendedByEntries(raw.recommendedBy) } : {}),
+    ...(characterPagesOf(raw).length ? { characterPages: characterPagesOf(raw) } : {}),
     ...(Object.hasOwn(raw, 'sourceCredits') ? { sourceCredits: copySourceCredits(raw.sourceCredits) } : {}),
     ...(Object.hasOwn(raw, 'readingNote') ? { readingNote: raw.readingNote } : {}),
     sourceSection: str(raw.sourceSection),
