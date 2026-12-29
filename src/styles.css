@@ -2984,8 +2984,9 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 }
 
 /* The expanded command group owns the edge; individual commands gain weight only when reached.
-   Their names, tab order and confirmations do not depend on the disclosure's presentation. */
-.list-tools .quiet, .completion-wrapup .quiet { min-height: var(--target); min-width: var(--target); }
+   Their names, tab order and confirmations do not depend on the disclosure's presentation. The floor
+   is one class: at two it outranked the Android touch rule and held these commands at 44px, not 48. */
+:where(.list-tools, .completion-wrapup) .quiet { min-height: var(--target); min-width: var(--target); }
 .list-tools .quiet { border-color: transparent; padding: var(--space-3) var(--space-4); }
 .list-tools .quiet:hover, .list-tools .quiet:focus-visible { border-color: var(--line-2); }
 .list-tools .quiet-danger:hover { border-color: rgb(var(--red-line) / 40%); }
