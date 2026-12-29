@@ -4479,6 +4479,8 @@ async function homeContinueCheck(page, label, viewport) {
       heading: box(document.querySelector('#home-h')), toggle: box(document.querySelector('#home-updates-toggle')),
       panel: document.querySelector('#home-updates').open ? box(document.querySelector('#home-updates-panel')) : null,
       offCenter: Math.round(Math.abs((heading.left + heading.right) / 2 - center) * 10) / 10,
+      offStart: Math.round(Math.abs(heading.left - (headBox.left + parseFloat(headStyle.paddingLeft))) * 10) / 10,
+      leftAligned: matchMedia('(min-width: 721px)').matches,
       width: document.documentElement.clientWidth,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
       focus: document.activeElement?.id || null,
@@ -4515,8 +4517,12 @@ async function homeContinueCheck(page, label, viewport) {
   }
   if (!viewport.desktop) {
     const sameRow = opened.toggle.top < opened.heading.bottom && opened.toggle.bottom > opened.heading.top;
-    check((viewport.oneRow ? sameRow : !sameRow && opened.toggle.top >= opened.heading.bottom) && opened.offCenter <= 1,
-      `${name}: What's new stays ${viewport.oneRow ? 'beside' : 'under'} the centered wordmark ${JSON.stringify(opened)}`);
+    // From 721px the wordmark starts at the content's left edge (owner, 2026-12-28); narrower, and in
+    // the landscape phone's single row, where it sits between the menu and What's new, it is centered.
+    const leftAligned = opened.leftAligned && !viewport.oneRow;
+    const placed = leftAligned ? opened.offStart <= 1 : opened.offCenter <= 1;
+    check((viewport.oneRow ? sameRow : !sameRow && opened.toggle.top >= opened.heading.bottom) && placed,
+      `${name}: What's new stays ${viewport.oneRow ? 'beside' : 'under'} the ${leftAligned ? 'left-aligned' : 'centered'} wordmark ${JSON.stringify(opened)}`);
   }
   if (viewport.oneRow) {
     // What's new opens where it is, as the Windows panel below it, instead of jumping to a row of its
@@ -5009,8 +5015,8 @@ async function readingActionWrapCheck(page) {
       });
       const [read, done] = measured.buttons;
       const words = [...read.words, ...done.words];
-      check(read.text === expected && read.name?.includes(expected) && done.text === 'Mark read and go next'
-        && words.length === expected.split(' ').length + 'Mark read and go next'.split(' ').length
+      check(read.text === expected && read.name?.includes(expected) && done.text === 'Mark read'
+        && words.length === expected.split(' ').length + 'Mark read'.split(' ').length
         && words.every((word) => word.lines === 1 && word.inside)
         && measured.buttons.every(({ box }) => box.width >= 48 && box.height >= 48
           && box.left >= -1 && box.right <= profile.width + 1)

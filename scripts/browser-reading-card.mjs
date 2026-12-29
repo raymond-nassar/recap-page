@@ -840,7 +840,7 @@ function heroActions(page) {
 
 export const readingCardStack = {
   id: 'reading-card-stack',
-  title: 'on a narrow phone Open in Marvel app and Mark read and go next each take one full-width line',
+  title: 'on a narrow phone Open in Marvel app and Mark read each take one full-width line',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -869,7 +869,7 @@ export const readingCardStack = {
         t.check(`${name}: each action is one line tall`, m.read.lines === 1 && m.done.lines === 1, JSON.stringify(m));
       }
       if (!pass.text && pass.width < 500) {
-        t.check(`${name}: Mark read and go next opens above the bottom bar`,
+        t.check(`${name}: Mark read opens above the bottom bar`,
           m.scrollY === 0 && m.done.bottom <= m.fold, JSON.stringify(m));
       }
       if (pass.forced) {

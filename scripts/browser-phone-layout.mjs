@@ -1240,12 +1240,13 @@ function referenceFile(ref, path) {
   return referenceFiles.get(key);
 }
 
-// The card was centered for phones only (#1175). Above 620px every layer must still render main's card
-// before #1178, so the reference is that commit's stylesheets and action classes swapped into the same page.
-const MAIN_BEFORE_CARD = '4f6453e296ce15437c1ebd06be92ffef84f084ba';
-const PHONE_CARD = 'a595e4090783e9a56ab329a4b36a306f2737f1b4';
-// #1601: at 375 x 667 the old iOS line-height pushed Find 36.59px behind the bottom bar.
-const IOS_PHONE_CARD = '9886626b404145b1c283515bb4706d5737da8cfa';
+// The reference is a commit's stylesheets and action classes swapped into the same page. Until
+// reading-journey item 1 (owner, 2026-12-28) the wide card was pinned to main before #1178 and the phone
+// cards to a595e409 and, for iOS, 9886626b. That item restyles the populated card at every width (the
+// next comic at the subtitle size) and on phones (padding and actions sharing a row), so every profile
+// moved: the card went from 294 to 287px tall at 820 x 1180 and from 648 to 538px at 360 x 800. Every
+// layer now has to keep the card that commit shipped.
+const HOME_CARD = 'f4b36d1af1b760c8946804dd0723803cbff1a0ee';
 
 async function measureContinueCard(page) {
   await settle(page);
@@ -1339,23 +1340,23 @@ function sameCard(now, then) {
 }
 
 const wideCardProfiles = [
-  { width: 1280, height: 900, platform: 'desktop', ref: MAIN_BEFORE_CARD },
-  { width: 820, height: 1180, platform: 'desktop', ref: MAIN_BEFORE_CARD },
-  { width: 844, height: 390, platform: 'desktop', ref: MAIN_BEFORE_CARD },
-  { width: 820, height: 1180, platform: 'ios', ref: MAIN_BEFORE_CARD },
-  { width: 844, height: 390, platform: 'ios', ref: MAIN_BEFORE_CARD },
-  { width: 820, height: 1180, platform: 'android', ref: MAIN_BEFORE_CARD },
-  { width: 844, height: 390, platform: 'android', ref: MAIN_BEFORE_CARD },
-  { width: 393, height: 852, platform: 'ios', ref: IOS_PHONE_CARD },
-  { width: 360, height: 800, platform: 'android', ref: PHONE_CARD },
-  // A short phone landscape keeps a595's side-by-side card and its Done bar, and so does split screen.
-  { width: 592, height: 360, platform: 'android', ref: PHONE_CARD },
-  { width: 400, height: 480, platform: 'android', ref: PHONE_CARD },
+  { width: 1280, height: 900, platform: 'desktop', ref: HOME_CARD },
+  { width: 820, height: 1180, platform: 'desktop', ref: HOME_CARD },
+  { width: 844, height: 390, platform: 'desktop', ref: HOME_CARD },
+  { width: 820, height: 1180, platform: 'ios', ref: HOME_CARD },
+  { width: 844, height: 390, platform: 'ios', ref: HOME_CARD },
+  { width: 820, height: 1180, platform: 'android', ref: HOME_CARD },
+  { width: 844, height: 390, platform: 'android', ref: HOME_CARD },
+  { width: 393, height: 852, platform: 'ios', ref: HOME_CARD },
+  { width: 360, height: 800, platform: 'android', ref: HOME_CARD },
+  // A short phone landscape keeps the side-by-side card and its Done bar, and so does split screen.
+  { width: 592, height: 360, platform: 'android', ref: HOME_CARD },
+  { width: 400, height: 480, platform: 'android', ref: HOME_CARD },
 ];
 
 export const continueWideMatchesMain = {
   id: 'continue-wide-matches-main',
-  title: 'Continue keeps main\'s card above 620px on every layer and the phone card at 620px and below',
+  title: 'Continue keeps the approved card on every layer, wide and phone',
   async run(page, t, selected) {
     const androidOnly = selected?.every((profile) => profile.platform === 'android');
     const chosen = androidOnly ? wideCardProfiles.filter((profile) => profile.platform === 'android') : wideCardProfiles;
@@ -1366,9 +1367,6 @@ export const continueWideMatchesMain = {
       const now = await measureContinueCard(page);
       const swaps = await applyReferenceCard(page, profile.ref);
       const then = await measureContinueCard(page);
-      // The desktop gap above the card deliberately differs from main's, which moves the in-flow
-      // confirmation by that gap, so the Done bar is compared only against the phone reference.
-      if (profile.ref === MAIN_BEFORE_CARD) delete then.boxes['done-result'];
       const drift = sameCard(now, then);
       checked(t, `${label}: Continue card geometry and action styling match ${profile.ref.slice(0, 8)}`,
         swaps.length > 0 && drift.length === 0, { swaps, drift });
@@ -1470,7 +1468,7 @@ async function guidePillContrast(page, mode) {
 
 export const guideLinkPill = {
   id: 'guide-link-pill',
-  title: 'The New to comics? button stays readable, sized and unwrapped mid-word, and the Library guide link stays a pill',
+  title: 'The New to comics? button stays readable, sized and unwrapped mid-word, and the Library guide link is a target-sized text link',
   async run(page, t, selected) {
     const androidOnly = selected?.every((profile) => profile.platform === 'android');
     const chosen = androidOnly ? guidePillProfiles.filter((profile) => profile.platform === 'android') : guidePillProfiles;
@@ -1491,7 +1489,8 @@ export const guideLinkPill = {
           const box = node.getBoundingClientRect();
           return { id: node.closest('section')?.id, want, background: css.backgroundColor, color: css.color,
             border: css.borderTopColor, borderWidth: css.borderTopWidth, radius: parseFloat(css.borderTopLeftRadius),
-            underline: css.textDecorationLine, height: box.height, rendered: box.height > 0, name: node.textContent.trim() };
+            underline: css.textDecorationLine, height: box.height, rendered: box.height > 0, name: node.textContent.trim(),
+            forced: matchMedia('(forced-colors: active)').matches };
         });
       });
       const target = profile.platform === 'android' ? 48 : 44;
@@ -1505,11 +1504,27 @@ export const guideLinkPill = {
       });
       checked(t, `${label}: the guide button includes a visible forward arrow inside the same link`,
         cue.href?.endsWith('#arrow-right') && cue.width > 0 && cue.right <= cue.inside, cue);
-      checked(t, `${label}: the empty Library guide link is an accent-tint pill without underline`,
+      // Forced colors replaces the author colors with the system's LinkText, so only the shape is compared there.
+      checked(t, `${label}: the empty Library guide link is a plain underlined accent link, target-sized without a fill or border`,
         style.length === 1 && style[0].id === 'library-empty'
-        && style.every((link) => link.background === link.want.background && link.color === link.want.color
-          && link.border === link.want.border && link.borderWidth === '1px' && link.radius >= 999 && link.underline === 'none')
+        && style.every((link) => (link.forced || (link.background === 'rgba(0, 0, 0, 0)' && link.color === link.want.color))
+          && link.borderWidth === '0px' && link.underline.includes('underline'))
         && style.filter((link) => link.rendered).every((link) => link.height >= target), style);
+      // The fixture keeps saved lists, so the empty Library is shown for the measurement and hidden again.
+      await open(page, 'library');
+      const shown = await page.evaluate(() => {
+        const empty = document.querySelector('#library-empty');
+        const wasHidden = empty.hidden;
+        empty.hidden = false;
+        const link = empty.querySelector('a.home-guide-link').getBoundingClientRect();
+        empty.hidden = wasHidden;
+        return { height: link.height, width: link.width };
+      });
+      checked(t, `${label}: the empty Library guide link keeps the ${target}px tap height as a text link`,
+        shown.height >= target && shown.width > 0, { ...shown, target });
+      await open(page, 'home');
+      await page.$eval('#home-new-reader', (node) => node.scrollIntoView({ block: 'center' }));
+      await settle(page);
       const contrast = [await guidePillContrast(page, 'rest')];
       if (profile.platform === 'desktop') contrast.push(await guidePillContrast(page, 'hover'), await guidePillContrast(page, 'focus'));
       console.log(`GUIDE-PILL-CONTRAST ${JSON.stringify({ ...profile, theme, contrast })}`);

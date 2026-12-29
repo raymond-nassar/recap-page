@@ -229,7 +229,7 @@ test('UX-05 Done is named by its visible label and carries no repeated descripti
   const cta = html.match(/<div class="cta" id="hero-primary-actions"[^>]*>[\s\S]*?<\/div>/)[0];
   const done = cta.match(/(<button[^>]*id="btn-hero-done"[^>]*>)([\s\S]*?)<\/button>/);
   assert.ok(done, 'Done is gone from the hero command group');
-  assert.equal(done[2].trim(), 'Mark read and go next', 'the visible label changed');
+  assert.equal(done[2].trim(), 'Mark read', 'the visible label changed');
   assert.doesNotMatch(done[1], /aria-describedby/, 'Done still points at a description');
   assert.doesNotMatch(html, /id="hero-done-help"/, 'the hidden description is still in the page');
   assert.ok(done[1].includes('data-tooltip="Keyboard shortcut: D"'), 'the visual tooltip changed');

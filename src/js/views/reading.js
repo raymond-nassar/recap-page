@@ -26,7 +26,7 @@ import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { labelledName, shownName } from '../lib/accname.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
-import { issuePresentation } from '../lib/issueFocus.js';
+import { echoesTitle, issuePresentation } from '../lib/issueFocus.js';
 import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/readingFilters.js';
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
@@ -814,6 +814,7 @@ export function createReadingView({
     refreshHeroReader(issue);
 
     $('#hero-by').textContent = presentation.byline;
+    $('#hero-by').hidden = echoesTitle(presentation.byline, issue.title);
     $('#hero-desc').hidden = !presentation.description;
     $('#hero-desc').textContent = presentation.description;
     const cardFacts = presentation.facts.filter((item) => !item.detailsOnly);
