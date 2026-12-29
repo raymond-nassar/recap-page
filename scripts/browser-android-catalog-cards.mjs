@@ -511,6 +511,12 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
     await route(page, 'data');
     if (await page.$eval('#opt-covers', (node) => node.checked) !== covers) await click(page, '#opt-covers');
     await route(page, 'catalog');
+    // The setup guide waits behind a closed "Earlier stories (optional)" summary on the Modern
+    // Timeline (owner, 2026-12-29), so a reader opens it before its card is on screen.
+    await page.evaluate(() => {
+      const disclosure = document.querySelector('#modern-timeline-feature .setup-guide-disclosure');
+      if (disclosure) disclosure.open = true;
+    });
     for (const entry of cases) {
       await page.waitForSelector(entry.selector, { visible: true });
       if (covers && catalogCoverUrl(entry.list)) {
@@ -620,10 +626,8 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
       const sourceName = entry.compactSource
         ? `Source of ${entry.list.name}: ${entry.compactSource}` : sourceLabel(entry.list);
       const expected = [
-        ...(entry.position ? [
-          ['StaticText', 'YOU ARE HERE'],
-          ['StaticText', `${entry.position.completed} of ${entry.position.total} ${entry.position.total === 1 ? 'timeline stop' : 'timeline stops'} complete`],
-        ] : []),
+        // The whole timeline's count sits under the page heading, not on the card (owner, 2026-12-29).
+        ...(entry.position ? [['StaticText', 'YOU ARE HERE']] : []),
         ['heading', preview], ['button', preview], ['StaticText', description], ['StaticText', metadata],
         ...(creditsOnlyOwnSite(entry.list) ? [] : [[entry.compactSource ? 'link' : 'StaticText', sourceName]]),
         ['button', labelledName('Add to library', entry.list.name)],
@@ -946,6 +950,11 @@ export async function catalogCardReadability({
   );
   if (profile.id === 'M12') selectors.push(selectorFor('ultimate-spider-man-reading-order'));
   const evidence = [];
+  // Opens the closed "Earlier stories (optional)" summary so the setup card can be measured.
+  await page.evaluate(() => {
+    const disclosure = document.querySelector('#modern-timeline-feature .setup-guide-disclosure');
+    if (disclosure) disclosure.open = true;
+  });
   for (const selector of selectors) {
     await page.waitForSelector(selector);
     const item = await geometry(page, selector);
