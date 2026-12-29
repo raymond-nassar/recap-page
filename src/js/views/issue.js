@@ -19,6 +19,7 @@ export function createIssueView({
   fact,
   getApi,
   getState,
+  otherGuides,
   loadCatalog,
   loadOrder,
   onRead,
@@ -56,6 +57,7 @@ export function createIssueView({
     }
     currentResult = result;
     onReaderContext(result?.issue ? result : null);
+    otherGuides?.show(issue, editionCatalogId(result?.context));
     const retryable = !issue && activeRoute?.issueId > 0 && result?.failure === 'transient';
     const restoreFocus = !retryable && nodes.retry.ownerDocument?.activeElement === nodes.retry;
     nodes.retry.hidden = !retryable;
@@ -138,6 +140,7 @@ export function createIssueView({
     currentResult = null;
     savedReference = null;
     onReaderContext(null);
+    otherGuides?.show(null);
     const nodes = elements();
     nodes.savedActions.hidden = true;
     nodes.card.hidden = true;
@@ -194,6 +197,7 @@ export function createIssueView({
     currentResult = null;
     savedReference = null;
     onReaderContext(null);
+    otherGuides?.show(null);
     elements().retry.hidden = true;
     const nodes = elements();
     nodes.description.textContent = '';

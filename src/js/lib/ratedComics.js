@@ -255,9 +255,10 @@ export function createRatedGuideIndexLoader({
   let result = null;
   let pending = null;
   return {
-    load() {
-      if (result) return Promise.resolve(result);
+    load({ refresh = false } = {}) {
       if (pending) return pending;
+      if (refresh) result = null;
+      if (result) return Promise.resolve(result);
       pending = (async () => {
         let response;
         try {
@@ -275,8 +276,7 @@ export function createRatedGuideIndexLoader({
         }
         result = parseRatedGuideIndex(raw);
         return result;
-      })();
-      pending.catch(() => {}).finally(() => { pending = null; });
+      })().finally(() => { pending = null; });
       return pending;
     },
     get loaded() {

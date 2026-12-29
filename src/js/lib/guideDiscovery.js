@@ -1,5 +1,6 @@
 import { taggedViewer } from './marvelComicsAppUrl.js';
 import { hasMetadata, isRead } from './model.js';
+import { previewRelatedGuideSteps } from './sectionalGuide.js';
 
 export function isExactGuideComic(comic) {
   const id = comic?.issueId;
@@ -24,17 +25,24 @@ export function otherGuidesForComic(comic, index, catalog, { currentGuideId, isS
     .sort(byName);
 }
 
+export class InvalidGuideOrderError extends Error {
+  constructor(guideId, message) {
+    super(message);
+    this.guideId = guideId;
+  }
+}
+
 function guideRows(guide, order) {
   if (order?.id !== guide.id || !Array.isArray(order.items)
     || (order.unresolved !== undefined && !Array.isArray(order.unresolved))) {
-    throw new Error('Invalid guide order');
+    throw new InvalidGuideOrderError(guide.id, 'Invalid guide order');
   }
   const rows = new Map();
   let hasGaps = Boolean(order.unresolved?.length);
   for (const item of order.items) {
     if (!Number.isSafeInteger(item?.issueId) || item.issueId === 0
       || (item.title != null && (typeof item.title !== 'string' || !item.title.trim()))) {
-      throw new Error('Invalid comic in guide order');
+      throw new InvalidGuideOrderError(guide.id, 'Invalid comic in guide order');
     }
     if (!isExactGuideComic(item)) hasGaps = true;
     else if (!rows.has(item.issueId)) rows.set(item.issueId, item);
@@ -43,7 +51,8 @@ function guideRows(guide, order) {
   return {
     rows,
     hasGaps,
-    hasLinkedSections: Boolean(part?.steps.some(({ kind }) => kind === 'elsewhere' || kind === 'guide-link')),
+    hasLinkedSections: previewRelatedGuideSteps(guide.id).length > 0
+      || Boolean(part?.steps.some(({ kind }) => kind === 'elsewhere' || kind === 'guide-link')),
   };
 }
 
