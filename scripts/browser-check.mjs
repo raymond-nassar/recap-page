@@ -25549,7 +25549,7 @@ const progressGlance = await import('./browser-progress-glance.mjs');
 SCENARIOS.push(progressGlance.progressGlance);
 MUTATIONS.push(...progressGlance.progressGlanceMutations);
 const secondReview = await import('./browser-second-review.mjs');
-SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch);
+SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);

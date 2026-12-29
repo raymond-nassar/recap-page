@@ -2613,6 +2613,15 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 .edition-attribution { list-style: none; }
 .preview-foot { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-6); }
 .preview-foot .btn { min-height: var(--target); scroll-margin: var(--space-3); }
+/* On a phone the two foot actions stacked unevenly against the left edge, leaving a strip of empty
+   foot that still covered the list. They now share one row when both labels fit and each takes a
+   full row when one does not, as a longer offline state or larger text makes them (owner-approved
+   second review). The foot went from 142 to 85px at 393px. */
+@media (max-width: 700px) {
+  .preview-foot > :is(#preview-add, #preview-offline) { flex: 1 1 max-content; min-width: 0; }
+  .preview-foot .btn { width: 100%; justify-content: center; padding-inline: var(--space-4); }
+}
+#preview-close { min-height: var(--target); }
 .preview-offline { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
 #preview-add > #preview-secondary { display: contents; }
 .preview > :is(#preview-secondary, #preview-offline) { margin-block: var(--space-4); }

@@ -129,6 +129,72 @@ export const secondReviewSearch = {
   },
 };
 
+// Item 4. On a phone Preview's two foot actions share one row at a 44px minimum and Close is a 44px
+// target; the desktop foot keeps its natural widths.
+export const secondReviewPreview = {
+  id: 'second-review-preview',
+  title: 'Preview puts its two actions on one row on a phone and gives Close a 44px target',
+  async run(page, t) {
+    try {
+      for (const [width, theme] of [[393, 'light'], [393, 'dark'], [393, 'forced'], [1280, 'light']]) {
+        const done = await prepare(page, { width, theme, route: 'add-search', catalog: searchCatalog });
+        await page.waitForSelector('#view-add-search:not([hidden])');
+        await page.$eval('#search-q', (input) => { input.value = 'house of m'; input.dispatchEvent(new Event('input', { bubbles: true })); });
+        await page.waitForSelector('#search-lists-results [data-story="list:house-of-m"] .catalog-card-preview');
+        await page.$eval('#search-lists-results [data-story="list:house-of-m"] .catalog-card-preview', (button) => button.click());
+        await page.waitForFunction(() => document.querySelector('#preview')?.open
+          && document.querySelectorAll('#preview .preview-foot .btn').length >= 2
+          && [...document.querySelectorAll('#preview .preview-foot .btn')].every((button) => button.textContent.trim()));
+        await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        const measure = () => page.evaluate(() => {
+          const rect = (node) => { const r = node.getBoundingClientRect(); return { top: Math.round(r.top), left: r.left, right: r.right, width: r.width, height: r.height }; };
+          const foot = document.querySelector('#preview .preview-foot');
+          return {
+            foot: { ...rect(foot), content: foot.clientWidth - parseFloat(getComputedStyle(foot).paddingLeft) - parseFloat(getComputedStyle(foot).paddingRight) }, dialog: rect(document.querySelector('#preview')),
+            buttons: [...foot.querySelectorAll('.btn')].filter((node) => node.getClientRects().length).map((node) => ({ text: node.textContent.trim(), ...rect(node) })),
+            close: rect(document.querySelector('#preview-close')),
+            overflow: document.querySelector('#preview').scrollWidth - document.querySelector('#preview').clientWidth,
+          };
+        });
+        const label = `${width}px ${theme}`;
+        // This harness has no offline store, so the action first shows its longest state. That state
+        // and its explanation must take full rows rather than squeeze beside Add.
+        const long = await measure();
+        if (width === 393) {
+          t.check(`${label}: a long offline state stacks, each action a full row at least 44px tall`,
+            long.buttons.length === 2 && long.buttons.every((button) => button.height >= 44 && Math.abs(button.width - long.foot.content) <= 1)
+            && long.buttons[0].top !== long.buttons[1].top, JSON.stringify(long.buttons));
+        }
+        // The idle state, the app's own label with no explanation beside it, as most readers see it.
+        await page.evaluate(() => {
+          const action = document.querySelector('#preview-offline [data-act="offline"]');
+          action.textContent = 'Make available offline';
+          action.disabled = false;
+          for (const status of document.querySelectorAll('#preview-offline [role="status"]')) status.textContent = '';
+        });
+        await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        const m = await measure();
+        t.check(`${label}: Close is at least 44px tall`, m.close.height >= 44, JSON.stringify(m.close));
+        t.check(`${label}: every foot action is at least 44px tall`, m.buttons.every((button) => button.height >= 44), JSON.stringify(m.buttons));
+        t.check(`${label}: the two foot actions share one row`, new Set(m.buttons.map((button) => button.top)).size === 1, JSON.stringify(m.buttons));
+        if (width === 393) {
+          t.check(`${label}: the two actions fill the foot between them and the foot is no taller than 100px`,
+            m.buttons.length === 2 && m.foot.height <= 100
+            && Math.abs(m.buttons[1].right - m.buttons[0].left - m.foot.content) <= 1, JSON.stringify(m));
+        } else {
+          t.check(`${label}: the desktop actions keep their natural widths`,
+            m.buttons.reduce((sum, button) => sum + button.width, 0) < m.foot.content / 2, JSON.stringify(m));
+        }
+        t.check(`${label}: nothing in Preview scrolls sideways`, m.overflow <= 0, String(m.overflow));
+        await page.keyboard.press('Escape');
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
 // Items 5 and 6. A phone's three Progress counts are one card, label first and figure last on each
 // row, every series bar starts at the same x, and the unstarted rows draw no badge but still say so.
 export const secondReviewProgress = {
