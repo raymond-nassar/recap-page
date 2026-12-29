@@ -30361,3 +30361,68 @@ main().catch((err) => {
   console.error(`\nThe check itself failed: stage=runner code=${failureCode(err)}`);
   process.exitCode = 1;
 });
+
+// Owner decision, 2026-12-29 (d3=with_on): Genres keeps Genre and Tone in view and puts Library
+// links behind More filters, which says On while a library-links choice narrows the page.
+SCENARIOS.push({
+  id: 'genres-more-filters',
+  title: 'Genres keeps Library links behind More filters, marked On while they narrow the page',
+  async run(page, t) {
+    const client = await page.createCDPSession();
+    const read = () => page.evaluate(() => {
+      const panel = document.querySelector('#genres-more-filters');
+      const summary = panel?.querySelector('summary');
+      const on = document.querySelector('#genres-more-filters-on');
+      const rect = summary?.getBoundingClientRect();
+      const onStyle = on && getComputedStyle(on);
+      const controls = document.querySelector('#view-genres .story-type-controls, #view-genres select')?.getBoundingClientRect();
+      return {
+        open: panel?.open, summary: summary?.innerText.replace(/\s+/g, ' ').trim(), height: rect?.height ?? 0,
+        spoken: summary?.textContent.replace(/\s+/g, ' ').trim(),
+        onShown: Boolean(on && !on.hidden && on.getClientRects().length),
+        onBorder: onStyle ? parseFloat(onStyle.borderTopWidth) : 0,
+        linksInside: Boolean(panel?.contains(document.querySelector('#genres-links'))),
+        pageLinkInside: Boolean(panel?.querySelector('.link-filter-more a')),
+        controlsAbove: Boolean(controls && rect && controls.bottom <= rect.top + 1),
+        pointer: [...document.querySelectorAll('#view-genres p')].some((node) => /choose a genre or tone above/i.test(node.textContent)),
+        overflow: document.documentElement.scrollWidth - innerWidth,
+      };
+    });
+    try {
+      for (const [width, height] of [[1280, 900], [393, 852]]) {
+        await page.setViewport({ width, height });
+        await open(page, '/');
+        await openBrowseCategory(page, 'genres');
+        await page.waitForSelector('#genres-more-filters > summary', { visible: true, timeout: 15000 });
+        for (const theme of ['light', 'dark']) {
+          await page.evaluate((name) => { document.documentElement.dataset.theme = name; }, theme);
+          const closed = await read();
+          t.check(`${width} ${theme}: More filters starts closed below Genre and Tone, holding Library links and their page link`,
+            closed.open === false && closed.summary === 'More filters' && !closed.onShown
+            && closed.linksInside && closed.pageLinkInside && closed.controlsAbove
+            && closed.height >= 44 && !closed.pointer && closed.overflow <= 0, JSON.stringify(closed));
+        }
+        await page.$eval('#genres-more-filters > summary', (node) => node.click());
+        await page.$eval('input[name="genres-links-coverage"][value="any"]', (input) => input.click());
+        await page.waitForFunction(() => !document.querySelector('#genres-more-filters-on')?.hidden);
+        await page.$eval('#genres-more-filters > summary', (node) => node.click());
+        const on = await read();
+        t.check(`${width}: a closed More filters still says On while a library-links choice narrows the page`,
+          on.open === false && on.summary === 'More filters On' && on.spoken === 'More filters On' && on.onShown && on.onBorder > 0 && on.overflow <= 0,
+          JSON.stringify(on));
+        await client.send('Emulation.setEmulatedMedia', { features: [{ name: 'forced-colors', value: 'active' }] });
+        const forced = await read();
+        t.check(`${width}: forced colors keep On bordered and visible`, forced.onShown && forced.onBorder > 0, JSON.stringify(forced));
+        await client.send('Emulation.setEmulatedMedia', { features: [] });
+        await page.$eval('#genres-more-filters > summary', (node) => node.click());
+        await page.$eval('input[name="genres-links-coverage"][value="off"]', (input) => input.click());
+        await page.waitForFunction(() => document.querySelector('#genres-more-filters-on')?.hidden);
+        const off = await read();
+        t.check(`${width}: choosing All takes On away`, !off.onShown && off.summary === 'More filters', JSON.stringify(off));
+      }
+    } finally {
+      await client.send('Emulation.setEmulatedMedia', { features: [] }).catch(() => {});
+      await client.detach().catch(() => {});
+    }
+  },
+});

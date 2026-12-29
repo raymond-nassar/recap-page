@@ -121,7 +121,7 @@ export function createStoryTypesView({
         }));
         return;
       }
-      nodes.results.append(results(starters, 'Popular places to start', 'Or choose a genre or tone above.', narrower.linkText));
+      nodes.results.append(results(starters, 'Popular places to start', narrower.linkText));
       return;
     }
     const matches = storyTypeStories(stories, { type, tone }).filter(narrower.keep);
@@ -136,10 +136,10 @@ export function createStoryTypesView({
       }));
       return;
     }
-    nodes.results.append(results(matches, heading, null, narrower.linkText));
+    nodes.results.append(results(matches, heading, narrower.linkText));
   }
 
-  function results(stories, heading, hint = null, linkText = null) {
+  function results(stories, heading, linkText = null) {
     const grid = el('div', { class: 'catalog-grid publishing-grid' });
     for (const story of stories) {
       grid.append(presentation.catalogCard(story, {
@@ -148,7 +148,6 @@ export function createStoryTypesView({
     }
     return el('section', { class: 'story-type-results', 'aria-labelledby': `${ROUTE}-results-h` }, [
       el('h2', { id: `${ROUTE}-results-h`, class: 'shelf-section-title', text: heading }),
-      ...(hint ? [el('p', { class: 'rail-hint', text: hint })] : []),
       grid,
     ]);
   }

@@ -296,7 +296,7 @@ and it shares the same single offer: the result goes under the card's commands, 
 stands only while Home is the view, so leaving Home or using **Mark read** in the reading view ends it.
 
 **Refreshing shared state does not mean rebuilding every view.** The callback runs the shared
-refresh fan-out at `src/js/main.js:3642-3675`, including the rail, reading view, Home, Library hub
+refresh fan-out at `src/js/main.js:3654-3687`, including the rail, reading view, Home, Library hub
 and detail, Progress, API queue, Add destination, blocked state, breadcrumbs and route
 synchronization. Catalog and generated publishing panels render when their routes need them. Inside
 the reading view, each row is compared against a cache key built from the whole item and its node is
@@ -471,7 +471,7 @@ interrupted, puts each key back exactly as it was, so it removes a key that did 
 
 Versions up to 5.4.0 also saved `mrt.readerClosure.dismissed.v1` when Home's reading link notice was
 closed. 6.0.0 removed that notice from Home, and every start deletes the setting
-(`src/js/main.js:3880`) through `src/js/lib/retiredKeys.js:14-27`, so one that 5.4.0 saves again
+(`src/js/main.js:3892`) through `src/js/lib/retiredKeys.js:14-27`, so one that 5.4.0 saves again
 after a rollback goes at the next start. No backup carries it. A reader who goes back to 5.4.0 sees
 that notice once more.
 
@@ -1089,8 +1089,8 @@ page. Since #1603 the whole Timeline offers no path chooser: a path is followed 
 a return from one of its stops, and following one narrows the Timeline to that path's stops in the
 path's own order, each led by the reading the path names, at
 `src/js/views/catalog.js:126-138`. The controller gives the catalog view the control's elements and
-its history effects rather than those concrete owners, at `src/js/main.js:4702-4711` and
-`src/js/main.js:4741-4742`. The followed id lives only in the validated `path` query of the
+its history effects rather than those concrete owners, at `src/js/main.js:4714-4723` and
+`src/js/main.js:4753-4754`. The followed id lives only in the validated `path` query of the
 Timeline's hash route, not in saved reader state, at `src/js/lib/route.js:339-341`. The retired
 page's addresses parse to the Timeline following the path they name, with the first path as the
 page's own fallback, at `src/js/lib/route.js:395-401`.
@@ -1108,14 +1108,14 @@ unread or deferred comics never finish one. Each stop is counted and drawn by th
 whose catalog id exactly matches the stop, then the first imported sibling in catalog order, then
 the reading the path names, at `src/js/views/catalog.js:49-65` and `src/js/views/catalog.js:102-124`. The
 place and the path's own progress are repainted in place by the Timeline's position-only refresh,
-which every Store-driven render calls at `src/js/main.js:3653`, preserving the way back, the stops
+which every Store-driven render calls at `src/js/main.js:3665`, preserving the way back, the stops
 and their DOM identities.
 
 Each stop is the Timeline's own card, with its Preview and its Add or Open. A followed path keeps the
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
 **You are here**, at `src/js/views/catalog.js:546-570`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
-any selection has settled, while its source address is retained, at `src/js/main.js:4440-4459`. After Back renders that path,
+any selection has settled, while its source address is retained, at `src/js/main.js:4452-4471`. After Back renders that path,
 focus returns to the control and brings it into view at `src/js/views/catalog.js:572-583`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
@@ -1124,7 +1124,7 @@ Catalog shelves, Preview and generated publishing pages share one constructed pr
 contract for individually titled cards, exact-list inspection and source attribution.
 That internal module imports neither the controller nor another concrete view; the controller injects
 navigation, imports, Store effects and publishing-page orchestration at
-`src/js/main.js:4461-4839`.
+`src/js/main.js:4473-4851`.
 
 Closing an unchanged Preview leaves its source cards and focus intact. A changed library refreshes
 the source, including an Add that finishes after dismissal. Each refresh belongs to its specific
@@ -1151,8 +1151,8 @@ The shared presentation contract removes the previous positional state and paint
 current label, hidden message, completion state or unavailable message at
 `src/js/views/shared/catalog-presentation.js:391-454`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
-`src/js/main.js:4688-4743`, while the existing Store-driven render path calls the position-only
-refresh at `src/js/main.js:3642-3675`. That refresh leaves cards, controls, focus and scroll
+`src/js/main.js:4700-4755`, while the existing Store-driven render path calls the position-only
+refresh at `src/js/main.js:3654-3687`. That refresh leaves cards, controls, focus and scroll
 intact across same-tab and cross-tab state changes.
 
 ## Universes are a reviewed catalog projection

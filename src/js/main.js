@@ -3347,6 +3347,16 @@ function ensurePublishingViews() {
   for (const category of generatedCategoryByRoute.values()) {
     if ($(`#view-${category.route}`)) continue;
     const linksBox = category.libraryLinkFilter === false ? null : el('div', { id: `${category.route}-links`, class: 'link-filter', hidden: true });
+    // Genres keeps Genre and Tone in view and puts Library links behind More filters, the way the
+    // Timeline keeps its Filters (owner, 2026-12-29). "On" stays visible while a choice narrows the
+    // page, so a closed summary never hides that the page is filtered.
+    const linksPlace = category.route === 'genres' && linksBox ? el('details', {
+      id: 'genres-more-filters',
+      class: 'field-disclosure action-disclosure timeline-filter-panel',
+    }, [
+      el('summary', {}, ['More filters ', el('span', { id: 'genres-more-filters-on', class: 'badge', hidden: true, text: 'On' })]),
+      linksBox,
+    ]) : linksBox;
     root.insertBefore(el('section', {
       id: `view-${category.route}`,
       class: 'view view-wide publishing-view',
@@ -3382,7 +3392,7 @@ function ensurePublishingViews() {
         el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a period' })),
         el('ul', { id: `${category.route}-category-list`, class: 'home-paths home-paths-secondary' }),
       ])]),
-      linksBox,
+      linksPlace,
       el('div', { id: `${category.route}-navigation` }),
       el('div', { id: `${category.route}-results`, class: 'results' }),
     ]), $('.app-footer'));
@@ -3506,6 +3516,8 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
     if (!linksBox) return;
     linksBox.hidden = !shown;
     if (shown) libraryLinkFilter.paint(route);
+    const on = $(`#${route}-more-filters-on`);
+    if (on) on.hidden = libraryLinkFilter.current(route).coverage === 'off';
   };
   showLinks(route === 'marvel-on-screen' || route === 'genres');
   if (route === 'marvel-on-screen') {
