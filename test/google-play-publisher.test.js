@@ -643,7 +643,7 @@ test('workflow protects the exact main operation before narrow short-lived authe
   }
   assert.match(workflow, /environment: \$\{\{ needs\.preflight\.outputs\.environment \}\}/);
   assert.ok(workflow.indexOf('approved-preflight') < workflow.indexOf('uses: google-github-actions/auth@'));
-  assert.match(workflow, /auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093/);
+  assert.match(workflow, /auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77/);
   assert.match(workflow, /create_credentials_file: false/);
   assert.match(workflow, /export_environment_variables: false/);
   assert.match(workflow, /access_token_scopes: https:\/\/www\.googleapis\.com\/auth\/androidpublisher/);
