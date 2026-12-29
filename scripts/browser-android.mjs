@@ -25,7 +25,7 @@ import { universeDefinitions } from '../src/data/universeCatalog.js';
 import { catalogCardProfiles, catalogCardReadability } from './browser-android-catalog-cards.mjs';
 import { POSTER_COVER_SVG, issuePosterCheck, issuePosterFixtures, issuePosterProfiles } from './browser-android-issue-poster.mjs';
 import { ERA_TILES, ratio } from './check-palette.mjs';
-import { TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
+import { HOME_TILE_PARTS, TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
 import { escapeShellDialog, measureShellDialog, shellVerdicts } from './lib/dialog-shell.mjs';
 import { touchFeedbackCheck } from './lib/touch-feedback.mjs';
 import { singleListCatalog } from './lib/android-catalog-fixture.mjs';
@@ -1859,11 +1859,11 @@ async function categoryLabelReadability(page, label, viewport) {
             top: outer.top + parseFloat(cardStyle.borderTopWidth) + parseFloat(cardStyle.paddingTop),
             bottom: outer.bottom - parseFloat(cardStyle.borderBottomWidth) - parseFloat(cardStyle.paddingBottom),
           };
-          // Since #873 the gateway's copy lends its eyebrow, title and count to the card's own grid and
-          // has no box of its own, so their words are held to the card's content box instead.
+          // Since #873 the gateway's copy lends its title and label to the card's own grid and has no
+          // box of its own, so their words are held to the card's content box instead.
           const frame = getComputedStyle(copy).display === 'contents' ? content : bounds(copy);
           const words = [], broken = [], clipped = [];
-          const parts = ['label', 'title', 'count'].map((role) => {
+          const parts = ['title', 'label'].map((role) => {
             const node = card.querySelector(`.home-path-${role}`);
             const style = getComputedStyle(node);
             const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
@@ -1889,7 +1889,7 @@ async function categoryLabelReadability(page, label, viewport) {
           const arrow = bounds(card.querySelector('.home-path-arrow'));
           const meets = (a, b) => a.left < b.right - 0.5 && b.left < a.right - 0.5
             && a.top < b.bottom - 0.5 && b.top < a.bottom - 0.5;
-          const marks = [['icon', icon], ['arrow', arrow], ...parts.map((part, index) => [['label', 'title', 'count'][index], part.box])];
+          const marks = [['icon', icon], ['arrow', arrow], ...parts.map((part, index) => [['title', 'label'][index], part.box])];
           const overlaps = [];
           marks.forEach(([one, a], index) => marks.slice(index + 1).forEach(([other, b]) => {
             if (meets(a, b)) overlaps.push(`${one}/${other}`);
@@ -1907,14 +1907,16 @@ async function categoryLabelReadability(page, label, viewport) {
     check(result.root === 16 && result.body === (viewport.desktop ? 14 : 16) * scale,
       `${label} ${view}: text-only scaling leaves root spacing unchanged`);
     check(!result.overflow, `${label} ${view}: no horizontal page overflow`);
+    const widths = result.cards.map((card) => card.box.width);
     for (const [index, card] of result.cards.entries()) {
       const category = categories[index];
-      const count = `${category.count} ${category.count === 1
-        ? (category.singular ?? 'Reading List') : (category.plural ?? 'Reading Lists')}`;
       const categoryLabel = category.key === 'timeline' ? 'Recommended start here' : category.label;
-      check(card.key === category.key && card.name === `${categoryLabel}. ${category.heading}. ${count}.`
-        && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([categoryLabel, category.heading, count]),
+      // Owner, 2026-12-28: the title leads, the label follows as its subtitle, and no count is shown.
+      check(card.key === category.key && card.name === `${category.heading}. ${categoryLabel}.`
+        && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([category.heading, categoryLabel]),
       `${label} ${view}: ${category.key}: exact wording, order and accessible name`);
+      // Four across, the Modern Timeline takes a full-width lead row with its icon at the left.
+      const lead = category.key === 'timeline' && card.box.width > 1.5 * Math.min(...widths);
       const caption = (viewport.desktop ? 12 : 14) * scale;
       // Since #1181 the primary title's floor is the subtitle token, so it grows with the reader's text
       // as the caption does; only the desktop's 1.8rem cap at normal text sits above that floor, and
@@ -1923,28 +1925,33 @@ async function categoryLabelReadability(page, label, viewport) {
       // text is too large for one row they fall back to two columns (#1565) and keep the full title size.
       const title = category.tier === 'secondary' ? (oneRow ? 20 : 28) * scale
         : Math.min(Math.max(20 * scale, viewport.width * 0.024), Math.max(28 * scale, 28.8));
-      check(card.parts[0].font === caption && Math.abs(card.parts[1].font - title) < 0.01
-        && card.parts[2].font === caption && card.parts.every((part) => part.family === card.parts[0].family),
+      check((lead ? card.parts[0].font > title : Math.abs(card.parts[0].font - title) < 0.01)
+        && card.parts[1].font === caption && card.parts.every((part) => part.family === card.parts[0].family),
       `${label} ${view}: ${category.key}: existing computed type sizes ${JSON.stringify(card.parts)}`);
       check(card.box.width >= (viewport.desktop ? 44 : 48) && card.box.height >= (viewport.desktop ? 44 : 48),
         `${label} ${view}: ${category.key}: category touch target`);
-      check(card.words.length >= 5 && card.broken.length === 0,
+      check(card.words.length >= 3 && card.broken.length === 0,
         `${label} ${view}: ${category.key}: whole rendered words ${JSON.stringify(card.broken)}`);
       check(card.clipped.length === 0,
         `${label} ${view}: ${category.key}: text stays inside copy and clipping card ${JSON.stringify(card.clipped)}`);
       // #873: the icon is the card's emblem, larger than the 1.45rem glyph it replaces and at the
-      // card's top right above the text, with the arrow at the bottom right beside the count.
-      check(card.icon.width >= 40 && card.icon.height >= 40
-        && Math.abs(card.icon.right - card.content.right) <= 1 && card.icon.top <= card.content.top + 1
-        && card.icon.left >= card.box.left + card.box.width / 2
-        && card.parts.every((part) => card.icon.bottom <= part.box.top + 0.5)
-        && Math.abs(card.arrow.right - card.content.right) <= 1,
-      `${label} ${view}: ${category.key}: large icon at the card's top right above its text ${JSON.stringify({ icon: card.icon, arrow: card.arrow, content: card.content })}`);
+      // card's top right above the text, with the arrow at the bottom right beside the label. The lead
+      // card sets its icon at the left of its text instead.
+      check(lead
+        ? card.icon.width >= 40 && card.icon.height >= 40 && Math.abs(card.icon.left - card.content.left) <= 1
+          && card.parts.every((part) => card.icon.right <= part.box.left + 0.5)
+          && Math.abs(card.arrow.right - card.content.right) <= 1
+        : card.icon.width >= 40 && card.icon.height >= 40
+          && Math.abs(card.icon.right - card.content.right) <= 1 && card.icon.top <= card.content.top + 1
+          && card.icon.left >= card.box.left + card.box.width / 2
+          && card.parts.every((part) => card.icon.bottom <= part.box.top + 0.5)
+          && Math.abs(card.arrow.right - card.content.right) <= 1,
+      `${label} ${view}: ${category.key}: large icon ${lead ? 'at the lead card\'s left' : 'at the card\'s top right above its text'} ${JSON.stringify({ icon: card.icon, arrow: card.arrow, content: card.content })}`);
       check(card.overlaps.length === 0,
         `${label} ${view}: ${category.key}: icon, arrow and text do not overlap ${JSON.stringify(card.overlaps)}`);
       if (viewport.desktop) {
-        check(card.parts[0].transform === 'none' && !(card.parts[0].tracking > 0),
-          `${label} ${view}: ${category.key}: desktop eyebrow stays in sentence case without tracking`);
+        check(card.parts[1].transform === 'none' && !(card.parts[1].tracking > 0),
+          `${label} ${view}: ${category.key}: desktop label stays in sentence case without tracking`);
       }
     }
     check(new Set(result.cards.map((card) => card.symbol)).size === result.cards.length,
@@ -1970,10 +1977,10 @@ async function categoryLabelReadability(page, label, viewport) {
     for (const theme of ['dark', 'light']) {
       await page.evaluate((name) => { document.documentElement.dataset.theme = name; }, theme);
       for (const hover of [false, true]) {
-        const rows = await tileContrast(page, `#view-${view} .home-path`, { hover, parts: TILE_PARTS.filter(([part]) => part !== 'icon') });
+        const rows = await tileContrast(page, `#view-${view} .home-path`, { hover, parts: HOME_TILE_PARTS.filter(([part]) => part !== 'icon') });
         const low = rows.filter((row) => row.ratio < row.floor || row.pointed !== hover);
-        check(rows.length === categories.length * 2 && low.length === 0,
-          `${label} ${view} ${theme}${hover ? ' pointed at' : ''}: every eyebrow and count clears 4.5:1 on the painted wash ${JSON.stringify(low)}`);
+        check(rows.length === categories.length && low.length === 0,
+          `${label} ${view} ${theme}${hover ? ' pointed at' : ''}: every card label clears 4.5:1 on the painted wash ${JSON.stringify(low)}`);
       }
     }
     await page.evaluate((value) => {

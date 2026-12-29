@@ -54,7 +54,7 @@ export const youngReadersActualData = {
     const everyYoung = json('../test/fixtures/young-readers-vectors.json').lists.map(({ id }) => `list:${id}`).sort();
     const homeCard = await page.$eval('#view-home [data-category="young-readers"]', (node) => ({
       title: node.querySelector('.home-path-title')?.textContent.trim(),
-      count: node.querySelector('.home-path-count')?.textContent.trim(),
+      count: node.querySelector('.home-path-count')?.textContent.trim() ?? null,
     }));
     await click(page, '#view-home:not([hidden]) [data-category="young-readers"]');
     await page.waitForSelector('#young-readers-results .catalog-card');
@@ -67,7 +67,7 @@ export const youngReadersActualData = {
     await page.waitForSelector('#spotlights-results .catalog-card');
     const spotlightCards = await page.$$eval('#spotlights-results .catalog-card', (cards) => cards.map((card) => card.dataset.story));
     t.check('Young readers is the one screen for all fifteen young readers\' lists',
-      homeCard.title === 'Young readers' && homeCard.count === '15 Reading Lists'
+      homeCard.title === 'Young readers' && homeCard.count === null
       && youngShelf.heading === 'Young readers' && isDeepStrictEqual([...youngShelf.cards].sort(), everyYoung)
       && spotlightCards.length === 93 && !spotlightCards.some((story) => everyYoung.includes(story)),
       JSON.stringify({ homeCard, young: youngShelf.cards.length, spotlights: spotlightCards.length }));

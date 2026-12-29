@@ -1600,8 +1600,8 @@ export const phoneExploreHierarchy = {
         const cards = await page.$$eval('#home-primary-paths .home-path', (nodes) => nodes.map((node) => {
           const title = node.querySelector('.home-path-title');
           const label = node.querySelector('.home-path-label');
-          const count = node.querySelector('.home-path-count');
           return {
+            lead: node.dataset.category === 'timeline',
             title: title.textContent.trim(),
             titleSize: parseFloat(getComputedStyle(title).fontSize),
             labelSize: parseFloat(getComputedStyle(label).fontSize),
@@ -1609,17 +1609,18 @@ export const phoneExploreHierarchy = {
             titleScrollWidth: title.scrollWidth,
             labelWidth: label.clientWidth,
             labelScrollWidth: label.scrollWidth,
-            countWidth: count.clientWidth,
-            countScrollWidth: count.scrollWidth,
-            fits: [title, label, count].every((text) => text.scrollWidth <= text.clientWidth + 1),
+            noCount: node.querySelector('.home-path-count') === null,
+            fits: [title, label].every((text) => text.scrollWidth <= text.clientWidth + 1),
           };
         }));
         checked(t, `${profile.platform} ${profile.width} ${theme} ${size}: every Explore title is larger than its label and all card text fits`,
           cards.some((card) => card.title === 'Character spotlights')
-            && cards.every((card) => card.titleSize > card.labelSize && card.fits), cards);
+            && cards.every((card) => card.titleSize > card.labelSize && card.fits && card.noCount), cards);
         if (profile.platform === 'desktop' && profile.width === 1280 && size === 'ordinary') {
-          checked(t, `desktop ${theme}: Explore titles retain their original maximum size`,
-            cards.length > 0 && cards.every((card) => Math.abs(card.titleSize - 28.8) < 0.02), cards);
+          // The Modern Timeline leads its own row at a larger title (owner, 2026-12-28).
+          checked(t, `desktop ${theme}: Explore titles retain their original maximum size beside a larger lead`,
+            cards.length > 0 && cards.filter((card) => !card.lead).every((card) => Math.abs(card.titleSize - 28.8) < 0.02)
+              && cards.filter((card) => card.lead).every((card) => card.titleSize > 28.8), cards);
         }
         await capture(page, profile, theme, `explore-${size}`);
       }

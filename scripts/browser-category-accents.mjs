@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 
 import { ERA_TILES } from './check-palette.mjs';
-import { TILE_PARTS, tileContrast } from './lib/painted-contrast.mjs';
+import { HOME_TILE_PARTS, TILE_PARTS, tileContrast } from './lib/painted-contrast.mjs';
 import { PUBLISHING_CATEGORIES, isPublishingCategoryLeaf } from '../src/js/lib/catalog.js';
 import { formatRoute } from '../src/js/lib/route.js';
 
@@ -177,7 +177,6 @@ export const categoryWashContrast = {
   id: 'category-wash-contrast',
   title: 'no category tile\'s hover wash takes its eyebrow or count below 4.5:1',
   async run(page, t) {
-    const text = TILE_PARTS.filter(([part]) => part !== 'icon');
     for (const [width, root] of [[1280, 100], [760, 100], [620, 100], [390, 100], [1280, 200], [760, 200], [390, 200], [1440, 100], [1024, 100]]) {
       await open(page, { width, root });
       const compactDesktop = width === 1440 || width === 1024;
@@ -185,8 +184,9 @@ export const categoryWashContrast = {
         await show(page, view, selector);
         for (const name of ['dark', 'light']) {
           await theme(page, name);
+          const tiles = selector === '#view-home .home-path' ? HOME_TILE_PARTS : TILE_PARTS;
           const rows = await tileContrast(page, selector, {
-            hover: true, parts: compactDesktop ? [...TILE_PARTS, ['title', '.home-path-title', 4.5]] : text,
+            hover: true, parts: compactDesktop ? [...tiles, ['title', '.home-path-title', 4.5]] : tiles.filter(([part]) => part !== 'icon'),
           });
           const low = rows.filter((row) => row.ratio < row.floor || !row.pointed);
           t.check(`${view} ${name} ${width}px at ${root}% text: ${compactDesktop ? 'all card text and icons clear their contrast floors' : 'every eyebrow and count clears 4.5:1'} on the hover wash`,

@@ -4267,8 +4267,6 @@ const homeView = createHomeView({
     yoursSection: $('#home-yours'),
     yoursList: $('#home-yours-list'),
     firstRun: $('#home-first-run'),
-    startTimeline: $('#home-start-timeline'),
-    findStart: $('#home-find-start'),
     gateways: [...document.querySelectorAll('[data-category-gateway]')],
     copyrights: [...document.querySelectorAll('[data-marvel-copyright]')],
   }),

@@ -2178,6 +2178,13 @@ progress { accent-color: var(--accent); height: 6px; }
   #home-updates-toggle { width: max-content; max-width: 100%; margin-left: auto; }
   .home-updates-list { flex-wrap: wrap; }
 }
+/* On a desktop the wordmark is smaller and starts at the content's left edge rather than centered
+   at 30rem, so Home opens on its content instead of a banner (owner, 2026-12-28). */
+@media (min-width: 721px) {
+  .home-lockup { justify-items: start; text-align: start; padding: var(--space-2) 0 0; }
+  #view-home .home-brand { width: min(100%, 17rem); }
+  .home-wordmark { margin-inline: 0; }
+}
 @media (max-width: 600px) {
   #view-home .home-brand { width: min(100%, 160px); }
   .home-lockup { padding: var(--space-2) 0; }
@@ -2384,21 +2391,38 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .creator-run-cards > li { display: flex; min-width: 0; }
 .creator-run-card { width: 100%; color: var(--text); text-decoration: none; }
 .creator-run-card:hover { border-color: var(--accent-text); background: var(--card-2); }
-/* In the Home and Browse gateways the icon is the card's emblem, large and at the top right (#873).
-   The card's text joins the card's own grid so the eyebrow and title run the full width beneath the
-   icon's row, which is what keeps their words whole at 200% text on a 320px phone; the count sits
-   beside the arrow. The age and period tiles share the component and keep their layout. */
+/* In the Home gateway the icon is the card's emblem, large and at the top right (#873). The card's
+   text joins the card's own grid so the title runs the full width beneath the icon's row, which is
+   what keeps its words whole at 200% text on a 320px phone. The title leads and the label follows as
+   its subtitle beside the arrow, and the count is left to the category page (owner, 2026-12-28).
+   The age and period tiles share the component and keep their layout. */
 [data-category-gateway] .home-path {
-  grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto auto;
-  grid-template-areas: ". icon" "label label" "title title" "count arrow"; row-gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto;
+  grid-template-areas: ". icon" "title title" "label arrow"; row-gap: var(--space-2);
 }
 [data-category-gateway] .home-path-copy { display: contents; }
-[data-category-gateway] :is(.home-path-label, .home-path-title, .home-path-count) { min-width: 0; }
+[data-category-gateway] :is(.home-path-label, .home-path-title) { min-width: 0; }
 [data-category-gateway] .home-path-label { grid-area: label; }
 [data-category-gateway] .home-path-title { grid-area: title; }
-[data-category-gateway] .home-path-count { grid-area: count; }
 [data-category-gateway] .home-path-icon { grid-area: icon; justify-self: end; width: 2.75rem; height: 2.75rem; }
-[data-category-gateway] .home-path-arrow { grid-area: arrow; justify-self: end; align-self: center; }
+[data-category-gateway] .home-path-arrow { grid-area: arrow; justify-self: end; align-self: end; }
+/* Four across, the Modern Timeline, the recommended start, takes a full-width lead row with the
+   other three beneath it, so the one card Home recommends reads first instead of as one of four
+   equals (owner, 2026-12-28). It keeps the four-across threshold, so two-up and phone stacking are
+   unchanged. */
+@container home-explore (min-width: calc(4 * 13rem + 3rem)) {
+  #home-categories .home-paths-primary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #home-categories .home-paths-primary > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }
+  [data-category-gateway] .home-path[data-category="timeline"] {
+    min-height: 9rem; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto;
+    grid-template-areas: "icon title arrow" "icon label arrow"; column-gap: var(--space-7); align-content: center;
+  }
+  [data-category-gateway] .home-path[data-category="timeline"] .home-path-icon {
+    justify-self: start; align-self: center; width: 4rem; height: 4rem;
+  }
+  [data-category-gateway] .home-path[data-category="timeline"] .home-path-arrow { align-self: center; }
+  [data-category-gateway] .home-path[data-category="timeline"] .home-path-title { font-size: var(--t-title-lg); }
+}
 
 .publishing-periods { margin-top: var(--space-6); }
 .publishing-periods .sec-h h2 { margin: 0; font-size: var(--t-subtitle); font-weight: 600; }
