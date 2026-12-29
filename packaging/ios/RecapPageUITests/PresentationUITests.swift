@@ -2304,7 +2304,7 @@ final class PresentationUITests: XCTestCase {
             // the first step onto the Modern Timeline category tile, marked "Recommended start here",
             // and left global Search to the bottom bar (docs/UX_IMPROVEMENT_PLAN.md). These are the
             // two targets a first-time reader is offered, so both are checked as one native target.
-            let prefix = Self.firstRunTilePrefix
+            let name = Self.firstRunTileName
             let firstRun = firstRunExploreSection(in: app)
             var exposedPieces: [String] = []
             for (key, destination) in [("modern-timeline", "Modern Timeline"), ("search", "Search")] {
@@ -2319,17 +2319,11 @@ final class PresentationUITests: XCTestCase {
                     XCTAssertEqual(link.label, "Search", "Search keeps its full native label")
                     assertNoSeparateTextTarget(["Search"], in: app.webViews.firstMatch, within: link, for: key)
                 } else {
-                    link = firstRun.links.matching(NSPredicate(format: "label BEGINSWITH %@", prefix)).firstMatch
+                    link = firstRun.links.matching(NSPredicate(format: "label == %@", name)).firstMatch
                     XCTAssertTrue(link.waitForExistence(timeout: 30), "the recommended tile is one native link target")
                     revealNativeTarget(link, in: app, precise: true)
-                    // The count is catalog data, so it is read back from the label and held to its
-                    // shape; the drawn count piece is then rejected as a target like the others.
-                    let count = String(link.label.dropFirst(prefix.count).dropLast())
-                    XCTAssertTrue(link.label.hasPrefix(prefix) && link.label.hasSuffix("."),
-                                  "the tile's full native label is its three drawn pieces")
-                    XCTAssertNotNil(count.range(of: #"^[1-9][0-9]* Reading Lists?$"#, options: .regularExpression),
-                                    "the tile's native label ends in its Reading List count, not \(count)")
-                    let pieces = ["Recommended start here", "Modern Timeline", count]
+                    XCTAssertEqual(link.label, name, "the tile's full native label is its two drawn pieces")
+                    let pieces = ["Modern Timeline", "Recommended start here"]
                     if runsOnIOS27OrLater {
                         exposedPieces = exposedLinkPieces(pieces, in: firstRun, within: link)
                     } else {
@@ -2367,7 +2361,11 @@ final class PresentationUITests: XCTestCase {
         }
     }
 
-    private static let firstRunTilePrefix = "Recommended start here. Modern Timeline. "
+    // On Home the tile's title leads, its subtitle follows and its count is left to the category page
+    // (owner, 2026-12-28). Run 52506280489 still looked for the older count-first name and found no
+    // Explore section on iPhone or iPad. These tests run only in CI's iOS jobs, so
+    // test/home-view.test.js holds this name to the one Home's view renders.
+    private static let firstRunTileName = "Modern Timeline. Recommended start here."
 
     // The rail's Explore heading and list carry the same name on iPad, so Home's section is the
     // Explore container holding the recommended tile. The relaunch check took the first Explore
@@ -2375,11 +2373,11 @@ final class PresentationUITests: XCTestCase {
     private func firstRunExploreSection(in app: XCUIApplication) -> XCUIElement {
         app.webViews.firstMatch.otherElements.matching(
             NSPredicate(format: "label == %@ OR label == %@", "Explore", "Explore, region"))
-            .containing(NSPredicate(format: "elementType == %lu AND label BEGINSWITH %@",
-                                    XCUIElement.ElementType.link.rawValue, Self.firstRunTilePrefix)).firstMatch
+            .containing(NSPredicate(format: "elementType == %lu AND label == %@",
+                                    XCUIElement.ElementType.link.rawValue, Self.firstRunTileName)).firstMatch
     }
 
-    // On iOS 27.2 the Modern Timeline tile's three drawn pieces also appear as texts inside its link,
+    // On iOS 27.2 the Modern Timeline tile's drawn pieces also appear as texts inside its link,
     // where iOS 26 showed none (run 47059889029). Each such piece must lie inside the link, so a touch
     // on it is a touch on the link's own target, which the caller holds to 44 points. Whether VoiceOver
     // stops on them separately needs a physical device and is not claimed here.
@@ -2407,7 +2405,7 @@ final class PresentationUITests: XCTestCase {
         let firstRun = firstRunExploreSection(in: app)
         XCTAssertTrue(firstRun.waitForExistence(timeout: 30), "the empty-Home Explore section is visible")
         let link = firstRun.links.matching(
-            NSPredicate(format: "label BEGINSWITH %@", Self.firstRunTilePrefix)).firstMatch
+            NSPredicate(format: "label == %@", Self.firstRunTileName)).firstMatch
         XCTAssertTrue(link.waitForExistence(timeout: 30), "the recommended tile is one native link target")
         revealNativeTarget(link, in: app, precise: true)
         let element = linkPiece(piece, in: firstRun, within: link)

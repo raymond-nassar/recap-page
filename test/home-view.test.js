@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { createHomeView } from '../src/js/views/home.js';
 import { createCreatorsView } from '../src/js/views/creators.js';
 import { createCatalogPresentation } from '../src/js/views/shared/catalog-presentation.js';
+import { HOME_CATEGORIES } from '../src/js/lib/catalog.js';
 import { registeredCreatorGuides } from './helpers/current-reading-library.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -465,6 +466,20 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
 
   assert.equal(findById(h.nodes.categoriesRoot, 'btn-home-add'), null);
   assert.deepEqual(h.calls.navigate, ['catalog']);
+});
+
+// The iOS first-run check finds this tile by its exact name, and those Swift tests run only in CI's
+// iOS jobs: in run 52506280489 it still expected the count-first name and failed on iPhone and iPad.
+test('the iOS first-run check expects the name Home gives the Modern Timeline tile', async () => {
+  const timeline = HOME_CATEGORIES.find(({ key }) => key === 'timeline');
+  const h = harness({ categorySelector: () => [{ ...timeline, count: 152 }] });
+  h.view.render();
+  await new Promise((resolve) => setImmediate(resolve));
+  const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
+  assert.equal(tile.dataset.category, 'timeline');
+  const swift = readFileSync(join(ROOT, 'packaging/ios/RecapPageUITests/PresentationUITests.swift'), 'utf8');
+  assert.equal(swift.match(/static let firstRunTileName = "([^"\\]*)"/)?.[1], tile.attributes['aria-label'],
+    'PresentationUITests.swift expects the name Home renders for the recommended tile');
 });
 
 test('Home has no introductory or global Search shortcut before or after adding a list', () => {
