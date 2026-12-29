@@ -3380,11 +3380,24 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   .row-actions > .ract { flex-wrap: wrap; }
   .catalog-card-main { flex-direction: column; }
   .catalog-card-text { width: 100%; }
+  /* At 360px the period node overlapped the start of its name by 1.6px and a 16px stub ran from the
+     year dot into its label. Each node now sits centred on the rail and on its line, 32px clear of
+     the text, and the stub is gone (third review). The rail still runs through a family heading. */
   .timeline-era, .timeline-year-row { padding-left: 0; }
-  .timeline-era-head { padding-left: var(--space-7); }
-  .timeline-year-marker { padding-left: var(--space-7); }
-  .timeline-year-marker::before { left: .6rem; }
-  .timeline-year-marker::after, .timeline-year-marker.is-empty::after { left: .2rem; }
+  .timeline-era-head, .timeline-year-marker { padding-left: var(--space-9); }
+  .timeline-era-node { left: 0; }
+  .timeline-era-node::after {
+    top: calc(50% - 10px - var(--stroke-node));
+    left: calc(var(--timeline-axis) + 1px - 10px - var(--stroke-node)); right: auto;
+  }
+  .timeline-year-marker { display: flex; align-items: center; padding-block: var(--space-2); }
+  .timeline-year-marker::before { display: none; }
+  .timeline-year-marker::after {
+    top: calc(50% - 6px - var(--stroke-3)); left: calc(var(--timeline-axis) + 1px - 6px - var(--stroke-3));
+  }
+  .timeline-year-marker.is-empty::after {
+    top: calc(50% - 4px - var(--stroke-2)); left: calc(var(--timeline-axis) + 1px - 4px - var(--stroke-2));
+  }
 }
 /* On a phone a guide card spent a full row on its cover and left the space beside it empty, so its
    title started 150px below the cover's top. The title and credit now sit beside the cover whenever

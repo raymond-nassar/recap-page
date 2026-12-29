@@ -62,3 +62,75 @@ export const thirdReviewCovers = {
     }
   },
 };
+
+// Item 3. On a phone each timeline node sits centered on the rail and on its own line, clear of the
+// period name and the year beside it, with no stub running into the year. The first period, the
+// first Modern Timeline family and an empty year are each checked.
+export const thirdReviewTimeline = {
+  id: 'third-review-timeline',
+  title: 'Timeline nodes on a phone sit on the rail, centered on their line and clear of their text',
+  async run(page, t) {
+    try {
+      for (const [route, list] of [['age-bronze', '#age-bronze-results'], ['catalog', '#catalog-results']]) {
+        for (const [width, theme] of [[393, 'light'], [393, 'dark'], [393, 'forced'], [360, 'light']]) {
+          const done = await prepare(page, { width, theme, route, catalog: actualCatalog });
+          const root = `#view-${route}:not([hidden]) ${list}`;
+          await page.waitForSelector(`${root} .timeline-year-marker`, { timeout: 15000 });
+          await page.evaluate(() => document.fonts.ready);
+          const m = await page.evaluate((selector) => {
+            const flow = document.querySelector(`${selector} .timeline-flow`);
+            const rail = getComputedStyle(flow, '::before');
+            const railX = flow.getBoundingClientRect().left + parseFloat(rail.left) + parseFloat(rail.width) / 2;
+            const dot = (host, text) => {
+              const b = host.getBoundingClientRect(), s = getComputedStyle(host, '::after');
+              const w = parseFloat(s.width) + parseFloat(s.borderLeftWidth) + parseFloat(s.borderRightWidth);
+              const h = parseFloat(s.height) + parseFloat(s.borderTopWidth) + parseFloat(s.borderBottomWidth);
+              const left = b.left + parseFloat(s.left), top = b.top + parseFloat(s.top);
+              const r = text.getBoundingClientRect();
+              return { center: left + w / 2, right: left + w, middle: top + h / 2,
+                textLeft: r.left, textMiddle: r.top + r.height / 2,
+                stem: getComputedStyle(host, '::before').display };
+            };
+            const out = { railX, items: [] };
+            const era = flow.querySelector('.timeline-era:has(> .timeline-era-head)');
+            if (era) {
+              const title = era.querySelector('.timeline-era-head .shelf-section-title');
+              const range = document.createRange(); range.selectNodeContents(title);
+              out.items.push({ kind: 'period', ...dot(era.querySelector('.timeline-era-node'), { getBoundingClientRect: () => range.getClientRects()[0] }) });
+            }
+            const year = flow.querySelector('.timeline-year-marker:not(.is-empty)');
+            out.items.push({ kind: 'year', ...dot(year, year.querySelector('.timeline-year-label')) });
+            const empty = flow.querySelector('.timeline-year-marker.is-empty');
+            if (empty) {
+              const range = document.createRange(); range.selectNodeContents(empty);
+              out.items.push({ kind: 'empty year', ...dot(empty, { getBoundingClientRect: () => range.getClientRects()[0] }) });
+            }
+            const family = flow.querySelector('.timeline-family-era');
+            if (family) {
+              const row = family.closest('.timeline-year-row');
+              const marker = row.querySelector('.timeline-year-marker');
+              out.items.push({ kind: 'family year', ...dot(marker, marker.firstElementChild ?? marker) });
+              out.familyLeft = family.getBoundingClientRect().left;
+            }
+            out.overflow = document.documentElement.scrollWidth - innerWidth;
+            return out;
+          }, root);
+          const label = `${route} ${width}px ${theme}`;
+          t.check(`${label}: an empty year and a period or family are both measured`,
+            m.items.some((x) => x.kind === 'empty year') && m.items.some((x) => x.kind === 'period' || x.kind === 'family year'),
+            JSON.stringify(m.items.map((x) => x.kind)));
+          for (const item of m.items) {
+            t.check(`${label}: the ${item.kind} node is centered on the rail`, Math.abs(item.center - m.railX) <= 1.5, JSON.stringify({ rail: m.railX, ...item }));
+            t.check(`${label}: the ${item.kind} node is centered on its line`, Math.abs(item.middle - item.textMiddle) <= 2, JSON.stringify(item));
+            t.check(`${label}: the ${item.kind} node keeps at least 8px from its text`, item.textLeft - item.right >= 8, JSON.stringify(item));
+            if (item.kind !== 'period') t.check(`${label}: no stub runs from the ${item.kind} node into its text`, item.stem === 'none', item.stem);
+          }
+          t.check(`${label}: nothing scrolls sideways`, m.overflow <= 0, String(m.overflow));
+          await done();
+        }
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
