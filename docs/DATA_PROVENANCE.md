@@ -5225,9 +5225,11 @@ to that comic's Comic Vine page beside it.
   throttling, challenge or unexpected reply. Replies are cached outside the repository with the
   key removed. A test fails if any tracked file holds an API key.
 - **The first run.** On December 29, 2026 the script sent 290 requests, none refused, and matched
-  744 of the 1,201 candidate comics. The other 457 stay blank, because Comic Vine had no volume of
-  that name and year, more than one, no issue of that number, no usable cover, or a date outside
-  the rule.
+  744 of the 1,201 candidate comics. After the reading lists of that day, 35 of those candidates
+  gained a cover of their own, so the table was rebuilt from the cached replies without a request:
+  1,166 candidates, 722 rows. The other 444 stay blank: for 157 Comic Vine had no volume of that
+  name and year, for 39 more than one, for 204 no issue of that number, for 41 no usable cover, and
+  for 3 a date outside the rule.
 - **Not yet covered.** Comics added by lists published after the last run, and Android and iOS
   behavior inside the apps, are not yet checked.
 

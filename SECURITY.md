@@ -120,8 +120,9 @@ Consider these safeguards when preparing a report:
   Vine's image host, and only for addresses vendored with the app. A metadata service could return
   a hostile URL, so other hosts and shapes are rejected before any request, and no saved, imported
   or metadata address may name Comic Vine. `src/js/lib/coverHost.js` supplies the allowed hosts to
-  both normalization and the server's `img-src` policy; `src/js/lib/comicVineCover.js` supplies the
-  Comic Vine uploads path, which only the bundled cover table can fill.
+  both normalization and the server's `img-src` policy, and the Comic Vine uploads path to that
+  policy alone; only the bundled cover table, read by `src/js/lib/comicVineCover.js`, can fill that
+  path.
 - The development server sends its content security policy on every application-generated
   response, built at `server.mjs:70-81`, alongside the three companion headers assembled at
   `server.mjs:85-90`. The server contract checks all seven application statuses at

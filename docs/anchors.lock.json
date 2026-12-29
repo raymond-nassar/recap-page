@@ -6134,8 +6134,8 @@
     "fp": "a6ceb97902e6f2c0",
     "head": "Two limits worth stating rather than discovering later. Every `required: true` in these forms is"
   },
-  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:131-133|0": {
-    "anchor": "SECURITY.md:131-133",
+  "docs/PUBLICATION_RUNBOOK.md|settings-that-only-become-available-on-the-day|SECURITY.md:132-134|0": {
+    "anchor": "SECURITY.md:132-134",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
@@ -6169,8 +6169,8 @@
     "fp": "61fe35744ce7a858",
     "head": "// The publication gate. This repository was published on 2026-08-16, and several of the things that"
   },
-  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-131-133|SECURITY.md:131-133|0": {
-    "anchor": "SECURITY.md:131-133",
+  "docs/PUBLICATION_RUNBOOK.md|the-prose-that-stops-being-true#security-md-132-134|SECURITY.md:132-134|0": {
+    "anchor": "SECURITY.md:132-134",
     "fp": "2abc83ccc79cd632",
     "head": "- Dependabot alerts and security updates are enabled. Secret scanning and push protection were"
   },
