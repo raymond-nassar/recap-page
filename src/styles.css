@@ -1038,6 +1038,38 @@ body.nocovers .fallback, .fallback.show { display: flex; }
   #btn-issue-reading-options, #btn-hero-reading-options { min-height: var(--target-touch); width: 100%; justify-content: center; }
   .reading-options-list .mini { min-height: var(--target-touch); }
 }
+/* Second review, item 2: on a phone the 96 px cover sat alone on a 311 px row and the credits spilled
+   below it in two uneven lines. When the cover and the credits are both there, no description needs
+   the width and the card has room for names, the credits sit beside the cover like a book's inside
+   cover, which lifted the links from y=809 to 656 at 393 px. Anything else keeps the stack. The
+   placement is visual only, so source and focus order are unchanged. Android shows the card as
+   display: contents, which makes no container, so its own layout is untouched. */
+@media (max-width: 700px) {
+  #issue-focus-card { container: issue-hero / inline-size; }
+}
+@container issue-hero (min-width: calc(96px + 1rem + 12em + 3rem)) {
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) {
+    grid-template-columns: 96px minmax(0, 1fr); column-gap: var(--space-6); row-gap: var(--space-5); align-items: start;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) > .issue-reading-controls {
+    grid-column: 1 / -1; grid-row: 1;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) > .art {
+    grid-column: 1; grid-row: 2 / span 2; width: 100%;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) > .hero-body {
+    display: contents;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > * {
+    grid-column: 1 / -1; min-width: 0;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-by {
+    grid-column: 2; grid-row: 2; margin: 0;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-facts {
+    grid-column: 2; grid-row: 3; display: grid; gap: var(--space-4); margin: 0;
+  }
+}
 .byline { color: var(--dim); margin: 0 0 var(--space-6); font-size: var(--t-body); }
 .desc { color: var(--dim); font-size: var(--t-body); margin: 0 0 var(--space-6); max-width: 58ch; }
 .hero-first-run { color: var(--dim); font-size: var(--t-body); margin: var(--space-5) 0 0; max-width: 58ch; }

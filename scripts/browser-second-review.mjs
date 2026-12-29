@@ -328,3 +328,100 @@ export const secondReviewProgress = {
     }
   },
 };
+
+// Item 2 fixtures: credits with no description, a refused lookup whose description is a hint, and a
+// comic with no facts at all. Only the first may set the credits beside the cover.
+function creditsState() {
+  let state = createList(createEmptyState(), { id: 'credits', name: 'Credits fixture' });
+  const base = { seriesName: 'Credits Series (2001)', seriesId: 9201, source: 'manual' };
+  state = addIssuesToList(state, 'credits', [
+    { ...base, issueId: 920101, title: 'Credits Series (2001) #1', number: '1', hydrated: true, onSale: '2001-05-02T00:00:00-0400', pageCount: 32,
+      creators: [{ name: 'Brian Michael Bendis', role: 'writer' }, { name: 'Olivier Coipel', role: 'penciler' }] },
+    { ...base, issueId: 920102, title: 'Credits Series (2001) #2', number: '2', hydrated: false, detailsRefused: true },
+    { ...base, issueId: 920103, title: 'Credits Series (2001) #3', number: '3', hydrated: true },
+  ]).state;
+  return { ...state, active: 'credits' };
+}
+
+async function measureCredits(page) {
+  await page.waitForSelector('#issue-focus-card:not([hidden])');
+  await page.waitForFunction(() => document.querySelector('#issue-focus-h')?.textContent.trim().length > 0);
+  return page.evaluate(() => {
+    const box = (node) => {
+      if (!node || node.hidden || getComputedStyle(node).display === 'none') return null;
+      const r = node.getBoundingClientRect();
+      return { top: Math.round(r.top + scrollY), bottom: Math.round(r.bottom + scrollY), left: Math.round(r.left), right: Math.round(r.right) };
+    };
+    const card = document.querySelector('#issue-focus-card');
+    return {
+      controls: box(card.querySelector('.issue-reading-controls')),
+      art: box(card.querySelector('.hero-in > .art')),
+      byline: box(document.querySelector('#issue-focus-by')),
+      facts: box(document.querySelector('#issue-focus-facts')),
+      desc: box(document.querySelector('#issue-focus-desc')),
+      cta: box(card.querySelector('.hero-body > .cta')),
+      factsDisplay: getComputedStyle(document.querySelector('#issue-focus-facts')).display,
+      factCount: document.querySelectorAll('#issue-focus-facts > div').length,
+      targets: [...card.querySelectorAll('.issue-reading-controls button, .hero-body > .cta a')]
+        .filter((node) => !node.hidden && node.getClientRects().length)
+        .map((node) => Math.round(node.getBoundingClientRect().height)),
+      order: [...card.querySelectorAll('button, a[href]')].filter((node) => node.getClientRects().length).map((node) => node.id || node.textContent.trim()),
+      overflow: document.documentElement.scrollWidth - innerWidth,
+    };
+  });
+}
+
+export const secondReviewCredits = {
+  id: 'second-review-credits',
+  title: 'Second review item 2: a phone sets credits beside the cover only when they and room for names are there',
+  async run(page, t) {
+    try {
+      const beside = (m) => m.art && m.facts && m.facts.left >= m.art.right && m.facts.top < m.art.bottom
+        && m.byline.left >= m.art.right && m.byline.top < m.art.bottom;
+      const stacked = (m, node) => m.art && node && node.top >= m.art.bottom;
+      for (const theme of THEMES) {
+        let done = await prepare(page, { theme, route: 'issue/920101?list=credits', state: creditsState() });
+        let m = await measureCredits(page);
+        t.check(`393px ${theme}: the series line and the credit pairs sit beside the cover`, beside(m), JSON.stringify(m));
+        t.check(`393px ${theme}: the credit pairs form one stack`,
+          m.factsDisplay === 'grid' && m.factCount >= 3 && m.facts.right - m.facts.left > 0, JSON.stringify([m.factsDisplay, m.factCount, m.facts]));
+        t.check(`393px ${theme}: the reading actions stay first and full width above the cover`,
+          m.controls.bottom <= m.art.top, JSON.stringify([m.controls, m.art]));
+        t.check(`393px ${theme}: the links stay together below the cover and the credits`,
+          m.cta.top >= Math.max(m.art.bottom, m.facts.bottom), JSON.stringify([m.cta, m.art, m.facts]));
+        t.check(`393px ${theme}: every control keeps a 44px target and nothing scrolls sideways`,
+          m.targets.length > 0 && m.targets.every((h) => h >= 44) && m.overflow <= 0, JSON.stringify([m.targets, m.overflow]));
+        const order = m.order.join('|');
+        await done();
+
+        done = await prepare(page, { theme, route: 'issue/920102?list=credits', state: creditsState() });
+        m = await measureCredits(page);
+        t.check(`393px ${theme}: a comic with a description keeps today's stack`,
+          m.desc !== null && stacked(m, m.byline), JSON.stringify(m));
+        await done();
+
+        done = await prepare(page, { theme, route: 'issue/920103?list=credits', state: creditsState() });
+        m = await measureCredits(page);
+        t.check(`393px ${theme}: a comic with no credits keeps today's stack`,
+          m.factCount === 0 && stacked(m, m.byline), JSON.stringify(m));
+        await done();
+
+        done = await prepare(page, { theme, route: 'issue/920101?list=credits', state: creditsState() });
+        await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+        m = await measureCredits(page);
+        t.check(`393px ${theme}: with text at 200 percent the credits return below the cover`,
+          stacked(m, m.byline) && stacked(m, m.facts) && m.overflow <= 0, JSON.stringify(m));
+        await done();
+
+        done = await prepare(page, { width: 1280, theme, route: 'issue/920101?list=credits', state: creditsState() });
+        m = await measureCredits(page);
+        t.check(`1280px ${theme}: the desktop keeps its cover column and its row of facts`,
+          m.factsDisplay === 'flex' && m.facts.left >= m.art.right && m.controls.left >= m.art.right, JSON.stringify(m));
+        t.check(`1280px ${theme}: focus order matches the phone`, m.order.join('|') === order, JSON.stringify([m.order, order]));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
