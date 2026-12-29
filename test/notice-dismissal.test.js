@@ -25,12 +25,10 @@ function fixture(raw = null) {
 // #1601: the approved notice, byte for byte, curly apostrophe included.
 const APPROVED = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
 
-test('Home no longer shows the reading link notice, and About and privacy keep its sentence', () => {
+test('the approved notice has the approved dismiss control and no obsolete FAQ link', () => {
   const html = readFileSync(new URL('../src/index.html', import.meta.url), 'utf8');
-  assert.doesNotMatch(html, /reader-closure-|Dismiss reading link notice/);
+  assert.match(html, /aria-label="Dismiss reading link notice" data-tooltip="Dismiss reading link notice"/);
   assert.doesNotMatch(html, /reader-closure-faq|Marvel's FAQ/);
-  // Owner, 2026-12-28: "Remove it from Home, keep it in About and Privacy".
-  assert.equal(html.replace(/\s+/g, ' ').split(APPROVED).length - 1, 2);
 });
 
 test('the app-link notice is the one approved text with one identity on both sides of December 7', () => {

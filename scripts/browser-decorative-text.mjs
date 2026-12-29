@@ -223,22 +223,11 @@ export const decorativeGeneratedText = {
   title: 'decorative CSS symbols stay painted but do not enter accessible text',
   async run(page, t) {
     await page.goto(`${page.__origin}/#/home`, { waitUntil: 'load' });
-    // Home no longer carries a standing notice (owner, 2026-12-28), so the shared notice glyphs are
-    // measured on a probe notice placed where that one stood.
-    await page.waitForSelector('#view-home:not([hidden])');
-    const notice = '#decorative-notice-probe';
-    const text = '#decorative-notice-probe-text';
-    const original = { className: 'notice notice-warn', words: 'Comics you mark read will show here.' };
-    await page.evaluate(({ className, words }) => {
-      const probe = document.createElement('p');
-      probe.id = 'decorative-notice-probe';
-      probe.className = className;
-      const span = document.createElement('span');
-      span.id = 'decorative-notice-probe-text';
-      span.textContent = words;
-      probe.append(span);
-      document.querySelector('#view-home').prepend(probe);
-    }, original);
+    await page.waitForSelector('#reader-closure-notice', { visible: true });
+    const notice = '#reader-closure-notice';
+    const original = await page.$eval(notice, (element) => ({
+      className: element.className, words: element.querySelector('#reader-closure-text').textContent,
+    }));
     const variants = [
       ['notice notice-warn', '.notice-warn::before', '\u25b2'],
       ['notice notice-ok', '.notice-ok::before', '\u2713'],
@@ -268,7 +257,7 @@ export const decorativeGeneratedText = {
       for (const [className, rule, glyph] of variants) {
         await page.$eval(notice, (element, value) => { element.className = value; }, className);
         const words = className === 'pill-held' ? PILL_WORDS : original.words;
-        await page.$eval(text, (element, value) => { element.textContent = value; }, words);
+        await page.$eval('#reader-closure-text', (element, value) => { element.textContent = value; }, words);
         const label = `${mode.name} ${rule}`;
         await checkText(page, t, notice, words, glyph, label);
         if (rule === '.notice-warn::before') {
@@ -279,7 +268,7 @@ export const decorativeGeneratedText = {
         await checkMark(page, t, notice, label);
       }
       await page.$eval(notice, (element, value) => { element.className = value; }, original.className);
-      await page.$eval(text, (element, value) => { element.textContent = value; }, original.words);
+      await page.$eval('#reader-closure-text', (element, value) => { element.textContent = value; }, original.words);
       await page.evaluate(() => { location.hash = '#/add-search'; });
       const breadcrumb = '#view-add-search > .breadcrumb';
       await page.waitForSelector(breadcrumb, { visible: true });

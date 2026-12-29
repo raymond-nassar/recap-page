@@ -118,7 +118,7 @@ test('shared reader handoff visibly distinguishes conditional intent and exact r
     openIssueTab: () => { events.push('open'); return opened; },
     readerAction,
     announce: (message) => events.push(message),
-    // The Home notice is gone, so a handoff must not touch its device-local dismissal.
+    // S3: the first handoff that opens retires the Read notice, through the same device-local dismissal.
     createNoticeDismissal: () => {
       let seen = false;
       return { dismissed: () => seen, dismiss: () => { seen = true; noticeDismissals += 1; } };
@@ -143,7 +143,7 @@ test('shared reader handoff visibly distinguishes conditional intent and exact r
   }
   measure('plain paragraph, not a second live announcement', ['class', 'id', 'text'],
     Object.keys(helper().props).sort());
-  measure('opening a comic no longer writes the retired Home notice dismissal', 0, noticeDismissals);
+  measure('the first handoff that opens retires the Read notice, once', 1, noticeDismissals);
   outcome = { ok: false, error: 'Synthetic comic source no longer exists.' };
   context.open(issue, click(dom.controls.issue), 'synthetic');
   measure('resolver refusal visible', [1, outcome.error], shown());
