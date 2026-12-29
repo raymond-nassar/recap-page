@@ -273,6 +273,29 @@ test('a large published list update fits without writing a large inline delta', 
   assert.equal((await open()).state.issues[2200].title, 'Exact comic 2199');
 });
 
+test('comic details stay inline through 512 KiB of UTF-8 and move on the next byte', async () => {
+  const { disk, records, open } = fixture();
+  const list = createList(createEmptyState(), { name: 'Limit', id: 'limit' });
+  const items = Array.from({ length: 1500 }, (_, i) => ({ issueId: i + 1, title: `\u2605 ${i}` }));
+  const state = addIssuesToList(list, 'limit', items).state;
+  const limit = 512 * 1024;
+  const padding = limit - Buffer.byteLength(JSON.stringify(state.issues));
+  for (const [i, issue] of Object.values(state.issues).entries()) {
+    issue.title += 'a'.repeat(Math.floor(padding / items.length) + Number(i < padding % items.length));
+  }
+  assert.equal(Buffer.byteLength(JSON.stringify(state.issues)), limit);
+  const store = await open();
+  assert.ok((await store.updatePrepared(() => state)).ok);
+  assert.equal(records.size, 0);
+  assert.deepEqual(JSON.parse(disk.get(KEY)).issues, state.issues);
+
+  const next = upsertIssue(state, { ...state.issues[1], title: `${state.issues[1].title}!` });
+  assert.equal(Buffer.byteLength(JSON.stringify(next.issues)), limit + 1);
+  assert.ok((await store.updatePrepared(() => next)).ok);
+  assert.ok(records.has(JSON.parse(disk.get(KEY)).detailId));
+  assert.deepEqual((await open()).state.issues, next.issues);
+});
+
 test('a library large only because of notes needs no details database or lock', async () => {
   const { raw, disk } = fixture();
   const storage = createReadingStorage(raw, { locks: null, database: null });

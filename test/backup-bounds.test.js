@@ -550,11 +550,11 @@ test('a reading file larger than the history limit is read up to its own ceiling
   assert.equal(backupFileRefusal({ size: limit }), null);
   const medium = { size: MAX_BACKUP_BYTES + 1 };
   assert.equal(backupFileRefusal(medium), null);
-  assert.match(backupFileRefusal(medium, MAX_BACKUP_BYTES), /8\.0 MB/);
-  const refusal = backupFileRefusal({ size: limit + 1 });
-  assert.ok(refusal, 'a file over the ceiling must be refused');
-  assert.match(refusal, /24\.0 MB/);
-  assert.match(refusal, /nothing was changed/i);
+  assert.ok(backupFileRefusal(medium, MAX_BACKUP_BYTES));
+  assert.ok(backupFileRefusal({ size: limit + 1 }));
+  const file = { size: 25 * 1024 * 1024 };
+  assert.equal(backupFileRefusal(file), 'That file is 25.0 MB. The limit is 24.0 MB. Nothing was changed.');
+  assert.equal(backupFileRefusal(file, MAX_BACKUP_BYTES), 'That file is 25.0 MB. The limit is 8.0 MB. Nothing was changed.');
 });
 
 test('a file whose size the browser will not report is read rather than refused', () => {

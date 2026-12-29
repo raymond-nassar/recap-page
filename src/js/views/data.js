@@ -351,7 +351,7 @@ export function createDataView({
       // store sees a backup it is already a string, which is the cost this avoids.
       const refusal = backupFileRefusal(file);
       if (refusal) {
-        restoreValidation.fail(`Reading data is unchanged. Choose a reading-data JSON backup from this app and try again. ${refusal}`);
+        restoreValidation.fail(refusal);
         e.target.value = '';
         return;
       }

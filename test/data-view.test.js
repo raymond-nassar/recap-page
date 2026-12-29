@@ -224,19 +224,24 @@ test('Data paints local connection and cache status through its interface', () =
   assert.equal(iosNodes.cacheUsage.textContent, 'Cache unavailable in this app. The app still works, just with more network requests.');
 });
 
-test('restore notifies error for oversized file', async () => {
+test('restore reports only the size refusal and clears the picker without reading the file', async () => {
   const notifications = [];
   const nodes = stubElements();
+  const refusal = 'That file is 25.0 MB. The limit is 24.0 MB. Nothing was changed.';
   const view = createDataView(stubDeps({
     elements: () => nodes,
-    backupFileRefusal: () => 'too big',
+    backupFileRefusal: () => refusal,
     notify: (sel, msg, kind) => notifications.push({ sel, msg, kind }),
   }));
   view.wire();
-  await nodes.restoreFile._fire({ target: { files: [{ size: 999999999 }], value: 'x' } });
-  assert.equal(notifications.length, 1);
-  assert.match(notifications[0].msg, /^Reading data is unchanged\..*Choose.*too big/);
-  assert.equal(notifications[0].kind, 'error');
+  let reads = 0;
+  nodes.restoreFile.files = [{ text: async () => { reads += 1; } }];
+  nodes.restoreFile.value = 'reading.json';
+  await nodes.restoreFile._fire({ target: nodes.restoreFile });
+  assert.equal(reads, 0);
+  assert.equal(nodes.restoreFile.value, '');
+  assert.equal(nodes.restoreFile.focused, true);
+  assert.deepEqual(notifications, [{ sel: '#restore-report', msg: refusal, kind: 'error' }]);
 });
 
 test('restore confirms captured replacement, cancels safely and restores focus after reenable', async () => {

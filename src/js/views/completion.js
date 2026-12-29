@@ -560,7 +560,7 @@ export function createCompletionView({
     const generation = ++importGeneration;
     const refusal = backupFileRefusal(file);
     if (refusal) {
-      historyValidation.fail(`Completion history is unchanged. Choose a completion-history JSON backup from this app and try again. ${refusal}`);
+      historyValidation.fail(refusal);
       input.value = '';
       return;
     }

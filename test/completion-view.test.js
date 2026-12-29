@@ -719,11 +719,11 @@ test('history controls separate backups, bound file reads and confirm only valid
   let read = 0;
   const file = { text: async () => { read += 1; return JSON.stringify({ format: 'recap-page-list-history', version: 1, records: [] }); } };
   h.nodes.historyRestore.files = [file];
-  h.fileRefusal = 'File is too large';
+  h.fileRefusal = 'That file is 25.0 MB. The limit is 8.0 MB. Nothing was changed.';
   h.nodes.historyRestore.listeners.change({ target: h.nodes.historyRestore });
   await h.flush();
   assert.equal(read, 0);
-  assert.match(h.calls.notify.at(-1)[1], /too large/);
+  assert.equal(h.calls.notify.at(-1)[1], h.fileRefusal);
   h.fileRefusal = null;
   h.nodes.historyRestore.listeners.change({ target: h.nodes.historyRestore });
   await h.flush();

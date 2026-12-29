@@ -2624,7 +2624,7 @@ export function describeSize(bytes) {
 export function backupFileRefusal(file, limit = MAX_READER_BYTES) {
   const size = Number(file?.size);
   if (!Number.isFinite(size) || size <= limit) return null;
-  return `That file is ${describeSize(size)}. A backup this app writes is far smaller than the ${describeSize(limit)} limit, so this one was not read and nothing was changed.`;
+  return `That file is ${describeSize(size)}. The limit is ${describeSize(limit)}. Nothing was changed.`;
 }
 
 export function readingBackupText(backup, limit = MAX_READER_BYTES) {
@@ -2734,7 +2734,7 @@ const dataView = createDataView({
     const backup = exportBackup(store.state);
     const text = readingBackupText(backup);
     if (text === null) {
-      notify('#restore-report', backupFileRefusal(new Blob([JSON.stringify(backup)])), 'error');
+      notify('#restore-report', 'This backup is too large to restore. No file was downloaded.', 'error');
       return;
     }
     const result = await download('recap-page-backup.json', text, 'application/json');

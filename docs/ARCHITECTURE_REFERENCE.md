@@ -374,9 +374,9 @@ Saved comic details, cached responses, the complete restore journal and cloud ba
 use separate IndexedDB databases. Offline app files use the Cache API.
 
 **Large libraries.** `src/js/lib/savedDetails.js` gives the Store, journal and backup readers
-one complete schema 4 value. Small libraries keep it inline. The local schema 5 commit keeps
-the write token first, the reading data and a reference to a checked version of the comic
-details in `mrt-saved-details-v1`. The commit can carry changes and removals since that version,
+one complete schema 4 value. Preparation keeps up to 512 KiB of comic details (compact UTF-8
+JSON) inline. Above that, a local schema 5 commit keeps the write token first, the reading data
+and a checked reference to `mrt-saved-details-v1`. It can carry changes and removals since that version,
 so a read mark needs no database transaction. Adding a list prepares a new base. The same
 storage can hold exact prior, staging and recovery copies. Neither a response-cache clear nor
 an updated catalog replaces a reader's saved details.

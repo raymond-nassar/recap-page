@@ -9966,6 +9966,24 @@ const SCENARIOS = [
         await page.evaluate(() => document.activeElement.id === 'restore-file'
           && document.activeElement.getAttribute('aria-invalid') === 'true'
           && document.activeElement.getAttribute('aria-describedby').includes('restore-report')));
+      const oversized = await page.evaluate(async () => {
+        const { setDownloadHandler, browserDownload } = await import('./js/lib/download.js');
+        const ActualBlob = window.Blob;
+        let downloads = 0;
+        try {
+          // Exercise both the indented and compact size checks without a 25 MB library in every run.
+          window.Blob = class extends ActualBlob { get size() { return 25 * 1024 * 1024; } };
+          setDownloadHandler(() => { downloads += 1; return false; });
+          document.querySelector('#btn-export-json').click();
+          return { downloads, message: document.querySelector('#restore-report').textContent };
+        } finally {
+          window.Blob = ActualBlob;
+          setDownloadHandler(browserDownload);
+        }
+      });
+      t.check('an oversized reading backup explains the refusal without starting a download',
+        oversized.downloads === 0 && oversized.message === 'This backup is too large to restore. No file was downloaded.',
+        JSON.stringify(oversized));
       await page.evaluate(() => localStorage.setItem('mrt.list-history.v1', 'unreadable history fixture'));
       await page.reload({ waitUntil: 'load' });
       await page.waitForSelector('#view-data:not([hidden])');
