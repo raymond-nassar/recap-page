@@ -2504,7 +2504,7 @@ final class PresentationUITests: XCTestCase {
             let app = launch(category: category, emptyHomeTest: true)
             _ = try probeResult(of: app)
             // First-run Home no longer has its own introduction or Search shortcut: the owner moved
-            // the first step onto the Modern Timeline category tile, marked "Recommended start here",
+            // the first step onto the Modern Timeline category tile, marked "Recommended journey",
             // and left global Search to the bottom bar (docs/UX_IMPROVEMENT_PLAN.md). These are the
             // two targets a first-time reader is offered, so both are checked as one native target.
             let name = Self.firstRunTileName
@@ -2526,7 +2526,7 @@ final class PresentationUITests: XCTestCase {
                     XCTAssertTrue(link.waitForExistence(timeout: 30), "the recommended tile is one native link target")
                     revealNativeTarget(link, in: app, precise: true)
                     XCTAssertEqual(link.label, name, "the tile's full native label is its two drawn pieces")
-                    let pieces = ["Modern Timeline", "Recommended start here"]
+                    let pieces = ["Modern Timeline", "Recommended journey"]
                     if runsOnIOS27OrLater {
                         exposedPieces = exposedLinkPieces(pieces, in: firstRun, within: link)
                     } else {
@@ -2568,7 +2568,7 @@ final class PresentationUITests: XCTestCase {
     // (owner, 2026-12-28). Run 52506280489 still looked for the older count-first name and found no
     // Explore section on iPhone or iPad. These tests run only in CI's iOS jobs, so
     // test/home-view.test.js holds this name to the one Home's view renders.
-    private static let firstRunTileName = "Modern Timeline. Recommended start here."
+    private static let firstRunTileName = "Modern Timeline. Recommended journey."
 
     // The rail's Explore heading and list carry the same name on iPad, so Home's section is the
     // Explore container holding the recommended tile. The relaunch check took the first Explore

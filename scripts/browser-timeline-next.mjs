@@ -150,7 +150,7 @@ export const homeFrontDoor = {
   title: 'Home leads with the Modern Timeline card, and the guide card offers the starting point first',
   async run(page, t) {
     // Owner, 2026-12-28: the Modern Timeline leads Explore as a full-width card on a desktop, its title
-    // first with "Recommended start here" beneath, and the guide card no longer repeats it, so Find a
+    // first with "Recommended journey" beneath, and the guide card no longer repeats it, so Find a
     // starting point is the guide card's one filled button whether or not anything is saved.
     const readDoor = () => page.evaluate(() => {
       const find = document.querySelector('#home-find-start');
@@ -167,7 +167,7 @@ export const homeFrontDoor = {
         findVisible: Boolean(find?.checkVisibility()),
         leadFirst: items[0]?.contains(lead) ?? false,
         titleFirst: Boolean(title && label && (title.compareDocumentPosition(label) & Node.DOCUMENT_POSITION_FOLLOWING)
-          && label.textContent.trim() === 'Recommended start here'
+          && label.textContent.trim() === 'Recommended journey'
           && title.getBoundingClientRect().bottom <= label.getBoundingClientRect().top + 1),
         noCount: document.querySelector('#home-categories .home-path-count') === null,
         leadSpans: Math.abs(boxes[0].width - grid.width) <= 1,

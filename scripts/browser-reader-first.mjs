@@ -264,18 +264,19 @@ try {
 
     if (selectedCases.includes('timeline')) {
       await load('catalog');
-      await capture('catalog', ['#modern-timeline-feature .setup-guide-about > summary']);
+      await capture('catalog', ['#modern-timeline-feature .setup-guide-disclosure > summary']);
+      // Owner decision, 2026-12-29: the optional setup guides wait behind one closed summary
+      // rather than an introduction and an About disclosure.
       const copy = await page.$eval('#modern-timeline-feature', (node) => ({
-        intro: node.querySelector('.setup-guide-context > p:not(.eyebrow)').textContent,
-        closed: !node.querySelector('.setup-guide-about').open,
-        full: node.querySelector('.setup-guide-about > p').textContent,
+        summary: node.querySelector('.setup-guide-disclosure > summary')?.textContent.trim(),
+        closed: !node.querySelector('.setup-guide-disclosure').open,
+        intro: node.querySelectorAll('.setup-guide-context, .setup-guide-about').length,
       }));
-      check(copy.closed && copy.intro.split(/\s+/).length <= 25 && /optional.*directly/i.test(copy.intro),
-        prefix('Setup starts with concise, optional guidance'), copy);
-      await click(page, '#modern-timeline-feature .setup-guide-about > summary');
-      check(await page.$eval('#modern-timeline-feature .setup-guide-about > p', (node) => (
-        !!node.getClientRects().length && /1998.*not an official Marvel editorial-era boundary/.test(node.textContent)
-      )), prefix('full historical context remains accessible'));
+      check(copy.closed && copy.summary === 'Earlier stories (optional)' && copy.intro === 0,
+        prefix('Setup waits behind one closed, optional summary'), copy);
+      await click(page, '#modern-timeline-feature .setup-guide-disclosure > summary');
+      check(await page.$eval('#modern-timeline-feature .setup-guide-grid', (node) => !!node.getClientRects().length),
+        prefix('opening the summary shows the setup guides'));
     }
 
     if (selectedCases.includes('settings')) {

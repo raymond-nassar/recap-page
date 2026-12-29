@@ -442,9 +442,6 @@
                         <ul class="reading-options-list" id="hero-reading-options-list" hidden></ul>
                       </div>
                     </div>
-                    <!-- First-run help: shown by renderHero only while nothing in this Reading List
-                         is marked read, so it answers what the two buttons do and then goes. -->
-                    <p class="hero-first-run" id="hero-first-run" hidden>Comics open in the Marvel Comics app. When you finish one, press Mark read.</p>
                     <!-- The only progress display while a comic is up next. The ring replaces it
                          once every comic is read or deferred. -->
                     <div class="glance" id="hero-progress">
@@ -592,7 +589,6 @@
           <section id="view-issue" class="view view-wide" hidden aria-labelledby="issue-focus-h">
             <div class="head">
               <div class="head-left">
-                <p class="eyebrow">About this comic</p>
                 <h1 id="issue-focus-h">Comic details</h1>
                 <p class="sub" id="issue-focus-context"></p>
               </div>
@@ -890,8 +886,9 @@
           <!-- ---------------------------------------- catalog view -->
           <section id="view-catalog" class="view" hidden aria-labelledby="catalog-h">
             <div class="head"><div class="head-left">
-              <p class="eyebrow">Marvel Knights to Present</p>
               <h1 id="catalog-h">Modern Timeline</h1>
+              <!-- The whole timeline's progress, once, rather than on the card "You are here" marks. -->
+              <p class="sub" id="catalog-progress" hidden></p>
             </div></div>
             <div id="catalog-report" class="report"></div>
             <!-- Shown by the catalog view once the reader has read something on the whole timeline. -->
@@ -1466,6 +1463,9 @@
                 <img class="about-icon" src="./icons/icon.svg" alt="" aria-hidden="true" width="72" height="72" />
                 <img class="about-wm about-wm--light" src="./icons/wordmark.svg" alt="" aria-hidden="true" width="1000" height="168" /><img class="about-wm about-wm--dark" src="./icons/wordmark-dark.svg" alt="" aria-hidden="true" width="1000" height="168" />
                 <p class="about-mission">Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story.</p>
+                <p class="about-home">
+                  <a id="about-home-link" href="https://raymond-nassar.github.io/recap-page/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Visit the Recap Page website (opens in your browser)</a>
+                </p>
               </div>
               <h2>An unofficial fan project</h2>
               <p class="rail-hint">

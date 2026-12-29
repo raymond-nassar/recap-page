@@ -450,3 +450,12 @@ test('no page-wide :has() rule ends in a descendant :focus under main', () => {
   assert.match(css, /main :focus \{ scroll-margin-bottom: var\(--nav-clearance-bottom\); \}/);
   assert.match(css, /:root:has\(\.view:not\(\[hidden\]\) \.comic-builder:not\(\[hidden\]\)\) main \{ --nav-clearance-bottom: 0px; \}/);
 });
+
+// Owner decision, 2026-12-29: in About this list the universe reads as part of the source credit,
+// at its caption size and color and from the same edge, not as a separate larger line set in.
+test('About this list sets its universe line as part of the source credit', () => {
+  const rule = css.match(/\.order-desc \.universe-list-note \{([^}]*)\}/)?.[1] ?? '';
+  assert.match(rule, /margin: var\(--space-2\) 0 0;/);
+  assert.match(rule, /font-size: var\(--t-caption\);/);
+  assert.match(rule, /color: var\(--muted\);/);
+});

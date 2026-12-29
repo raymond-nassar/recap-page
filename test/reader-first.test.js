@@ -364,7 +364,12 @@ test('Setup keeps a concise optional lead and discloses its full historical cont
     elements: { query: (selector) => selector.endsWith('-results') ? { before: (feature) => rendered.push(feature) } : null },
   };
   runInNewContext(`${implementation}\nthis.render = ensureSetupGuideFeature;`, context);
-  for (const surface of ['catalog', 'modern']) {
+  context.render([], 'catalog', () => ({ id: 'setup', name: 'Setup to Modern Timeline' }));
+  const [timeline] = rendered.at(-1).children;
+  assert.equal(timeline.tag, 'details');
+  assert.equal(timeline.attrs.open, false);
+  assert.equal(timeline.children[0].attrs.text, 'Earlier stories (optional)');
+  for (const surface of ['modern']) {
     context.render([], surface, () => ({ id: 'setup', name: 'Setup to Modern Timeline' }));
     const [copy] = rendered.at(-1).children;
     const intro = copy.children.find((node) => node.tag === 'p' && node.attrs.class !== 'eyebrow');
@@ -378,7 +383,6 @@ test('Setup keeps a concise optional lead and discloses its full historical cont
     assert.match(detail.children[0].attrs.text, /About this starting point/);
     const full = detail.children.find((node) => node.tag === 'p').attrs.text;
     assert.match(full, /historical context.*characters and events/);
-    if (surface === 'catalog') assert.match(full, /1998.*not an official Marvel editorial-era boundary/);
   }
 });
 
