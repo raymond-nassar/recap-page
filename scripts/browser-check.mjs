@@ -4103,7 +4103,7 @@ const SCENARIOS = [
       // 2026-12-28: no card shows a count; the category page shows it beside the lists.
       t.check('the four Explore paths carry compact titles and labels and no counts',
         JSON.stringify(context.paths) === JSON.stringify([
-          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline' },
+          { key: 'timeline', label: 'Recommended journey', title: 'Modern Timeline' },
           { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights' },
           { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep' },
@@ -5970,7 +5970,7 @@ const SCENARIOS = [
         recommendation: document.querySelector('#home-primary-paths [data-category="timeline"] .home-path-label')?.textContent.trim(),
       }));
       t.check('clean Home recommends Modern Timeline without redundant introduction or global Search',
-        !initial.intro && !initial.search && initial.recommendation === 'Recommended start here',
+        !initial.intro && !initial.search && initial.recommendation === 'Recommended journey',
         JSON.stringify(initial));
 
       await page.setViewport({ width: 390, height: 844 });
@@ -5998,7 +5998,7 @@ const SCENARIOS = [
         };
       });
       t.check('at 390 pixels Modern Timeline and bottom-bar Search are visible without opening Navigation',
-        intermediate.browseName.includes('Modern Timeline. Recommended start here.')
+        intermediate.browseName.includes('Modern Timeline. Recommended journey.')
         && intermediate.addName === 'Search'
         && [intermediate.browse, intermediate.add].every((rect) => rect
           && rect.top >= 0 && rect.bottom <= 844 && rect.left >= 0 && rect.right <= 390
@@ -6064,7 +6064,7 @@ const SCENARIOS = [
         t.check(`${theme} first-run actions retain visible boundaries and names`,
           await page.$eval('#home-primary-paths [data-category="timeline"]', (button) => {
             const style = getComputedStyle(button);
-            return !button.hidden && button.textContent.includes('Recommended start here')
+            return !button.hidden && button.textContent.includes('Recommended journey')
               && style.borderStyle !== 'none' && style.borderWidth !== '0px';
           }));
       }
@@ -6161,7 +6161,7 @@ const SCENARIOS = [
         const categories = document.querySelector('#home-categories');
         return {
           firstRunHidden: !firstRun,
-          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended start here'),
+          recommended: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended journey'),
           continueHidden: continued.hidden,
           yoursHidden: yours.hidden,
           order: [continued, yours, categories].map((node) => Math.round(node.getBoundingClientRect().top)),
@@ -6233,7 +6233,7 @@ const SCENARIOS = [
       );
       t.check(`Home omits Setup guidance and its Modern Timeline card shows no count of the ${timelineCount} Reading Lists, also through the Browse address`,
         !home.recommendation && !home.homeCount
-        && home.homeName === 'Modern Timeline. Recommended start here.'
+        && home.homeName === 'Modern Timeline. Recommended journey.'
         && browseName === home.homeName,
         JSON.stringify({ ...home, browseName }));
       await open(page, '/?catalog=actual#/home');
@@ -19576,7 +19576,7 @@ SCENARIOS.push({
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])
-        .filter((button) => button.getAttribute('aria-label')?.includes('Recommended start here')
+        .filter((button) => button.getAttribute('aria-label')?.includes('Recommended journey')
           || button.getAttribute('aria-label')?.includes('Browse')
           || button.getAttribute('aria-label')?.includes('Movies and streaming')
           || button.getAttribute('aria-label')?.includes('Publication history')
@@ -20997,7 +20997,7 @@ SCENARIOS.push(
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
       const first = await page.evaluate(() => {
         const browse = document.querySelector('#home-primary-paths [data-category="timeline"]');
-        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Recommended start here'),
+        return { href: browse?.getAttribute('href'), recommended: browse?.textContent.includes('Recommended journey'),
           search: !!document.querySelector('#view-home [data-view="add"], #btn-home-add') };
       });
       t.check('first-run Home recommends the actual Timeline and leaves global Search to the bottom bar',

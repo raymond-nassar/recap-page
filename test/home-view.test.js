@@ -455,12 +455,12 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
   }
   const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
   // #905: the title and its subtitle in the order the card shows them, with no count (owner, 2026-12-28).
-  assert.equal(tile.attributes['aria-label'], 'Modern Timeline. Recommended start here.');
+  assert.equal(tile.attributes['aria-label'], 'Modern Timeline. Recommended journey.');
   // And the card's own text keeps them apart as words, which a reader of the text, the axe rules
-  // pass among them, would otherwise run together as "Modern TimelineRecommended start here".
+  // pass among them, would otherwise run together as "Modern TimelineRecommended journey".
   const text = (part) => (typeof part === 'string' ? part : part.textContent || part.children.map(text).join(''));
   const copy = tile.children.find((child) => child.classList?.contains('home-path-copy'));
-  assert.equal(text(copy), 'Modern Timeline Recommended start here');
+  assert.equal(text(copy), 'Modern Timeline Recommended journey');
   tile.onclick();
   assert.deepEqual(h.calls.navigate, ['catalog']);
 

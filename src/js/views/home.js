@@ -135,7 +135,7 @@ export function createHomeView({
   // category page, which shows it beside the lists themselves (owner, 2026-12-28). The Marvel Ages
   // era tiles share this tile and keep their eyebrow and count.
   function categoryTile(category, { home = false } = {}) {
-    const label = category.key === 'timeline' ? 'Recommended start here' : category.label;
+    const label = category.key === 'timeline' ? 'Recommended journey' : category.label;
     const count = `${category.count} ${category.count === 1
       ? (category.singular ?? 'Reading List')
       : (category.plural ?? 'Reading Lists')}`;
