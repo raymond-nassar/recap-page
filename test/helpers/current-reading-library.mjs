@@ -59,9 +59,11 @@ export const registeredCuratedGuides = curatedGuideRegistry.guides.map((entry) =
   assert.ok(!Object.hasOwn(entry, 'placeholderRowCount')
     || (Number.isInteger(entry.placeholderRowCount) && entry.placeholderRowCount > 0
       && entry.placeholderRowCount < entry.rowCount));
+  // Every comic of a list can be an owner-confirmed identity the provider refuses, as Queen in
+  // Black's eighteen are, so empty records may account for the whole list.
   assert.ok(!Object.hasOwn(entry, 'emptyRecordCount')
     || (Number.isInteger(entry.emptyRecordCount) && entry.emptyRecordCount > 0
-      && entry.emptyRecordCount + (entry.placeholderRowCount ?? 0) < entry.rowCount));
+      && entry.emptyRecordCount + (entry.placeholderRowCount ?? 0) <= entry.rowCount));
   return entry;
 });
 assert.equal(new Set([...registeredOwnerContracts, ...registeredCuratedGuides]

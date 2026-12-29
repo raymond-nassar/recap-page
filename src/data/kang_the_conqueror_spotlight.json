@@ -1,0 +1,6764 @@
+{
+  "id": "kang-the-conqueror-spotlight",
+  "name": "Kang the Conqueror",
+  "description": "Kang the Conqueror fights the Avengers across time, meeting other versions of himself along the way. Fantastic Four and Avengers come first, then Avengers Forever, Universe X and Uncanny Avengers, with the latest Avengers to close.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/kang-the-conqueror-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:48:56.846Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 215,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 12994,
+      "title": "Fantastic Four (1961) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/12994/fantastic_four_1961_19",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1963-10-01T00:00:00+0000",
+      "mu": "1963-10-01T00:00:00+0000",
+      "digitalId": 4630,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5aa98a19436ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dick Ayers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jack Kirby",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8698,
+      "title": "Fantastic Four Annual (1963) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/8698/fantastic_four_annual_1963_2",
+      "seriesId": 2012,
+      "seriesName": "Fantastic Four Annual (1963 - 1994)",
+      "onSale": "1964-09-01T00:00:00+0000",
+      "mu": "1964-09-01T00:00:00+0000",
+      "digitalId": 1887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5ad790a5a5116",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chic Stone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jack Kirby",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7332,
+      "title": "Avengers (1963) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/7332/avengers_1963_8",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1964-09-01T00:00:00+0000",
+      "mu": "1964-09-01T00:00:00+0000",
+      "digitalId": 4227,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/58519a114854d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dick Ayers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jack Kirby",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6953,
+      "title": "Avengers (1963) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/6953/avengers_1963_10",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1964-11-01T00:00:00+0000",
+      "mu": "1964-11-01T00:00:00+0000",
+      "digitalId": 489,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/4e8f2041d81da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dick Ayers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11055,
+      "title": "Strange Tales (1951) #134",
+      "number": "134",
+      "url": "https://www.marvel.com/comics/issue/11055/strange_tales_1951_134",
+      "seriesId": 2076,
+      "seriesName": "Strange Tales (1951 - 1968)",
+      "onSale": "1965-07-01T00:00:00+0000",
+      "mu": "1965-07-01T00:00:00+0000",
+      "digitalId": 4382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/664374576448f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Steve Ditko",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7097,
+      "title": "Avengers (1963) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/7097/avengers_1963_23",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1965-12-01T00:00:00+0000",
+      "mu": "1965-12-01T00:00:00+0000",
+      "digitalId": 4189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/58542213601d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Sr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7108,
+      "title": "Avengers (1963) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/7108/avengers_1963_24",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1966-01-01T00:00:00+0000",
+      "mu": "1966-01-01T00:00:00+0000",
+      "digitalId": 4190,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/585444af6fe21",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dick Ayers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11468,
+      "title": "Thor (1966) #140",
+      "number": "140",
+      "url": "https://www.marvel.com/comics/issue/11468/thor_1966_140",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1967-05-01T00:00:00+0000",
+      "mu": "1967-05-01T00:00:00+0000",
+      "digitalId": 4452,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/4f67657aa9a87",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Vince Colletta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jack Kirby",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6934,
+      "title": "Avengers Annual (1967) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/6934/avengers_annual_1967_2",
+      "seriesId": 1988,
+      "seriesName": "Avengers Annual (1967 - 1994)",
+      "onSale": "1968-09-01T00:00:00+0000",
+      "mu": "1968-09-01T00:00:00+0000",
+      "digitalId": 4177,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/4f6758b134276",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Vince Colletta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "penciler"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Werner Roth",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7320,
+      "title": "Avengers (1963) #69",
+      "number": "69",
+      "url": "https://www.marvel.com/comics/issue/7320/avengers_1963_69",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1969-10-01T00:00:00+0000",
+      "mu": "1969-10-01T00:00:00+0000",
+      "digitalId": 5220,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/586d5652ac80c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam Grainger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7322,
+      "title": "Avengers (1963) #70",
+      "number": "70",
+      "url": "https://www.marvel.com/comics/issue/7322/avengers_1963_70",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1969-11-01T00:00:00+0000",
+      "mu": "1969-11-01T00:00:00+0000",
+      "digitalId": 5224,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb6dec38250f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam Grainger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7323,
+      "title": "Avengers (1963) #71",
+      "number": "71",
+      "url": "https://www.marvel.com/comics/issue/7323/avengers_1963_71",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1969-12-01T00:00:00+0000",
+      "mu": "1969-12-01T00:00:00+0000",
+      "digitalId": 1479,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/586d6db2497fe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam Grainger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8946,
+      "title": "Incredible Hulk (1962) #135",
+      "number": "135",
+      "url": "https://www.marvel.com/comics/issue/8946/incredible_hulk_1962_135",
+      "seriesId": 2021,
+      "seriesName": "Incredible Hulk (1962 - 1999)",
+      "onSale": "1971-01-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 6085,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/4bb67026ebdaf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sal Buscema",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 19714,
+      "title": "Marvel Team-Up (1972) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/19714/marvel_team-up_1972_9",
+      "seriesId": 3716,
+      "seriesName": "Marvel Team-Up (1972 - 1985)",
+      "onSale": "1973-05-01T00:00:00+0000",
+      "mu": "1973-05-01T00:00:00+0000",
+      "digitalId": 23065,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/50add29e6859f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Ross Andru",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 19576,
+      "title": "Marvel Team-Up (1972) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/19576/marvel_team-up_1972_10",
+      "seriesId": 3716,
+      "seriesName": "Marvel Team-Up (1972 - 1985)",
+      "onSale": "1973-06-01T00:00:00+0000",
+      "mu": "1973-06-01T00:00:00+0000",
+      "digitalId": 47469,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5d1f745de0929",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Mooney",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 19587,
+      "title": "Marvel Team-Up (1972) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/19587/marvel_team-up_1972_11",
+      "seriesId": 3716,
+      "seriesName": "Marvel Team-Up (1972 - 1985)",
+      "onSale": "1973-07-01T00:00:00+0000",
+      "mu": "1973-07-01T00:00:00+0000",
+      "digitalId": 47470,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5d1f7c22b5054",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Mooney",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        },
+        {
+          "name": "Len Wein",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6984,
+      "title": "Avengers (1963) #128",
+      "number": "128",
+      "url": "https://www.marvel.com/comics/issue/6984/avengers_1963_128",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1974-10-01T00:00:00+0000",
+      "mu": "1974-10-01T00:00:00+0000",
+      "digitalId": 29960,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/5878f439d6843",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 6985,
+      "title": "Avengers (1963) #129",
+      "number": "129",
+      "url": "https://www.marvel.com/comics/issue/6985/avengers_1963_129",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1974-11-01T00:00:00+0000",
+      "mu": "1974-11-01T00:00:00+0000",
+      "digitalId": 29256,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/04/5878fdf9cb3fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20021,
+      "title": "Giant-Size Avengers (1974) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20021/giant-size_avengers_1974_2",
+      "seriesId": 3729,
+      "seriesName": "Giant-Size Avengers (1974)",
+      "onSale": "1974-11-10T00:00:00+0000",
+      "mu": "2016-12-12T00:00:00+0000",
+      "digitalId": 37071,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/57f267a7b2aaa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 68,
+      "creators": [
+        {
+          "name": "Dick Ayers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Giacoia",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Cockrum",
+          "role": "penciler"
+        },
+        {
+          "name": "Jack Kirby",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Wilson",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6987,
+      "title": "Avengers (1963) #130",
+      "number": "130",
+      "url": "https://www.marvel.com/comics/issue/6987/avengers_1963_130",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1974-12-01T00:00:00+0000",
+      "mu": "1974-12-01T00:00:00+0000",
+      "digitalId": 29258,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/58790646068ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6988,
+      "title": "Avengers (1963) #131",
+      "number": "131",
+      "url": "https://www.marvel.com/comics/issue/6988/avengers_1963_131",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-01-01T00:00:00+0000",
+      "mu": "1975-01-01T00:00:00+0000",
+      "digitalId": 29118,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/f0/587e291850660",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6989,
+      "title": "Avengers (1963) #132",
+      "number": "132",
+      "url": "https://www.marvel.com/comics/issue/6989/avengers_1963_132",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-02-01T00:00:00+0000",
+      "mu": "1975-02-01T00:00:00+0000",
+      "digitalId": 29142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/587e31c4e3596",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20022,
+      "title": "Giant-Size Avengers (1974) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20022/giant-size_avengers_1974_3",
+      "seriesId": 3729,
+      "seriesName": "Giant-Size Avengers (1974)",
+      "onSale": "1975-02-01T00:00:00+0000",
+      "mu": "1975-02-01T00:00:00+0000",
+      "digitalId": 42422,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5cacb72c50e99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dave Cockrum",
+          "role": "penciler"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6990,
+      "title": "Avengers (1963) #133",
+      "number": "133",
+      "url": "https://www.marvel.com/comics/issue/6990/avengers_1963_133",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-03-01T00:00:00+0000",
+      "mu": "1975-03-01T00:00:00+0000",
+      "digitalId": 29286,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/587e382724977",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6991,
+      "title": "Avengers (1963) #134",
+      "number": "134",
+      "url": "https://www.marvel.com/comics/issue/6991/avengers_1963_134",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-04-01T00:00:00+0000",
+      "mu": "1975-04-01T00:00:00+0000",
+      "digitalId": 29255,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/587e40fce0e56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Staton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sal Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6992,
+      "title": "Avengers (1963) #135",
+      "number": "135",
+      "url": "https://www.marvel.com/comics/issue/6992/avengers_1963_135",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-05-01T00:00:00+0000",
+      "mu": "1975-05-01T00:00:00+0000",
+      "digitalId": 29257,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/587e4a128c8b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Frank Chiaramonte",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Tuska",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20023,
+      "title": "Giant-Size Avengers (1974) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20023/giant-size_avengers_1974_4",
+      "seriesId": 3729,
+      "seriesName": "Giant-Size Avengers (1974)",
+      "onSale": "1975-06-01T00:00:00+0000",
+      "mu": "1975-06-01T00:00:00+0000",
+      "digitalId": 6024,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4bb68ad96310c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Tartaglione",
+          "role": "cover artist"
+        },
+        {
+          "name": "Don Heck",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6999,
+      "title": "Avengers (1963) #141",
+      "number": "141",
+      "url": "https://www.marvel.com/comics/issue/6999/avengers_1963_141",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-11-01T00:00:00+0000",
+      "mu": "1975-11-01T00:00:00+0000",
+      "digitalId": 589,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/587e87f930f92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Vince Colletta",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7000,
+      "title": "Avengers (1963) #142",
+      "number": "142",
+      "url": "https://www.marvel.com/comics/issue/7000/avengers_1963_142",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1975-12-01T00:00:00+0000",
+      "mu": "1975-12-01T00:00:00+0000",
+      "digitalId": 5128,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/4bb6deade8315",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Vince Colletta",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7001,
+      "title": "Avengers (1963) #143",
+      "number": "143",
+      "url": "https://www.marvel.com/comics/issue/7001/avengers_1963_143",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1976-01-01T00:00:00+0000",
+      "mu": "1976-01-01T00:00:00+0000",
+      "digitalId": 5129,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bb6dea895a15",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam Grainger",
+          "role": "cover artist"
+        },
+        {
+          "name": "George Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11609,
+      "title": "Thor (1966) #281",
+      "number": "281",
+      "url": "https://www.marvel.com/comics/issue/11609/thor_1966_281",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1979-03-01T00:00:00+0000",
+      "mu": "1979-03-01T00:00:00+0000",
+      "digitalId": 29398,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4f68be3102c6c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Pablo Marcos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Pollard",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        },
+        {
+          "name": "Ralph Macchio",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11610,
+      "title": "Thor (1966) #282",
+      "number": "282",
+      "url": "https://www.marvel.com/comics/issue/11610/thor_1966_282",
+      "seriesId": 2083,
+      "seriesName": "Thor (1966 - 1996)",
+      "onSale": "1979-04-01T00:00:00+0000",
+      "mu": "1979-04-01T00:00:00+0000",
+      "digitalId": 29959,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/59d7d2fa52806",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Pablo Marcos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Pollard",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        },
+        {
+          "name": "Ralph Macchio",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12142,
+      "title": "What If? (1977) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/12142/what_if_1977_29",
+      "seriesId": 2095,
+      "seriesName": "What If? (1977 - 1984)",
+      "onSale": "1981-10-01T00:00:00+0000",
+      "mu": "1981-10-01T00:00:00+0000",
+      "digitalId": 11758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5bdcb1c7e292c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Gordon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Mcleod",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Sinnott",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Kupperberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Wilson",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter B. Gillis",
+          "role": "writer"
+        },
+        {
+          "name": "Steven Grant",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13086,
+      "title": "Fantastic Four (1961) #272",
+      "number": "272",
+      "url": "https://www.marvel.com/comics/issue/13086/fantastic_four_1961_272",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-11-01T00:00:00+0000",
+      "mu": "1984-11-01T00:00:00+0000",
+      "digitalId": 5914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/4bb78fba43196",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13087,
+      "title": "Fantastic Four (1961) #273",
+      "number": "273",
+      "url": "https://www.marvel.com/comics/issue/13087/fantastic_four_1961_273",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1984-12-01T00:00:00+0000",
+      "mu": "1984-12-01T00:00:00+0000",
+      "digitalId": 5915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/4bb78fb4d0e69",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 7138,
+      "title": "Avengers (1963) #267",
+      "number": "267",
+      "url": "https://www.marvel.com/comics/issue/7138/avengers_1963_267",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 5163,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/5888df9ab93f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7139,
+      "title": "Avengers (1963) #268",
+      "number": "268",
+      "url": "https://www.marvel.com/comics/issue/7139/avengers_1963_268",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 5164,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5888e1c3ef545",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7140,
+      "title": "Avengers (1963) #269",
+      "number": "269",
+      "url": "https://www.marvel.com/comics/issue/7140/avengers_1963_269",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1986-07-01T00:00:00+0000",
+      "mu": "1986-07-01T00:00:00+0000",
+      "digitalId": 5165,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/5888e3a390ff6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7165,
+      "title": "Avengers (1963) #291",
+      "number": "291",
+      "url": "https://www.marvel.com/comics/issue/7165/avengers_1963_291",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-05-01T00:00:00+0000",
+      "mu": "1988-05-01T00:00:00+0000",
+      "digitalId": 31145,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/560c4404213e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7166,
+      "title": "Avengers (1963) #292",
+      "number": "292",
+      "url": "https://www.marvel.com/comics/issue/7166/avengers_1963_292",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-06-01T00:00:00+0000",
+      "mu": "1988-06-01T00:00:00+0000",
+      "digitalId": 31146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/526167437b5f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7167,
+      "title": "Avengers (1963) #293",
+      "number": "293",
+      "url": "https://www.marvel.com/comics/issue/7167/avengers_1963_293",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-07-01T00:00:00+0000",
+      "mu": "1988-07-01T00:00:00+0000",
+      "digitalId": 31147,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5261670ab8b4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7168,
+      "title": "Avengers (1963) #294",
+      "number": "294",
+      "url": "https://www.marvel.com/comics/issue/7168/avengers_1963_294",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-08-01T00:00:00+0000",
+      "mu": "1988-08-01T00:00:00+0000",
+      "digitalId": 31242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/536bca8d6dc1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7169,
+      "title": "Avengers (1963) #295",
+      "number": "295",
+      "url": "https://www.marvel.com/comics/issue/7169/avengers_1963_295",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-09-01T00:00:00+0000",
+      "mu": "1988-09-01T00:00:00+0000",
+      "digitalId": 31243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/536bca5e07e0d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7170,
+      "title": "Avengers (1963) #296",
+      "number": "296",
+      "url": "https://www.marvel.com/comics/issue/7170/avengers_1963_296",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-10-01T00:00:00+0000",
+      "mu": "1988-10-01T00:00:00+0000",
+      "digitalId": 31244,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/536bca320034d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7171,
+      "title": "Avengers (1963) #297",
+      "number": "297",
+      "url": "https://www.marvel.com/comics/issue/7171/avengers_1963_297",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1988-11-01T00:00:00+0000",
+      "mu": "1988-11-01T00:00:00+0000",
+      "digitalId": 31245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/536bca0348d1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7176,
+      "title": "Avengers (1963) #300",
+      "number": "300",
+      "url": "https://www.marvel.com/comics/issue/7176/avengers_1963_300",
+      "seriesId": 1991,
+      "seriesName": "Avengers (1963 - 1996)",
+      "onSale": "1989-02-01T00:00:00+0000",
+      "mu": "2012-07-19T00:00:00+0000",
+      "digitalId": 21962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4e946b9b0ae02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Buscema",
+          "role": "penciler"
+        },
+        {
+          "name": "Ralph Macchio",
+          "role": "writer"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13143,
+      "title": "Fantastic Four (1961) #323",
+      "number": "323",
+      "url": "https://www.marvel.com/comics/issue/13143/fantastic_four_1961_323",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1989-02-01T00:00:00+0000",
+      "mu": "1989-02-01T00:00:00+0000",
+      "digitalId": 23577,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5ac3932c871e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Romeo Tanghal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Pollard",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13144,
+      "title": "Fantastic Four (1961) #324",
+      "number": "324",
+      "url": "https://www.marvel.com/comics/issue/13144/fantastic_four_1961_324",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1989-03-01T00:00:00+0000",
+      "mu": "1989-03-01T00:00:00+0000",
+      "digitalId": 23272,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/40/5ac3a1a268d00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Romeo Tanghal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Keith Pollard",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13145,
+      "title": "Fantastic Four (1961) #325",
+      "number": "325",
+      "url": "https://www.marvel.com/comics/issue/13145/fantastic_four_1961_325",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1989-04-01T00:00:00+0000",
+      "mu": "1989-04-01T00:00:00+0000",
+      "digitalId": 33637,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5ac4d6c72efa9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Romeo Tanghal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rich Buckler",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Englehart",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13158,
+      "title": "Fantastic Four (1961) #337",
+      "number": "337",
+      "url": "https://www.marvel.com/comics/issue/13158/fantastic_four_1961_337",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1990-02-01T00:00:00+0000",
+      "mu": "1990-02-01T00:00:00+0000",
+      "digitalId": 5932,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5ac63ae734fed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13159,
+      "title": "Fantastic Four (1961) #338",
+      "number": "338",
+      "url": "https://www.marvel.com/comics/issue/13159/fantastic_four_1961_338",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1990-03-01T00:00:00+0000",
+      "mu": "1990-03-01T00:00:00+0000",
+      "digitalId": 5933,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/5ac646713130d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13160,
+      "title": "Fantastic Four (1961) #339",
+      "number": "339",
+      "url": "https://www.marvel.com/comics/issue/13160/fantastic_four_1961_339",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1990-04-01T00:00:00+0000",
+      "mu": "1990-04-01T00:00:00+0000",
+      "digitalId": 5934,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5ac6529c3ff3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13162,
+      "title": "Fantastic Four (1961) #340",
+      "number": "340",
+      "url": "https://www.marvel.com/comics/issue/13162/fantastic_four_1961_340",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1990-05-01T00:00:00+0000",
+      "mu": "1990-05-01T00:00:00+0000",
+      "digitalId": 5935,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5ac675e16bfb0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 13163,
+      "title": "Fantastic Four (1961) #341",
+      "number": "341",
+      "url": "https://www.marvel.com/comics/issue/13163/fantastic_four_1961_341",
+      "seriesId": 2121,
+      "seriesName": "Fantastic Four (1961 - 1998)",
+      "onSale": "1990-06-01T00:00:00+0000",
+      "mu": "1990-06-01T00:00:00+0000",
+      "digitalId": 5936,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4c365f92dcac3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Walt Simonson",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 17802,
+      "title": "West Coast Avengers (1985) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/17802/west_coast_avengers_1985_60",
+      "seriesId": 3630,
+      "seriesName": "West Coast Avengers (1985 - 1994)",
+      "onSale": "1990-07-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 10940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5ca60fdc43660",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17803,
+      "title": "West Coast Avengers (1985) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/17803/west_coast_avengers_1985_61",
+      "seriesId": 3630,
+      "seriesName": "West Coast Avengers (1985 - 1994)",
+      "onSale": "1990-08-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 10941,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5ca61b3033e87",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17804,
+      "title": "West Coast Avengers (1985) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/17804/west_coast_avengers_1985_62",
+      "seriesId": 3630,
+      "seriesName": "West Coast Avengers (1985 - 1994)",
+      "onSale": "1990-09-01T00:00:00+0000",
+      "mu": "2009-10-09T00:00:00+0000",
+      "digitalId": 10942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5ca6243e8c67b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 12149,
+      "title": "What If? (1977) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/12149/what_if_1977_35",
+      "seriesId": 2095,
+      "seriesName": "What If? (1977 - 1984)",
+      "onSale": "1982-10-01T00:00:00+0000",
+      "mu": "1982-10-01T00:00:00+0000",
+      "digitalId": 21492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5bdb0a88ae298",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Ditko",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        },
+        {
+          "name": "Gregory Ben Larocque",
+          "role": "penciler"
+        },
+        {
+          "name": "Alan Zelenetz",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12150,
+      "title": "What If? (1977) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/12150/what_if_1977_36",
+      "seriesId": 2095,
+      "seriesName": "What If? (1977 - 1984)",
+      "onSale": "1982-12-01T00:00:00+0000",
+      "mu": "1982-12-01T00:00:00+0000",
+      "digitalId": 21500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/10/5bdb14e0c31b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Byrne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Vosburg",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Mantlo",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12151,
+      "title": "What If? (1977) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/12151/what_if_1977_37",
+      "seriesId": 2095,
+      "seriesName": "What If? (1977 - 1984)",
+      "onSale": "1983-02-01T00:00:00+0000",
+      "mu": "1983-02-01T00:00:00+0000",
+      "digitalId": 21507,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5bdb2197750f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Sam De La Rosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mitchell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Weiss",
+          "role": "penciler"
+        },
+        {
+          "name": "Arvell Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Vosburg",
+          "role": "penciler"
+        },
+        {
+          "name": "David Anthony Kraft",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12152,
+      "title": "What If? (1977) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/12152/what_if_1977_38",
+      "seriesId": 2095,
+      "seriesName": "What If? (1977 - 1984)",
+      "onSale": "1983-04-01T00:00:00+0000",
+      "mu": "1983-04-01T00:00:00+0000",
+      "digitalId": 21516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/50ad72e91a8bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andy Mushynsky",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Reed",
+          "role": "penciler"
+        },
+        {
+          "name": "Paty Cockrum",
+          "role": "penciler"
+        },
+        {
+          "name": "David Michelinie",
+          "role": "writer"
+        },
+        {
+          "name": "Rich Margopoulos",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12153,
+      "title": "What If? (1977) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/12153/what_if_1977_39",
+      "seriesId": 2095,
+      "seriesName": "What If? (1977 - 1984)",
+      "onSale": "1983-06-01T00:00:00+0000",
+      "mu": "2023-05-17T15:34:00+0000",
+      "digitalId": 44679,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/646d14a5c571a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 9292,
+      "title": "Infinity War (1992) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/9292/infinity_war_1992_1",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-06-01T00:00:00+0000",
+      "mu": "1992-06-01T00:00:00+0000",
+      "digitalId": 2018,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/51f696c2a1263",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9293,
+      "title": "Infinity War (1992) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/9293/infinity_war_1992_2",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-07-01T00:00:00+0000",
+      "mu": "1992-07-01T00:00:00+0000",
+      "digitalId": 3366,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/51f696b5ab49e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9294,
+      "title": "Infinity War (1992) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/9294/infinity_war_1992_3",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-08-01T00:00:00+0000",
+      "mu": "1992-08-01T00:00:00+0000",
+      "digitalId": 3367,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/51f696aa57eb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9295,
+      "title": "Infinity War (1992) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/9295/infinity_war_1992_4",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-09-01T00:00:00+0000",
+      "mu": "1992-09-01T00:00:00+0000",
+      "digitalId": 3368,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/51f6969dce931",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9296,
+      "title": "Infinity War (1992) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/9296/infinity_war_1992_5",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-10-01T00:00:00+0000",
+      "mu": "1992-10-01T00:00:00+0000",
+      "digitalId": 3369,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/51f696959ffbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 9297,
+      "title": "Infinity War (1992) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/9297/infinity_war_1992_6",
+      "seriesId": 2024,
+      "seriesName": "Infinity War (1992)",
+      "onSale": "1992-11-01T00:00:00+0000",
+      "mu": "1992-11-01T00:00:00+0000",
+      "digitalId": 3370,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/51f69686e27c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17876,
+      "title": "Captain America Annual (1971) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/17876/captain_america_annual_1971_11",
+      "seriesId": 3629,
+      "seriesName": "Captain America Annual (1971 - 1991)",
+      "onSale": "1992-01-11T00:00:00+0000",
+      "mu": "2016-12-05T00:00:00+0000",
+      "digitalId": 38178,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5810e9a4980fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Charles Barnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kathryn Bolinger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Alexander",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Yanizeski",
+          "role": "penciler"
+        },
+        {
+          "name": "George Caragonne",
+          "role": "writer"
+        },
+        {
+          "name": "James Brock",
+          "role": "writer"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Sanderson",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16678,
+      "title": "Thor Annual (1966) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/16678/thor_annual_1966_17",
+      "seriesId": 2978,
+      "seriesName": "Thor Annual (1966 - 2001)",
+      "onSale": "1992-01-17T00:00:00+0000",
+      "mu": "2017-02-27T00:00:00+0000",
+      "digitalId": 38187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/5845770a2a545",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 68,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geof Isherwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Kobasic",
+          "role": "penciler"
+        },
+        {
+          "name": "Kirk Jarvinen",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Yanizeski",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Panella",
+          "role": "penciler"
+        },
+        {
+          "name": "George Caragonne",
+          "role": "writer"
+        },
+        {
+          "name": "John Lewandowski",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Sanderson",
+          "role": "writer"
+        },
+        {
+          "name": "Roy Thomas",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8704,
+      "title": "Fantastic Four Annual (1963) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/8704/fantastic_four_annual_1963_25",
+      "seriesId": 2012,
+      "seriesName": "Fantastic Four Annual (1963 - 1994)",
+      "onSale": "1992-01-01T00:00:00+0000",
+      "mu": "1992-01-01T00:00:00+0000",
+      "digitalId": 38179,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/566897f34c977",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Charles Barnett III",
+          "role": "cover artist"
+        },
+        {
+          "name": "Larry Alexander",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ray Kryssing",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Kirk Jarvinen",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Yanizeski",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Sanderson",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Defalco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6936,
+      "title": "Avengers Annual (1967) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/6936/avengers_annual_1967_21",
+      "seriesId": 1988,
+      "seriesName": "Avengers Annual (1967 - 1994)",
+      "onSale": "1992-01-21T00:00:00+0000",
+      "mu": "2016-10-03T00:00:00+0000",
+      "digitalId": 38175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/57bf1d007d8f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brad Vancata",
+          "role": "cover artist"
+        },
+        {
+          "name": "Charles Barnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fred Fredericks",
+          "role": "cover artist"
+        },
+        {
+          "name": "Herb Trimpe",
+          "role": "penciler"
+        },
+        {
+          "name": "Karl Altstaetter",
+          "role": "penciler"
+        },
+        {
+          "name": "Rich Yanizeski",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "George Caragonne",
+          "role": "writer"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Sanderson",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Benson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55892,
+      "title": "Avengers: The Terminatrix Objective (1993) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/55892/avengers_the_terminatrix_objective_1993_1",
+      "seriesId": 20560,
+      "seriesName": "Avengers: The Terminatrix Objective (1993)",
+      "onSale": "1993-09-01T00:00:00+0000",
+      "mu": "2016-10-10T00:00:00+0000",
+      "digitalId": 38516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/57d6b94841b93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55893,
+      "title": "Avengers: The Terminatrix Objective (1993) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/55893/avengers_the_terminatrix_objective_1993_2",
+      "seriesId": 20560,
+      "seriesName": "Avengers: The Terminatrix Objective (1993)",
+      "onSale": "1993-10-01T00:00:00+0000",
+      "mu": "2016-10-10T00:00:00+0000",
+      "digitalId": 38520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/57d6bb91d1b27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55894,
+      "title": "Avengers: The Terminatrix Objective (1993) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/55894/avengers_the_terminatrix_objective_1993_3",
+      "seriesId": 20560,
+      "seriesName": "Avengers: The Terminatrix Objective (1993)",
+      "onSale": "1993-11-01T00:00:00+0000",
+      "mu": "2016-10-10T00:00:00+0000",
+      "digitalId": 38521,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/57d6bc7811697",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55895,
+      "title": "Avengers: The Terminatrix Objective (1993) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/55895/avengers_the_terminatrix_objective_1993_4",
+      "seriesId": 20560,
+      "seriesName": "Avengers: The Terminatrix Objective (1993)",
+      "onSale": "1993-12-01T00:00:00+0000",
+      "mu": "2016-10-10T00:00:00+0000",
+      "digitalId": 38522,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/57d6bd656c4e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Gustovich",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Gruenwald",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60189,
+      "title": "Rise of Apocalypse (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/60189/rise_of_apocalypse_1996_1",
+      "seriesId": 22174,
+      "seriesName": "Rise of Apocalypse (1996 - 1997)",
+      "onSale": "1996-10-01T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/58b893ac04123",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Adam Pollina",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60190,
+      "title": "Rise of Apocalypse (1996) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/60190/rise_of_apocalypse_1996_2",
+      "seriesId": 22174,
+      "seriesName": "Rise of Apocalypse (1996 - 1997)",
+      "onSale": "1996-11-01T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/58b88f37e0d3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Adam Pollina",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60191,
+      "title": "Rise of Apocalypse (1996) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/60191/rise_of_apocalypse_1996_3",
+      "seriesId": 22174,
+      "seriesName": "Rise of Apocalypse (1996 - 1997)",
+      "onSale": "1996-12-01T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42141,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/58b893ba583f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Adam Pollina",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60192,
+      "title": "Rise of Apocalypse (1996) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/60192/rise_of_apocalypse_1996_4",
+      "seriesId": 22174,
+      "seriesName": "Rise of Apocalypse (1996 - 1997)",
+      "onSale": "1997-01-01T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/58b893d180d08",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Adam Pollina",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7434,
+      "title": "Cable (1993) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/7434/cable_1993_57",
+      "seriesId": 1995,
+      "seriesName": "Cable (1993 - 2002)",
+      "onSale": "1998-08-01T00:00:00+0000",
+      "mu": "1998-08-01T00:00:00+0000",
+      "digitalId": 46953,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/59fa2e12f24e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Benjamin",
+          "role": "penciler"
+        },
+        {
+          "name": "Joe Casey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6946,
+      "title": "Avengers Forever (1998) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/6946/avengers_forever_1998_1",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1998-12-01T00:00:00+0000",
+      "mu": "1998-12-01T00:00:00+0000",
+      "digitalId": 1494,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/60d5e4d072e3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12405,
+      "title": "Avengers Forever (1998) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/12405/avengers_forever_1998_2",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-01-01T00:00:00+0000",
+      "mu": "1999-01-01T00:00:00+0000",
+      "digitalId": 1498,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/60d5e4d08677c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12406,
+      "title": "Avengers Forever (1998) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/12406/avengers_forever_1998_3",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-02-01T00:00:00+0000",
+      "mu": "1999-02-01T00:00:00+0000",
+      "digitalId": 1499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60d5e4d08366c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12407,
+      "title": "Avengers Forever (1998) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/12407/avengers_forever_1998_4",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-03-01T00:00:00+0000",
+      "mu": "1999-03-01T00:00:00+0000",
+      "digitalId": 1500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/60d5e4d089029",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12408,
+      "title": "Avengers Forever (1998) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/12408/avengers_forever_1998_5",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-04-01T00:00:00+0000",
+      "mu": "1999-04-01T00:00:00+0000",
+      "digitalId": 1501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/60d5e4d086783",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12409,
+      "title": "Avengers Forever (1998) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/12409/avengers_forever_1998_6",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-05-01T00:00:00+0000",
+      "mu": "1999-05-01T00:00:00+0000",
+      "digitalId": 1502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/60d5e4d9e170d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12410,
+      "title": "Avengers Forever (1998) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/12410/avengers_forever_1998_7",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-06-01T00:00:00+0000",
+      "mu": "1999-06-01T00:00:00+0000",
+      "digitalId": 1503,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/60d5e4d9e7063",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12411,
+      "title": "Avengers Forever (1998) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/12411/avengers_forever_1998_8",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-07-01T00:00:00+0000",
+      "mu": "1999-07-01T00:00:00+0000",
+      "digitalId": 1504,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/60d5e4da099fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12412,
+      "title": "Avengers Forever (1998) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/12412/avengers_forever_1998_9",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-08-01T00:00:00+0000",
+      "mu": "1999-08-01T00:00:00+0000",
+      "digitalId": 1505,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/60d5e4168fb92",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12402,
+      "title": "Avengers Forever (1998) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/12402/avengers_forever_1998_10",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-10-01T00:00:00+0000",
+      "mu": "1999-10-01T00:00:00+0000",
+      "digitalId": 1495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/60d5e4168fddd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12403,
+      "title": "Avengers Forever (1998) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/12403/avengers_forever_1998_11",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "1999-11-01T00:00:00+0000",
+      "mu": "1999-11-01T00:00:00+0000",
+      "digitalId": 1496,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/60d5e4168fb11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12404,
+      "title": "Avengers Forever (1998) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/12404/avengers_forever_1998_12",
+      "seriesId": 2111,
+      "seriesName": "Avengers Forever (1998 - 1999)",
+      "onSale": "2000-02-01T00:00:00+0000",
+      "mu": "2000-02-01T00:00:00+0000",
+      "digitalId": 1497,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/60d5e4168f6e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jesus Merino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        },
+        {
+          "name": "Roger Stern",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11914,
+      "title": "Universe X (2000)",
+      "number": null,
+      "url": "https://www.marvel.com/comics/issue/11914/universe_x_2000",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2000-09-01T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 7477,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5bc8af0eee0e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "#O",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18468,
+      "title": "Universe X Special: 4 (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18468/universe_x_special_4_2001_1",
+      "seriesId": 3657,
+      "seriesName": "Universe X Special: 4 (2001)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2010-04-08T00:00:00+0000",
+      "digitalId": 7479,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5bd0bf8c96ce5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Brent Anderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11902,
+      "title": "Universe X (2000) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/11902/universe_x_2000_1",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2000-10-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1166,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5bc8bb07d7413",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11906,
+      "title": "Universe X (2000) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/11906/universe_x_2000_2",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2000-11-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5bc8d5054c25c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11907,
+      "title": "Universe X (2000) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/11907/universe_x_2000_3",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2000-12-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3622,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5bc8ea00d22df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18467,
+      "title": "Universe X Special: Spidey (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18467/universe_x_special_spidey_2001_1",
+      "seriesId": 3656,
+      "seriesName": "Universe X Special: Spidey (2001)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2010-04-22T00:00:00+0000",
+      "digitalId": 7481,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/5bd1f51ba9f4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Thomas Yeates",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11908,
+      "title": "Universe X (2000) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/11908/universe_x_2000_4",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-01-01T00:00:00+0000",
+      "mu": "2001-01-01T00:00:00+0000",
+      "digitalId": 3623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/5bc9ddb2618bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17139,
+      "title": "Universe X Special: Cap (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17139/universe_x_special_cap_2001_1",
+      "seriesId": 2977,
+      "seriesName": "Universe X Special: Cap (2001)",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 4763,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5bd1e62f86bef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Totleben",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Randall",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11909,
+      "title": "Universe X (2000) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/11909/universe_x_2000_5",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-02-01T00:00:00+0000",
+      "mu": "2001-02-01T00:00:00+0000",
+      "digitalId": 3624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5bc9e9403fcd9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11910,
+      "title": "Universe X (2000) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/11910/universe_x_2000_6",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-03-10T00:00:00+0000",
+      "mu": "2008-01-31T00:00:00+0000",
+      "digitalId": 3625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/00/5bd1cac8eea3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11911,
+      "title": "Universe X (2000) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/11911/universe_x_2000_7",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-04-10T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 3626,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/5bd1d560c2251",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11912,
+      "title": "Universe X (2000) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/11912/universe_x_2000_8",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-05-10T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5bd1dec961feb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11915,
+      "title": "Universe X Special: Beasts (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/11915/universe_x_special_beasts_2001_1",
+      "seriesId": 2086,
+      "seriesName": "Universe X Special: Beasts (2001)",
+      "onSale": "2001-06-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3093,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/40/5bd0d2a361331",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Totleben",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Randall",
+          "role": "penciler"
+        },
+        {
+          "name": "Thomas Yeates",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11913,
+      "title": "Universe X (2000) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/11913/universe_x_2000_9",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-06-10T00:00:00+0000",
+      "mu": "2009-12-10T00:00:00+0000",
+      "digitalId": 3628,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/5bd1eafdcdf70",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11903,
+      "title": "Universe X (2000) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/11903/universe_x_2000_10",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-07-10T00:00:00+0000",
+      "mu": "2009-12-31T00:00:00+0000",
+      "digitalId": 3629,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5bd2092381e26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11904,
+      "title": "Universe X (2000) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/11904/universe_x_2000_11",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2010-01-14T00:00:00+0000",
+      "digitalId": 3630,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5bd217f0ac444",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11916,
+      "title": "Universe X Special: Iron Men (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/11916/universe_x_special_iron_men_2001_1",
+      "seriesId": 2087,
+      "seriesName": "Universe X Special: Iron Men (2001)",
+      "onSale": "2001-09-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/4bc46a5e00cf7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brent Anderson",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 11905,
+      "title": "Universe X (2000) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/11905/universe_x_2000_12",
+      "seriesId": 2085,
+      "seriesName": "Universe X (2000 - 2001)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2001-08-01T00:00:00+0000",
+      "digitalId": 3631,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/5bd2225ab1635",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Krueger",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17525,
+      "title": "Avengers (1998) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/17525/avengers_1998_41",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-04-27T00:00:00+0000",
+      "mu": "2001-04-27T00:00:00+0000",
+      "digitalId": 7996,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/58627bf9295ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17526,
+      "title": "Avengers (1998) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/17526/avengers_1998_42",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-06-01T00:00:00+0000",
+      "mu": "2001-06-01T00:00:00+0000",
+      "digitalId": 4884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/646793107e6a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17527,
+      "title": "Avengers (1998) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/17527/avengers_1998_43",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-06-29T00:00:00+0000",
+      "mu": "2001-06-29T00:00:00+0000",
+      "digitalId": 5187,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/58627d7db5a1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17528,
+      "title": "Avengers (1998) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/17528/avengers_1998_44",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-08-17T00:00:00+0000",
+      "mu": "2009-08-18T00:00:00+0000",
+      "digitalId": 5188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/58627e3380ab5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 17529,
+      "title": "Avengers (1998) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/17529/avengers_1998_45",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-08-31T00:00:00+0000",
+      "mu": "2001-08-31T00:00:00+0000",
+      "digitalId": 5189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/58627f58a5aa0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17530,
+      "title": "Avengers (1998) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/17530/avengers_1998_46",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-09-28T00:00:00+0000",
+      "mu": "2001-09-28T00:00:00+0000",
+      "digitalId": 5190,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5862801baf95d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17531,
+      "title": "Avengers (1998) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/17531/avengers_1998_47",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-11-02T00:00:00+0000",
+      "mu": "2001-11-02T00:00:00+0000",
+      "digitalId": 5191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/586280e070611",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Layton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17532,
+      "title": "Avengers (1998) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/17532/avengers_1998_48",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2001-11-30T00:00:00+0000",
+      "mu": "2001-11-30T00:00:00+0000",
+      "digitalId": 5192,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/586281e4db05c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17533,
+      "title": "Avengers (1998) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/17533/avengers_1998_49",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-01-02T00:00:00+0000",
+      "mu": "2002-01-02T00:00:00+0000",
+      "digitalId": 5193,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5862835d0dc1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17535,
+      "title": "Avengers (1998) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/17535/avengers_1998_50",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-02-06T00:00:00+0000",
+      "mu": "2002-02-06T00:00:00+0000",
+      "digitalId": 5196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/586284257f922",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17536,
+      "title": "Avengers (1998) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/17536/avengers_1998_51",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-03-13T00:00:00+0000",
+      "mu": "2002-03-13T00:00:00+0000",
+      "digitalId": 22334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/5863d5acd9997",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brent Anderson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17537,
+      "title": "Avengers (1998) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/17537/avengers_1998_52",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-04-10T00:00:00+0000",
+      "mu": "2002-04-10T00:00:00+0000",
+      "digitalId": 5199,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/5863d74a354f9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Randy Emberlin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Reis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17538,
+      "title": "Avengers (1998) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/17538/avengers_1998_53",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-04-24T00:00:00+0000",
+      "mu": "2002-04-24T00:00:00+0000",
+      "digitalId": 5200,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5863d8a11fea0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kieron Dwyer",
+          "role": "penciler"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17539,
+      "title": "Avengers (1998) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/17539/avengers_1998_54",
+      "seriesId": 354,
+      "seriesName": "Avengers (1998 - 2004)",
+      "onSale": "2002-06-05T00:00:00+0000",
+      "mu": "2002-06-05T00:00:00+0000",
+      "digitalId": 5201,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/5863d9bc9dba9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kieron Dwyer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kurt Busiek",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1629,
+      "title": "Young Avengers (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/1629/young_avengers_2005_1",
+      "seriesId": 756,
+      "seriesName": "Young Avengers (2005 - 2006)",
+      "onSale": "2005-02-09T00:00:00+0000",
+      "mu": "2009-03-01T00:00:00+0000",
+      "digitalId": 519,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/564259ee974d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1721,
+      "title": "Young Avengers (2005) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/1721/young_avengers_2005_2",
+      "seriesId": 756,
+      "seriesName": "Young Avengers (2005 - 2006)",
+      "onSale": "2005-03-16T00:00:00+0000",
+      "mu": "2005-03-16T00:00:00+0000",
+      "digitalId": 2929,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/80/58878da90f39c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1830,
+      "title": "Young Avengers (2005) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/1830/young_avengers_2005_3",
+      "seriesId": 756,
+      "seriesName": "Young Avengers (2005 - 2006)",
+      "onSale": "2005-04-20T00:00:00+0000",
+      "mu": "2005-04-20T00:00:00+0000",
+      "digitalId": 2930,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/58878d8695065",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1941,
+      "title": "Young Avengers (2005) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/1941/young_avengers_2005_4",
+      "seriesId": 756,
+      "seriesName": "Young Avengers (2005 - 2006)",
+      "onSale": "2005-05-18T00:00:00+0000",
+      "mu": "2005-05-18T00:00:00+0000",
+      "digitalId": 2931,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/58878dfa36249",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2049,
+      "title": "Young Avengers (2005) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/2049/young_avengers_2005_5",
+      "seriesId": 756,
+      "seriesName": "Young Avengers (2005 - 2006)",
+      "onSale": "2005-06-29T00:00:00+0000",
+      "mu": "2005-06-29T00:00:00+0000",
+      "digitalId": 2932,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/58878dcba2afe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2162,
+      "title": "Young Avengers (2005) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/2162/young_avengers_2005_6",
+      "seriesId": 756,
+      "seriesName": "Young Avengers (2005 - 2006)",
+      "onSale": "2005-08-31T00:00:00+0000",
+      "mu": "2005-08-31T00:00:00+0000",
+      "digitalId": 2933,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/58878d91a7492",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3222,
+      "title": "YOUNG AVENGERS SPECIAL 1 (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/3222/young_avengers_special_1_2005_1",
+      "seriesId": 1015,
+      "seriesName": "YOUNG AVENGERS SPECIAL 1 (2005)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2005-12-28T00:00:00+0000",
+      "digitalId": 2937,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/588b891045d83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": []
+    },
+    {
+      "issueId": 31134,
+      "title": "Avengers: The Children's Crusade (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/31134/avengers_the_childrens_crusade_2010_1",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2010-07-08T00:00:00+0000",
+      "mu": "2011-05-17T00:00:00+0000",
+      "digitalId": 15156,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4f6210eddab18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31136,
+      "title": "Avengers: The Children's Crusade (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/31136/avengers_the_childrens_crusade_2010_2",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2010-09-01T00:00:00+0000",
+      "mu": "2011-09-27T00:00:00+0000",
+      "digitalId": 15888,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4f62106ddde29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31138,
+      "title": "Avengers: The Children's Crusade (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/31138/avengers_the_childrens_crusade_2010_3",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2010-11-10T00:00:00+0000",
+      "mu": "2011-11-15T00:00:00+0000",
+      "digitalId": 17520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/4f620fc064599",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31140,
+      "title": "Avengers: The Children's Crusade (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/31140/avengers_the_childrens_crusade_2010_4",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2011-01-05T00:00:00+0000",
+      "mu": "2013-03-20T14:44:00+0000",
+      "digitalId": 18833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5c335c7f44735",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37421,
+      "title": "AVENGERS: THE CHILDREN'S CRUSADE - YOUNG AVENGERS 1 (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/37421/avengers_the_childrens_crusade_-_young_avengers_1_2010_1",
+      "seriesId": 13447,
+      "seriesName": "AVENGERS: THE CHILDREN'S CRUSADE - YOUNG AVENGERS 1 (2010)",
+      "onSale": "2011-03-16T00:00:00+0000",
+      "mu": "2011-03-16T00:00:00+0000",
+      "digitalId": 20094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58d3e735d92ae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31142,
+      "title": "Avengers: The Children's Crusade (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/31142/avengers_the_childrens_crusade_2010_5",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2011-04-06T00:00:00+0000",
+      "mu": "2012-03-06T00:00:00+0000",
+      "digitalId": 20383,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/51685316004de",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31144,
+      "title": "Avengers: The Children's Crusade (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/31144/avengers_the_childrens_crusade_2010_6",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2011-06-29T00:00:00+0000",
+      "mu": "2012-03-06T00:00:00+0000",
+      "digitalId": 22119,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/b0/5168530750909",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31146,
+      "title": "Avengers: The Children's Crusade (2010) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/31146/avengers_the_childrens_crusade_2010_7",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2011-08-31T00:00:00+0000",
+      "mu": "2012-05-02T00:00:00+0000",
+      "digitalId": 23890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/4e78b6fb32ad6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Cheung",
+          "role": "penciler"
+        },
+        {
+          "name": "Justin Ponsor",
+          "role": "penciler"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 31148,
+      "title": "Avengers: The Children's Crusade (2010) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/31148/avengers_the_childrens_crusade_2010_8",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2011-12-28T00:00:00+0000",
+      "digitalId": 25189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/10/514a0aea7b20c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Allan Heinberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34271,
+      "title": "Avengers: The Children's Crusade (2010) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/34271/avengers_the_childrens_crusade_2010_9",
+      "seriesId": 9864,
+      "seriesName": "Avengers: The Children's Crusade (2010 - 2012)",
+      "onSale": "2012-03-07T00:00:00+0000",
+      "mu": "2013-02-26T00:00:00+0000",
+      "digitalId": 25765,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/51684c6275d03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jim Cheung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        }
+      ]
+    },
+    {
+      "issueId": 25307,
+      "title": "Guardians of the Galaxy (2008) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/25307/guardians_of_the_galaxy_2008_19",
+      "seriesId": 4885,
+      "seriesName": "Guardians of the Galaxy (2008 - 2010)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2013-10-16T08:48:52+0000",
+      "digitalId": 17002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/517ad68eb623e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Serge Lapointe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wes Craig",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29195,
+      "title": "Avengers (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29195/avengers_2010_1",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2010-05-19T00:00:00+0000",
+      "mu": "2011-01-25T00:00:00+0000",
+      "digitalId": 14632,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5a26b363b12d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29205,
+      "title": "Avengers (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/29205/avengers_2010_2",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2010-06-23T00:00:00+0000",
+      "mu": "2011-04-20T00:00:00+0000",
+      "digitalId": 15002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5a26b70b47aad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29206,
+      "title": "Avengers (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/29206/avengers_2010_3",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2010-07-21T00:00:00+0000",
+      "mu": "2011-06-28T00:00:00+0000",
+      "digitalId": 15259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5a26b9a64288c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29207,
+      "title": "Avengers (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/29207/avengers_2010_4",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2011-08-02T00:00:00+0000",
+      "digitalId": 15258,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/5a26bc00c0680",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34139,
+      "title": "Avengers (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/34139/avengers_2010_5",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2010-09-22T00:00:00+0000",
+      "mu": "2011-09-21T00:00:00+0000",
+      "digitalId": 16158,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5a26bd9ae24d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29209,
+      "title": "Avengers (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/29209/avengers_2010_6",
+      "seriesId": 9085,
+      "seriesName": "Avengers (2010 - 2012)",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "mu": "2011-10-20T00:00:00+0000",
+      "digitalId": 17037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5a26c0a481c8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36644,
+      "title": "Annihilators (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/36644/annihilators_2010_1",
+      "seriesId": 13025,
+      "seriesName": "Annihilators (2010 - 2011)",
+      "onSale": "2011-03-02T00:00:00+0000",
+      "mu": "2012-03-05T00:00:00+0000",
+      "digitalId": 19846,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5784f71eaa933",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mignola",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36647,
+      "title": "Annihilators (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/36647/annihilators_2010_2",
+      "seriesId": 13025,
+      "seriesName": "Annihilators (2010 - 2011)",
+      "onSale": "2011-04-06T00:00:00+0000",
+      "mu": "2012-03-05T00:00:00+0000",
+      "digitalId": 20384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5785004a15618",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alex Garner",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36646,
+      "title": "Annihilators (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/36646/annihilators_2010_3",
+      "seriesId": 13025,
+      "seriesName": "Annihilators (2010 - 2011)",
+      "onSale": "2011-05-04T00:00:00+0000",
+      "mu": "2012-03-05T00:00:00+0000",
+      "digitalId": 20797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/578501593d399",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alex Garner",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36645,
+      "title": "Annihilators (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/36645/annihilators_2010_4",
+      "seriesId": 13025,
+      "seriesName": "Annihilators (2010 - 2011)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-03-05T00:00:00+0000",
+      "digitalId": 21454,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/57850169f2432",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alex Garner",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Timothy Green II",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43335,
+      "title": "Uncanny Avengers (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/43335/uncanny_avengers_2012_5",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-03-27T00:00:00+0000",
+      "mu": "2013-09-30T00:00:00+0000",
+      "digitalId": 28413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5a58f5a3155c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43334,
+      "title": "Uncanny Avengers (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/43334/uncanny_avengers_2012_6",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-04-10T00:00:00+0000",
+      "mu": "2013-04-10T00:00:00+0000",
+      "digitalId": 29240,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5a5e334bdce55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46121,
+      "title": "FF (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/46121/ff_2012_8",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-06-26T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 29466,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/51c9c77123a09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46122,
+      "title": "FF (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/46122/ff_2012_9",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-07-17T00:00:00+0000",
+      "mu": "2014-01-13T00:00:00+0000",
+      "digitalId": 29467,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/51d71c77a4357",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46123,
+      "title": "FF (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/46123/ff_2012_10",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-07-31T00:00:00+0000",
+      "mu": "2014-01-27T00:00:00+0000",
+      "digitalId": 30887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/51e595ddb5201",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46124,
+      "title": "FF (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/46124/ff_2012_11",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/521267f2cae8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46125,
+      "title": "FF (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/46125/ff_2012_12",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-09-25T00:00:00+0000",
+      "mu": "2014-03-31T00:00:00+0000",
+      "digitalId": 31585,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/40/5232213fb43aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46126,
+      "title": "FF (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/46126/ff_2012_13",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/525c0d5a7dd5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48629,
+      "title": "FF (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/48629/ff_2012_14",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 32349,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5284f7dde94a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Lee Allred",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48630,
+      "title": "FF (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/48630/ff_2012_15",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-16T00:00:00+0000",
+      "digitalId": 32350,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/523320a425b29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Lee Allred",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48631,
+      "title": "FF (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/48631/ff_2012_16",
+      "seriesId": 16561,
+      "seriesName": "FF (2012 - 2014)",
+      "onSale": "2014-01-22T00:00:00+0000",
+      "mu": "2014-07-21T00:00:00+0000",
+      "digitalId": 32815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/52d6f0d66b686",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Lee Allred",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48627,
+      "title": "Fantastic Four (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/48627/fantastic_four_2012_16",
+      "seriesId": 16557,
+      "seriesName": "Fantastic Four (2012 - 2014)",
+      "onSale": "2014-01-15T00:00:00+0000",
+      "mu": "2014-07-07T00:00:00+0000",
+      "digitalId": 32814,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/52cc4d3632dd1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "writer"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43331,
+      "title": "Uncanny Avengers (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/43331/uncanny_avengers_2012_9",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 29433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5a5e39711c6e6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49219,
+      "title": "Uncanny Avengers (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/49219/uncanny_avengers_2012_16",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32474,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/52dee0e9a9cba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49220,
+      "title": "Uncanny Avengers (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/49220/uncanny_avengers_2012_17",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-02-26T00:00:00+0000",
+      "mu": "2014-08-25T00:00:00+0000",
+      "digitalId": 33037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5ae72e98be12f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49221,
+      "title": "Uncanny Avengers (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/49221/uncanny_avengers_2012_18",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-03-26T00:00:00+0000",
+      "mu": "2014-09-29T00:00:00+0000",
+      "digitalId": 33454,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5328a109854e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49222,
+      "title": "Uncanny Avengers (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/49222/uncanny_avengers_2012_19",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-04-23T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5350346d67cf1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49223,
+      "title": "Uncanny Avengers (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/49223/uncanny_avengers_2012_20",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-05-28T00:00:00+0000",
+      "mu": "2014-11-24T00:00:00+0000",
+      "digitalId": 33953,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/537a476a41d5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49224,
+      "title": "Uncanny Avengers (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/49224/uncanny_avengers_2012_21",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/539f4f75f2549",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49225,
+      "title": "Uncanny Avengers (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/49225/uncanny_avengers_2012_22",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34176,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/53ceb0906dfb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49226,
+      "title": "Uncanny Avengers (2012) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/49226/uncanny_avengers_2012_23",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34642,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/53fb2e143b63c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Agustin Alessio",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48387,
+      "title": "Avengers (2012) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/48387/avengers_2012_33",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34136,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/53cd3764c3f13",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48388,
+      "title": "Avengers (2012) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/48388/avengers_2012_34",
+      "seriesId": 16452,
+      "seriesName": "Avengers (2012 - 2015)",
+      "onSale": "2014-08-27T00:00:00+0000",
+      "mu": "2015-02-23T00:00:00+0000",
+      "digitalId": 34607,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/53f5002b88ac7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52855,
+      "title": "Uncanny Inhumans (2015)",
+      "number": null,
+      "url": "https://www.marvel.com/comics/issue/52855/uncanny_inhumans_2015",
+      "seriesId": 19780,
+      "seriesName": "Uncanny Inhumans (2015 - 2017)",
+      "onSale": "2015-04-01T00:00:00+0000",
+      "mu": "2015-10-05T00:00:00+0000",
+      "digitalId": 37150,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/58b5b21970eb8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52281,
+      "title": "Siege (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/52281/siege_2015_1",
+      "seriesId": 19608,
+      "seriesName": "Siege (2015)",
+      "onSale": "2015-07-15T00:00:00+0000",
+      "mu": "2016-01-11T00:00:00+0000",
+      "digitalId": 39352,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/559ed3768fbb6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52282,
+      "title": "Siege (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/52282/siege_2015_2",
+      "seriesId": 19608,
+      "seriesName": "Siege (2015)",
+      "onSale": "2015-08-05T00:00:00+0000",
+      "mu": "2016-02-08T00:00:00+0000",
+      "digitalId": 39639,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/55b798934404d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52283,
+      "title": "Siege (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/52283/siege_2015_3",
+      "seriesId": 19608,
+      "seriesName": "Siege (2015)",
+      "onSale": "2015-09-09T00:00:00+0000",
+      "mu": "2015-09-09T00:00:00+0000",
+      "digitalId": 39905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/80/55e4ad3998e85",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Filipe Andrade",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Prieto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Kaluta",
+          "role": "cover artist"
+        },
+        {
+          "name": "W. Scott Forbes",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52284,
+      "title": "Siege (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/52284/siege_2015_4",
+      "seriesId": 19608,
+      "seriesName": "Siege (2015)",
+      "onSale": "2015-10-07T00:00:00+0000",
+      "mu": "2016-04-04T00:00:00+0000",
+      "digitalId": 40159,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/560c40ce97914",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "W. Scott Forbes",
+          "role": "penciler"
+        },
+        {
+          "name": "Kieron Gillen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52856,
+      "title": "Uncanny Inhumans (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/52856/uncanny_inhumans_2015_1",
+      "seriesId": 19780,
+      "seriesName": "Uncanny Inhumans (2015 - 2017)",
+      "onSale": "2015-10-21T00:00:00+0000",
+      "mu": "2016-04-25T00:00:00+0000",
+      "digitalId": 40278,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/562126a812c39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52859,
+      "title": "Uncanny Inhumans (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/52859/uncanny_inhumans_2015_2",
+      "seriesId": 19780,
+      "seriesName": "Uncanny Inhumans (2015 - 2017)",
+      "onSale": "2015-11-18T00:00:00+0000",
+      "mu": "2016-05-23T00:00:00+0000",
+      "digitalId": 40526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/564647329af9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52861,
+      "title": "Uncanny Inhumans (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/52861/uncanny_inhumans_2015_3",
+      "seriesId": 19780,
+      "seriesName": "Uncanny Inhumans (2015 - 2017)",
+      "onSale": "2015-12-16T00:00:00+0000",
+      "mu": "2016-06-20T00:00:00+0000",
+      "digitalId": 40694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5654d8961d5a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52862,
+      "title": "Uncanny Inhumans (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/52862/uncanny_inhumans_2015_4",
+      "seriesId": 19780,
+      "seriesName": "Uncanny Inhumans (2015 - 2017)",
+      "onSale": "2016-01-20T00:00:00+0000",
+      "mu": "2016-07-25T00:00:00+0000",
+      "digitalId": 40934,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/56993284cafb9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55351,
+      "title": "All-New, All-Different Avengers (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/55351/all-new_all-different_avengers_2015_1",
+      "seriesId": 20443,
+      "seriesName": "All-New, All-Different Avengers (2015 - 2016)",
+      "onSale": "2015-11-11T00:00:00+0000",
+      "mu": "2016-05-09T00:00:00+0000",
+      "digitalId": 40460,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/563baf0495d56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55354,
+      "title": "All-New, All-Different Avengers (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/55354/all-new_all-different_avengers_2015_2",
+      "seriesId": 20443,
+      "seriesName": "All-New, All-Different Avengers (2015 - 2016)",
+      "onSale": "2015-12-02T00:00:00+0000",
+      "mu": "2016-06-06T00:00:00+0000",
+      "digitalId": 40627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/5654ace9d9f5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55356,
+      "title": "All-New, All-Different Avengers (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/55356/all-new_all-different_avengers_2015_3",
+      "seriesId": 20443,
+      "seriesName": "All-New, All-Different Avengers (2015 - 2016)",
+      "onSale": "2016-01-13T00:00:00+0000",
+      "mu": "2016-07-11T00:00:00+0000",
+      "digitalId": 40789,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/569026c36549a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55357,
+      "title": "All-New, All-Different Avengers (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/55357/all-new_all-different_avengers_2015_4",
+      "seriesId": 20443,
+      "seriesName": "All-New, All-Different Avengers (2015 - 2016)",
+      "onSale": "2016-01-27T00:00:00+0000",
+      "mu": "2016-07-25T00:00:00+0000",
+      "digitalId": 40992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/569994995aa88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55358,
+      "title": "All-New, All-Different Avengers (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/55358/all-new_all-different_avengers_2015_5",
+      "seriesId": 20443,
+      "seriesName": "All-New, All-Different Avengers (2015 - 2016)",
+      "onSale": "2016-02-10T00:00:00+0000",
+      "mu": "2016-08-15T00:00:00+0000",
+      "digitalId": 41115,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/a0/56b50dd787889",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55359,
+      "title": "All-New, All-Different Avengers (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/55359/all-new_all-different_avengers_2015_6",
+      "seriesId": 20443,
+      "seriesName": "All-New, All-Different Avengers (2015 - 2016)",
+      "onSale": "2016-02-24T00:00:00+0000",
+      "mu": "2016-08-29T00:00:00+0000",
+      "digitalId": 41213,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/56c74804180ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61373,
+      "title": "Avengers (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61373/avengers_2016_1",
+      "seriesId": 22547,
+      "seriesName": "Avengers (2016 - 2018)",
+      "onSale": "2016-11-02T00:00:00+0000",
+      "mu": "2017-05-08T00:00:00+0000",
+      "digitalId": 43163,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/580e547031c2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61374,
+      "title": "Avengers (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61374/avengers_2016_2",
+      "seriesId": 22547,
+      "seriesName": "Avengers (2016 - 2018)",
+      "onSale": "2016-12-07T00:00:00+0000",
+      "mu": "2017-06-12T00:00:00+0000",
+      "digitalId": 43403,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/583d93cd3f8f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61375,
+      "title": "Avengers (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61375/avengers_2016_3",
+      "seriesId": 22547,
+      "seriesName": "Avengers (2016 - 2018)",
+      "onSale": "2017-01-04T00:00:00+0000",
+      "mu": "2017-07-10T00:00:00+0000",
+      "digitalId": 43741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/585c054b1003d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61376,
+      "title": "Avengers (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61376/avengers_2016_4",
+      "seriesId": 22547,
+      "seriesName": "Avengers (2016 - 2018)",
+      "onSale": "2017-02-01T00:00:00+0000",
+      "mu": "2017-08-07T00:00:00+0000",
+      "digitalId": 44035,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/80/588b6ef98525b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59600,
+      "title": "Avengers (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/59600/avengers_2016_5",
+      "seriesId": 22547,
+      "seriesName": "Avengers (2016 - 2018)",
+      "onSale": "2017-03-29T00:00:00+0000",
+      "mu": "2017-10-02T00:00:00+0000",
+      "digitalId": 44346,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/58d151603ce09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ro Stein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Izaakse",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ted Brandt",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Kitson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61378,
+      "title": "Avengers (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61378/avengers_2016_6",
+      "seriesId": 22547,
+      "seriesName": "Avengers (2016 - 2018)",
+      "onSale": "2017-04-05T00:00:00+0000",
+      "mu": "2017-04-05T00:00:00+0000",
+      "digitalId": 44468,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/58d5852b296bd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66704,
+      "title": "Thanos: The Infinity Siblings (2018)",
+      "number": null,
+      "url": "https://www.marvel.com/comics/issue/66704/thanos_the_infinity_siblings_2018",
+      "seriesId": 25874,
+      "seriesName": "Thanos: The Infinity Siblings (2018)",
+      "onSale": "2018-04-04T00:00:00+0000",
+      "mu": "2018-10-08T00:00:00+0000",
+      "digitalId": 47718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5abec66223f75",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 112,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 67121,
+      "title": "Thanos: The Infinity Conflict (2018)",
+      "number": null,
+      "url": "https://www.marvel.com/comics/issue/67121/thanos_the_infinity_conflict_2018",
+      "seriesId": 24268,
+      "seriesName": "Thanos: The Infinity Conflict (2018)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2020-04-09T11:21:00+0000",
+      "digitalId": 49843,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5be5f940ba9f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 112,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69671,
+      "title": "Thanos: The Infinity Ending (2019)",
+      "number": null,
+      "url": "https://www.marvel.com/comics/issue/69671/thanos_the_infinity_ending_2019",
+      "seriesId": 25485,
+      "seriesName": "Thanos: The Infinity Ending (2019)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52865,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5d97b13a67d2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 112,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Starlin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93429,
+      "title": "Kang the Conqueror (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/93429/kang_the_conqueror_2021_1",
+      "seriesId": 31935,
+      "seriesName": "Kang the Conqueror (2021)",
+      "onSale": "2021-08-18T00:00:00+0000",
+      "mu": "2021-11-22T00:00:00+0000",
+      "digitalId": 57180,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/63d14113e473e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Carlos Magno",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93430,
+      "title": "Kang the Conqueror (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/93430/kang_the_conqueror_2021_2",
+      "seriesId": 31935,
+      "seriesName": "Kang the Conqueror (2021)",
+      "onSale": "2021-09-15T00:00:00+0000",
+      "mu": "2021-12-20T00:00:00+0000",
+      "digitalId": 57671,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/614260883f2f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Magno",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93431,
+      "title": "Kang the Conqueror (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/93431/kang_the_conqueror_2021_3",
+      "seriesId": 31935,
+      "seriesName": "Kang the Conqueror (2021)",
+      "onSale": "2021-10-13T00:00:00+0000",
+      "mu": "2022-01-17T00:00:00+0000",
+      "digitalId": 57790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/6160b672605f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Magno",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93432,
+      "title": "Kang the Conqueror (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/93432/kang_the_conqueror_2021_4",
+      "seriesId": 31935,
+      "seriesName": "Kang the Conqueror (2021)",
+      "onSale": "2021-11-17T00:00:00+0000",
+      "mu": "2022-02-21T00:00:00+0000",
+      "digitalId": 57912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/6214fabe3b079",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Magno",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93433,
+      "title": "Kang the Conqueror (2021) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/93433/kang_the_conqueror_2021_5",
+      "seriesId": 31935,
+      "seriesName": "Kang the Conqueror (2021)",
+      "onSale": "2021-12-22T00:00:00+0000",
+      "mu": "2022-03-28T00:00:00+0000",
+      "digitalId": 58184,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/61ae1ebd250a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Magno",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95886,
+      "title": "Venom (2021) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/95886/venom_2021_8",
+      "seriesId": 32870,
+      "seriesName": "Venom (2021 - Present)",
+      "onSale": "2022-06-08T00:00:00+0000",
+      "mu": "2022-09-12T00:00:00+0000",
+      "digitalId": 59391,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/62b9e1650e2d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Currie",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 95887,
+      "title": "Venom (2021) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/95887/venom_2021_9",
+      "seriesId": 32870,
+      "seriesName": "Venom (2021 - Present)",
+      "onSale": "2022-07-27T00:00:00+0000",
+      "mu": "2022-10-31T00:00:00+0000",
+      "digitalId": 59651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/62dab2a9a5cb7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Currie",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wade Von Grawbadger",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103654,
+      "title": "Venom (2021) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/103654/venom_2021_25",
+      "seriesId": 32870,
+      "seriesName": "Venom (2021 - Present)",
+      "onSale": "2023-09-13T00:00:00+0000",
+      "mu": "2023-08-30T09:36:00+0000",
+      "digitalId": 63696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/6529910d0075c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bryan Hitch",
+          "role": "penciler"
+        },
+        {
+          "name": "Sergio Davila",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109750,
+      "title": "Venom (2021) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/109750/venom_2021_29",
+      "seriesId": 32870,
+      "seriesName": "Venom (2021 - Present)",
+      "onSale": "2024-01-03T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64554,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/6596e1875564d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 110801,
+      "title": "Fantastic Four (2022) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/110801/fantastic_four_2022_17",
+      "seriesId": 34035,
+      "seriesName": "Fantastic Four (2022 - Present)",
+      "onSale": "2024-02-07T00:00:00+0000",
+      "mu": "2024-01-25T00:00:00+0000",
+      "digitalId": 64790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/65b7d7ae47b95",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlos Gomez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Ross",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ryan North",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101521,
+      "title": "Avengers (2023) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/101521/avengers_2023_9",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2024-01-10T00:00:00+0000",
+      "mu": "2024-01-04T00:00:00+0000",
+      "digitalId": 64487,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/6596e137a76c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mortarino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101522,
+      "title": "Avengers (2023) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/101522/avengers_2023_10",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2024-02-07T00:00:00+0000",
+      "mu": "2024-01-25T00:00:00+0000",
+      "digitalId": 64773,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/d0/65b7d7b98767f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C.F. Villa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stuart Immonen",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119371,
+      "title": "Avengers (2023) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/119371/avengers_2023_22",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2025-01-01T00:00:00+0000",
+      "mu": "2024-12-20T00:00:00+0000",
+      "digitalId": 69868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/6764461228090",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Farid Karami",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119372,
+      "title": "Avengers (2023) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/119372/avengers_2023_23",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2025-02-05T00:00:00+0000",
+      "mu": "2025-01-28T00:00:00+0000",
+      "digitalId": 69433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/679ba38edc4ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Farid Karami",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 119373,
+      "title": "Avengers (2023) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/119373/avengers_2023_24",
+      "seriesId": 34716,
+      "seriesName": "Avengers (2023 - Present)",
+      "onSale": "2025-03-19T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 71387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/67d9b60b3df3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Farid Karami",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7238 @@
+{
+  "id": "daken-spotlight",
+  "name": "Daken",
+  "description": "Daken is Wolverine's son, a manipulator raised to hate his father and trusted by no one. Wolverine: Origins opens the journey, then Dark Avengers and Dark Wolverine, Wolverines, Marauders and Hellverine.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/daken-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:49:10.896Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 221,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 4814,
+      "title": "Wolverine Origins (2006) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/4814/wolverine_origins_2006_5",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2006-08-09T00:00:00+0000",
+      "mu": "2006-08-09T00:00:00+0000",
+      "digitalId": 7680,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/584044c9b9445",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5821,
+      "title": "Wolverine Origins (2006) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/5821/wolverine_origins_2006_10",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2007-01-10T00:00:00+0000",
+      "mu": "2007-01-10T00:00:00+0000",
+      "digitalId": 8763,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/f0/58404981c4493",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 5974,
+      "title": "Wolverine Origins (2006) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/5974/wolverine_origins_2006_11",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2007-02-14T00:00:00+0000",
+      "mu": "2007-02-14T00:00:00+0000",
+      "digitalId": 8764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/58404a975ac7f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6119,
+      "title": "Wolverine Origins (2006) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/6119/wolverine_origins_2006_12",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2007-03-14T00:00:00+0000",
+      "mu": "2007-03-14T00:00:00+0000",
+      "digitalId": 8765,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58404c52daf9a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 6258,
+      "title": "Wolverine Origins (2006) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/6258/wolverine_origins_2006_13",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "mu": "2007-04-11T00:00:00+0000",
+      "digitalId": 8766,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/58404d3867c7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Quesada",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13468,
+      "title": "Wolverine Origins (2006) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/13468/wolverine_origins_2006_14",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2007-05-09T00:00:00+0000",
+      "mu": "2007-05-09T00:00:00+0000",
+      "digitalId": 8767,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/58404e8e6179e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15849,
+      "title": "Wolverine Origins (2006) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/15849/wolverine_origins_2006_15",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2007-06-27T00:00:00+0000",
+      "mu": "2007-06-27T00:00:00+0000",
+      "digitalId": 8768,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/58404f735495a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20994,
+      "title": "Wolverine Origins (2006) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/20994/wolverine_origins_2006_24",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-04-16T00:00:00+0000",
+      "mu": "2008-04-16T00:00:00+0000",
+      "digitalId": 11803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/58419ffa25da5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21206,
+      "title": "Wolverine Origins (2006) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/21206/wolverine_origins_2006_25",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-05-21T00:00:00+0000",
+      "mu": "2008-05-21T00:00:00+0000",
+      "digitalId": 11804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5841a0e96e5d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21350,
+      "title": "Wolverine Origins (2006) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/21350/wolverine_origins_2006_26",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "mu": "2008-06-25T00:00:00+0000",
+      "digitalId": 11805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5841a1d49dc6c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21531,
+      "title": "Wolverine Origins (2006) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/21531/wolverine_origins_2006_27",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-07-30T00:00:00+0000",
+      "mu": "2008-07-30T00:00:00+0000",
+      "digitalId": 11806,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5841a2f1ac04c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21962,
+      "title": "Wolverine Origins (2006) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/21962/wolverine_origins_2006_28",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "mu": "2008-09-24T00:00:00+0000",
+      "digitalId": 11807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5841a3c7b429a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22387,
+      "title": "X-MEN: ORIGINAL SIN 1 (2008) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/22387/x-men_original_sin_1_2008_1",
+      "seriesId": 6004,
+      "seriesName": "X-MEN: ORIGINAL SIN 1 (2008)",
+      "onSale": "2008-10-08T00:00:00+0000",
+      "mu": "2008-10-08T00:00:00+0000",
+      "digitalId": 11890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/4d2516f6a1227",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "penciler"
+        },
+        {
+          "name": "Francis Tsai",
+          "role": "penciler (cover)"
+        }
+      ]
+    },
+    {
+      "issueId": 22254,
+      "title": "X-Men Legacy (2008) #217",
+      "number": "217",
+      "url": "https://www.marvel.com/comics/issue/22254/x-men_legacy_2008_217",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "mu": "2008-10-22T00:00:00+0000",
+      "digitalId": 11878,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/51a4dec24e6b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22284,
+      "title": "Wolverine Origins (2006) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/22284/wolverine_origins_2006_29",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-10-29T00:00:00+0000",
+      "mu": "2008-10-29T00:00:00+0000",
+      "digitalId": 11808,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5841a4f94fab8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22462,
+      "title": "X-Men Legacy (2008) #218",
+      "number": "218",
+      "url": "https://www.marvel.com/comics/issue/22462/x-men_legacy_2008_218",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2008-11-19T00:00:00+0000",
+      "mu": "2008-11-19T00:00:00+0000",
+      "digitalId": 11879,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/f0/51a4debaefbc7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scot Eaton",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22492,
+      "title": "Wolverine Origins (2006) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/22492/wolverine_origins_2006_30",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-11-26T00:00:00+0000",
+      "mu": "2008-11-26T00:00:00+0000",
+      "digitalId": 11809,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5841a60df2f4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Richard Isanove",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22896,
+      "title": "Wolverine Origins (2006) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/22896/wolverine_origins_2006_31",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2008-12-24T00:00:00+0000",
+      "mu": "2008-12-24T00:00:00+0000",
+      "digitalId": 11810,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/58459085dd068",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Serge Lapointe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23103,
+      "title": "Wolverine Origins (2006) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/23103/wolverine_origins_2006_32",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2009-01-21T00:00:00+0000",
+      "mu": "2009-01-21T00:00:00+0000",
+      "digitalId": 13526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/584591cb34d66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Serge Lapointe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23175,
+      "title": "Dark Avengers (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/23175/dark_avengers_2009_1",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-01-21T00:00:00+0000",
+      "mu": "2009-01-21T00:00:00+0000",
+      "digitalId": 12982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/514c9ca17bba9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Renaud",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23598,
+      "title": "Wolverine Origins (2006) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/23598/wolverine_origins_2006_33",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2009-02-25T00:00:00+0000",
+      "mu": "2009-02-25T00:00:00+0000",
+      "digitalId": 13216,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/584592f78cb80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23759,
+      "title": "Wolverine Origins (2006) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/23759/wolverine_origins_2006_34",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2009-03-18T00:00:00+0000",
+      "mu": "2009-03-18T00:00:00+0000",
+      "digitalId": 13222,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/5845941124673",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Neary",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23957,
+      "title": "Wolverine Origins (2006) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/23957/wolverine_origins_2006_35",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2009-04-22T00:00:00+0000",
+      "mu": "2009-04-22T00:00:00+0000",
+      "digitalId": 14188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5845953cbcf0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesse Delperdang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24157,
+      "title": "Wolverine Origins (2006) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/24157/wolverine_origins_2006_36",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2009-05-28T00:00:00+0000",
+      "mu": "2010-01-01T00:00:00+0000",
+      "digitalId": 12483,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/58459717da269",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Reinhold",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Justice",
+          "role": "cover artist"
+        },
+        {
+          "name": "Doug Braithwaite",
+          "role": "penciler"
+        },
+        {
+          "name": "Rain Beredo",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23655,
+      "title": "Dark Avengers (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/23655/dark_avengers_2009_2",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-02-18T00:00:00+0000",
+      "mu": "2009-02-18T00:00:00+0000",
+      "digitalId": 13539,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/514c9cc2cd25c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23821,
+      "title": "Dark Avengers (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/23821/dark_avengers_2009_3",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-03-18T00:00:00+0000",
+      "mu": "2009-03-18T00:00:00+0000",
+      "digitalId": 12983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/514c9ce657dee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24013,
+      "title": "Dark Avengers (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/24013/dark_avengers_2009_4",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-04-29T00:00:00+0000",
+      "mu": "2009-04-29T00:00:00+0000",
+      "digitalId": 12529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/514c9e4c8497a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24216,
+      "title": "Dark Avengers (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/24216/dark_avengers_2009_5",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-06-03T00:00:00+0000",
+      "mu": "2009-06-03T00:00:00+0000",
+      "digitalId": 12580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/514c9eef8c7d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24810,
+      "title": "Dark Avengers (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/24810/dark_avengers_2009_6",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 12677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/514c9f24153c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Will Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24912,
+      "title": "Dark Wolverine (2009) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/24912/dark_wolverine_2009_75",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 13447,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/4d24ec5d6cd0e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24914,
+      "title": "Dark Wolverine (2009) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/24914/dark_wolverine_2009_76",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-07-22T00:00:00+0000",
+      "mu": "2010-02-19T00:00:00+0000",
+      "digitalId": 13822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/4d250224e0126",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Rosemann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24916,
+      "title": "Dark Wolverine (2009) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/24916/dark_wolverine_2009_77",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2010-09-08T00:00:00+0000",
+      "digitalId": 13448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/4d24e7afd26c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bill Rosemann",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24918,
+      "title": "Dark Wolverine (2009) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/24918/dark_wolverine_2009_78",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-09-16T00:00:00+0000",
+      "mu": "2009-09-16T00:00:00+0000",
+      "digitalId": 13449,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/598388eb87fc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24920,
+      "title": "Dark Wolverine (2009) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/24920/dark_wolverine_2009_79",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-10-21T00:00:00+0000",
+      "mu": "2011-02-24T15:21:15+0000",
+      "digitalId": 17608,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/5983898f800d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24922,
+      "title": "Dark Wolverine (2009) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/24922/dark_wolverine_2009_80",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-11-25T00:00:00+0000",
+      "mu": "2011-02-24T15:21:15+0000",
+      "digitalId": 13654,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/00/59838a87d8c78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Land",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27892,
+      "title": "Dark X-Men: The Confession (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27892/dark_x-men_the_confession_2009_1",
+      "seriesId": 8913,
+      "seriesName": "Dark X-Men: The Confession (2009)",
+      "onSale": "2009-09-23T00:00:00+0000",
+      "mu": "2011-01-26T15:56:56+0000",
+      "digitalId": 16944,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/593eba783a7ba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bing Cansino",
+          "role": "penciler"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27513,
+      "title": "DARK AVENGERS/UNCANNY X-MEN: UTOPIA 1 (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27513/dark_avengersuncanny_x-men_utopia_1_2009_1",
+      "seriesId": 8799,
+      "seriesName": "DARK AVENGERS/UNCANNY X-MEN: UTOPIA 1 (2009)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 12730,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/4bb45b68ef7cd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Top Cow Joe Weems",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27343,
+      "title": "X-Men Legacy (2008) #226",
+      "number": "226",
+      "url": "https://www.marvel.com/comics/issue/27343/x-men_legacy_2008_226",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2009-07-08T00:00:00+0000",
+      "mu": "2009-07-08T00:00:00+0000",
+      "digitalId": 12817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/58bec2ea1972e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27344,
+      "title": "X-Men Legacy (2008) #227",
+      "number": "227",
+      "url": "https://www.marvel.com/comics/issue/27344/x-men_legacy_2008_227",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2009-08-19T00:00:00+0000",
+      "mu": "2009-08-19T00:00:00+0000",
+      "digitalId": 16951,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/58bec47ccdd22",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26966,
+      "title": "Uncanny X-Men (1963) #513",
+      "number": "513",
+      "url": "https://www.marvel.com/comics/issue/26966/uncanny_x-men_1963_513",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2009-07-01T00:00:00+0000",
+      "mu": "2010-09-01T00:00:00+0000",
+      "digitalId": 12766,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/59271fc24f6e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27641,
+      "title": "Dark X-Men: The Beginning (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27641/dark_x-men_the_beginning_2009_1",
+      "seriesId": 8840,
+      "seriesName": "Dark X-Men: The Beginning (2009)",
+      "onSale": "2009-07-08T00:00:00+0000",
+      "mu": "2009-07-08T00:00:00+0000",
+      "digitalId": 12848,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5ce80c0dc7876",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ibraim Roberson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesse Delperdang",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "James Asmus",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Cornell",
+          "role": "writer"
+        },
+        {
+          "name": "Shane Mccarthy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24812,
+      "title": "Dark Avengers (2009) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/24812/dark_avengers_2009_7",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-07-15T00:00:00+0000",
+      "mu": "2009-07-15T00:00:00+0000",
+      "digitalId": 12945,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/514c9f5f097d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Pennington",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27642,
+      "title": "Dark X-Men: The Beginning (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/27642/dark_x-men_the_beginning_2009_2",
+      "seriesId": 8840,
+      "seriesName": "Dark X-Men: The Beginning (2009)",
+      "onSale": "2009-07-29T00:00:00+0000",
+      "mu": "2009-07-29T00:00:00+0000",
+      "digitalId": 18205,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5706abc52642e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Guillermo Ortego",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Paco Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Adam Freeman",
+          "role": "writer"
+        },
+        {
+          "name": "Marc Bernardin – Inactive",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Cornell",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26967,
+      "title": "Uncanny X-Men (1963) #514",
+      "number": "514",
+      "url": "https://www.marvel.com/comics/issue/26967/uncanny_x-men_1963_514",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "2009-08-12T00:00:00+0000",
+      "mu": "2010-11-17T00:00:00+0000",
+      "digitalId": 16919,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/5927228f489d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rian Hughes",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24813,
+      "title": "Dark Avengers (2009) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/24813/dark_avengers_2009_8",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2011-01-24T00:00:00+0000",
+      "digitalId": 16557,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/514ca06314a11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27643,
+      "title": "Dark X-Men: The Beginning (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/27643/dark_x-men_the_beginning_2009_3",
+      "seriesId": 8840,
+      "seriesName": "Dark X-Men: The Beginning (2009)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2015-05-13T12:40:37+0000",
+      "digitalId": 16370,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5ce819edbe2b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jock",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Davidson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jae Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Cornell",
+          "role": "writer"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27512,
+      "title": "Dark Avengers/Uncanny X-Men: Exodus (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27512/dark_avengersuncanny_x-men_exodus_2009_1",
+      "seriesId": 8798,
+      "seriesName": "Dark Avengers/Uncanny X-Men: Exodus (2009)",
+      "onSale": "2009-09-10T00:00:00+0000",
+      "mu": "2011-01-25T15:09:50+0000",
+      "digitalId": 16942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5ae75f7d92355",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27424,
+      "title": "Dark Reign: The List - X-Men (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27424/dark_reign_the_list_-_x-men_2009_1",
+      "seriesId": 8753,
+      "seriesName": "Dark Reign: The List - X-Men (2009)",
+      "onSale": "2009-09-23T00:00:00+0000",
+      "mu": "2011-03-01T10:02:39+0000",
+      "digitalId": 18362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/5b5b5e95765ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alan Davis",
+          "role": "penciler"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24924,
+      "title": "Dark Wolverine (2009) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/24924/dark_wolverine_2009_81",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2009-12-16T00:00:00+0000",
+      "mu": "2011-02-24T15:21:15+0000",
+      "digitalId": 17396,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/59838b01dd245",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24814,
+      "title": "Dark Avengers (2009) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/24814/dark_avengers_2009_9",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-09-16T00:00:00+0000",
+      "mu": "2009-12-23T00:00:00+0000",
+      "digitalId": 13562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/514ca04f8dedc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24806,
+      "title": "Dark Avengers (2009) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/24806/dark_avengers_2009_10",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-10-21T00:00:00+0000",
+      "mu": "2010-02-09T00:00:00+0000",
+      "digitalId": 13811,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/514ca040da121",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24807,
+      "title": "Dark Avengers (2009) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/24807/dark_avengers_2009_11",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-11-18T00:00:00+0000",
+      "mu": "2011-04-12T00:00:00+0000",
+      "digitalId": 13571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/514ca194535bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24808,
+      "title": "Dark Avengers (2009) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/24808/dark_avengers_2009_12",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-12-16T00:00:00+0000",
+      "mu": "2011-02-15T11:29:42+0000",
+      "digitalId": 17382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/514ca1caf3b63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24809,
+      "title": "Dark Avengers Annual (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/24809/dark_avengers_annual_2009_1",
+      "seriesId": 7676,
+      "seriesName": "Dark Avengers Annual (2009)",
+      "onSale": "2009-12-03T00:00:00+0000",
+      "mu": "2010-10-05T00:00:00+0000",
+      "digitalId": 15300,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/5b3689c807506",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27421,
+      "title": "Dark Reign: The List - Punisher (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/27421/dark_reign_the_list_-_punisher_2009_1",
+      "seriesId": 8750,
+      "seriesName": "Dark Reign: The List - Punisher (2009)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2011-03-01T10:01:20+0000",
+      "digitalId": 18626,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b5b38a58a128",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29594,
+      "title": "Dark Avengers (2009) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/29594/dark_avengers_2009_13",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-09-14T00:00:00+0000",
+      "digitalId": 14682,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/52c5c387a0455",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29595,
+      "title": "Dark Avengers (2009) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/29595/dark_avengers_2009_14",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-02-17T00:00:00+0000",
+      "mu": "2010-09-28T00:00:00+0000",
+      "digitalId": 13890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/52c5c3460cac6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29596,
+      "title": "Dark Avengers (2009) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/29596/dark_avengers_2009_15",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-03-17T00:00:00+0000",
+      "mu": "2010-12-14T00:00:00+0000",
+      "digitalId": 14081,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/52c5c33ae567f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24925,
+      "title": "Dark Wolverine (2009) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/24925/dark_wolverine_2009_82",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-09-29T00:00:00+0000",
+      "digitalId": 14676,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/52c5cc98a2332",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24926,
+      "title": "Dark Wolverine (2009) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/24926/dark_wolverine_2009_83",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-09-30T00:00:00+0000",
+      "digitalId": 13915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/52c5cc88c6f02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30384,
+      "title": "Dark Wolverine (2009) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/30384/dark_wolverine_2009_84",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-03-31T00:00:00+0000",
+      "mu": "2010-10-06T00:00:00+0000",
+      "digitalId": 14228,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/52c5cc7542466",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guisseppe Cammuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29933,
+      "title": "Dark Avengers (2009) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/29933/dark_avengers_2009_16",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-28T00:00:00+0000",
+      "digitalId": 14609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/52c5c336a94ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30385,
+      "title": "Dark Wolverine (2009) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/30385/dark_wolverine_2009_85",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-04-21T00:00:00+0000",
+      "mu": "2010-11-03T00:00:00+0000",
+      "digitalId": 14368,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5984c3eae13c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29874,
+      "title": "Wolverine Origins (2006) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/29874/wolverine_origins_2006_47",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2010-04-28T00:00:00+0000",
+      "mu": "2010-12-29T00:00:00+0000",
+      "digitalId": 14440,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/5847217990e58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Simone Peruzzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30386,
+      "title": "Dark Wolverine (2009) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/30386/dark_wolverine_2009_86",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-05-26T00:00:00+0000",
+      "mu": "2011-01-05T00:00:00+0000",
+      "digitalId": 14756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5984c4ab55ebe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29875,
+      "title": "Wolverine Origins (2006) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/29875/wolverine_origins_2006_48",
+      "seriesId": 2375,
+      "seriesName": "Wolverine Origins (2006 - 2010)",
+      "onSale": "2010-05-26T00:00:00+0000",
+      "mu": "2011-01-19T00:00:00+0000",
+      "digitalId": 14760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5847229f0ffc4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Simone Peruzzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30387,
+      "title": "Dark Wolverine (2009) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/30387/dark_wolverine_2009_87",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-06-16T00:00:00+0000",
+      "mu": "2011-02-25T00:00:00+0000",
+      "digitalId": 14935,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5984cbe4a08b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mirco Pierfederici",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30388,
+      "title": "Dark Wolverine (2009) #88",
+      "number": "88",
+      "url": "https://www.marvel.com/comics/issue/30388/dark_wolverine_2009_88",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-07-21T00:00:00+0000",
+      "mu": "2011-06-08T00:00:00+0000",
+      "digitalId": 15273,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5984d14f5f62d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30166,
+      "title": "Franken-Castle (2010) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/30166/franken-castle_2010_19",
+      "seriesId": 10616,
+      "seriesName": "Franken-Castle (2010)",
+      "onSale": "2010-07-28T00:00:00+0000",
+      "mu": "2011-06-22T00:00:00+0000",
+      "digitalId": 15378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/56a64cdd87e9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30389,
+      "title": "Dark Wolverine (2009) #89",
+      "number": "89",
+      "url": "https://www.marvel.com/comics/issue/30389/dark_wolverine_2009_89",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-08-11T00:00:00+0000",
+      "mu": "2011-07-20T00:00:00+0000",
+      "digitalId": 15645,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/5984d8c77944e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "KNIGHT AGENCY, INC.",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30167,
+      "title": "Franken-Castle (2010) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/30167/franken-castle_2010_20",
+      "seriesId": 10616,
+      "seriesName": "Franken-Castle (2010)",
+      "onSale": "2010-09-01T00:00:00+0000",
+      "mu": "2011-08-01T00:00:00+0000",
+      "digitalId": 15909,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/56a64d93dd343",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33258,
+      "title": "Dark Wolverine (2009) #90",
+      "number": "90",
+      "url": "https://www.marvel.com/comics/issue/33258/dark_wolverine_2009_90",
+      "seriesId": 7707,
+      "seriesName": "Dark Wolverine (2009 - 2010)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2010-08-25T00:00:00+0000",
+      "digitalId": 15794,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/5984db3914832",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michel Lacombe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mirco Pierfederici",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yanick Paquette",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36735,
+      "title": "Wolverine: Road to Hell (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/36735/wolverine_road_to_hell_2010_1",
+      "seriesId": 13068,
+      "seriesName": "Wolverine: Road to Hell (2010)",
+      "onSale": "2010-09-01T00:00:00+0000",
+      "mu": "2016-06-13T00:00:00+0000",
+      "digitalId": 15899,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/4d24e3b03936c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30054,
+      "title": "Daken: Dark Wolverine (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/30054/daken_dark_wolverine_2010_1",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2010-09-09T00:00:00+0000",
+      "mu": "2011-09-28T00:00:00+0000",
+      "digitalId": 15997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5daa05e936d80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30058,
+      "title": "Daken: Dark Wolverine (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/30058/daken_dark_wolverine_2010_2",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2010-10-13T00:00:00+0000",
+      "mu": "2011-10-26T00:00:00+0000",
+      "digitalId": 16760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/5daa0aeb0cb83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30059,
+      "title": "Daken: Dark Wolverine (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/30059/daken_dark_wolverine_2010_3",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2010-11-17T00:00:00+0000",
+      "mu": "2011-11-09T00:00:00+0000",
+      "digitalId": 17783,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5daa113e1deea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30060,
+      "title": "Daken: Dark Wolverine (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/30060/daken_dark_wolverine_2010_4",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2010-12-29T00:00:00+0000",
+      "mu": "2013-01-12T00:00:00+0000",
+      "digitalId": 18664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/5daa186ef1dc2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30061,
+      "title": "Daken: Dark Wolverine (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/30061/daken_dark_wolverine_2010_5",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-02-02T00:00:00+0000",
+      "mu": "2012-01-27T00:00:00+0000",
+      "digitalId": 19102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5daa20a1e2859",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30062,
+      "title": "Daken: Dark Wolverine (2010) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/30062/daken_dark_wolverine_2010_6",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-03-02T00:00:00+0000",
+      "mu": "2013-01-08T00:00:00+0000",
+      "digitalId": 19821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5daa25916c984",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30063,
+      "title": "Daken: Dark Wolverine (2010) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/30063/daken_dark_wolverine_2010_7",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-03-23T00:00:00+0000",
+      "mu": "2013-01-09T00:00:00+0000",
+      "digitalId": 20150,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5daf0db5009dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30265,
+      "title": "X-23 (2010) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/30265/x-23_2010_8",
+      "seriesId": 9367,
+      "seriesName": "X-23 (2010 - 2012)",
+      "onSale": "2011-03-30T00:00:00+0000",
+      "mu": "2011-12-21T00:00:00+0000",
+      "digitalId": 20255,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/51eeb16cd18f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30064,
+      "title": "Daken: Dark Wolverine (2010) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/30064/daken_dark_wolverine_2010_8",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "mu": "2013-01-10T00:00:00+0000",
+      "digitalId": 20490,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/5daf23ac6aa34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30266,
+      "title": "X-23 (2010) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/30266/x-23_2010_9",
+      "seriesId": 9367,
+      "seriesName": "X-23 (2010 - 2012)",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "mu": "2011-12-21T00:00:00+0000",
+      "digitalId": 20676,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/51eeb160e483b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30065,
+      "title": "Daken: Dark Wolverine (2010) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/30065/daken_dark_wolverine_2010_9",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 25465,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/5daf260123c6a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Daniel Way",
+          "role": "writer"
+        },
+        {
+          "name": "Marjorie Liu",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 39854,
+      "title": "Daken: Dark Wolverine (2010) #9.1",
+      "number": "9.1",
+      "url": "https://www.marvel.com/comics/issue/39854/daken_dark_wolverine_2010_9.1",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2012-07-06T11:05:47+0000",
+      "digitalId": 21225,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5daf2ff30139c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30055,
+      "title": "Daken: Dark Wolverine (2010) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/30055/daken_dark_wolverine_2010_10",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-06-15T00:00:00+0000",
+      "mu": "2012-05-21T00:00:00+0000",
+      "digitalId": 21671,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/5daf33ce69e4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Riley Rossmo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30056,
+      "title": "Daken: Dark Wolverine (2010) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/30056/daken_dark_wolverine_2010_11",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-07-13T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 22531,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5db080c2bc609",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30057,
+      "title": "Daken: Dark Wolverine (2010) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/30057/daken_dark_wolverine_2010_12",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 23316,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5db081f48a10e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36477,
+      "title": "Daken: Dark Wolverine (2010) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/36477/daken_dark_wolverine_2010_13",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-08-24T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 23565,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/50/5db08310f110e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Michele Bertilorenzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36473,
+      "title": "Daken: Dark Wolverine (2010) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/36473/daken_dark_wolverine_2010_14",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-09-14T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 23817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4e68d35bc24c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Marte Gracia",
+          "role": "penciler"
+        },
+        {
+          "name": "Michele Bertilorenzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36474,
+      "title": "Daken: Dark Wolverine (2010) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/36474/daken_dark_wolverine_2010_15",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-10-12T00:00:00+0000",
+      "mu": "2012-05-23T00:00:00+0000",
+      "digitalId": 24291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4e861db87bbf0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Marte Gracia",
+          "role": "penciler"
+        },
+        {
+          "name": "Michele Bertilorenzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36476,
+      "title": "Daken: Dark Wolverine (2010) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/36476/daken_dark_wolverine_2010_16",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-10-26T00:00:00+0000",
+      "mu": "2012-05-24T00:00:00+0000",
+      "digitalId": 24300,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/56b378aa66850",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36475,
+      "title": "Daken: Dark Wolverine (2010) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/36475/daken_dark_wolverine_2010_17",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-11-23T00:00:00+0000",
+      "mu": "2012-05-24T00:00:00+0000",
+      "digitalId": 24798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/56b8c185ad4f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Guisseppe Cammuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36472,
+      "title": "Daken: Dark Wolverine (2010) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/36472/daken_dark_wolverine_2010_18",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2012-07-06T00:00:00+0000",
+      "digitalId": 25062,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/56b8f36e52d53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andrea Mutti",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Michele Bertilorenzi",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40525,
+      "title": "Daken: Dark Wolverine (2010) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/40525/daken_dark_wolverine_2010_19",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2012-09-11T00:00:00+0000",
+      "digitalId": 25206,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/56bb530eb8c66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40524,
+      "title": "Daken: Dark Wolverine (2010) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/40524/daken_dark_wolverine_2010_20",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2012-01-25T00:00:00+0000",
+      "mu": "2012-09-11T00:00:00+0000",
+      "digitalId": 25338,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/56bb6cb222765",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40523,
+      "title": "Daken: Dark Wolverine (2010) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/40523/daken_dark_wolverine_2010_21",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2012-02-08T00:00:00+0000",
+      "mu": "2012-09-11T00:00:00+0000",
+      "digitalId": 25426,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/56bb8a9acdf99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gregg Tocchini",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40526,
+      "title": "Daken: Dark Wolverine (2010) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/40526/daken_dark_wolverine_2010_22",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2012-03-14T00:00:00+0000",
+      "mu": "2012-03-14T00:00:00+0000",
+      "digitalId": 25783,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/56bcacd3b5971",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea Mutti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Onofrio Catacchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Buffagni",
+          "role": "penciler"
+        },
+        {
+          "name": "Riley Rossmo",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40522,
+      "title": "Daken: Dark Wolverine (2010) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/40522/daken_dark_wolverine_2010_23",
+      "seriesId": 9368,
+      "seriesName": "Daken: Dark Wolverine (2010 - 2012)",
+      "onSale": "2012-03-28T00:00:00+0000",
+      "mu": "2012-10-05T00:00:00+0000",
+      "digitalId": 25886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/4f748ac832ce2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Vitti",
+          "role": "penciler"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40447,
+      "title": "Uncanny X-Force (2010) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/40447/uncanny_x-force_2010_27",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27163,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/59428906a6682",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jerome Opena",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40445,
+      "title": "Uncanny X-Force (2010) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/40445/uncanny_x-force_2010_28",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-07-25T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27285,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/59428b4bb9077",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jerome Opena",
+          "role": "penciler"
+        },
+        {
+          "name": "Rachelle Rosenberg",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40440,
+      "title": "Uncanny X-Force (2010) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/40440/uncanny_x-force_2010_29",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-08-15T00:00:00+0000",
+      "mu": "2013-08-01T10:45:59+0000",
+      "digitalId": 27460,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/59428cfb9a0a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Lucas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerome Opena",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40442,
+      "title": "Uncanny X-Force (2010) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/40442/uncanny_x-force_2010_30",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-03-08T14:06:27+0000",
+      "digitalId": 27568,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/59429120f0db4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jerome Opena",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40449,
+      "title": "Uncanny X-Force (2010) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/40449/uncanny_x-force_2010_31",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-09-12T00:00:00+0000",
+      "mu": "2013-07-31T09:27:31+0000",
+      "digitalId": 27652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/5931681e53b70",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jerome Opena",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40438,
+      "title": "Uncanny X-Force (2010) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/40438/uncanny_x-force_2010_32",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-10-03T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 27754,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/593175fecea83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Phil Noto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jerome Opena",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40439,
+      "title": "Uncanny X-Force (2010) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/40439/uncanny_x-force_2010_33",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-11-07T00:00:00+0000",
+      "mu": "2013-05-06T00:00:00+0000",
+      "digitalId": 27973,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/5931847808761",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40446,
+      "title": "Uncanny X-Force (2010) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/40446/uncanny_x-force_2010_34",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-11-21T00:00:00+0000",
+      "mu": "2013-05-27T00:00:00+0000",
+      "digitalId": 28014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/59318c50024b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Philip J. Noto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40450,
+      "title": "Uncanny X-Force (2010) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/40450/uncanny_x-force_2010_35",
+      "seriesId": 9976,
+      "seriesName": "Uncanny X-Force (2010 - 2012)",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "mu": "2013-06-24T00:00:00+0000",
+      "digitalId": 28285,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/593196681e577",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43331,
+      "title": "Uncanny Avengers (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/43331/uncanny_avengers_2012_9",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 29433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5a5e39711c6e6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43330,
+      "title": "Uncanny Avengers (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/43330/uncanny_avengers_2012_10",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-07-24T00:00:00+0000",
+      "mu": "2014-01-20T00:00:00+0000",
+      "digitalId": 30647,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/51df02cfa5669",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 43329,
+      "title": "Uncanny Avengers (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/43329/uncanny_avengers_2012_11",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-08-28T00:00:00+0000",
+      "mu": "2014-02-24T00:00:00+0000",
+      "digitalId": 31342,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/5213bd0a78803",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49216,
+      "title": "Uncanny Avengers (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/49216/uncanny_avengers_2012_13",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-10-23T00:00:00+0000",
+      "mu": "2014-04-28T00:00:00+0000",
+      "digitalId": 31750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/525eeffb403da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49217,
+      "title": "Uncanny Avengers (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/49217/uncanny_avengers_2012_14",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-11-27T00:00:00+0000",
+      "mu": "2014-05-26T00:00:00+0000",
+      "digitalId": 32333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/528f8c17b31eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49218,
+      "title": "Uncanny Avengers (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/49218/uncanny_avengers_2012_15",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2013-12-18T00:00:00+0000",
+      "mu": "2014-06-23T00:00:00+0000",
+      "digitalId": 32334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/52a784474d61e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49222,
+      "title": "Uncanny Avengers (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/49222/uncanny_avengers_2012_19",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-04-23T00:00:00+0000",
+      "mu": "2014-10-27T00:00:00+0000",
+      "digitalId": 33571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5350346d67cf1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49223,
+      "title": "Uncanny Avengers (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/49223/uncanny_avengers_2012_20",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-05-28T00:00:00+0000",
+      "mu": "2014-11-24T00:00:00+0000",
+      "digitalId": 33953,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/537a476a41d5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49224,
+      "title": "Uncanny Avengers (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/49224/uncanny_avengers_2012_21",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-29T00:00:00+0000",
+      "digitalId": 33887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/539f4f75f2549",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49225,
+      "title": "Uncanny Avengers (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/49225/uncanny_avengers_2012_22",
+      "seriesId": 16414,
+      "seriesName": "Uncanny Avengers (2012 - 2014)",
+      "onSale": "2014-07-30T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34176,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/53ceb0906dfb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rick Remender",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50972,
+      "title": "Death of Wolverine: The Logan Legacy (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50972/death_of_wolverine_the_logan_legacy_2014_1",
+      "seriesId": 19083,
+      "seriesName": "Death of Wolverine: The Logan Legacy (2014)",
+      "onSale": "2014-10-15T00:00:00+0000",
+      "mu": "2015-04-13T00:00:00+0000",
+      "digitalId": 34974,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/54341cf5bbf7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Oliver Nome",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51082,
+      "title": "Death of Wolverine: The Logan Legacy (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/51082/death_of_wolverine_the_logan_legacy_2014_5",
+      "seriesId": 19083,
+      "seriesName": "Death of Wolverine: The Logan Legacy (2014)",
+      "onSale": "2014-11-26T00:00:00+0000",
+      "mu": "2015-05-25T00:00:00+0000",
+      "digitalId": 35458,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/55ca3a2d94ff1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elia Bonetti",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51748,
+      "title": "Death of Wolverine: The Logan Legacy (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/51748/death_of_wolverine_the_logan_legacy_2014_7",
+      "seriesId": 19083,
+      "seriesName": "Death of Wolverine: The Logan Legacy (2014)",
+      "onSale": "2014-12-24T00:00:00+0000",
+      "mu": "2014-12-24T00:00:00+0000",
+      "digitalId": 35972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/54982d8e1159a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Nguyen",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52903,
+      "title": "Wolverines (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/52903/wolverines_2015_1",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-01-07T00:00:00+0000",
+      "mu": "2015-07-13T00:00:00+0000",
+      "digitalId": 36198,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/54a2eb68d1f1b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52910,
+      "title": "Wolverines (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/52910/wolverines_2015_2",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-01-14T00:00:00+0000",
+      "mu": "2015-01-14T00:00:00+0000",
+      "digitalId": 36327,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/54b3dd195011e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alisson Borges",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52913,
+      "title": "Wolverines (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/52913/wolverines_2015_3",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-01-21T00:00:00+0000",
+      "mu": "2015-07-20T00:00:00+0000",
+      "digitalId": 36361,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/54b81a391592b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52916,
+      "title": "Wolverines (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/52916/wolverines_2015_4",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-01-28T00:00:00+0000",
+      "mu": "2015-07-27T00:00:00+0000",
+      "digitalId": 36379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/54bea31e26c1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Clarke",
+          "role": "penciler"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52919,
+      "title": "Wolverines (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/52919/wolverines_2015_5",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-02-04T00:00:00+0000",
+      "mu": "2015-08-10T00:00:00+0000",
+      "digitalId": 36609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/54ca5bea50acc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52920,
+      "title": "Wolverines (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/52920/wolverines_2015_6",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-02-11T00:00:00+0000",
+      "mu": "2015-08-17T00:00:00+0000",
+      "digitalId": 36692,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/54cfea05c8285",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52921,
+      "title": "Wolverines (2015) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/52921/wolverines_2015_7",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-02-18T00:00:00+0000",
+      "mu": "2015-08-24T00:00:00+0000",
+      "digitalId": 36734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/60/54da2b55be101",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephan Roux",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52922,
+      "title": "Wolverines (2015) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/52922/wolverines_2015_8",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-02-25T00:00:00+0000",
+      "mu": "2015-08-31T00:00:00+0000",
+      "digitalId": 36745,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/54eb83afbdd78",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52923,
+      "title": "Wolverines (2015) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/52923/wolverines_2015_9",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-03-04T00:00:00+0000",
+      "mu": "2015-09-07T00:00:00+0000",
+      "digitalId": 36862,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/54f5ef3a49396",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52924,
+      "title": "Wolverines (2015) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/52924/wolverines_2015_10",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-03-11T00:00:00+0000",
+      "mu": "2015-09-14T00:00:00+0000",
+      "digitalId": 36938,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/80/54fdeec282dfa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52925,
+      "title": "Wolverines (2015) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/52925/wolverines_2015_11",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-03-18T00:00:00+0000",
+      "mu": "2015-09-21T00:00:00+0000",
+      "digitalId": 36968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5501ed0ff24ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52926,
+      "title": "Wolverines (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/52926/wolverines_2015_12",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-03-25T00:00:00+0000",
+      "mu": "2015-09-28T00:00:00+0000",
+      "digitalId": 36998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/55073da677aef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52927,
+      "title": "Wolverines (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/52927/wolverines_2015_13",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-04-01T00:00:00+0000",
+      "mu": "2015-10-05T00:00:00+0000",
+      "digitalId": 37153,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/551945f6e8d47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillem March",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52928,
+      "title": "Wolverines (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/52928/wolverines_2015_14",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-04-15T00:00:00+0000",
+      "mu": "2015-10-19T00:00:00+0000",
+      "digitalId": 37673,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/552c0824728a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillem March",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52929,
+      "title": "Wolverines (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/52929/wolverines_2015_15",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-04-22T00:00:00+0000",
+      "mu": "2015-10-26T00:00:00+0000",
+      "digitalId": 37710,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/553531e931b58",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillem March",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52930,
+      "title": "Wolverines (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/52930/wolverines_2015_16",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-04-29T00:00:00+0000",
+      "mu": "2015-10-26T00:00:00+0000",
+      "digitalId": 37758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/553e98ae0dfeb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillem March",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52931,
+      "title": "Wolverines (2015) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/52931/wolverines_2015_17",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-05-06T00:00:00+0000",
+      "mu": "2015-11-09T00:00:00+0000",
+      "digitalId": 38171,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5548df7a80437",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Doe",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52932,
+      "title": "Wolverines (2015) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/52932/wolverines_2015_18",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-05-13T00:00:00+0000",
+      "mu": "2015-11-16T00:00:00+0000",
+      "digitalId": 38283,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/564a18ec3ab7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Doe",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52933,
+      "title": "Wolverines (2015) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/52933/wolverines_2015_19",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-05-20T00:00:00+0000",
+      "mu": "2015-11-23T00:00:00+0000",
+      "digitalId": 38501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/55492a0ad713f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Doe",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Ray Fawkes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 52934,
+      "title": "Wolverines (2015) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/52934/wolverines_2015_20",
+      "seriesId": 19794,
+      "seriesName": "Wolverines (2015)",
+      "onSale": "2015-06-03T00:00:00+0000",
+      "mu": "2015-12-07T00:00:00+0000",
+      "digitalId": 38828,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/556c6cb665fcc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Zach Howard",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60511,
+      "title": "All-New Wolverine (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/60511/all-new_wolverine_2015_21",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-12-18T00:00:00+0000",
+      "digitalId": 44956,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/b0/593991c939bff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cory Hamscher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64142,
+      "title": "Iceman (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/64142/iceman_2017_4",
+      "seriesId": 23096,
+      "seriesName": "Iceman (2017 - 2018)",
+      "onSale": "2017-08-23T00:00:00+0000",
+      "mu": "2018-02-26T00:00:00+0000",
+      "digitalId": 45453,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/00/5988e0c409480",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Edgar Salazar",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Sina Grace",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65564,
+      "title": "Iceman (2017) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/65564/iceman_2017_9",
+      "seriesId": 23096,
+      "seriesName": "Iceman (2017 - 2018)",
+      "onSale": "2018-01-03T00:00:00+0000",
+      "mu": "2018-07-09T00:00:00+0000",
+      "digitalId": 47016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5a382ed0e8658",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Sina Grace",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66101,
+      "title": "Iceman (2017) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/66101/iceman_2017_10",
+      "seriesId": 23096,
+      "seriesName": "Iceman (2017 - 2018)",
+      "onSale": "2018-02-07T00:00:00+0000",
+      "mu": "2018-08-13T00:00:00+0000",
+      "digitalId": 47261,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5a7242bc6eba0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Sina Grace",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66415,
+      "title": "Iceman (2017) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/66415/iceman_2017_11",
+      "seriesId": 23096,
+      "seriesName": "Iceman (2017 - 2018)",
+      "onSale": "2018-03-07T00:00:00+0000",
+      "mu": "2018-09-10T00:00:00+0000",
+      "digitalId": 47477,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5a972ada9a043",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Gill",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler"
+        },
+        {
+          "name": "Sina Grace",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60515,
+      "title": "All-New Wolverine (2015) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/60515/all-new_wolverine_2015_25",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-10-11T00:00:00+0000",
+      "mu": "2018-04-16T00:00:00+0000",
+      "digitalId": 45980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/59d53d8d6d6d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60516,
+      "title": "All-New Wolverine (2015) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/60516/all-new_wolverine_2015_26",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-10-25T00:00:00+0000",
+      "mu": "2018-04-30T00:00:00+0000",
+      "digitalId": 45981,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/59e7b28f0ab61",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60517,
+      "title": "All-New Wolverine (2015) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/60517/all-new_wolverine_2015_27",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46326,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5a0c690d868f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rachel Dodson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65258,
+      "title": "All-New Wolverine (2015) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/65258/all-new_wolverine_2015_28",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2017-12-13T00:00:00+0000",
+      "mu": "2018-06-18T00:00:00+0000",
+      "digitalId": 46749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5a2842619c94c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65892,
+      "title": "All-New Wolverine (2015) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/65892/all-new_wolverine_2015_29",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2018-01-17T00:00:00+0000",
+      "mu": "2018-07-23T00:00:00+0000",
+      "digitalId": 47091,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/70/5a5667fd776fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65893,
+      "title": "All-New Wolverine (2015) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/65893/all-new_wolverine_2015_30",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2018-01-31T00:00:00+0000",
+      "mu": "2018-08-06T00:00:00+0000",
+      "digitalId": 47092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5a68ec32794ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66518,
+      "title": "X-Men: Blue (2017) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/66518/x-men_blue_2017_23",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-03-14T00:00:00+0000",
+      "mu": "2018-09-17T00:00:00+0000",
+      "digitalId": 47571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5aa062f49e90a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66562,
+      "title": "X-Men: Blue (2017) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/66562/x-men_blue_2017_24",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-03-28T00:00:00+0000",
+      "mu": "2018-10-01T00:00:00+0000",
+      "digitalId": 47572,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/5ab2adffcd128",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66807,
+      "title": "X-Men: Blue (2017) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/66807/x-men_blue_2017_25",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-04-11T00:00:00+0000",
+      "mu": "2018-10-15T00:00:00+0000",
+      "digitalId": 47736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/5ac525af15ba4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66925,
+      "title": "X-Men: Blue (2017) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/66925/x-men_blue_2017_26",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47819,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/5ad7b053badda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Choi",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67586,
+      "title": "X-Men: Blue (2017) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/67586/x-men_blue_2017_27",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-05-09T00:00:00+0000",
+      "mu": "2018-11-12T00:00:00+0000",
+      "digitalId": 47965,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5aea30982edf7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67587,
+      "title": "X-Men: Blue (2017) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/67587/x-men_blue_2017_28",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-05-30T00:00:00+0000",
+      "mu": "2018-12-03T00:00:00+0000",
+      "digitalId": 47966,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5b05c298c3e2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marcus to",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70216,
+      "title": "X-Men: Blue (2017) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/70216/x-men_blue_2017_29",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-06-13T00:00:00+0000",
+      "mu": "2018-12-17T00:00:00+0000",
+      "digitalId": 48292,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/5b17062a68694",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nathan Stockman",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70217,
+      "title": "X-Men: Blue (2017) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/70217/x-men_blue_2017_30",
+      "seriesId": 23018,
+      "seriesName": "X-Men: Blue (2017 - 2018)",
+      "onSale": "2018-06-27T00:00:00+0000",
+      "mu": "2018-12-31T00:00:00+0000",
+      "digitalId": 48293,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b2c1b79c631a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nathan Stockman",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Cullen Bunn",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66912,
+      "title": "Hunt for Wolverine (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/66912/hunt_for_wolverine_2018_1",
+      "seriesId": 24199,
+      "seriesName": "Hunt for Wolverine (2018)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47806,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5ad7b0a089c79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67342,
+      "title": "Hunt for Wolverine: Claws of a Killer (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67342/hunt_for_wolverine_claws_of_a_killer_2018_1",
+      "seriesId": 24316,
+      "seriesName": "Hunt for Wolverine: Claws of a Killer (2018)",
+      "onSale": "2018-05-16T00:00:00+0000",
+      "mu": "2018-11-19T00:00:00+0000",
+      "digitalId": 47979,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/5af36b6893187",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68591,
+      "title": "Hunt for Wolverine: Claws of a Killer (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/68591/hunt_for_wolverine_claws_of_a_killer_2018_2",
+      "seriesId": 24316,
+      "seriesName": "Hunt for Wolverine: Claws of a Killer (2018)",
+      "onSale": "2018-06-20T00:00:00+0000",
+      "mu": "2018-12-24T00:00:00+0000",
+      "digitalId": 48301,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5b2187d961b0a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Greg Land",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68592,
+      "title": "Hunt for Wolverine: Claws of a Killer (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/68592/hunt_for_wolverine_claws_of_a_killer_2018_3",
+      "seriesId": 24316,
+      "seriesName": "Hunt for Wolverine: Claws of a Killer (2018)",
+      "onSale": "2018-07-18T00:00:00+0000",
+      "mu": "2019-01-21T00:00:00+0000",
+      "digitalId": 48594,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b46732dd79fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68594,
+      "title": "Hunt for Wolverine: Claws of a Killer (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/68594/hunt_for_wolverine_claws_of_a_killer_2018_4",
+      "seriesId": 24316,
+      "seriesName": "Hunt for Wolverine: Claws of a Killer (2018)",
+      "onSale": "2018-08-15T00:00:00+0000",
+      "mu": "2019-02-18T00:00:00+0000",
+      "digitalId": 48872,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5b6c7d2006e91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "penciler"
+        },
+        {
+          "name": "Mariko Tamaki",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72988,
+      "title": "House of X (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/72988/house_of_x_2019_5",
+      "seriesId": 26338,
+      "seriesName": "House of X (2019)",
+      "onSale": "2019-09-18T00:00:00+0000",
+      "mu": "2020-03-23T00:00:00+0000",
+      "digitalId": 52492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5d7671b846bbf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78746,
+      "title": "X-Factor (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/78746/x-factor_2020_1",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2020-07-29T00:00:00+0000",
+      "mu": "2020-11-02T00:00:00+0000",
+      "digitalId": 54668,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/5e8b6ccb4dfbd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78747,
+      "title": "X-Factor (2020) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/78747/x-factor_2020_2",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2020-08-26T00:00:00+0000",
+      "mu": "2020-11-30T00:00:00+0000",
+      "digitalId": 54944,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5f3d36a3e13e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78748,
+      "title": "X-Factor (2020) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/78748/x-factor_2020_3",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2020-09-09T00:00:00+0000",
+      "mu": "2020-12-14T00:00:00+0000",
+      "digitalId": 55140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5f594327ea67f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78750,
+      "title": "X-Factor (2020) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/78750/x-factor_2020_5",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2020-12-02T00:00:00+0000",
+      "mu": "2021-03-08T00:00:00+0000",
+      "digitalId": 55840,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/00/601afd0b1c33a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78751,
+      "title": "X-Factor (2020) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/78751/x-factor_2020_6",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2021-01-06T00:00:00+0000",
+      "mu": "2021-04-12T00:00:00+0000",
+      "digitalId": 56060,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5ff32d3ec8856",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78752,
+      "title": "X-Factor (2020) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/78752/x-factor_2020_7",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2021-02-03T00:00:00+0000",
+      "mu": "2021-05-10T00:00:00+0000",
+      "digitalId": 56188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/6009e1e6ee13f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78753,
+      "title": "X-Factor (2020) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/78753/x-factor_2020_8",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2021-03-10T00:00:00+0000",
+      "mu": "2021-06-14T00:00:00+0000",
+      "digitalId": 56430,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/603d21d04df93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78754,
+      "title": "X-Factor (2020) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/78754/x-factor_2020_9",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2021-05-12T00:00:00+0000",
+      "mu": "2021-08-16T00:00:00+0000",
+      "digitalId": 56836,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/608731840ffc7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93040,
+      "title": "Hellions (2020) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/93040/hellions_2020_12",
+      "seriesId": 30175,
+      "seriesName": "Hellions (2020 - Present)",
+      "onSale": "2021-06-02T00:00:00+0000",
+      "mu": "2021-09-06T00:00:00+0000",
+      "digitalId": 56887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/60afe2b524139",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94084,
+      "title": "New Mutants (2019) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/94084/new_mutants_2019_19",
+      "seriesId": 27557,
+      "seriesName": "New Mutants (2019 - 2022)",
+      "onSale": "2021-06-16T00:00:00+0000",
+      "mu": "2021-09-20T00:00:00+0000",
+      "digitalId": 56903,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/60cd0f67f3aab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Lins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Martin Simmonds",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78755,
+      "title": "X-Factor (2020) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/78755/x-factor_2020_10",
+      "seriesId": 28053,
+      "seriesName": "X-Factor (2020 - 2021)",
+      "onSale": "2021-06-30T00:00:00+0000",
+      "mu": "2021-10-04T00:00:00+0000",
+      "digitalId": 56992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/609ee5a64f88e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Baldeon",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Messina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94085,
+      "title": "New Mutants (2019) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/94085/new_mutants_2019_20",
+      "seriesId": 27557,
+      "seriesName": "New Mutants (2019 - 2022)",
+      "onSale": "2021-07-21T00:00:00+0000",
+      "mu": "2021-10-25T00:00:00+0000",
+      "digitalId": 57057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/60fad37bac789",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Lins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Martin Simmonds",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94781,
+      "title": "X-Men: The Trial of Magneto (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/94781/x-men_the_trial_of_magneto_2021_1",
+      "seriesId": 32281,
+      "seriesName": "X-Men: The Trial of Magneto (2021)",
+      "onSale": "2021-08-18T00:00:00+0000",
+      "mu": "2021-11-22T00:00:00+0000",
+      "digitalId": 57219,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/60e5e325e7f93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94782,
+      "title": "X-Men: The Trial of Magneto (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/94782/x-men_the_trial_of_magneto_2021_2",
+      "seriesId": 32281,
+      "seriesName": "X-Men: The Trial of Magneto (2021)",
+      "onSale": "2021-09-15T00:00:00+0000",
+      "mu": "2021-12-20T00:00:00+0000",
+      "digitalId": 57704,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/61426068ad880",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94783,
+      "title": "X-Men: The Trial of Magneto (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/94783/x-men_the_trial_of_magneto_2021_3",
+      "seriesId": 32281,
+      "seriesName": "X-Men: The Trial of Magneto (2021)",
+      "onSale": "2021-10-20T00:00:00+0000",
+      "mu": "2022-01-24T00:00:00+0000",
+      "digitalId": 57826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/6169ef0ab3c89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Messina",
+          "role": "penciler"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94784,
+      "title": "X-Men: The Trial of Magneto (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/94784/x-men_the_trial_of_magneto_2021_4",
+      "seriesId": 32281,
+      "seriesName": "X-Men: The Trial of Magneto (2021)",
+      "onSale": "2021-12-01T00:00:00+0000",
+      "mu": "2022-03-07T00:00:00+0000",
+      "digitalId": 57947,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/619e634768caf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Messina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94785,
+      "title": "X-Men: The Trial of Magneto (2021) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/94785/x-men_the_trial_of_magneto_2021_5",
+      "seriesId": 32281,
+      "seriesName": "X-Men: The Trial of Magneto (2021)",
+      "onSale": "2021-12-22T00:00:00+0000",
+      "mu": "2022-03-28T00:00:00+0000",
+      "digitalId": 58219,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/61d4c4dee4512",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lucas Werneck",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Leah Williams",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96229,
+      "title": "Marauders Annual (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/96229/marauders_annual_2022_1",
+      "seriesId": 32956,
+      "seriesName": "Marauders Annual (2022)",
+      "onSale": "2022-01-26T00:00:00+0000",
+      "mu": "2022-05-02T00:00:00+0000",
+      "digitalId": 58530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/61cf3fe290966",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Creees Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98683,
+      "title": "Marauders (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98683/marauders_2022_1",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-04-06T00:00:00+0000",
+      "mu": "2022-07-11T00:00:00+0000",
+      "digitalId": 58819,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/62432e7dbd8f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98684,
+      "title": "Marauders (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/98684/marauders_2022_2",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-05-04T00:00:00+0000",
+      "mu": "2022-08-08T00:00:00+0000",
+      "digitalId": 59150,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/6268519212031",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98685,
+      "title": "Marauders (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/98685/marauders_2022_3",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-06-08T00:00:00+0000",
+      "mu": "2022-09-12T00:00:00+0000",
+      "digitalId": 59356,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/62b9e17bbbee7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98686,
+      "title": "Marauders (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/98686/marauders_2022_4",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-07-13T00:00:00+0000",
+      "mu": "2022-10-17T00:00:00+0000",
+      "digitalId": 59615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/62d04599e0189",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98687,
+      "title": "Marauders (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/98687/marauders_2022_5",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-08-24T00:00:00+0000",
+      "mu": "2022-11-28T00:00:00+0000",
+      "digitalId": 60005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/6305076774a49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea Broccardo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98688,
+      "title": "Marauders (2022) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/98688/marauders_2022_6",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-09-07T00:00:00+0000",
+      "mu": "2022-12-12T00:00:00+0000",
+      "digitalId": 60195,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/630506bb9e6fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea Broccardo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98689,
+      "title": "Marauders (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/98689/marauders_2022_7",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-10-05T00:00:00+0000",
+      "mu": "2023-01-09T00:00:00+0000",
+      "digitalId": 60570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/633cefc2dde30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98690,
+      "title": "Marauders (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/98690/marauders_2022_8",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-11-09T00:00:00+0000",
+      "mu": "2023-02-13T00:00:00+0000",
+      "digitalId": 60750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/63658b3f75df2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "PEACH MOMOKO",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98691,
+      "title": "Marauders (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/98691/marauders_2022_9",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2022-12-07T00:00:00+0000",
+      "mu": "2023-03-13T00:00:00+0000",
+      "digitalId": 61053,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/63863d14b071d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "PEACH MOMOKO",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98692,
+      "title": "Marauders (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/98692/marauders_2022_10",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2023-01-04T00:00:00+0000",
+      "mu": "2023-01-04T00:00:00+0000",
+      "digitalId": 61223,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/63b477fed5744",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "PEACH MOMOKO",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98693,
+      "title": "Marauders (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/98693/marauders_2022_11",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2023-02-15T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61852,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/63ed38ab126c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98694,
+      "title": "Marauders (2022) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/98694/marauders_2022_12",
+      "seriesId": 34029,
+      "seriesName": "Marauders (2022 - Present)",
+      "onSale": "2023-03-22T00:00:00+0000",
+      "mu": "2023-03-02T14:46:00+0000",
+      "digitalId": 61982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/640905d6e5251",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eleonora Carlini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Orlando",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115803,
+      "title": "X-Men: Hellfire Gala (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/115803/x-men_hellfire_gala_2023_1",
+      "seriesId": 36857,
+      "seriesName": "X-Men: Hellfire Gala (2023)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-10-30T00:00:00+0000",
+      "digitalId": 64741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/652ecad0e9d64",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 80,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Pina",
+          "role": "penciler"
+        },
+        {
+          "name": "Joshua Cassara",
+          "role": "penciler"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Luciano Vecchio",
+          "role": "penciler"
+        },
+        {
+          "name": "Matteo Lolli",
+          "role": "penciler"
+        },
+        {
+          "name": "Pepe Larraz",
+          "role": "penciler"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106868,
+      "title": "Alpha Flight (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/106868/alpha_flight_2023_1",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-11T09:57:00+0000",
+      "digitalId": 63127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/64ecae8a41dd3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106870,
+      "title": "Alpha Flight (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/106870/alpha_flight_2023_2",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-09-20T00:00:00+0000",
+      "mu": "2023-09-07T10:29:00+0000",
+      "digitalId": 63641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/652990a6b0683",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106871,
+      "title": "Alpha Flight (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/106871/alpha_flight_2023_3",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-10-25T00:00:00+0000",
+      "mu": "2023-10-05T09:48:00+0000",
+      "digitalId": 63803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/654bb171e3f85",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106872,
+      "title": "Alpha Flight (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/106872/alpha_flight_2023_4",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-11-15T00:00:00+0000",
+      "mu": "2023-11-02T00:00:00+0000",
+      "digitalId": 64072,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/654bb0a49abbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106873,
+      "title": "Alpha Flight (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/106873/alpha_flight_2023_5",
+      "seriesId": 36873,
+      "seriesName": "Alpha Flight (2023)",
+      "onSale": "2023-12-06T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64295,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/656f54548a9e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Godlewski",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Cutler",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109776,
+      "title": "X-Force (2019) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/109776/x-force_2019_47",
+      "seriesId": 27564,
+      "seriesName": "X-Force (2019 - Present)",
+      "onSale": "2023-12-27T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64359,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/6596e18f39fca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Picciotto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109764,
+      "title": "Wolverine (2020) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/109764/wolverine_2020_41",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-01-10T00:00:00+0000",
+      "mu": "2024-01-04T00:00:00+0000",
+      "digitalId": 64556,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/6596e0f60d20a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109765,
+      "title": "Wolverine (2020) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/109765/wolverine_2020_42",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-01-31T00:00:00+0000",
+      "mu": "2024-01-31T00:00:00+0000",
+      "digitalId": 64557,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/50/65b2c8be66f89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109766,
+      "title": "Wolverine (2020) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/109766/wolverine_2020_43",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-02-14T00:00:00+0000",
+      "mu": "2024-02-02T00:00:00+0000",
+      "digitalId": 64831,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/65b7df4ad6f0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109767,
+      "title": "Wolverine (2020) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/109767/wolverine_2020_44",
+      "seriesId": 28051,
+      "seriesName": "Wolverine (2020 - Present)",
+      "onSale": "2024-02-28T00:00:00+0000",
+      "mu": "2024-02-08T00:00:00+0000",
+      "digitalId": 64832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/65ca4d152ab27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "OREN JUNIOR",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        },
+        {
+          "name": "Victor Lavalle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 116141,
+      "title": "Hellverine (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/116141/hellverine_2024_1",
+      "seriesId": 39605,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2024-05-29T00:00:00+0000",
+      "mu": "2024-05-09T00:00:00+0000",
+      "digitalId": 66613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/664b9dec5dd37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 116148,
+      "title": "Hellverine (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/116148/hellverine_2024_2",
+      "seriesId": 39605,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2024-06-26T00:00:00+0000",
+      "mu": "2024-06-12T00:00:00+0000",
+      "digitalId": 67019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/66797752bd6c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 116149,
+      "title": "Hellverine (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/116149/hellverine_2024_3",
+      "seriesId": 39605,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2024-07-31T00:00:00+0000",
+      "mu": "2024-07-24T00:00:00+0000",
+      "digitalId": 67845,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/66212be33df52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 116150,
+      "title": "Hellverine (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/116150/hellverine_2024_4",
+      "seriesId": 39605,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2024-08-14T00:00:00+0000",
+      "mu": "2024-08-07T00:00:00+0000",
+      "digitalId": 67982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/664ccf27907c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Stegman",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123860,
+      "title": "Hellverine (2024) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/123860/hellverine_2024_1",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2024-12-18T00:00:00+0000",
+      "mu": "2024-12-05T00:00:00+0000",
+      "digitalId": 69901,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/676039c38f209",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123861,
+      "title": "Hellverine (2024) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/123861/hellverine_2024_2",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-01-22T00:00:00+0000",
+      "mu": "2025-01-08T00:00:00+0000",
+      "digitalId": 71102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/678030b255cf8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123864,
+      "title": "Hellverine (2024) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/123864/hellverine_2024_3",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-02-26T00:00:00+0000",
+      "mu": "2025-02-26T00:00:00+0000",
+      "digitalId": 71509,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/67b74aaae262b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123865,
+      "title": "Hellverine (2024) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/123865/hellverine_2024_4",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-03-12T00:00:00+0000",
+      "mu": "2025-02-27T00:00:00+0000",
+      "digitalId": 71510,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/04/67d9cefc7d2b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123866,
+      "title": "Hellverine (2024) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/123866/hellverine_2024_5",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-04-02T00:00:00+0000",
+      "mu": "2025-03-18T00:00:00+0000",
+      "digitalId": 72709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/67d9a0678db93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 124647,
+      "title": "Hellverine (2024) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/124647/hellverine_2024_6",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-05-14T00:00:00+0000",
+      "mu": "2025-05-01T00:00:00+0000",
+      "digitalId": 73108,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/680f87299fa5a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 124648,
+      "title": "Hellverine (2024) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/124648/hellverine_2024_7",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-06-04T00:00:00+0000",
+      "mu": "2025-05-22T00:00:00+0000",
+      "digitalId": 74012,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/6841c9feec329",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 124649,
+      "title": "Hellverine (2024) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/124649/hellverine_2024_8",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-07-02T00:00:00+0000",
+      "mu": "2025-07-02T00:00:00+0000",
+      "digitalId": 74425,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/685c54147aa25",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 124650,
+      "title": "Hellverine (2024) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/124650/hellverine_2024_9",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-08-06T00:00:00+0000",
+      "mu": "2025-08-05T00:00:00+0000",
+      "digitalId": 75020,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/688a5e757100d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 124651,
+      "title": "Hellverine (2024) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/124651/hellverine_2024_10",
+      "seriesId": 42844,
+      "seriesName": "Hellverine (2024 - Present)",
+      "onSale": "2025-09-10T00:00:00+0000",
+      "mu": "2025-08-27T00:00:00+0000",
+      "digitalId": 75222,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/68ae097126acd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Raffaele Ienco",
+          "role": "cover artist"
+        },
+        {
+          "name": "kunkka",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

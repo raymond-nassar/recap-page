@@ -538,15 +538,15 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.deepEqual(timelineIds.slice(timelineIds.indexOf('empyre') + 1, timelineIds.indexOf('empyre') + 3),
     ['krakoa-before-x-of-swords', 'x-of-swords'], 'Empyre keeps its source place before X of Swords and its lead-up');
   assert.deepEqual(selectedLists.slice(-6).map(({ id, timeline }) => [id, timeline]), [
-    ['doctor-doom-before-one-world-under-doom', 2025],
     ['one-world-under-doom', 2025],
     ['x-manhunt', 2025],
     ['imperial', 2025],
     ['x-men-age-of-revelation', 2025],
     ['avengers-armageddon', 2026],
+    ['queen-in-black', 2026],
   ]);
   const doomStory = selectedStories.find(({ key }) => key === 'list:one-world-under-doom');
-  assert.equal(selectedStories.at(-1).key, 'list:avengers-armageddon');
+  assert.equal(selectedStories.at(-1).key, 'list:queen-in-black');
   assert.equal(doomStory.lists.length, 1);
   assert.equal(doomStory.lists[0].description.includes(
     'Doctor Strange of Asgard (2025) #1-5 is an optional tie-in.',

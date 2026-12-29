@@ -1214,10 +1214,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:15606-15657`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:16815-16866`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:25447-25584`.
+`src/data/catalog.json:26954-27091`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4697,7 +4697,8 @@ Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk 
 
 Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
 Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of
-them is published until the owner has researched them. The owner's own description of Spider-Gwen:
+them is published until the owner has researched them. Queen in Black was later published, as
+[described below](#queen-in-black). The owner's own description of Spider-Gwen:
 The Ghost-Spider was too short for a card, so its description was written under the owner's
 delegation. Welcome Back, Frank, Sins of Sinister and
 Avengers: Armageddon were already in the catalog and are unchanged, Hulk War: Infernal Rage waits for
@@ -4706,6 +4707,28 @@ its first issue in 2027, and the Ultimate Universe stays out by the owner's choi
 Each list is compared with the whole existing library, and the owner decides how overlapping lists
 relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
 saved data is unchanged.
+
+### Queen in Black
+
+The owner's Queen in Black list ([#1684](https://github.com/raymond-nassar/recap-page/issues/1684))
+is published under [#1543](https://github.com/raymond-nassar/recap-page/issues/1543) as a 2026
+Modern Timeline event after Avengers: Armageddon. The owner added Knull (2026) #1 to #5 as a
+lead-in, so the checklist keeps 23 source positions and publishes 18 exact comics. The owner
+approved its name and description on 2026-12-28. Every published comic uses the owner-confirmed
+identity already shipped in the Venom guide, so a reader marks each one read once for both lists.
+
+Five source positions stay unpublished because the metadata provider has no record of them:
+position 6, Amazing Spider-Man 1000/Queen In Black #1 (prelude); position 13, Venom (2025) #260;
+position 17, Venom (2025) #261; position 18, Black Cat (2025) #14; and position 23, Venom (2025)
+#262. [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) and
+[#1548](https://github.com/raymond-nassar/recap-page/issues/1548) record them and their lookups.
+
+Position 12, listed by the owner as Thor (2026) #1, is published as QUEEN IN BLACK: THOR (2026) #1,
+issue 135830, because the Marvel Comics app lists that comic under this event in the same month.
+The identity awaits the owner's own check. The independent stronger-model review of 2026-12-28
+approved every comparison with the existing library, recorded in the
+[batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and left position 12 to the
+owner.
 
 ## Modern Timeline lead-ups to Infinity and Secret Wars
 
@@ -5158,3 +5181,79 @@ Database credit.
   Annual (1976) #17 remains a recorded gap in every list.
 - The payloads of all three lists are now named outside the MIT grant in LICENSE. The binding,
   `scripts/data/owner-gcd/provider-rows.json`, holds no database data of its own.
+
+## Comic Book Reading Orders character spotlights
+
+The owner asked for character spotlights from Comic Book Reading Orders in Kingpin
+[#1456](https://github.com/raymond-nassar/recap-page/issues/1456), Elektra [#1457](https://github.com/raymond-nassar/recap-page/issues/1457), Bullseye [#1459](https://github.com/raymond-nassar/recap-page/issues/1459), Ghost Rider [#1471](https://github.com/raymond-nassar/recap-page/issues/1471), the X-Men spotlights
+[#1490](https://github.com/raymond-nassar/recap-page/issues/1490) and a reader's request [#1860](https://github.com/raymond-nassar/recap-page/issues/1860). Each of the 28 lists below follows the curated
+reading-order route: its checklist is authored in this repository under `src/data/orders`, its card
+credits "Compiled for this project from Comic Book Reading Orders" under the existing permission,
+and its source link opens the guide page. Each guide page was read once in December 2026, and its
+bytes, hash and the exact source positions are kept in the list's
+[ledger](../scripts/data/curated-source-ledgers/). Only factual selections and reading order are
+kept; no guide prose or artwork is copied. The descriptions are the project's own, approved by the
+owner on 2026-12-28.
+
+The owner chose one Ghost Rider list, because its page has no separate sections for each rider.
+Venom and the Fantastic Four stay excluded because they already have spotlights. Thing, Human Torch,
+Sue Storm, Reed Richards, Eddie Brock, Flash Thompson, Colossus, Sentinels and Hobgoblin have no
+Comic Book Reading Orders page and wait for the owner to name another source.
+
+The 28 lists publish 7650 exact comics from 7793 source positions. 139 positions are
+gaps, and 4 positions repeat an earlier comic in the Cyclops list, which is kept once at its
+first position. Every gap keeps its source reference and the provider lookups that failed in its
+ledger, without an invented identity. 122 of them are tracked by the linked Issues. The other
+17 are recent comics that the source page links to the Marvel Comics app but the metadata
+provider does not list yet.
+
+| List | Source | Guide Issue | Source positions | Published | Gaps |
+|---|---|---|---|---|---|
+| [Kingpin](../src/data/orders/kingpin-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/kingpin-reading-order/) | [#1456](https://github.com/raymond-nassar/recap-page/issues/1456) | 195 | 186 | 9, [#1462](https://github.com/raymond-nassar/recap-page/issues/1462) [#1467](https://github.com/raymond-nassar/recap-page/issues/1467) |
+| [Elektra](../src/data/orders/elektra-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/elektra-reading-order/) | [#1457](https://github.com/raymond-nassar/recap-page/issues/1457) | 177 | 168 | 9, [#1463](https://github.com/raymond-nassar/recap-page/issues/1463) |
+| [Bullseye](../src/data/orders/bullseye-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/bullseye-reading-order/) | [#1459](https://github.com/raymond-nassar/recap-page/issues/1459) | 138 | 138 | 0 |
+| [Ghost Rider](../src/data/orders/ghost-rider-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/ghost-rider-reading-order/) | [#1471](https://github.com/raymond-nassar/recap-page/issues/1471) | 308 | 298 | 10, [#1479](https://github.com/raymond-nassar/recap-page/issues/1479) [#1481](https://github.com/raymond-nassar/recap-page/issues/1481) [#1873](https://github.com/raymond-nassar/recap-page/issues/1873) |
+| [Deadpool](../src/data/orders/deadpool-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/deadpool-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 542 | 540 | 2, [#1871](https://github.com/raymond-nassar/recap-page/issues/1871) [#1872](https://github.com/raymond-nassar/recap-page/issues/1872) |
+| [Jean Grey](../src/data/orders/jean-grey-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/jean-grey-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 415 | 415 | 0 |
+| [Kang the Conqueror](../src/data/orders/kang-the-conqueror-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/kang-the-conqueror-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 215 | 215 | 0 |
+| [Galactus](../src/data/orders/galactus-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/galactus-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 249 | 245 | 4, [#1868](https://github.com/raymond-nassar/recap-page/issues/1868) [#1869](https://github.com/raymond-nassar/recap-page/issues/1869) [#1870](https://github.com/raymond-nassar/recap-page/issues/1870) |
+| [Carnage](../src/data/orders/carnage-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/carnage-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 260 | 258 | 2, [#1757](https://github.com/raymond-nassar/recap-page/issues/1757) |
+| [Green Goblin](../src/data/orders/green-goblin-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/green-goblin-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 83 | 81 | 2 |
+| [Mysterio](../src/data/orders/mysterio-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/mysterio-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 126 | 122 | 4 |
+| [Apocalypse](../src/data/orders/apocalypse-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/apocalypse-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 283 | 275 | 8, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) [#1865](https://github.com/raymond-nassar/recap-page/issues/1865) [#1866](https://github.com/raymond-nassar/recap-page/issues/1866) [#1867](https://github.com/raymond-nassar/recap-page/issues/1867) |
+| [Gambit](../src/data/orders/gambit-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/gambit-reading-order/) | [#1491](https://github.com/raymond-nassar/recap-page/issues/1491) | 232 | 225 | 7, [#1512](https://github.com/raymond-nassar/recap-page/issues/1512) |
+| [Blink](../src/data/orders/blink-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/blink-reading-order/) | [#1492](https://github.com/raymond-nassar/recap-page/issues/1492) | 210 | 207 | 3, [#1508](https://github.com/raymond-nassar/recap-page/issues/1508) [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) |
+| [Rogue](../src/data/orders/rogue-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/rogue-reading-order/) | [#1493](https://github.com/raymond-nassar/recap-page/issues/1493) | 282 | 273 | 9, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) [#1532](https://github.com/raymond-nassar/recap-page/issues/1532) [#1533](https://github.com/raymond-nassar/recap-page/issues/1533) |
+| [Magik](../src/data/orders/magik-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/magik-reading-order/) | [#1494](https://github.com/raymond-nassar/recap-page/issues/1494) | 495 | 494 | 1 |
+| [Psylocke](../src/data/orders/psylocke-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/psylocke-reading-order/) | [#1495](https://github.com/raymond-nassar/recap-page/issues/1495) | 301 | 297 | 4, [#1513](https://github.com/raymond-nassar/recap-page/issues/1513) |
+| [Cable](../src/data/orders/cable-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/cable-reading-order/) | [#1496](https://github.com/raymond-nassar/recap-page/issues/1496) | 482 | 467 | 15, [#1524](https://github.com/raymond-nassar/recap-page/issues/1524) [#1525](https://github.com/raymond-nassar/recap-page/issues/1525) [#1530](https://github.com/raymond-nassar/recap-page/issues/1530) [#1643](https://github.com/raymond-nassar/recap-page/issues/1643) |
+| [Cyclops](../src/data/orders/cyclops-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/cyclops-reading-order/) | [#1497](https://github.com/raymond-nassar/recap-page/issues/1497) | 530 | 525 | 1 |
+| [Kitty Pryde](../src/data/orders/kitty-pryde-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/kitty-pryde-reading-order/) | [#1498](https://github.com/raymond-nassar/recap-page/issues/1498) | 484 | 481 | 3, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) [#1529](https://github.com/raymond-nassar/recap-page/issues/1529) |
+| [Mister Sinister](../src/data/orders/mister-sinister-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/mister-sinister-reading-order/) | [#1499](https://github.com/raymond-nassar/recap-page/issues/1499) | 411 | 410 | 1, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) |
+| [Domino](../src/data/orders/domino-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/domino-reading-order/) | [#1500](https://github.com/raymond-nassar/recap-page/issues/1500) | 344 | 337 | 7, [#1509](https://github.com/raymond-nassar/recap-page/issues/1509) [#1531](https://github.com/raymond-nassar/recap-page/issues/1531) |
+| [Juggernaut](../src/data/orders/juggernaut-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/juggernaut-reading-order/) | [#1501](https://github.com/raymond-nassar/recap-page/issues/1501) | 228 | 228 | 0 |
+| [Daken](../src/data/orders/daken-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/daken-reading-order/) | [#1502](https://github.com/raymond-nassar/recap-page/issues/1502) | 221 | 221 | 0 |
+| [Doop](../src/data/orders/doop-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/doop-reading-order/) | [#1503](https://github.com/raymond-nassar/recap-page/issues/1503) | 67 | 67 | 0 |
+| [Legion](../src/data/orders/legion-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/legion-reading-order/) | [#1504](https://github.com/raymond-nassar/recap-page/issues/1504) | 149 | 148 | 1, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) |
+| [Sabretooth](../src/data/orders/sabretooth-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/sabretooth-reading-order/) | [#1505](https://github.com/raymond-nassar/recap-page/issues/1505) | 303 | 272 | 31, [#1510](https://github.com/raymond-nassar/recap-page/issues/1510) [#1511](https://github.com/raymond-nassar/recap-page/issues/1511) [#1528](https://github.com/raymond-nassar/recap-page/issues/1528) |
+| [Pete Wisdom](../src/data/orders/pete-wisdom-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/pete-wisdom-reading-order/) | [#1506](https://github.com/raymond-nassar/recap-page/issues/1506) | 63 | 57 | 6, [#1534](https://github.com/raymond-nassar/recap-page/issues/1534) |
+
+Every comic was resolved to a single marvel.com issue identity in
+[the metadata provider](https://marvel.emreparker.com/v1), or through a comic already shipped in
+another list, and no marvel.com or read.marvel.com page was read. Details come from 5,318 individual comic records: 5,297 read on 2026-12-29
+within the app's request budget, one reused, and 20 recorded refusals (HTTP 404). The refusals are Queen in
+Black's 18 comics and two in Carnage, which keep their identity with no inferred details. The
+offline reading-link refresh added 1,470 exact Marvel Comics app links; 257 new comics keep no app
+link rather than borrowing another comic's. Ten published rows
+follow the volume the guide names rather than its Marvel Comics app link, which opens a different
+volume; [#1864](https://github.com/raymond-nassar/recap-page/issues/1864) tracks those links. They
+are Cable at source positions 388 to 390, Domino at 289 to 291, Rogue at 129 and 130, and
+Sabretooth at 194 and 195.
+
+The independent stronger-model review of 2026-12-28 approved the source records, every
+resolution and gap record, and all 1,452 overlaps between the new lists and the existing library:
+75 where a new list contains an existing list in full, one where the Venom list contains all of
+Queen in Black, and 1,376 partial overlaps. The review is kept byte for byte in the
+[batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and each ledger carries its
+own report and decisions. Comic image bytes are excluded, availability stays unknown, and existing
+saved data is unchanged.

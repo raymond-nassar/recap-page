@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:47:56.474Z",
+  "generatedAt": "2026-12-29T07:49:56.764Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -5386,6 +5386,49 @@
       "updatedAt": "2026-11-17T08:25:16.216Z"
     },
     {
+      "id": "queen-in-black",
+      "file": "queen_in_black.json",
+      "name": "Queen in Black",
+      "description": "Start with Knull's own series, then read the Queen in Black event with its Hela, Thor, Venom Unchained and Defenders of Light and Dark tie-ins, in reading order.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "horror",
+        "space-opera"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "count": 18,
+      "placeholderCount": 0,
+      "emptyRecordCount": 18,
+      "collections": 0,
+      "characters": [
+        "Venom",
+        "Knull",
+        "Thor",
+        "Hela"
+      ],
+      "keywords": [
+        "Queen in Black",
+        "Knull",
+        "Al Ewing",
+        "Modern Timeline"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2026,
+      "coverIssueId": null,
+      "cover": null,
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1543",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:51.179Z"
+    },
+    {
       "id": "marvel-zombies-reading-order",
       "file": "marvel_zombies_reading_order.json",
       "name": "Marvel Zombies",
@@ -10243,6 +10286,7 @@
       "contains": [
         "minimum-carnage",
         "venom-before-absolute-carnage",
+        "queen-in-black",
         "venom-best-of",
         "maximum-carnage",
         "marvel-knights-to-planet-x-64"
@@ -24343,6 +24387,1469 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-12-15T03:47:56.474Z"
+    },
+    {
+      "id": "kingpin-spotlight",
+      "file": "kingpin_spotlight.json",
+      "name": "Kingpin",
+      "description": "Wilson Fisk rises from a Spider-Man villain to the crime lord of Daredevil's New York, and later its mayor. Amazing Spider-Man opens the journey, then Daredevil from the early eighties on, with Devil's Reign and Punisher: Red Band to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "political"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "contains": [
+        "devils-reign",
+        "marvel-knights-to-planet-x-20",
+        "marvel-knights-to-planet-x-53"
+      ],
+      "count": 186,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Kingpin",
+        "Wilson Fisk",
+        "Daredevil",
+        "Spider-Man",
+        "Punisher"
+      ],
+      "keywords": [
+        "Kingpin",
+        "Wilson Fisk",
+        "Daredevil",
+        "Spider-Man",
+        "Punisher",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6869,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/57aa2d678be0d",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/kingpin-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:52.039Z"
+    },
+    {
+      "id": "elektra-spotlight",
+      "file": "elektra_spotlight.json",
+      "name": "Elektra",
+      "description": "Elektra goes from Daredevil's lost love to a feared assassin, and keeps finding her way back to Matt Murdock. Daredevil comes first, then Elektra: Assassin, Thunderbolts and her own series, with the recent Daredevil runs to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "martial-arts",
+        "crime-noir"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "count": 168,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Elektra",
+        "Daredevil",
+        "The Hand",
+        "Thunderbolts"
+      ],
+      "keywords": [
+        "Elektra",
+        "Daredevil",
+        "The Hand",
+        "Thunderbolts",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5b4cded1df562",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/elektra-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:52.845Z"
+    },
+    {
+      "id": "bullseye-spotlight",
+      "file": "bullseye_spotlight.json",
+      "name": "Bullseye",
+      "description": "Bullseye can kill with anything he throws, and his feud with Daredevil runs through every era. Daredevil comes first, then Punisher, Thunderbolts and Dark Avengers, with Shadowland in the middle and the latest Daredevil to close.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "contains": [
+        "marvel-knights-to-planet-x-19",
+        "marvel-knights-to-planet-x-35",
+        "shadowland"
+      ],
+      "count": 138,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Bullseye",
+        "Daredevil",
+        "Thunderbolts",
+        "Dark Avengers"
+      ],
+      "keywords": [
+        "Bullseye",
+        "Daredevil",
+        "Thunderbolts",
+        "Dark Avengers",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8125,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b47b56456a3e",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/bullseye-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:53.663Z"
+    },
+    {
+      "id": "ghost-rider-spotlight",
+      "file": "ghost_rider_spotlight.json",
+      "name": "Ghost Rider",
+      "description": "Johnny Blaze, Danny Ketch and Robbie Reyes each carry the Spirit of Vengeance, and their paths cross in one shared story. Marvel Spotlight opens the journey, then the classic Ghost Rider series, Rise of the Midnight Sons, All-New Ghost Rider, War of the Realms and Spirits of Violence.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "horror",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "damnation",
+        "midnight-massacre",
+        "rise-of-the-midnight-sons"
+      ],
+      "count": 298,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ghost Rider",
+        "Johnny Blaze",
+        "Danny Ketch",
+        "Robbie Reyes",
+        "Midnight Sons"
+      ],
+      "keywords": [
+        "Ghost Rider",
+        "Johnny Blaze",
+        "Danny Ketch",
+        "Robbie Reyes",
+        "Midnight Sons",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10262,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bc35ee8cc081",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/ghost-rider-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:54.521Z"
+    },
+    {
+      "id": "deadpool-spotlight",
+      "file": "deadpool_spotlight.json",
+      "name": "Deadpool",
+      "description": "Wade Wilson talks too much, heals from anything and keeps landing in the middle of other heroes' stories. New Mutants opens the journey, then his own series, Cable and Deadpool, Uncanny X-Force and Spider-Man/Deadpool, with a team-up with Batman to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "comedy",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "contains": [
+        "deadpool-blood-bond"
+      ],
+      "count": 540,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Cable",
+        "Spider-Man",
+        "X-Force"
+      ],
+      "keywords": [
+        "Deadpool",
+        "Cable",
+        "Spider-Man",
+        "X-Force",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4c7d506d22f2b",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/deadpool-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:55.379Z"
+    },
+    {
+      "id": "jean-grey-spotlight",
+      "file": "jean_grey_spotlight.json",
+      "name": "Jean Grey",
+      "description": "Jean Grey starts as Marvel Girl and becomes the Phoenix, with death and rebirth never far behind. Uncanny X-Men opens the journey, then New X-Men, All-New X-Men with her younger self, and her own Jean Grey and Phoenix series.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "coming-of-age"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "age-of-x-man",
+        "phoenix-saga",
+        "dark-phoenix-saga",
+        "marvel-knights-to-planet-x-05",
+        "marvel-knights-to-planet-x-15",
+        "marvel-knights-to-planet-x-29",
+        "marvel-knights-to-planet-x-32",
+        "marvel-knights-to-planet-x-42",
+        "marvel-knights-to-planet-x-73",
+        "inhumans-vs-x-men"
+      ],
+      "count": 415,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Jean Grey",
+        "Phoenix",
+        "Marvel Girl",
+        "Cyclops",
+        "X-Men"
+      ],
+      "keywords": [
+        "Jean Grey",
+        "Phoenix",
+        "Marvel Girl",
+        "Cyclops",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/589ddfc222e9c",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/jean-grey-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:56.112Z"
+    },
+    {
+      "id": "kang-the-conqueror-spotlight",
+      "file": "kang_the_conqueror_spotlight.json",
+      "name": "Kang the Conqueror",
+      "description": "Kang the Conqueror fights the Avengers across time, meeting other versions of himself along the way. Fantastic Four and Avengers come first, then Avengers Forever, Universe X and Uncanny Avengers, with the latest Avengers to close.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "count": 215,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Kang the Conqueror",
+        "Avengers",
+        "Fantastic Four",
+        "Immortus"
+      ],
+      "keywords": [
+        "Kang the Conqueror",
+        "Avengers",
+        "Fantastic Four",
+        "Immortus",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12994,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5aa98a19436ca",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/kang-the-conqueror-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:56.846Z"
+    },
+    {
+      "id": "galactus-spotlight",
+      "file": "galactus_spotlight.json",
+      "name": "Galactus",
+      "description": "Galactus must devour worlds to live, and every arrival puts a planet and its heroes to the test. Fantastic Four opens the journey, then Silver Surfer, Thor, Secret Wars and Annihilation, with the Ultimates and Ghost Rider vs. Galactus near the end.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "space-opera",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "annihilation"
+      ],
+      "count": 245,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Galactus",
+        "Silver Surfer",
+        "Fantastic Four",
+        "Ultimates"
+      ],
+      "keywords": [
+        "Galactus",
+        "Silver Surfer",
+        "Fantastic Four",
+        "Ultimates",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/51b63a4ad8ba9",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/galactus-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:57.712Z"
+    },
+    {
+      "id": "carnage-spotlight",
+      "file": "carnage_spotlight.json",
+      "name": "Carnage",
+      "description": "Cletus Kasady bonds with a symbiote and becomes Carnage, a killer even other villains fear. Amazing Spider-Man opens the journey, then Maximum Carnage, his own series, Absolute Carnage and Eddie Brock: Carnage.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "horror",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "minimum-carnage",
+        "maximum-carnage",
+        "axis"
+      ],
+      "count": 258,
+      "placeholderCount": 0,
+      "emptyRecordCount": 2,
+      "collections": 0,
+      "characters": [
+        "Carnage",
+        "Cletus Kasady",
+        "Spider-Man",
+        "Venom"
+      ],
+      "keywords": [
+        "Carnage",
+        "Cletus Kasady",
+        "Spider-Man",
+        "Venom",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6773,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/57d04279039c9",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/carnage-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:58.595Z"
+    },
+    {
+      "id": "green-goblin-spotlight",
+      "file": "green_goblin_spotlight.json",
+      "name": "Green Goblin",
+      "description": "Norman Osborn becomes the Green Goblin, and his war with Spider-Man shapes Peter Parker's whole life. Amazing Spider-Man opens the journey, then Spectacular Spider-Man, Green Goblin, Goblin Nation and the latest Amazing Spider-Man.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "contains": [
+        "the-night-gwen-stacy-died",
+        "marvel-knights-to-planet-x-28"
+      ],
+      "count": 81,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Green Goblin",
+        "Norman Osborn",
+        "Spider-Man",
+        "Harry Osborn"
+      ],
+      "keywords": [
+        "Green Goblin",
+        "Norman Osborn",
+        "Spider-Man",
+        "Harry Osborn",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6527,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5192b1494fda7",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/green-goblin-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:59.398Z"
+    },
+    {
+      "id": "mysterio-spotlight",
+      "file": "mysterio_spotlight.json",
+      "name": "Mysterio",
+      "description": "Quentin Beck builds illusions and stunts to fool Spider-Man, and he never stays gone for long. Amazing Spider-Man opens the journey, then Daredevil, The Clone Conspiracy, Spider-Man/Deadpool and Symbiote Spider-Man, with All-New Spider-Gwen to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "thriller",
+        "adventure"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "contains": [
+        "clone-conspiracy"
+      ],
+      "count": 122,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Mysterio",
+        "Quentin Beck",
+        "Spider-Man",
+        "Sinister Six"
+      ],
+      "keywords": [
+        "Mysterio",
+        "Quentin Beck",
+        "Spider-Man",
+        "Sinister Six",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/5192b15622814",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/mysterio-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:00.221Z"
+    },
+    {
+      "id": "apocalypse-spotlight",
+      "file": "apocalypse_spotlight.json",
+      "name": "Apocalypse",
+      "description": "Apocalypse believes only the strong should survive, and he tests the X-Men across ages and futures. X-Factor opens the journey, then X-Cutioner's Song, Age of Apocalypse and The Twelve, Uncanny X-Force, X of Swords and X-Men: Heir of Apocalypse.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "contains": [
+        "age-of-x-man",
+        "x-cutioners-song",
+        "age-of-apocalypse",
+        "apocalypse-wars"
+      ],
+      "count": 275,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Apocalypse",
+        "En Sabah Nur",
+        "X-Men",
+        "X-Factor",
+        "Horsemen of Apocalypse"
+      ],
+      "keywords": [
+        "Apocalypse",
+        "En Sabah Nur",
+        "X-Men",
+        "X-Factor",
+        "Horsemen of Apocalypse",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12174,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/4bb7d0b459680",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/apocalypse-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:01.039Z"
+    },
+    {
+      "id": "gambit-spotlight",
+      "file": "gambit_spotlight.json",
+      "name": "Gambit",
+      "description": "Remy LeBeau charms, steals and charges cards with energy, while his secrets follow him through the X-Men. Uncanny X-Men opens the journey, then his own series, All-New X-Factor, Excalibur and the latest Uncanny X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "adventure",
+        "thriller"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "count": 225,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Gambit",
+        "Remy LeBeau",
+        "Rogue",
+        "X-Men"
+      ],
+      "keywords": [
+        "Gambit",
+        "Remy LeBeau",
+        "Rogue",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/590cad0a92714",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/gambit-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:01.899Z"
+    },
+    {
+      "id": "blink-spotlight",
+      "file": "blink_spotlight.json",
+      "name": "Blink",
+      "description": "Blink can open portals anywhere, and she leads a team that jumps between broken realities. Age of Apocalypse and Exiles come first, then New Mutants, Cable and the newer Exiles series.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "phalanx-covenant",
+        "age-of-apocalypse",
+        "marvel-knights-to-planet-x-09",
+        "marvel-knights-to-planet-x-18",
+        "marvel-knights-to-planet-x-27",
+        "marvel-knights-to-planet-x-41",
+        "marvel-knights-to-planet-x-59",
+        "marvel-knights-to-planet-x-67"
+      ],
+      "count": 207,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Blink",
+        "Clarice Ferguson",
+        "Exiles",
+        "X-Men"
+      ],
+      "keywords": [
+        "Blink",
+        "Clarice Ferguson",
+        "Exiles",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13857,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/591227cf80337",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/blink-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:02.730Z"
+    },
+    {
+      "id": "rogue-spotlight",
+      "file": "rogue_spotlight.json",
+      "name": "Rogue",
+      "description": "Rogue takes powers and memories with a touch, and learns to live with what that costs her. Avengers Annual opens the journey, then Uncanny X-Men, her own series, Uncanny Avengers, Mr. and Mrs. X and the latest Uncanny X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "coming-of-age",
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "age-of-apocalypse",
+        "uncanny-avengers-before-axis"
+      ],
+      "count": 273,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Rogue",
+        "Gambit",
+        "X-Men",
+        "Uncanny Avengers"
+      ],
+      "keywords": [
+        "Rogue",
+        "Gambit",
+        "X-Men",
+        "Uncanny Avengers",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6924,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4bc3814c471d5",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/rogue-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:03.584Z"
+    },
+    {
+      "id": "magik-spotlight",
+      "file": "magik_spotlight.json",
+      "name": "Magik",
+      "description": "Illyana Rasputin grows up in Limbo and comes back a sorceress with a soulsword and a dark streak. Uncanny X-Men and Magik open the journey, then New Mutants and Inferno, Cyclops's Uncanny X-Men and the latest X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "magic-supernatural",
+        "coming-of-age"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "inferno",
+        "inhumans-vs-x-men"
+      ],
+      "count": 494,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Magik",
+        "Illyana Rasputin",
+        "New Mutants",
+        "Colossus",
+        "X-Men"
+      ],
+      "keywords": [
+        "Magik",
+        "Illyana Rasputin",
+        "New Mutants",
+        "Colossus",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/575aef0a96496",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/magik-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:04.476Z"
+    },
+    {
+      "id": "psylocke-spotlight",
+      "file": "psylocke_spotlight.json",
+      "name": "Psylocke",
+      "description": "Betsy Braddock goes from Captain Britain's sister to a telepathic X-Man and a deadly fighter. Captain Britain opens the journey, then Uncanny X-Men and X-Men, New Exiles, Uncanny X-Force and Hellions.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "martial-arts",
+        "adventure"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "marvel-knights-to-planet-x-04"
+      ],
+      "count": 297,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Psylocke",
+        "Betsy Braddock",
+        "Kwannon",
+        "X-Force",
+        "X-Men"
+      ],
+      "keywords": [
+        "Psylocke",
+        "Betsy Braddock",
+        "Kwannon",
+        "X-Force",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 75291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5e065a19a3cf0",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/psylocke-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:05.324Z"
+    },
+    {
+      "id": "cable-spotlight",
+      "file": "cable_spotlight.json",
+      "name": "Cable",
+      "description": "Nathan Summers is Cyclops's son, raised in a ruined future and sent back to change what is coming. Cable opens the journey, then Cable and Deadpool, Messiah War and Second Coming, X-Force and Uncanny Avengers, with Phoenix to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "count": 467,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cable",
+        "Nathan Summers",
+        "Hope Summers",
+        "X-Force",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Cable",
+        "Nathan Summers",
+        "Hope Summers",
+        "X-Force",
+        "Deadpool",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 7388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/594c3c4445c10",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/cable-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:06.143Z"
+    },
+    {
+      "id": "cyclops-spotlight",
+      "file": "cyclops_spotlight.json",
+      "name": "Cyclops",
+      "description": "Scott Summers leads the X-Men from the first class to a mutant revolution, and pays for every choice. Uncanny X-Men opens the journey, then New X-Men and Astonishing X-Men, Avengers vs. X-Men, his own Uncanny X-Men and X-Men: Blue, and the latest X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "monsters-unleashed",
+        "krakoa-house-of-x-powers-of-x",
+        "marvel-knights-to-planet-x-05",
+        "marvel-knights-to-planet-x-15",
+        "marvel-knights-to-planet-x-29",
+        "marvel-knights-to-planet-x-32",
+        "marvel-knights-to-planet-x-42",
+        "inhumans-vs-x-men"
+      ],
+      "count": 525,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cyclops",
+        "Scott Summers",
+        "Jean Grey",
+        "Emma Frost",
+        "X-Men"
+      ],
+      "keywords": [
+        "Cyclops",
+        "Scott Summers",
+        "Jean Grey",
+        "Emma Frost",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/589ddfc222e9c",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/cyclops-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:06.979Z"
+    },
+    {
+      "id": "kitty-pryde-spotlight",
+      "file": "kitty_pryde_spotlight.json",
+      "name": "Kitty Pryde",
+      "description": "Kitty Pryde joins the X-Men as a teenager and grows into a teacher, a leader and a ship's captain. Uncanny X-Men opens the journey, then Excalibur, Wolverine and the X-Men, X-Men: Gold, Marauders and Exceptional X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "coming-of-age",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "x-men-inferno",
+        "days-of-future-past",
+        "age-of-apocalypse"
+      ],
+      "count": 481,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Kitty Pryde",
+        "Shadowcat",
+        "Kate Pryde",
+        "Lockheed",
+        "X-Men"
+      ],
+      "keywords": [
+        "Kitty Pryde",
+        "Shadowcat",
+        "Kate Pryde",
+        "Lockheed",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/519b7f491722f",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/kitty-pryde-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:07.831Z"
+    },
+    {
+      "id": "mister-sinister-spotlight",
+      "file": "mister_sinister_spotlight.json",
+      "name": "Mister Sinister",
+      "description": "Nathaniel Essex experiments on mutants across centuries, chasing a perfect genetic line. Inferno and X-Cutioner's Song come first, then Messiah Complex, Hellions, Immortal X-Men, Sins of Sinister and X-Men: Heir of Apocalypse.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "x-men-inferno",
+        "sins-of-sinister",
+        "inferno",
+        "x-cutioners-song",
+        "age-of-apocalypse",
+        "messiah-complex"
+      ],
+      "count": 410,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Mister Sinister",
+        "Nathaniel Essex",
+        "Marauders",
+        "X-Men"
+      ],
+      "keywords": [
+        "Mister Sinister",
+        "Nathaniel Essex",
+        "Marauders",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 60185,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5941bacd1d6d8",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/mister-sinister-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:08.614Z"
+    },
+    {
+      "id": "domino-spotlight",
+      "file": "domino_spotlight.json",
+      "name": "Domino",
+      "description": "Domino makes her own luck, and uses it as a mercenary, an X-Force agent and a hero for hire. X-Force opens the journey, then Cable and X-Force, Weapon X, her own series and the later X-Force.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "espionage",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "count": 337,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Domino",
+        "Cable",
+        "X-Force",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Domino",
+        "Cable",
+        "X-Force",
+        "Deadpool",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4c7d506d22f2b",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/domino-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:09.363Z"
+    },
+    {
+      "id": "juggernaut-spotlight",
+      "file": "juggernaut_spotlight.json",
+      "name": "Juggernaut",
+      "description": "Cain Marko cannot be stopped once he starts moving, and he slowly turns from Xavier's enemy into an ally. Uncanny X-Men opens the journey, then Amazing Spider-Man, Fear Itself, Thunderbolts, Legion of X and the latest X-Men.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "adventure",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "x-manhunt"
+      ],
+      "count": 228,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Juggernaut",
+        "Cain Marko",
+        "Professor X",
+        "X-Men"
+      ],
+      "keywords": [
+        "Juggernaut",
+        "Cain Marko",
+        "Professor X",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 23252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/4bb53aad3b08f",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/juggernaut-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:56.764Z"
+    },
+    {
+      "id": "daken-spotlight",
+      "file": "daken_spotlight.json",
+      "name": "Daken",
+      "description": "Daken is Wolverine's son, a manipulator raised to hate his father and trusted by no one. Wolverine: Origins opens the journey, then Dark Avengers and Dark Wolverine, Wolverines, Marauders and Hellverine.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "count": 221,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daken",
+        "Wolverine",
+        "Dark Avengers",
+        "Marauders"
+      ],
+      "keywords": [
+        "Daken",
+        "Wolverine",
+        "Dark Avengers",
+        "Marauders",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 4814,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/584044c9b9445",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/daken-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:10.896Z"
+    },
+    {
+      "id": "doop-spotlight",
+      "file": "doop_spotlight.json",
+      "name": "Doop",
+      "description": "Doop is a floating green blob who speaks in squiggles and quietly knows everyone's secrets. X-Force opens the journey, then X-Statix, All-New Doop and both X-Cellent series.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Peter Milligan"
+      ],
+      "count": 67,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doop",
+        "X-Statix",
+        "X-Force"
+      ],
+      "keywords": [
+        "Doop",
+        "X-Statix",
+        "X-Force",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 17961,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/595fb4288a853",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/doop-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:11.766Z"
+    },
+    {
+      "id": "legion-spotlight",
+      "file": "legion_spotlight.json",
+      "name": "Legion",
+      "description": "David Haller is Charles Xavier's son, and the many minds inside him are as dangerous as his power. New Mutants opens the journey, then the Muir Island Saga and Age of Apocalypse, X-Men: Legacy, Legion and Legion of X.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "x-men-age-of-x",
+        "muir-island-saga",
+        "age-of-apocalypse"
+      ],
+      "count": 148,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Legion",
+        "David Haller",
+        "Professor X",
+        "X-Men"
+      ],
+      "keywords": [
+        "Legion",
+        "David Haller",
+        "Professor X",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/4bb4f73b171d2",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/legion-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:12.537Z"
+    },
+    {
+      "id": "sabretooth-spotlight",
+      "file": "sabretooth_spotlight.json",
+      "name": "Sabretooth",
+      "description": "Victor Creed is a feral killer who has hunted Wolverine for longer than either of them remembers. Iron Fist opens the journey, then X-Factor, Weapon X, Uncanny X-Men and Wolverines, with Sabretooth: The Dead Don't Talk to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "sabretooth-war",
+        "axis"
+      ],
+      "count": 272,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Sabretooth",
+        "Victor Creed",
+        "Wolverine",
+        "X-Men"
+      ],
+      "keywords": [
+        "Sabretooth",
+        "Victor Creed",
+        "Wolverine",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 23592,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/573245a5c4507",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/sabretooth-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:13.318Z"
+    },
+    {
+      "id": "pete-wisdom-spotlight",
+      "file": "pete_wisdom_spotlight.json",
+      "name": "Pete Wisdom",
+      "description": "Pete Wisdom is a sharp-tongued British spy who throws hot knives and trusts almost nobody. Excalibur opens the journey, then X-Force, Wisdom, Captain Britain and MI13, the later Excalibur and Betsy Braddock: Captain Britain.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "espionage",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Tini Howard",
+        "Paul Cornell"
+      ],
+      "count": 57,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Pete Wisdom",
+        "Captain Britain",
+        "Excalibur",
+        "MI13",
+        "Kitty Pryde"
+      ],
+      "keywords": [
+        "Pete Wisdom",
+        "Captain Britain",
+        "Excalibur",
+        "MI13",
+        "Kitty Pryde",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5d124e7198968",
+        "ext": "jpg"
+      },
+      "source": "https://comicbookreadingorders.com/marvel/characters/pete-wisdom-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:14.255Z"
     }
   ],
   "sectionalGuides": [
