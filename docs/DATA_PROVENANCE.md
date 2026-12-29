@@ -4746,7 +4746,7 @@ timeline. The 15 new lists publish 197 exact comics, with no gaps.
 
 | List | Year | Published |
 |---|---|---|
-| [Vision](../src/data/orders/vision-2015.md) | 2015 | 12 |
+| [Vision (2015)](../src/data/orders/vision-2015.md) | 2015 | 12 |
 | [All-New Wolverine](../src/data/orders/all-new-wolverine.md) | 2015 | 7 |
 | [Ms. Marvel by G. Willow Wilson](../src/data/orders/ms-marvel-by-g-willow-wilson.md) | 2015 | 6 |
 | [The Road to Civil War II](../src/data/orders/ultimates-before-civil-war-ii.md) | 2016 | 6 |

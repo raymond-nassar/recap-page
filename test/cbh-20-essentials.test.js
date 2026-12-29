@@ -5,6 +5,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { modernTimelineLists, parseCatalog } from '../src/js/lib/catalog.js';
 import { beforeCbh20IssueIds, beforeCbh20ManifestEntry } from './helpers/cbh-20-essentials-history.mjs';
+import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
+import { loadCurrentOwnerLibrary } from '../scripts/lib/owner-current-library.mjs';
+import { curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
@@ -50,4 +53,26 @@ test('the 20 essentials history maps back only the published or the approved ext
   const entry = read('src/data/curated-lists.json').lists.find(({ id }) => id === thor);
   assert.equal(beforeCbh20ManifestEntry(entry).expect, 51);
   assert.throws(() => beforeCbh20ManifestEntry({ ...entry, expect: entry.expect + 1 }), /not the approved count/);
+});
+
+// The approval binds each stop's report to the library it was compared against, and a rename on
+// 2026-12-29 left fourteen of those digests stale with every other test still green. Rebuilding
+// each report from the current library is what catches a library change the review has not seen.
+test('every 20 essentials relationship report matches the current library it was approved against', async () => {
+  const record = read('scripts/data/cbh-20-essentials-relationships.json');
+  assert.equal(record.candidates.length, 15);
+  for (const candidate of record.candidates) {
+    const id = candidate.candidateId;
+    const entry = catalog.lists.find((list) => list.id === id);
+    const issueIds = read(`src/data/${entry.file}`).items.map((item) => item.issueId);
+    const library = await loadCurrentOwnerLibrary(id);
+    assert.equal(candidate.libraryDigest, library.libraryDigest, `${id}: library digest`);
+    const report = {
+      candidateId: id, ledgerDigest: null,
+      ...buildComparisonReport({ candidateIds: issueIds, orders: library.orders }),
+    };
+    report.reportDigest = curatedRelationshipReportDigestFor(report);
+    assert.equal(candidate.reportDigest, report.reportDigest, `${id}: report digest`);
+    assert.deepEqual(candidate.report, report, `${id}: report`);
+  }
 });

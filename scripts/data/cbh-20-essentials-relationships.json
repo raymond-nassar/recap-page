@@ -9,12 +9,12 @@
   "authorityType": "stronger-model",
   "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
   "rationale": "Independent read-only review. All 15 reports rebuilt byte for byte with loadCurrentOwnerLibrary and buildComparisonReport (555 comparisons each); reportDigest and libraryDigest recomputed and matched; every relationship and shared count recomputed with independent set logic. The 43 non-none pairs (27 candidate-subset, 16 partial, no exact) equal the decisions one to one; no pair involves another Modern Timeline stop or Namor. Every pair is approved as retain-both.",
-  "reviewedAt": "2026-12-29T18:07:52Z",
+  "reviewedAt": "2026-12-29T19:22:20Z",
   "candidates": [
     {
       "candidateId": "ultimates-before-civil-war-ii",
       "ledgerDigest": null,
-      "libraryDigest": "4979b4aa14a74150d24f738529c6b20d37b715a63245a472250909ad7c82b103",
+      "libraryDigest": "62c236606ea4ee5a6553a4ec7b20e3fc20231daa48f01cd28820b1626b689cea",
       "reportDigest": "d77961ba4e4f033ba27e6bc4c2bca154d81e67552f922cab58d5d700374b7efa",
       "report": {
         "candidateId": "ultimates-before-civil-war-ii",
@@ -7220,7 +7220,7 @@
     {
       "candidateId": "all-new-wolverine",
       "ledgerDigest": null,
-      "libraryDigest": "7d7de98632fd521ca97ff463f531f34b360fc3e165329369f1e0882ad04b394a",
+      "libraryDigest": "d96f1230ef23fd816d5b5fc30e6dc1e91ee37b938b1ac68ea799e090e3be8326",
       "reportDigest": "5cc74b39168c91a091f7f24e0f153a3e12e085a93a3fd11869b437b9a4e6e851",
       "report": {
         "candidateId": "all-new-wolverine",
@@ -10621,7 +10621,7 @@
     {
       "candidateId": "ms-marvel-by-g-willow-wilson",
       "ledgerDigest": null,
-      "libraryDigest": "8db4d657ca393a15db590e3ae2b6aa5df454b683412e081ac7c1d766c3757079",
+      "libraryDigest": "fe625b9345e2e59605192e1994543cd285c01b9fad08cce3412fef3891f1d973",
       "reportDigest": "0f4292ebf0809f92f9fb51f71d29abbd38ba307eb6fc33917b9fb50721a32e20",
       "report": {
         "candidateId": "ms-marvel-by-g-willow-wilson",
@@ -14019,7 +14019,7 @@
     {
       "candidateId": "all-new-wolverine-after-civil-war-ii",
       "ledgerDigest": null,
-      "libraryDigest": "17472098dcfecd3214d61033ee27b6d351fd8b5f99d563a84aeec6e08b4a8f0f",
+      "libraryDigest": "f2a88547952ef343a15a60303afc97f8880f5549bf7ac7aac359215034112415",
       "reportDigest": "cb0444de8efae3411895a2ccc4df6f56fc1c12621cabcba35f50b3eac9b2270b",
       "report": {
         "candidateId": "all-new-wolverine-after-civil-war-ii",
@@ -17569,7 +17569,7 @@
     {
       "candidateId": "ms-marvel-after-civil-war-ii",
       "ledgerDigest": null,
-      "libraryDigest": "bec28479ef31d5176e0918fc22369d012e74818fbe422d854fc255d28d4726fc",
+      "libraryDigest": "30b6fd9d45a3a87e0aafe976bf94d1589fb2cd8d7f00d99608d581d9f76a3c5d",
       "reportDigest": "97cf3b1c71d742781db621a21feb2d1f551a31c72dcc6c42cdb41b62bc37e03d",
       "report": {
         "candidateId": "ms-marvel-after-civil-war-ii",
@@ -21139,7 +21139,7 @@
     {
       "candidateId": "black-panther-by-ta-nehisi-coates",
       "ledgerDigest": null,
-      "libraryDigest": "0d20d1b3041fc00e63d1b64a8b403f046f18249ca5cfd21a7c23f2720f52b4bf",
+      "libraryDigest": "7e7bb6a42342c5a64898ed5d42e0a6cabadf5ef4980275be12be5ed773021431",
       "reportDigest": "c0dac57305b4a2c6321b4cfa2515762481f90582df9eea30ae8f6e19b8d2f281",
       "report": {
         "candidateId": "black-panther-by-ta-nehisi-coates",
@@ -24785,7 +24785,7 @@
     {
       "candidateId": "hawkeye-by-kelly-thompson",
       "ledgerDigest": null,
-      "libraryDigest": "fd705a70b570ea7ad02a9f97bed9605f49e72abc9bea3a0e2efad9d2f69d0f24",
+      "libraryDigest": "965c93b24b332ab3afd8e1e8ca45e068cd6eeca153acb76a395a2b4c6093f1d8",
       "reportDigest": "843fa005dcdb50224a2ea2e085840166424ba14e2c313b3e1f64488614c96b25",
       "report": {
         "candidateId": "hawkeye-by-kelly-thompson",
@@ -28341,7 +28341,7 @@
     {
       "candidateId": "ultimates-2",
       "ledgerDigest": null,
-      "libraryDigest": "68758947ecde9c39218515dafc40cccdaa21991faa396251e57cb1fb862ef28a",
+      "libraryDigest": "7197344f77921034d496180b9b18e908da0c7da05cc3bed355b035f09a720c6a",
       "reportDigest": "505a9b8c047b0b335ce1c56aeae40a2a792c61f3221ab3f26bc628c8edca4d04",
       "report": {
         "candidateId": "ultimates-2",
@@ -31886,7 +31886,7 @@
     {
       "candidateId": "ultimates-2-after-secret-empire",
       "ledgerDigest": null,
-      "libraryDigest": "2b4d7ac9d0127b3e7c4ccd99c4804313e01574983235f5faa443cb66d8afb2a7",
+      "libraryDigest": "47a888437d057777f39de0276f0100e4842b751e4d665c08439c6e985ca90bb9",
       "reportDigest": "72de838ef797dbe6d04ac47c4d2c68c2d8bf7de54125ce0585fbc129951458c4",
       "report": {
         "candidateId": "ultimates-2-after-secret-empire",
@@ -35392,7 +35392,7 @@
     {
       "candidateId": "black-bolt-2017",
       "ledgerDigest": null,
-      "libraryDigest": "c843be61a712d50672b70655ab26f3c64cd05a7775b915913907b30027f2fbab",
+      "libraryDigest": "3ced13e29a4c21cdd18d73394f204ca703b3c10761e8c433d8653095a2334fef",
       "reportDigest": "9b06235bdb3c672d27fb7b34e30fb5db4b5882649d115864e1512a4e3160b71b",
       "report": {
         "candidateId": "black-bolt-2017",
@@ -38808,7 +38808,7 @@
     {
       "candidateId": "thanos-wins",
       "ledgerDigest": null,
-      "libraryDigest": "e4a883743df7337ca082f22a89f3f7b5237992043fb6e4c521b309a9d4347e85",
+      "libraryDigest": "3245e989f81c0a158537d9030fa60aeef7792cd97ece53bf83d913b5d0548fd6",
       "reportDigest": "75fc732cf27da478428d11ef11b673ffcb9db69123f6d783fe995b1541e53384",
       "report": {
         "candidateId": "thanos-wins",
@@ -42252,7 +42252,7 @@
     {
       "candidateId": "cosmic-ghost-rider-2018",
       "ledgerDigest": null,
-      "libraryDigest": "177ae27d9087dc20f41a675b7a80c0dd7460c4dc76120716125682e93e3c38d9",
+      "libraryDigest": "2e8d45ee0faec5826acf6721c8d38a25a3685d7a009f25f808d363082bfd8a45",
       "reportDigest": "d64c9518f09315f82b029e112ea9344d24830066370db6af9d429d02cd18ffb9",
       "report": {
         "candidateId": "cosmic-ghost-rider-2018",
@@ -45693,7 +45693,7 @@
     {
       "candidateId": "thor-after-war-of-the-realms",
       "ledgerDigest": null,
-      "libraryDigest": "b9e8271193620ccb8b38690a674d2b9bbde604ceea79ace9246ce4b8a055bb30",
+      "libraryDigest": "de55d3b0d429a6ece5c9248e968baedfd49f57185947dcb0834a2bb6ed5e6c0b",
       "reportDigest": "c62c84c610ae7268ad9410b3f2dab52f78b25c52f6eb2ea59a3436dde620b26a",
       "report": {
         "candidateId": "thor-after-war-of-the-realms",
@@ -49162,7 +49162,7 @@
     {
       "candidateId": "daredevil-after-devils-reign",
       "ledgerDigest": null,
-      "libraryDigest": "6496776916c614d34b8cec4422129dc5ea10655a722f69a803627f29a7272274",
+      "libraryDigest": "0a66b5ab2012ae33ea6a492f614f2fb083a1c92ef242c81d73465f85b4bcfa92",
       "reportDigest": "db4bc126804e6b8b8d27d7a3cf24f8aa0cbc18f1b2c37bd62be2c6fc3e19d7b0",
       "report": {
         "candidateId": "daredevil-after-devils-reign",
@@ -52771,5 +52771,5 @@
       ]
     }
   ],
-  "approvalDigest": "7a908e2f09a0636b9756e7cdb34c26366fbbf60d7f56da42261c56b1b4ef7683"
+  "approvalDigest": "46e7d2ac3f50ccb55a1ecced346b7864e7da8cbd36b52dd1205b7f5cd8f277a6"
 }
