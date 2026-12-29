@@ -1604,6 +1604,10 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
    filter pill, with a heavier label so it is not told apart by colour alone; focus stays the shared
    ring. Each scope is a full 44 pixel target. */
 .search-page { max-width: 64rem; }
+/* Search is a destination, not a form inside a page, so its results and Browse by cards sit on the
+   page like every other list instead of in a gray panel, and the field starts at the heading's edge.
+   The other add pages keep the panel. */
+#view-add > .search-page { border: 0; border-radius: 0; background: none; padding: 0; }
 .search-scopes { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-6) 0 var(--space-4); }
 .search-scope, .order-choice {
   min-height: var(--target); padding: var(--space-2) var(--space-6); border: var(--stroke-1) solid var(--line-2);
