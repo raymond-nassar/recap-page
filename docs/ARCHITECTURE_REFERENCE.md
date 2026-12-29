@@ -470,7 +470,7 @@ keeps its quota separate from reading progress. Older code writes only to legacy
 Startup and manual clearing request that database's deletion and report partial cleanup while an
 older tab blocks it. IndexedDB restrictions and the separate `file://`, `localhost`, and
 `127.0.0.1` storage buckets are documented at `src/js/cache.js:3-5`. The server fixes the origin at
-`server.mjs:22-24`.
+`server.mjs:21-23`.
 
 **The offline shell uses a different browser store for a different job.** Cache API cache
 `mrt-offline-v2` stores successful 200 responses to same-origin GET requests the worker handles,

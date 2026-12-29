@@ -1714,8 +1714,8 @@
     "fp": "f608e6624cff2139",
     "head": "## Delivered release matrix"
   },
-  "CHANGELOG.md|stop-the-startup-failure-messages-naming-a-tool-|server.mjs:382-403|0": {
-    "anchor": "server.mjs:382-403",
+  "CHANGELOG.md|stop-the-startup-failure-messages-naming-a-tool-|server.mjs:381-402|0": {
+    "anchor": "server.mjs:381-402",
     "fp": "4875091a9f41cacf",
     "head": "export function badPortMessage(raw) {"
   },
@@ -2329,8 +2329,8 @@
     "fp": "a4e3ad7b248cc5a0",
     "head": "railed = Boolean(next);"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|server.mjs:22-24|0": {
-    "anchor": "server.mjs:22-24",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|server.mjs:21-23|0": {
+    "anchor": "server.mjs:21-23",
     "fp": "f60a0fe0ecaeb2b7",
     "head": "const HOST = '127.0.0.1';"
   },
@@ -6859,13 +6859,13 @@
     "fp": "32e71035ced922be",
     "head": "export function isAllowedApiBase(value) {"
   },
-  "SECURITY.md|what-already-reduces-risk-here|server.mjs:71-82|0": {
-    "anchor": "server.mjs:71-82",
+  "SECURITY.md|what-already-reduces-risk-here|server.mjs:70-81|0": {
+    "anchor": "server.mjs:70-81",
     "fp": "b857ee76529f5aed",
     "head": "const CSP = ["
   },
-  "SECURITY.md|what-already-reduces-risk-here|server.mjs:86-91|0": {
-    "anchor": "server.mjs:86-91",
+  "SECURITY.md|what-already-reduces-risk-here|server.mjs:85-90|0": {
+    "anchor": "server.mjs:85-90",
     "fp": "b4d25fd001f72a5a",
     "head": "const SECURITY_HEADERS = Object.freeze({"
   },
@@ -6904,8 +6904,8 @@
     "fp": "ab21e79435cdec8a",
     "head": "notify(report, withSaveEducation(message, result.transition), result.added ? 'ok' : 'warn');"
   },
-  "test/shipped-copy.test.js|preamble|server.mjs:21|0": {
-    "anchor": "server.mjs:21",
+  "test/shipped-copy.test.js|preamble|server.mjs:20|0": {
+    "anchor": "server.mjs:20",
     "fp": "c03f3efe7acb81be",
     "head": "const ROOT = resolve(fileURLToPath(new URL('./src', import.meta.url)));"
   }

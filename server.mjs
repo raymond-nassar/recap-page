@@ -8,8 +8,7 @@ import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { COVER_IMAGE_HOSTS } from './src/js/lib/coverHost.js';
-import { COMIC_VINE_IMAGE_SOURCE } from './src/js/lib/comicVineCover.js';
+import { COMIC_VINE_IMAGE_SOURCE, COVER_IMAGE_HOSTS } from './src/js/lib/coverHost.js';
 import {
   LOCAL_SERVER_GENERATION_HEADER_NAME,
   LOCAL_SERVER_HEADER_NAME,
@@ -64,10 +63,10 @@ const TYPES = {
 // app loads an image over the network.
 //
 // Comic Vine's covers (#1862) are listed as a path rather than a host, so the browser may fetch
-// images under its uploads directory and nothing else on that site. They are not in the cover
-// host module on purpose: that module also decides which saved or imported cover addresses are
-// kept, and no saved record may name Comic Vine. Its addresses come only from the table bundled
-// with the app, read by src/js/lib/comicVineCover.js.
+// images under its uploads directory and nothing else on that site. The path comes from the same
+// cover host module, but outside COVER_IMAGE_HOSTS: that list also decides which saved or imported
+// cover addresses are kept, and no saved record may name Comic Vine. Its addresses come only from
+// the table bundled with the app, read by src/js/lib/comicVineCover.js.
 const CSP = [
   "default-src 'self'",
   "script-src 'self'",

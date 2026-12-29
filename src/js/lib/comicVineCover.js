@@ -11,11 +11,9 @@
 // Comic Vine" link can sit beside it: a comic's details, the Reading page's next comic, and a
 // list's preview. Every other screen, Coming up included, keeps the typographic tile until checked.
 import { comicVineCoverRows } from '../../data/comicVineCovers.js';
+import { COMIC_VINE_IMAGE_SOURCE, COMIC_VINE_ORIGIN } from './coverHost.js';
 
-export const COMIC_VINE_ORIGIN = 'https://comicvine.gamespot.com';
-// The image directive in server.mjs and the Android and iOS headers name this path rather than the
-// whole host, so the browser will fetch no other page or script from it, whatever names it.
-export const COMIC_VINE_IMAGE_SOURCE = `${COMIC_VINE_ORIGIN}/a/uploads/`;
+export { COMIC_VINE_IMAGE_SOURCE, COMIC_VINE_ORIGIN };
 export const COMIC_VINE_CREDIT = 'Cover from Comic Vine';
 
 // Measured on the 484 images of the pilot of 2026-12-28: every address was the size directory

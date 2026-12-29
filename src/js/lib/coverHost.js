@@ -74,6 +74,15 @@ export const PUBLISHER_COVER_HOST = 'images.penguinrandomhouse.com';
 // Every host the image directive in server.mjs names, built from here like the first one was.
 export const COVER_IMAGE_HOSTS = Object.freeze([COVER_IMAGE_HOST, PUBLISHER_COVER_HOST]);
 
+// Comic Vine's cover images (#1862), named here so server.mjs builds its image directive from the
+// one module it already imports, and the Windows startup contract keeps the same dependencies.
+// They are deliberately not in COVER_IMAGE_HOSTS and allowedCoverUrl refuses them: no saved,
+// imported or searched cover may name Comic Vine. Its addresses come only from the table bundled
+// with the app, read by comicVineCover.js. The directive names the uploads path rather than the
+// whole host, so the browser will fetch no other page or script from it, whatever names it.
+export const COMIC_VINE_ORIGIN = 'https://comicvine.gamespot.com';
+export const COMIC_VINE_IMAGE_SOURCE = `${COMIC_VINE_ORIGIN}/a/uploads/`;
+
 const PUBLISHER_COVER_PATH = /^\/cover\/d\/\d{1,24}$/;
 
 function isPublisherCover(u) {

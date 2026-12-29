@@ -207,7 +207,7 @@ test('the image directive names the pinned hosts and no longer admits every http
   const src = read('server.mjs');
   assert.ok(src.includes("`img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} ${COMIC_VINE_IMAGE_SOURCE} data:`,"),
     'server.mjs must build its img-src directive from the module');
-  assert.match(src, /import \{ COVER_IMAGE_HOSTS \} from '\.\/src\/js\/lib\/coverHost\.js'/,
+  assert.match(src, /import \{ COMIC_VINE_IMAGE_SOURCE, COVER_IMAGE_HOSTS \} from '\.\/src\/js\/lib\/coverHost\.js'/,
     'the directive must be built from the module rather than repeating the host');
   assert.deepEqual([...COVER_IMAGE_HOSTS], [COVER_IMAGE_HOST, PUBLISHER_COVER_HOST]);
   assert.ok(Object.isFrozen(COVER_IMAGE_HOSTS), 'a caller must not be able to widen the directive at run time');
