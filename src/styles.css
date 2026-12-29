@@ -3654,6 +3654,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .about-lockup .about-wm--light { display: var(--wordmark-light); }
 .about-lockup .about-wm--dark { display: var(--wordmark-dark); }
 .about-lockup .about-mission { margin: 0; max-width: 34rem; color: var(--muted); font-size: var(--t-body); }
+.about-lockup .about-home { margin: 0; font-size: var(--t-body); }
 @media (max-width: 600px) {
   .about-lockup .about-wm { width: min(100%, 200px); }
   .about-lockup .about-icon { width: 56px; height: 56px; }
