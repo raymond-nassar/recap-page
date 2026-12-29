@@ -25489,6 +25489,7 @@ SCENARIOS.push((await import('./browser-preview-scroll-452.mjs')).previewScroll4
 SCENARIOS.push((await import('./browser-preview-rows.mjs')).previewRows);
 SCENARIOS.push((await import('./browser-source-credits.mjs')).sourceCredits);
 SCENARIOS.push((await import('./browser-related-guide.mjs')).relatedGuide);
+SCENARIOS.push((await import('./browser-host-dividers.mjs')).hostDividers);
 const timelineNext = await import('./browser-timeline-next.mjs');
 SCENARIOS.push(timelineNext.timelineNextStop, timelineNext.sourceLinkReach, timelineNext.homeFrontDoor);
 MUTATIONS.push(...timelineNext.timelineNextMutations);

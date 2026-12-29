@@ -7804,7 +7804,117 @@
       ],
       "expect": 643,
       "timeline": null,
-      "coverIssueId": 10590
+      "coverIssueId": 10590,
+      "hostDividers": {
+        "sourceVectorDigest": "60e1e2398ca27d1220d4c337743cb805c78009e4888629969febcab68392b83d",
+        "dividers": [
+          {
+            "beforePosition": 1,
+            "beforeIssueId": 10590,
+            "label": "Peter Parker"
+          },
+          {
+            "beforePosition": 10,
+            "beforeIssueId": 6702,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 162,
+            "beforeIssueId": 14512,
+            "label": "Cloned symbiote (later named Mania)"
+          },
+          {
+            "beforePosition": 180,
+            "beforeIssueId": 576,
+            "label": "Eddie Brock, then Angelo Fortunato, then Mac Gargan"
+          },
+          {
+            "beforePosition": 195,
+            "beforeIssueId": 5812,
+            "label": "Mac Gargan"
+          },
+          {
+            "beforePosition": 244,
+            "beforeIssueId": 38594,
+            "label": "Flash Thompson"
+          },
+          {
+            "beforePosition": 401,
+            "beforeIssueId": 70054,
+            "label": "Eddie Brock; Tel-Kar (Kree \"first host\")"
+          },
+          {
+            "beforePosition": 406,
+            "beforeIssueId": 61739,
+            "label": "Lee Price"
+          },
+          {
+            "beforePosition": 411,
+            "beforeIssueId": 61744,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 490,
+            "beforeIssueId": 95879,
+            "label": "Dylan Brock (Eddie Brock as King in Black / Meridius)"
+          },
+          {
+            "beforePosition": 527,
+            "beforeIssueId": 93344,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 537,
+            "beforeIssueId": 107182,
+            "label": "Alternate-universe hosts"
+          },
+          {
+            "beforePosition": 547,
+            "beforeIssueId": 114560,
+            "label": "Eddie Brock vs. Dylan Brock"
+          },
+          {
+            "beforePosition": 583,
+            "beforeIssueId": 120382,
+            "label": "Alternate-universe hosts"
+          },
+          {
+            "beforePosition": 590,
+            "beforeIssueId": 121332,
+            "label": "Eddie Brock (Carnage symbiote)"
+          },
+          {
+            "beforePosition": 599,
+            "beforeIssueId": 121127,
+            "label": "Mary Jane Watson"
+          },
+          {
+            "beforePosition": 605,
+            "beforeIssueId": 121337,
+            "label": "Eddie Brock (Carnage symbiote)"
+          },
+          {
+            "beforePosition": 610,
+            "beforeIssueId": 130716,
+            "label": "Knull (no Venom host)"
+          },
+          {
+            "beforePosition": 615,
+            "beforeIssueId": 128932,
+            "label": "Mary Jane Watson"
+          },
+          {
+            "beforePosition": 637,
+            "beforeIssueId": 135245,
+            "label": "Eddie Brock (no symbiote)"
+          },
+          {
+            "beforePosition": 643,
+            "beforeIssueId": 135830,
+            "label": "Mary Jane Watson"
+          }
+        ]
+      }
     },
     {
       "id": "loki-reading-order",

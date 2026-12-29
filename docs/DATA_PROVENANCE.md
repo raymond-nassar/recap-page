@@ -1086,8 +1086,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:801` and the issue-details view at
-`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:121-131`,
+interface in the reading hero at `src/js/views/reading.js:809` and the issue-details view at
+`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:122-132`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
@@ -1214,10 +1214,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:16849-16900`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:16959-17010`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:26998-27135`.
+`src/data/catalog.json:27752-27889`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3158,10 +3158,10 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:901-923`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:465-474`, `scripts/vendor-orders.mjs:983-993`).
+item mapper (`scripts/vendor-orders.mjs:466-475`, `scripts/vendor-orders.mjs:1000-1010`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:493-538`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:494-539`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -3194,7 +3194,7 @@ other mapping row (`scripts/lib/cbh-inventory.mjs:1379-1385`). A curated list ha
 since 2026-12-13 its reviewed source ledger row may carry the supplement instead, under the same
 validator. Vendoring reads it only from that list's own ledger with an intact digest, and only for
 the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
-provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1241-1279`).
+provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1261-1299`).
 
 The first curated use is position 21 of Before the Fall, X-Men: Hellfire Gala
 Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
@@ -3226,7 +3226,7 @@ holds a supplemented curated ledger row's item to the same rule (`test/modern-ti
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
 provider record after import and reload (`src/js/lib/model.js:273-275`,
-`src/js/views/reading.js:73-76`, `src/js/views/reading.js:87-98`). It keeps `metadataSourceKind` the
+`src/js/views/reading.js:74-77`, `src/js/views/reading.js:88-99`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
@@ -4956,7 +4956,7 @@ artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/serie
 Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
 names the two lists it applies to. The vendor uses a record only in those lists and only for a
 comic the provider refused, and fails if a record goes unused or the provider later answers for it
-(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:959-964`). These rows
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:976-981`). These rows
 keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
 availability stays unknown. The owner also supplied a cover address for each. Six are
 [Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only

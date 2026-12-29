@@ -1246,6 +1246,11 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 .rg-count { color: var(--muted); font-size: var(--t-caption); }
 .row-group progress { width: 90px; }
 .row-group.is-done .rg-name { color: var(--read-fg); }
+/* A host divider sits above the edition headings it groups: one type step stronger and a little
+   more space above, with no count of its own, since each edition below already carries one. */
+.row-group.host-divider { margin-top: var(--space-7); border-bottom-width: var(--stroke-2); }
+.row-group.host-divider:first-child { margin-top: var(--space-1); }
+.host-name { margin: 0; font-size: var(--t-body-lg); font-weight: 600; overflow-wrap: anywhere; }
 .row {
   display: grid; grid-template-columns: 26px 44px minmax(0, 1fr) auto; gap: var(--space-5);
   align-items: center; padding: var(--space-4) var(--space-4); border-radius: var(--radius-md); border: var(--stroke-1) solid transparent;
