@@ -70,12 +70,13 @@ test('approved field extraction preserves trailing whitespace and blank lines', 
 // https://github.com/raymond-nassar/recap-page/issues/1601#issuecomment-7176342721
 // The Penguin Random House cover sentence was approved word for word on 4 December 2026, for #1760.
 // The Read sentence now names Open in Marvel app, the button wording the owner approved on 13 December 2026.
-// The Comic Vine cover bullet was approved word for word on 29 December 2026, for #1862 ("wording=approve").
+// The Comic Vine cover bullet was approved word for word on 29 December 2026, for #1862 ("wording=approve"),
+// and its web-browser qualifier on 29 December 2026 ("cookie_text=remove_in_apps").
 test('the privacy policy preserves its approved wording', () => {
   const privacy = read('PRIVACY.md');
   assert.match(privacy, /It normally backs up no more than once every five\s+minutes\./);
   assert.match(privacy, /after a progress check confirms that\s+this device's data needs backing up\./);
-  assert.equal(digest(privacy), '1728a33b14735a102d0d8fb7c8c1157e23cf7b3c0ef7e4edcc6f5fbb18a2a1e4');
+  assert.equal(digest(privacy), 'b895fcc753e5d373366f6039cda0670e561516d754454e15814d3f54000b9e87');
 });
 
 test('the Microsoft Store packet fields are the approved text', () => {

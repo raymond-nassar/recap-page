@@ -119,6 +119,11 @@ export async function prepareAndroid(output = ANDROID_ASSET_DIR) {
     if (index.split(source).length !== 2) throw new Error('Shared cloud backup text changed; Android wording needs review');
     index = index.replace(source, android.replaceAll('\n', newline));
   }
+  // #1862: the owner removed the Comic Vine recognition clause from the apps on 2026-12-29
+  // ("cookie_text=remove_in_apps"); it describes a browser carrying a cookie from one cover to the next.
+  const comicVineCookie = /, and Comic Vine may recognize\s+your browser from\s+one cover to the next/g;
+  if ([...index.matchAll(comicVineCookie)].length !== 2) throw new Error('Shared Comic Vine cover text changed; Android wording needs review');
+  index = index.replace(comicVineCookie, '');
   const privacyHeading = '<h3>Your data</h3>';
   const privacyIntro = /<h3>Your data<\/h3>\s*<p class="rail-hint">[\s\S]*?<\/p>/g;
   if (index.split(privacyHeading).length !== 2 || [...index.matchAll(privacyIntro)].length !== 1) {

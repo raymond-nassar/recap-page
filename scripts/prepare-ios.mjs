@@ -234,6 +234,11 @@ function iosStaticCopy(html, iCloudBackup, oneDrive) {
     ['What does leave this machine is the ordinary business', 'What leaves this device is the ordinary business'],
   ];
   for (const [source, replacement] of copy) index = replaceIosCopy(index, source, replacement);
+  // #1862: the owner removed the Comic Vine recognition clause from the apps on 2026-12-29
+  // ("cookie_text=remove_in_apps"); it describes a browser carrying a cookie from one cover to the next.
+  const comicVineCookie = /, and Comic Vine may recognize\s+your browser from\s+one cover to the next/g;
+  if ([...index.matchAll(comicVineCookie)].length !== 2) throw new Error('iOS static copy changed: Comic Vine cover text');
+  index = index.replace(comicVineCookie, '');
   index = replaceIosPattern(index, /<p id="local-connection-help" class="rail-hint">[\s\S]*?<\/p>/g,
     '<p id="local-connection-help" class="rail-hint">Your saved data is safe. Restart the app and check again.</p>',
     'iOS local connection help changed');
