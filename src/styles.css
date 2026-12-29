@@ -2365,7 +2365,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   line-height: 1;
 }
 .home-path-copy { min-width: 0; display: grid; gap: var(--space-2); align-self: end; }
-.home-path-label { margin: 0; color: var(--dim); }
+.home-path-label { margin: 0; color: var(--dim); font-weight: 400; }
 .home-path-title {
   font-size: clamp(var(--t-subtitle), 2.4vw, max(var(--t-title), 1.8rem)); font-weight: 600;
   letter-spacing: -.02em; line-height: 1.1; overflow-wrap: anywhere;
