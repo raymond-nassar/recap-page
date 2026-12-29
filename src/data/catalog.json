@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:26:46.372Z",
+  "generatedAt": "2026-12-29T17:44:53.522Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -982,6 +982,160 @@
       "updatedAt": "2026-11-26T01:43:05.131Z"
     },
     {
+      "id": "vision-2015",
+      "file": "vision_2015.json",
+      "name": "Vision",
+      "description": "The Vision builds himself a family and moves to the suburbs, and the secrets they keep slowly turn a quiet life into a tragedy.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "everyday-life"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Tom King"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Vision"
+      ],
+      "keywords": [
+        "Tom King",
+        "Vision"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 57306,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5637ada325f34",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:52.073Z"
+    },
+    {
+      "id": "all-new-wolverine",
+      "file": "all_new_wolverine.json",
+      "name": "All-New Wolverine",
+      "description": "Laura Kinney takes up the name Wolverine after Logan's death and goes after the people who made clones of her.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Tom Taylor"
+      ],
+      "count": 7,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Wolverine",
+        "Laura Kinney"
+      ],
+      "keywords": [
+        "Tom Taylor",
+        "All-New Wolverine",
+        "Laura Kinney"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 56424,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/563ba988a0890",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:53.164Z"
+    },
+    {
+      "id": "ms-marvel-by-g-willow-wilson",
+      "file": "ms_marvel_by_g_willow_wilson.json",
+      "name": "Ms. Marvel by G. Willow Wilson",
+      "description": "Kamala Khan juggles school, family and a spot on the Avengers as Ms. Marvel.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "G. Willow Wilson"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "keywords": [
+        "G. Willow Wilson",
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 56116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5644e13dbfdc1",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:54.273Z"
+    },
+    {
       "id": "monsters-unleashed",
       "file": "monsters_unleashed.json",
       "name": "Monsters Unleashed",
@@ -1185,6 +1339,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5900ab4a19359",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-empire/",
       "sourceSection": "Issue by Issue Secret Empire Reading Order",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -1285,6 +1446,158 @@
       "updatedAt": "2026-08-22T09:16:32.671Z"
     },
     {
+      "id": "ultimates-2-after-secret-empire",
+      "file": "ultimates_2_after_secret_empire.json",
+      "name": "Ultimates 2 after Secret Empire",
+      "description": "The last Ultimates issues pick up after Secret Empire and close out the team's story.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 3,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates 2"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 63204,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/5941a986d855b",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:01.809Z"
+    },
+    {
+      "id": "black-bolt-2017",
+      "file": "black_bolt_2017.json",
+      "name": "Black Bolt",
+      "description": "Black Bolt, king of the Inhumans, wakes up in a cosmic prison and has to escape alongside the other prisoners.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Saladin Ahmed"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Bolt",
+        "Inhumans"
+      ],
+      "keywords": [
+        "Saladin Ahmed",
+        "Black Bolt",
+        "Inhumans"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 63431,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5900a91a1fd2e",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:02.875Z"
+    },
+    {
+      "id": "thanos-wins",
+      "file": "thanos_wins.json",
+      "name": "Thanos Wins",
+      "description": "Thanos is taken to a future where he has already won, and meets the older version of himself who did it.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Donny Cates"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thanos"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Thanos",
+        "Thanos Wins"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 61709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5a0c68d009e35",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:03.950Z"
+    },
+    {
       "id": "infinity-countdown-wars",
       "file": "infinity_countdown_wars.json",
       "name": "Infinity Countdown and Infinity Wars",
@@ -1351,6 +1664,10 @@
       "writers": [
         "Donny Cates"
       ],
+      "contains": [
+        "thanos-wins",
+        "cosmic-ghost-rider-2018"
+      ],
       "count": 88,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -1384,6 +1701,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5a0348d6c4bad",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/donny-cates-marvel-universe-reading-order-2017/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -1635,6 +1959,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Marvel Comics of 2020!",
           "url": "https://www.comicbookherald.com/best-marvel-comics-of-2020/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1687",
@@ -1688,6 +2017,58 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:16:28.583Z"
+    },
+    {
+      "id": "cosmic-ghost-rider-2018",
+      "file": "cosmic_ghost_rider_2018.json",
+      "name": "Cosmic Ghost Rider",
+      "description": "Frank Castle, now a Ghost Rider from the future, travels back in time with a risky plan for a baby Thanos.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Donny Cates"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cosmic Ghost Rider",
+        "Thanos"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Cosmic Ghost Rider",
+        "Frank Castle"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2018,
+      "coverIssueId": 67319,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5b340884f147b",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:05.026Z"
     },
     {
       "id": "age-of-x-man",
@@ -1750,7 +2131,7 @@
       "writers": [
         "Jason Aaron"
       ],
-      "count": 51,
+      "count": 76,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -1780,10 +2161,18 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/51646f6c2a712",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's War of the Realms guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T05:44:35.054Z"
+      "updatedAt": "2026-12-29T17:44:50.510Z"
     },
     {
       "id": "venom-before-absolute-carnage",
@@ -1879,6 +2268,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5c9bfb02a9cb4",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
       "sourceSection": "The War of the Realms Comics Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -1952,6 +2348,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Marvel Comics of 2020!",
           "url": "https://www.comicbookherald.com/best-marvel-comics-of-2020/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/",
@@ -2005,6 +2406,11 @@
           "site": "Comic Book Herald",
           "title": "The 10 Best Marvel Comics of the Decade (2010's)",
           "url": "https://www.comicbookherald.com/the-best-marvel-comics-of-the-decade-by-year/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
@@ -2048,6 +2454,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/5d4b3306e6152",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2092,6 +2505,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5fcfb8a75b665",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2133,6 +2553,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/62432e4f27fcc",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2181,6 +2608,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/64511118923ee",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2279,6 +2713,56 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:16:28.583Z"
+    },
+    {
+      "id": "thor-after-war-of-the-realms",
+      "file": "thor_after_war_of_the_realms.json",
+      "name": "Thor after War of the Realms",
+      "description": "Thor takes the throne of Asgard after War of the Realms, and the far future King Thor tells his last story.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thor"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Thor",
+        "King Thor"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2019,
+      "coverIssueId": 70794,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5d5d4c3e97cd0",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:06.093Z"
     },
     {
       "id": "iron-man-2020",
@@ -2808,6 +3292,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6124f59e91d1d",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/",
       "sourceSection": "The Road to Devil's Reign",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Devil's Reign guide",
@@ -2859,6 +3350,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/61ae1edb8ab89",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/",
       "sourceSection": "Devil's Reign Comic Book Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -2918,6 +3416,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/648735ebac505",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Compiled for this project",
       "sourceLicense": null,
@@ -2976,6 +3481,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/648735ebac505",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Compiled for this project",
       "sourceLicense": null,
@@ -3185,6 +3697,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5ff32d1410ec8",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/marvels-eternals-reading-order/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Eternals guide",
       "sourceLicense": null,
@@ -3231,6 +3750,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/62d04560838d7",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/judgment-day-reading-order/",
       "sourceSection": "Judgment Day Issue by Issue Comics Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -3429,6 +3955,59 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "daredevil-after-devils-reign",
+      "file": "daredevil_after_devils_reign.json",
+      "name": "Daredevil after Devil's Reign",
+      "description": "Matt Murdock and Elektra, now a second Daredevil, take over the Hand to turn it toward good.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "martial-arts"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "count": 14,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daredevil",
+        "Elektra"
+      ],
+      "keywords": [
+        "Chip Zdarsky",
+        "Daredevil",
+        "Elektra"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2022,
+      "coverIssueId": 101077,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/62d0459c7a815",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:07.169Z"
     },
     {
       "id": "the-death-of-ms-marvel",
@@ -4221,7 +4800,8 @@
       ],
       "contains": [
         "kree-skrull-war",
-        "silver-surfer-thanos-quest"
+        "silver-surfer-thanos-quest",
+        "ultimates-before-civil-war-ii"
       ],
       "count": 74,
       "placeholderCount": 0,
@@ -4319,6 +4899,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
@@ -4375,6 +4960,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
@@ -4428,6 +5018,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
@@ -4550,10 +5145,9 @@
         "dark"
       ],
       "writers": [
-        "Jed Mackay",
-        "Bryan Edward Hill"
+        "Jed Mackay"
       ],
-      "count": 32,
+      "count": 55,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -4581,11 +5175,19 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/637255d1e10b1",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceSection": "The Road to Blood Hunt",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Blood Hunt guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T11:58:56.415Z"
+      "updatedAt": "2026-12-29T17:44:51.506Z"
     },
     {
       "id": "blood-hunt",
@@ -4617,6 +5219,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/65d73a5d4c9b7",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -4819,7 +5428,7 @@
       "writers": [
         "Jed Mackay"
       ],
-      "count": 5,
+      "count": 15,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -4843,10 +5452,18 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/67068368bcae9",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1703",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
-      "updatedAt": "2026-12-02T20:35:01.346Z"
+      "updatedAt": "2026-12-29T17:44:53.522Z"
     },
     {
       "id": "storm-earths-mightiest",
@@ -4982,6 +5599,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/685c54025d1eb",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1146",
       "sourceSection": "Vol. 1: Our Secret Wars (collects #1-5)",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -4992,7 +5616,7 @@
       "id": "doctor-doom-before-one-world-under-doom",
       "file": "doctor_doom_before_one_world_under_doom.json",
       "name": "The Road to One World Under Doom",
-      "description": "Read four Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
+      "description": "Read Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
       "type": "event",
       "depth": "essential",
       "storyTypes": [
@@ -5003,10 +5627,9 @@
         "epic"
       ],
       "writers": [
-        "Ryan North",
-        "Jed Mackay"
+        "Ryan North"
       ],
-      "count": 4,
+      "count": 20,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -5031,11 +5654,19 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/64511073ac6e1",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceSection": "The Road to One World Under Doom",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's One World Under Doom guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T11:58:56.415Z"
+      "updatedAt": "2026-12-29T17:44:52.515Z"
     },
     {
       "id": "one-world-under-doom",
@@ -5082,6 +5713,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
@@ -5275,6 +5911,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/6957e7a70cf64",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1146",
       "sourceSection": "Vol. 2: Doom's Shadow (collects #6-11)",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -5323,6 +5966,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/01a1456b9761",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1146",
       "sourceSection": "Vol. 3: Hell's Angel (collects #12-16)",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -5380,6 +6030,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/693323d118283",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/armageddon-reading-order/",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
@@ -6346,6 +7003,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5f59433fcf26d",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/king-in-black/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's King in Black and Venom guides",
       "sourceLicense": null,
@@ -6405,6 +7069,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/601afd588b59d",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Assembled from Marvel series metadata (publication order)",
       "sourceLicense": null,
@@ -6422,6 +7093,7 @@
         "science-fiction"
       ],
       "contains": [
+        "vision-2015",
         "civil-war-essential",
         "marvel-knights-to-planet-x-50",
         "avengers-ultron-unlimited",
@@ -6803,6 +7475,7 @@
         "kree-skrull-war",
         "avengers-defenders-war",
         "avengers-disassembled",
+        "hawkeye-by-kelly-thompson",
         "hawkeye-by-matt-fraction"
       ],
       "count": 663,
@@ -9292,6 +9965,9 @@
       "tones": [
         "epic"
       ],
+      "contains": [
+        "ultimates-2"
+      ],
       "count": 364,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -9659,6 +10335,7 @@
         "dark"
       ],
       "contains": [
+        "cosmic-ghost-rider-2018",
         "thanos-war",
         "silver-surfer-thanos-quest",
         "infinity-war",
@@ -10053,6 +10730,7 @@
       ],
       "contains": [
         "daredevil-before-devils-reign",
+        "daredevil-after-devils-reign",
         "dead-mans-hand",
         "marvel-knights-to-planet-x-13",
         "marvel-knights-to-planet-x-19",
@@ -10172,6 +10850,10 @@
       },
       "writers": [
         "Al Ewing"
+      ],
+      "contains": [
+        "ultimates-2-after-secret-empire",
+        "ultimates-2"
       ],
       "count": 112,
       "placeholderCount": 0,
@@ -11333,6 +12015,7 @@
         "science-fiction"
       ],
       "contains": [
+        "black-bolt-2017",
         "inhumans-1998",
         "silent-war"
       ],
@@ -11378,6 +12061,9 @@
       "spotlightKind": "complete-guide",
       "storyTypes": [
         "coming-of-age"
+      ],
+      "contains": [
+        "hawkeye-by-kelly-thompson"
       ],
       "count": 169,
       "placeholderCount": 1,
@@ -11839,6 +12525,10 @@
       "writers": [
         "G. Willow Wilson"
       ],
+      "contains": [
+        "ms-marvel-by-g-willow-wilson",
+        "ms-marvel-after-civil-war-ii"
+      ],
       "count": 192,
       "placeholderCount": 5,
       "emptyRecordCount": 0,
@@ -12126,6 +12816,9 @@
       ],
       "writers": [
         "Jason Aaron"
+      ],
+      "contains": [
+        "thor-after-war-of-the-realms"
       ],
       "count": 144,
       "placeholderCount": 0,
@@ -13002,7 +13695,9 @@
         "dark"
       ],
       "contains": [
-        "messiah-war"
+        "all-new-wolverine",
+        "messiah-war",
+        "all-new-wolverine-after-civil-war-ii"
       ],
       "count": 291,
       "placeholderCount": 0,
@@ -19460,6 +20155,9 @@
       "writers": [
         "Tom King"
       ],
+      "contains": [
+        "vision-2015"
+      ],
       "count": 44,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -22847,6 +23545,59 @@
       "updatedAt": "2026-08-21T09:58:39.875Z"
     },
     {
+      "id": "ultimates-before-civil-war-ii",
+      "file": "ultimates_before_civil_war_ii.json",
+      "name": "The Road to Civil War II",
+      "description": "Black Panther, Captain Marvel, Blue Marvel, Ms. America and Spectrum form the Ultimates to stop the biggest threats before they happen. Their work sets up the fight that splits the heroes in Civil War II.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates",
+        "Black Panther",
+        "Captain Marvel"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates",
+        "Civil War II"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5640d596c5967",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:55.314Z"
+    },
+    {
       "id": "civil-war-ii",
       "file": "civil_war_ii.json",
       "name": "Civil War II",
@@ -23690,10 +24441,13 @@
         "Al Ewing"
       ],
       "contains": [
+        "ultimates-2-after-secret-empire",
         "immortal-hulk",
         "guardians-of-the-galaxy-before-the-last-annihilation",
         "x-men-red-2022",
-        "immortal-thor-all-weather"
+        "immortal-thor-all-weather",
+        "ultimates-before-civil-war-ii",
+        "ultimates-2"
       ],
       "count": 222,
       "placeholderCount": 0,
@@ -23745,6 +24499,7 @@
       ],
       "contains": [
         "daredevil-before-devils-reign",
+        "daredevil-after-devils-reign",
         "captain-america-2025-our-secret-wars",
         "captain-america-2025-dooms-shadow",
         "captain-america-2025-hells-angel"
@@ -24331,6 +25086,264 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-21T12:53:39.465Z"
+    },
+    {
+      "id": "all-new-wolverine-after-civil-war-ii",
+      "file": "all_new_wolverine_after_civil_war_ii.json",
+      "name": "All-New Wolverine after Civil War II",
+      "description": "Laura Kinney keeps going as Wolverine, looking after her young clone sister Gabby while old enemies come for them both.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Tom Taylor"
+      ],
+      "count": 23,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Wolverine",
+        "Laura Kinney"
+      ],
+      "keywords": [
+        "Tom Taylor",
+        "All-New Wolverine",
+        "Laura Kinney"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56444,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/57e595efd630a",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:56.389Z"
+    },
+    {
+      "id": "ms-marvel-after-civil-war-ii",
+      "file": "ms_marvel_after_civil_war_ii.json",
+      "name": "Ms. Marvel after Civil War II",
+      "description": "After Civil War II, Kamala Khan rebuilds her friendships and keeps watch over Jersey City.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "G. Willow Wilson"
+      ],
+      "count": 27,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "keywords": [
+        "G. Willow Wilson",
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/580a328d42d7a",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:57.447Z"
+    },
+    {
+      "id": "black-panther-by-ta-nehisi-coates",
+      "file": "black_panther_by_ta_nehisi_coates.json",
+      "name": "Black Panther by Ta-Nehisi Coates",
+      "description": "T'Challa faces an uprising at home in Wakanda, then a war among the stars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Ta-Nehisi Coates"
+      ],
+      "count": 50,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Panther"
+      ],
+      "keywords": [
+        "Ta-Nehisi Coates",
+        "Black Panther",
+        "Wakanda"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/567065cfebad5",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:58.530Z"
+    },
+    {
+      "id": "hawkeye-by-kelly-thompson",
+      "file": "hawkeye_by_kelly_thompson.json",
+      "name": "Hawkeye by Kelly Thompson",
+      "description": "Kate Bishop moves to Los Angeles and opens her own detective agency.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted",
+        "street-level"
+      ],
+      "writers": [
+        "Kelly Thompson"
+      ],
+      "count": 16,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hawkeye",
+        "Kate Bishop"
+      ],
+      "keywords": [
+        "Kelly Thompson",
+        "Hawkeye",
+        "Kate Bishop"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61276,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/583da12fd43aa",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:59.606Z"
+    },
+    {
+      "id": "ultimates-2",
+      "file": "ultimates_2.json",
+      "name": "Ultimates 2",
+      "description": "The Ultimates travel past the edge of the universe to face a threat to all of reality.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates 2"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/582f7d798eee1",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:00.698Z"
     },
     {
       "id": "daredevil-by-frank-miller",
@@ -25160,6 +26173,9 @@
       "writers": [
         "Jason Aaron"
       ],
+      "contains": [
+        "thor-after-war-of-the-realms"
+      ],
       "count": 123,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -25259,6 +26275,9 @@
       ],
       "writers": [
         "Chip Zdarsky"
+      ],
+      "contains": [
+        "daredevil-after-devils-reign"
       ],
       "count": 168,
       "placeholderCount": 0,
@@ -25575,7 +26594,10 @@
         "epic"
       ],
       "contains": [
-        "annihilation"
+        "ultimates-2-after-secret-empire",
+        "annihilation",
+        "ultimates-before-civil-war-ii",
+        "ultimates-2"
       ],
       "count": 245,
       "placeholderCount": 0,

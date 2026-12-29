@@ -1,0 +1,470 @@
+{
+  "id": "daredevil-after-devils-reign",
+  "name": "Daredevil after Devil's Reign",
+  "description": "Matt Murdock and Elektra, now a second Daredevil, take over the Hand to turn it toward good.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:42:07.169Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 14,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 101077,
+      "title": "Daredevil (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/101077/daredevil_2022_1",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2022-07-13T00:00:00+0000",
+      "mu": "2022-10-17T00:00:00+0000",
+      "digitalId": 59129,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/62d0459c7a815",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101078,
+      "title": "Daredevil (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/101078/daredevil_2022_2",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2022-08-17T00:00:00+0000",
+      "mu": "2022-11-21T00:00:00+0000",
+      "digitalId": 59990,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/62f3c6a339d63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Samnee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Azaceta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101079,
+      "title": "Daredevil (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/101079/daredevil_2022_3",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2022-09-14T00:00:00+0000",
+      "mu": "2022-12-19T00:00:00+0000",
+      "digitalId": 60175,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/631b3a09e95fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101080,
+      "title": "Daredevil (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/101080/daredevil_2022_4",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2022-10-12T00:00:00+0000",
+      "mu": "2023-01-16T00:00:00+0000",
+      "digitalId": 60561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/634f663d00b26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101081,
+      "title": "Daredevil (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/101081/daredevil_2022_5",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2022-11-23T00:00:00+0000",
+      "mu": "2023-02-27T00:00:00+0000",
+      "digitalId": 60734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/63658b64e583c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101082,
+      "title": "Daredevil (2022) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/101082/daredevil_2022_6",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2022-12-07T00:00:00+0000",
+      "mu": "2023-03-13T00:00:00+0000",
+      "digitalId": 61040,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/63863d39737ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101083,
+      "title": "Daredevil (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/101083/daredevil_2022_7",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-01-11T00:00:00+0000",
+      "mu": "2023-01-11T00:00:00+0000",
+      "digitalId": 61306,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/63b476f522350",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafael De Latorre",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101084,
+      "title": "Daredevil (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/101084/daredevil_2022_8",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-02-08T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61838,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/63d28ef319e41",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101085,
+      "title": "Daredevil (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/101085/daredevil_2022_9",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-03-29T00:00:00+0000",
+      "mu": "2023-03-29T00:00:00+0000",
+      "digitalId": 61968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/641e08ceb131b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Manuel Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101086,
+      "title": "Daredevil (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/101086/daredevil_2022_10",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-04-26T00:00:00+0000",
+      "mu": "2023-04-06T15:33:00+0000",
+      "digitalId": 62191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/645111bcd4b8d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102206,
+      "title": "Daredevil (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/102206/daredevil_2022_11",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-05-10T00:00:00+0000",
+      "mu": "2023-08-14T00:00:00+0000",
+      "digitalId": 62496,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/645110f08f762",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Lynne Yoshii",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Loo",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102207,
+      "title": "Daredevil (2022) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/102207/daredevil_2022_12",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-06-07T00:00:00+0000",
+      "mu": "2023-05-19T14:19:00+0000",
+      "digitalId": 62755,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/646e1f86cf770",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102208,
+      "title": "Daredevil (2022) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/102208/daredevil_2022_13",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-07-05T00:00:00+0000",
+      "mu": "2023-06-16T11:44:00+0000",
+      "digitalId": 62980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/6494a8aa7ab2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102209,
+      "title": "Daredevil (2022) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/102209/daredevil_2022_14",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-08-16T00:00:00+0000",
+      "mu": "2023-07-27T09:37:00+0000",
+      "digitalId": 63142,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/64ecae82873e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

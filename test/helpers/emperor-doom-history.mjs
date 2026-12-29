@@ -6,6 +6,9 @@ import { readFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  beforeCbh20CatalogEntry, beforeCbh20IssueIds, beforeCbh20ManifestEntry, cbh20PublishedPayloads,
+} from './cbh-20-essentials-history.mjs';
 
 // Marvel Graphic Novel (1982) #27 joined four lists on 2026-12-14 as Marvel Comics app viewer
 // 36975, after every relationship review those lists' peers recorded. Earlier approvals describe
@@ -104,7 +107,9 @@ export const emperorDoomCensusDelta = (() => {
 
 // Only the published vector or the exact approved change maps back; anything else is left for
 // the assertion that judges it.
-export function beforeEmperorDoomIssueIds(id, ids) {
+export function beforeEmperorDoomIssueIds(id, later) {
+  // The 20 essentials extensions came after Emperor Doom, so they are undone first.
+  const ids = beforeCbh20IssueIds(id, later);
   if (!changes.has(id)) return ids;
   const before = priorIds(id);
   const current = JSON.stringify(ids.map(String));
@@ -121,7 +126,8 @@ export function beforeEmperorDoomOrders(orders) {
   });
 }
 
-export function beforeEmperorDoomManifestEntry(entry) {
+export function beforeEmperorDoomManifestEntry(later) {
+  const entry = beforeCbh20ManifestEntry(later);
   const change = changes.get(entry.id);
   if (!change || !Object.hasOwn(change, 'insertAt') || entry.expect == null) return entry;
   const before = priorEntry(entry.id).expect;
@@ -134,7 +140,8 @@ export function beforeEmperorDoomManifest(manifest) {
 }
 
 const MOVED = ['count', 'placeholderCount', 'emptyRecordCount', 'collections', 'ownerConfirmedIdentityCount', 'updatedAt'];
-export function beforeEmperorDoomCatalogEntry(entry) {
+export function beforeEmperorDoomCatalogEntry(later) {
+  const entry = beforeCbh20CatalogEntry(later);
   if (!changes.has(entry.id)) return entry;
   const prior = priorCard(entry.id);
   const change = changes.get(entry.id);
@@ -195,6 +202,7 @@ export function beforeEmperorDoomLibraryOptions() {
     for (const name of readdirSync(data)) {
       if (name.endsWith('.json')) copyFileSync(path.join(data, name), path.join(dir, name));
     }
+    for (const [file, text] of cbh20PublishedPayloads()) writeFileSync(path.join(dir, path.basename(file)), text);
     for (const id of changes.keys()) {
       const file = payloadFile(id);
       beforeEmperorDoomText(file, readFileSync(path.join(root, file), 'utf8'));

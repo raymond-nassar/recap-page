@@ -5929,9 +5929,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-198|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:25-198",
-    "fp": "3dc19af25e7a5ae0",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-210|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:25-210",
+    "fp": "f0a2fb1bbbeec2a6",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
@@ -6004,8 +6004,8 @@
     "fp": "dbe332822758972a",
     "head": "if (row.identityEvidenceKind === 'owner-confirmed-identity') {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:265-273|0": {
-    "anchor": "test/modern-timeline.test.js:265-273",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|test/modern-timeline.test.js:267-275|0": {
+    "anchor": "test/modern-timeline.test.js:267-275",
     "fp": "3e2554c968053418",
     "head": "for (const row of ledger.sourceRows) {"
   },
@@ -6059,13 +6059,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:27752-27889|0": {
-    "anchor": "src/data/catalog.json:27752-27889",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:28774-28911|0": {
+    "anchor": "src/data/catalog.json:28774-28911",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:16959-17010|0": {
-    "anchor": "src/data/curated-lists.json:16959-17010",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:17480-17531|0": {
+    "anchor": "src/data/curated-lists.json:17480-17531",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },

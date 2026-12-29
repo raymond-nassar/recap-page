@@ -51,9 +51,38 @@ test('applying critic picks credits only named lists, before their source, and r
   assert.throws(() => applyCriticPicks([entries[1]], picks), /does not have: a/);
 });
 
-test('the committed critic picks file is valid and names forty-seven lists', async () => {
+test('the committed critic picks file is valid and names eighty-six lists', async () => {
   const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
-  assert.equal(parseCriticPicks(raw).size, 47);
+  assert.equal(parseCriticPicks(raw).size, 86);
+});
+
+// The owner credited the 20 essentials article on its fifteen new stops, the four stops it extended and
+// the lists already in the app that it recommends. As on 2026-12-04, a credit names the page and never a range.
+test('the 20 essentials since Secret Wars article credits exactly the forty-six approved lists', async () => {
+  const raw = JSON.parse(await readFile(new URL('../scripts/data/critic-picks.json', import.meta.url), 'utf8'));
+  const url = 'https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/';
+  const credited = [...parseCriticPicks(raw)].filter(([, credits]) => credits.some((credit) => credit.url === url));
+  assert.deepEqual(credited.map(([id]) => id).sort(), [
+    'all-new-wolverine', 'all-new-wolverine-after-civil-war-ii', 'avengers-armageddon',
+    'black-bolt-2017', 'black-panther-by-ta-nehisi-coates', 'blade-and-moon-knight-before-blood-hunt',
+    'blood-hunt', 'captain-america-2025-dooms-shadow', 'captain-america-2025-hells-angel',
+    'captain-america-2025-our-secret-wars', 'cosmic-ghost-rider-2018', 'daredevil-after-devils-reign',
+    'daredevil-before-devils-reign', 'devils-reign', 'doctor-doom-before-one-world-under-doom',
+    'donny-cates-marvel-universe-reading-order-2017', 'eternals-before-judgment-day',
+    'fantastic-four-by-ryan-north', 'hawkeye-by-kelly-thompson', 'hickman-x-men', 'immortal-hulk',
+    'judgment-day', 'king-in-black', 'krakoa-dawn-of-x', 'krakoa-destiny-of-x', 'krakoa-fall-of-x',
+    'krakoa-house-of-x-powers-of-x', 'krakoa-reign-of-x', 'moon-knight-fist-of-khonshu',
+    'ms-marvel-after-civil-war-ii', 'ms-marvel-by-g-willow-wilson', 'new-ultimate-universe',
+    'new-ultimate-universe-trades', 'one-world-under-doom', 'secret-empire-event', 'thanos-wins',
+    'the-ultimates-by-deniz-camp', 'thor-after-war-of-the-realms', 'thor-before-war-of-the-realms',
+    'ultimate-spider-man-2024', 'ultimates-2', 'ultimates-2-after-secret-empire',
+    'ultimates-before-civil-war-ii', 'venom-before-king-in-black', 'vision-2015', 'war-of-the-realms',
+  ]);
+  for (const [, credits] of credited) {
+    assert.deepEqual(credits.filter((credit) => credit.url === url), [{
+      site: 'Comic Book Herald', title: '20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)', url,
+    }]);
+  }
 });
 
 test('Marvels credits both articles that pick its original four issues', async () => {

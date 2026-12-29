@@ -5,12 +5,12 @@
     "provider": "project-curated",
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
     "retrievedAt": "2026-12-12",
-    "boundary": "Project-curated selection from Comic Book Herald's One World Under Doom guide, section The Road to One World Under Doom, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries. Positions 1 to 3 are Fantastic Four (2022) #7, #13 and #14, and position 5 is Avengers (2023) #19. Fantastic Four (2022) #28 at position 4 and The Amazing Spider-Man (2022) #61 at position 6 are not repeated because other timeline lists already read them. 4 exact issues are published.",
-    "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
+    "boundary": "Project-curated selection from Comic Book Herald's One World Under Doom guide, section The Road to One World Under Doom, retrieved 2026-12-12. Each source-occurrence number is the comic's position among the section's issue-bearing entries. Positions 1 to 3 are Fantastic Four (2022) #7, #13 and #14, and position 5 is Avengers (2023) #19. Fantastic Four (2022) #28 at position 4 and The Amazing Spider-Man (2022) #61 at position 6 are not repeated because other timeline lists already read them. The 16 comics without a source-occurrence number, Fantastic Four (2022) #8 to #12, #15 to #20 and #23 to #27, come from Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026), retrieved 2026-12-29, and are read in issue order before position 5. 20 exact issues are published.",
+    "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred. The owner approved the additions from Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026) on 2026-12-29."
   },
   "counts": {
-    "intendedPositions": 4,
-    "resolved": 4,
+    "intendedPositions": 20,
+    "resolved": 20,
     "gaps": 0,
     "repeats": 0
   },
@@ -24,6 +24,61 @@
       "resolvedIssueTitle": "Fantastic Four (2022) #7",
       "seriesId": 34035,
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/98730/fantastic_four_2022_7",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #8",
+      "selectedIssueId": 98731,
+      "resolvedIssueTitle": "Fantastic Four (2022) #8",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/98731/fantastic_four_2022_8",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #9",
+      "selectedIssueId": 98732,
+      "resolvedIssueTitle": "Fantastic Four (2022) #9",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/98732/fantastic_four_2022_9",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #10",
+      "selectedIssueId": 98733,
+      "resolvedIssueTitle": "Fantastic Four (2022) #10",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/98733/fantastic_four_2022_10",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #11",
+      "selectedIssueId": 98734,
+      "resolvedIssueTitle": "Fantastic Four (2022) #11",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/98734/fantastic_four_2022_11",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #12",
+      "selectedIssueId": 98735,
+      "resolvedIssueTitle": "Fantastic Four (2022) #12",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/98735/fantastic_four_2022_12",
       "resolutionStatus": "exact"
     },
     {
@@ -49,6 +104,127 @@
       "resolutionStatus": "exact"
     },
     {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #15",
+      "selectedIssueId": 110799,
+      "resolvedIssueTitle": "Fantastic Four (2022) #15",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110799/fantastic_four_2022_15",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #16",
+      "selectedIssueId": 110800,
+      "resolvedIssueTitle": "Fantastic Four (2022) #16",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110800/fantastic_four_2022_16",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #17",
+      "selectedIssueId": 110801,
+      "resolvedIssueTitle": "Fantastic Four (2022) #17",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110801/fantastic_four_2022_17",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #18",
+      "selectedIssueId": 110802,
+      "resolvedIssueTitle": "Fantastic Four (2022) #18",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110802/fantastic_four_2022_18",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #19",
+      "selectedIssueId": 110803,
+      "resolvedIssueTitle": "Fantastic Four (2022) #19",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110803/fantastic_four_2022_19",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #20",
+      "selectedIssueId": 110804,
+      "resolvedIssueTitle": "Fantastic Four (2022) #20",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110804/fantastic_four_2022_20",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #23",
+      "selectedIssueId": 110807,
+      "resolvedIssueTitle": "Fantastic Four (2022) #23",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/110807/fantastic_four_2022_23",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #24",
+      "selectedIssueId": 115133,
+      "resolvedIssueTitle": "Fantastic Four (2022) #24",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/115133/fantastic_four_2022_24",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #25",
+      "selectedIssueId": 115134,
+      "resolvedIssueTitle": "Fantastic Four (2022) #25",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/115134/fantastic_four_2022_25",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #26",
+      "selectedIssueId": 119392,
+      "resolvedIssueTitle": "Fantastic Four (2022) #26",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/119392/fantastic_four_2022_26",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#18) Fantastic Four / One World Under Doom",
+      "sourceRangeReference": "Fantastic Four (2022) #27",
+      "selectedIssueId": 119393,
+      "resolvedIssueTitle": "Fantastic Four (2022) #27",
+      "seriesId": 34035,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/119393/fantastic_four_2022_27",
+      "resolutionStatus": "exact"
+    },
+    {
       "sourcePosition": 5,
       "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
       "sourceSection": "The Road to One World Under Doom",
@@ -62,11 +238,27 @@
   ],
   "resolvedVector": [
     98730,
+    98731,
+    98732,
+    98733,
+    98734,
+    98735,
     110797,
     110798,
+    110799,
+    110800,
+    110801,
+    110802,
+    110803,
+    110804,
+    110807,
+    115133,
+    115134,
+    119392,
+    119393,
     119368
   ],
-  "resolvedVectorSha256": "58ccccc7079e975f2b02d6934fbdb0b218bd8b47819f50be716dd969b14e439a",
+  "resolvedVectorSha256": "5f97800f4cd3682a7323df98248ab0c1e947ab145f01e2cac3c98c6bc25da2f2",
   "sourceGaps": [],
   "repeats": [],
   "removals": [
@@ -81,18 +273,18 @@
       "reason": "Already read in The 8 Deaths of Spider-Man on the timeline."
     }
   ],
-  "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
+  "ledgerDigest": "23573c7e254c3f23a7b79fa4536a0af0c21fd0b4d8396030c93d3c11d3ab0afc",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-    "reviewedAt": "2026-12-14T02:03:07Z",
+    "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+    "reviewedAt": "2026-12-29T18:02:00Z",
     "report": {
       "candidateId": "doctor-doom-before-one-world-under-doom",
-      "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
-      "candidateCount": 4,
-      "comparisonCount": 497,
+      "ledgerDigest": "23573c7e254c3f23a7b79fa4536a0af0c21fd0b4d8396030c93d3c11d3ab0afc",
+      "candidateCount": 20,
+      "comparisonCount": 555,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -120,6 +312,12 @@
         },
         {
           "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -167,6 +365,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "all-new-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-wolverine-after-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
           "sharedCount": 0,
           "sharedIds": [],
@@ -186,6 +396,12 @@
         },
         {
           "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -216,6 +432,12 @@
         },
         {
           "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -293,6 +515,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "black-bolt-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-by-ta-nehisi-coates",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "black-panther-reading-order",
           "sharedCount": 0,
           "sharedIds": [],
@@ -323,6 +557,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "blink-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "blood-and-thunder",
           "sharedCount": 0,
           "sharedIds": [],
@@ -336,6 +576,18 @@
         },
         {
           "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bullseye-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cable-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -402,6 +654,12 @@
         },
         {
           "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -671,6 +929,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "cosmic-ghost-rider-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cyclops-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daken-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "damnation",
           "sharedCount": 0,
           "sharedIds": [],
@@ -678,6 +954,12 @@
         },
         {
           "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-after-devils-reign",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -773,6 +1055,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "deadpool-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "death-of-doctor-strange",
           "sharedCount": 0,
           "sharedIds": [],
@@ -827,6 +1115,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "domino-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "donny-cates-marvel-universe-reading-order-2017",
           "sharedCount": 0,
           "sharedIds": [],
@@ -845,7 +1139,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "doop-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "elektra-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -917,12 +1223,34 @@
           "relationship": "none"
         },
         {
+          "orderId": "fantastic-four-by-mark-waid",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "fantastic-four-by-ryan-north",
-          "sharedCount": 3,
+          "sharedCount": 19,
           "sharedIds": [
             "98730",
+            "98731",
+            "98732",
+            "98733",
+            "98734",
+            "98735",
             "110797",
-            "110798"
+            "110798",
+            "110799",
+            "110800",
+            "110801",
+            "110802",
+            "110803",
+            "110804",
+            "110807",
+            "115133",
+            "115134",
+            "119392",
+            "119393"
           ],
           "relationship": "partial"
         },
@@ -934,11 +1262,27 @@
         },
         {
           "orderId": "fantastic-four-reading-order",
-          "sharedCount": 3,
+          "sharedCount": 19,
           "sharedIds": [
             "98730",
+            "98731",
+            "98732",
+            "98733",
+            "98734",
+            "98735",
             "110797",
-            "110798"
+            "110798",
+            "110799",
+            "110800",
+            "110801",
+            "110802",
+            "110803",
+            "110804",
+            "110807",
+            "115133",
+            "115134",
+            "119392",
+            "119393"
           ],
           "relationship": "partial"
         },
@@ -967,6 +1311,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "galactus-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gambit-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "gang-war",
           "sharedCount": 0,
           "sharedIds": [],
@@ -980,6 +1336,18 @@
         },
         {
           "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "green-goblin-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1009,6 +1377,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "hawkeye-by-kelly-thompson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "hawkeye-by-matt-fraction",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1022,6 +1396,12 @@
         },
         {
           "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1082,6 +1462,12 @@
         },
         {
           "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-by-peter-david",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1153,6 +1539,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "inhumans-1998",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1195,6 +1599,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "jean-grey-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "jed-mackay-reading-list",
           "sharedCount": 1,
           "sharedIds": [
@@ -1203,7 +1613,19 @@
           "relationship": "partial"
         },
         {
+          "orderId": "jim-starlins-cosmic-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "juggernaut-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1215,7 +1637,27 @@
           "relationship": "none"
         },
         {
+          "orderId": "kang-the-conqueror-spotlight",
+          "sharedCount": 1,
+          "sharedIds": [
+            "110801"
+          ],
+          "relationship": "partial"
+        },
+        {
           "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kingpin-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kitty-pryde-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1287,6 +1729,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "legion-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "loki-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1294,6 +1742,12 @@
         },
         {
           "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magik-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1893,6 +2347,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "maximum-security",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2139,6 +2599,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "miracleman-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mister-sinister-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "modern-x-men-fast-track",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2175,6 +2647,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "ms-marvel-after-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-by-g-willow-wilson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "ms-marvel-kamala-khan-reading-order",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2200,6 +2684,12 @@
         },
         {
           "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mysterio-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2307,6 +2797,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "pete-wisdom-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "phalanx-covenant",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2349,6 +2851,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "psylocke-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "punisher-by-garth-ennis",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2356,6 +2864,12 @@
         },
         {
           "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "queen-in-black",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2409,7 +2923,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "rogue-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2506,6 +3032,12 @@
         },
         {
           "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2679,6 +3211,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "thanos-wins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2757,6 +3295,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "thor-after-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "thor-before-war-of-the-realms",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2764,6 +3308,12 @@
         },
         {
           "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-jason-aaron",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2823,6 +3373,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "ultimates-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimates-2-after-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimates-before-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "uncanny-avengers-before-axis",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2854,6 +3422,12 @@
         },
         {
           "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "vision-2015",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3087,46 +3661,78 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+      "reportDigest": "e3cca5c3b34851a16cf2f980bedfb7eb18c1781b80d745e01cc249cad2f3646a"
     },
     "decisions": [
       {
         "orderId": "fantastic-four-by-ryan-north",
-        "sharedCount": 3,
+        "sharedCount": 19,
         "sharedIds": [
           "98730",
+          "98731",
+          "98732",
+          "98733",
+          "98734",
+          "98735",
           "110797",
-          "110798"
+          "110798",
+          "110799",
+          "110800",
+          "110801",
+          "110802",
+          "110803",
+          "110804",
+          "110807",
+          "115133",
+          "115134",
+          "119392",
+          "119393"
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-14T02:03:07Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 19 of this stop's 20 comics are also among the 33 in the other list, 16 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "fantastic-four-reading-order",
-        "sharedCount": 3,
+        "sharedCount": 19,
         "sharedIds": [
           "98730",
+          "98731",
+          "98732",
+          "98733",
+          "98734",
+          "98735",
           "110797",
-          "110798"
+          "110798",
+          "110799",
+          "110800",
+          "110801",
+          "110802",
+          "110803",
+          "110804",
+          "110807",
+          "115133",
+          "115134",
+          "119392",
+          "119393"
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-14T02:03:07Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 19 of this stop's 20 comics are also among the 973 in the other list, 16 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3139,49 +3745,98 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-14T02:03:07Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 20 comics is also among the 243 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
+      },
+      {
+        "orderId": "kang-the-conqueror-spotlight",
+        "sharedCount": 1,
+        "sharedIds": [
+          "110801"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Kang the Conqueror is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Kang the Conqueror is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 20 comics is also among the 215 in the other list, 1 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       }
     ],
     "dispositions": [
       {
         "orderId": "fantastic-four-by-ryan-north",
         "relationship": "partial",
-        "sharedCount": 3,
+        "sharedCount": 19,
         "sharedIds": [
           "98730",
+          "98731",
+          "98732",
+          "98733",
+          "98734",
+          "98735",
           "110797",
-          "110798"
+          "110798",
+          "110799",
+          "110800",
+          "110801",
+          "110802",
+          "110803",
+          "110804",
+          "110807",
+          "115133",
+          "115134",
+          "119392",
+          "119393"
         ],
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "reviewedAt": "2026-12-14T02:03:07Z",
-        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
-        "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four by Ryan North is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 19 of this stop's 20 comics are also among the 33 in the other list, 16 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "23573c7e254c3f23a7b79fa4536a0af0c21fd0b4d8396030c93d3c11d3ab0afc",
+        "reportDigest": "e3cca5c3b34851a16cf2f980bedfb7eb18c1781b80d745e01cc249cad2f3646a"
       },
       {
         "orderId": "fantastic-four-reading-order",
         "relationship": "partial",
-        "sharedCount": 3,
+        "sharedCount": 19,
         "sharedIds": [
           "98730",
+          "98731",
+          "98732",
+          "98733",
+          "98734",
+          "98735",
           "110797",
-          "110798"
+          "110798",
+          "110799",
+          "110800",
+          "110801",
+          "110802",
+          "110803",
+          "110804",
+          "110807",
+          "115133",
+          "115134",
+          "119392",
+          "119393"
         ],
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "reviewedAt": "2026-12-14T02:03:07Z",
-        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 3 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
-        "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Fantastic Four is a separate list that also reads 19 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 19 of this stop's 20 comics are also among the 973 in the other list, 16 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "23573c7e254c3f23a7b79fa4536a0af0c21fd0b4d8396030c93d3c11d3ab0afc",
+        "reportDigest": "e3cca5c3b34851a16cf2f980bedfb7eb18c1781b80d745e01cc249cad2f3646a"
       },
       {
         "orderId": "jed-mackay-reading-list",
@@ -3193,13 +3848,29 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "reviewedAt": "2026-12-14T02:03:07Z",
-        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "4a43ed11c6c1267314d48c735abf80723d6cdd440dddce3c4cfd91df6624f785",
-        "reportDigest": "8af4dde8833a459d4cdd49c35ac160271a83eb6e8cfabe24816f6731356818b0"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Jed MacKay Reading List is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 20 comics is also among the 243 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "23573c7e254c3f23a7b79fa4536a0af0c21fd0b4d8396030c93d3c11d3ab0afc",
+        "reportDigest": "e3cca5c3b34851a16cf2f980bedfb7eb18c1781b80d745e01cc249cad2f3646a"
+      },
+      {
+        "orderId": "kang-the-conqueror-spotlight",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "110801"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to One World Under Doom is a focused Modern Timeline stop leading into One World Under Doom. Kang the Conqueror is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 20 comics is also among the 215 in the other list, 1 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "23573c7e254c3f23a7b79fa4536a0af0c21fd0b4d8396030c93d3c11d3ab0afc",
+        "reportDigest": "e3cca5c3b34851a16cf2f980bedfb7eb18c1781b80d745e01cc249cad2f3646a"
       }
     ],
-    "approvalDigest": "253b65982c11e7718429ebd82be757b0791b10134454b5c65f332a0f28997c5a"
+    "approvalDigest": "64a59adf38eb91dc4ed9e8be34bc447c4cd99f7d60178b9caab4da8ec794276e"
   }
 }

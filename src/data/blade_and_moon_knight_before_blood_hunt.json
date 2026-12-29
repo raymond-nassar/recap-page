@@ -6,9 +6,9 @@
   "sourceSection": "The Road to Blood Hunt",
   "sourceOrigin": "Project-curated selection from Comic Book Herald's Blood Hunt guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-13T11:58:56.415Z",
+  "generatedAt": "2026-12-29T17:44:51.506Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 32,
+  "count": 55,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
@@ -44,6 +44,351 @@
         },
         {
           "name": "Mark Russell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93848,
+      "title": "Moon Knight (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/93848/moon_knight_2021_1",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2021-07-21T00:00:00+0000",
+      "mu": "2021-10-25T00:00:00+0000",
+      "digitalId": 57056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60fad37c08826",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93849,
+      "title": "Moon Knight (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/93849/moon_knight_2021_2",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2021-08-18T00:00:00+0000",
+      "mu": "2021-11-22T00:00:00+0000",
+      "digitalId": 57186,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/90/614b3b8a3c50b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93850,
+      "title": "Moon Knight (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/93850/moon_knight_2021_3",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2021-09-22T00:00:00+0000",
+      "mu": "2021-12-27T00:00:00+0000",
+      "digitalId": 57674,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/614260dc633c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93851,
+      "title": "Moon Knight (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/93851/moon_knight_2021_4",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2021-10-27T00:00:00+0000",
+      "mu": "2022-01-31T00:00:00+0000",
+      "digitalId": 57795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/6169ef401d546",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93852,
+      "title": "Moon Knight (2021) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/93852/moon_knight_2021_5",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2021-11-17T00:00:00+0000",
+      "mu": "2022-02-21T00:00:00+0000",
+      "digitalId": 57917,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/6151f8dbc7604",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93853,
+      "title": "Moon Knight (2021) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/93853/moon_knight_2021_6",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2021-12-22T00:00:00+0000",
+      "mu": "2022-03-28T00:00:00+0000",
+      "digitalId": 58188,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/a0/61ae1ea27f20d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael Fonteriz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93854,
+      "title": "Moon Knight (2021) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/93854/moon_knight_2021_7",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2022-01-19T00:00:00+0000",
+      "mu": "2022-04-25T00:00:00+0000",
+      "digitalId": 58533,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/61cf4036f27a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93856,
+      "title": "Moon Knight (2021) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/93856/moon_knight_2021_9",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2022-03-02T00:00:00+0000",
+      "mu": "2022-06-06T00:00:00+0000",
+      "digitalId": 58821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/6217ed6ed2bad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93857,
+      "title": "Moon Knight (2021) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/93857/moon_knight_2021_10",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2022-04-06T00:00:00+0000",
+      "mu": "2022-07-11T00:00:00+0000",
+      "digitalId": 59152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/90/62432e7077805",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93858,
+      "title": "Moon Knight (2021) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/93858/moon_knight_2021_11",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2022-05-25T00:00:00+0000",
+      "mu": "2022-08-29T00:00:00+0000",
+      "digitalId": 59359,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/62b9e1eca5144",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93859,
+      "title": "Moon Knight (2021) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/93859/moon_knight_2021_12",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2022-06-22T00:00:00+0000",
+      "mu": "2022-09-26T00:00:00+0000",
+      "digitalId": 59619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/62b9e10407457",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
           "role": "writer"
         }
       ]
@@ -257,6 +602,398 @@
         },
         {
           "name": "Rod Reis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101504,
+      "title": "Moon Knight (2021) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/101504/moon_knight_2021_19",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-01-11T00:00:00+0000",
+      "mu": "2023-01-11T00:00:00+0000",
+      "digitalId": 61230,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/63b476cb3f1f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101505,
+      "title": "Moon Knight (2021) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/101505/moon_knight_2021_20",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-02-01T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61859,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/63d28f465775a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ray-Anthony Height",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Danny Lore",
+          "role": "writer"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101506,
+      "title": "Moon Knight (2021) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/101506/moon_knight_2021_21",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-03-08T00:00:00+0000",
+      "mu": "2023-03-08T00:00:00+0000",
+      "digitalId": 61988,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/63f4e93f92057",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101507,
+      "title": "Moon Knight (2021) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/101507/moon_knight_2021_22",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-04-12T00:00:00+0000",
+      "mu": "2023-03-30T17:32:00+0000",
+      "digitalId": 62215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/64346ab75f935",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101508,
+      "title": "Moon Knight (2021) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/101508/moon_knight_2021_23",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-05-03T00:00:00+0000",
+      "mu": "2023-04-13T10:13:00+0000",
+      "digitalId": 62520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/6451113e9abbc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101509,
+      "title": "Moon Knight (2021) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/101509/moon_knight_2021_24",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T10:09:00+0000",
+      "digitalId": 62775,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/6487369aa5581",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105624,
+      "title": "Moon Knight (2021) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/105624/moon_knight_2021_25",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-07-12T00:00:00+0000",
+      "mu": "2023-06-22T15:22:00+0000",
+      "digitalId": 63002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/649da2d2a672d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 96,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alessandro Vitti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Partha Pratim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Mcniven",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105625,
+      "title": "Moon Knight (2021) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/105625/moon_knight_2021_26",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-08-02T00:00:00+0000",
+      "mu": "2023-07-11T09:46:00+0000",
+      "digitalId": 63171,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/64d1299833366",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        },
+        {
+          "name": "Jonathan Hickman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105626,
+      "title": "Moon Knight (2021) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/105626/moon_knight_2021_27",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-09-06T00:00:00+0000",
+      "mu": "2023-08-29T09:41:00+0000",
+      "digitalId": 63672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/a0/652991319441c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105627,
+      "title": "Moon Knight (2021) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/105627/moon_knight_2021_28",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:50:00+0000",
+      "digitalId": 63839,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/65298f319f9d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105628,
+      "title": "Moon Knight (2021) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/105628/moon_knight_2021_29",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-11-29T00:00:00+0000",
+      "mu": "2023-11-28T00:00:00+0000",
+      "digitalId": 64109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/6553ccbb13c74",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105629,
+      "title": "Moon Knight (2021) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/105629/moon_knight_2021_30",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2023-12-13T00:00:00+0000",
+      "mu": "2023-11-29T00:00:00+0000",
+      "digitalId": 64328,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/6596e25e33367",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stephen Segovia",
           "role": "penciler"
         },
         {

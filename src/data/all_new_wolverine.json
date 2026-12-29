@@ -1,0 +1,233 @@
+{
+  "id": "all-new-wolverine",
+  "name": "All-New Wolverine",
+  "description": "Laura Kinney takes up the name Wolverine after Logan's death and goes after the people who made clones of her.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:41:53.164Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 7,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 56424,
+      "title": "All-New Wolverine (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/56424/all-new_wolverine_2015_1",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2015-11-11T00:00:00+0000",
+      "mu": "2016-05-09T00:00:00+0000",
+      "digitalId": 40459,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/563ba988a0890",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56430,
+      "title": "All-New Wolverine (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/56430/all-new_wolverine_2015_2",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2015-11-25T00:00:00+0000",
+      "mu": "2016-05-23T00:00:00+0000",
+      "digitalId": 40534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/564a4d56b0de3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56432,
+      "title": "All-New Wolverine (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/56432/all-new_wolverine_2015_3",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2015-12-30T00:00:00+0000",
+      "mu": "2016-06-27T00:00:00+0000",
+      "digitalId": 40734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/56813b9ae4b4e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Navarrot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56435,
+      "title": "All-New Wolverine (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/56435/all-new_wolverine_2015_4",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2016-01-13T00:00:00+0000",
+      "mu": "2016-07-11T00:00:00+0000",
+      "digitalId": 40846,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/569021fc72bce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Navarrot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56436,
+      "title": "All-New Wolverine (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/56436/all-new_wolverine_2015_5",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2016-02-10T00:00:00+0000",
+      "mu": "2016-08-15T00:00:00+0000",
+      "digitalId": 41113,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/56ab87b37f070",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56437,
+      "title": "All-New Wolverine (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/56437/all-new_wolverine_2015_6",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2016-03-09T00:00:00+0000",
+      "mu": "2016-09-05T00:00:00+0000",
+      "digitalId": 41358,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/56cdcdcc583a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Navarrot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56438,
+      "title": "All-New Wolverine (2015) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/56438/all-new_wolverine_2015_7",
+      "seriesId": 20682,
+      "seriesName": "All-New Wolverine (2015 - 2018)",
+      "onSale": "2016-04-27T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 41940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/571131c227ee6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Bengal",
+          "role": "penciler"
+        },
+        {
+          "name": "Marcio Takara",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Taylor",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

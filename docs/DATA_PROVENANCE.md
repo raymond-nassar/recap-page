@@ -425,18 +425,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 515 pinned reading-order payloads under
-[`src/data/`](../src/data): 509 active visible catalog files, two active internal parents,
+There are 530 pinned reading-order payloads under
+[`src/data/`](../src/data): 524 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 541 active files hold
-49,857 issue records covering 23,588 distinct tracked identities. The visible files hold 48,467 of those records;
+discovery but stay readable for saved lists and offline copies. The 556 active files hold
+50,128 issue records covering 23,589 distinct tracked identities. The visible files hold 48,738 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 541 active payloads, 42,524
-records carry a cover URL and 40,044 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 556 active payloads, 42,795
+records carry a cover URL and 40,315 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1214,10 +1214,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:16959-17010`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:17480-17531`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:27752-27889`.
+`src/data/catalog.json:28774-28911`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3221,7 +3221,7 @@ owner-confirmed evidence kind, so the app still treats the comic as having no pr
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
 shape (`test/helpers/owner-delivery-contract.mjs:146-174`). The Modern Timeline lead-up contract
-holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:265-273`).
+holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:267-275`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
@@ -4731,6 +4731,59 @@ The independent stronger-model review of 2026-12-28 approved every comparison wi
 library, recorded in the [batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and
 left position 12 to the owner.
 
+### Additions from the 20 essentials since Secret Wars article
+
+On 2026-12-29 the repository owner checked the Modern Timeline against Comic Book Herald's
+[20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)](https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/),
+retrieved on 2026-12-29, leaving out only The Unbeatable Squirrel Girl and The Unbelievable
+Gwenpool. The owner approved a new placement rule for owner-selected character and creator runs,
+recorded in [the batch delivery guide](BATCH_READING_LIST_DELIVERY.md), and approved every name and
+description below. Each list follows the curated reading-order route, credits "Selected by
+raymond-nassar for Modern Timeline", and links the article as its source, so no guide Issue was
+opened. Each is typed as an event at the end of its year, and none repeats a comic already on the
+timeline. The 15 new lists publish 197 exact comics, with no gaps.
+
+| List | Year | Published |
+|---|---|---|
+| [Vision](../src/data/orders/vision-2015.md) | 2015 | 12 |
+| [All-New Wolverine](../src/data/orders/all-new-wolverine.md) | 2015 | 7 |
+| [Ms. Marvel by G. Willow Wilson](../src/data/orders/ms-marvel-by-g-willow-wilson.md) | 2015 | 6 |
+| [The Road to Civil War II](../src/data/orders/ultimates-before-civil-war-ii.md) | 2016 | 6 |
+| [All-New Wolverine after Civil War II](../src/data/orders/all-new-wolverine-after-civil-war-ii.md) | 2016 | 23 |
+| [Ms. Marvel after Civil War II](../src/data/orders/ms-marvel-after-civil-war-ii.md) | 2016 | 27 |
+| [Black Panther by Ta-Nehisi Coates](../src/data/orders/black-panther-by-ta-nehisi-coates.md) | 2016 | 50 |
+| [Hawkeye by Kelly Thompson](../src/data/orders/hawkeye-by-kelly-thompson.md) | 2016 | 16 |
+| [Ultimates 2](../src/data/orders/ultimates-2.md) | 2016 | 6 |
+| [Ultimates 2 after Secret Empire](../src/data/orders/ultimates-2-after-secret-empire.md) | 2017 | 3 |
+| [Black Bolt](../src/data/orders/black-bolt-2017.md) | 2017 | 12 |
+| [Thanos Wins](../src/data/orders/thanos-wins.md) | 2017 | 6 |
+| [Cosmic Ghost Rider](../src/data/orders/cosmic-ghost-rider-2018.md) | 2018 | 5 |
+| [Thor after War of the Realms](../src/data/orders/thor-after-war-of-the-realms.md) | 2019 | 4 |
+| [Daredevil after Devil's Reign](../src/data/orders/daredevil-after-devils-reign.md) | 2022 | 14 |
+
+Four existing stops were extended with the article's picks, each in reading order and with the
+article named as its second source. Thor before War of the Realms adds Mighty Thor (2015) #6 to #23
+and #700 to #706 after its position 28, from 51 to 76 comics. The Road to Blood Hunt adds Moon
+Knight (2021) #1 to #7 and #9 to #12 after its position 8 and #19 to #30 after its position 15, from
+32 to 55; Moon Knight (2021) #8 is not repeated because Devil's Reign already reads it. The Road to
+One World Under Doom adds Fantastic Four (2022) #8 to #12, #15 to #20 and #23 to #27 before its
+position 5, from 4 to 20, and its description now names the run. The added rows carry no source
+position, and each ledger in [the curated source ledger folder](../scripts/data/curated-source-ledgers/)
+records them with the article's section. Moon Knight: Fist of Khonshu
+([#1703](https://github.com/raymond-nassar/recap-page/issues/1703)) adds Vengeance of the Moon
+Knight (2024) #8 and #9 before its #1 and Fist of Khonshu #6 to #15 after its #5, so its checklist
+keeps 17 source positions and publishes 15. Fist of Khonshu #14 and #15 stay unpublished because the
+metadata provider has no record of them; the checklist lists both under its unresolved source
+positions, and [#1889](https://github.com/raymond-nassar/recap-page/issues/1889) records the failed
+lookups.
+
+Comic identities and details come from [the metadata provider](https://marvel.emreparker.com/v1),
+retrieved in owner-approved windows on 2026-12-29, including Black Panther (2016) #172. No marvel.com
+or read.marvel.com page was read, and no Grand Comics Database record was used. An independent
+stronger-model review approved the comparisons of the three extended lead-ups with the whole library,
+recorded in their ledgers, and the comparisons of the 15 new lists, recorded in
+[their relationship record](../scripts/data/cbh-20-essentials-relationships.json). Every list that
+shares comics with another is kept in both. Existing saved data is unchanged.
 ## Modern Timeline lead-ups to Infinity and Secret Wars
 
 The owner asked on 2026-12-12 for reading that builds up to the Modern Timeline's major events,
@@ -4974,6 +5027,17 @@ to no reader link; they are filed under the same source Issue. With the 95
 already linked, all 104 comics in the six lists have an app link. Comic image bytes and page prose are
 excluded, and existing saved data is unchanged.
 
+### The 20 essentials since Secret Wars article
+
+On 2026-12-29 the owner credited Comic Book Herald's
+[20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)](https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/),
+retrieved on 2026-12-29, as a Critic's Picks page. It credits 46 lists: the 15 Modern Timeline stops
+it added, the four stops it extended, and the 27 lists already in the app that it recommends,
+including Secret Empire, Immortal Hulk, House of X and Powers of X, the Krakoa phases, Judgment Day,
+King in Black, the Ultimate Universe lists and Zdarsky's Captain America. As on 2026-12-04, each
+credit names the page only, never a range. With it, 26 pages credit 86 lists. In the Critic's Picks
+character choice, Marc Spector is offered as Moon Knight, Matt Murdock as Daredevil, and Symbiotes
+is set aside as a kind of creature rather than a name.
 ## The Maker source boundary
 
 The Maker (Ultimate Reed Richards) follows

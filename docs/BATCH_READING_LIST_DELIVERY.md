@@ -105,7 +105,7 @@ and review the order among same-year stories.
 | Genuine event with reviewed 2005 chronology | Eligible to continue through the remaining gates |
 | Ordinary event starting in 2000 | Incompatible with ordinary Modern Timeline inclusion |
 | Event without a supported year | Needs chronology evidence before proceeding |
-| Modern character or creator run | Incompatible as supplied; a recent date does not make it an event |
+| Owner-selected character or creator run from 2004 on, in Marvel's main continuity | Eligible as its own stop, typed as an event like the owner-selected additions of 2026-12-02. It sits at the end of the year its first selected issue belongs to, unless the owner approves an earlier anchor. Its selection repeats no comic already on Modern Timeline. Where a run passes through an event, the issues before and after the event become separate stops on either side of it. Alternate-universe lines stay off the timeline |
 | Owner-approved lead-up to one named event, selected from a source's road or prologue section | Eligible directly before that event, in its year, only for the selection the owner approved; credit the source section and the owner's choice, and repeat no Modern Timeline comic. The wider run stays incompatible |
 | Story group with an ineligible member | Needs a disposition for the group, not a silently hidden variant |
 
@@ -140,7 +140,7 @@ a named release means that known complete set, not a new list assembled from arb
 ## Gate non-MCU regression compatibility early
 
 Before writing data, name the current roster, census and reciprocal relationship check owners in
-the actual delivery plan. `test/helpers/current-reading-library.mjs:25-198` retains the immutable
+the actual delivery plan. `test/helpers/current-reading-library.mjs:25-210` retains the immutable
 baseline, keeps owner deliveries distinct from local curated additions, and counts explicitly
 registered Modern Timeline events separately from MCU additions. Later owner-peer checks in
 `test/helpers/owner-delivery-contract.mjs:342-371` require registered contracts, current approval
