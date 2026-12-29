@@ -2,10 +2,10 @@
   "source": "https://comicbookreadingorders.com/marvel/event-timeline/",
   "matchedAt": "2026-11-18T06:24:38.533Z",
   "counts": {
-    "exact": 20987,
+    "exact": 20988,
     "coverYearShift": 30,
     "maintainerSupplied": 22,
-    "total": 21039,
+    "total": 21040,
     "leftOut": {
       "conflict": 0,
       "severalNumbers": 1,
@@ -19957,6 +19957,7 @@
     {"issueId":101171,"viewer":34609,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":101172,"viewer":34612,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":101173,"viewer":34608,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
+    {"issueId":101174,"viewer":34614,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":101175,"viewer":34661,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":101192,"viewer":34662,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},
     {"issueId":101193,"viewer":34666,"basis":"exact","source":"continuity-guide-discord-2026-11-19"},

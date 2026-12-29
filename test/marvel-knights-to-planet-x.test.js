@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseChecklist } from '../src/js/lib/markdown.js';
-import { cbroSpotlightBatchComparison, cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
+import { laterReviewedComparison, laterReviewedIds } from './helpers/current-reading-library.mjs';
 import {
   addIssuesToList,
   createEmptyState,
@@ -64,7 +64,7 @@ const currentOverlaps = [
   ['venom-reading-order', 5],
   ['young-avengers-reading-order', 6],
   // The spotlight batch and Queen in Black share what their batch review approved.
-  ...cbroSpotlightBatchIds.map((id) => [id, cbroSpotlightBatchComparison(id, guideId)])
+  ...laterReviewedIds.map((id) => [id, laterReviewedComparison(id, guideId)])
     .filter(([, row]) => row.relationship !== 'none')
     .map(([id, row]) => [id, row.sharedCount]),
 ].sort(([left], [right]) => left.localeCompare(right));

@@ -1,5 +1,5 @@
 import { beforeXmenEraCatalogLists, retiredXmenIds } from './helpers/xmen-era-history.mjs';
-import { cbroSpotlightBatchComparison, cbroSpotlightBatchIds, currentReadingCensus, legacyOwnerPeers } from './helpers/current-reading-library.mjs';
+import { laterReviewedComparison, laterReviewedIds, currentReadingCensus, legacyOwnerPeers } from './helpers/current-reading-library.mjs';
 import test from 'node:test';
 import { beforeMcuEditorialEntry, mcuEditorial } from '../scripts/lib/mcu-editorial.mjs';
 import assert from 'node:assert/strict';
@@ -450,8 +450,8 @@ test('Thunderbolts preserves frozen approval and rechecks the complete current v
   laterGuidePartials.push(['hulk-by-peter-david', hulkRow.sharedCount]);
   // The spotlight batch and Queen in Black came later still; each partial with Thunderbolts is the
   // one its batch review approved.
-  for (const laterId of cbroSpotlightBatchIds) {
-    const row = cbroSpotlightBatchComparison(laterId, id);
+  for (const laterId of laterReviewedIds) {
+    const row = laterReviewedComparison(laterId, id);
     assert.deepEqual(current.comparisons.find((entry) => entry.orderId === laterId).sharedIds, row.sharedIds);
     if (row.relationship === 'none') continue;
     assert.equal(row.relationship, 'partial');

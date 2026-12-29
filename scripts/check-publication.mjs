@@ -142,6 +142,10 @@ const SPOTLIGHT_REVIEW_FILES = [
     'pete-wisdom', 'psylocke', 'rogue', 'sabretooth',
   ].map((id) => `scripts/data/curated-source-ledgers/${id}-spotlight.json`),
 ];
+const MIRACLEMAN_REVIEW_FILES = [
+  'scripts/data/cbh-packets/miracleman-reading-order.json',
+  'scripts/data/cbh-mappings/miracleman-reading-order.json',
+];
 const STORE_PUBLISHER_FILES = [
   'docs/MICROSOFT_STORE.md',
   'docs/MICROSOFT_STORE_SUBMISSION.md',
@@ -184,6 +188,10 @@ export const ALLOWED = new Map([
   ...SPOTLIGHT_REVIEW_FILES.map((file) => [
     `${file}|a session or workspace identifier|${SPOTLIGHT_REVIEW_SESSION}`,
     'the exact independent reviewer session recorded inside the approved character spotlight batch review',
+  ]),
+  ...MIRACLEMAN_REVIEW_FILES.map((file) => [
+    `${file}|a session or workspace identifier|${SPOTLIGHT_REVIEW_SESSION}`,
+    'the exact independent reviewer session recorded inside the approved Miracleman source and relationship reviews',
   ]),
   ...STORE_PUBLISHER_FILES.map((file) => [
     `${file}|a session or workspace identifier|${STORE_PUBLISHER}`,

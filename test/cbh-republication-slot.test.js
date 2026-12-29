@@ -8,16 +8,18 @@ import {
   existingEntriesForPacket,
   mergePublishedRepublication,
 } from '../scripts/author-cbh-packet.mjs';
+import { laterReviewedIds } from './helpers/current-reading-library.mjs';
 
 const read = (file) => JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
 // The Emperor Doom republication raised each count by one; restoring it gives the published preimage
-// whichever side of the rebuild the tree is on.
+// whichever side of the rebuild the tree is on. Guides reviewed after the republication, such as
+// Miracleman just before Moon Knight, are not part of the slot it reviewed.
 const PUBLISHED_COUNTS = { 'moon-knight-reading-order': 382, 'the-55-best-marvel-comics-of-the-1980s': 188 };
 const publishedManifest = () => {
   const manifest = read('src/data/curated-lists.json');
   return {
     ...manifest,
-    lists: manifest.lists.map((entry) => (Object.hasOwn(PUBLISHED_COUNTS, entry.id)
+    lists: manifest.lists.filter((entry) => !laterReviewedIds.includes(entry.id)).map((entry) => (Object.hasOwn(PUBLISHED_COUNTS, entry.id)
       ? { ...entry, expect: PUBLISHED_COUNTS[entry.id] } : entry)),
   };
 };

@@ -5929,9 +5929,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-187|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:25-187",
-    "fp": "319f30f1e71ce6b7",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-198|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:25-198",
+    "fp": "3dc19af25e7a5ae0",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
@@ -6059,13 +6059,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:26954-27091|0": {
-    "anchor": "src/data/catalog.json:26954-27091",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:26998-27135|0": {
+    "anchor": "src/data/catalog.json:26998-27135",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:16815-16866|0": {
-    "anchor": "src/data/curated-lists.json:16815-16866",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:16849-16900|0": {
+    "anchor": "src/data/curated-lists.json:16849-16900",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },
@@ -6784,8 +6784,8 @@
     "fp": "2a5f696a4a2adc8e",
     "head": "be a heuristic about significance, and a heuristic about which anchors are worth counting is exactly"
   },
-  "scripts/check-counts.mjs|preamble|scripts/check-publication.mjs:281-285|0": {
-    "anchor": "scripts/check-publication.mjs:281-285",
+  "scripts/check-counts.mjs|preamble|scripts/check-publication.mjs:289-293|0": {
+    "anchor": "scripts/check-publication.mjs:289-293",
     "fp": "36abce5861d613b7",
     "head": "// A file git could not read is not a file that read clean. Read from the index enumerated by"
   },

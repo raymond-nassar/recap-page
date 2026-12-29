@@ -1340,6 +1340,13 @@
         "append": true
       },
       "rowCount": 57
+    },
+    {
+      "id": "miracleman-reading-order",
+      "insertionAnchor": {
+        "beforeId": "moon-knight-reading-order"
+      },
+      "rowCount": 15
     }
   ]
 }

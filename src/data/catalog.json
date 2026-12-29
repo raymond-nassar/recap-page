@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:49:56.764Z",
+  "generatedAt": "2026-12-29T15:26:46.372Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -10367,6 +10367,50 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-09-04T19:09:53.466Z"
+    },
+    {
+      "id": "miracleman-reading-order",
+      "file": "miracleman_reading_order.json",
+      "name": "Miracleman",
+      "description": "Michael Moran remembers a forgotten magic word and becomes Miracleman again, and the hero he becomes remakes the world. The original saga comes first, then the Golden Age and the Silver Age, with Marvel's first glimpses of the character to close. Marvel's new Miracleman, David Colton, gains his powers in the 2026 event Avengers: Armageddon, which has its own list.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "writers": [
+        "Neil Gaiman"
+      ],
+      "count": 15,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 7,
+      "characters": [
+        "Miracleman",
+        "Michael Moran",
+        "Kid Miracleman",
+        "Young Miracleman",
+        "Miraclewoman"
+      ],
+      "keywords": [
+        "Miracleman",
+        "Marvelman",
+        "Golden Age",
+        "Silver Age",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 49601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/542b1b227578a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T15:26:46.372Z"
     },
     {
       "id": "moon-knight-reading-order",

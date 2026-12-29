@@ -90,6 +90,17 @@ export function cbroSpotlightBatchComparison(laterId, orderId) {
   ));
   return ledger.relationshipReview.report.comparisons.find((entry) => entry.orderId === orderId);
 }
+// Miracleman was reviewed after the spotlight batch, against the whole library including it, so its
+// own overlap report holds every relationship it has with an earlier guide.
+const laterCbhIds = Object.freeze(['miracleman-reading-order']);
+export const laterReviewedIds = Object.freeze([...cbroSpotlightBatchIds, ...laterCbhIds]);
+export function laterReviewedComparison(laterId, orderId) {
+  if (!laterCbhIds.includes(laterId)) return cbroSpotlightBatchComparison(laterId, orderId);
+  const report = JSON.parse(readFileSync(
+    new URL(`../../scripts/data/cbh-overlaps/${laterId}.json`, import.meta.url), 'utf8',
+  ));
+  return report.comparisons.find((entry) => entry.orderId === orderId);
+}
 const baselineRegistrations = registrations.filter((entry) => Object.hasOwn(entry, 'baselineRowCount'));
 const baselineOwnerIds = new Set(baselineRegistrations.map(({ id }) => id));
 for (const registration of baselineRegistrations) {

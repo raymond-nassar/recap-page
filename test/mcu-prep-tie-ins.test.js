@@ -18,7 +18,7 @@ import {
 } from './helpers/mcu-tie-in-history.mjs';
 import { beforeIdentityJson } from './helpers/owner-identity-history.mjs';
 import { reviewed2025Pairs } from './helpers/reviewed-2025-viewer-links.mjs';
-import { cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
+import { laterReviewedIds } from './helpers/current-reading-library.mjs';
 
 const read = (file) => JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), 'utf8'));
 const digest = (ids) => createHash('sha256').update(JSON.stringify(ids)).digest('hex');
@@ -600,11 +600,12 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     })));
   // The refresh after the 6.0.0 spotlight batch and Queen in Black matched 1,462 comics to exact
   // viewers: 1,456 only the batch holds, and six Deadpool comics that Civil War to Secret Invasion
-  // already listed with no viewer until the Deadpool spotlight brought them into the match.
-  const batchOnly = new Set(cbroSpotlightBatchIds.flatMap((batchId) => read(read('catalog.json').lists
+  // already listed with no viewer until the Deadpool spotlight brought them into the match. The
+  // refresh after Miracleman matched one more, Miracleman (2022) #0.
+  const batchOnly = new Set(laterReviewedIds.flatMap((batchId) => read(read('catalog.json').lists
     .find((entry) => entry.id === batchId).file).items.map(({ issueId }) => issueId)));
   for (const entry of read('catalog.json').lists) {
-    if (cbroSpotlightBatchIds.includes(entry.id)) continue;
+    if (laterReviewedIds.includes(entry.id)) continue;
     for (const { issueId } of read(entry.file).items) batchOnly.delete(issueId);
   }
   const deadpoolCivilWar = new Map([[16461, 9351], [16462, 9354], [17220, 9355], [17350, 9353], [17590, 9357],
@@ -614,7 +615,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
   const release550Viewers = links.links.filter(({ issueId }) => batchOnly.has(issueId));
-  assert.equal(release550Viewers.length, 1456);
+  assert.equal(release550Viewers.length, 1456 + 1);
   assert.ok(release550Viewers.every(({ basis, source }) => basis === 'exact'
     && source === 'continuity-guide-discord-2026-11-19'));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)

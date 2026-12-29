@@ -1,5 +1,5 @@
 import { beforeXmenEraManifest } from './helpers/xmen-era-history.mjs';
-import { cbroSpotlightBatchIds, currentReadingCensus } from './helpers/current-reading-library.mjs';
+import { laterReviewedIds, currentReadingCensus } from './helpers/current-reading-library.mjs';
 import { readPreSuccessorWolverinePublication } from './helpers/wolverine-correction-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -57,8 +57,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const laterCreatorRunIds = Object.freeze(['hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid',
   'thor-by-jason-aaron']);
 const withoutLaterCreatorRuns = (lists) => lists.filter((entry) => !laterCreatorRunIds.includes(entry.id));
-// The spotlight batch and Queen in Black came after Moon Knight's renewed review too, under their own.
-const moonKnightLaterIds = Object.freeze([...laterCreatorRunIds, ...cbroSpotlightBatchIds]);
+// The spotlight batch, Queen in Black and Miracleman came after Moon Knight's renewed review too,
+// under their own.
+const moonKnightLaterIds = Object.freeze([...laterCreatorRunIds, ...laterReviewedIds]);
 const abominationCandidateId = 'abomination-reading-order';
 const candidateId = 'white-tiger-ava-ayala';
 const blackPantherCandidateId = 'black-panther-reading-order';
@@ -921,7 +922,7 @@ test('Abomination preserves the unresolved Hulk annual and selects the exact 198
   }
 });
 
-test('the character inventory preserves every central disposition, ships 75 character runs, two creators and two era guides, and records five approved reuses', async () => {
+test('the character inventory preserves every central disposition, ships 76 character runs, two creators and two era guides, and records five approved reuses', async () => {
 
   const inventory = await readJson('scripts/data/cbh-character-inventory.json');
   assert.doesNotThrow(() => validateInventoryState(inventory));
@@ -943,7 +944,7 @@ test('the character inventory preserves every central disposition, ships 75 char
   const shipped = inventory.filter((record) => record.deliveryStatus === 'shipped');
   assert.deepEqual(shipped.reduce((counts, record) => ({
     ...counts, [record.guideType]: (counts[record.guideType] ?? 0) + 1,
-  }), {}), { 'character-run': 75, 'creator-run': 2, era: 2, event: 1 });
+  }), {}), { 'character-run': 76, 'creator-run': 2, era: 2, event: 1 });
   assert.deepEqual(shipped.map((record) => record.id), [
     abominationCandidateId,
     'adam-warlock-reading-order',
@@ -1017,6 +1018,7 @@ test('the character inventory preserves every central disposition, ships 75 char
     'the-best-kang-the-conqueror-comics-of-all-time', 'the-best-loki-comics',
     'the-best-magneto-stories-of-all-time', 'the-best-moon-knight-comics-of-all-time',
     'spider-man-history-6-significant-sinister-six-squads', 'the-best-venom-comics', 'best-wolverine-comics',
+    'miracleman-marvelman-comics-reading-order',
   ]);
   assert.equal(shipped.find((record) => record.id === 'marvel-zombies-reading-order').guideType, 'era');
   const ready = inventory.find((record) => record.id === 'black-panther-reading-order');
@@ -4486,7 +4488,7 @@ test('the frozen Star-Lord evidence stays complete, fresh, distinct, and exact',
     generated.items.map((item) => String(item.issueId)),
     mapping.rows.map((row) => String(row.selectedIssueId)),
   );
-  const starLordChronology = beforeXmenEraManifest(manifest).lists.filter((entry) => !['best-ultron-reading-order', 'miles-morales-spider-man-reading-order', 'spider-gwen-reading-order', 'spider-man-2099-reading-order', 'winter-soldier-bucky-barnes-reading-order', 'donny-cates-marvel-universe-reading-order-2017', 'falcon-sam-wilson-captain-america-reading-order', 'the-vision-reading-order', 'emma-frost-reading-order', 'doctor-octopus-otto-octavius-reading-order', 'shadow-king-reading-order', 'thunderbolts-reading-order', 'hope-summers-reading-order', 'x-23-reading-order', 'silk-cindy-moon-reading-order', 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order', 'iron-fist-reading-order', 'the-maker-reading-order', 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings', 'mcu-prep-thunderbolts', 'mcu-prep-daredevil-born-again', 'mcu-prep-moon-knight', 'mcu-prep-eternals', 'mcu-prep-fantastic-four-first-steps', 'mcu-prep-spider-man-brand-new-day', 'mcu-prep-she-hulk', 'mcu-prep-ms-marvel', 'mcu-prep-captain-america-brave-new-world', 'mcu-prep-deadpool-and-wolverine', 'spider-man-no-way-home-owner-selected'].includes(entry.id));
+  const starLordChronology = beforeXmenEraManifest(manifest).lists.filter((entry) => !['best-ultron-reading-order', 'miles-morales-spider-man-reading-order', 'spider-gwen-reading-order', 'spider-man-2099-reading-order', 'winter-soldier-bucky-barnes-reading-order', 'donny-cates-marvel-universe-reading-order-2017', 'falcon-sam-wilson-captain-america-reading-order', 'the-vision-reading-order', 'emma-frost-reading-order', 'doctor-octopus-otto-octavius-reading-order', 'shadow-king-reading-order', 'thunderbolts-reading-order', 'hope-summers-reading-order', 'x-23-reading-order', 'silk-cindy-moon-reading-order', 'marvels-infinity-saga-gauntlet-wars-crusade-reading-order', 'iron-fist-reading-order', 'the-maker-reading-order', 'mcu-prep-shang-chi-and-the-legend-of-the-ten-rings', 'mcu-prep-thunderbolts', 'mcu-prep-daredevil-born-again', 'mcu-prep-moon-knight', 'mcu-prep-eternals', 'mcu-prep-fantastic-four-first-steps', 'mcu-prep-spider-man-brand-new-day', 'mcu-prep-she-hulk', 'mcu-prep-ms-marvel', 'mcu-prep-captain-america-brave-new-world', 'mcu-prep-deadpool-and-wolverine', 'spider-man-no-way-home-owner-selected', 'miracleman-reading-order'].includes(entry.id));
 
   const starLordIndex = starLordChronology.findIndex((entry) => entry.id === starLordCandidateId);
   assert.equal(starLordChronology[starLordIndex - 1].id, grootCandidateId);
@@ -4822,10 +4824,10 @@ test('the first character batch stays exact through evidence, catalog, and gener
   assert.equal(new Set(allBatchIds).size, 81);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
   const characterRuns = catalog.lists.filter((entry) => entry.type === 'character-run');
-  // The 6.0.0 batch adds 28 Comic Book Reading Orders spotlights, none of them grouped.
-  assert.equal(characterRuns.length, 108 + 28);
+  // The 6.0.0 batch adds 28 Comic Book Reading Orders spotlights and Miracleman, none of them grouped.
+  assert.equal(characterRuns.length, 108 + 28 + 1);
   // The retired X-Men pair shared one group; its replacements are two separately addable guides.
-  assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 108 + 28);
+  assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 108 + 28 + 1);
 
 });
 

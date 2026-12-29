@@ -7841,6 +7841,40 @@
       "coverIssueId": 9779
     },
     {
+      "id": "miracleman-reading-order",
+      "name": "Miracleman",
+      "description": "Michael Moran remembers a forgotten magic word and becomes Miracleman again, and the hero he becomes remakes the world. The original saga comes first, then the Golden Age and the Silver Age, with Marvel's first glimpses of the character to close. Marvel's new Miracleman, David Colton, gains his powers in the 2026 event Avengers: Armageddon, which has its own list.",
+      "type": "character-run",
+      "spotlightKind": "other",
+      "depth": "partial",
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "miracleman-reading-order.md",
+      "sourcePage": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "out": "miracleman_reading_order.json",
+      "characters": [
+        "Miracleman",
+        "Michael Moran",
+        "Kid Miracleman",
+        "Young Miracleman",
+        "Miraclewoman"
+      ],
+      "keywords": [
+        "Miracleman",
+        "Marvelman",
+        "Golden Age",
+        "Silver Age",
+        "Comic Book Herald"
+      ],
+      "expect": 15,
+      "timeline": null,
+      "coverIssueId": 49601
+    },
+    {
       "id": "moon-knight-reading-order",
       "name": "Moon Knight",
       "description": "Moon Knight debuts as a mercenary hunting a werewolf, then becomes the fist of the moon god Khonshu in solo runs and Avengers adventures.",

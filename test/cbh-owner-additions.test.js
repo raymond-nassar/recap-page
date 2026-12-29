@@ -11,7 +11,7 @@ import { composeOwnerAdditions, ownerAdditionsDigestFor } from '../scripts/lib/c
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { validateVendoredCatalog } from '../scripts/vendor-orders.mjs';
-import { cbroSpotlightBatchComparison, cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
+import { laterReviewedComparison, laterReviewedIds } from './helpers/current-reading-library.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 
@@ -177,13 +177,13 @@ test('the authoring route publishes the sealed 38 with the seven reviewed additi
   const current = JSON.parse(await readFile(real('src', 'data', 'curated-lists.json'), 'utf8'));
   // The 6.0.0 spotlight batch came after this review and shares some of the additions. Its own batch
   // review approved those shared comics, so the route runs against the library the additions saw.
-  const batchShared = Object.fromEntries(cbroSpotlightBatchIds
-    .map((laterId) => [laterId, cbroSpotlightBatchComparison(laterId, id).sharedIds
+  const batchShared = Object.fromEntries(laterReviewedIds
+    .map((laterId) => [laterId, laterReviewedComparison(laterId, id).sharedIds
       .filter((issueId) => ['8456', '32585', '32586', '44870', '46038', '46040', '46042'].includes(issueId))])
     .filter(([, shared]) => shared.length));
   assert.deepEqual(Object.keys(batchShared), ['apocalypse-spotlight', 'deadpool-spotlight', 'psylocke-spotlight']);
   assert.equal(batchShared['deadpool-spotlight'].length, 7);
-  const manifest = { ...current, lists: current.lists.filter((entry) => !cbroSpotlightBatchIds.includes(entry.id)) };
+  const manifest = { ...current, lists: current.lists.filter((entry) => !laterReviewedIds.includes(entry.id)) };
   await Promise.all([
     writeFile(options.manifestFile, JSON.stringify(manifest, null, 2), 'utf8'),
     ...manifest.lists.map((entry) => entry.out || `${entry.id}.json`)

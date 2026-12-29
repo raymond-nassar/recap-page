@@ -16,7 +16,7 @@ import { beforeDeadpoolAdditionsManifest, beforeDeadpoolAdditionsOrders } from '
 import {
   beforePublishedCorrectionManifest, beforePublishedCorrectionOrders,
 } from './helpers/published-correction-history.mjs';
-import { cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
+import { laterReviewedIds } from './helpers/current-reading-library.mjs';
 
 const json = async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const record = await json('scripts/data/classification-depth-revision.json');
@@ -120,7 +120,7 @@ test('historical review reconstruction preserves other changes and current appro
     'infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage', 'siege-of-darkness',
     'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro', 'avengers-by-kurt-busiek',
     'hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid', 'thor-by-jason-aaron',
-    ...cbroSpotlightBatchIds];
+    ...laterReviewedIds];
   const snapshot = await loadLibrarySnapshot();
   const library = {
     ...snapshot,

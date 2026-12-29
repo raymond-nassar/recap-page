@@ -1214,10 +1214,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:16815-16866`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:16849-16900`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:26954-27091`.
+`src/data/catalog.json:26998-27135`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -5261,3 +5261,35 @@ Queen in Black, and 1,376 partial overlaps. The review is kept byte for byte in 
 [batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and each ledger carries its
 own report and decisions. Comic image bytes are excluded, availability stays unknown, and existing
 saved data is unchanged.
+
+## Miracleman
+
+The owner asked for a Miracleman list from Comic Book Herald's
+[Miracleman (Marvelman) reading order](https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/)
+in [#1875](https://github.com/raymond-nassar/recap-page/issues/1875). The page was read once on
+2026-12-29, and its [frozen packet](../scripts/data/cbh-packets/miracleman-reading-order.json)
+keeps the hash of the full response, the exact source positions and the independent source review.
+Only factual selections and reading order are kept; no article prose or artwork is copied. The
+name, description and the closing sentence pointing to the Avengers: Armageddon list were approved
+by the owner on 2026-12-29. No Universe association is recorded, by the owner's choice.
+
+The page lists collected books, and their Collects lines name 36 comics. The owner left out four
+things on 2026-12-29: the Omnibus, which repeats volumes one to three; the Kimota! companion, which
+holds interviews and scripts rather than a comic; the original Eclipse edition of The Golden Age,
+because the page also names Marvel's reprint and the owner chose it; and Avengers: Armageddon, whose
+paragraph names no issues. All four stay recorded in the packet as exclusions.
+
+The list publishes 15 exact comics. The other 21 positions are gaps the metadata provider does not
+list, each kept with its source reference and the listing that was checked, without an invented
+identity: 18 Marvel editions are tracked by
+[#1885](https://github.com/raymond-nassar/recap-page/issues/1885) and Miracleman: Apocrypha #1 to #3
+by [#1886](https://github.com/raymond-nassar/recap-page/issues/1886). Metadata comes from 15
+authorized, serial, unretried HTTP 200 reads of individual comics. The offline reading-link refresh
+gives three of the 15 a Marvel Comics app link; the other twelve keep none.
+
+The independent stronger-model review of 2026-12-29 approved the source boundary in one round and
+all 429 overlaps with the library in a second: 424 share nothing, and five partial overlaps share
+one comic each, Marvel Comics #1000 with the Al Ewing, Emma Frost, Hickman X-Men and White Tiger
+lists and Timeless #1 with the Jed MacKay list. The relationship review is kept byte for byte in the
+[mapping](../scripts/data/cbh-mappings/miracleman-reading-order.json). Comic image bytes are
+excluded, availability stays unknown, and existing saved data is unchanged.

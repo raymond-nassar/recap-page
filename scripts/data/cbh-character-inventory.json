@@ -5360,8 +5360,10 @@
       "jed-mackay-reading-list",
       "white-tiger-ava-ayala"
     ],
-    "catalogIds": [],
-    "deliveryStatus": "ready",
+    "catalogIds": [
+      "miracleman-reading-order"
+    ],
+    "deliveryStatus": "shipped",
     "centralDisposition": "pilot-approved",
     "labels": [
       "Miracleman (Marvelman) Comics Reading Order"
@@ -5372,6 +5374,7 @@
     "duplicateFlags": [],
     "sourceContentSha256": "2ed2ea20534e3dc628573cf1fe896b489d636b37b8cbab3e3cab33fc66e96e80",
     "sourceBoundaryStatus": "exact-page-snapshot",
-    "metadataHorizonStatus": "approved"
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
   }
 ]
