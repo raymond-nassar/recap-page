@@ -593,9 +593,10 @@ a { color: var(--blue); }
 }
 .rail-list { list-style: none; margin: 0; padding: 0; }
 
-/* Dividers, option C. Two tiers, both CSS borders rather than <hr>, so a screen reader
-   is never handed a separator for something that is purely visual rhythm. */
-.rail-list > li:not(:last-child) { border-bottom: var(--stroke-1) solid rgb(var(--tint-base) / 5%); }
+/* Group dividers only, as a CSS border rather than <hr>, so a screen reader is never handed a
+   separator for something that is purely visual rhythm. A lighter rule once ran under every item
+   too; eleven of them ruled the rail like a form, and the group headings, 44px rows and the
+   selected item's bar, surface and weight already separate the items. */
 .nav-group + .nav-group, .nav-scroll + .nav-foot {
   border-top: var(--stroke-1) solid rgb(var(--tint-base) / 10%);
   margin-top: var(--space-5); padding-top: var(--space-5);
