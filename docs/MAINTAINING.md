@@ -2167,11 +2167,11 @@ current-library relationship reviews remain mandatory; an index record is not an
 
 ## Reapply a published correction
 
-Six published guides carry a reviewed correction plan in
+Seven published guides carry a reviewed correction plan in
 `scripts/data/cbh-source-ledgers/<guide id>-published-correction-v1/`:
 `the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order`,
-`wolverine-reading-order`, `wolverine-best-of`, `xmen-claremont-era`, `moon-knight-reading-order`
-and `the-55-best-marvel-comics-of-the-1980s`. Running
+`wolverine-reading-order`, `wolverine-best-of`, `xmen-claremont-era`, `moon-knight-reading-order`,
+`the-55-best-marvel-comics-of-the-1980s` and `secret-wars-2015-event-tie-ins`. Running
 `node scripts/apply-published-correction.mjs --only=<guide id>` applies one plan to its guide. It
 rewrites only that guide's payload and checklist, uses the provider records retained beside the
 plan, so it needs no network, and refuses a pre-image, position or target the review did not name.
@@ -2183,6 +2183,16 @@ derives, and the reviewed mapping row, pinned by the mapping's bytes. Its plan a
 checklist that authoring the reviewed mapping writes: the route must write exactly that, and when
 authoring has already written it, the route lifts the insertion back out, checks the remainder is
 the pre-image and projects only the payload.
+
+The Secret Wars plan lifts the Find-only hold on the 25 comics whose Marvel.com issue pages the
+owner supplied on December 29, 2026. Its route pins that table, so a lift is refused for a comic
+the table does not name, a comic that is not held, or an address other than the one in the table,
+and the plan must lift every held comic in the guide. Each lifted row keeps its identity, title,
+section and source occurrence and gains only its address; the reviewed mapping still lists the
+holds, so the route reads the published guide through the same restoration vendoring uses. After
+applying it, run `node scripts/marvel-comics-app-links.mjs --import <private-export.csv> --new-catalog`,
+then `node scripts/marvel-comics-app-links.mjs` and `--check`, so the comics receive their exact
+viewer links from the approved export.
 
 Re-vendoring any of these guides rebuilds its payload from the source packet and reverts the
 correction without warning. After a re-vendor, reapply the route to the reviewed pre-image.

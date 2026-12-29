@@ -17,6 +17,8 @@ import {
 // exactly what their operations say. The X-Men era guides already measure their own placeholders
 // live, so a plan for one of them adds nothing here beyond the entry that stops carrying gaps.
 // Later plans, such as the Emperor Doom insertions, have their own history and are not item F.
+// The Secret Wars hold lift moves only addresses and holds, never an identity, count or gap, so
+// no history replay has anything of it to undo.
 // Every plan directory must still belong to a known history, keyed by its directory name as well
 // as its id, so a stray copy or an unclassified plan fails here rather than dropping out unseen.
 const base = new URL('../../scripts/data/cbh-source-ledgers/', import.meta.url);
@@ -30,6 +32,7 @@ assert.equal(plans.length, 4, 'Item F carries exactly four pinned published corr
 assert.deepEqual(all.filter(({ plan }) => !plans.includes(plan))
   .map(({ name, plan }) => `${name}:${plan.id}:${plan.approved.reapproval}`).sort(), [
   'moon-knight-reading-order-published-correction-v1:moon-knight-reading-order:emperor-doom-published-corrections',
+  'secret-wars-2015-event-tie-ins-published-correction-v1:secret-wars-2015-event-tie-ins:secret-wars-hold-lift',
   'the-55-best-marvel-comics-of-the-1980s-published-correction-v1:the-55-best-marvel-comics-of-the-1980s:emperor-doom-published-corrections',
 ], 'Every published correction plan belongs to a known history.');
 

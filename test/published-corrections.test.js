@@ -7,15 +7,22 @@ import path from 'node:path';
 import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 import { resolvedPlaceholderDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
 import {
-  PUBLISHED_CORRECTION_ROUTES, assertApprovedForApply, preparePublishedCorrection, publishedChecklistInput,
+  PUBLISHED_CORRECTION_ROUTES, assertApprovedForApply, hasAppliedPublishedCorrection, preparePublishedCorrection,
+  publishedChecklistInput,
 } from '../scripts/lib/published-corrections.mjs';
+import { main as applyPublishedCorrection } from '../scripts/apply-published-correction.mjs';
 
 // The published files every plan pins were last written before the corrections, at this commit.
 const PRE_IMAGE_COMMIT = '8add843a352b48b0d69810fc211715f3fb31c5bc';
 const MOON_KNIGHT = 'moon-knight-reading-order';
 const EIGHTIES = 'the-55-best-marvel-comics-of-the-1980s';
 // The two Emperor Doom insertions were planned from the state just before their rebuild.
-const PRE_IMAGE_COMMITS = { [MOON_KNIGHT]: 'a1faecb723be1ac1417d80d766c918b767f8b83f', [EIGHTIES]: 'a1faecb723be1ac1417d80d766c918b767f8b83f' };
+const SECRET_WARS = 'secret-wars-2015-event-tie-ins';
+const PRE_IMAGE_COMMITS = {
+  [MOON_KNIGHT]: 'a1faecb723be1ac1417d80d766c918b767f8b83f', [EIGHTIES]: 'a1faecb723be1ac1417d80d766c918b767f8b83f',
+  // The Secret Wars holds were planned against the guide as it stood at the covers branch head.
+  [SECRET_WARS]: '0e598752a86c6343cea0886d3d172dbfba5c795c',
+};
 const AOA = 'the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order';
 const GENERATED_AT = '2026-12-09T00:00:00.000Z';
 const preImage = (file, commit = PRE_IMAGE_COMMIT) => execFileSync('git', ['show', `${commit}:${file}`], { maxBuffer: 64 * 1024 * 1024 });
@@ -32,7 +39,8 @@ function inputFor(id, plan) {
     route: PUBLISHED_CORRECTION_ROUTES[id],
     metadataCacheDir: cacheFor(id),
     generatedAt: GENERATED_AT,
-    serviceMappingBytes: PUBLISHED_CORRECTION_ROUTES[id].serviceViewers ? mappingBytes(id) : null,
+    serviceMappingBytes: PUBLISHED_CORRECTION_ROUTES[id].serviceViewers || PUBLISHED_CORRECTION_ROUTES[id].heldLifts
+      ? mappingBytes(id) : null,
   };
 }
 
@@ -53,6 +61,7 @@ test('each published correction reproduces its approved count and vector from th
     'xmen-claremont-era': [258, '79e99b0c69b79954c3a5aef7f7098413ab995002e073d45adcdc9e0d61a7b4c3'],
     [MOON_KNIGHT]: [383, '440852e43c95a4f87e72572a43ea5c694d857bd7dc1151deb5808caeab1d87c7'],
     [EIGHTIES]: [189, '64297dc1b05ca3144fe7723a23eae98c153ed3ef1a555ac062ba7f52372f4df7'],
+    [SECRET_WARS]: [226, '63f2284ebe7ec962fd8d337958e56a50628b6e48295978544149bc5bd00ab244'],
   };
   assert.deepEqual(Object.keys(PUBLISHED_CORRECTION_ROUTES).sort(), Object.keys(expected).sort());
   for (const [id, [count, vector]] of Object.entries(expected)) {
@@ -117,6 +126,14 @@ test('published corrections refuse an unreviewed slot, target, operation or omis
 test('each shipped corrected guide is exactly the route output from the reviewed pre-image', async () => {
   for (const id of Object.keys(PUBLISHED_CORRECTION_ROUTES)) {
     const plan = await loadPlan(id);
+    // A plan still waiting for its review must not have been applied: the guide is its pre-image.
+    if (plan.approved.decision !== 'approved') {
+      assert.equal((await readFile(plan.payloadFile, 'utf8')).replace(/\r\n/g, '\n'),
+        preImage(plan.payloadFile, PRE_IMAGE_COMMITS[id]).toString('utf8').replace(/\r\n/g, '\n'), `${id} payload`);
+      assert.equal((await readFile(plan.checklistFile, 'utf8')).replace(/\r\n/g, '\n'),
+        preImage(plan.checklistFile, PRE_IMAGE_COMMITS[id]).toString('utf8').replace(/\r\n/g, '\n'), `${id} checklist`);
+      continue;
+    }
     const shipped = JSON.parse(await readFile(plan.payloadFile, 'utf8'));
     const { payload, checklist } = await preparePublishedCorrection({
       ...inputFor(id, plan), generatedAt: shipped.generatedAt,
@@ -218,4 +235,77 @@ test('an already authored checklist is accepted only as the exact approved inser
   assert.throws(() => publishedChecklistInput(plan, Buffer.from(`${checklist}\n`)), /Stale published checklist bytes/);
   const wolverine = await loadPlan('wolverine-best-of');
   assert.throws(() => publishedChecklistInput(wolverine, Buffer.from(checklist)), /Stale published checklist bytes/);
+});
+
+// The owner's table of 2026-12-29 14:23:45 -08:00, one Marvel.com issue page per held comic.
+const OWNER_TABLE_IDS = [56003, 56306, 56326, 52466, 52467, 51403, 51405, 51406, 51407, 51408, 52964, 52965,
+  52966, 52967, 52977, 52978, 52979, 52980, 51855, 51856, 51857, 51858, 53633, 53634, 53635];
+
+test('the Secret Wars lift changes only the address and hold of the 25 comics in the owner\'s table', async () => {
+  const route = PUBLISHED_CORRECTION_ROUTES[SECRET_WARS];
+  assert.deepEqual(Object.entries(route.heldLifts).map(([id, url]) => [Number(id), url]).sort((a, b) => a[0] - b[0]),
+    OWNER_TABLE_IDS.map((id) => [id, `https://www.marvel.com/comics/issue/${id}/`]).sort((a, b) => a[0] - b[0]));
+  const plan = await loadPlan(SECRET_WARS);
+  const input = inputFor(SECRET_WARS, plan);
+  const published = JSON.parse(input.payloadBytes.toString('utf8'));
+  const { payload, checklist } = await preparePublishedCorrection(input);
+  assert.deepEqual(payload.items.map((item) => item.issueId), published.items.map((item) => item.issueId));
+  const changed = [];
+  payload.items.forEach((item, index) => {
+    const was = published.items[index];
+    if (!was.findOnly) {
+      assert.deepEqual(item, was, `index ${index}`);
+      return;
+    }
+    const { findOnly, ...rest } = was;
+    assert.equal(findOnly, true);
+    assert.deepEqual(item, { ...rest, url: route.heldLifts[was.issueId] }, `index ${index}`);
+    changed.push(item.issueId);
+  });
+  assert.deepEqual(changed.sort((a, b) => a - b), [...OWNER_TABLE_IDS].sort((a, b) => a - b));
+  const before = input.checklistBytes.toString('utf8').replace(/\r\n/g, '\n').split('\n');
+  const after = checklist.split('\n');
+  assert.equal(after.length, before.length);
+  const lines = after.flatMap((line, at) => (line === before[at] ? [] : [[before[at], line]]));
+  assert.equal(lines.length, 25);
+  for (const [was, now] of lines) {
+    const [, title, key] = /^- \[ \] (.+) <!-- mrt:source-occurrence=(\d+) -->$/u.exec(was);
+    const op = plan.operations.find((row) => String(row.sourcePosition) === key);
+    assert.equal(now, `- [ ] [${title} <!-- mrt:source-occurrence=${key} -->](${op.url})`);
+  }
+  assert.equal(payload.placeholders, published.placeholders);
+  assert.equal(hasAppliedPublishedCorrection(payload, '.'), true);
+  assert.equal(hasAppliedPublishedCorrection(published, '.'), false);
+  const reverted = structuredClone(payload);
+  Object.assign(reverted.items.find((item) => item.issueId === 52466), { url: null, findOnly: true });
+  assert.equal(hasAppliedPublishedCorrection(reverted, '.'), false);
+});
+
+test('a hold is lifted only for a held comic in the owner\'s table, to exactly its address, under review', async () => {
+  const first = (p) => p.operations[0];
+  const unlisted = await tampered(SECRET_WARS, () => {});
+  const heldLifts = { ...unlisted.route.heldLifts };
+  delete heldLifts[56003];
+  await assert.rejects(preparePublishedCorrection({ ...unlisted, route: { ...unlisted.route, heldLifts } }),
+    /not in the owner's table/);
+  await assert.rejects(preparePublishedCorrection(await tampered(SECRET_WARS, (p) => {
+    first(p).url = 'https://www.marvel.com/comics/issue/56003/secret_wars_journal_2015_1';
+  })), /differs from the owner's table/);
+  const plan = await loadPlan(SECRET_WARS);
+  const published = JSON.parse(inputFor(SECRET_WARS, plan).payloadBytes.toString('utf8'));
+  const index = published.items.findIndex((item) => !item.findOnly && item.issueId > 0);
+  const notHeld = await tampered(SECRET_WARS, (p) => {
+    Object.assign(first(p), { index, issueId: published.items[index].issueId, title: published.items[index].title });
+  });
+  await assert.rejects(preparePublishedCorrection({ ...notHeld, route: { ...notHeld.route, heldLifts: {
+    ...notHeld.route.heldLifts, [published.items[index].issueId]: first(notHeld.plan).url,
+  } } }), /is not the held comic/);
+  await assert.rejects(preparePublishedCorrection(await tampered(SECRET_WARS, (p) => {
+    p.operations.pop();
+  })), /every comic in the owner's table/);
+  await assert.rejects(preparePublishedCorrection(await tampered('xmen-claremont-era', (p) => {
+    p.operations.push({ ...first(plan), index: 0 });
+  })), /no owner table of held comics/);
+  assert.throws(() => assertApprovedForApply(plan), /not approved/);
+  await assert.rejects(applyPublishedCorrection([`--only=${SECRET_WARS}`]), /not approved/);
 });
