@@ -108,9 +108,9 @@ export async function prepareCloudView(page, view) {
   }
 }
 
+// Home no longer carries the reading link notice (owner, 2026-12-28), so a listing capture only
+// confirms none is showing rather than closing one.
 export async function dismissListingNotice(page, enabled) {
   if (!enabled) return;
-  await page.waitForSelector('#reader-closure-dismiss', { visible: true, timeout: 15000 });
-  await page.$eval('#reader-closure-dismiss', (button) => button.click());
   await page.waitForSelector('#reader-closure-notice', { hidden: true, timeout: 15000 });
 }

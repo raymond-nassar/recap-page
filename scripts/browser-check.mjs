@@ -30,7 +30,7 @@
 // Modern Timeline contract is the exception: its boundary and aggregate assertions intentionally
 // run against the checked-in snapshot because the exact first entry and totals are the contract.
 
-import { retiredReaderHelp, retiredManualLink, legacyReaderBackup, dismissClosureNotice } from './browser-marvel-interim.mjs';
+import { retiredReaderHelp, retiredManualLink, legacyReaderBackup, homeWithoutReadingNotice } from './browser-marvel-interim.mjs';
 import { createStaticServer, DEFAULT_PORT, HOST } from '../server.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { constants, homedir } from 'node:os';
@@ -2300,9 +2300,9 @@ const SCENARIOS = [
     },
   },
   {
-    id: 'notice-dismissal',
-    title: 'Home notice dismisses locally with version, failure and keyboard safety',
-    run: (page, t) => dismissClosureNotice(page, t, { seedFixtureState, click, savedStateDifference }),
+    id: 'home-reading-notice',
+    title: 'Home shows no reading link notice, and About keeps its sentence',
+    run: (page, t) => homeWithoutReadingNotice(page, t, { seedFixtureState }),
   },
   {
     id: 'home-updates',
@@ -10638,17 +10638,10 @@ const SCENARIOS = [
       t.check('carrying the website destination rather than the recorded Unlimited book', websiteOnly(native), url);
       t.check('and opened without handing over a window reference', (opened[0]?.features ?? '').includes('noopener'), opened[0]?.features);
 
-      // S3 (owner, 2026-12-12): the first Read that hands a comic over retires the Read notice, under the
-      // close button's own key and identity. It stays put during the press and is gone on return.
-      const noticeAfter = await page.evaluate((key) => ({
-        stored: localStorage.getItem(key),
-        stillShown: !document.querySelector('#reader-closure-notice').hidden,
-      }), noticeKey);
-      await page.evaluate(() => dispatchEvent(new Event('focus')));
-      const noticeReturned = await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden);
-      t.check('the first Read remembers the Read notice as seen, leaving it in place until the reader returns',
-        noticeBefore === null && noticeAfter.stored === 'marvel-comics-app-viewer' && noticeAfter.stillShown && noticeReturned,
-        JSON.stringify({ noticeBefore, noticeAfter, noticeReturned }));
+      // Owner, 2026-12-28: Home no longer carries the reading link notice, so a Read writes no dismissal.
+      const noticeAfter = await page.evaluate((key) => localStorage.getItem(key), noticeKey);
+      t.check('the first Read leaves the retired notice dismissal unwritten',
+        noticeBefore === null && noticeAfter === null, JSON.stringify({ noticeBefore, noticeAfter }));
 
       // The second issue has no digitalId. It must still open synchronously, the same way.
       await page.evaluate(() => {

@@ -2858,10 +2858,8 @@ async function alignmentCheck(page, profile) {
     `${id}: populated reading fixture on Home`);
   } else {
     check(await page.$eval('#home-primary-paths [data-category="timeline"]', (node) => !!node.getClientRects().length), `${id}: current fresh Home recommendation`);
-    // An empty global notice pane has a layout box but is not visible content.
-    check(await page.$eval('#view-home', (view) => [...view.children]
-      .find((node) => !node.matches('.head, #app-report:empty') && node.getClientRects().length)?.id === 'reader-closure-notice'),
-    `${id}: the closure notice stays first on a Home without Continue reading`);
+    check(await page.$('#reader-closure-notice') === null,
+      `${id}: Home without Continue reading carries no reading link notice`);
   }
   const home = await record('home', ['#view-home > .head', '.home-lockup', '#home-h',
     profile.theme === 'dark' ? '.home-wordmark--dark' : '.home-wordmark--light',
@@ -4486,12 +4484,10 @@ async function homeContinueCheck(page, label, viewport) {
   const walk = (node) => { if (!node) return; tree.push(node); (node.children || []).forEach(walk); };
   walk(await page.accessibility.snapshot());
   const cardName = await page.$eval('#chero-h', (node) => node.textContent.trim());
-  const notice = await page.$eval('#reader-closure-notice', (node) => ({ text: node.querySelector('#reader-closure-text').textContent, className: node.className }));
   const cardAt = tree.findIndex((node) => node.role === 'heading' && node.name === cardName);
-  const noticeAt = tree.findIndex((node) => node.name === notice.text);
-  check(cardAt >= 0 && noticeAt >= 0 && (viewport.desktop ? noticeAt < cardAt : cardAt < noticeAt)
-    && notice.className === 'notice notice-warn' && notice.text === 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.',
-  `${name}: the accessibility tree reads ${viewport.desktop ? 'the closure notice, then Continue reading' : 'Continue reading, then the closure notice'} ${JSON.stringify({ cardAt, noticeAt, ...notice })}`);
+  const noticeAt = tree.findIndex((node) => node.name?.startsWith('Open in Marvel app opens a comic directly'));
+  check(cardAt >= 0 && noticeAt < 0 && await page.$('#reader-closure-notice') === null,
+    `${name}: the accessibility tree reads Continue reading with no reading link notice on Home ${JSON.stringify({ cardAt, noticeAt })}`);
   // #998: a word in the list's name longer than the line overflowed the heading and widened the page,
   // "presentation" to a 479px scroll width in a 317px heading at iOS's largest text in Edge. The
   // heading's box is logged at every size so normal text can be compared before and after.
@@ -4569,23 +4565,6 @@ async function homeContinueCheck(page, label, viewport) {
     check(focused.focus === id && control.top >= 0 && control.bottom <= focused.fold,
       `${name}: Tab brings ${id === 'btn-chero-read' ? 'Read' : 'Done'} into view clear of the bottom bar ${JSON.stringify({ control, fold: focused.fold, path })}`);
   }
-  await page.focus('#reader-closure-dismiss');
-  await settle();
-  const dismissalTarget = await page.$eval('#reader-closure-dismiss', (node) => {
-    const box = node.getBoundingClientRect();
-    const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
-    const bar = document.querySelector('.rail-header').getBoundingClientRect();
-    return { width: box.width, height: box.height, top: box.top, bottom: box.bottom,
-      fold: bar.top > innerHeight / 2 ? bar.top : innerHeight, reached: node === hit || node.contains(hit) };
-  });
-  check(dismissalTarget.width >= (viewport.desktop ? 44 : 48) && dismissalTarget.height >= (viewport.desktop ? 44 : 48)
-    && dismissalTarget.top >= 0 && dismissalTarget.bottom <= dismissalTarget.fold && dismissalTarget.reached,
-  `${name}: notice dismiss target is reachable above the bottom bar ${JSON.stringify(dismissalTarget)}`);
-  const readingBeforeDismiss = await readCount();
-  await page.keyboard.press('Enter');
-  check(await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden
-    && document.activeElement.id === 'home-h') && await readCount() === readingBeforeDismiss,
-  `${name}: keyboard dismissal hides only the notice and focuses Home`);
   if (!viewport.readAbove) {
     console.log(`CHECKED ${name}: Continue reading reached by focus ${JSON.stringify({ read: opened.read, fold: opened.fold })}`);
     return;
