@@ -17,6 +17,7 @@ import { viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 import { descriptionRevisions } from '../scripts/lib/description-revisions.mjs';
 import { loadLibrarySnapshot as loadLiveLibrarySnapshot } from '../scripts/report-order-overlap.mjs';
+import { laterReviewedComparison, laterReviewedIds } from './helpers/current-reading-library.mjs';
 
 const id = 'namor-sub-mariner-reading-order';
 const url = 'https://www.comicbookherald.com/namor-sub-mariner-reading-order/';
@@ -201,10 +202,15 @@ test('Namor binds the include-later relationship review and gap-delta plan appro
     assert.ok(later.relationshipReview.report.comparisons.some((row) => row.orderId === id),
       `${laterId} compares itself with Namor`);
   }
+  // The spotlight batch and Queen in Black came later still, under their own batch review.
+  for (const laterId of laterReviewedIds) {
+    assert.ok(laterReviewedComparison(laterId, id), `${laterId} compares itself with Namor`);
+  }
   const library = await loadLiveLibrarySnapshot();
   assert.deepEqual(report.comparisons.map((row) => row.orderId).sort(),
     library.lists.map((row) => row.id)
-      .filter((peer) => peer !== id && !laterCreatorRunIds.includes(peer)).sort());
+      .filter((peer) => peer !== id && !laterCreatorRunIds.includes(peer)
+        && !laterReviewedIds.includes(peer)).sort());
   const ledgerDir = `scripts/data/cbh-source-ledgers/${id}-identity-correction-v1`;
   const { planDigest, ...plan } = await readJson(`${ledgerDir}/gap-delta-plan.json`);
   assert.equal(planDigest, 'b75c4ee12ce5fe567c45f6f19674fc3e913405fbdc069adeec249649f200b666');

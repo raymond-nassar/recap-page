@@ -2094,13 +2094,13 @@
     "fp": "ffcf7e8ddf1cdadb",
     "head": "return {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2071-2124|0": {
-    "anchor": "src/js/lib/catalog.js:2071-2124",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:2073-2126|0": {
+    "anchor": "src/js/lib/catalog.js:2073-2126",
     "fp": "2993ccc8e75ae0bb",
     "head": "// The shelf placement map deliberately keeps only the first path that reaches a story. This model"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:905-923|0": {
-    "anchor": "src/js/lib/catalog.js:905-923",
+  "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/lib/catalog.js:907-925|0": {
+    "anchor": "src/js/lib/catalog.js:907-925",
     "fp": "c223b522bd950f07",
     "head": "stops.forEach((stop, i) => {"
   },
@@ -5919,8 +5919,8 @@
     "fp": "1e32540f481bdd17",
     "head": "test('every stop is listed on the screen its own link names', () => {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1114-1171|0": {
-    "anchor": "src/js/lib/catalog.js:1114-1171",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-modern-timeline-placement-before-authoring|src/js/lib/catalog.js:1116-1173|0": {
+    "anchor": "src/js/lib/catalog.js:1116-1173",
     "fp": "8b68a90da05965d2",
     "head": "export const MODERN_TIMELINE_CHAPTER_COUNT = 78;"
   },
@@ -5929,9 +5929,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-164|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:25-164",
-    "fp": "090ad76e850583d4",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-198|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:25-198",
+    "fp": "3dc19af25e7a5ae0",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
@@ -6059,13 +6059,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:25447-25584|0": {
-    "anchor": "src/data/catalog.json:25447-25584",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:26998-27135|0": {
+    "anchor": "src/data/catalog.json:26998-27135",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:15606-15657|0": {
-    "anchor": "src/data/curated-lists.json:15606-15657",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:16849-16900|0": {
+    "anchor": "src/data/curated-lists.json:16849-16900",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },
@@ -6089,13 +6089,13 @@
     "fp": "c8626bc672697869",
     "head": "Comic, series and creator details come from"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:225-254|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:225-254",
-    "fp": "22883d716899bf33",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:226-259|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:226-259",
+    "fp": "22dbf5557512b8c4",
     "head": "export function importNewCatalog(input, muInput, items, rows) {"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:421-488|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:421-488",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:426-493|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:426-493",
     "fp": "8ce0d62ef8c0eeb3",
     "head": "export function buildMuModule(input, items, viewerLinks) {"
   },
@@ -6289,8 +6289,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1719|0": {
-    "anchor": "src/js/lib/catalog.js:1719",
+  "docs/UX_FEEDBACK.md|feedback-signals#mcu-prep-labels|src/js/lib/catalog.js:1721|0": {
+    "anchor": "src/js/lib/catalog.js:1721",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6324,8 +6324,8 @@
     "fp": "55a4cabc45fcfd0d",
     "head": "webView.reload()"
   },
-  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1719|0": {
-    "anchor": "src/js/lib/catalog.js:1719",
+  "docs/UX_IMPROVEMENT_PLAN.md|7-mcu-prep-labels|src/js/lib/catalog.js:1721|0": {
+    "anchor": "src/js/lib/catalog.js:1721",
     "fp": "85dd498c3e412622",
     "head": "description: 'Comics to read alongside the Marvel movies and streaming series.',"
   },
@@ -6784,8 +6784,8 @@
     "fp": "2a5f696a4a2adc8e",
     "head": "be a heuristic about significance, and a heuristic about which anchors are worth counting is exactly"
   },
-  "scripts/check-counts.mjs|preamble|scripts/check-publication.mjs:267-271|0": {
-    "anchor": "scripts/check-publication.mjs:267-271",
+  "scripts/check-counts.mjs|preamble|scripts/check-publication.mjs:289-293|0": {
+    "anchor": "scripts/check-publication.mjs:289-293",
     "fp": "36abce5861d613b7",
     "head": "// A file git could not read is not a file that read clean. Read from the index enumerated by"
   },

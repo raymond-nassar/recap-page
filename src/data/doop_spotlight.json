@@ -1,0 +1,1727 @@
+{
+  "id": "doop-spotlight",
+  "name": "Doop",
+  "description": "Doop is a floating green blob who speaks in squiggles and quietly knows everyone's secrets. X-Force opens the journey, then X-Statix, All-New Doop and both X-Cellent series.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/doop-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:49:11.766Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 67,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 17961,
+      "title": "X-Force (1991) #116",
+      "number": "116",
+      "url": "https://www.marvel.com/comics/issue/17961/x-force_1991_116",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2001-07-01T00:00:00+0000",
+      "mu": "2001-07-01T00:00:00+0000",
+      "digitalId": 7732,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/595fb4288a853",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17962,
+      "title": "X-Force (1991) #117",
+      "number": "117",
+      "url": "https://www.marvel.com/comics/issue/17962/x-force_1991_117",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2001-08-01T00:00:00+0000",
+      "digitalId": 7733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/595fbd79820ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17963,
+      "title": "X-Force (1991) #118",
+      "number": "118",
+      "url": "https://www.marvel.com/comics/issue/17963/x-force_1991_118",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2001-09-01T00:00:00+0000",
+      "mu": "2001-09-01T00:00:00+0000",
+      "digitalId": 7734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/595fdaf70ea76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17964,
+      "title": "X-Force (1991) #119",
+      "number": "119",
+      "url": "https://www.marvel.com/comics/issue/17964/x-force_1991_119",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2001-10-01T00:00:00+0000",
+      "mu": "2001-10-01T00:00:00+0000",
+      "digitalId": 7735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/595fe1a596aab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Harris",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17966,
+      "title": "X-Force (1991) #120",
+      "number": "120",
+      "url": "https://www.marvel.com/comics/issue/17966/x-force_1991_120",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2001-11-01T00:00:00+0000",
+      "mu": "2001-11-01T00:00:00+0000",
+      "digitalId": 7736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/595fe323cffc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17967,
+      "title": "X-Force (1991) #121",
+      "number": "121",
+      "url": "https://www.marvel.com/comics/issue/17967/x-force_1991_121",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2001-12-01T00:00:00+0000",
+      "mu": "2001-12-01T00:00:00+0000",
+      "digitalId": 25019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/595fdacc9415e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17968,
+      "title": "X-Force (1991) #122",
+      "number": "122",
+      "url": "https://www.marvel.com/comics/issue/17968/x-force_1991_122",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-01-01T00:00:00+0000",
+      "mu": "2002-01-01T00:00:00+0000",
+      "digitalId": 7738,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/595fe946da94b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17969,
+      "title": "X-Force (1991) #123",
+      "number": "123",
+      "url": "https://www.marvel.com/comics/issue/17969/x-force_1991_123",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-02-01T00:00:00+0000",
+      "mu": "2002-02-01T00:00:00+0000",
+      "digitalId": 7739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/596381beaee3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17970,
+      "title": "X-Force (1991) #124",
+      "number": "124",
+      "url": "https://www.marvel.com/comics/issue/17970/x-force_1991_124",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-03-01T00:00:00+0000",
+      "mu": "2002-03-01T00:00:00+0000",
+      "digitalId": 7740,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5963828dc1d82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Darwyn Cooke",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17971,
+      "title": "X-Force (1991) #125",
+      "number": "125",
+      "url": "https://www.marvel.com/comics/issue/17971/x-force_1991_125",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-04-01T00:00:00+0000",
+      "mu": "2002-04-01T00:00:00+0000",
+      "digitalId": 7741,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/596395280dbde",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17972,
+      "title": "X-Force (1991) #126",
+      "number": "126",
+      "url": "https://www.marvel.com/comics/issue/17972/x-force_1991_126",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-05-01T00:00:00+0000",
+      "mu": "2002-05-01T00:00:00+0000",
+      "digitalId": 7742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/59639fe755e82",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17973,
+      "title": "X-Force (1991) #127",
+      "number": "127",
+      "url": "https://www.marvel.com/comics/issue/17973/x-force_1991_127",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-06-01T00:00:00+0000",
+      "mu": "2002-06-01T00:00:00+0000",
+      "digitalId": 7743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bb69ac39f07a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17974,
+      "title": "X-Force (1991) #128",
+      "number": "128",
+      "url": "https://www.marvel.com/comics/issue/17974/x-force_1991_128",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-07-01T00:00:00+0000",
+      "mu": "2002-07-01T00:00:00+0000",
+      "digitalId": 7744,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5963b12984b9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17975,
+      "title": "X-Force (1991) #129",
+      "number": "129",
+      "url": "https://www.marvel.com/comics/issue/17975/x-force_1991_129",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "2002-08-01T00:00:00+0000",
+      "mu": "2002-08-01T00:00:00+0000",
+      "digitalId": 7745,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/4bb69a9c2fa02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Duncan Fegredo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13405,
+      "title": "X-Statix (2002) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/13405/x-statix_2002_1",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2002-09-01T00:00:00+0000",
+      "mu": "2002-09-01T00:00:00+0000",
+      "digitalId": 2892,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/4bc46d298adcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Darwyn Cooke",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13414,
+      "title": "X-Statix (2002) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/13414/x-statix_2002_2",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2002-10-01T00:00:00+0000",
+      "mu": "2002-10-01T00:00:00+0000",
+      "digitalId": 2903,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5c5481b8a93fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13415,
+      "title": "X-Statix (2002) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/13415/x-statix_2002_3",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2002-11-01T00:00:00+0000",
+      "mu": "2002-11-01T00:00:00+0000",
+      "digitalId": 2911,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5c54b3b532852",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13416,
+      "title": "X-Statix (2002) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/13416/x-statix_2002_4",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2002-12-01T00:00:00+0000",
+      "mu": "2002-12-01T00:00:00+0000",
+      "digitalId": 2912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/5c54b43000747",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13417,
+      "title": "X-Statix (2002) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/13417/x-statix_2002_5",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "mu": "2003-01-01T00:00:00+0000",
+      "digitalId": 2913,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/50/5c54b50be02b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Paul Pope",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13418,
+      "title": "X-Statix (2002) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/13418/x-statix_2002_6",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-02-01T00:00:00+0000",
+      "mu": "2019-10-28T22:41:00+0000",
+      "digitalId": 2914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5c54b592f0f37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 13419,
+      "title": "X-Statix (2002) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/13419/x-statix_2002_7",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-03-01T00:00:00+0000",
+      "mu": "2003-03-01T00:00:00+0000",
+      "digitalId": 2915,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/5c5ae8f3ebda0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13420,
+      "title": "X-Statix (2002) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/13420/x-statix_2002_8",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-04-01T00:00:00+0000",
+      "mu": "2003-04-01T00:00:00+0000",
+      "digitalId": 2916,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5c5afb1e982ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13421,
+      "title": "X-Statix (2002) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/13421/x-statix_2002_9",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-05-01T00:00:00+0000",
+      "mu": "2003-05-01T00:00:00+0000",
+      "digitalId": 2917,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5c5afea0c2347",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13406,
+      "title": "X-Statix (2002) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/13406/x-statix_2002_10",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-06-01T00:00:00+0000",
+      "mu": "2003-06-01T00:00:00+0000",
+      "digitalId": 2893,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bc46d241fa3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Phillip Bond",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13407,
+      "title": "X-Statix (2002) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/13407/x-statix_2002_11",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-08-01T00:00:00+0000",
+      "mu": "2003-08-01T00:00:00+0000",
+      "digitalId": 2894,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4bc46d1e019c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13408,
+      "title": "X-Statix (2002) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/13408/x-statix_2002_12",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2003-09-01T00:00:00+0000",
+      "digitalId": 2895,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/4bc46d18b841a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Phillip Bond",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13409,
+      "title": "X-Statix (2002) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/13409/x-statix_2002_13",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2003-10-01T00:00:00+0000",
+      "digitalId": 2896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/4bc46d1372837",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 13410,
+      "title": "X-Statix (2002) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/13410/x-statix_2002_14",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-11-01T00:00:00+0000",
+      "mu": "2003-11-01T00:00:00+0000",
+      "digitalId": 2897,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5aa050788e554",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jay Bone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13411,
+      "title": "X-Statix (2002) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/13411/x-statix_2002_15",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2003-12-01T00:00:00+0000",
+      "mu": "2003-12-01T00:00:00+0000",
+      "digitalId": 2898,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/4bc46d08b9f5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jay Bone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13412,
+      "title": "X-Statix (2002) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/13412/x-statix_2002_16",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-01-01T00:00:00+0000",
+      "mu": "2004-01-01T00:00:00+0000",
+      "digitalId": 2899,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4bc46d0397bcf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jay Bone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 218,
+      "title": "X-Statix (2002) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/218/x-statix_2002_17",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-02-01T00:00:00+0000",
+      "mu": "2004-02-01T00:00:00+0000",
+      "digitalId": 2900,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/5aa0511e8e450",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 272,
+      "title": "X-Statix (2002) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/272/x-statix_2002_18",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-03-01T00:00:00+0000",
+      "mu": "2004-03-01T00:00:00+0000",
+      "digitalId": 2901,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bc334dbc69b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 213,
+      "title": "X-Statix (2002) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/213/x-statix_2002_19",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-04-01T00:00:00+0000",
+      "mu": "2004-04-01T00:00:00+0000",
+      "digitalId": 2902,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/e0/5aa0510a2abe5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Nick Craine",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 438,
+      "title": "X-Statix (2002) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/438/x-statix_2002_20",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-05-01T00:00:00+0000",
+      "mu": "2004-05-01T00:00:00+0000",
+      "digitalId": 2904,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5aa0509fed559",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Nick Dragotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 477,
+      "title": "X-Statix (2002) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/477/x-statix_2002_21",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-06-01T00:00:00+0000",
+      "mu": "2004-06-01T00:00:00+0000",
+      "digitalId": 2905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/5aa050b07d575",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 508,
+      "title": "X-Statix (2002) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/508/x-statix_2002_22",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-06-01T00:00:00+0000",
+      "mu": "2004-06-01T00:00:00+0000",
+      "digitalId": 2906,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/5aa050ac05ade",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 676,
+      "title": "X-Statix (2002) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/676/x-statix_2002_23",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-07-01T00:00:00+0000",
+      "mu": "2004-07-01T00:00:00+0000",
+      "digitalId": 2907,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5aa050d1e2e37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 747,
+      "title": "X-Statix (2002) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/747/x-statix_2002_24",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-08-01T00:00:00+0000",
+      "mu": "2004-08-01T00:00:00+0000",
+      "digitalId": 2908,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5aa050f9739e4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 578,
+      "title": "X-Statix (2002) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/578/x-statix_2002_25",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-09-01T00:00:00+0000",
+      "mu": "2004-09-01T00:00:00+0000",
+      "digitalId": 2909,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5aa050eb659c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 779,
+      "title": "X-Statix (2002) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/779/x-statix_2002_26",
+      "seriesId": 462,
+      "seriesName": "X-Statix (2002 - 2004)",
+      "onSale": "2004-10-01T00:00:00+0000",
+      "mu": "2004-10-01T00:00:00+0000",
+      "digitalId": 2910,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5aa0523c5e772",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18291,
+      "title": "Wolverine/Doop (2003) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18291/wolverinedoop_2003_1",
+      "seriesId": 3647,
+      "seriesName": "Wolverine/Doop (2003)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2003-07-01T00:00:00+0000",
+      "digitalId": 7669,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5aa7ee2222880",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jay Bone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darwyn Cooke",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18292,
+      "title": "Wolverine/Doop (2003) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18292/wolverinedoop_2003_2",
+      "seriesId": 3647,
+      "seriesName": "Wolverine/Doop (2003)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2003-07-01T00:00:00+0000",
+      "digitalId": 7670,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5aa7faa8b5b9a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jay Bone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Darwyn Cooke",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40086,
+      "title": "Wolverine & the X-Men (2011) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/40086/wolverine_the_x-men_2011_17",
+      "seriesId": 13910,
+      "seriesName": "Wolverine & the X-Men (2011 - 2014)",
+      "onSale": "2012-09-26T00:00:00+0000",
+      "mu": "2013-03-25T00:00:00+0000",
+      "digitalId": 27728,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/40/593eaaacea7fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50169,
+      "title": "All-New Doop (2014) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/50169/all-new_doop_2014_1",
+      "seriesId": 18794,
+      "seriesName": "All-New Doop (2014)",
+      "onSale": "2014-04-09T00:00:00+0000",
+      "mu": "2014-10-06T00:00:00+0000",
+      "digitalId": 33532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/533d6baf842b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50171,
+      "title": "All-New Doop (2014) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/50171/all-new_doop_2014_2",
+      "seriesId": 18794,
+      "seriesName": "All-New Doop (2014)",
+      "onSale": "2014-05-21T00:00:00+0000",
+      "mu": "2014-11-10T00:00:00+0000",
+      "digitalId": 33846,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/536cfa26ce76e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50172,
+      "title": "All-New Doop (2014) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/50172/all-new_doop_2014_3",
+      "seriesId": 18794,
+      "seriesName": "All-New Doop (2014)",
+      "onSale": "2014-06-25T00:00:00+0000",
+      "mu": "2014-12-22T00:00:00+0000",
+      "digitalId": 33876,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5397539eadc4f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50173,
+      "title": "All-New Doop (2014) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/50173/all-new_doop_2014_4",
+      "seriesId": 18794,
+      "seriesName": "All-New Doop (2014)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-19T00:00:00+0000",
+      "digitalId": 34144,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/53c40948b4860",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 50174,
+      "title": "All-New Doop (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/50174/all-new_doop_2014_5",
+      "seriesId": 18794,
+      "seriesName": "All-New Doop (2014)",
+      "onSale": "2014-09-03T00:00:00+0000",
+      "mu": "2015-03-02T00:00:00+0000",
+      "digitalId": 34629,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/53fce2e39c1f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48900,
+      "title": "Wolverine & the X-Men (2014) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/48900/wolverine_the_x-men_2014_5",
+      "seriesId": 18406,
+      "seriesName": "Wolverine & the X-Men (2014)",
+      "onSale": "2014-06-18T00:00:00+0000",
+      "mu": "2014-12-22T00:00:00+0000",
+      "digitalId": 33871,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/53971e3f87c47",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Latour",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48901,
+      "title": "Wolverine & the X-Men (2014) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/48901/wolverine_the_x-men_2014_6",
+      "seriesId": 18406,
+      "seriesName": "Wolverine & the X-Men (2014)",
+      "onSale": "2014-07-23T00:00:00+0000",
+      "mu": "2015-01-26T00:00:00+0000",
+      "digitalId": 34141,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/53c839a61b8d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Latour",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48902,
+      "title": "Wolverine & the X-Men (2014) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/48902/wolverine_the_x-men_2014_7",
+      "seriesId": 18406,
+      "seriesName": "Wolverine & the X-Men (2014)",
+      "onSale": "2014-08-13T00:00:00+0000",
+      "mu": "2015-02-09T00:00:00+0000",
+      "digitalId": 34578,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/53e3ccb8d9e91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Latour",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64886,
+      "title": "Cable (2017) #150",
+      "number": "150",
+      "url": "https://www.marvel.com/comics/issue/64886/cable_2017_150",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2017-10-18T00:00:00+0000",
+      "mu": "2018-04-23T00:00:00+0000",
+      "digitalId": 46047,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/59dfd904d1f90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65060,
+      "title": "Cable (2017) #151",
+      "number": "151",
+      "url": "https://www.marvel.com/comics/issue/65060/cable_2017_151",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46416,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5a0c692ea8e5a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65269,
+      "title": "Cable (2017) #152",
+      "number": "152",
+      "url": "https://www.marvel.com/comics/issue/65269/cable_2017_152",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2017-12-13T00:00:00+0000",
+      "mu": "2018-06-18T00:00:00+0000",
+      "digitalId": 46779,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5a284289ee6f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65450,
+      "title": "Cable (2017) #153",
+      "number": "153",
+      "url": "https://www.marvel.com/comics/issue/65450/cable_2017_153",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2018-01-10T00:00:00+0000",
+      "mu": "2018-07-16T00:00:00+0000",
+      "digitalId": 47036,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/30/5a4fbcc56ddfa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66188,
+      "title": "Cable (2017) #154",
+      "number": "154",
+      "url": "https://www.marvel.com/comics/issue/66188/cable_2017_154",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2018-02-14T00:00:00+0000",
+      "mu": "2018-08-20T00:00:00+0000",
+      "digitalId": 47237,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5a7b4c737a28c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74037,
+      "title": "Giant-Size X-Statix (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74037/giant-size_x-statix_2019_1",
+      "seriesId": 26682,
+      "seriesName": "Giant-Size X-Statix (2019)",
+      "onSale": "2019-07-10T00:00:00+0000",
+      "mu": "2020-01-13T00:00:00+0000",
+      "digitalId": 51926,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/5d1bc30218c26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74086,
+      "title": "X-Cellent (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/74086/x-cellent_2022_1",
+      "seriesId": 26694,
+      "seriesName": "X-Cellent (2022)",
+      "onSale": "2022-02-02T00:00:00+0000",
+      "mu": "2022-05-09T00:00:00+0000",
+      "digitalId": 58664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/64133366b65fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74088,
+      "title": "X-Cellent (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/74088/x-cellent_2022_2",
+      "seriesId": 26694,
+      "seriesName": "X-Cellent (2022)",
+      "onSale": "2022-03-30T00:00:00+0000",
+      "mu": "2022-07-04T00:00:00+0000",
+      "digitalId": 58851,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/6241c6a770f94",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74090,
+      "title": "X-Cellent (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/74090/x-cellent_2022_3",
+      "seriesId": 26694,
+      "seriesName": "X-Cellent (2022)",
+      "onSale": "2022-05-18T00:00:00+0000",
+      "mu": "2022-08-22T00:00:00+0000",
+      "digitalId": 59181,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/627534f9b9789",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74091,
+      "title": "X-Cellent (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/74091/x-cellent_2022_4",
+      "seriesId": 26694,
+      "seriesName": "X-Cellent (2022)",
+      "onSale": "2022-06-29T00:00:00+0000",
+      "mu": "2022-10-03T00:00:00+0000",
+      "digitalId": 59396,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/62b9e0a38a37a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 74092,
+      "title": "X-Cellent (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/74092/x-cellent_2022_5",
+      "seriesId": 26694,
+      "seriesName": "X-Cellent (2022)",
+      "onSale": "2022-07-06T00:00:00+0000",
+      "mu": "2022-10-10T00:00:00+0000",
+      "digitalId": 59657,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/62b9e04e8b1b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103628,
+      "title": "The X-Cellent (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/103628/the_x-cellent_2023_1",
+      "seriesId": 35646,
+      "seriesName": "The X-Cellent (2023)",
+      "onSale": "2023-03-15T00:00:00+0000",
+      "mu": "2023-02-23T13:43:00+0000",
+      "digitalId": 62019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/64090600093a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103629,
+      "title": "The X-Cellent (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/103629/the_x-cellent_2023_2",
+      "seriesId": 35646,
+      "seriesName": "The X-Cellent (2023)",
+      "onSale": "2023-04-19T00:00:00+0000",
+      "mu": "2023-03-31T17:06:00+0000",
+      "digitalId": 62242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/10/643998f145c60",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103630,
+      "title": "The X-Cellent (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/103630/the_x-cellent_2023_3",
+      "seriesId": 35646,
+      "seriesName": "The X-Cellent (2023)",
+      "onSale": "2023-05-24T00:00:00+0000",
+      "mu": "2023-05-05T13:27:00+0000",
+      "digitalId": 62549,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/646b6a2e9f37b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103631,
+      "title": "The X-Cellent (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/103631/the_x-cellent_2023_4",
+      "seriesId": 35646,
+      "seriesName": "The X-Cellent (2023)",
+      "onSale": "2023-06-14T00:00:00+0000",
+      "mu": "2023-06-02T10:10:00+0000",
+      "digitalId": 62799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/648736625b93e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 103632,
+      "title": "The X-Cellent (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/103632/the_x-cellent_2023_5",
+      "seriesId": 35646,
+      "seriesName": "The X-Cellent (2023)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-07-07T12:29:00+0000",
+      "digitalId": 63024,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/64c2900d8f05d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Allred",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter M. Woods",
+          "role": "writer"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

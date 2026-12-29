@@ -1,0 +1,6083 @@
+{
+  "id": "blink-spotlight",
+  "name": "Blink",
+  "description": "Blink can open portals anywhere, and she leads a team that jumps between broken realities. Age of Apocalypse and Exiles come first, then New Mutants, Cable and the newer Exiles series.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/blink-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:49:02.730Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 207,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 13857,
+      "title": "Uncanny X-Men (1963) #316",
+      "number": "316",
+      "url": "https://www.marvel.com/comics/issue/13857/uncanny_x-men_1963_316",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "2012-09-25T00:00:00+0000",
+      "digitalId": 23501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/591227cf80337",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14324,
+      "title": "X-Men (1991) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/14324/x-men_1991_36",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "1994-09-01T00:00:00+0000",
+      "digitalId": 23499,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/664b514a530dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13858,
+      "title": "Uncanny X-Men (1963) #317",
+      "number": "317",
+      "url": "https://www.marvel.com/comics/issue/13858/uncanny_x-men_1963_317",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1994-10-01T00:00:00+0000",
+      "mu": "2012-09-25T00:00:00+0000",
+      "digitalId": 23502,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/03/5913157c211d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14325,
+      "title": "X-Men (1991) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/14325/x-men_1991_37",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-10-01T00:00:00+0000",
+      "mu": "2015-05-26T13:02:24+0000",
+      "digitalId": 23500,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5b980992a98ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12182,
+      "title": "X-Factor (1986) #106",
+      "number": "106",
+      "url": "https://www.marvel.com/comics/issue/12182/x-factor_1986_106",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "1994-09-01T00:00:00+0000",
+      "digitalId": 42020,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5ab3f7b3b647d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Kerry Gammill",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Todd Dezago",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18003,
+      "title": "X-Force (1991) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/18003/x-force_1991_38",
+      "seriesId": 3633,
+      "seriesName": "X-Force (1991 - 2004)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "1994-09-01T00:00:00+0000",
+      "digitalId": 42028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5bae418525af1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8668,
+      "title": "Excalibur (1988) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/8668/excalibur_1988_82",
+      "seriesId": 2011,
+      "seriesName": "Excalibur (1988 - 1998)",
+      "onSale": "1994-10-01T00:00:00+0000",
+      "mu": "1994-10-01T00:00:00+0000",
+      "digitalId": 42008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/5caf57bac407a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Floyd",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "W.C. Carani",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Todd Dezago",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14209,
+      "title": "Wolverine (1988) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/14209/wolverine_1988_85",
+      "seriesId": 2262,
+      "seriesName": "Wolverine (1988 - 2003)",
+      "onSale": "1994-09-01T00:00:00+0000",
+      "mu": "1994-09-01T00:00:00+0000",
+      "digitalId": 43102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/59a4854a99b8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Farmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7389,
+      "title": "Cable (1993) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/7389/cable_1993_16",
+      "seriesId": 1995,
+      "seriesName": "Cable (1993 - 2002)",
+      "onSale": "1994-10-01T00:00:00+0000",
+      "mu": "1994-10-01T00:00:00+0000",
+      "digitalId": 34950,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/40/5b1e8abdb6d6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matthew Banning",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14326,
+      "title": "X-Men (1991) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/14326/x-men_1991_38",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "1994-11-01T00:00:00+0000",
+      "digitalId": 33245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b1056e7c6b73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12184,
+      "title": "X-Factor (1986) #108",
+      "number": "108",
+      "url": "https://www.marvel.com/comics/issue/12184/x-factor_1986_108",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "1994-11-01T00:00:00+0000",
+      "digitalId": 33243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/586515ddd3d44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Todd Dezago",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13860,
+      "title": "Uncanny X-Men (1963) #319",
+      "number": "319",
+      "url": "https://www.marvel.com/comics/issue/13860/uncanny_x-men_1963_319",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "2013-08-12T10:48:18+0000",
+      "digitalId": 30446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/59132c67b2c90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14327,
+      "title": "X-Men (1991) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/14327/x-men_1991_39",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "1994-12-01T00:00:00+0000",
+      "digitalId": 33246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5b105994e2d97",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91781,
+      "title": "X-Men Legends (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/91781/x-men_legends_2021_1",
+      "seriesId": 31393,
+      "seriesName": "X-Men Legends (2021 - 2022)",
+      "onSale": "2021-02-17T00:00:00+0000",
+      "mu": "2021-05-24T00:00:00+0000",
+      "digitalId": 56191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/6026d16e53203",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adelso Corona",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91782,
+      "title": "X-Men Legends (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/91782/x-men_legends_2021_2",
+      "seriesId": 31393,
+      "seriesName": "X-Men Legends (2021 - 2022)",
+      "onSale": "2021-03-31T00:00:00+0000",
+      "mu": "2021-07-05T00:00:00+0000",
+      "digitalId": 56469,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/605cee2638f9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adelso Corona",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12185,
+      "title": "X-Factor (1986) #109",
+      "number": "109",
+      "url": "https://www.marvel.com/comics/issue/12185/x-factor_1986_109",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "1994-12-01T00:00:00+0000",
+      "digitalId": 33244,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/586516b732193",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Todd Dezago",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13861,
+      "title": "Uncanny X-Men (1963) #320",
+      "number": "320",
+      "url": "https://www.marvel.com/comics/issue/13861/uncanny_x-men_1963_320",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "2013-08-12T10:50:00+0000",
+      "digitalId": 30448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/59133580df95e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14329,
+      "title": "X-Men (1991) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/14329/x-men_1991_40",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "1995-01-01T00:00:00+0000",
+      "digitalId": 33247,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b105db3e19c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13862,
+      "title": "Uncanny X-Men (1963) #321",
+      "number": "321",
+      "url": "https://www.marvel.com/comics/issue/13862/uncanny_x-men_1963_321",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2013-08-12T10:51:59+0000",
+      "digitalId": 30449,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5111512c03575",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14330,
+      "title": "X-Men (1991) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/14330/x-men_1991_41",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5b1140bfb2c7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7394,
+      "title": "Cable (1993) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/7394/cable_1993_20",
+      "seriesId": 1995,
+      "seriesName": "Cable (1993 - 2002)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33230,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/56e2e79e4da63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "W.C. Carani",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18172,
+      "title": "X-Men Chronicles (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1",
+      "seriesId": 3640,
+      "seriesName": "X-Men Chronicles (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/595fdbbb12d86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18797,
+      "title": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18797/tales_from_the_age_of_apocalypse_sinster_bloodlines_1997_1",
+      "seriesId": 3676,
+      "seriesName": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997)",
+      "onSale": "1997-12-01T00:00:00+0000",
+      "mu": "1997-12-01T00:00:00+0000",
+      "digitalId": 7090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/63d06b155b61a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Napolitano",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian K. Vaughan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18796,
+      "title": "Tales from the Age of Apocalyspse: By the Light (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18796/tales_from_the_age_of_apocalyspse_by_the_light_1996_1",
+      "seriesId": 3675,
+      "seriesName": "Tales from the Age of Apocalyspse: By the Light (1996)",
+      "onSale": "1996-12-10T00:00:00+0000",
+      "mu": "2010-06-30T00:00:00+0000",
+      "digitalId": 7089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5b772a256069c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Joe Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Ralph Macchio",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18173,
+      "title": "X-Men Chronicles (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2",
+      "seriesId": 3640,
+      "seriesName": "X-Men Chronicles (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/51e708e26075e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Moncuse",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17870,
+      "title": "Blink (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17870/blink_2001_1",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-01-10T00:00:00+0000",
+      "mu": "2001-01-10T00:00:00+0000",
+      "digitalId": 5330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/4bb6e21104163",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tyson Mcadoo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17871,
+      "title": "Blink (2001) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17871/blink_2001_2",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-02-14T00:00:00+0000",
+      "mu": "2001-02-14T00:00:00+0000",
+      "digitalId": 5331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/4bb6e20b7f63c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tyson Mcadoo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17872,
+      "title": "Blink (2001) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17872/blink_2001_3",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-03-07T00:00:00+0000",
+      "mu": "2001-03-07T00:00:00+0000",
+      "digitalId": 5332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/4bb6e20628316",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17873,
+      "title": "Blink (2001) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17873/blink_2001_4",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-04-11T00:00:00+0000",
+      "mu": "2001-04-11T00:00:00+0000",
+      "digitalId": 5333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bb6e041eeb88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Ketcham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tyson Mcadoo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12386,
+      "title": "X-Men: Alpha (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12386/x-men_alpha_1995_1",
+      "seriesId": 2104,
+      "seriesName": "X-Men: Alpha (1995)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3112,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/599b1cf83439a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17735,
+      "title": "Astonishing X-Men (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17735/astonishing_x-men_1995_1",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/58f60d98d95f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18253,
+      "title": "X-Calibre (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18253/x-calibre_1995_1",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5adde7028774e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16077,
+      "title": "Gambit and the X-Ternals (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16077/gambit_and_the_x-ternals_1995_1",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 3909,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5adde1a0603a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20038,
+      "title": "Generation Next (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20038/generation_next_1995_1",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 6002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5d38bc819ff4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18099,
+      "title": "Weapon X (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18099/weapon_x_1995_1",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7509,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/59440c555b02c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Warner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17731,
+      "title": "Amazing X-Men (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17731/amazing_x-men_1995_1",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb7f1c4a261e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20044,
+      "title": "Factor X (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20044/factor_x_1995_1",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5850,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/5adddc16a6b8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18177,
+      "title": "X-Man (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18177/x-man_1995_1",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 9962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/59663c1bb6136",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17732,
+      "title": "Amazing X-Men (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17732/amazing_x-men_1995_2",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb7ea5f133c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20045,
+      "title": "Factor X (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20045/factor_x_1995_2",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5851,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/5addde2004be4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18100,
+      "title": "Weapon X (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18100/weapon_x_1995_2",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7521,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/59440e3f0da1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16078,
+      "title": "Gambit and the X-Ternals (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16078/gambit_and_the_x-ternals_1995_2",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5999,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5adde23ce1432",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Christian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18254,
+      "title": "X-Calibre (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18254/x-calibre_1995_2",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4bb7995446d81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Edde Wagner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Renato Arlem",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20039,
+      "title": "Generation Next (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20039/generation_next_1995_2",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 6003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d39a82a562b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17736,
+      "title": "Astonishing X-Men (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17736/astonishing_x-men_1995_2",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58f6144d1efa9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18188,
+      "title": "X-Man (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18188/x-man_1995_2",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/59663f12bd361",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17701,
+      "title": "Age of Apocalypse: The Chosen (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17701/age_of_apocalypse_the_chosen_1995_1",
+      "seriesId": 3614,
+      "seriesName": "Age of Apocalypse: The Chosen (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 4912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/56af9db525ad0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Pascoe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sergio Melia-Borras",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Val Semeiks",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20046,
+      "title": "Factor X (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20046/factor_x_1995_3",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5852,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/5adddfa73ed68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 17737,
+      "title": "Astonishing X-Men (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17737/astonishing_x-men_1995_3",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/58f6167e528a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17733,
+      "title": "Amazing X-Men (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17733/amazing_x-men_1995_3",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bb7ea521c5ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18255,
+      "title": "X-Calibre (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18255/x-calibre_1995_3",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7714,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5adde8e89cffa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16079,
+      "title": "Gambit and the X-Ternals (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/16079/gambit_and_the_x-ternals_1995_3",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 6000,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5adde5e2c80fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20040,
+      "title": "Generation Next (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20040/generation_next_1995_3",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 6004,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5d39ad3cf042d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18199,
+      "title": "X-Man (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18199/x-man_1995_3",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5966408423a2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18101,
+      "title": "Weapon X (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18101/weapon_x_1995_3",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/594422a72f8e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18165,
+      "title": "X-Universe (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18165/x-universe_1995_1",
+      "seriesId": 3638,
+      "seriesName": "X-Universe (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5adde9d022e83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18256,
+      "title": "X-Calibre (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18256/x-calibre_1995_4",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5adde94ee2a4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rosas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20041,
+      "title": "Generation Next (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20041/generation_next_1995_4",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 6005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5d39b6c865d53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17738,
+      "title": "Astonishing X-Men (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17738/astonishing_x-men_1995_4",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 5109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/58f618ea1ef3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18210,
+      "title": "X-Man (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18210/x-man_1995_4",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/596642bec04fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20047,
+      "title": "Factor X (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20047/factor_x_1995_4",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5adde085048cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18102,
+      "title": "Weapon X (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18102/weapon_x_1995_4",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/594424ce19e9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18166,
+      "title": "X-Universe (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18166/x-universe_1995_2",
+      "seriesId": 3638,
+      "seriesName": "X-Universe (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5addea2e48696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16080,
+      "title": "Gambit and the X-Ternals (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/16080/gambit_and_the_x-ternals_1995_4",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 6001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5adde69032d3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17734,
+      "title": "Amazing X-Men (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17734/amazing_x-men_1995_4",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 5059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bb7ea45b846b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12370,
+      "title": "X-MEN OMEGA 1 (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12370/x-men_omega_1_1995_1",
+      "seriesId": 2101,
+      "seriesName": "X-MEN OMEGA 1 (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 3113,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51e6fca118f42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1741,
+      "title": "X-Men: Age of Apocalypse (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/1741/x-men_age_of_apocalypse_2005_1",
+      "seriesId": 798,
+      "seriesName": "X-Men: Age of Apocalypse (2005)",
+      "onSale": "2005-03-02T00:00:00+0000",
+      "mu": "2005-03-02T00:00:00+0000",
+      "digitalId": 2849,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/595e9e7351af9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Akira Yoshida",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4673,
+      "title": "Exiles (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/4673/exiles_2001_1",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-06-06T00:00:00+0000",
+      "mu": "2001-06-06T00:00:00+0000",
+      "digitalId": 592,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/4bc37e0080808",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 16260,
+      "title": "Exiles (2001) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16260/exiles_2001_2",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-07-04T00:00:00+0000",
+      "mu": "2001-07-04T00:00:00+0000",
+      "digitalId": 4004,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/4bc35d8366408",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16271,
+      "title": "Exiles (2001) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/16271/exiles_2001_3",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-08-01T00:00:00+0000",
+      "mu": "2001-08-01T00:00:00+0000",
+      "digitalId": 4005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5d4468522d49a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16282,
+      "title": "Exiles (2001) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/16282/exiles_2001_4",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-09-05T00:00:00+0000",
+      "mu": "2001-09-05T00:00:00+0000",
+      "digitalId": 4006,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5d446e4be74a2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jimmy Palmiotti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4876,
+      "title": "Exiles (2001) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/4876/exiles_2001_5",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-10-03T00:00:00+0000",
+      "mu": "2001-10-03T00:00:00+0000",
+      "digitalId": 719,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/4bc37f6ea5a39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16304,
+      "title": "Exiles (2001) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/16304/exiles_2001_6",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-11-07T00:00:00+0000",
+      "mu": "2001-11-07T00:00:00+0000",
+      "digitalId": 4007,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5d4491205a5c8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Calafiore",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16315,
+      "title": "Exiles (2001) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/16315/exiles_2001_7",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2001-12-05T00:00:00+0000",
+      "mu": "2001-12-05T00:00:00+0000",
+      "digitalId": 4008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/5d44966041570",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16326,
+      "title": "Exiles (2001) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/16326/exiles_2001_8",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-01-02T00:00:00+0000",
+      "mu": "2002-01-02T00:00:00+0000",
+      "digitalId": 4009,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5d482b7ab0f8c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16327,
+      "title": "Exiles (2001) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/16327/exiles_2001_9",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-02-06T00:00:00+0000",
+      "mu": "2002-02-06T00:00:00+0000",
+      "digitalId": 4010,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5d482c34018f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16250,
+      "title": "Exiles (2001) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/16250/exiles_2001_10",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-02-20T00:00:00+0000",
+      "mu": "2002-02-20T00:00:00+0000",
+      "digitalId": 4011,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5d48339b3db62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16251,
+      "title": "Exiles (2001) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/16251/exiles_2001_11",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-03-06T00:00:00+0000",
+      "mu": "2002-03-06T00:00:00+0000",
+      "digitalId": 4012,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/5d483a00c36c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Calafiore",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4877,
+      "title": "Exiles (2001) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/4877/exiles_2001_12",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-04-03T00:00:00+0000",
+      "mu": "2002-04-03T00:00:00+0000",
+      "digitalId": 720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5d484dc0e63f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16253,
+      "title": "Exiles (2001) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/16253/exiles_2001_13",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-05-01T00:00:00+0000",
+      "mu": "2002-05-01T00:00:00+0000",
+      "digitalId": 4013,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/5d48519c9983c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16254,
+      "title": "Exiles (2001) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/16254/exiles_2001_14",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-06-05T00:00:00+0000",
+      "mu": "2002-06-05T00:00:00+0000",
+      "digitalId": 4014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5d485236c8b1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16255,
+      "title": "Exiles (2001) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/16255/exiles_2001_15",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-07-03T00:00:00+0000",
+      "mu": "2002-07-03T00:00:00+0000",
+      "digitalId": 4015,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5d4853253baf3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jon Holdredge",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18145,
+      "title": "X-Men Unlimited (1993) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/18145/x-men_unlimited_1993_41",
+      "seriesId": 3637,
+      "seriesName": "X-Men Unlimited (1993 - 2003)",
+      "onSale": "2003-02-05T00:00:00+0000",
+      "mu": "2003-02-05T00:00:00+0000",
+      "digitalId": 7804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bb7b1bf75a4b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Seung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Neil Googe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Skottie Young",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Austen",
+          "role": "writer"
+        },
+        {
+          "name": "Jamie Delano",
+          "role": "writer"
+        },
+        {
+          "name": "Michael Allred",
+          "role": "writer"
+        },
+        {
+          "name": "Nick Derington",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16256,
+      "title": "Exiles (2001) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/16256/exiles_2001_16",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-08-07T00:00:00+0000",
+      "mu": "2002-08-07T00:00:00+0000",
+      "digitalId": 4016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5d485f6433dd9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Calafiore",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16257,
+      "title": "Exiles (2001) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/16257/exiles_2001_17",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-09-04T00:00:00+0000",
+      "mu": "2002-09-04T00:00:00+0000",
+      "digitalId": 4017,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5d4876fb32a03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Eric Cannon",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Calafiore",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16258,
+      "title": "Exiles (2001) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/16258/exiles_2001_18",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-10-02T00:00:00+0000",
+      "mu": "2002-10-02T00:00:00+0000",
+      "digitalId": 4018,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5d487e934247a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16259,
+      "title": "Exiles (2001) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/16259/exiles_2001_19",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-11-06T00:00:00+0000",
+      "mu": "2002-11-06T00:00:00+0000",
+      "digitalId": 4019,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/5d4887d7957c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 4878,
+      "title": "Exiles (2001) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/4878/exiles_2001_20",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2002-12-04T00:00:00+0000",
+      "mu": "2002-12-04T00:00:00+0000",
+      "digitalId": 721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5d49805c47875",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16262,
+      "title": "Exiles (2001) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/16262/exiles_2001_21",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "mu": "2003-01-01T00:00:00+0000",
+      "digitalId": 4020,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5d4979c29ccbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16263,
+      "title": "Exiles (2001) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/16263/exiles_2001_22",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-02-05T00:00:00+0000",
+      "mu": "2003-02-05T00:00:00+0000",
+      "digitalId": 4021,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/5d498664e7b79",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16264,
+      "title": "Exiles (2001) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/16264/exiles_2001_23",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-03-05T00:00:00+0000",
+      "mu": "2003-03-05T00:00:00+0000",
+      "digitalId": 4022,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5d49963fd129c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16265,
+      "title": "Exiles (2001) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/16265/exiles_2001_24",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-03-26T00:00:00+0000",
+      "mu": "2003-03-26T00:00:00+0000",
+      "digitalId": 4023,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5d4997a924a6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16266,
+      "title": "Exiles (2001) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/16266/exiles_2001_25",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-04-09T00:00:00+0000",
+      "mu": "2003-04-09T00:00:00+0000",
+      "digitalId": 4024,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5d49a0f4518f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 4879,
+      "title": "Exiles (2001) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/4879/exiles_2001_26",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2003-07-01T00:00:00+0000",
+      "digitalId": 722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/5d49a7ffa7dcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Austen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16268,
+      "title": "Exiles (2001) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/16268/exiles_2001_27",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2003-07-01T00:00:00+0000",
+      "digitalId": 4025,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5d49a91d22b3f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Austen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16269,
+      "title": "Exiles (2001) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/16269/exiles_2001_28",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-08-01T00:00:00+0000",
+      "mu": "2003-08-01T00:00:00+0000",
+      "digitalId": 4026,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/04/5d49a99eeabd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Austen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16270,
+      "title": "Exiles (2001) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/16270/exiles_2001_29",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2003-09-01T00:00:00+0000",
+      "digitalId": 4027,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/60/5d49ab0a0e0a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rich Perrotta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Austen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16272,
+      "title": "Exiles (2001) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/16272/exiles_2001_30",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2003-09-01T00:00:00+0000",
+      "digitalId": 4028,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5d49abe156493",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Morales",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Austen",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 4881,
+      "title": "Exiles (2001) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/4881/exiles_2001_31",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2003-10-01T00:00:00+0000",
+      "digitalId": 724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/03/5d51c08349436",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16274,
+      "title": "Exiles (2001) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/16274/exiles_2001_32",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2003-10-01T00:00:00+0000",
+      "digitalId": 4029,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/4bc36c2de2539",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16275,
+      "title": "Exiles (2001) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/16275/exiles_2001_33",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-11-01T00:00:00+0000",
+      "mu": "2003-11-01T00:00:00+0000",
+      "digitalId": 4030,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4bc36c32c4c89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 16276,
+      "title": "Exiles (2001) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/16276/exiles_2001_34",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-11-01T00:00:00+0000",
+      "mu": "2003-11-01T00:00:00+0000",
+      "digitalId": 4031,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/4bc36c37caaee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 354,
+      "title": "Exiles (2001) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/354/exiles_2001_35",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-12-01T00:00:00+0000",
+      "mu": "2003-12-01T00:00:00+0000",
+      "digitalId": 3304,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/57ead4e3670d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 313,
+      "title": "Exiles (2001) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/313/exiles_2001_36",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2003-12-01T00:00:00+0000",
+      "mu": "2003-12-01T00:00:00+0000",
+      "digitalId": 3305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/55f1ebd14a4d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 345,
+      "title": "Exiles (2001) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/345/exiles_2001_37",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-01-01T00:00:00+0000",
+      "mu": "2004-01-01T00:00:00+0000",
+      "digitalId": 3306,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/57ead575e525b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 366,
+      "title": "Exiles (2001) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/366/exiles_2001_38",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-02-01T00:00:00+0000",
+      "mu": "2004-02-01T00:00:00+0000",
+      "digitalId": 1807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/57ead506c2231",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 282,
+      "title": "Exiles (2001) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/282/exiles_2001_40",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-03-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 3308,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/57ead58646313",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mizuki Sakakibara",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 330,
+      "title": "Exiles (2001) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/330/exiles_2001_42",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-04-01T00:00:00+0000",
+      "mu": "2004-04-01T00:00:00+0000",
+      "digitalId": 3310,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/57ead543ced2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 386,
+      "title": "Exiles (2001) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/386/exiles_2001_43",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-04-01T00:00:00+0000",
+      "mu": "2004-04-01T00:00:00+0000",
+      "digitalId": 3311,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/57ead5092b10b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 221,
+      "title": "Exiles (2001) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/221/exiles_2001_44",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-05-01T00:00:00+0000",
+      "mu": "2004-05-01T00:00:00+0000",
+      "digitalId": 3312,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/57eada06b928f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 454,
+      "title": "Exiles (2001) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/454/exiles_2001_45",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-06-01T00:00:00+0000",
+      "mu": "2004-06-01T00:00:00+0000",
+      "digitalId": 3313,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/57eada22881eb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 618,
+      "title": "Exiles (2001) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/618/exiles_2001_46",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-06-16T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 1808,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5d55a1a456cee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mizuki Sakakibara",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 649,
+      "title": "Exiles (2001) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/649/exiles_2001_47",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-07-01T00:00:00+0000",
+      "mu": "2004-07-01T00:00:00+0000",
+      "digitalId": 3314,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/57ead9f1bd7e6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 679,
+      "title": "Exiles (2001) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/679/exiles_2001_48",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-08-01T00:00:00+0000",
+      "mu": "2004-08-01T00:00:00+0000",
+      "digitalId": 3315,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/57ead52e2abbe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 606,
+      "title": "Exiles (2001) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/606/exiles_2001_49",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-09-01T00:00:00+0000",
+      "mu": "2004-09-01T00:00:00+0000",
+      "digitalId": 3316,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/57eadc8668fea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 562,
+      "title": "Exiles (2001) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/562/exiles_2001_50",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-10-01T00:00:00+0000",
+      "mu": "2004-10-01T00:00:00+0000",
+      "digitalId": 3317,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/57ead54b98c06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 729,
+      "title": "Exiles (2001) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/729/exiles_2001_51",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-10-01T00:00:00+0000",
+      "mu": "2004-10-01T00:00:00+0000",
+      "digitalId": 3318,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/57ead59d16e81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 800,
+      "title": "Exiles (2001) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/800/exiles_2001_52",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-11-01T00:00:00+0000",
+      "mu": "2004-11-01T00:00:00+0000",
+      "digitalId": 4106,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5d56ca2341384",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 874,
+      "title": "Exiles (2001) #53",
+      "number": "53",
+      "url": "https://www.marvel.com/comics/issue/874/exiles_2001_53",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2004-12-01T00:00:00+0000",
+      "mu": "2004-12-01T00:00:00+0000",
+      "digitalId": 3319,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/57eadcc34d207",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 8,
+      "title": "Exiles (2001) #54",
+      "number": "54",
+      "url": "https://www.marvel.com/comics/issue/8/exiles_2001_54",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-01-01T00:00:00+0000",
+      "mu": "2005-01-01T00:00:00+0000",
+      "digitalId": 3320,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/57eada6a70e8c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1410,
+      "title": "Exiles (2001) #55",
+      "number": "55",
+      "url": "https://www.marvel.com/comics/issue/1410/exiles_2001_55",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-02-01T00:00:00+0000",
+      "mu": "2005-02-01T00:00:00+0000",
+      "digitalId": 3321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/57eadc9d37e6b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1411,
+      "title": "Exiles (2001) #56",
+      "number": "56",
+      "url": "https://www.marvel.com/comics/issue/1411/exiles_2001_56",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-02-01T00:00:00+0000",
+      "mu": "2005-02-01T00:00:00+0000",
+      "digitalId": 3322,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/57ead8df4343c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1412,
+      "title": "Exiles (2001) #57",
+      "number": "57",
+      "url": "https://www.marvel.com/comics/issue/1412/exiles_2001_57",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-02-01T00:00:00+0000",
+      "mu": "2005-02-01T00:00:00+0000",
+      "digitalId": 3323,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/57ead8cd6b15e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1526,
+      "title": "Exiles (2001) #58",
+      "number": "58",
+      "url": "https://www.marvel.com/comics/issue/1526/exiles_2001_58",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-03-01T00:00:00+0000",
+      "mu": "2005-03-01T00:00:00+0000",
+      "digitalId": 1809,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5d5712d8c6aa0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 4889,
+      "title": "Exiles (2001) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/4889/exiles_2001_59",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-04-01T00:00:00+0000",
+      "mu": "2005-04-01T00:00:00+0000",
+      "digitalId": 735,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5d5ab22427772",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1716,
+      "title": "Exiles (2001) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/1716/exiles_2001_60",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-04-06T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 1810,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5d5ab3fbc0d09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Calafiore",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 1717,
+      "title": "Exiles (2001) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/1717/exiles_2001_61",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-04-13T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 1811,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/57ead8ac35ad7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Calafiore",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 1826,
+      "title": "Exiles (2001) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/1826/exiles_2001_62",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-06-01T00:00:00+0000",
+      "mu": "2005-06-01T00:00:00+0000",
+      "digitalId": 1812,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5d5ac504a5598",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 1860,
+      "title": "Exiles (2001) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/1860/exiles_2001_63",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-06-08T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 1813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/5d5ace4bbd63b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Calafiore",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 1982,
+      "title": "Exiles (2001) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/1982/exiles_2001_64",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-07-01T00:00:00+0000",
+      "mu": "2005-07-01T00:00:00+0000",
+      "digitalId": 1814,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5d5ad569450d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2085,
+      "title": "Exiles (2001) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/2085/exiles_2001_65",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-08-01T00:00:00+0000",
+      "mu": "2005-08-01T00:00:00+0000",
+      "digitalId": 1815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5d5aea2519d93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2195,
+      "title": "Exiles (2001) #66",
+      "number": "66",
+      "url": "https://www.marvel.com/comics/issue/2195/exiles_2001_66",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-08-10T00:00:00+0000",
+      "mu": "2007-04-01T00:00:00+0000",
+      "digitalId": 1816,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/5d5af2aa9ad62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Calafiore",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 2196,
+      "title": "Exiles (2001) #67",
+      "number": "67",
+      "url": "https://www.marvel.com/comics/issue/2196/exiles_2001_67",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-08-24T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 1817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5d5af91f74f91",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Calafiore",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 2310,
+      "title": "Exiles (2001) #68",
+      "number": "68",
+      "url": "https://www.marvel.com/comics/issue/2310/exiles_2001_68",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-08-31T00:00:00+0000",
+      "mu": "2008-09-17T00:00:00+0000",
+      "digitalId": 1818,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/20/5d5affeaa91da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Mckenna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jim Calafiore",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 2819,
+      "title": "Exiles (2001) #69",
+      "number": "69",
+      "url": "https://www.marvel.com/comics/issue/2819/exiles_2001_69",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-09-07T00:00:00+0000",
+      "mu": "2005-09-07T00:00:00+0000",
+      "digitalId": 1819,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/5d5bece07fa29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 2456,
+      "title": "Exiles (2001) #70",
+      "number": "70",
+      "url": "https://www.marvel.com/comics/issue/2456/exiles_2001_70",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-09-21T00:00:00+0000",
+      "mu": "2005-09-21T00:00:00+0000",
+      "digitalId": 1820,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/70/5d5befbbaa678",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 2457,
+      "title": "Exiles (2001) #71",
+      "number": "71",
+      "url": "https://www.marvel.com/comics/issue/2457/exiles_2001_71",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-10-12T00:00:00+0000",
+      "mu": "2005-10-12T00:00:00+0000",
+      "digitalId": 1821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5d5d40c8e22d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3023,
+      "title": "Exiles (2001) #72",
+      "number": "72",
+      "url": "https://www.marvel.com/comics/issue/3023/exiles_2001_72",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-11-09T00:00:00+0000",
+      "mu": "2005-11-09T00:00:00+0000",
+      "digitalId": 1211,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5d5d3dde29275",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3067,
+      "title": "Exiles (2001) #73",
+      "number": "73",
+      "url": "https://www.marvel.com/comics/issue/3067/exiles_2001_73",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-11-30T00:00:00+0000",
+      "mu": "2005-11-30T00:00:00+0000",
+      "digitalId": 1822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5d5d6b575cf51",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3166,
+      "title": "Exiles (2001) #74",
+      "number": "74",
+      "url": "https://www.marvel.com/comics/issue/3166/exiles_2001_74",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2005-12-18T00:00:00+0000",
+      "mu": "2005-12-18T00:00:00+0000",
+      "digitalId": 1823,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5d5d8dcb64aaf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3378,
+      "title": "Exiles (2001) #75",
+      "number": "75",
+      "url": "https://www.marvel.com/comics/issue/3378/exiles_2001_75",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-01-11T00:00:00+0000",
+      "mu": "2006-01-11T00:00:00+0000",
+      "digitalId": 5834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/5d5d8ea7bbb63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3379,
+      "title": "Exiles (2001) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/3379/exiles_2001_76",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2006-01-25T00:00:00+0000",
+      "digitalId": 5835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5d5d9a53a3c35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3498,
+      "title": "Exiles (2001) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/3498/exiles_2001_77",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-02-22T00:00:00+0000",
+      "mu": "2006-02-22T00:00:00+0000",
+      "digitalId": 5836,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/60/5d5da2460b11b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3902,
+      "title": "Exiles (2001) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/3902/exiles_2001_78",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 5837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5d5da8f36262d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4034,
+      "title": "Exiles (2001) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/4034/exiles_2001_79",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-04-12T00:00:00+0000",
+      "mu": "2006-04-12T00:00:00+0000",
+      "digitalId": 5838,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5d5e9145d45d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4148,
+      "title": "Exiles (2001) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/4148/exiles_2001_80",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-05-03T00:00:00+0000",
+      "mu": "2006-05-03T00:00:00+0000",
+      "digitalId": 5839,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/50/5d5eb7a8a3cce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4149,
+      "title": "Exiles (2001) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/4149/exiles_2001_81",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-05-24T00:00:00+0000",
+      "mu": "2006-05-24T00:00:00+0000",
+      "digitalId": 5840,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5d5ec5e945276",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4258,
+      "title": "Exiles (2001) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/4258/exiles_2001_82",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-06-14T00:00:00+0000",
+      "mu": "2006-06-14T00:00:00+0000",
+      "digitalId": 5841,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5d5ec7624dc08",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4259,
+      "title": "Exiles (2001) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/4259/exiles_2001_83",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "mu": "2006-06-28T00:00:00+0000",
+      "digitalId": 5842,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5d5ef48ed3c18",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4418,
+      "title": "Exiles (2001) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/4418/exiles_2001_84",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "mu": "2006-07-26T00:00:00+0000",
+      "digitalId": 2974,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5d5ef793c0fa3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4805,
+      "title": "Exiles (2001) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/4805/exiles_2001_85",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-08-23T00:00:00+0000",
+      "mu": "2006-08-23T00:00:00+0000",
+      "digitalId": 5844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5d600622cea5d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5093,
+      "title": "Exiles (2001) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/5093/exiles_2001_86",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-09-20T00:00:00+0000",
+      "mu": "2006-09-20T00:00:00+0000",
+      "digitalId": 5845,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/57ead6986e881",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5244,
+      "title": "Exiles (2001) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/5244/exiles_2001_87",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-10-25T00:00:00+0000",
+      "mu": "2006-10-25T00:00:00+0000",
+      "digitalId": 5846,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/57ead768bf214",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5546,
+      "title": "Exiles (2001) #88",
+      "number": "88",
+      "url": "https://www.marvel.com/comics/issue/5546/exiles_2001_88",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-11-22T00:00:00+0000",
+      "mu": "2006-11-22T00:00:00+0000",
+      "digitalId": 5847,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/57ead64a91a2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5668,
+      "title": "Exiles (2001) #89",
+      "number": "89",
+      "url": "https://www.marvel.com/comics/issue/5668/exiles_2001_89",
+      "seriesId": 479,
+      "seriesName": "Exiles (2001 - 2008)",
+      "onSale": "2006-12-27T00:00:00+0000",
+      "mu": "2006-12-27T00:00:00+0000",
+      "digitalId": 5848,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/57ead66a0bf5c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 17659,
+      "title": "EXILES: DAYS OF THEN AND NOW 1 (2008) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17659/exiles_days_of_then_and_now_1_2008_1",
+      "seriesId": 3420,
+      "seriesName": "EXILES: DAYS OF THEN AND NOW 1 (2008)",
+      "onSale": "2008-01-02T00:00:00+0000",
+      "mu": "2008-01-02T00:00:00+0000",
+      "digitalId": 10706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/576c4d6030313",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Koblish",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Vicente Cifuentes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Zach Howard",
+          "role": "cover artist"
+        },
+        {
+          "name": "Arnold Pander",
+          "role": "penciler"
+        },
+        {
+          "name": "Carlos Ferreira",
+          "role": "penciler"
+        },
+        {
+          "name": "Mario Gully",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Azaceta",
+          "role": "penciler"
+        },
+        {
+          "name": "Wayne Nichols",
+          "role": "penciler"
+        },
+        {
+          "name": "Francis Tsai",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mike Raicht",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24018,
+      "title": "Exiles (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/24018/exiles_2009_1",
+      "seriesId": 7196,
+      "seriesName": "Exiles (2009)",
+      "onSale": "2009-04-08T00:00:00+0000",
+      "mu": "2009-04-08T00:00:00+0000",
+      "digitalId": 13533,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/576c4cd578a66",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mark Irwin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Bullock",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24223,
+      "title": "Exiles (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/24223/exiles_2009_2",
+      "seriesId": 7196,
+      "seriesName": "Exiles (2009)",
+      "onSale": "2009-05-06T00:00:00+0000",
+      "mu": "2011-04-14T00:00:00+0000",
+      "digitalId": 15611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/576c4c94cc04a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mark Irwin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Bullock",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25140,
+      "title": "Exiles (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/25140/exiles_2009_3",
+      "seriesId": 7196,
+      "seriesName": "Exiles (2009)",
+      "onSale": "2009-06-03T00:00:00+0000",
+      "mu": "2009-06-03T00:00:00+0000",
+      "digitalId": 12532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/576c4cfa78c6e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Irwin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Casey Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "David Bullock",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25141,
+      "title": "Exiles (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/25141/exiles_2009_4",
+      "seriesId": 7196,
+      "seriesName": "Exiles (2009)",
+      "onSale": "2009-07-01T00:00:00+0000",
+      "mu": "2011-04-21T00:00:00+0000",
+      "digitalId": 12758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/576c4d05d9e20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Irwin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Casey Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "David Bullock",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25142,
+      "title": "Exiles (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/25142/exiles_2009_5",
+      "seriesId": 7196,
+      "seriesName": "Exiles (2009)",
+      "onSale": "2009-08-05T00:00:00+0000",
+      "mu": "2011-04-25T00:00:00+0000",
+      "digitalId": 16026,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/576c4cf258b3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Casey Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 25143,
+      "title": "Exiles (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/25143/exiles_2009_6",
+      "seriesId": 7196,
+      "seriesName": "Exiles (2009)",
+      "onSale": "2009-09-02T00:00:00+0000",
+      "mu": "2011-04-28T00:00:00+0000",
+      "digitalId": 16774,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/576c4cbfc2f86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Salva Espin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29945,
+      "title": "X Necrosha: The Gathering (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29945/x_necrosha_the_gathering_2009_1",
+      "seriesId": 9177,
+      "seriesName": "X Necrosha: The Gathering (2009)",
+      "onSale": "2009-12-09T00:00:00+0000",
+      "mu": "2011-05-10T08:49:06+0000",
+      "digitalId": 20636,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5768037ad8ed4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Ibraim Roberson",
+          "role": "penciler"
+        },
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonardo Manco",
+          "role": "penciler"
+        },
+        {
+          "name": "Mateus Santolouco",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Craig Kyle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28103,
+      "title": "X Necrosha (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/28103/x_necrosha_2009_1",
+      "seriesId": 9070,
+      "seriesName": "X Necrosha (2009)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2010-09-02T00:00:00+0000",
+      "digitalId": 13921,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/57680fa66ae27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ibraim Roberson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Craig Kyle",
+          "role": "writer"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26055,
+      "title": "New Mutants (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/26055/new_mutants_2009_6",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-10-28T00:00:00+0000",
+      "mu": "2010-11-16T00:00:00+0000",
+      "digitalId": 17206,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/5a0608c1627f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Edgar Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26056,
+      "title": "New Mutants (2009) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/26056/new_mutants_2009_7",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-11-25T00:00:00+0000",
+      "mu": "2011-05-10T09:14:18+0000",
+      "digitalId": 18632,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5a060a6286ec8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Edgar Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26057,
+      "title": "New Mutants (2009) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/26057/new_mutants_2009_8",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2011-05-10T09:16:56+0000",
+      "digitalId": 17641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5a060c98c3003",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Edgar Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27348,
+      "title": "X-Men Legacy (2008) #231",
+      "number": "231",
+      "url": "https://www.marvel.com/comics/issue/27348/x-men_legacy_2008_231",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2009-12-23T00:00:00+0000",
+      "mu": "2011-02-16T00:00:00+0000",
+      "digitalId": 17709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/58bec8e94eae0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28415,
+      "title": "X-Men Legacy (2008) #232",
+      "number": "232",
+      "url": "https://www.marvel.com/comics/issue/28415/x-men_legacy_2008_232",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2011-02-23T00:00:00+0000",
+      "digitalId": 13723,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/51a4e1aa04284",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30700,
+      "title": "X-Men Legacy (2008) #233",
+      "number": "233",
+      "url": "https://www.marvel.com/comics/issue/30700/x-men_legacy_2008_233",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-02-24T00:00:00+0000",
+      "digitalId": 13952,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/51a4e27c40a31",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Adi Granov",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27259,
+      "title": "X-Force (2008) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/27259/x-force_2008_21",
+      "seriesId": 3839,
+      "seriesName": "X-Force (2008 - 2010)",
+      "onSale": "2009-11-11T00:00:00+0000",
+      "mu": "2011-03-02T00:00:00+0000",
+      "digitalId": 17696,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5768031f8e2a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Carlo Barberi",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Duane Swierczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27260,
+      "title": "X-Force (2008) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/27260/x-force_2008_22",
+      "seriesId": 3839,
+      "seriesName": "X-Force (2008 - 2010)",
+      "onSale": "2009-12-16T00:00:00+0000",
+      "mu": "2011-03-02T00:00:00+0000",
+      "digitalId": 17697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5768039110700",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Steve Dillon",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Duane Swierczynski",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27261,
+      "title": "X-Force (2008) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/27261/x-force_2008_23",
+      "seriesId": 3839,
+      "seriesName": "X-Force (2008 - 2010)",
+      "onSale": "2010-01-27T00:00:00+0000",
+      "mu": "2011-04-13T00:00:00+0000",
+      "digitalId": 13719,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5768036419fcb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Craig Kyle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 27262,
+      "title": "X-Force (2008) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/27262/x-force_2008_24",
+      "seriesId": 3839,
+      "seriesName": "X-Force (2008 - 2010)",
+      "onSale": "2010-02-24T00:00:00+0000",
+      "mu": "2010-12-08T00:00:00+0000",
+      "digitalId": 13928,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/5768032575c96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Craig Kyle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30671,
+      "title": "X-Force (2008) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/30671/x-force_2008_25",
+      "seriesId": 3839,
+      "seriesName": "X-Force (2008 - 2010)",
+      "onSale": "2010-03-31T00:00:00+0000",
+      "mu": "2010-12-22T00:00:00+0000",
+      "digitalId": 14227,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/57680353d6b2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Christopher Yost",
+          "role": "writer"
+        },
+        {
+          "name": "Craig Kyle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 28449,
+      "title": "Dazzler (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/28449/dazzler_2010_1",
+      "seriesId": 11796,
+      "seriesName": "Dazzler (2010)",
+      "onSale": "2010-05-26T00:00:00+0000",
+      "mu": "2011-01-26T00:00:00+0000",
+      "digitalId": 14356,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/30/4d24e115024aa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Francesca Ciregia",
+          "role": "penciler"
+        },
+        {
+          "name": "Kalman Andrasofszky",
+          "role": "penciler"
+        },
+        {
+          "name": "Ramon Perez",
+          "role": "penciler"
+        },
+        {
+          "name": "Robin C. Ha",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Mccann",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38079,
+      "title": "New Mutants (2009) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/38079/new_mutants_2009_34",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-11-16T00:00:00+0000",
+      "mu": "2012-08-17T00:00:00+0000",
+      "digitalId": 24718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5155d3709615b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 40721,
+      "title": "New Mutants (2009) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/40721/new_mutants_2009_35",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-12-21T00:00:00+0000",
+      "mu": "2011-12-21T00:00:00+0000",
+      "digitalId": 25067,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5155d3ee78eb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leo Fernandez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40717,
+      "title": "New Mutants (2009) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/40717/new_mutants_2009_36",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-01-18T00:00:00+0000",
+      "mu": "2012-08-17T00:00:00+0000",
+      "digitalId": 25314,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5155d45c07728",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40719,
+      "title": "New Mutants (2009) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/40719/new_mutants_2009_45",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-07-11T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/e0/5155d58b31a23",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Tyler Christopher",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40715,
+      "title": "New Mutants (2009) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/40715/new_mutants_2009_46",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-07-18T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 27194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/5155fbc5aa008",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Tyler Christopher",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40722,
+      "title": "New Mutants (2009) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/40722/new_mutants_2009_47",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-08-15T00:00:00+0000",
+      "mu": "2013-03-08T13:46:43+0000",
+      "digitalId": 27463,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5a09d4293a17e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Tyler Christopher",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40727,
+      "title": "New Mutants (2009) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/40727/new_mutants_2009_48",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-08-29T00:00:00+0000",
+      "mu": "2013-03-08T13:47:47+0000",
+      "digitalId": 27570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/03/5155d6380d922",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Tyler Christopher",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40731,
+      "title": "New Mutants (2009) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/40731/new_mutants_2009_49",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-09-19T00:00:00+0000",
+      "mu": "2013-07-30T16:34:44+0000",
+      "digitalId": 27684,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/5155d647878d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Tyler Christopher",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40713,
+      "title": "New Mutants (2009) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/40713/new_mutants_2009_50",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2012-10-31T00:00:00+0000",
+      "mu": "2013-07-30T16:35:19+0000",
+      "digitalId": 27905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5155d656f3ff2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Felix Ruiz Ruiz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Lanning",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Abnett",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51208,
+      "title": "Age of Apocalypse (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/51208/age_of_apocalypse_2015_1",
+      "seriesId": 19246,
+      "seriesName": "Age of Apocalypse (2015)",
+      "onSale": "2015-07-08T00:00:00+0000",
+      "mu": "2016-01-04T00:00:00+0000",
+      "digitalId": 39212,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/55942c52bfd2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51211,
+      "title": "Age of Apocalypse (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/51211/age_of_apocalypse_2015_2",
+      "seriesId": 19246,
+      "seriesName": "Age of Apocalypse (2015)",
+      "onSale": "2015-08-05T00:00:00+0000",
+      "mu": "2016-02-01T00:00:00+0000",
+      "digitalId": 39624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/55b2828c4ec85",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51212,
+      "title": "Age of Apocalypse (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/51212/age_of_apocalypse_2015_3",
+      "seriesId": 19246,
+      "seriesName": "Age of Apocalypse (2015)",
+      "onSale": "2015-09-02T00:00:00+0000",
+      "mu": "2016-03-07T00:00:00+0000",
+      "digitalId": 39600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/55ddd6fa6fafd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51213,
+      "title": "Age of Apocalypse (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/51213/age_of_apocalypse_2015_4",
+      "seriesId": 19246,
+      "seriesName": "Age of Apocalypse (2015)",
+      "onSale": "2015-09-16T00:00:00+0000",
+      "mu": "2016-03-14T00:00:00+0000",
+      "digitalId": 39925,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/04/55eeef4b8e3b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51214,
+      "title": "Age of Apocalypse (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/51214/age_of_apocalypse_2015_5",
+      "seriesId": 19246,
+      "seriesName": "Age of Apocalypse (2015)",
+      "onSale": "2015-10-21T00:00:00+0000",
+      "mu": "2016-04-18T00:00:00+0000",
+      "digitalId": 40268,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/561d4e3de9a6c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64886,
+      "title": "Cable (2017) #150",
+      "number": "150",
+      "url": "https://www.marvel.com/comics/issue/64886/cable_2017_150",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2017-10-18T00:00:00+0000",
+      "mu": "2018-04-23T00:00:00+0000",
+      "digitalId": 46047,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/59dfd904d1f90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65060,
+      "title": "Cable (2017) #151",
+      "number": "151",
+      "url": "https://www.marvel.com/comics/issue/65060/cable_2017_151",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46416,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5a0c692ea8e5a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65269,
+      "title": "Cable (2017) #152",
+      "number": "152",
+      "url": "https://www.marvel.com/comics/issue/65269/cable_2017_152",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2017-12-13T00:00:00+0000",
+      "mu": "2018-06-18T00:00:00+0000",
+      "digitalId": 46779,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5a284289ee6f6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65450,
+      "title": "Cable (2017) #153",
+      "number": "153",
+      "url": "https://www.marvel.com/comics/issue/65450/cable_2017_153",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2018-01-10T00:00:00+0000",
+      "mu": "2018-07-16T00:00:00+0000",
+      "digitalId": 47036,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/30/5a4fbcc56ddfa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66188,
+      "title": "Cable (2017) #154",
+      "number": "154",
+      "url": "https://www.marvel.com/comics/issue/66188/cable_2017_154",
+      "seriesId": 22386,
+      "seriesName": "Cable (2017 - 2018)",
+      "onSale": "2018-02-14T00:00:00+0000",
+      "mu": "2018-08-20T00:00:00+0000",
+      "digitalId": 47237,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5a7b4c737a28c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jon Malin",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66769,
+      "title": "Exiles (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/66769/exiles_2018_1",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-04-11T00:00:00+0000",
+      "mu": "2018-10-15T00:00:00+0000",
+      "digitalId": 47729,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5ac52335b4961",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66911,
+      "title": "Exiles (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/66911/exiles_2018_2",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5ad7af63b42c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67337,
+      "title": "Exiles (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/67337/exiles_2018_3",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-05-09T00:00:00+0000",
+      "mu": "2018-11-12T00:00:00+0000",
+      "digitalId": 47951,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5aea2f826ee06",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68356,
+      "title": "Exiles (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/68356/exiles_2018_4",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-06-13T00:00:00+0000",
+      "mu": "2018-12-17T00:00:00+0000",
+      "digitalId": 48272,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5b1704e8e9ad1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68358,
+      "title": "Exiles (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/68358/exiles_2018_5",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-07-11T00:00:00+0000",
+      "mu": "2019-01-14T00:00:00+0000",
+      "digitalId": 48564,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5b3fe7792251f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68360,
+      "title": "Exiles (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/68360/exiles_2018_6",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-08-08T00:00:00+0000",
+      "mu": "2019-02-11T00:00:00+0000",
+      "digitalId": 48839,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/5b6211b941881",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rod Reis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68361,
+      "title": "Exiles (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/68361/exiles_2018_7",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-08-29T00:00:00+0000",
+      "mu": "2018-08-29T00:00:00+0000",
+      "digitalId": 48840,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5b7ed70b8509c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Ferguson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rod Reis",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68362,
+      "title": "Exiles (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/68362/exiles_2018_8",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-09-12T00:00:00+0000",
+      "mu": "2019-03-18T00:00:00+0000",
+      "digitalId": 49140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5b9016f5c16f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Quinones",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Mckone",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68363,
+      "title": "Exiles (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/68363/exiles_2018_9",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-10-10T00:00:00+0000",
+      "mu": "2018-10-10T00:00:00+0000",
+      "digitalId": 49483,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5bb531446bccb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68364,
+      "title": "Exiles (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/68364/exiles_2018_10",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2019-05-20T00:00:00+0000",
+      "digitalId": 49755,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5be37153ec2e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68365,
+      "title": "Exiles (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/68365/exiles_2018_11",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2018-12-19T00:00:00+0000",
+      "mu": "2019-06-24T00:00:00+0000",
+      "digitalId": 50081,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5c12b439f3181",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68366,
+      "title": "Exiles (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/68366/exiles_2018_12",
+      "seriesId": 24155,
+      "seriesName": "Exiles (2018 - 2019)",
+      "onSale": "2019-01-30T00:00:00+0000",
+      "mu": "2019-08-05T00:00:00+0000",
+      "digitalId": 50437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/5c48fa717937e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

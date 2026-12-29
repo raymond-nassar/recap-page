@@ -1,0 +1,5721 @@
+{
+  "id": "kingpin-spotlight",
+  "name": "Kingpin",
+  "description": "Wilson Fisk rises from a Spider-Man villain to the crime lord of Daredevil's New York, and later its mayor. Amazing Spider-Man opens the journey, then Daredevil from the early eighties on, with Devil's Reign and Punisher: Red Band to close.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/kingpin-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:48:52.039Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 186,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 6869,
+      "title": "The Amazing Spider-Man (1963) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/6869/the_amazing_spider-man_1963_50",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1967-07-01T00:00:00+0000",
+      "mu": "1967-07-01T00:00:00+0000",
+      "digitalId": 1410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/57aa2d678be0d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "John Romita Sr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6870,
+      "title": "The Amazing Spider-Man (1963) #51",
+      "number": "51",
+      "url": "https://www.marvel.com/comics/issue/6870/the_amazing_spider-man_1963_51",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1967-08-01T00:00:00+0000",
+      "mu": "1967-08-01T00:00:00+0000",
+      "digitalId": 4151,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/57a25ab260d03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Sr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 6871,
+      "title": "The Amazing Spider-Man (1963) #52",
+      "number": "52",
+      "url": "https://www.marvel.com/comics/issue/6871/the_amazing_spider-man_1963_52",
+      "seriesId": 1987,
+      "seriesName": "The Amazing Spider-Man (1963 - 1998)",
+      "onSale": "1967-09-01T00:00:00+0000",
+      "mu": "1967-09-01T00:00:00+0000",
+      "digitalId": 4152,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/57a340d2331a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mike Esposito",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Sr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Stan Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8152,
+      "title": "Daredevil (1964) #170",
+      "number": "170",
+      "url": "https://www.marvel.com/comics/issue/8152/daredevil_1964_170",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-05-01T00:00:00+0000",
+      "mu": "1981-05-01T00:00:00+0000",
+      "digitalId": 5561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5b4cf8a36f895",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8153,
+      "title": "Daredevil (1964) #171",
+      "number": "171",
+      "url": "https://www.marvel.com/comics/issue/8153/daredevil_1964_171",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-06-01T00:00:00+0000",
+      "mu": "1981-06-01T00:00:00+0000",
+      "digitalId": 5562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5b4de8203a067",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8154,
+      "title": "Daredevil (1964) #172",
+      "number": "172",
+      "url": "https://www.marvel.com/comics/issue/8154/daredevil_1964_172",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-07-01T00:00:00+0000",
+      "mu": "1981-07-01T00:00:00+0000",
+      "digitalId": 5563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b4df571bc7e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8215,
+      "title": "Daredevil (1964) #227",
+      "number": "227",
+      "url": "https://www.marvel.com/comics/issue/8215/daredevil_1964_227",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-02-01T00:00:00+0000",
+      "mu": "1986-02-01T00:00:00+0000",
+      "digitalId": 610,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/5b4f5ddbaa5b0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8216,
+      "title": "Daredevil (1964) #228",
+      "number": "228",
+      "url": "https://www.marvel.com/comics/issue/8216/daredevil_1964_228",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-03-01T00:00:00+0000",
+      "mu": "1986-03-01T00:00:00+0000",
+      "digitalId": 611,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/5b4f6a9f94309",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8217,
+      "title": "Daredevil (1964) #229",
+      "number": "229",
+      "url": "https://www.marvel.com/comics/issue/8217/daredevil_1964_229",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-04-01T00:00:00+0000",
+      "mu": "1986-04-01T00:00:00+0000",
+      "digitalId": 612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/5b4f88f9d8a3c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8219,
+      "title": "Daredevil (1964) #230",
+      "number": "230",
+      "url": "https://www.marvel.com/comics/issue/8219/daredevil_1964_230",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-05-01T00:00:00+0000",
+      "mu": "1986-05-01T00:00:00+0000",
+      "digitalId": 613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b4f918732cb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8220,
+      "title": "Daredevil (1964) #231",
+      "number": "231",
+      "url": "https://www.marvel.com/comics/issue/8220/daredevil_1964_231",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-06-01T00:00:00+0000",
+      "mu": "1986-06-01T00:00:00+0000",
+      "digitalId": 615,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5b4f9af44717f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8221,
+      "title": "Daredevil (1964) #232",
+      "number": "232",
+      "url": "https://www.marvel.com/comics/issue/8221/daredevil_1964_232",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-07-01T00:00:00+0000",
+      "mu": "1986-07-01T00:00:00+0000",
+      "digitalId": 619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5b508b52cff26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8222,
+      "title": "Daredevil (1964) #233",
+      "number": "233",
+      "url": "https://www.marvel.com/comics/issue/8222/daredevil_1964_233",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1986-08-01T00:00:00+0000",
+      "mu": "1986-08-01T00:00:00+0000",
+      "digitalId": 620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5b50997a18a3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "David Mazzucchelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14808,
+      "title": "Spider-Man's Tangled Web (2001) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/14808/spider-mans_tangled_web_2001_4",
+      "seriesId": 2071,
+      "seriesName": "Spider-Man's Tangled Web (2001 - 2003)",
+      "onSale": "2001-09-01T00:00:00+0000",
+      "mu": "2001-09-01T00:00:00+0000",
+      "digitalId": 3068,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/67edb6ce01981",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15627,
+      "title": "Daredevil (1998) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/15627/daredevil_1998_26",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2001-12-15T00:00:00+0000",
+      "mu": "2008-02-11T00:00:00+0000",
+      "digitalId": 5599,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/70/5727637552032",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15628,
+      "title": "Daredevil (1998) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/15628/daredevil_1998_27",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-01-01T00:00:00+0000",
+      "mu": "2010-06-30T00:00:00+0000",
+      "digitalId": 5600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/f0/5727693524246",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15629,
+      "title": "Daredevil (1998) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/15629/daredevil_1998_28",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-02-01T00:00:00+0000",
+      "mu": "2002-02-01T00:00:00+0000",
+      "digitalId": 5601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/57277032da8a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 15630,
+      "title": "Daredevil (1998) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/15630/daredevil_1998_29",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-03-01T00:00:00+0000",
+      "mu": "2008-03-31T00:00:00+0000",
+      "digitalId": 5602,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/572778b3e0a2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 44,
+      "creators": []
+    },
+    {
+      "issueId": 15632,
+      "title": "Daredevil (1998) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/15632/daredevil_1998_30",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-04-01T00:00:00+0000",
+      "mu": "2008-04-07T00:00:00+0000",
+      "digitalId": 5604,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/514c9954b0547",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15633,
+      "title": "Daredevil (1998) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/15633/daredevil_1998_31",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2002-05-01T00:00:00+0000",
+      "mu": "2008-04-14T00:00:00+0000",
+      "digitalId": 5605,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/514c99cc90d8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 36,
+      "creators": []
+    },
+    {
+      "issueId": 15649,
+      "title": "Daredevil (1998) #46",
+      "number": "46",
+      "url": "https://www.marvel.com/comics/issue/15649/daredevil_1998_46",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-06-01T00:00:00+0000",
+      "mu": "2008-09-15T00:00:00+0000",
+      "digitalId": 5621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/5727987d1991a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15650,
+      "title": "Daredevil (1998) #47",
+      "number": "47",
+      "url": "https://www.marvel.com/comics/issue/15650/daredevil_1998_47",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-07-01T00:00:00+0000",
+      "mu": "2008-10-06T00:00:00+0000",
+      "digitalId": 5623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/e0/572781f025585",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15651,
+      "title": "Daredevil (1998) #48",
+      "number": "48",
+      "url": "https://www.marvel.com/comics/issue/15651/daredevil_1998_48",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-08-01T00:00:00+0000",
+      "mu": "2008-10-13T00:00:00+0000",
+      "digitalId": 5624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/57277bedd6034",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15652,
+      "title": "Daredevil (1998) #49",
+      "number": "49",
+      "url": "https://www.marvel.com/comics/issue/15652/daredevil_1998_49",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-09-01T00:00:00+0000",
+      "mu": "2008-10-20T00:00:00+0000",
+      "digitalId": 5625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/572778d21d468",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 15654,
+      "title": "Daredevil (1998) #50",
+      "number": "50",
+      "url": "https://www.marvel.com/comics/issue/15654/daredevil_1998_50",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2003-10-01T00:00:00+0000",
+      "mu": "2008-10-27T00:00:00+0000",
+      "digitalId": 5627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/57277b6a37ce7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2298,
+      "title": "Daredevil (1998) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/2298/daredevil_1998_76",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-08-24T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1708,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/57470b733fd27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2483,
+      "title": "Daredevil (1998) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/2483/daredevil_1998_77",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-09-28T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/572d0c49d36ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2484,
+      "title": "Daredevil (1998) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/2484/daredevil_1998_78",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1710,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/572d0d466f69f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3042,
+      "title": "Daredevil (1998) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/3042/daredevil_1998_79",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-11-23T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1711,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/572d0d43e66be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3146,
+      "title": "Daredevil (1998) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/3146/daredevil_1998_80",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/572d0d47330c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3369,
+      "title": "Daredevil (1998) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/3369/daredevil_1998_81",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/56d7581d7996f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 34135,
+      "title": "Amazing Spider-Man (1999) #648",
+      "number": "648",
+      "url": "https://www.marvel.com/comics/issue/34135/amazing_spider-man_1999_648",
+      "seriesId": 454,
+      "seriesName": "Amazing Spider-Man (1999 - 2013)",
+      "onSale": "2010-11-10T00:00:00+0000",
+      "mu": "2011-10-18T09:28:00+0000",
+      "digitalId": 17486,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/5813b47f01394",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Carlos Cuevas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Henry",
+          "role": "penciler"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Paul Tobin",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30324,
+      "title": "Amazing Spider-Man (1999) #649",
+      "number": "649",
+      "url": "https://www.marvel.com/comics/issue/30324/amazing_spider-man_1999_649",
+      "seriesId": 454,
+      "seriesName": "Amazing Spider-Man (1999 - 2013)",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "mu": "2011-10-18T09:29:30+0000",
+      "digitalId": 17904,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/58173f1742f1a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Carlos Cuevas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30325,
+      "title": "Amazing Spider-Man (1999) #650",
+      "number": "650",
+      "url": "https://www.marvel.com/comics/issue/30325/amazing_spider-man_1999_650",
+      "seriesId": 454,
+      "seriesName": "Amazing Spider-Man (1999 - 2013)",
+      "onSale": "2010-12-15T00:00:00+0000",
+      "mu": "2011-10-18T09:32:16+0000",
+      "digitalId": 18441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/5817407379f4e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Carlos Cuevas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joseph M. Damon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Humberto Ramos",
+          "role": "penciler"
+        },
+        {
+          "name": "Neil Edwards",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30326,
+      "title": "Amazing Spider-Man (1999) #651",
+      "number": "651",
+      "url": "https://www.marvel.com/comics/issue/30326/amazing_spider-man_1999_651",
+      "seriesId": 454,
+      "seriesName": "Amazing Spider-Man (1999 - 2013)",
+      "onSale": "2011-01-12T00:00:00+0000",
+      "mu": "2013-04-08T00:00:00+0000",
+      "digitalId": 18853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/4e9746f71c165",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Carlos Cuevas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joseph M. Damon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36788,
+      "title": "Black Panther: The Most Dangerous Man Alive (2011) #525",
+      "number": "525",
+      "url": "https://www.marvel.com/comics/issue/36788/black_panther_the_most_dangerous_man_alive_2011_525",
+      "seriesId": 11665,
+      "seriesName": "Black Panther: The Most Dangerous Man Alive (2011 - 2012)",
+      "onSale": "2011-11-09T00:00:00+0000",
+      "mu": "2012-10-02T00:00:00+0000",
+      "digitalId": 24636,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/4ea9b24a5d9e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Shawn Martinbrough",
+          "role": "penciler"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37948,
+      "title": "Black Panther: The Most Dangerous Man Alive (2011) #526",
+      "number": "526",
+      "url": "https://www.marvel.com/comics/issue/37948/black_panther_the_most_dangerous_man_alive_2011_526",
+      "seriesId": 11665,
+      "seriesName": "Black Panther: The Most Dangerous Man Alive (2011 - 2012)",
+      "onSale": "2011-12-14T00:00:00+0000",
+      "mu": "2012-10-03T00:00:00+0000",
+      "digitalId": 25048,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/56b8e7fb1da2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40285,
+      "title": "Black Panther: The Most Dangerous Man Alive (2011) #527",
+      "number": "527",
+      "url": "https://www.marvel.com/comics/issue/40285/black_panther_the_most_dangerous_man_alive_2011_527",
+      "seriesId": 11665,
+      "seriesName": "Black Panther: The Most Dangerous Man Alive (2011 - 2012)",
+      "onSale": "2011-12-28T00:00:00+0000",
+      "mu": "2011-12-28T00:00:00+0000",
+      "digitalId": 25190,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/56b90396b9361",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Avon Oeming",
+          "role": "penciler"
+        },
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40289,
+      "title": "Black Panther: The Most Dangerous Man Alive (2011) #528",
+      "number": "528",
+      "url": "https://www.marvel.com/comics/issue/40289/black_panther_the_most_dangerous_man_alive_2011_528",
+      "seriesId": 11665,
+      "seriesName": "Black Panther: The Most Dangerous Man Alive (2011 - 2012)",
+      "onSale": "2012-01-11T00:00:00+0000",
+      "mu": "2012-01-11T00:00:00+0000",
+      "digitalId": 25288,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/56bb5194032ac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Avon Oeming",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 40291,
+      "title": "Black Panther: The Most Dangerous Man Alive (2011) #529",
+      "number": "529",
+      "url": "https://www.marvel.com/comics/issue/40291/black_panther_the_most_dangerous_man_alive_2011_529",
+      "seriesId": 11665,
+      "seriesName": "Black Panther: The Most Dangerous Man Alive (2011 - 2012)",
+      "onSale": "2012-02-08T00:00:00+0000",
+      "mu": "2013-03-25T00:00:00+0000",
+      "digitalId": 25464,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/56bb7aed161f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Francavilla",
+          "role": "penciler"
+        },
+        {
+          "name": "Shawn Martinbrough",
+          "role": "penciler"
+        },
+        {
+          "name": "David Liss",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51614,
+      "title": "Daredevil (2014) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/51614/daredevil_2014_15",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2015-04-29T00:00:00+0000",
+      "mu": "2015-10-26T00:00:00+0000",
+      "digitalId": 37776,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/55367e88aac0c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51615,
+      "title": "Daredevil (2014) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/51615/daredevil_2014_16",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2015-06-24T00:00:00+0000",
+      "mu": "2015-12-21T00:00:00+0000",
+      "digitalId": 39067,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5576ecbb55fe5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51616,
+      "title": "Daredevil (2014) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/51616/daredevil_2014_17",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2015-07-29T00:00:00+0000",
+      "mu": "2016-01-25T00:00:00+0000",
+      "digitalId": 39448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/55ae8446e32b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 51617,
+      "title": "Daredevil (2014) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/51617/daredevil_2014_18",
+      "seriesId": 18457,
+      "seriesName": "Daredevil (2014 - 2015)",
+      "onSale": "2015-09-02T00:00:00+0000",
+      "mu": "2016-03-07T00:00:00+0000",
+      "digitalId": 39837,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/55dddc8c47351",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chris Samnee",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59621,
+      "title": "Civil War II: Kingpin (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/59621/civil_war_ii_kingpin_2016_1",
+      "seriesId": 21695,
+      "seriesName": "Civil War II: Kingpin (2016)",
+      "onSale": "2016-07-06T00:00:00+0000",
+      "mu": "2017-01-09T00:00:00+0000",
+      "digitalId": 42043,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/577433de38010",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Dalibor Talajic",
+          "role": "penciler"
+        },
+        {
+          "name": "Ricardo Lopez-Ortiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59622,
+      "title": "Civil War II: Kingpin (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/59622/civil_war_ii_kingpin_2016_2",
+      "seriesId": 21695,
+      "seriesName": "Civil War II: Kingpin (2016)",
+      "onSale": "2016-08-03T00:00:00+0000",
+      "mu": "2017-02-06T00:00:00+0000",
+      "digitalId": 42260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/579671fcdb5bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Ricardo Lopez-Ortiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59623,
+      "title": "Civil War II: Kingpin (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/59623/civil_war_ii_kingpin_2016_3",
+      "seriesId": 21695,
+      "seriesName": "Civil War II: Kingpin (2016)",
+      "onSale": "2016-09-28T00:00:00+0000",
+      "mu": "2017-04-03T00:00:00+0000",
+      "digitalId": 42691,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/57dc0e7e252fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Hayden Sherman",
+          "role": "penciler"
+        },
+        {
+          "name": "Ricardo Lopez-Ortiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 59624,
+      "title": "Civil War II: Kingpin (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/59624/civil_war_ii_kingpin_2016_4",
+      "seriesId": 21695,
+      "seriesName": "Civil War II: Kingpin (2016)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42916,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/57fe4be48aa86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "penciler"
+        },
+        {
+          "name": "Ricardo Lopez-Ortiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61616,
+      "title": "Kingpin (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61616/kingpin_2017_1",
+      "seriesId": 22647,
+      "seriesName": "Kingpin (2017)",
+      "onSale": "2017-02-08T00:00:00+0000",
+      "mu": "2017-08-14T00:00:00+0000",
+      "digitalId": 44064,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/a0/588fb55fe6e7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Benjamin Torres",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61617,
+      "title": "Kingpin (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61617/kingpin_2017_2",
+      "seriesId": 22647,
+      "seriesName": "Kingpin (2017)",
+      "onSale": "2017-03-08T00:00:00+0000",
+      "mu": "2017-09-11T00:00:00+0000",
+      "digitalId": 43978,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/58b85117b49a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ben Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61618,
+      "title": "Kingpin (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61618/kingpin_2017_3",
+      "seriesId": 22647,
+      "seriesName": "Kingpin (2017)",
+      "onSale": "2017-04-12T00:00:00+0000",
+      "mu": "2017-10-16T00:00:00+0000",
+      "digitalId": 44501,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/58e7f3e00e528",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ben Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Marc Laming",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61619,
+      "title": "Kingpin (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61619/kingpin_2017_4",
+      "seriesId": 22647,
+      "seriesName": "Kingpin (2017)",
+      "onSale": "2017-05-10T00:00:00+0000",
+      "mu": "2017-11-13T00:00:00+0000",
+      "digitalId": 44756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/5908c1a03b199",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Don Ho",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Miguel Sepulveda",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61620,
+      "title": "Kingpin (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61620/kingpin_2017_5",
+      "seriesId": 22647,
+      "seriesName": "Kingpin (2017)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-12-18T00:00:00+0000",
+      "digitalId": 44980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/5939935e5724b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ben Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60585,
+      "title": "Daredevil (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/60585/daredevil_2015_21",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-06-07T00:00:00+0000",
+      "mu": "2017-12-11T00:00:00+0000",
+      "digitalId": 44968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/59306220686f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Goran Sudzuka",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60586,
+      "title": "Daredevil (2015) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/60586/daredevil_2015_22",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5941a84e0cfa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Goran Sudzuka",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60587,
+      "title": "Daredevil (2015) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/60587/daredevil_2015_23",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-07-05T00:00:00+0000",
+      "mu": "2018-01-08T00:00:00+0000",
+      "digitalId": 45214,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5955390e5b8fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60588,
+      "title": "Daredevil (2015) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/60588/daredevil_2015_24",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5967f208c476a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60589,
+      "title": "Daredevil (2015) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/60589/daredevil_2015_25",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-08-23T00:00:00+0000",
+      "mu": "2018-02-26T00:00:00+0000",
+      "digitalId": 45491,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5988e0273d1fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65063,
+      "title": "Daredevil (2015) #595",
+      "number": "595",
+      "url": "https://www.marvel.com/comics/issue/65063/daredevil_2015_595",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-11-08T00:00:00+0000",
+      "mu": "2018-05-14T00:00:00+0000",
+      "digitalId": 46367,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/59fa1207069da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65272,
+      "title": "Daredevil (2015) #596",
+      "number": "596",
+      "url": "https://www.marvel.com/comics/issue/65272/daredevil_2015_596",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-12-13T00:00:00+0000",
+      "mu": "2018-06-18T00:00:00+0000",
+      "digitalId": 46780,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5a284284bfc9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65495,
+      "title": "Daredevil (2015) #597",
+      "number": "597",
+      "url": "https://www.marvel.com/comics/issue/65495/daredevil_2015_597",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-01-10T00:00:00+0000",
+      "mu": "2018-07-16T00:00:00+0000",
+      "digitalId": 47037,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/5a4fbcb6dec3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66092,
+      "title": "Daredevil (2015) #598",
+      "number": "598",
+      "url": "https://www.marvel.com/comics/issue/66092/daredevil_2015_598",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-02-07T00:00:00+0000",
+      "mu": "2018-08-13T00:00:00+0000",
+      "digitalId": 47259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/5a72446d12210",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66273,
+      "title": "Daredevil (2015) #599",
+      "number": "599",
+      "url": "https://www.marvel.com/comics/issue/66273/daredevil_2015_599",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-02-21T00:00:00+0000",
+      "mu": "2018-08-27T00:00:00+0000",
+      "digitalId": 47325,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/5a8482fe91be2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66538,
+      "title": "Daredevil (2015) #600",
+      "number": "600",
+      "url": "https://www.marvel.com/comics/issue/66538/daredevil_2015_600",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-03-28T00:00:00+0000",
+      "mu": "2018-10-01T00:00:00+0000",
+      "digitalId": 47579,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5ab2ab6155991",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Mora",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66833,
+      "title": "Daredevil (2015) #601",
+      "number": "601",
+      "url": "https://www.marvel.com/comics/issue/66833/daredevil_2015_601",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-04-18T00:00:00+0000",
+      "mu": "2018-10-22T00:00:00+0000",
+      "digitalId": 47750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5ace683c82d3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Henderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67325,
+      "title": "Daredevil (2015) #602",
+      "number": "602",
+      "url": "https://www.marvel.com/comics/issue/67325/daredevil_2015_602",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-05-16T00:00:00+0000",
+      "mu": "2018-11-19T00:00:00+0000",
+      "digitalId": 47976,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5af36aee6f847",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Henderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67326,
+      "title": "Daredevil (2015) #603",
+      "number": "603",
+      "url": "https://www.marvel.com/comics/issue/67326/daredevil_2015_603",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-05-30T00:00:00+0000",
+      "mu": "2018-12-03T00:00:00+0000",
+      "digitalId": 47977,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/f0/5b05c21f0ac20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Henderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68099,
+      "title": "Daredevil (2015) #604",
+      "number": "604",
+      "url": "https://www.marvel.com/comics/issue/68099/daredevil_2015_604",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-06-20T00:00:00+0000",
+      "mu": "2018-12-24T00:00:00+0000",
+      "digitalId": 48329,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/5b21862ae4cda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Henderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 68100,
+      "title": "Daredevil (2015) #605",
+      "number": "605",
+      "url": "https://www.marvel.com/comics/issue/68100/daredevil_2015_605",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2018-07-11T00:00:00+0000",
+      "mu": "2019-01-14T00:00:00+0000",
+      "digitalId": 48559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5b3fe7691cc1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Henderson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69078,
+      "title": "Moon Girl and Devil Dinosaur (2015) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/69078/moon_girl_and_devil_dinosaur_2015_32",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2018-06-27T00:00:00+0000",
+      "mu": "2018-12-31T00:00:00+0000",
+      "digitalId": 48321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/c0/5b2c12d4caf9a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69079,
+      "title": "Moon Girl and Devil Dinosaur (2015) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/69079/moon_girl_and_devil_dinosaur_2015_33",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2018-07-25T00:00:00+0000",
+      "mu": "2018-07-25T00:00:00+0000",
+      "digitalId": 48617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5b50baec4818c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69080,
+      "title": "Moon Girl and Devil Dinosaur (2015) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/69080/moon_girl_and_devil_dinosaur_2015_34",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2018-08-22T00:00:00+0000",
+      "mu": "2018-08-22T00:00:00+0000",
+      "digitalId": 48894,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/5b748e9f126a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69081,
+      "title": "Moon Girl and Devil Dinosaur (2015) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/69081/moon_girl_and_devil_dinosaur_2015_35",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2018-09-26T00:00:00+0000",
+      "mu": "2018-09-26T00:00:00+0000",
+      "digitalId": 49206,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/5b9ff8211899b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69082,
+      "title": "Moon Girl and Devil Dinosaur (2015) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/69082/moon_girl_and_devil_dinosaur_2015_36",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2018-10-24T00:00:00+0000",
+      "mu": "2019-04-29T00:00:00+0000",
+      "digitalId": 49546,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5bc900428feba",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71553,
+      "title": "Daredevil (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/71553/daredevil_2019_1",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-02-06T00:00:00+0000",
+      "mu": "2019-08-12T00:00:00+0000",
+      "digitalId": 50573,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6124f59e91d1d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71556,
+      "title": "Daredevil (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/71556/daredevil_2019_2",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-02-27T00:00:00+0000",
+      "mu": "2019-09-02T00:00:00+0000",
+      "digitalId": 50574,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/5c6dda69ad541",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71559,
+      "title": "Daredevil (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71559/daredevil_2019_3",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-03-27T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 50972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5c93f63ea5c95",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71561,
+      "title": "Daredevil (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/71561/daredevil_2019_4",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-04-17T00:00:00+0000",
+      "mu": "2019-10-21T00:00:00+0000",
+      "digitalId": 51149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5cacf6fd9305a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71563,
+      "title": "Daredevil (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/71563/daredevil_2019_5",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-05-15T00:00:00+0000",
+      "mu": "2019-11-18T00:00:00+0000",
+      "digitalId": 51420,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5cd44eb9813b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70722,
+      "title": "The Amazing Spider-Man (2018) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/70722/the_amazing_spider-man_2018_26",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2019-07-24T00:00:00+0000",
+      "mu": "2020-01-27T00:00:00+0000",
+      "digitalId": 51938,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5d3249bcb3daf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Ottley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70723,
+      "title": "The Amazing Spider-Man (2018) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/70723/the_amazing_spider-man_2018_27",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2019-08-14T00:00:00+0000",
+      "mu": "2020-02-17T00:00:00+0000",
+      "digitalId": 52341,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5d4c302e54cd2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Ottley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70724,
+      "title": "The Amazing Spider-Man (2018) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/70724/the_amazing_spider-man_2018_28",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2019-08-28T00:00:00+0000",
+      "digitalId": 52398,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5d5d585b27f62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Ottley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71565,
+      "title": "Daredevil (2019) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/71565/daredevil_2019_6",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-05-29T00:00:00+0000",
+      "mu": "2019-12-02T00:00:00+0000",
+      "digitalId": 51421,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/5ce4017b98584",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71566,
+      "title": "Daredevil (2019) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/71566/daredevil_2019_7",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-06-19T00:00:00+0000",
+      "mu": "2019-12-23T00:00:00+0000",
+      "digitalId": 51750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5d0130a885fda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 71567,
+      "title": "Daredevil (2019) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/71567/daredevil_2019_8",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-07-17T00:00:00+0000",
+      "mu": "2020-01-20T00:00:00+0000",
+      "digitalId": 51952,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d25ef0b38167",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "penciler"
+        },
+        {
+          "name": "Lalit Kumar",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 77258,
+      "title": "The Punisher (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/77258/the_punisher_2018_12",
+      "seriesId": 25498,
+      "seriesName": "The Punisher (2018 - 2019)",
+      "onSale": "2019-06-12T00:00:00+0000",
+      "mu": "2019-12-16T00:00:00+0000",
+      "digitalId": 51834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/a0/5cf6d4ebd7cec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Szymon Kudranski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 75883,
+      "title": "The Punisher (2018) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/75883/the_punisher_2018_13",
+      "seriesId": 25498,
+      "seriesName": "The Punisher (2018 - 2019)",
+      "onSale": "2019-07-03T00:00:00+0000",
+      "mu": "2020-01-06T00:00:00+0000",
+      "digitalId": 51906,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5d126dd9a0516",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Szymon Kudranski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 75884,
+      "title": "The Punisher (2018) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/75884/the_punisher_2018_14",
+      "seriesId": 25498,
+      "seriesName": "The Punisher (2018 - 2019)",
+      "onSale": "2019-08-07T00:00:00+0000",
+      "mu": "2020-02-10T00:00:00+0000",
+      "digitalId": 52328,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5d404ed8c7cb0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Szymon Kudranski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 75885,
+      "title": "The Punisher (2018) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/75885/the_punisher_2018_15",
+      "seriesId": 25498,
+      "seriesName": "The Punisher (2018 - 2019)",
+      "onSale": "2019-09-04T00:00:00+0000",
+      "mu": "2020-03-09T00:00:00+0000",
+      "digitalId": 52511,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5d63e3dc260f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Szymon Kudranski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77856,
+      "title": "The Punisher (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/77856/the_punisher_2018_16",
+      "seriesId": 25498,
+      "seriesName": "The Punisher (2018 - 2019)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52812,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/5d8a2adbdeadd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Szymon Kudranski",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81084,
+      "title": "Ruins Of Ravencroft: Carnage (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/81084/ruins_of_ravencroft_carnage_2020_1",
+      "seriesId": 28961,
+      "seriesName": "Ruins Of Ravencroft: Carnage (2020)",
+      "onSale": "2020-01-08T00:00:00+0000",
+      "mu": "2020-07-13T00:00:00+0000",
+      "digitalId": 53581,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5e0a66049dba9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Guiu Vilanova",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81085,
+      "title": "Ruins Of Ravencroft: Sabretooth (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/81085/ruins_of_ravencroft_sabretooth_2020_1",
+      "seriesId": 28962,
+      "seriesName": "Ruins Of Ravencroft: Sabretooth (2020)",
+      "onSale": "2020-01-15T00:00:00+0000",
+      "mu": "2020-07-20T10:05:00+0000",
+      "digitalId": 53583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5e149e5d08fdd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81086,
+      "title": "Ruins of Ravencroft: Dracula (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/81086/ruins_of_ravencroft_dracula_2020_1",
+      "seriesId": 28963,
+      "seriesName": "Ruins of Ravencroft: Dracula (2020)",
+      "onSale": "2020-01-22T00:00:00+0000",
+      "mu": "2020-07-27T00:00:00+0000",
+      "digitalId": 53582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/5e1c8caa74810",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Angel Unzueta",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81076,
+      "title": "Ravencroft (2020) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/81076/ravencroft_2020_1",
+      "seriesId": 28960,
+      "seriesName": "Ravencroft (2020)",
+      "onSale": "2020-01-29T00:00:00+0000",
+      "mu": "2020-08-03T00:00:00+0000",
+      "digitalId": 53579,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/5e2890bf35669",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81077,
+      "title": "Ravencroft (2020) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/81077/ravencroft_2020_2",
+      "seriesId": 28960,
+      "seriesName": "Ravencroft (2020)",
+      "onSale": "2020-02-26T00:00:00+0000",
+      "mu": "2020-08-31T00:00:00+0000",
+      "digitalId": 54000,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5e4c362097cc1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Luis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81078,
+      "title": "Ravencroft (2020) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/81078/ravencroft_2020_3",
+      "seriesId": 28960,
+      "seriesName": "Ravencroft (2020)",
+      "onSale": "2020-03-25T00:00:00+0000",
+      "mu": "2020-09-28T00:00:00+0000",
+      "digitalId": 54311,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/5e62ac4ee1bcc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jose Luis",
+          "role": "penciler"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81079,
+      "title": "Ravencroft (2020) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/81079/ravencroft_2020_4",
+      "seriesId": 28960,
+      "seriesName": "Ravencroft (2020)",
+      "onSale": "2020-09-02T00:00:00+0000",
+      "mu": "2020-10-05T00:00:00+0000",
+      "digitalId": 54640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5e8b6d0494360",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 81080,
+      "title": "Ravencroft (2020) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/81080/ravencroft_2020_5",
+      "seriesId": 28960,
+      "seriesName": "Ravencroft (2020)",
+      "onSale": "2020-09-09T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54919,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/d0/5f0cbcec5dfaa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Angel Unzueta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Tieri",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71570,
+      "title": "Daredevil (2019) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/71570/daredevil_2019_11",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-09-11T00:00:00+0000",
+      "mu": "2020-03-16T00:00:00+0000",
+      "digitalId": 52526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5d700f319034f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71571,
+      "title": "Daredevil (2019) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/71571/daredevil_2019_12",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-10-02T00:00:00+0000",
+      "mu": "2020-04-06T00:00:00+0000",
+      "digitalId": 52733,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5d49e6c205911",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77123,
+      "title": "Daredevil (2019) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/77123/daredevil_2019_13",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-11-06T00:00:00+0000",
+      "mu": "2020-05-11T00:00:00+0000",
+      "digitalId": 52980,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5db8421555ca5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77124,
+      "title": "Daredevil (2019) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/77124/daredevil_2019_14",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-12-04T00:00:00+0000",
+      "mu": "2020-06-08T00:00:00+0000",
+      "digitalId": 53225,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5ddc134c15267",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mobili",
+          "role": "penciler"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77125,
+      "title": "Daredevil (2019) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/77125/daredevil_2019_15",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53226,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5defb2853c869",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77126,
+      "title": "Daredevil (2019) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/77126/daredevil_2019_16",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-01-01T00:00:00+0000",
+      "mu": "2020-07-06T00:00:00+0000",
+      "digitalId": 53542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/00/5e00da0c5db11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77127,
+      "title": "Daredevil (2019) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/77127/daredevil_2019_17",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-02-05T00:00:00+0000",
+      "mu": "2020-08-10T00:00:00+0000",
+      "digitalId": 53942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5e2f0dc91ce11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77128,
+      "title": "Daredevil (2019) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/77128/daredevil_2019_18",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-02-19T00:00:00+0000",
+      "mu": "2020-08-24T00:00:00+0000",
+      "digitalId": 53943,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5e28a303060b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Fornes",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77129,
+      "title": "Daredevil (2019) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/77129/daredevil_2019_19",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-03-04T00:00:00+0000",
+      "mu": "2020-09-07T00:00:00+0000",
+      "digitalId": 54251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5e53eb6084d27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77130,
+      "title": "Daredevil (2019) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/77130/daredevil_2019_20",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-06-10T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54596,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5e7e6a2c37da3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Julian Totino Tedesco",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77131,
+      "title": "Daredevil (2019) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/77131/daredevil_2019_21",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-07-22T00:00:00+0000",
+      "mu": "2020-07-22T00:00:00+0000",
+      "digitalId": 54868,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5f282a892d904",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77132,
+      "title": "Daredevil (2019) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/77132/daredevil_2019_22",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-09-23T00:00:00+0000",
+      "mu": "2020-09-23T00:00:00+0000",
+      "digitalId": 55069,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5f6510d01393f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mobili",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77133,
+      "title": "Daredevil (2019) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/77133/daredevil_2019_23",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-10-21T00:00:00+0000",
+      "mu": "2021-01-25T00:00:00+0000",
+      "digitalId": 55549,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5f2da4b6844fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77134,
+      "title": "Daredevil (2019) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/77134/daredevil_2019_24",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2020-11-25T00:00:00+0000",
+      "mu": "2021-03-01T00:00:00+0000",
+      "digitalId": 55683,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/601afd77615cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jp Mayer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89513,
+      "title": "The Amazing Spider-Man (2018) #58",
+      "number": "58",
+      "url": "https://www.marvel.com/comics/issue/89513/the_amazing_spider-man_2018_58",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-01-27T00:00:00+0000",
+      "mu": "2021-05-03T00:00:00+0000",
+      "digitalId": 56002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/6009ea3823013",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcelo Ferreira",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89514,
+      "title": "The Amazing Spider-Man (2018) #59",
+      "number": "59",
+      "url": "https://www.marvel.com/comics/issue/89514/the_amazing_spider-man_2018_59",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-02-10T00:00:00+0000",
+      "mu": "2021-05-17T00:00:00+0000",
+      "digitalId": 56139,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/03/601970276b2a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wayne Faucher",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marcelo Ferreira",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Patrick Gleason",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91760,
+      "title": "King in Black: Thunderbolts (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/91760/king_in_black_thunderbolts_2021_1",
+      "seriesId": 31385,
+      "seriesName": "King in Black: Thunderbolts (2021)",
+      "onSale": "2021-01-13T00:00:00+0000",
+      "mu": "2021-04-19T00:00:00+0000",
+      "digitalId": 56030,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5ff8d0c58700c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91761,
+      "title": "King in Black: Thunderbolts (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/91761/king_in_black_thunderbolts_2021_2",
+      "seriesId": 31385,
+      "seriesName": "King in Black: Thunderbolts (2021)",
+      "onSale": "2021-02-10T00:00:00+0000",
+      "mu": "2021-05-17T00:00:00+0000",
+      "digitalId": 56161,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/60196ff1282e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91762,
+      "title": "King in Black: Thunderbolts (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/91762/king_in_black_thunderbolts_2021_3",
+      "seriesId": 31385,
+      "seriesName": "King in Black: Thunderbolts (2021)",
+      "onSale": "2021-03-03T00:00:00+0000",
+      "mu": "2021-06-07T00:00:00+0000",
+      "digitalId": 56410,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/6030353026108",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kyle Hotz",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77136,
+      "title": "Daredevil (2019) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/77136/daredevil_2019_26",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-01-27T00:00:00+0000",
+      "mu": "2021-05-03T00:00:00+0000",
+      "digitalId": 56013,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/6009ea35ce4ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77137,
+      "title": "Daredevil (2019) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/77137/daredevil_2019_27",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-02-10T00:00:00+0000",
+      "mu": "2021-05-17T00:00:00+0000",
+      "digitalId": 56146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/6019701f36183",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89515,
+      "title": "The Amazing Spider-Man (2018) #60",
+      "number": "60",
+      "url": "https://www.marvel.com/comics/issue/89515/the_amazing_spider-man_2018_60",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-02-24T00:00:00+0000",
+      "mu": "2021-05-31T00:00:00+0000",
+      "digitalId": 56140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/60303644b7791",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89516,
+      "title": "The Amazing Spider-Man (2018) #61",
+      "number": "61",
+      "url": "https://www.marvel.com/comics/issue/89516/the_amazing_spider-man_2018_61",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-03-10T00:00:00+0000",
+      "mu": "2021-06-14T00:00:00+0000",
+      "digitalId": 56384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/603d21e98b991",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89517,
+      "title": "The Amazing Spider-Man (2018) #62",
+      "number": "62",
+      "url": "https://www.marvel.com/comics/issue/89517/the_amazing_spider-man_2018_62",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-03-24T00:00:00+0000",
+      "mu": "2021-06-28T00:00:00+0000",
+      "digitalId": 56385,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/60464dff24112",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Patrick Gleason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89518,
+      "title": "The Amazing Spider-Man (2018) #63",
+      "number": "63",
+      "url": "https://www.marvel.com/comics/issue/89518/the_amazing_spider-man_2018_63",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-04-07T00:00:00+0000",
+      "mu": "2021-07-12T00:00:00+0000",
+      "digitalId": 56479,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/605cee2452097",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89519,
+      "title": "The Amazing Spider-Man (2018) #64",
+      "number": "64",
+      "url": "https://www.marvel.com/comics/issue/89519/the_amazing_spider-man_2018_64",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-04-21T00:00:00+0000",
+      "mu": "2021-07-26T00:00:00+0000",
+      "digitalId": 56480,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/606f61e76d40f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89520,
+      "title": "The Amazing Spider-Man (2018) #65",
+      "number": "65",
+      "url": "https://www.marvel.com/comics/issue/89520/the_amazing_spider-man_2018_65",
+      "seriesId": 24396,
+      "seriesName": "The Amazing Spider-Man (2018 - 2022)",
+      "onSale": "2021-05-05T00:00:00+0000",
+      "mu": "2021-08-09T00:00:00+0000",
+      "digitalId": 56780,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/b0/608990e67f369",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Federico Vicentini",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 94226,
+      "title": "Giant-Size Amazing Spider-Man: King's Ransom (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/94226/giant-size_amazing_spider-man_kings_ransom_2021_1",
+      "seriesId": 32136,
+      "seriesName": "Giant-Size Amazing Spider-Man: King's Ransom (2021)",
+      "onSale": "2021-05-12T00:00:00+0000",
+      "mu": "2021-08-16T00:00:00+0000",
+      "digitalId": 56794,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/608731b62b984",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roge Antonio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Spencer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89598,
+      "title": "Daredevil (2019) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/89598/daredevil_2019_28",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-03-10T00:00:00+0000",
+      "mu": "2021-06-14T00:00:00+0000",
+      "digitalId": 56395,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/603d21e9587e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89599,
+      "title": "Daredevil (2019) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/89599/daredevil_2019_29",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-04-14T00:00:00+0000",
+      "mu": "2021-07-19T00:00:00+0000",
+      "digitalId": 56495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/606610666f8d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89600,
+      "title": "Daredevil (2019) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/89600/daredevil_2019_30",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-05-19T00:00:00+0000",
+      "mu": "2021-05-19T00:00:00+0000",
+      "digitalId": 56791,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/60afe347009cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89601,
+      "title": "Daredevil (2019) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/89601/daredevil_2019_31",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-06-30T00:00:00+0000",
+      "mu": "2021-10-04T00:00:00+0000",
+      "digitalId": 56879,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/609ed03435b88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89602,
+      "title": "Daredevil (2019) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/89602/daredevil_2019_32",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-07-28T00:00:00+0000",
+      "mu": "2021-11-01T00:00:00+0000",
+      "digitalId": 57042,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60fad327e5636",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89603,
+      "title": "Daredevil (2019) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/89603/daredevil_2019_33",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-08-11T00:00:00+0000",
+      "mu": "2021-11-15T00:00:00+0000",
+      "digitalId": 57167,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/610411a669e6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89604,
+      "title": "Daredevil (2019) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/89604/daredevil_2019_34",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-09-08T00:00:00+0000",
+      "mu": "2021-12-13T00:00:00+0000",
+      "digitalId": 57650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/612e8dbb1fc53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89605,
+      "title": "Daredevil (2019) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/89605/daredevil_2019_35",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-10-27T00:00:00+0000",
+      "mu": "2021-10-27T00:00:00+0000",
+      "digitalId": 57774,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/6169eef4200d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89606,
+      "title": "Daredevil (2019) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/89606/daredevil_2019_36",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-12-01T00:00:00+0000",
+      "mu": "2022-03-07T00:00:00+0000",
+      "digitalId": 57891,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/619e63883aa03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96212,
+      "title": "Devil's Reign (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/96212/devils_reign_2021_1",
+      "seriesId": 32952,
+      "seriesName": "Devil's Reign (2021 - 2022)",
+      "onSale": "2021-12-08T00:00:00+0000",
+      "mu": "2022-03-14T00:00:00+0000",
+      "digitalId": 58172,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/61ae1edb8ab89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99047,
+      "title": "Devil's Reign: Villains for Hire (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/99047/devils_reign_villains_for_hire_2022_1",
+      "seriesId": 34155,
+      "seriesName": "Devil's Reign: Villains for Hire (2022)",
+      "onSale": "2022-01-19T00:00:00+0000",
+      "mu": "2022-04-25T00:00:00+0000",
+      "digitalId": 58516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/61cf40926d35f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andy Owens",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Livesay",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lorenzo Ruggiero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Clay Chapman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99048,
+      "title": "Devil's Reign: Villains for Hire (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/99048/devils_reign_villains_for_hire_2022_2",
+      "seriesId": 34155,
+      "seriesName": "Devil's Reign: Villains for Hire (2022)",
+      "onSale": "2022-02-23T00:00:00+0000",
+      "mu": "2022-05-30T00:00:00+0000",
+      "digitalId": 58624,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/10/6201554a2c0ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lorenzo Ruggiero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Skan Srisuwan",
+          "role": "penciler"
+        },
+        {
+          "name": "Clay Chapman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98329,
+      "title": "Devil's Reign: X-Men (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98329/devils_reign_x-men_2022_1",
+      "seriesId": 33917,
+      "seriesName": "Devil's Reign: X-Men (2022 - Present)",
+      "onSale": "2022-01-19T00:00:00+0000",
+      "mu": "2022-04-25T00:00:00+0000",
+      "digitalId": 58518,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/61cf405563112",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98330,
+      "title": "Devil's Reign: X-Men (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/98330/devils_reign_x-men_2022_2",
+      "seriesId": 33917,
+      "seriesName": "Devil's Reign: X-Men (2022 - Present)",
+      "onSale": "2022-03-02T00:00:00+0000",
+      "mu": "2022-05-30T00:00:00+0000",
+      "digitalId": 58625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/62017965a2cd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98331,
+      "title": "Devil's Reign: X-Men (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/98331/devils_reign_x-men_2022_3",
+      "seriesId": 33917,
+      "seriesName": "Devil's Reign: X-Men (2022 - Present)",
+      "onSale": "2022-03-23T00:00:00+0000",
+      "mu": "2022-06-27T00:00:00+0000",
+      "digitalId": 58805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/6227c9d74b42f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96213,
+      "title": "Devil's Reign (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/96213/devils_reign_2021_2",
+      "seriesId": 32952,
+      "seriesName": "Devil's Reign (2021 - 2022)",
+      "onSale": "2021-12-29T00:00:00+0000",
+      "mu": "2022-04-04T00:00:00+0000",
+      "digitalId": 58173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/61a92d22b964c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99044,
+      "title": "Devil's Reign: Superior Four (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/99044/devils_reign_superior_four_2022_1",
+      "seriesId": 34154,
+      "seriesName": "Devil's Reign: Superior Four (2022)",
+      "onSale": "2022-01-12T00:00:00+0000",
+      "mu": "2022-04-18T00:00:00+0000",
+      "digitalId": 58515,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/61d4c3e2f060b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Davide Tinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99045,
+      "title": "Devil's Reign: Superior Four (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/99045/devils_reign_superior_four_2022_2",
+      "seriesId": 34154,
+      "seriesName": "Devil's Reign: Superior Four (2022)",
+      "onSale": "2022-02-16T00:00:00+0000",
+      "mu": "2022-05-23T00:00:00+0000",
+      "digitalId": 58623,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/6201554a3290b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Davide Tinto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99046,
+      "title": "Devil's Reign: Superior Four (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/99046/devils_reign_superior_four_2022_3",
+      "seriesId": 34154,
+      "seriesName": "Devil's Reign: Superior Four (2022)",
+      "onSale": "2022-03-09T00:00:00+0000",
+      "mu": "2022-06-06T00:00:00+0000",
+      "digitalId": 58803,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/6217ed8cb130f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Davide Tinto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Shavrin",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99042,
+      "title": "Devil's Reign: Moon Knight (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/99042/devils_reign_moon_knight_2022_1",
+      "seriesId": 34152,
+      "seriesName": "Devil's Reign: Moon Knight (2022)",
+      "onSale": "2022-03-09T00:00:00+0000",
+      "mu": "2022-06-06T00:00:00+0000",
+      "digitalId": 58802,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/6217ed8c8c9cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Federico Sabbatini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rod Reis",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 93855,
+      "title": "Moon Knight (2021) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/93855/moon_knight_2021_8",
+      "seriesId": 32071,
+      "seriesName": "Moon Knight (2021 - Present)",
+      "onSale": "2022-02-09T00:00:00+0000",
+      "mu": "2022-02-09T00:00:00+0000",
+      "digitalId": 58638,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/620155884c727",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alessandro Cappuccio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cory Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98464,
+      "title": "Spider-Woman (2020) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/98464/spider-woman_2020_18",
+      "seriesId": 28048,
+      "seriesName": "Spider-Woman (2020 - 2022)",
+      "onSale": "2022-01-12T00:00:00+0000",
+      "mu": "2022-04-18T00:00:00+0000",
+      "digitalId": 58194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/61d4c3fcbc928",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jung-Geun Yoon",
+          "role": "penciler"
+        },
+        {
+          "name": "Karla Pacheco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99050,
+      "title": "Devil's Reign: Winter Soldier (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/99050/devils_reign_winter_soldier_2022_1",
+      "seriesId": 34156,
+      "seriesName": "Devil's Reign: Winter Soldier (2022)",
+      "onSale": "2022-01-26T00:00:00+0000",
+      "mu": "2022-05-02T00:00:00+0000",
+      "digitalId": 58517,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/61cf3ffb85263",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Felipe Massafera",
+          "role": "penciler"
+        },
+        {
+          "name": "Collin Kelly",
+          "role": "writer"
+        },
+        {
+          "name": "Jackson Lanzing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98676,
+      "title": "Daredevil: Woman Without Fear (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98676/daredevil_woman_without_fear_2022_1",
+      "seriesId": 34025,
+      "seriesName": "Daredevil: Woman Without Fear (2022)",
+      "onSale": "2022-01-12T00:00:00+0000",
+      "mu": "2022-04-18T00:00:00+0000",
+      "digitalId": 58509,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/61d4c3e2f0d76",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96214,
+      "title": "Devil's Reign (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/96214/devils_reign_2021_3",
+      "seriesId": 32952,
+      "seriesName": "Devil's Reign (2021 - 2022)",
+      "onSale": "2022-01-26T00:00:00+0000",
+      "mu": "2022-05-02T00:00:00+0000",
+      "digitalId": 58514,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/61cf3ffb9ccf4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98677,
+      "title": "Daredevil: Woman Without Fear (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/98677/daredevil_woman_without_fear_2022_2",
+      "seriesId": 34025,
+      "seriesName": "Daredevil: Woman Without Fear (2022)",
+      "onSale": "2022-02-02T00:00:00+0000",
+      "mu": "2022-05-09T00:00:00+0000",
+      "digitalId": 58619,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/61f98e88a237e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99043,
+      "title": "Devil's Reign: Spider-Man (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/99043/devils_reign_spider-man_2022_1",
+      "seriesId": 34153,
+      "seriesName": "Devil's Reign: Spider-Man (2022)",
+      "onSale": "2022-03-02T00:00:00+0000",
+      "mu": "2022-05-30T00:00:00+0000",
+      "digitalId": 58622,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/6201796671372",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Ze Carlos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Gomez",
+          "role": "penciler"
+        },
+        {
+          "name": "Anthony Piper",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98465,
+      "title": "Spider-Woman (2020) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/98465/spider-woman_2020_19",
+      "seriesId": 28048,
+      "seriesName": "Spider-Woman (2020 - 2022)",
+      "onSale": "2022-02-02T00:00:00+0000",
+      "mu": "2022-05-09T00:00:00+0000",
+      "digitalId": 58542,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/61f98e48a3878",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jung-Geun Yoon",
+          "role": "penciler"
+        },
+        {
+          "name": "Karla Pacheco",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96215,
+      "title": "Devil's Reign (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/96215/devils_reign_2021_4",
+      "seriesId": 32952,
+      "seriesName": "Devil's Reign (2021 - 2022)",
+      "onSale": "2022-02-09T00:00:00+0000",
+      "mu": "2022-05-16T00:00:00+0000",
+      "digitalId": 58621,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/620155a44b835",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 99049,
+      "title": "Devil's Reign: Villains for Hire (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/99049/devils_reign_villains_for_hire_2022_3",
+      "seriesId": 34155,
+      "seriesName": "Devil's Reign: Villains for Hire (2022)",
+      "onSale": "2022-03-23T00:00:00+0000",
+      "mu": "2022-06-27T00:00:00+0000",
+      "digitalId": 58804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/61f0187e644b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lorenzo Ruggiero",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Skan Srisuwan",
+          "role": "penciler"
+        },
+        {
+          "name": "Clay Chapman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 96216,
+      "title": "Devil's Reign (2021) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/96216/devils_reign_2021_5",
+      "seriesId": 32952,
+      "seriesName": "Devil's Reign (2021 - 2022)",
+      "onSale": "2022-03-09T00:00:00+0000",
+      "mu": "2022-06-13T00:00:00+0000",
+      "digitalId": 58800,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/6227c6afd6058",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98678,
+      "title": "Daredevil: Woman Without Fear (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/98678/daredevil_woman_without_fear_2022_3",
+      "seriesId": 34025,
+      "seriesName": "Daredevil: Woman Without Fear (2022)",
+      "onSale": "2022-03-02T00:00:00+0000",
+      "mu": "2022-06-06T00:00:00+0000",
+      "digitalId": 58797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/6217ed8e07039",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98681,
+      "title": "Devil's Reign (2021) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/98681/devils_reign_2021_6",
+      "seriesId": 32952,
+      "seriesName": "Devil's Reign (2021 - 2022)",
+      "onSale": "2022-04-06T00:00:00+0000",
+      "mu": "2022-07-11T00:00:00+0000",
+      "digitalId": 58801,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/62432e8cef8bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102241,
+      "title": "Devil's Reign: Omega (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/102241/devils_reign_omega_2022_1",
+      "seriesId": 35342,
+      "seriesName": "Devil's Reign: Omega (2022)",
+      "onSale": "2022-05-25T00:00:00+0000",
+      "mu": "2022-08-29T00:00:00+0000",
+      "digitalId": 59342,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/62b9e1eee0232",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Luciano Vecchio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "In-Hyuk Lee",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Zub",
+          "role": "writer"
+        },
+        {
+          "name": "Rodney Barnes",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101391,
+      "title": "Joe Fixit (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/101391/joe_fixit_2023_1",
+      "seriesId": 34699,
+      "seriesName": "Joe Fixit (2023)",
+      "onSale": "2023-01-04T00:00:00+0000",
+      "mu": "2023-01-04T00:00:00+0000",
+      "digitalId": 61221,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/63b477ff066f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cully Hamner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101392,
+      "title": "Joe Fixit (2023) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/101392/joe_fixit_2023_2",
+      "seriesId": 34699,
+      "seriesName": "Joe Fixit (2023)",
+      "onSale": "2023-02-08T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61850,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/63d28eca9f28d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cully Hamner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101393,
+      "title": "Joe Fixit (2023) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/101393/joe_fixit_2023_3",
+      "seriesId": 34699,
+      "seriesName": "Joe Fixit (2023)",
+      "onSale": "2023-03-22T00:00:00+0000",
+      "mu": "2023-03-02T14:47:00+0000",
+      "digitalId": 61981,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/640905f9a45a1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cully Hamner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101394,
+      "title": "Joe Fixit (2023) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/101394/joe_fixit_2023_4",
+      "seriesId": 34699,
+      "seriesName": "Joe Fixit (2023)",
+      "onSale": "2023-04-05T00:00:00+0000",
+      "mu": "2023-04-05T00:00:00+0000",
+      "digitalId": 62208,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/641e085f0a01a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cully Hamner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101395,
+      "title": "Joe Fixit (2023) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/101395/joe_fixit_2023_5",
+      "seriesId": 34699,
+      "seriesName": "Joe Fixit (2023)",
+      "onSale": "2023-05-03T00:00:00+0000",
+      "mu": "2023-04-13T10:14:00+0000",
+      "digitalId": 62517,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/6451114137ad0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cully Hamner",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101536,
+      "title": "Invincible Iron Man (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/101536/invincible_iron_man_2022_8",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-07-26T00:00:00+0000",
+      "mu": "2023-06-16T11:45:00+0000",
+      "digitalId": 62998,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/64c2903f7698d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101537,
+      "title": "Invincible Iron Man (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/101537/invincible_iron_man_2022_9",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-08-23T00:00:00+0000",
+      "mu": "2023-08-14T08:31:00+0000",
+      "digitalId": 63162,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/64ecae1306744",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101538,
+      "title": "Invincible Iron Man (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/101538/invincible_iron_man_2022_10",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-09-27T00:00:00+0000",
+      "mu": "2023-09-14T13:13:00+0000",
+      "digitalId": 63666,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/65299042e7e0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Juan Frigeri",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lucas Werneck",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101539,
+      "title": "Invincible Iron Man (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/101539/invincible_iron_man_2022_11",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-10-18T00:00:00+0000",
+      "mu": "2023-10-03T09:50:00+0000",
+      "digitalId": 63833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/65298f4c9cc77",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrea DI Vito",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101540,
+      "title": "Invincible Iron Man (2022) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/101540/invincible_iron_man_2022_12",
+      "seriesId": 34717,
+      "seriesName": "Invincible Iron Man (2022 - Present)",
+      "onSale": "2023-11-22T00:00:00+0000",
+      "mu": "2023-11-08T00:00:00+0000",
+      "digitalId": 64100,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/654bb01317491",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ig Guara",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kael Ngu",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Duggan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109627,
+      "title": "The Amazing Spider-Man (2022) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/109627/the_amazing_spider-man_2022_40",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2023-12-20T00:00:00+0000",
+      "mu": "2023-12-07T00:00:00+0000",
+      "digitalId": 64297,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/6596e22d1bc73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109628,
+      "title": "The Amazing Spider-Man (2022) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/109628/the_amazing_spider-man_2022_41",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-01-03T00:00:00+0000",
+      "mu": "2023-12-08T00:00:00+0000",
+      "digitalId": 64484,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/6596e1869cbb1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109629,
+      "title": "The Amazing Spider-Man (2022) #42",
+      "number": "42",
+      "url": "https://www.marvel.com/comics/issue/109629/the_amazing_spider-man_2022_42",
+      "seriesId": 32866,
+      "seriesName": "The Amazing Spider-Man (2022 - Present)",
+      "onSale": "2024-01-17T00:00:00+0000",
+      "mu": "2024-01-11T00:00:00+0000",
+      "digitalId": 64485,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/65a00c88b22b1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105845,
+      "title": "Daredevil (2023) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/105845/daredevil_2023_8",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-04-24T00:00:00+0000",
+      "mu": "2024-04-12T00:00:00+0000",
+      "digitalId": 66178,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/66154101e23c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 88,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Eric Koda",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Raffaele",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tommaso Bianchi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Bazaldua",
+          "role": "penciler"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ann Nocenti",
+          "role": "writer"
+        },
+        {
+          "name": "D.G. Chichester",
+          "role": "writer"
+        },
+        {
+          "name": "Erica Schultz",
+          "role": "writer"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105846,
+      "title": "Daredevil (2023) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/105846/daredevil_2023_9",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-05-08T00:00:00+0000",
+      "mu": "2024-04-24T00:00:00+0000",
+      "digitalId": 66600,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/6630066401685",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 105847,
+      "title": "Daredevil (2023) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/105847/daredevil_2023_10",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-06-26T00:00:00+0000",
+      "mu": "2024-06-12T00:00:00+0000",
+      "digitalId": 67007,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/6679776faba43",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juann Cabal",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109694,
+      "title": "Daredevil (2023) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/109694/daredevil_2023_11",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-07-10T00:00:00+0000",
+      "mu": "2024-06-27T00:00:00+0000",
+      "digitalId": 67835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/66797507738b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109695,
+      "title": "Daredevil (2023) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/109695/daredevil_2023_12",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-08-07T00:00:00+0000",
+      "mu": "2024-07-24T00:00:00+0000",
+      "digitalId": 67970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/66acfcf4b7874",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 109696,
+      "title": "Daredevil (2023) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/109696/daredevil_2023_13",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2024-09-04T00:00:00+0000",
+      "mu": "2024-08-29T00:00:00+0000",
+      "digitalId": 68483,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/66d082afb331c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christopher Campana",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125672,
+      "title": "The Thing (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/125672/the_thing_2025_1",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-05-21T00:00:00+0000",
+      "mu": "2025-05-21T00:00:00+0000",
+      "digitalId": 70239,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/80/6826063441807",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125673,
+      "title": "The Thing (2025) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/125673/the_thing_2025_2",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-06-25T00:00:00+0000",
+      "mu": "2025-06-25T00:00:00+0000",
+      "digitalId": 70240,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/67dc3f41bc673",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125674,
+      "title": "The Thing (2025) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/125674/the_thing_2025_3",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-07-30T00:00:00+0000",
+      "mu": "2025-07-30T00:00:00+0000",
+      "digitalId": 70241,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/6876841c56483",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125675,
+      "title": "The Thing (2025) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/125675/the_thing_2025_4",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-08-27T00:00:00+0000",
+      "mu": "2025-08-21T00:00:00+0000",
+      "digitalId": 70242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/e0/689ce5f789f32",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125676,
+      "title": "The Thing (2025) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/125676/the_thing_2025_5",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-09-24T00:00:00+0000",
+      "mu": "2025-09-11T00:00:00+0000",
+      "digitalId": 70243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/68c1c62f74a72",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123392,
+      "title": "Punisher: Red Band (2025) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/123392/punisher_red_band_2025_1",
+      "seriesId": 42755,
+      "seriesName": "Punisher: Red Band (2025 - Present)",
+      "onSale": "2025-09-10T00:00:00+0000",
+      "mu": "2025-09-10T00:00:00+0000",
+      "digitalId": 73478,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/68ae095f7f718",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 123393,
+      "title": "Punisher: Red Band (2025) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/123393/punisher_red_band_2025_2",
+      "seriesId": 42755,
+      "seriesName": "Punisher: Red Band (2025 - Present)",
+      "onSale": "2025-10-15T00:00:00+0000",
+      "mu": "2025-10-15T00:00:00+0000",
+      "digitalId": 73479,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/68de9bf326adb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Julius Ohta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Benjamin Percy",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

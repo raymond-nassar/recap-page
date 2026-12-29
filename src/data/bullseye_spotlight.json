@@ -1,0 +1,4001 @@
+{
+  "id": "bullseye-spotlight",
+  "name": "Bullseye",
+  "description": "Bullseye can kill with anything he throws, and his feud with Daredevil runs through every era. Daredevil comes first, then Punisher, Thunderbolts and Dark Avengers, with Shadowland in the middle and the latest Daredevil to close.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/bullseye-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:48:53.663Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 138,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 8125,
+      "title": "Daredevil (1964) #146",
+      "number": "146",
+      "url": "https://www.marvel.com/comics/issue/8125/daredevil_1964_146",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1977-06-01T00:00:00+0000",
+      "mu": "1977-06-01T00:00:00+0000",
+      "digitalId": 1667,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b47b56456a3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Jim Mooney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gil Kane",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Shooter",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 8150,
+      "title": "Daredevil (1964) #169",
+      "number": "169",
+      "url": "https://www.marvel.com/comics/issue/8150/daredevil_1964_169",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-03-01T00:00:00+0000",
+      "mu": "1981-03-01T00:00:00+0000",
+      "digitalId": 1671,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5b4cea056a55d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8152,
+      "title": "Daredevil (1964) #170",
+      "number": "170",
+      "url": "https://www.marvel.com/comics/issue/8152/daredevil_1964_170",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-05-01T00:00:00+0000",
+      "mu": "1981-05-01T00:00:00+0000",
+      "digitalId": 5561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5b4cf8a36f895",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8153,
+      "title": "Daredevil (1964) #171",
+      "number": "171",
+      "url": "https://www.marvel.com/comics/issue/8153/daredevil_1964_171",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-06-01T00:00:00+0000",
+      "mu": "1981-06-01T00:00:00+0000",
+      "digitalId": 5562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/5b4de8203a067",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8154,
+      "title": "Daredevil (1964) #172",
+      "number": "172",
+      "url": "https://www.marvel.com/comics/issue/8154/daredevil_1964_172",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1981-07-01T00:00:00+0000",
+      "mu": "1981-07-01T00:00:00+0000",
+      "digitalId": 5563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5b4df571bc7e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 8164,
+      "title": "Daredevil (1964) #181",
+      "number": "181",
+      "url": "https://www.marvel.com/comics/issue/8164/daredevil_1964_181",
+      "seriesId": 2002,
+      "seriesName": "Daredevil (1964 - 1998)",
+      "onSale": "1982-04-01T00:00:00+0000",
+      "mu": "1982-04-01T00:00:00+0000",
+      "digitalId": 1672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bc47aaa7154d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Frank Miller",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18962,
+      "title": "Punisher (2001) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/18962/punisher_2001_5",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-10-10T00:00:00+0000",
+      "mu": "2001-10-10T00:00:00+0000",
+      "digitalId": 6743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/649b294ad3600",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18963,
+      "title": "Punisher (2001) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/18963/punisher_2001_6",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-11-21T00:00:00+0000",
+      "mu": "2001-11-21T00:00:00+0000",
+      "digitalId": 6745,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/4bb71f57432b3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18964,
+      "title": "Punisher (2001) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/18964/punisher_2001_7",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2001-12-12T00:00:00+0000",
+      "mu": "2001-12-12T00:00:00+0000",
+      "digitalId": 6746,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/4bb71f526c024",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18965,
+      "title": "Punisher (2001) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/18965/punisher_2001_8",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-01-30T00:00:00+0000",
+      "mu": "2002-01-30T00:00:00+0000",
+      "digitalId": 6748,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bb71f4a51a9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Lilly",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Zimmerman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18966,
+      "title": "Punisher (2001) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/18966/punisher_2001_9",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-02-13T00:00:00+0000",
+      "mu": "2002-02-13T00:00:00+0000",
+      "digitalId": 6750,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/4bb71ee32fa16",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18967,
+      "title": "Punisher (2001) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/18967/punisher_2001_10",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-03-13T00:00:00+0000",
+      "mu": "2002-03-13T00:00:00+0000",
+      "digitalId": 6716,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4bb71dc864885",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18968,
+      "title": "Punisher (2001) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/18968/punisher_2001_11",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-04-17T00:00:00+0000",
+      "mu": "2002-04-17T00:00:00+0000",
+      "digitalId": 6718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/4bb71dc39b6d1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18969,
+      "title": "Punisher (2001) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/18969/punisher_2001_12",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-05-15T00:00:00+0000",
+      "mu": "2002-05-15T00:00:00+0000",
+      "digitalId": 6720,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/70/4bb71da066bab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Manuel Gutierrez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Peyer",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18970,
+      "title": "Punisher (2001) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/18970/punisher_2001_13",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-06-12T00:00:00+0000",
+      "mu": "2002-06-12T00:00:00+0000",
+      "digitalId": 6721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/4bb71d87cdf86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18971,
+      "title": "Punisher (2001) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/18971/punisher_2001_14",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-08-28T00:00:00+0000",
+      "mu": "2002-08-28T00:00:00+0000",
+      "digitalId": 6722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/4bb71d75db029",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18972,
+      "title": "Punisher (2001) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/18972/punisher_2001_15",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-09-04T00:00:00+0000",
+      "mu": "2002-09-04T00:00:00+0000",
+      "digitalId": 6723,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/4bb71d71147c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18973,
+      "title": "Punisher (2001) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/18973/punisher_2001_16",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-10-02T00:00:00+0000",
+      "mu": "2002-10-02T00:00:00+0000",
+      "digitalId": 6724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/4bb71d57c19f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18974,
+      "title": "Punisher (2001) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/18974/punisher_2001_17",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-10-30T00:00:00+0000",
+      "mu": "2002-10-30T00:00:00+0000",
+      "digitalId": 6725,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/59bbecdfd15a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18975,
+      "title": "Punisher (2001) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/18975/punisher_2001_18",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-11-13T00:00:00+0000",
+      "mu": "2002-11-13T00:00:00+0000",
+      "digitalId": 6726,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bb71d2b7c2cf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 18976,
+      "title": "Punisher (2001) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/18976/punisher_2001_19",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2002-12-11T00:00:00+0000",
+      "mu": "2002-12-11T00:00:00+0000",
+      "digitalId": 6727,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/4bb71c14823bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17174,
+      "title": "Punisher (2001) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/17174/punisher_2001_20",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-01-01T00:00:00+0000",
+      "mu": "2003-01-01T00:00:00+0000",
+      "digitalId": 4334,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/4bb682d2784e9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 17175,
+      "title": "Punisher (2001) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/17175/punisher_2001_21",
+      "seriesId": 436,
+      "seriesName": "Punisher (2001 - 2003)",
+      "onSale": "2003-02-05T00:00:00+0000",
+      "mu": "2003-02-05T00:00:00+0000",
+      "digitalId": 4333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/55bfd42d22b56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2298,
+      "title": "Daredevil (1998) #76",
+      "number": "76",
+      "url": "https://www.marvel.com/comics/issue/2298/daredevil_1998_76",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-08-24T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1708,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/57470b733fd27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2483,
+      "title": "Daredevil (1998) #77",
+      "number": "77",
+      "url": "https://www.marvel.com/comics/issue/2483/daredevil_1998_77",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-09-28T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/572d0c49d36ad",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 2484,
+      "title": "Daredevil (1998) #78",
+      "number": "78",
+      "url": "https://www.marvel.com/comics/issue/2484/daredevil_1998_78",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-10-26T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1710,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/572d0d466f69f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3042,
+      "title": "Daredevil (1998) #79",
+      "number": "79",
+      "url": "https://www.marvel.com/comics/issue/3042/daredevil_1998_79",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-11-23T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1711,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/572d0d43e66be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 3146,
+      "title": "Daredevil (1998) #80",
+      "number": "80",
+      "url": "https://www.marvel.com/comics/issue/3146/daredevil_1998_80",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2005-12-28T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/572d0d47330c9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3369,
+      "title": "Daredevil (1998) #81",
+      "number": "81",
+      "url": "https://www.marvel.com/comics/issue/3369/daredevil_1998_81",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-01-25T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 1713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/e0/56d7581d7996f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 3482,
+      "title": "Daredevil (1998) #82",
+      "number": "82",
+      "url": "https://www.marvel.com/comics/issue/3482/daredevil_1998_82",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-02-15T00:00:00+0000",
+      "mu": "2006-02-15T00:00:00+0000",
+      "digitalId": 1140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/4d250ded85b05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": []
+    },
+    {
+      "issueId": 3946,
+      "title": "Daredevil (1998) #83",
+      "number": "83",
+      "url": "https://www.marvel.com/comics/issue/3946/daredevil_1998_83",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-03-22T00:00:00+0000",
+      "mu": "2006-03-22T00:00:00+0000",
+      "digitalId": 5650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/572d0d4677b4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4070,
+      "title": "Daredevil (1998) #84",
+      "number": "84",
+      "url": "https://www.marvel.com/comics/issue/4070/daredevil_1998_84",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-04-19T00:00:00+0000",
+      "mu": "2006-04-19T00:00:00+0000",
+      "digitalId": 5651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/572d0ff0b338e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4183,
+      "title": "Daredevil (1998) #85",
+      "number": "85",
+      "url": "https://www.marvel.com/comics/issue/4183/daredevil_1998_85",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-05-24T00:00:00+0000",
+      "mu": "2006-05-24T00:00:00+0000",
+      "digitalId": 5652,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/e0/4d24e8acaadb6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4284,
+      "title": "Daredevil (1998) #86",
+      "number": "86",
+      "url": "https://www.marvel.com/comics/issue/4284/daredevil_1998_86",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-06-28T00:00:00+0000",
+      "mu": "2006-06-28T00:00:00+0000",
+      "digitalId": 5653,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/572d102cedd23",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 4439,
+      "title": "Daredevil (1998) #87",
+      "number": "87",
+      "url": "https://www.marvel.com/comics/issue/4439/daredevil_1998_87",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2006-07-26T00:00:00+0000",
+      "mu": "2006-07-26T00:00:00+0000",
+      "digitalId": 5654,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/4bb6abe28cd0d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5812,
+      "title": "Thunderbolts (2006) #110",
+      "number": "110",
+      "url": "https://www.marvel.com/comics/issue/5812/thunderbolts_2006_110",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-01-10T00:00:00+0000",
+      "mu": "2007-01-10T00:00:00+0000",
+      "digitalId": 8633,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/65d5296223983",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 5965,
+      "title": "Thunderbolts (2006) #111",
+      "number": "111",
+      "url": "https://www.marvel.com/comics/issue/5965/thunderbolts_2006_111",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-02-14T00:00:00+0000",
+      "mu": "2009-12-15T00:00:00+0000",
+      "digitalId": 8635,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/5c1a9c335a4ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": []
+    },
+    {
+      "issueId": 6121,
+      "title": "Thunderbolts (2006) #112",
+      "number": "112",
+      "url": "https://www.marvel.com/comics/issue/6121/thunderbolts_2006_112",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-03-14T00:00:00+0000",
+      "mu": "2007-03-14T00:00:00+0000",
+      "digitalId": 8638,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5744c965d04b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 6262,
+      "title": "Thunderbolts (2006) #113",
+      "number": "113",
+      "url": "https://www.marvel.com/comics/issue/6262/thunderbolts_2006_113",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-04-11T00:00:00+0000",
+      "mu": "2007-04-11T00:00:00+0000",
+      "digitalId": 8640,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5c1aac7925258",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 13439,
+      "title": "Thunderbolts (2006) #114",
+      "number": "114",
+      "url": "https://www.marvel.com/comics/issue/13439/thunderbolts_2006_114",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-05-09T00:00:00+0000",
+      "mu": "2007-05-09T00:00:00+0000",
+      "digitalId": 8641,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5c1ab3ff1e158",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 15820,
+      "title": "Thunderbolts (2006) #115",
+      "number": "115",
+      "url": "https://www.marvel.com/comics/issue/15820/thunderbolts_2006_115",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-06-27T00:00:00+0000",
+      "mu": "2007-06-27T00:00:00+0000",
+      "digitalId": 8643,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/5c1ab9ef6fe4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 16123,
+      "title": "Thunderbolts (2006) #116",
+      "number": "116",
+      "url": "https://www.marvel.com/comics/issue/16123/thunderbolts_2006_116",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-08-22T00:00:00+0000",
+      "mu": "2007-08-22T00:00:00+0000",
+      "digitalId": 8645,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5c1ac06b09677",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16472,
+      "title": "Thunderbolts (2006) #117",
+      "number": "117",
+      "url": "https://www.marvel.com/comics/issue/16472/thunderbolts_2006_117",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2007-10-24T00:00:00+0000",
+      "mu": "2007-10-24T00:00:00+0000",
+      "digitalId": 8646,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/5c1bb17fa6862",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16473,
+      "title": "Thunderbolts (2006) #118",
+      "number": "118",
+      "url": "https://www.marvel.com/comics/issue/16473/thunderbolts_2006_118",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-01-02T00:00:00+0000",
+      "mu": "2008-01-02T00:00:00+0000",
+      "digitalId": 8647,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5c1bb8810e759",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17597,
+      "title": "Thunderbolts (2006) #119",
+      "number": "119",
+      "url": "https://www.marvel.com/comics/issue/17597/thunderbolts_2006_119",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-03-12T00:00:00+0000",
+      "mu": "2008-03-12T00:00:00+0000",
+      "digitalId": 11627,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5c1bc4a6ad4f8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20839,
+      "title": "Thunderbolts (2006) #120",
+      "number": "120",
+      "url": "https://www.marvel.com/comics/issue/20839/thunderbolts_2006_120",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-05-14T00:00:00+0000",
+      "mu": "2008-05-14T00:00:00+0000",
+      "digitalId": 11628,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/5c1bd34a1a2c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21335,
+      "title": "Thunderbolts (2006) #121",
+      "number": "121",
+      "url": "https://www.marvel.com/comics/issue/21335/thunderbolts_2006_121",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-06-25T00:00:00+0000",
+      "mu": "2008-06-25T00:00:00+0000",
+      "digitalId": 11629,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5c1bda90485d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21514,
+      "title": "Thunderbolts (2006) #122",
+      "number": "122",
+      "url": "https://www.marvel.com/comics/issue/21514/thunderbolts_2006_122",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-07-23T00:00:00+0000",
+      "mu": "2008-07-23T00:00:00+0000",
+      "digitalId": 11630,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5c1bec6e73487",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fernando Blanco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21717,
+      "title": "Thunderbolts (2006) #123",
+      "number": "123",
+      "url": "https://www.marvel.com/comics/issue/21717/thunderbolts_2006_123",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-08-27T00:00:00+0000",
+      "mu": "2008-08-27T00:00:00+0000",
+      "digitalId": 11631,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/10/5c1bf1ce8dac6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fernando Blanco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 21944,
+      "title": "Thunderbolts (2006) #124",
+      "number": "124",
+      "url": "https://www.marvel.com/comics/issue/21944/thunderbolts_2006_124",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-09-24T00:00:00+0000",
+      "mu": "2008-09-24T00:00:00+0000",
+      "digitalId": 11632,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5c1bf7782e68f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Fernando Blanco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22272,
+      "title": "Thunderbolts (2006) #125",
+      "number": "125",
+      "url": "https://www.marvel.com/comics/issue/22272/thunderbolts_2006_125",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-10-22T00:00:00+0000",
+      "mu": "2008-10-22T00:00:00+0000",
+      "digitalId": 11633,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5c1bfcd5eb572",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Fernando Blanco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22480,
+      "title": "Thunderbolts (2006) #126",
+      "number": "126",
+      "url": "https://www.marvel.com/comics/issue/22480/thunderbolts_2006_126",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-11-19T00:00:00+0000",
+      "mu": "2008-11-19T00:00:00+0000",
+      "digitalId": 11634,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/80/5c1c0254217b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto De La Torre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mattina",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 22881,
+      "title": "Thunderbolts (2006) #127",
+      "number": "127",
+      "url": "https://www.marvel.com/comics/issue/22881/thunderbolts_2006_127",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2008-12-17T00:00:00+0000",
+      "mu": "2008-12-17T00:00:00+0000",
+      "digitalId": 11635,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5744ce5d3eef1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto De La Torre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Mattina",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23175,
+      "title": "Dark Avengers (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/23175/dark_avengers_2009_1",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-01-21T00:00:00+0000",
+      "mu": "2009-01-21T00:00:00+0000",
+      "digitalId": 12982,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/514c9ca17bba9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabriele Dell'otto",
+          "role": "penciler"
+        },
+        {
+          "name": "Marko Djurdjevic",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Paul Renaud",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23655,
+      "title": "Dark Avengers (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/23655/dark_avengers_2009_2",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-02-18T00:00:00+0000",
+      "mu": "2009-02-18T00:00:00+0000",
+      "digitalId": 13539,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/514c9cc2cd25c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 23821,
+      "title": "Dark Avengers (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/23821/dark_avengers_2009_3",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-03-18T00:00:00+0000",
+      "mu": "2009-03-18T00:00:00+0000",
+      "digitalId": 12983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/514c9ce657dee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24013,
+      "title": "Dark Avengers (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/24013/dark_avengers_2009_4",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-04-29T00:00:00+0000",
+      "mu": "2009-04-29T00:00:00+0000",
+      "digitalId": 12529,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/514c9e4c8497a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24216,
+      "title": "Dark Avengers (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/24216/dark_avengers_2009_5",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-06-03T00:00:00+0000",
+      "mu": "2009-06-03T00:00:00+0000",
+      "digitalId": 12580,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/514c9eef8c7d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24810,
+      "title": "Dark Avengers (2009) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/24810/dark_avengers_2009_6",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-06-24T00:00:00+0000",
+      "mu": "2009-06-24T00:00:00+0000",
+      "digitalId": 12677,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/514c9f24153c0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Will Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24812,
+      "title": "Dark Avengers (2009) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/24812/dark_avengers_2009_7",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-07-15T00:00:00+0000",
+      "mu": "2009-07-15T00:00:00+0000",
+      "digitalId": 12945,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/514c9f5f097d9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Pennington",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24813,
+      "title": "Dark Avengers (2009) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/24813/dark_avengers_2009_8",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2011-01-24T00:00:00+0000",
+      "digitalId": 16557,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/514ca06314a11",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Luke Ross",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rick Magyar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Fraction",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24814,
+      "title": "Dark Avengers (2009) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/24814/dark_avengers_2009_9",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-09-16T00:00:00+0000",
+      "mu": "2009-12-23T00:00:00+0000",
+      "digitalId": 13562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/514ca04f8dedc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24806,
+      "title": "Dark Avengers (2009) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/24806/dark_avengers_2009_10",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-10-21T00:00:00+0000",
+      "mu": "2010-02-09T00:00:00+0000",
+      "digitalId": 13811,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/c0/514ca040da121",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24807,
+      "title": "Dark Avengers (2009) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/24807/dark_avengers_2009_11",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-11-18T00:00:00+0000",
+      "mu": "2011-04-12T00:00:00+0000",
+      "digitalId": 13571,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/514ca194535bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24808,
+      "title": "Dark Avengers (2009) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/24808/dark_avengers_2009_12",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2009-12-16T00:00:00+0000",
+      "mu": "2011-02-15T11:29:42+0000",
+      "digitalId": 17382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/514ca1caf3b63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29594,
+      "title": "Dark Avengers (2009) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/29594/dark_avengers_2009_13",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-01-20T00:00:00+0000",
+      "mu": "2010-09-14T00:00:00+0000",
+      "digitalId": 14682,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/52c5c387a0455",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29595,
+      "title": "Dark Avengers (2009) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/29595/dark_avengers_2009_14",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-02-17T00:00:00+0000",
+      "mu": "2010-09-28T00:00:00+0000",
+      "digitalId": 13890,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/52c5c3460cac6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29596,
+      "title": "Dark Avengers (2009) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/29596/dark_avengers_2009_15",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-03-17T00:00:00+0000",
+      "mu": "2010-12-14T00:00:00+0000",
+      "digitalId": 14081,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/52c5c33ae567f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29933,
+      "title": "Dark Avengers (2009) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/29933/dark_avengers_2009_16",
+      "seriesId": 6599,
+      "seriesName": "Dark Avengers (2009 - 2010)",
+      "onSale": "2010-05-12T00:00:00+0000",
+      "mu": "2011-01-28T00:00:00+0000",
+      "digitalId": 14609,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/52c5c336a94ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29703,
+      "title": "Shadowland (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/29703/shadowland_2010_1",
+      "seriesId": 9934,
+      "seriesName": "Shadowland (2010)",
+      "onSale": "2010-07-08T00:00:00+0000",
+      "mu": "2011-05-19T00:00:00+0000",
+      "digitalId": 15162,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/59710e7c8f90a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Batt",
+          "role": "cover artist"
+        },
+        {
+          "name": "Laura Martin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30367,
+      "title": "Daredevil (1998) #508",
+      "number": "508",
+      "url": "https://www.marvel.com/comics/issue/30367/daredevil_1998_508",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2010-07-14T00:00:00+0000",
+      "mu": "2011-06-09T00:00:00+0000",
+      "digitalId": 15209,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/572d151fa748a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 30368,
+      "title": "Daredevil (1998) #509",
+      "number": "509",
+      "url": "https://www.marvel.com/comics/issue/30368/daredevil_1998_509",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2010-08-11T00:00:00+0000",
+      "mu": "2011-07-18T00:00:00+0000",
+      "digitalId": 15633,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/572d14fb846e1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 33587,
+      "title": "Shadowland: Elektra (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33587/shadowland_elektra_2010_1",
+      "seriesId": 11291,
+      "seriesName": "Shadowland: Elektra (2010)",
+      "onSale": "2010-09-01T00:00:00+0000",
+      "mu": "2011-09-19T00:00:00+0000",
+      "digitalId": 15920,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/50/4c0fc123a0ebf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amilton Santos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Emma Rios",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Rodriguez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paulo Siqueira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Paris",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sana Takeda",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33584,
+      "title": "SHADOWLAND: BULLSEYE 1 (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33584/shadowland_bullseye_1_2010_1",
+      "seriesId": 11285,
+      "seriesName": "SHADOWLAND: BULLSEYE 1 (2010)",
+      "onSale": "2010-08-04T00:00:00+0000",
+      "mu": "2011-07-26T00:00:00+0000",
+      "digitalId": 15531,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/580fcadf35e83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amilton Santos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Emma Rios",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Rodriguez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paulo Siqueira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Paris",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Barry Kitson",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34341,
+      "title": "Shadowland: Moon Knight (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/34341/shadowland_moon_knight_2010_1",
+      "seriesId": 11712,
+      "seriesName": "Shadowland: Moon Knight (2010)",
+      "onSale": "2010-08-25T00:00:00+0000",
+      "mu": "2011-07-06T00:00:00+0000",
+      "digitalId": 15805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/598a2361709fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Bong Dazo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gregg Hurwitz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29704,
+      "title": "Shadowland (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/29704/shadowland_2010_2",
+      "seriesId": 9934,
+      "seriesName": "Shadowland (2010)",
+      "onSale": "2010-08-04T00:00:00+0000",
+      "mu": "2014-02-25T08:23:27+0000",
+      "digitalId": 15520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/c0/5971fc6b7e888",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29705,
+      "title": "Shadowland (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/29705/shadowland_2010_3",
+      "seriesId": 9934,
+      "seriesName": "Shadowland (2010)",
+      "onSale": "2010-09-01T00:00:00+0000",
+      "mu": "2010-09-01T00:00:00+0000",
+      "digitalId": 15921,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5971feddc010e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Billy Tan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33585,
+      "title": "Shadowland: Spider-Man (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33585/shadowland_spider-man_2010_1",
+      "seriesId": 11287,
+      "seriesName": "Shadowland: Spider-Man (2010)",
+      "onSale": "2010-10-06T00:00:00+0000",
+      "mu": "2011-10-10T00:00:00+0000",
+      "digitalId": 16540,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/594c120307af7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "ART & COMICS INT'L",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amilton Santos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Emma Rios",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Rodriguez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Paris",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paulo Siqueira",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephanie Hans",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33586,
+      "title": "Shadowland: Ghost Rider (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33586/shadowland_ghost_rider_2010_1",
+      "seriesId": 11288,
+      "seriesName": "Shadowland: Ghost Rider (2010)",
+      "onSale": "2010-09-15T00:00:00+0000",
+      "mu": "2011-09-19T00:00:00+0000",
+      "digitalId": 16090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/4c0fe81dd7739",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amilton Santos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Emma Rios",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ivan Rodriguez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paulo Siqueira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roland Paris",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sandu Florea",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clayton Crain",
+          "role": "penciler"
+        },
+        {
+          "name": "Sean Chen",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        },
+        {
+          "name": "John Layman",
+          "role": "writer"
+        },
+        {
+          "name": "Rob Williams",
+          "role": "writer"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34342,
+      "title": "Shadowland: Moon Knight (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/34342/shadowland_moon_knight_2010_2",
+      "seriesId": 11712,
+      "seriesName": "Shadowland: Moon Knight (2010)",
+      "onSale": "2010-09-22T00:00:00+0000",
+      "mu": "2011-09-19T00:00:00+0000",
+      "digitalId": 16173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/598b14f7a1a39",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jose Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bong Dazo",
+          "role": "penciler"
+        },
+        {
+          "name": "Gregg Hurwitz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34338,
+      "title": "Shadowland: Moon Knight (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/34338/shadowland_moon_knight_2010_3",
+      "seriesId": 11712,
+      "seriesName": "Shadowland: Moon Knight (2010)",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "mu": "2011-10-06T00:00:00+0000",
+      "digitalId": 17042,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/598b200b5a6c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jose Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bong Dazo",
+          "role": "penciler"
+        },
+        {
+          "name": "Francesco Mattina",
+          "role": "penciler"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Gregg Hurwitz",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33871,
+      "title": "Shadowland: Power Man (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33871/shadowland_power_man_2010_1",
+      "seriesId": 10913,
+      "seriesName": "Shadowland: Power Man (2010)",
+      "onSale": "2010-08-18T00:00:00+0000",
+      "mu": "2011-07-05T00:00:00+0000",
+      "digitalId": 15726,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/598b37c6ddfb9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33883,
+      "title": "Shadowland: Power Man (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/33883/shadowland_power_man_2010_2",
+      "seriesId": 10913,
+      "seriesName": "Shadowland: Power Man (2010)",
+      "onSale": "2010-09-15T00:00:00+0000",
+      "mu": "2011-08-15T00:00:00+0000",
+      "digitalId": 16096,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/598b55bc969c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33889,
+      "title": "Shadowland: Blood on the Streets (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/33889/shadowland_blood_on_the_streets_2010_1",
+      "seriesId": 10922,
+      "seriesName": "Shadowland: Blood on the Streets (2010)",
+      "onSale": "2010-08-11T00:00:00+0000",
+      "mu": "2011-07-25T00:00:00+0000",
+      "digitalId": 15625,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/60aeb265a8b22",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Nelson Pereira",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wellington Alves",
+          "role": "penciler"
+        },
+        {
+          "name": "Antony Johnston",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33881,
+      "title": "Shadowland: Blood on the Streets (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/33881/shadowland_blood_on_the_streets_2010_2",
+      "seriesId": 10922,
+      "seriesName": "Shadowland: Blood on the Streets (2010)",
+      "onSale": "2010-09-09T00:00:00+0000",
+      "mu": "2011-08-22T00:00:00+0000",
+      "digitalId": 15994,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/4c0fd86a3d19b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wellington Alves",
+          "role": "penciler"
+        },
+        {
+          "name": "Antony Johnston",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33888,
+      "title": "Shadowland: Blood on the Streets (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/33888/shadowland_blood_on_the_streets_2010_3",
+      "seriesId": 10922,
+      "seriesName": "Shadowland: Blood on the Streets (2010)",
+      "onSale": "2010-11-03T00:00:00+0000",
+      "mu": "2011-10-06T00:00:00+0000",
+      "digitalId": 16697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4c44aab873c2b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wellington Alves",
+          "role": "penciler"
+        },
+        {
+          "name": "Antony Johnston",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33892,
+      "title": "Shadowland: Blood on the Streets (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/33892/shadowland_blood_on_the_streets_2010_4",
+      "seriesId": 10922,
+      "seriesName": "Shadowland: Blood on the Streets (2010)",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "mu": "2011-10-31T00:00:00+0000",
+      "digitalId": 17924,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/4c65c218d89b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wellington Alves",
+          "role": "penciler"
+        },
+        {
+          "name": "Antony Johnston",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36190,
+      "title": "Shadowland: Daughters of the Shadow (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/36190/shadowland_daughters_of_the_shadow_2010_1",
+      "seriesId": 12206,
+      "seriesName": "Shadowland: Daughters of the Shadow (2010)",
+      "onSale": "2010-08-18T00:00:00+0000",
+      "mu": "2011-07-27T00:00:00+0000",
+      "digitalId": 15760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/58d2ea64182c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36189,
+      "title": "Shadowland: Daughters of the Shadow (2010) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/36189/shadowland_daughters_of_the_shadow_2010_2",
+      "seriesId": 12206,
+      "seriesName": "Shadowland: Daughters of the Shadow (2010)",
+      "onSale": "2010-09-22T00:00:00+0000",
+      "mu": "2010-09-22T00:00:00+0000",
+      "digitalId": 16169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/58d2ea467ca35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Rodriguez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jean-Baptiste Andreae",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 34918,
+      "title": "Shadowland: Daughters of the Shadow (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/34918/shadowland_daughters_of_the_shadow_2010_3",
+      "seriesId": 12206,
+      "seriesName": "Shadowland: Daughters of the Shadow (2010)",
+      "onSale": "2010-11-10T00:00:00+0000",
+      "mu": "2010-11-10T00:00:00+0000",
+      "digitalId": 17583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/58d2ea29d2c73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ivan Rodriguez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jean-Baptiste Andreae",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Henderson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29867,
+      "title": "Thunderbolts (2006) #148",
+      "number": "148",
+      "url": "https://www.marvel.com/comics/issue/29867/thunderbolts_2006_148",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2010-09-15T00:00:00+0000",
+      "mu": "2011-08-25T00:00:00+0000",
+      "digitalId": 16107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/50/5c253c610bbbb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29868,
+      "title": "Thunderbolts (2006) #149",
+      "number": "149",
+      "url": "https://www.marvel.com/comics/issue/29868/thunderbolts_2006_149",
+      "seriesId": 18527,
+      "seriesName": "Thunderbolts (2006 - 2012)",
+      "onSale": "2010-10-27T00:00:00+0000",
+      "mu": "2011-10-20T00:00:00+0000",
+      "digitalId": 16989,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5c254471d8e72",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Parker",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30369,
+      "title": "Daredevil (1998) #510",
+      "number": "510",
+      "url": "https://www.marvel.com/comics/issue/30369/daredevil_1998_510",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2010-09-09T00:00:00+0000",
+      "mu": "2011-09-26T00:00:00+0000",
+      "digitalId": 16001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/572d14deb1b42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 33879,
+      "title": "Shadowland: Power Man (2010) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/33879/shadowland_power_man_2010_3",
+      "seriesId": 10913,
+      "seriesName": "Shadowland: Power Man (2010)",
+      "onSale": "2010-10-20T00:00:00+0000",
+      "mu": "2011-10-06T00:00:00+0000",
+      "digitalId": 16832,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/598b5e7e9ada6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 33877,
+      "title": "Shadowland: Power Man (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/33877/shadowland_power_man_2010_4",
+      "seriesId": 10913,
+      "seriesName": "Shadowland: Power Man (2010)",
+      "onSale": "2010-11-24T00:00:00+0000",
+      "mu": "2011-10-31T00:00:00+0000",
+      "digitalId": 18053,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/598b64caa14e8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rick Ketcham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Ray-Anthony Height",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 29706,
+      "title": "Shadowland (2010) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/29706/shadowland_2010_4",
+      "seriesId": 9934,
+      "seriesName": "Shadowland (2010)",
+      "onSale": "2010-10-13T00:00:00+0000",
+      "mu": "2011-10-06T00:00:00+0000",
+      "digitalId": 16747,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/597206cedac4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30370,
+      "title": "Daredevil (1998) #511",
+      "number": "511",
+      "url": "https://www.marvel.com/comics/issue/30370/daredevil_1998_511",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2010-10-20T00:00:00+0000",
+      "mu": "2011-10-24T00:00:00+0000",
+      "digitalId": 16833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/574f471c8d786",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 33700,
+      "title": "Shadowland (2010) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/33700/shadowland_2010_5",
+      "seriesId": 9934,
+      "seriesName": "Shadowland (2010)",
+      "onSale": "2010-12-01T00:00:00+0000",
+      "mu": "2010-12-01T00:00:00+0000",
+      "digitalId": 18172,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/59720a6d0175e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Victor Olazaba",
+          "role": "cover artist"
+        },
+        {
+          "name": "Billy Tan",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Andy Diggle",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 30371,
+      "title": "Daredevil (1998) #512",
+      "number": "512",
+      "url": "https://www.marvel.com/comics/issue/30371/daredevil_1998_512",
+      "seriesId": 449,
+      "seriesName": "Daredevil (1998 - 2011)",
+      "onSale": "2010-12-02T00:00:00+0000",
+      "mu": "2011-11-09T00:00:00+0000",
+      "digitalId": 18163,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/572d15307b282",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": []
+    },
+    {
+      "issueId": 37059,
+      "title": "SHADOWLAND: AFTER THE FALL 1 (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/37059/shadowland_after_the_fall_1_2010_1",
+      "seriesId": 13252,
+      "seriesName": "SHADOWLAND: AFTER THE FALL 1 (2010)",
+      "onSale": "2010-12-08T00:00:00+0000",
+      "mu": "2010-12-08T00:00:00+0000",
+      "digitalId": 18255,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/4c91292e26db5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto De La Torre",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Finch",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Antony Johnston",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61260,
+      "title": "Bullseye (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61260/bullseye_2017_1",
+      "seriesId": 22530,
+      "seriesName": "Bullseye (2017)",
+      "onSale": "2017-02-01T00:00:00+0000",
+      "mu": "2017-08-07T00:00:00+0000",
+      "digitalId": 43880,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/588bd1aa9cf9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "penciler"
+        },
+        {
+          "name": "Dave Johnson",
+          "role": "penciler"
+        },
+        {
+          "name": "Guillermo Sanna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Marv Wolfman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61261,
+      "title": "Bullseye (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61261/bullseye_2017_2",
+      "seriesId": 22530,
+      "seriesName": "Bullseye (2017)",
+      "onSale": "2017-03-01T00:00:00+0000",
+      "mu": "2017-09-04T00:00:00+0000",
+      "digitalId": 44644,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/58b07afef1152",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Johnson",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61262,
+      "title": "Bullseye (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61262/bullseye_2017_3",
+      "seriesId": 22530,
+      "seriesName": "Bullseye (2017)",
+      "onSale": "2017-04-05T00:00:00+0000",
+      "mu": "2017-10-09T00:00:00+0000",
+      "digitalId": 44469,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/58da75c09b24f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Johnson",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61263,
+      "title": "Bullseye (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61263/bullseye_2017_4",
+      "seriesId": 22530,
+      "seriesName": "Bullseye (2017)",
+      "onSale": "2017-05-03T00:00:00+0000",
+      "mu": "2017-11-06T00:00:00+0000",
+      "digitalId": 44737,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5900aafa26e35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Johnson",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61264,
+      "title": "Bullseye (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61264/bullseye_2017_5",
+      "seriesId": 22530,
+      "seriesName": "Bullseye (2017)",
+      "onSale": "2017-06-07T00:00:00+0000",
+      "mu": "2017-12-11T00:00:00+0000",
+      "digitalId": 45042,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/59306190c6270",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Guillermo Sanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dave Johnson",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66505,
+      "title": "Old Man Logan (2016) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/66505/old_man_logan_2016_36",
+      "seriesId": 20617,
+      "seriesName": "Old Man Logan (2016 - 2018)",
+      "onSale": "2018-03-14T00:00:00+0000",
+      "mu": "2018-09-17T00:00:00+0000",
+      "digitalId": 47561,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5aa063bccf80c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dalibor Talajic",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66551,
+      "title": "Old Man Logan (2016) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/66551/old_man_logan_2016_37",
+      "seriesId": 20617,
+      "seriesName": "Old Man Logan (2016 - 2018)",
+      "onSale": "2018-03-28T00:00:00+0000",
+      "mu": "2018-10-01T00:00:00+0000",
+      "digitalId": 47562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/30/5ab2ace2c0a72",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dalibor Talajic",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66790,
+      "title": "Old Man Logan (2016) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/66790/old_man_logan_2016_38",
+      "seriesId": 20617,
+      "seriesName": "Old Man Logan (2016 - 2018)",
+      "onSale": "2018-04-11T00:00:00+0000",
+      "mu": "2018-04-11T00:00:00+0000",
+      "digitalId": 47731,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5ac5245a65379",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dalibor Talajic",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67538,
+      "title": "Old Man Logan (2016) #43",
+      "number": "43",
+      "url": "https://www.marvel.com/comics/issue/67538/old_man_logan_2016_43",
+      "seriesId": 20617,
+      "seriesName": "Old Man Logan (2016 - 2018)",
+      "onSale": "2018-07-11T00:00:00+0000",
+      "mu": "2019-01-14T00:00:00+0000",
+      "digitalId": 48569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5b3feb33501bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67539,
+      "title": "Old Man Logan (2016) #44",
+      "number": "44",
+      "url": "https://www.marvel.com/comics/issue/67539/old_man_logan_2016_44",
+      "seriesId": 20617,
+      "seriesName": "Old Man Logan (2016 - 2018)",
+      "onSale": "2018-07-25T00:00:00+0000",
+      "mu": "2019-01-28T00:00:00+0000",
+      "digitalId": 48570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5b50b89954a90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67540,
+      "title": "Old Man Logan (2016) #45",
+      "number": "45",
+      "url": "https://www.marvel.com/comics/issue/67540/old_man_logan_2016_45",
+      "seriesId": 20617,
+      "seriesName": "Old Man Logan (2016 - 2018)",
+      "onSale": "2018-08-08T00:00:00+0000",
+      "mu": "2019-02-11T00:00:00+0000",
+      "digitalId": 48844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/5b620acc74136",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77667,
+      "title": "Valkyrie: Jane Foster (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/77667/valkyrie_jane_foster_2019_1",
+      "seriesId": 27826,
+      "seriesName": "Valkyrie: Jane Foster (2019 - 2020)",
+      "onSale": "2019-07-24T00:00:00+0000",
+      "mu": "2020-01-27T00:00:00+0000",
+      "digitalId": 52065,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5d2c9222c3078",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 78433,
+      "title": "Valkyrie: Jane Foster (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/78433/valkyrie_jane_foster_2019_2",
+      "seriesId": 27826,
+      "seriesName": "Valkyrie: Jane Foster (2019 - 2020)",
+      "onSale": "2019-08-21T00:00:00+0000",
+      "mu": "2020-02-24T00:00:00+0000",
+      "digitalId": 52437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/5d5422ab8a3d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77825,
+      "title": "Hawkeye: Freefall (2020) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/77825/hawkeye_freefall_2020_4",
+      "seriesId": 27840,
+      "seriesName": "Hawkeye: Freefall (2020)",
+      "onSale": "2020-03-11T00:00:00+0000",
+      "mu": "2020-09-14T00:00:00+0000",
+      "digitalId": 54267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5e5835a57acd4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77826,
+      "title": "Hawkeye: Freefall (2020) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/77826/hawkeye_freefall_2020_5",
+      "seriesId": 27840,
+      "seriesName": "Hawkeye: Freefall (2020)",
+      "onSale": "2020-08-12T00:00:00+0000",
+      "mu": "2020-10-05T00:00:00+0000",
+      "digitalId": 54620,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/5e9e0787c71fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 82635,
+      "title": "Hawkeye: Freefall (2020) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/82635/hawkeye_freefall_2020_6",
+      "seriesId": 27840,
+      "seriesName": "Hawkeye: Freefall (2020)",
+      "onSale": "2020-09-02T00:00:00+0000",
+      "mu": "2020-10-12T00:00:00+0000",
+      "digitalId": 54895,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/70/5f0cbcd3d3bc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Otto Schmidt",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89599,
+      "title": "Daredevil (2019) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/89599/daredevil_2019_29",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-04-14T00:00:00+0000",
+      "mu": "2021-07-19T00:00:00+0000",
+      "digitalId": 56495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/606610666f8d4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dustin Weaver",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89600,
+      "title": "Daredevil (2019) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/89600/daredevil_2019_30",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-05-19T00:00:00+0000",
+      "mu": "2021-05-19T00:00:00+0000",
+      "digitalId": 56791,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/60afe347009cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89601,
+      "title": "Daredevil (2019) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/89601/daredevil_2019_31",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-06-30T00:00:00+0000",
+      "mu": "2021-10-04T00:00:00+0000",
+      "digitalId": 56879,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/609ed03435b88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89602,
+      "title": "Daredevil (2019) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/89602/daredevil_2019_32",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-07-28T00:00:00+0000",
+      "mu": "2021-11-01T00:00:00+0000",
+      "digitalId": 57042,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/60fad327e5636",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Hawthorne",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89603,
+      "title": "Daredevil (2019) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/89603/daredevil_2019_33",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-08-11T00:00:00+0000",
+      "mu": "2021-11-15T00:00:00+0000",
+      "digitalId": 57167,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/610411a669e6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89604,
+      "title": "Daredevil (2019) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/89604/daredevil_2019_34",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-09-08T00:00:00+0000",
+      "mu": "2021-12-13T00:00:00+0000",
+      "digitalId": 57650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/612e8dbb1fc53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89605,
+      "title": "Daredevil (2019) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/89605/daredevil_2019_35",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-10-27T00:00:00+0000",
+      "mu": "2021-10-27T00:00:00+0000",
+      "digitalId": 57774,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/6169eef4200d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Mobili",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Landini",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 89606,
+      "title": "Daredevil (2019) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/89606/daredevil_2019_36",
+      "seriesId": 26080,
+      "seriesName": "Daredevil (2019 - 2021)",
+      "onSale": "2021-12-01T00:00:00+0000",
+      "mu": "2022-03-07T00:00:00+0000",
+      "digitalId": 57891,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/619e63883aa03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Victor Nava",
+          "role": "cover artist"
+        },
+        {
+          "name": "Manuel Garcia",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101084,
+      "title": "Daredevil (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/101084/daredevil_2022_8",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-02-08T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61838,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/63d28ef319e41",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101085,
+      "title": "Daredevil (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/101085/daredevil_2022_9",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-03-29T00:00:00+0000",
+      "mu": "2023-03-29T00:00:00+0000",
+      "digitalId": 61968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/a0/641e08ceb131b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Manuel Garcia",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 101086,
+      "title": "Daredevil (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/101086/daredevil_2022_10",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-04-26T00:00:00+0000",
+      "mu": "2023-04-06T15:33:00+0000",
+      "digitalId": 62191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/645111bcd4b8d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102206,
+      "title": "Daredevil (2022) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/102206/daredevil_2022_11",
+      "seriesId": 34624,
+      "seriesName": "Daredevil (2022 - Present)",
+      "onSale": "2023-05-10T00:00:00+0000",
+      "mu": "2023-08-14T00:00:00+0000",
+      "digitalId": 62496,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/645110f08f762",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Lynne Yoshii",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rafael De Latorre",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        },
+        {
+          "name": "Jason Loo",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 118661,
+      "title": "Spider-Boy (2023) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/118661/spider-boy_2023_11",
+      "seriesId": 38659,
+      "seriesName": "Spider-Boy (2023 - Present)",
+      "onSale": "2024-09-04T00:00:00+0000",
+      "mu": "2024-08-29T00:00:00+0000",
+      "digitalId": 68504,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/66d08252baf49",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 118662,
+      "title": "Spider-Boy (2023) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/118662/spider-boy_2023_12",
+      "seriesId": 38659,
+      "seriesName": "Spider-Boy (2023 - Present)",
+      "onSale": "2024-10-23T00:00:00+0000",
+      "mu": "2024-09-10T00:00:00+0000",
+      "digitalId": 68929,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/67112f92d13ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122219,
+      "title": "Spider-Boy (2023) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/122219/spider-boy_2023_13",
+      "seriesId": 38659,
+      "seriesName": "Spider-Boy (2023 - Present)",
+      "onSale": "2024-11-27T00:00:00+0000",
+      "mu": "2024-11-27T00:00:00+0000",
+      "digitalId": 69158,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/40/67337040e62bf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Humberto Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122220,
+      "title": "Spider-Boy (2023) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/122220/spider-boy_2023_14",
+      "seriesId": 38659,
+      "seriesName": "Spider-Boy (2023 - Present)",
+      "onSale": "2024-12-25T00:00:00+0000",
+      "mu": "2024-12-17T00:00:00+0000",
+      "digitalId": 69942,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/67603a7fb8e6d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Humberto Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122221,
+      "title": "Spider-Boy (2023) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/122221/spider-boy_2023_15",
+      "seriesId": 38659,
+      "seriesName": "Spider-Boy (2023 - Present)",
+      "onSale": "2025-01-29T00:00:00+0000",
+      "mu": "2025-01-24T00:00:00+0000",
+      "digitalId": 71140,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/679ba3e1655f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Humberto Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 122222,
+      "title": "Spider-Boy (2023) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/122222/spider-boy_2023_16",
+      "seriesId": 38659,
+      "seriesName": "Spider-Boy (2023 - Present)",
+      "onSale": "2025-02-12T00:00:00+0000",
+      "mu": "2025-01-30T00:00:00+0000",
+      "digitalId": 71520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/67ab71bc33c3e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125673,
+      "title": "The Thing (2025) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/125673/the_thing_2025_2",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-06-25T00:00:00+0000",
+      "mu": "2025-06-25T00:00:00+0000",
+      "digitalId": 70240,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/67dc3f41bc673",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 125674,
+      "title": "The Thing (2025) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/125674/the_thing_2025_3",
+      "seriesId": 43441,
+      "seriesName": "The Thing (2025 - Present)",
+      "onSale": "2025-07-30T00:00:00+0000",
+      "mu": "2025-07-30T00:00:00+0000",
+      "digitalId": 70241,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/6876841c56483",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Justin Mason",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Bradshaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Tony Fleecs",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 120323,
+      "title": "Daredevil (2023) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/120323/daredevil_2023_18",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2025-02-19T00:00:00+0000",
+      "mu": "2025-02-05T00:00:00+0000",
+      "digitalId": 69451,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/67ab71bc21250",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 120324,
+      "title": "Daredevil (2023) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/120324/daredevil_2023_19",
+      "seriesId": 36591,
+      "seriesName": "Daredevil (2023 - Present)",
+      "onSale": "2025-03-26T00:00:00+0000",
+      "mu": "2025-03-06T00:00:00+0000",
+      "digitalId": 71389,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/a0/67d99f1080779",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Aaron Kuder",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Romita Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

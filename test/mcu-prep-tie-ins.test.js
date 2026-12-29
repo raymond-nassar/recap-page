@@ -18,6 +18,7 @@ import {
 } from './helpers/mcu-tie-in-history.mjs';
 import { beforeIdentityJson } from './helpers/owner-identity-history.mjs';
 import { reviewed2025Pairs } from './helpers/reviewed-2025-viewer-links.mjs';
+import { laterReviewedIds } from './helpers/current-reading-library.mjs';
 
 const read = (file) => JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), 'utf8'));
 const digest = (ids) => createHash('sha256').update(JSON.stringify(ids)).digest('hex');
@@ -555,6 +556,11 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.deepEqual(links.links.filter(({ issueId }) => issueId === lastRites), [{
     issueId: lastRites, viewer: 23332, basis: 'maintainer-supplied', source: 'maintainer-issue-1821',
   }]);
+  // The owner supplied Queen in Black: Thor's viewer on 2026-12-29 after confirming the comic.
+  const queenInBlackThor = 135830;
+  assert.deepEqual(links.links.filter(({ issueId }) => issueId === queenInBlackThor), [{
+    issueId: queenInBlackThor, viewer: 36355, basis: 'maintainer-supplied', source: 'maintainer-issue-1543',
+  }]);
   // The offline refresh after the Marvel Ages and Busiek guides (5.4.0) matched 49 of their comics
   // to exact viewers from the owner's export; every one belongs to those nine new payloads.
   const marvelAgesFiles = ['age_of_apocalypse.json', 'heroes_reborn_1996_cbro.json', 'infinity_crusade.json',
@@ -592,6 +598,35 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...creatorRunViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The refresh after the 6.0.0 spotlight batch and Queen in Black matched 1,462 comics to exact
+  // viewers: 1,456 only the batch holds, and six Deadpool comics that Civil War to Secret Invasion
+  // already listed with no viewer until the Deadpool spotlight brought them into the match. The
+  // refresh after Miracleman matched one more, Miracleman (2022) #0.
+  const batchOnly = new Set(laterReviewedIds.flatMap((batchId) => read(read('catalog.json').lists
+    .find((entry) => entry.id === batchId).file).items.map(({ issueId }) => issueId)));
+  for (const entry of read('catalog.json').lists) {
+    if (laterReviewedIds.includes(entry.id)) continue;
+    for (const { issueId } of read(entry.file).items) batchOnly.delete(issueId);
+  }
+  const deadpoolCivilWar = new Map([[16461, 9351], [16462, 9354], [17220, 9355], [17350, 9353], [17590, 9357],
+    [20644, 9356]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => deadpoolCivilWar.has(issueId)),
+    [...deadpoolCivilWar].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
+  const release550Viewers = links.links.filter(({ issueId }) => batchOnly.has(issueId));
+  const wrongVolume1864 = new Map([
+    { issueId: 56214, viewer: 12286, basis: 'exact', pages: [7, 50, 91, 93, 96, 98, 119] },
+    { issueId: 56215, viewer: 12288, basis: 'exact', pages: [7, 50, 91, 93, 96, 98, 119] },
+    { issueId: 76790, viewer: 30317, basis: 'exact', pages: [17, 32, 125] },
+    { issueId: 76791, viewer: 30318, basis: 'exact', pages: [17, 32, 125] },
+    { issueId: 76792, viewer: 30319, basis: 'exact', pages: [17, 32, 125] },
+  ].map((link) => [link.issueId, link]));
+  assert.ok([...wrongVolume1864.keys()].every((issueId) => links.links
+    .find((link) => link.issueId === issueId).source === 'maintainer-issue-1864'));
+  assert.equal(release550Viewers.length, 1456 + 1);
+  assert.ok(release550Viewers.every(({ basis, source }) => basis === 'exact'
+    && source === 'continuity-guide-discord-2026-11-19'));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -602,7 +637,13 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
-    && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId));
+    && issueId !== queenInBlackThor
+    && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId)
+    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId))
+    // #1864 corrected five wrong-volume links through the maintainer route, so the frozen digest is
+    // checked against their exported records while the new test in marvel-comics-app-links pins
+    // the corrections.
+    .map((link) => wrongVolume1864.get(link.issueId) ?? link);
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -632,13 +673,18 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   const laterPending = new Set([
     ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
     ...release530Pending, ...hellfireGalaPending, ...marvelAgesPending,
+    // Comics only the 6.0.0 batch holds that have no exact viewer yet; pending, not dropped.
+    ...currentPending.filter((id) => batchOnly.has(id)),
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   // World War Hulk Prologue: World Breaker #1 left the pending list when it gained its viewer on
-  // 2026-12-07, so it is restored here to reconstruct the earlier approval.
-  const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507].sort((a, b) => a - b);
+  // 2026-12-07, and the six Civil War to Secret Invasion Deadpool comics left it in 6.0.0, so they
+  // are restored here to reconstruct the earlier approval.
+  const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507,
+    ...deadpoolCivilWar.keys()].sort((a, b) => a - b);
   assert.ok(!currentPending.includes(13507));
+  assert.ok([...deadpoolCivilWar.keys()].every((id) => !currentPending.includes(id)));
   // Only these reviewed comics moved from MU to direct viewers; reconstruct the earlier approval
   // rather than replacing its digest with one that could hide an unrelated edit.
   assert.equal(new Set(mu.issueIds).size, mu.issueIds.length);
