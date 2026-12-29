@@ -420,12 +420,15 @@ test('the shared el() helper writes aria-hidden="true" for a true ARIA value and
 
 test('the no-list Library state owns the guide link, not an empty saved list', () => {
   const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
-  const start = html.indexOf('<section class="empty" id="library-empty"');
+  const start = html.indexOf('<section class="empty-state" id="library-empty"');
   const end = html.indexOf('</section>', start);
   assert.ok(start >= 0 && end > start, 'the existing Library empty state exists');
   const empty = html.slice(start, end);
   assert.match(empty, /<a\b[^>]*href="#\/new-to-comics"[^>]*>New to comics\? Start here<\/a>/,
     'the zero-list Library state has its guide link');
+  // One next step (owner, 2026-12-28): Search stays in the menu rather than in the empty state.
+  assert.deepEqual([...empty.matchAll(/class="btn[^"]*"[^>]*>([^<]+)</g)].map((match) => match[1]), ['Browse Reading Lists']);
+  assert.match(empty, /<p>Reading Lists you add will show here\.<\/p>/);
   const main = readFileSync(join(ROOT, 'src/js/main.js'), 'utf8');
   assert.match(main, /\$\('#library-empty'\)\.hidden = store\.state\.listOrder\.length !== 0;/,
     'the existing saved-list count remains authoritative');

@@ -6,8 +6,8 @@ import {
 } from '../src/js/lib/model.js';
 import { createBulkReadView } from '../src/js/views/bulk-read.js';
 
-const ENDED = 'You can no longer undo marking all comics read in "Already read". You can still mark comics unread in Full Reading List.';
-const UNCONFIRMED = 'We couldn\'t confirm whether Undo was saved for "Already read". Undo is no longer available, so check your reading progress before making more changes.';
+const ENDED = 'You can no longer undo marking all comics read in “Already read”. You can still mark comics unread in Full Reading List.';
+const UNCONFIRMED = 'We couldn\'t confirm whether Undo was saved for “Already read”. Undo is no longer available, so check your reading progress before making more changes.';
 
 function fixture(count = 3) {
   let state = createList(createEmptyState(), { id: 'bulk', name: 'Already read' });
@@ -305,10 +305,10 @@ test('opening another list, background details, a block and a scope change each 
   assert.equal(h.notice().message, ENDED);
 });
 
-test('End Undo ends the offer with one ending notice; its Dismiss never touches a newer offer', async (t) => {
+test('End undo ends the offer with one ending notice; its Dismiss never touches a newer offer', async (t) => {
   const h = harness(t, fixture(4));
   await h.view.markAllRead();
-  assert.equal(h.notice().dismiss.label, 'End Undo');
+  assert.equal(h.notice().dismiss.label, 'End undo');
   const undo = h.notice().action;
   h.notice().dismiss.onClick();
   assert.equal(h.notice().message, ENDED);
@@ -356,7 +356,7 @@ test('failed Undo retains a safe retry and silent Undo repaints saved progress',
     } else {
       assert.equal(Object.keys(h.calls.paints.at(-1).read).length, 3);
       assert.equal(h.notice().action.label, 'Try Undo again');
-      assert.equal(h.notice().dismiss.label, 'End Undo');
+      assert.equal(h.notice().dismiss.label, 'End undo');
       if (mode === 'silent') {
         assert.equal(h.notice().message, 'Saved progress did not match the requested change. The outcome could not be verified. Review your saved progress before trying again.');
       }
@@ -420,7 +420,7 @@ test('a Store-reported Undo conflict gets a short outcome without a retry', asyn
   other.load();
   other.update((s) => setListNote(s, 'bulk', 'From another tab'));
   action.onClick();
-  assert.equal(h.notice().message, 'Undo could not be saved for "Already read". You can no longer undo that Mark all read action.');
+  assert.equal(h.notice().message, 'Undo could not be saved for “Already read”. You can no longer undo that Mark all read action.');
   assert.equal(h.notice().action, null);
   assert.equal(h.store.state.lists.bulk.note, 'From another tab');
 });

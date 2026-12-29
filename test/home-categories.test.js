@@ -296,7 +296,7 @@ test('Home leaves Setup recommendations and Preview actions to the browse pages'
 
 test('Home uses concise action headings for both discovery tiers', () => {
   assert.match(markup, /id="home-cat-h"[^>]*>Explore<\/h2>/);
-  assert.match(markup, /id="home-more-h">Discover More<\/h3>/);
+  assert.match(markup, /id="home-more-h">Discover more<\/h3>/);
   assert.doesNotMatch(markup, /id="browse-(?:cat|more)-h"/, 'Browse returned with a second copy of the headings');
   assert.doesNotMatch(markup, />Ways to read<|>More ways to read</);
 });

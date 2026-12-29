@@ -41,7 +41,7 @@ export const SCREENSHOTS = [
     route: '#/genres',
     view: 'view-genres',
     wait: '#genres-results .catalog-card',
-    text: ['Browse Genres', 'Genre', 'Tone', 'Popular places to start'],
+    text: ['Browse genres', 'Genre', 'Tone', 'Popular places to start'],
     state: 'empty',
   },
   {

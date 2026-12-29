@@ -941,6 +941,7 @@ main { min-width: 0; }
 .empty-state h2 { margin: 0 0 var(--space-4); font-size: var(--t-subtitle); color: var(--text); font-weight: 600; }
 .empty-state p { margin: 0 auto; max-width: 52ch; font-size: var(--t-body); }
 .empty-state .btn { margin-top: var(--space-5); }
+.empty-state p.empty-state-guide { margin-top: var(--space-5); }
 #all-deferred .all-deferred-actions { justify-content: center; align-items: center; margin-top: var(--space-5); }
 #all-deferred .all-deferred-actions .btn { margin-top: 0; }
 

@@ -54,6 +54,7 @@ function fixture({ isIos = false, catalog: given = null } = {}) {
     'recommendations', 'recommendationHeading', 'suggestions', 'recommendationStatus', 'recommendationRetry',
     'recommendationBrowse', 'recommendationActions', 'moreBody', 'timelineBack', 'timelineBackLink',
     'similar', 'similarHeading', 'similarSuggestions', 'similarHint', 'collectionCount', 'collectionStatus', 'collectionSection',
+    'collectionEmpty', 'collectionEmptyText', 'collectionData',
     'collectionResults', 'home', 'homeYours', 'library', 'libraryYours', 'dataSafety',
     'historyControls', 'historyStatus', 'historyExport', 'historyCopy', 'historyRetry', 'historyRestore',
     'backupHistory', 'historyTroubleshooting',
@@ -309,6 +310,29 @@ test('completed gallery selects intentional and enjoyed records with truthful st
   await h.view.render();
   assert.match(h.nodes.collectionCount.textContent, /unavailable, not an empty/);
   assert.match(h.nodes.collectionStatus.textContent, /Cannot read saved history/);
+});
+
+test('an empty completed collection uses the shared empty state and offers Backup & settings only when history is unreadable', async () => {
+  const h = fixture();
+  h.current = 'completed';
+  await h.view.render();
+  assert.equal(h.nodes.collectionEmpty.hidden, false);
+  assert.equal(h.nodes.collectionEmptyText.textContent, 'Reading Lists you finish will show here.');
+  assert.equal(h.nodes.collectionStatus.hidden, true);
+  assert.equal(h.nodes.collectionData.hidden, true);
+  h.nodes.collectionFilters[1].listeners.change();
+  assert.equal(h.nodes.collectionEmptyText.textContent, 'Lists you mark as enjoyed will show here.');
+  h.history.known = false;
+  h.history.lastError = 'Cannot read saved history';
+  await h.view.render();
+  assert.equal(h.nodes.collectionEmpty.hidden, true);
+  assert.equal(h.nodes.collectionStatus.hidden, false);
+  assert.equal(h.nodes.collectionData.hidden, false);
+  h.history.known = true;
+  h.records.set('a', { completedAt: 1000, rating: 'up' });
+  await h.view.render();
+  assert.equal(h.nodes.collectionEmpty.hidden, true);
+  assert.equal(h.nodes.collectionData.hidden, true);
 });
 
 test('thumb feedback remains opt-in, clears selected choices and restores dialog focus', async () => {

@@ -95,7 +95,7 @@ export function createMcuPrepView({
       nodes.results.append(el('p', {
         class: 'rail-hint publishing-empty',
         text: query || narrower.linking
-          ? `No Reading Lists${query ? ` match "${query}"` : ''}${narrower.narrowing}.`
+          ? `No Reading Lists${query ? ` match \u201c${query}\u201d` : ''}${narrower.narrowing}.`
           : 'No MCU Prep Reading Lists are published yet.',
       }));
       return;

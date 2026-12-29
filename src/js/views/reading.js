@@ -545,7 +545,7 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) return;
       const note = await askNote({
-        title: `Note on "${list.name}"`,
+        title: `Note on \u201c${list.name}\u201d`,
         body: 'Only you see this. It is saved on this device and travels in your backup file.',
         label: 'Your note about this Reading List',
         value: list.note || '',
@@ -560,7 +560,7 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) return;
       const yes = await askConfirm({
-        title: `Remove "${list.name}" from your library?`,
+        title: `Remove \u201c${list.name}\u201d from your library?`,
         body: 'This removes your library copy, its personal note and custom order. Comic read progress is kept. Bundled Reading Lists are unchanged. You can undo this removal during this session.',
         confirmLabel: 'Remove from library',
       });
@@ -1059,7 +1059,7 @@ export function createReadingView({
       const hasEditions = runs.some((run) => run.name);
 
       if (!items.length) {
-        desired.push(el('li', { class: 'rail-hint', text: 'Nothing matches this filter.' }));
+        desired.push(el('li', { class: 'rail-hint', text: 'No comics match this filter.' }));
         commitRows(rows, desired);
         return;
       }
@@ -1483,7 +1483,7 @@ export function createReadingView({
       return;
     }
     const note = await askNote({
-      title: `Note on "${held.title}"`,
+      title: `Note on \u201c${held.title}\u201d`,
       body: 'Only you see this. It is saved on this device and travels in your backup file.',
       label: 'Your note about this comic',
       value: getState().notes[held.issueId] || '',

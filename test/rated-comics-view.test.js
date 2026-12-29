@@ -259,7 +259,7 @@ test('a character no guide uses any more is named, kept selectable, and clearabl
   await tick();
   h.view.setCommitted({ character: 'Hulk' });
   h.view.renderBrowser();
-  assert.match(texts(h.els.notice), /No reading guide uses "Hulk" now/);
+  assert.match(texts(h.els.notice), /No reading guide uses “Hulk” now/);
   assert.equal(h.els.count.textContent, '2 rated comics. This count reflects rating and title matches only.');
   assert.ok(h.els.character.children.some((o) => o.props.value === 'Hulk'));
 

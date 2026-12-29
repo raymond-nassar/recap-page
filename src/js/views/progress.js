@@ -84,7 +84,7 @@ export function createProgressView({
         // answer and the disclosure stays hidden.
         results.append(el('div', { class: 'empty-state' }, [
           el('div', { class: 'empty-glyph', 'aria-hidden': 'true', text: '☐' }),
-          el('p', { text: 'Nothing tracked yet.' }),
+          el('p', { text: 'Reading Lists you start will show here with your progress.' }),
           // Home's reading-list categories, which the label promises (UX-15, #830).
           emptyAction({ label: 'Browse Reading Lists', view: 'home', at: HOME_CARDS }),
         ]));

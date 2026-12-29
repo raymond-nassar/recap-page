@@ -56,7 +56,7 @@ export const SCREENS = Object.freeze([
   },
   {
     name: '04-genres', route: '#/genres', view: 'view-genres', theme: 'dark',
-    text: ['Browse Genres', 'Popular places to start'],
+    text: ['Browse genres', 'Popular places to start'],
     caption: 'Browse reading lists by genre and tone, or start with popular picks.',
   },
   {

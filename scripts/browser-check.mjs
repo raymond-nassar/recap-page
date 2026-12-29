@@ -4104,7 +4104,7 @@ const SCENARIOS = [
         context.heading === 'Recap Page' && context.explanatoryLines === 0,
         JSON.stringify(context));
       t.check('the discovery tiers use concise action headings',
-        JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover More']),
+        JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover more']),
         JSON.stringify(context.sectionHeadings));
       // #1617: MCU Prep moved from Discover More into Explore, once, with its own words. Owner,
       // 2026-12-28: no card shows a count; the category page shows it beside the lists.
@@ -13358,7 +13358,7 @@ const SCENARIOS = [
       t.check('an empty list offers Search without filters or no-match controls',
         initial.fullHidden && initial.filtersHidden && !initial.noMatch
         && await page.$eval('#btn-empty-add', (button) => button.checkVisibility()
-          && button.textContent.trim() === 'Search' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
+          && button.textContent.trim() === 'Search for comics' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
 
       await click(page, '.brand[data-view="home"]');
       const homeEmpty = await page.evaluate(() => ({

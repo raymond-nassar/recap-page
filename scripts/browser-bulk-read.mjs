@@ -3,7 +3,7 @@ import { createEmptyState, createList, addIssuesToList, markRead, setDeferred, e
 const KEY = 'mrt.state.v2';
 const click = (page, selector) => page.$eval(selector, (node) => { node.focus(); node.click(); });
 const saved = (page) => page.evaluate((key) => JSON.parse(localStorage.getItem(key)), KEY);
-const ENDED = 'You can no longer undo marking all comics read in "Already-read fixture". You can still mark comics unread in Full Reading List.';
+const ENDED = 'You can no longer undo marking all comics read in “Already-read fixture”. You can still mark comics unread in Full Reading List.';
 const endedCount = (page) => page.$eval('#app-report', (node, text) => node.textContent.split(text).length - 1, ENDED);
 const reportButtons = (page) => page.$$eval('#app-report button', (nodes) => nodes.map((node) => node.textContent).join('|'));
 const hasButtons = async (page, ...labels) => {
@@ -240,11 +240,11 @@ export const bulkRead = {
     await page.waitForFunction(() => document.querySelector('#ring-sub').textContent === 'All read');
     t.check('touch-sized forced-colors operation leaves completion history unchanged',
       await page.evaluate(() => localStorage.getItem('mrt.list-history.v1')) === history);
-    await action(page, 'End Undo');
+    await action(page, 'End undo');
     await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ENDED);
-    t.check('End Undo says once that Undo ended, offers only Dismiss, and keeps focus on the page',
+    t.check('End undo says once that Undo ended, offers only Dismiss, and keeps focus on the page',
       await endedCount(page) === 1 && await hasButtons(page, 'Dismiss')
-      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'End Undo')
+      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'End undo')
       && await page.evaluate(() => document.activeElement !== document.body), await reportButtons(page));
     t.check('the ending is spoken with its Dismiss control', await page.waitForFunction((text) => {
       const report = document.querySelector('#app-report');
@@ -257,14 +257,14 @@ export const bulkRead = {
     await question(page);
     await click(page, '#ask-ok');
     await page.waitForFunction(() => document.querySelector('#ring-sub').textContent === 'All read');
-    t.check('a new offer replaces the ended notice and offers End Undo', await endedCount(page) === 0
-      && await hasButtons(page, 'Undo mark all read', 'End Undo'), await reportButtons(page));
+    t.check('a new offer replaces the ended notice and offers End undo', await endedCount(page) === 0
+      && await hasButtons(page, 'Undo mark all read', 'End undo'), await reportButtons(page));
     await page.evaluate(() => { location.hash = '#/read/shared'; });
     await page.waitForFunction((text) => document.querySelector('#order-name').textContent === 'Shared fixture'
       && document.querySelector('#app-report').textContent.includes(text), {}, ENDED);
     t.check('opening another list says once that Undo ended, with no Undo left to press',
       await endedCount(page) === 1 && await hasButtons(page, 'Dismiss')
-      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'End Undo')
+      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'End undo')
       && await page.evaluate(() => document.activeElement !== document.body), await reportButtons(page));
     await page.evaluate(() => { location.hash = '#/read/bulk?filter=read'; });
     await page.waitForFunction(() => document.querySelector('#order-name').textContent === 'Already-read fixture');

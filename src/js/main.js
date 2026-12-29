@@ -3333,7 +3333,8 @@ function ensurePublishingViews() {
     }, [
       el('div', { class: 'head' }, [
         el('div', { class: 'head-left' }, [
-          el('h1', { id: `${category.route}-h`, text: `Browse ${category.heading}` }),
+          // Genres is the one generated page named by a common noun; the rest are names (owner, 2026-12-28).
+          el('h1', { id: `${category.route}-h`, text: `Browse ${category.key === 'genres' ? 'genres' : category.heading}` }),
           el('p', { class: 'sub publishing-description', text: category.description }),
           // The owner read the visible range, count and highlight row as controls that did nothing
           // (#1297), so the page says what it holds in one line. The count stays as a hidden polite
@@ -3356,7 +3357,7 @@ function ensurePublishingViews() {
         hidden: true,
         'aria-labelledby': `${category.route}-categories-h`,
       }, [
-        el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a Period' })),
+        el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a period' })),
         el('ul', { id: `${category.route}-category-list`, class: 'home-paths home-paths-secondary' }),
       ])]),
       linksBox,
@@ -4834,6 +4835,9 @@ const completionView = createCompletionView({
     similarHint: $('#list-similar-hint'),
     collectionCount: $('#completed-count'),
     collectionStatus: $('#completed-status'),
+    collectionEmpty: $('#completed-empty'),
+    collectionEmptyText: $('#completed-empty-text'),
+    collectionData: $('#completed-data'),
     collectionSection: $('#completed-section'),
     collectionResults: $('#completed-list'),
     collectionFilters: document.querySelectorAll('input[name="completed-filter"]'),
@@ -4903,7 +4907,7 @@ async function exportReadingOrder() {
   try {
     const md = serializeReadingOrder({ name: list.name, items: listItems(store.state, id), source });
     const yes = await askConfirm({
-      title: `Export only the order for "${list.name}"?`,
+      title: `Export only the order for \u201c${list.name}\u201d?`,
       body: 'This local Markdown file includes the list name, ordered comic titles, official links and section labels. '
         + 'It excludes notes, descriptions, read marks, timestamps and availability overrides; every checkbox starts unread. '
         + (source ? 'Available source credit is included. ' : 'Source attribution is unavailable in the loaded catalog. ')

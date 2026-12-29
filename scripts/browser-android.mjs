@@ -3344,7 +3344,7 @@ async function focusedActionHiddenBeforeMediaCallback(page, label) {
 }
 
 async function undoEnding(page, label) {
-  const ended = 'You can no longer undo marking all comics read in "';
+  const ended = 'You can no longer undo marking all comics read in “';
   const before = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)).read, KEY);
   await click(page, '#android-list-options');
   await click(page, '#btn-mark-all-read');
@@ -3360,11 +3360,11 @@ async function undoEnding(page, label) {
     focus: document.activeElement !== document.body };
   }, name);
   await page.waitForFunction(() => [...document.querySelectorAll('#app-report button')]
-    .some((node) => node.textContent === 'End Undo'));
-  const offer = await measure('End Undo');
-  check(offer?.fits, `${label}: the Mark all read offer fits with its End Undo control ${JSON.stringify(offer)}`);
+    .some((node) => node.textContent === 'End undo'));
+  const offer = await measure('End undo');
+  check(offer?.fits, `${label}: the Mark all read offer fits with its End undo control ${JSON.stringify(offer)}`);
   await page.evaluate(() => [...document.querySelectorAll('#app-report button')]
-    .find((node) => node.textContent === 'End Undo').click());
+    .find((node) => node.textContent === 'End undo').click());
   await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ended);
   const ending = await measure('Dismiss');
   const undoLeft = await page.$$eval('#app-report button', (nodes) => nodes.some((node) => node.textContent === 'Undo mark all read'));
