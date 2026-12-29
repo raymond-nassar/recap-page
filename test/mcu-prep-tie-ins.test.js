@@ -615,6 +615,15 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
   const release550Viewers = links.links.filter(({ issueId }) => batchOnly.has(issueId));
+  const wrongVolume1864 = new Map([
+    { issueId: 56214, viewer: 12286, basis: 'exact', pages: [7, 50, 91, 93, 96, 98, 119] },
+    { issueId: 56215, viewer: 12288, basis: 'exact', pages: [7, 50, 91, 93, 96, 98, 119] },
+    { issueId: 76790, viewer: 30317, basis: 'exact', pages: [17, 32, 125] },
+    { issueId: 76791, viewer: 30318, basis: 'exact', pages: [17, 32, 125] },
+    { issueId: 76792, viewer: 30319, basis: 'exact', pages: [17, 32, 125] },
+  ].map((link) => [link.issueId, link]));
+  assert.ok([...wrongVolume1864.keys()].every((issueId) => links.links
+    .find((link) => link.issueId === issueId).source === 'maintainer-issue-1864'));
   assert.equal(release550Viewers.length, 1456 + 1);
   assert.ok(release550Viewers.every(({ basis, source }) => basis === 'exact'
     && source === 'continuity-guide-discord-2026-11-19'));
@@ -630,7 +639,11 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
     && issueId !== queenInBlackThor
     && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId)
-    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId));
+    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId))
+    // #1864 corrected five wrong-volume links through the maintainer route, so the frozen digest is
+    // checked against their exported records while the new test in marvel-comics-app-links pins
+    // the corrections.
+    .map((link) => wrongVolume1864.get(link.issueId) ?? link);
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;

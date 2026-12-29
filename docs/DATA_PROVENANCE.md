@@ -5249,10 +5249,12 @@ link rather than borrowing another comic's. Eight of those 265 are comics that B
 War II, Secret Empire and Wolverine already show by their app viewer alone, so the viewer stays with
 those lists and the two copies keep separate progress until
 [#1880](https://github.com/raymond-nassar/recap-page/issues/1880) settles one identity. Ten published rows
-follow the volume the guide names rather than its Marvel Comics app link, which opens a different
-volume; [#1864](https://github.com/raymond-nassar/recap-page/issues/1864) tracks those links. They
-are Cable at source positions 388 to 390, Domino at 289 to 291, Rogue at 129 and 130, and
-Sabretooth at 194 and 195.
+follow the volume the guide names: Cable at source positions 388 to 390 and Domino at 289 to 291
+are X-Force (2018) #2 to #4, and Rogue at 129 and 130 and Sabretooth at 194 and 195 are Uncanny
+Avengers (2015) #2 and #3 from the earlier of the two 2015 series. The link table had sent the same-numbered
+comics of the other volume to these rows' app issues;
+[#1864](https://github.com/raymond-nassar/recap-page/issues/1864) corrects those five links in this
+delivery. The ten rows themselves have no app link yet.
 
 The independent stronger-model review of 2026-12-28 approved the source records, every
 resolution and gap record, and all 1,452 overlaps between the new lists and the existing library:

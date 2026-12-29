@@ -598,3 +598,19 @@ test('1821 the Last Rites Infinity Comic opens the viewer the owner supplied fro
   assert.equal(appLinkFor('114387'), viewer(23332));
   assert.equal(appLaunchUrl(new URLSearchParams(`a=${appViewerFor(item)}&i=114387`)), viewer(23332));
 });
+
+// #1864: the export paired these five comics with the same-numbered issue of the other volume of
+// the same name. Each corrected viewer is the issue the comic's own Marvel Comics page redirects to,
+// checked 2026-12-28 and 2026-12-29 and recorded on the Issue before the table changed.
+test('the five #1864 comics open their own volume in the Marvel Comics app', () => {
+  const input = JSON.parse(readFileSync(new URL('../scripts/data/marvel-comics-app-links/links.json', import.meta.url), 'utf8'));
+  const corrected = [[56214, 27365], [56215, 27366], [76790, 32047], [76791, 32048], [76792, 32054]];
+  for (const [issueId, viewer] of corrected) {
+    assert.deepEqual(input.links.find((link) => link.issueId === issueId),
+      { issueId, viewer, basis: 'maintainer-supplied', source: 'maintainer-issue-1864' });
+    assert.equal(appViewerFor(issueId), String(viewer));
+  }
+  assert.equal(input.sources['maintainer-issue-1864'].issue, 'https://github.com/raymond-nassar/recap-page/issues/1864');
+  const wrongVolume = new Set([12286, 12288, 30317, 30318, 30319]);
+  assert.deepEqual(input.links.filter((link) => wrongVolume.has(link.viewer)), []);
+});
