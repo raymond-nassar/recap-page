@@ -2034,13 +2034,13 @@
     "fp": "775a8312879f7e43",
     "head": "export async function persistSearchSelection(readerStore, items, destination = {}, onSaved = () => n"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1430-1448|0": {
-    "anchor": "src/js/views/reading.js:1430-1448",
-    "fp": "836cd067a6aef5d3",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1468-1486|0": {
+    "anchor": "src/js/views/reading.js:1468-1486",
+    "fp": "0b89059e99199986",
     "head": "function toggleSavedRead(item, isCurrent = () => true) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1792-1806|0": {
-    "anchor": "src/js/views/reading.js:1792-1806",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1831-1845|0": {
+    "anchor": "src/js/views/reading.js:1831-1845",
     "fp": "c25557f274159486",
     "head": "function doneContext(listId, issueId, state = getState(), surface = 'hero') {"
   },
@@ -2049,8 +2049,8 @@
     "fp": "2ce9cb5e784ef76c",
     "head": "export function commitRows(container, desired) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:949|0": {
-    "anchor": "src/js/views/reading.js:949",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:957|0": {
+    "anchor": "src/js/views/reading.js:957",
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
@@ -6414,8 +6414,8 @@
     "fp": "8c1c6bdb97408661",
     "head": "function render() {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1166-1167|0": {
-    "anchor": "src/js/views/reading.js:1166-1167",
+  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1204-1205|0": {
+    "anchor": "src/js/views/reading.js:1204-1205",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6424,8 +6424,8 @@
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
-  "docs/UX_STUDY.md|keyboard|src/styles.css:1214|0": {
-    "anchor": "src/styles.css:1214",
+  "docs/UX_STUDY.md|keyboard|src/styles.css:1215|0": {
+    "anchor": "src/styles.css:1215",
     "fp": "7077ab405dd69458",
     "head": ".fp input { position: absolute; opacity: 0; width: 1px; height: 1px; }"
   },
@@ -6444,8 +6444,8 @@
     "fp": "facef7270dd9a47e",
     "head": "// Each issue opens in its own tab. Single-tab reuse was tested on 2026-08-03 against a live"
   },
-  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1166-1167|0": {
-    "anchor": "src/js/views/reading.js:1166-1167",
+  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1204-1205|0": {
+    "anchor": "src/js/views/reading.js:1204-1205",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6479,8 +6479,8 @@
     "fp": "db259222d4972b1d",
     "head": "function wire(key) {"
   },
-  "docs/UX_STUDY.md|sweep-result|src/styles.css:2819-2821|0": {
-    "anchor": "src/styles.css:2819-2821",
+  "docs/UX_STUDY.md|sweep-result|src/styles.css:2825-2827|0": {
+    "anchor": "src/styles.css:2825-2827",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6504,8 +6504,8 @@
     "fp": "3cbc7d76b21e95fa",
     "head": "// Generated from src/data/hickman_full.json - real issues and real covers. The synopses this"
   },
-  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:2819-2821|0": {
-    "anchor": "src/styles.css:2819-2821",
+  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:2825-2827|0": {
+    "anchor": "src/styles.css:2825-2827",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6519,8 +6519,8 @@
     "fp": "319afa62768eacaa",
     "head": "<button type=\"button\" class=\"btn btn-lg has-tooltip\" id=\"btn-hero-read\" data-tooltip=\"Keyboard short"
   },
-  "docs/UX_STUDY.md|ux-a-001-the-primary-call-to-action-and-the-acce|src/styles.css:1136|0": {
-    "anchor": "src/styles.css:1136",
+  "docs/UX_STUDY.md|ux-a-001-the-primary-call-to-action-and-the-acce|src/styles.css:1137|0": {
+    "anchor": "src/styles.css:1137",
     "fp": "fa2e5d6a0448cd58",
     "head": "kbd { font: inherit; font-size: var(--t-caption); border: var(--stroke-1) solid rgb(var(--tint-base)"
   },
@@ -6534,13 +6534,13 @@
     "fp": "ba9fc4d401e78741",
     "head": "/* Two purples, because one cannot serve both jobs on a dark page. `--accent` is a"
   },
-  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1334-1335|0": {
-    "anchor": "src/styles.css:1334-1335",
+  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1340-1341|0": {
+    "anchor": "src/styles.css:1340-1341",
     "fp": "4867cdf75f778888",
     "head": ".row.is-read .rt { color: var(--read-fg); text-decoration: line-through; }"
   },
-  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1337|0": {
-    "anchor": "src/styles.css:1337",
+  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1343|0": {
+    "anchor": "src/styles.css:1343",
     "fp": "6ba162a32bf16415",
     "head": ".row.is-read img { opacity: .5; }"
   },
@@ -6549,23 +6549,23 @@
     "fp": "bd7ac92ad4a779e1",
     "head": "<section class=\"hero\" id=\"hero\" aria-labelledby=\"hero-title\">"
   },
-  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:957-961|0": {
-    "anchor": "src/styles.css:957-961",
+  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:958-962|0": {
+    "anchor": "src/styles.css:958-962",
     "fp": "095a87b1cfd6a041",
     "head": ".hero-bg {"
   },
-  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:962-969|0": {
-    "anchor": "src/styles.css:962-969",
+  "docs/UX_STUDY.md|ux-a-003-hero-text-contrast-is-undeterminable-be|src/styles.css:963-970|0": {
+    "anchor": "src/styles.css:963-970",
     "fp": "d9fb3bc05f56276d",
     "head": "/* The top stop was #171a2099 (60% opaque). At that alpha the blurred cover art"
   },
-  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1320-1323|0": {
-    "anchor": "src/styles.css:1320-1323",
+  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1326-1329|0": {
+    "anchor": "src/styles.css:1326-1329",
     "fp": "34198f053a33a7cc",
     "head": ".row {"
   },
-  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1351-1354|0": {
-    "anchor": "src/styles.css:1351-1354",
+  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1357-1360|0": {
+    "anchor": "src/styles.css:1357-1360",
     "fp": "0731dd156b509578",
     "head": ".cb {"
   },
@@ -6574,13 +6574,13 @@
     "fp": "794303dfb176f300",
     "head": "--target: 44px;"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1268-1300|0": {
-    "anchor": "src/js/views/reading.js:1268-1300",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1306-1338|0": {
+    "anchor": "src/js/views/reading.js:1306-1338",
     "fp": "001c992735786ec0",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/styles.css:1397-1445|0": {
-    "anchor": "src/styles.css:1397-1445",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/styles.css:1403-1451|0": {
+    "anchor": "src/styles.css:1403-1451",
     "fp": "1cbfba0451f7bb2c",
     "head": ".row-actions { position: relative; justify-self: end; text-align: right; }"
   },
@@ -6634,8 +6634,8 @@
     "fp": "53b9bb8e0988cf2b",
     "head": "color-scheme: dark;"
   },
-  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/styles.css:2819-2821|0": {
-    "anchor": "src/styles.css:2819-2821",
+  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/styles.css:2825-2827|0": {
+    "anchor": "src/styles.css:2825-2827",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6659,8 +6659,8 @@
     "fp": "0c13bbed47c568da",
     "head": "export function isTextEntry(el) {"
   },
-  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1507-1527|0": {
-    "anchor": "src/js/views/reading.js:1507-1527",
+  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1546-1566|0": {
+    "anchor": "src/js/views/reading.js:1546-1566",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6689,8 +6689,8 @@
     "fp": "b88dc597b86a6fbe",
     "head": "$('#btn-rename-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:558-575|0": {
-    "anchor": "src/js/views/reading.js:558-575",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:566-583|0": {
+    "anchor": "src/js/views/reading.js:566-583",
     "fp": "5d29c07278f83e08",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6704,8 +6704,8 @@
     "fp": "06c78cd096a333e4",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:558-575|0": {
-    "anchor": "src/js/views/reading.js:558-575",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:566-583|0": {
+    "anchor": "src/js/views/reading.js:566-583",
     "fp": "5d29c07278f83e08",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6719,8 +6719,8 @@
     "fp": "e8f1f72336930748",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Keyboard shortc"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1507-1527|0": {
-    "anchor": "src/js/views/reading.js:1507-1527",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1546-1566|0": {
+    "anchor": "src/js/views/reading.js:1546-1566",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6749,8 +6749,8 @@
     "fp": "1768140b312d2590",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1167|0": {
-    "anchor": "src/js/views/reading.js:1167",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1205|0": {
+    "anchor": "src/js/views/reading.js:1205",
     "fp": "bd66076a7b8dce19",
     "head": "item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,"
   },
@@ -6804,28 +6804,28 @@
     "fp": "3a90f9bd69dfcf96",
     "head": "el('span', { class: 'yours-count', text: count }),"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:1127|0": {
-    "anchor": "src/styles.css:1127",
+  "scripts/check-palette.mjs|preamble|src/styles.css:1128|0": {
+    "anchor": "src/styles.css:1128",
     "fp": "955a5533014388f9",
     "head": ".btn-g { background: rgb(var(--tint-base) / 5.882%); color: var(--text); border-color: var(--line-2)"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2466-2468|0": {
-    "anchor": "src/styles.css:2466-2468",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2472-2474|0": {
+    "anchor": "src/styles.css:2472-2474",
     "fp": "bf510b9aee0c8441",
     "head": "background:"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2486-2488|0": {
-    "anchor": "src/styles.css:2486-2488",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2492-2494|0": {
+    "anchor": "src/styles.css:2492-2494",
     "fp": "5dbffdc9196107f3",
     "head": "background:"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2859|0": {
-    "anchor": "src/styles.css:2859",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2865|0": {
+    "anchor": "src/styles.css:2865",
     "fp": "3a5c838f7187d084",
     "head": "background: color-mix(in srgb, var(--warn) 12%, var(--panel));"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2883|0": {
-    "anchor": "src/styles.css:2883",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2889|0": {
+    "anchor": "src/styles.css:2889",
     "fp": "1eef54d530f1e5d5",
     "head": ".blocked .btn-g { border-color: var(--muted); }"
   },
