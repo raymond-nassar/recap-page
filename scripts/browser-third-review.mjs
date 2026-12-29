@@ -3,6 +3,7 @@
 // ephemeral port.
 import { readFileSync } from 'node:fs';
 import { prepare, restore } from './browser-second-review.mjs';
+import { createEmptyState, createList, addIssuesToList, markRead } from '../src/js/lib/model.js';
 
 // The harness serves a small fixture catalog by default, so the real one is handed over explicitly.
 const actualCatalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
@@ -129,6 +130,64 @@ export const thirdReviewTimeline = {
           await done();
         }
       }
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
+// A small saved library: two hand-built lists, one partly read, so Home and Library show saved-list
+// cards, Everything read has entries and Added by hand is populated.
+export function libraryState({ lists = 2 } = {}) {
+  let state = createEmptyState();
+  let issueId = 930100;
+  for (let n = 1; n <= lists; n += 1) {
+    const id = `third-${n}`;
+    state = createList(state, { id, name: `Third review list ${n}` });
+    const issues = Array.from({ length: 4 }, (_, index) => ({
+      issueId: ++issueId, title: `Third review series ${n} #${index + 1}`, number: String(index + 1),
+      seriesName: `Third review series ${n}`, seriesId: 9300 + n, source: 'manual',
+    }));
+    state = addIssuesToList(state, id, issues).state;
+    if (n === 1) for (const issue of issues.slice(0, 2)) state = markRead(state, issue.issueId, true, 1000 + issue.issueId);
+  }
+  return state;
+}
+
+// Item 4. On a wide screen the five browsing pages stop at Home's 72rem and their tinted header fills
+// that span with its 16px bleed, Your Reading Lists ends on Home's shared edge, and the three category
+// pages that read as a column are unchanged.
+export const thirdReviewWidths = {
+  id: 'third-review-widths',
+  title: 'Browsing pages and Your Reading Lists stop at Home\'s 72rem, with the header across the same span',
+  async run(page, t) {
+    try {
+      const cap = 72 * 16;
+      for (const route of ['genres', 'marvel-ages', 'marvel-on-screen', 'creators', 'universes', 'catalog', 'spotlights']) {
+        const done = await prepare(page, { width: 1600, route, catalog: actualCatalog });
+        await page.waitForFunction((id) => document.getElementById(id)?.hidden === false, { timeout: 15000 }, `view-${route}`);
+        const m = await page.evaluate((id) => {
+          const view = document.getElementById(id).getBoundingClientRect();
+          const head = document.querySelector(`#${id} > .head`).getBoundingClientRect();
+          return { view: [view.left, view.right, view.width], head: [head.left, head.right] };
+        }, `view-${route}`);
+        if (['catalog', 'spotlights'].includes(route)) {
+          t.check(`${route}: the reading-column page keeps its 876px column`, Math.round(m.view[2]) === 876, JSON.stringify(m));
+        } else {
+          t.check(`${route}: the browsing area stops at 72rem`, Math.round(m.view[2]) === cap, JSON.stringify(m));
+          t.check(`${route}: the header bleeds 16px past the browsing area on each side`,
+            Math.round(m.view[0] - m.head[0]) === 16 && Math.round(m.head[1] - m.view[1]) === 16, JSON.stringify(m));
+        }
+        await done();
+      }
+      const done = await prepare(page, { width: 1600, route: 'home', state: libraryState(), catalog: actualCatalog });
+      await page.waitForSelector('#home-yours:not([hidden]) #home-yours-list > li', { timeout: 15000 });
+      const home = await page.evaluate(() => ({
+        yours: document.getElementById('home-yours').getBoundingClientRect().right,
+        categories: document.querySelector('#view-home .home-categories').getBoundingClientRect().right,
+      }));
+      t.check('Home: Your Reading Lists ends on the same edge as the categories', Math.abs(home.yours - home.categories) <= 1, JSON.stringify(home));
+      await done();
     } finally {
       await restore(page);
     }

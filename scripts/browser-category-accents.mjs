@@ -250,10 +250,15 @@ export const categoryPageHeaders = {
           || edge !== `rgb(${channel})` || edgeHeight !== '4px' || wash !== 'none' || tint !== `rgba(${channel}, 0.06)`);
         t.check(`${width}px ${name}: each category page draws its top bar and wash from its own card's color`,
           wrong.length === 0, JSON.stringify(wrong));
-        // Three category pages are wide views. Their headers stop at the same width as the rest, so
-        // the bar does not change length from one category to the next.
-        t.check(`${width}px ${name}: every category page header is the same width`,
-          new Set(rows.map(({ width: w }) => w)).size === 1, JSON.stringify(rows.map(({ key, width: w }) => [key, w])));
+        // Five category pages are browsing grids that stop at Home's 72rem, and their headers fill that
+        // span (owner, 2026-12-29); the other three keep the reading column. Within each group the bar
+        // keeps one length, and on a phone every header is the same width.
+        const browsing = new Set(['view-genres', 'view-marvel-ages', 'view-marvel-on-screen', 'view-creators', 'view-universes']);
+        const groups = [rows.filter(({ view: id }) => browsing.has(id)), rows.filter(({ view: id }) => !browsing.has(id))];
+        t.check(`${width}px ${name}: the category page headers share one width within each group`,
+          groups[0].length === 5 && groups.every((group) => new Set(group.map(({ width: w }) => w)).size === 1)
+          && (width > 1200 ? groups[0][0].width > groups[1][0].width : groups[0][0].width === groups[1][0].width),
+          JSON.stringify(rows.map(({ key, width: w }) => [key, w])));
         t.check(`${width}px ${name}: the eight category pages show eight different top bars`,
           new Set(rows.map(({ edge }) => edge)).size === rows.length, JSON.stringify(rows.map(({ key, edge }) => [key, edge])));
         t.check(`${width}px ${name}: every category page title keeps the text color`,

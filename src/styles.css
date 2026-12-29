@@ -2425,7 +2425,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 
 /* New to comics? shares Explore's limit, so on a wide screen the two end on one edge, as Continue
    does. Without it the card ran 132px past the Explore cards at 1600px. */
-.home-categories, #home-new-reader { max-width: 72rem; }
+.home-categories, #home-new-reader, #home-yours { max-width: 72rem; }
 /* The empty Library's guide invitation is a plain text link, the owner's choice on 2026-12-28, so
    the block offers one button and this reads as a pointer rather than a second action. It keeps
    the tap height every control holds, by its own minimum height rather than a fill, and the label
@@ -3675,6 +3675,14 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   margin-inline: calc(-1 * var(--space-6));
   max-width: calc(var(--column) + 2 * var(--space-6));
   background: rgb(var(--page-line) / 6%);
+}
+/* The five browsing pages whose grid runs past the reading column stop at Home's 72rem instead, and
+   their header fills that span with the same bleed. At 1600px the tint ended at 908px over a grid
+   reaching 1284, so the header and the cards beneath it no longer shared a right edge (owner,
+   2026-12-29). The other three category pages keep the reading column. */
+:is(#view-genres, #view-marvel-ages, #view-marvel-on-screen, #view-creators, #view-universes) { max-width: 72rem; }
+:is(#view-genres, #view-marvel-ages, #view-marvel-on-screen, #view-creators, #view-universes) > .head {
+  max-width: calc(72rem + 2 * var(--space-6));
 }
 :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head::before {
   content: ""; position: absolute; inset: 0 0 auto; height: 4px;
