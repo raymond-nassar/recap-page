@@ -28980,7 +28980,10 @@ SCENARIOS.push({
   title: 'The transparent wordmark follows explicit and system themes without changing its accessible name',
   async run(page, t) {
     const { decodePng } = await import('./lib/painted-contrast.mjs');
-    await page.setViewport({ width: 1280, height: 900 });
+    // Since 2026-12-28 the desktop wordmark is 17rem wide, which draws its 3-unit outline 0.82px wide,
+    // so at 1x no pixel is purely the outline color. At 2x it covers 1.6 device pixels, more than the
+    // 30rem wordmark's 1.4 at 1x, so the exact-color counts below still hold.
+    await page.setViewport({ width: 1280, height: 900, deviceScaleFactor: 2 });
     await open(page, '/#/home');
     for (const [system, explicit, expected] of [
       ['dark', 'light', [109, 40, 217]],
@@ -29073,12 +29076,17 @@ SCENARIOS.push({
     }));
     const home = await page.$eval('#home-categories [data-category="universes"]', (node) => ({
       href: node.getAttribute('href'),
+      title: node.querySelector('.home-path-title')?.textContent.trim(),
+      label: node.querySelector('.home-path-label')?.textContent.trim(),
+      count: node.querySelector('.home-path-count') !== null,
       text: node.textContent.replace(/\s+/g, ' ').trim(),
       visible: node.checkVisibility(),
     }));
-    t.check('Home names a real Universe destination and counts universes rather than Reading Lists',
-      home.href === '#/universes' && home.visible && home.text.includes('31 universes')
-      && !home.text.includes('Reading List'), JSON.stringify(home));
+    // Owner, 2026-12-28: Home cards show no count. The Universe index counts universes, as its
+    // filtered counts below check.
+    t.check('Home names a real Universe destination with no count and no mention of Reading Lists',
+      home.href === '#/universes' && home.visible && home.title === 'Universes' && home.label === 'Browse realities'
+      && !home.count && !/\d/.test(home.text) && !home.text.includes('Reading List'), JSON.stringify(home));
     await click(page, '#home-categories [data-category="universes"]');
     await page.waitForSelector('#view-universes:not([hidden]) #universes-results .universe-card');
     await page.goBack({ waitUntil: 'domcontentloaded' });

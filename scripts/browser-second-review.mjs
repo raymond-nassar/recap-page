@@ -359,6 +359,12 @@ async function measureCredits(page) {
       byline: box(document.querySelector('#issue-focus-by')),
       facts: box(document.querySelector('#issue-focus-facts')),
       desc: box(document.querySelector('#issue-focus-desc')),
+      bylineEcho: (() => {
+        const by = document.querySelector('#issue-focus-by');
+        return by.hidden && !!by.textContent
+          && document.querySelector('#issue-focus-h').textContent.trim().startsWith(`${by.textContent} #`);
+      })(),
+      columns: getComputedStyle(card.querySelector('.hero-in')).gridTemplateColumns,
       cta: box(card.querySelector('.hero-body > .cta')),
       factsDisplay: getComputedStyle(document.querySelector('#issue-focus-facts')).display,
       factCount: document.querySelectorAll('#issue-focus-facts > div').length,
@@ -376,13 +382,18 @@ export const secondReviewCredits = {
   title: 'Second review item 2: a phone sets credits beside the cover only when they and room for names are there',
   async run(page, t) {
     try {
+      // Reading journey item 2 (owner, 2026-12-28) hides a series line that only repeats the heading, as
+      // each title here does, so the line is checked where it shows and must otherwise be that hidden
+      // echo. With it hidden, the card's column count is what tells the beside layout from the stack.
+      const seriesLine = (m, placed) => (m.byline ? placed(m.byline) : m.bylineEcho);
+      const oneColumn = (m) => m.columns.trim().split(/\s+/).length === 1;
       const beside = (m) => m.art && m.facts && m.facts.left >= m.art.right && m.facts.top < m.art.bottom
-        && m.byline.left >= m.art.right && m.byline.top < m.art.bottom;
+        && seriesLine(m, (node) => node.left >= m.art.right && node.top < m.art.bottom);
       const stacked = (m, node) => m.art && node && node.top >= m.art.bottom;
       for (const theme of THEMES) {
         let done = await prepare(page, { theme, route: 'issue/920101?list=credits', state: creditsState() });
         let m = await measureCredits(page);
-        t.check(`393px ${theme}: the series line and the credit pairs sit beside the cover`, beside(m), JSON.stringify(m));
+        t.check(`393px ${theme}: the credit pairs sit beside the cover, as the series line does when it shows`, beside(m), JSON.stringify(m));
         t.check(`393px ${theme}: the credit pairs form one stack`,
           m.factsDisplay === 'grid' && m.factCount >= 3 && m.facts.right - m.facts.left > 0, JSON.stringify([m.factsDisplay, m.factCount, m.facts]));
         t.check(`393px ${theme}: the reading actions stay first and full width above the cover`,
@@ -397,20 +408,20 @@ export const secondReviewCredits = {
         done = await prepare(page, { theme, route: 'issue/920102?list=credits', state: creditsState() });
         m = await measureCredits(page);
         t.check(`393px ${theme}: a comic with a description keeps today's stack`,
-          m.desc !== null && stacked(m, m.byline), JSON.stringify(m));
+          m.desc !== null && stacked(m, m.desc) && oneColumn(m) && seriesLine(m, (node) => stacked(m, node)), JSON.stringify(m));
         await done();
 
         done = await prepare(page, { theme, route: 'issue/920103?list=credits', state: creditsState() });
         m = await measureCredits(page);
         t.check(`393px ${theme}: a comic with no credits keeps today's stack`,
-          m.factCount === 0 && stacked(m, m.byline), JSON.stringify(m));
+          m.factCount === 0 && oneColumn(m) && seriesLine(m, (node) => stacked(m, node)), JSON.stringify(m));
         await done();
 
         done = await prepare(page, { theme, route: 'issue/920101?list=credits', state: creditsState() });
         await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
         m = await measureCredits(page);
         t.check(`393px ${theme}: with text at 200 percent the credits return below the cover`,
-          stacked(m, m.byline) && stacked(m, m.facts) && m.overflow <= 0, JSON.stringify(m));
+          oneColumn(m) && seriesLine(m, (node) => stacked(m, node)) && stacked(m, m.facts) && m.overflow <= 0, JSON.stringify(m));
         await done();
 
         done = await prepare(page, { width: 1280, theme, route: 'issue/920101?list=credits', state: creditsState() });
