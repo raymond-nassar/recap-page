@@ -921,6 +921,7 @@ main { min-width: 0; }
    inset a settings card gives it. */
 .order-desc { margin-top: var(--space-4); }
 .list-visit { margin-top: var(--space-4); }
+.list-visit:not([hidden]) { display: flex; flex-wrap: wrap; gap: var(--space-4); }
 /* The reading order switch sits with the list's own links under the title, so it takes their spacing. */
 .reading-order { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-top: var(--space-4); }
 .reading-order[hidden], .reading-order-status[hidden] { display: none; }
@@ -1316,6 +1317,11 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 .rg-count { color: var(--muted); font-size: var(--t-caption); }
 .row-group progress { width: 90px; }
 .row-group.is-done .rg-name { color: var(--read-fg); }
+/* A host divider sits above the edition headings it groups: one type step stronger and a little
+   more space above, with no count of its own, since each edition below already carries one. */
+.row-group.host-divider { margin-top: var(--space-7); border-bottom-width: var(--stroke-2); }
+.row-group.host-divider:first-child { margin-top: var(--space-1); }
+.host-name { margin: 0; font-size: var(--t-body-lg); font-weight: 600; overflow-wrap: anywhere; }
 .row {
   display: grid; grid-template-columns: var(--target) 44px minmax(0, 1fr) auto; gap: var(--space-5);
   align-items: center; padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); border: var(--stroke-1) solid transparent;
@@ -3544,11 +3550,11 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* The owner asked for the Visit button to stand out as the way to another website. It takes the link
    blue, so it reads as a link rather than as an action, and stays a tint and an outline rather than a
    fill so the purple Read button remains the strongest thing on the screen. */
-.btn.list-source-link {
+.btn:is(.list-source-link, .list-character-link) {
   border-radius: var(--radius-lg); max-width: 100%; overflow-wrap: anywhere;
   color: var(--blue); border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent);
 }
-.btn.list-source-link:hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
+.btn:is(.list-source-link, .list-character-link):hover { background: color-mix(in srgb, var(--blue) 18%, transparent); filter: none; }
 .list-visit-glyph { width: 1em; flex: none; }
 .catalog-add-glyph { width: 1em; flex: none; }
 /* A row's star is a mask traced from the sprite's star rather than a sprite reference. Measured in

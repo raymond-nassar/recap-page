@@ -1,0 +1,27 @@
+# All-New Wolverine after Civil War II: Issue-by-Issue Reading Checklist
+
+Selected for this project by raymond-nassar on 2026-12-29 for Modern Timeline, from the comics recommended in [Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)](https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/), retrieved 2026-12-29. Factual issue identities and reading order only; no source commentary is reproduced, and issue details come from the configured metadata provider. 23 exact issues are published from 23 source positions. See [the data provenance record](../../../docs/DATA_PROVENANCE.md#owner-selected-modern-timeline-additions).
+
+- [ ] [All-New Wolverine (2015) #13 <!-- mrt:source-occurrence=1 -->](https://www.marvel.com/comics/issue/56444/all-new_wolverine_2015_13)
+- [ ] [All-New Wolverine (2015) #14 <!-- mrt:source-occurrence=2 -->](https://www.marvel.com/comics/issue/56445/all-new_wolverine_2015_14)
+- [ ] [All-New Wolverine (2015) #15 <!-- mrt:source-occurrence=3 -->](https://www.marvel.com/comics/issue/56446/all-new_wolverine_2015_15)
+- [ ] [All-New Wolverine (2015) #16 <!-- mrt:source-occurrence=4 -->](https://www.marvel.com/comics/issue/56447/all-new_wolverine_2015_16)
+- [ ] [All-New Wolverine (2015) #17 <!-- mrt:source-occurrence=5 -->](https://www.marvel.com/comics/issue/60507/all-new_wolverine_2015_17)
+- [ ] [All-New Wolverine (2015) #18 <!-- mrt:source-occurrence=6 -->](https://www.marvel.com/comics/issue/60508/all-new_wolverine_2015_18)
+- [ ] [All-New Wolverine (2015) #19 <!-- mrt:source-occurrence=7 -->](https://www.marvel.com/comics/issue/60509/all-new_wolverine_2015_19)
+- [ ] [All-New Wolverine (2015) #20 <!-- mrt:source-occurrence=8 -->](https://www.marvel.com/comics/issue/60510/all-new_wolverine_2015_20)
+- [ ] [All-New Wolverine (2015) #21 <!-- mrt:source-occurrence=9 -->](https://www.marvel.com/comics/issue/60511/all-new_wolverine_2015_21)
+- [ ] [All-New Wolverine (2015) #22 <!-- mrt:source-occurrence=10 -->](https://www.marvel.com/comics/issue/60512/all-new_wolverine_2015_22)
+- [ ] [All-New Wolverine (2015) #23 <!-- mrt:source-occurrence=11 -->](https://www.marvel.com/comics/issue/60513/all-new_wolverine_2015_23)
+- [ ] [All-New Wolverine (2015) #24 <!-- mrt:source-occurrence=12 -->](https://www.marvel.com/comics/issue/60514/all-new_wolverine_2015_24)
+- [ ] [All-New Wolverine (2015) #25 <!-- mrt:source-occurrence=13 -->](https://www.marvel.com/comics/issue/60515/all-new_wolverine_2015_25)
+- [ ] [All-New Wolverine (2015) #26 <!-- mrt:source-occurrence=14 -->](https://www.marvel.com/comics/issue/60516/all-new_wolverine_2015_26)
+- [ ] [All-New Wolverine (2015) #27 <!-- mrt:source-occurrence=15 -->](https://www.marvel.com/comics/issue/60517/all-new_wolverine_2015_27)
+- [ ] [All-New Wolverine (2015) #28 <!-- mrt:source-occurrence=16 -->](https://www.marvel.com/comics/issue/65258/all-new_wolverine_2015_28)
+- [ ] [All-New Wolverine (2015) #29 <!-- mrt:source-occurrence=17 -->](https://www.marvel.com/comics/issue/65892/all-new_wolverine_2015_29)
+- [ ] [All-New Wolverine (2015) #30 <!-- mrt:source-occurrence=18 -->](https://www.marvel.com/comics/issue/65893/all-new_wolverine_2015_30)
+- [ ] [All-New Wolverine (2015) #31 <!-- mrt:source-occurrence=19 -->](https://www.marvel.com/comics/issue/66262/all-new_wolverine_2015_31)
+- [ ] [All-New Wolverine (2015) #32 <!-- mrt:source-occurrence=20 -->](https://www.marvel.com/comics/issue/66479/all-new_wolverine_2015_32)
+- [ ] [All-New Wolverine (2015) #33 <!-- mrt:source-occurrence=21 -->](https://www.marvel.com/comics/issue/66734/all-new_wolverine_2015_33)
+- [ ] [All-New Wolverine (2015) #34 <!-- mrt:source-occurrence=22 -->](https://www.marvel.com/comics/issue/66904/all-new_wolverine_2015_34)
+- [ ] [All-New Wolverine (2015) #35 <!-- mrt:source-occurrence=23 -->](https://www.marvel.com/comics/issue/67302/all-new_wolverine_2015_35)

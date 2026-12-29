@@ -32,6 +32,9 @@ import {
   buildReportForMapping as buildLiveReportForMapping, loadLibrarySnapshot,
 } from '../scripts/report-order-overlap.mjs';
 import { beforeEmperorDoomIssueIds, beforeEmperorDoomManifestEntry } from './helpers/emperor-doom-history.mjs';
+import {
+  beforeCbh20IssueIds, beforeCbh20LibraryOptions, beforeCbh20ManifestEntry,
+} from './helpers/cbh-20-essentials-history.mjs';
 
 import { moonKnightSourceLedger } from '../scripts/data/cbh-source-ledgers/moon-knight-reading-order.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
@@ -3892,9 +3895,10 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   const parsed = parseChecklist(markdown);
   // The Emperor Doom review (session 167f203f) renewed this approval against the whole current
   // library, later guides included, so the report is rebuilt from that library rather than replayed.
+  // The 20 essentials extensions came later, under their own reviewed ledgers, so they are undone.
   const currentReport = await buildLiveReportForMapping(
     path.join(root, `scripts/data/cbh-mappings/${moonKnightCandidateId}.json`), [],
-    { excludedOrderIds: moonKnightLaterIds },
+    { ...beforeCbh20LibraryOptions(), excludedOrderIds: moonKnightLaterIds },
   );
 
   assert.equal(record.deliveryStatus, 'shipped');
@@ -4027,15 +4031,17 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
     { ...report, comparisons: null, libraryDigest: null, reportDigest: null },
   );
   // Comparisons cannot see a change to rows Moon Knight does not share, so the approval is checked
-  // against the actual library with only the 1980s Emperor Doom change undone by the history helper.
+  // against the actual library with only the 1980s Emperor Doom change and the later 20 essentials
+  // extensions undone by the history helpers.
   const eightiesId = 'the-55-best-marvel-comics-of-the-1980s';
   const snapshot = await loadLibrarySnapshot();
   const reviewedLibrary = {
     ...snapshot,
     manifest: { ...snapshot.manifest, lists: snapshot.manifest.lists.map((entry) => (
-      entry.id === eightiesId ? beforeEmperorDoomManifestEntry(entry) : entry)) },
+      entry.id === eightiesId ? beforeEmperorDoomManifestEntry(entry) : beforeCbh20ManifestEntry(entry))) },
     orderIssueIds: snapshot.orderIssueIds.map((order) => (order.id === eightiesId
-      ? { ...order, issueIds: beforeEmperorDoomIssueIds(eightiesId, order.issueIds) } : order)),
+      ? { ...order, issueIds: beforeEmperorDoomIssueIds(eightiesId, order.issueIds) }
+      : { ...order, issueIds: beforeCbh20IssueIds(order.id, order.issueIds) })),
   };
   assert.doesNotThrow(() => assertApprovedRelationshipReview({
     packet,

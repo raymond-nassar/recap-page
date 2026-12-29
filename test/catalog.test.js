@@ -544,7 +544,7 @@ test('the Marvels catalog card preserves its first credit and links the 80-year 
   ]);
 });
 
-test('the shipped catalog labels exactly the forty-seven lists the owner approved', async () => {
+test('the shipped catalog labels exactly the eighty-six lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const { lists } = parseCatalogRaw(raw);
   const picked = lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
@@ -561,6 +561,21 @@ test('the shipped catalog labels exactly the forty-seven lists the owner approve
     'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'deadpool-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
     'hulk-best-of', 'kang-best-of', 'loki-best-of', 'magneto-best-of', 'moon-knight-best-of',
     'sinister-six-best-of', 'venom-best-of', 'wolverine-best-of',
+    // The 20 essentials since Secret Wars article, approved by the owner for its new and existing lists.
+    'vision-2015', 'all-new-wolverine', 'ms-marvel-by-g-willow-wilson', 'secret-empire-event',
+    'ultimates-2-after-secret-empire', 'black-bolt-2017', 'thanos-wins',
+    'donny-cates-marvel-universe-reading-order-2017', 'cosmic-ghost-rider-2018',
+    'thor-before-war-of-the-realms', 'war-of-the-realms', 'krakoa-dawn-of-x', 'krakoa-reign-of-x',
+    'krakoa-destiny-of-x', 'krakoa-fall-of-x', 'thor-after-war-of-the-realms',
+    'daredevil-before-devils-reign', 'devils-reign', 'new-ultimate-universe',
+    'new-ultimate-universe-trades', 'eternals-before-judgment-day', 'judgment-day',
+    'daredevil-after-devils-reign', 'blade-and-moon-knight-before-blood-hunt', 'blood-hunt',
+    'moon-knight-fist-of-khonshu', 'captain-america-2025-our-secret-wars',
+    'doctor-doom-before-one-world-under-doom', 'captain-america-2025-dooms-shadow',
+    'captain-america-2025-hells-angel', 'avengers-armageddon', 'venom-before-king-in-black',
+    'king-in-black', 'ultimates-before-civil-war-ii', 'all-new-wolverine-after-civil-war-ii',
+    'ms-marvel-after-civil-war-ii', 'black-panther-by-ta-nehisi-coates', 'hawkeye-by-kelly-thompson',
+    'ultimates-2',
   ].sort());
   // A story picked by more than one page carries every credit, in the order the record lists them.
   assert.deepEqual(lists.find((list) => list.id === 'planet-hulk').recommendedBy.map((page) => page.title), [

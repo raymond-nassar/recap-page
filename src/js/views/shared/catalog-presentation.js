@@ -1,6 +1,7 @@
 import { labelledName, shownName } from '../../lib/accname.js';
 import { formatRoute, isPlainNavigation } from '../../lib/route.js';
 import { BROWSE_ONLY_UNIVERSE_ID, universeResolver } from '../../lib/universes.js';
+import { characterPagesOf } from '../../lib/characterPages.js';
 import {
   catalogCoverUrl,
   defaultPath,
@@ -754,6 +755,21 @@ export function sourceButton(el, list, createIcon = null) {
 // screen carried one.
 export function visitButton(el, list, createIcon = null) {
   return (list && sourceButton(el, list, createIcon)) || null;
+}
+
+// Owner decision on 2026-12-29: a character list links each character's own Marvel.com page, named
+// for the character rather than the list, because a list's name read badly inside the button.
+export function characterPageButtons(el, list, createIcon = null) {
+  return characterPagesOf(list).map(({ name, url }) => {
+    const label = `About ${name} on Marvel.com`;
+    return el('a', {
+      class: 'btn btn-g list-character-link',
+      href: url,
+      target: '_blank',
+      rel: 'noopener noreferrer',
+      'aria-label': `${label} (opens in your browser)`,
+    }, visitContent(label, createIcon));
+  });
 }
 
 // The plus is the sprite's, drawn before the label; the label alone names the button.

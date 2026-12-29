@@ -21,16 +21,20 @@ const pick = (id, characters) => ({
 // The reviewed list of names the Critic's Picks dropdown offers today. A pick added or relabelled
 // later changes this list, which fails here so the new label is classified before it ships.
 const REVIEWED_NAMES = [
-  'Adam Warlock', 'Annihilus', 'Apocalypse', 'Avengers', 'Blade', 'Cable', 'Caiera', 'Captain America',
-  'Captain Marvel', 'Carnage', 'Carol Danvers', 'Cyclops', 'Daredevil', 'Deadpool', 'Destiny', 'Doctor Doom',
-  'Doctor Strange', 'Drax the Destroyer', 'Emma Frost', 'Fantastic Four', 'Future Foundation',
-  'Galactus', 'Gamma Flight', 'Gamora', 'Ghost Rider', 'Hawkeye', 'Heroes for Hire', 'Hulk', 'Human Torch',
-  'Invisible Woman', 'Iron Man', 'Jean Grey', 'Kang the Conqueror', 'Kitty Pryde', 'Korg',
-  'Kraven the Hunter', 'Lady Deadpool', 'Layla Miller', 'Legion', 'Loki', 'Magneto', 'Mary Jane Watson', 'Miek',
-  'Mister Fantastic', 'Moira X', 'Moon Knight', 'Mystique', 'New Mutants', 'Nick Fury', 'Nova',
-  'Phil Sheldon', 'Phoenix', 'Punisher', 'Quicksilver', 'Ronan the Accuser', 'Runaways',
-  'Scarlet Witch', 'She-Hulk', 'Silver Surfer', 'Sinister Six', 'Spider-Man', 'Star-Lord', 'Storm',
-  'Sunfire', 'Super-Skrull', 'Thanos', 'The Maker', 'The Thing', 'The Ultimates', 'Thor', 'Venom',
+  'Adam Warlock', 'Annihilus', 'Apocalypse', 'Avengers', 'Black Bolt', 'Black Panther', 'Blade', 'Bloodline',
+  'Cable', 'Caiera', 'Captain America', 'Captain Marvel', 'Carnage', 'Carol Danvers', 'Cosmic Ghost Rider',
+  'Cyclops', 'Daredevil', 'Deadpool', 'Destiny', 'Doctor Doom', 'Doctor Strange', 'Dracula',
+  'Drax the Destroyer', 'Druig', 'Dylan Brock', 'Eddie Brock', 'Elektra', 'Emma Frost', 'Eternals',
+  'Fantastic Four', 'Future Foundation', 'Galactus', 'Gamma Flight', 'Gamora', 'Ghost Rider', 'Gorr',
+  'Guardians of the Galaxy', 'Hawkeye', 'Heroes for Hire', 'Hulk', 'Human Torch', 'Ikaris', 'Inhumans',
+  'Invisible Woman', 'Iron Man', 'Jane Foster', 'Jean Grey', 'Kamala Khan', 'Kang the Conqueror',
+  'Kate Bishop', 'Khonshu', 'Kingpin', 'Kitty Pryde', 'Knull', 'Korg', 'Kraven the Hunter', 'Lady Deadpool',
+  'Laura Kinney', 'Layla Miller', 'Legion', 'Loki', 'Magneto', 'Malekith', 'Mary Jane Watson', 'Mephisto',
+  'Miek', 'Miles Morales', 'Mister Fantastic', 'Moira X', 'Moon Knight', 'Ms. Marvel', 'Mystique', 'Namor',
+  'New Mutants', 'Nick Fury', 'Nova', 'Phil Sheldon', 'Phoenix', 'Punisher', 'Quicksilver', 'Red Hulk',
+  'Ronan the Accuser', 'Runaways', 'Scarlet Witch', 'Sersi', 'She-Hulk', 'Silver Surfer', 'Sinister Six',
+  'Spider-Man', 'Spider-Woman', 'Star-Lord', 'Steve Rogers', 'Storm', 'Sunfire', 'Super-Skrull', 'Thanos',
+  'The Maker', 'The Thing', 'The Ultimates', 'Thor', 'Thunderbolts', 'Valkyrie', 'Venom', 'Vision',
   'Winter Soldier', 'Wolverine', 'X-Factor', 'X-Force', 'X-Man', 'X-Men', 'Young Avengers',
 ];
 

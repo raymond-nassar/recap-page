@@ -11,6 +11,8 @@ import { isCriticsPick } from './catalog.js';
 // folded into Captain Marvel: in the Kree-Skrull War and the Thanos War that title is Mar-Vell.
 export const CRITIC_PICK_ALIASES = Object.freeze({
   'Bruce Banner': 'Hulk',
+  'Marc Spector': 'Moon Knight',
+  'Matt Murdock': 'Daredevil',
   'Peter Parker': 'Spider-Man',
   'Reed Richards': 'Mister Fantastic',
 });
@@ -19,7 +21,7 @@ export const CRITIC_PICK_NOT_NAMES = Object.freeze(new Set([
   // Places.
   'Arakko', 'Krakoa',
   // Peoples and species rather than characters or teams.
-  'Kree', 'Skrulls', 'Xenomorphs',
+  'Kree', 'Skrulls', 'Symbiotes', 'Xenomorphs',
 ]));
 
 // Series titles one pick carries as labels, set aside for that pick only. A title can also be a

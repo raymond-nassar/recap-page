@@ -1607,6 +1607,8 @@ export function withoutDiscoveryTags(entry) {
   delete rest.universeIds;
   delete rest.universeScopes;
   delete rest.recommendedBy;
+  delete rest.hostDividers;
+  delete rest.characterPages;
   return rest;
 }
 
@@ -1640,6 +1642,10 @@ export function libraryDigestFor(manifest, orderIssueIds) {
       universeScopes: _universeScopes,
       // A critic's credit is editorial discovery, like the tags above, and leaves reading content alone.
       recommendedBy: _recommendedBy,
+      // Host dividers label stretches of a list a review already saw and move no comic.
+      hostDividers: _hostDividers,
+      // A link to a character's own page introduces the list and moves no comic.
+      characterPages: _characterPages,
       ...entry
     }) => entry),
   };

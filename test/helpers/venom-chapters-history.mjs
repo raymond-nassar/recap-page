@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { eventChapterDescriptionLayer } from '../../scripts/lib/description-revisions.mjs';
+import { beforeCbh20CatalogEntry, beforeCbh20IssueIds, beforeCbh20ManifestEntry } from './cbh-20-essentials-history.mjs';
 
 // #1815 added Venom chapters to two shipped events after every review that binds the library was
 // signed: Venom #31 to #35 to King in Black, and the last two road rows to Absolute Carnage. Those
@@ -79,7 +80,9 @@ export const venomChapterItemDelta = [...GUIDES].reduce((total, [id, guide]) => 
 
 // The current vector with every approved chapter, or the base vector, maps back to the base vector.
 // Anything else, including a vector missing one chapter or holding it elsewhere, is refused.
-export function beforeVenomChaptersIssueIds(id, currentIds) {
+export function beforeVenomChaptersIssueIds(id, later) {
+  // The 20 essentials extensions came after these chapters, so they are undone first.
+  const currentIds = beforeCbh20IssueIds(id, later);
   if (!GUIDES.has(id)) return currentIds;
   const guide = base(id);
   const numbers = currentIds.map(Number);
@@ -121,7 +124,8 @@ function restore(entry, baseEntry, countField) {
   return original;
 }
 
-export function beforeVenomChaptersEntry(entry) {
+export function beforeVenomChaptersEntry(later) {
+  const entry = beforeCbh20ManifestEntry(later);
   return GUIDES.has(entry.id) ? restore(entry, base(entry.id).manifestEntry, 'expect') : entry;
 }
 
@@ -129,7 +133,8 @@ export function beforeVenomChaptersManifest(manifest) {
   return { ...manifest, lists: manifest.lists.map(beforeVenomChaptersEntry) };
 }
 
-export function beforeVenomChaptersCatalogEntry(entry) {
+export function beforeVenomChaptersCatalogEntry(later) {
+  const entry = beforeCbh20CatalogEntry(later);
   return GUIDES.has(entry.id) ? restore(entry, base(entry.id).catalogEntry, 'count') : entry;
 }
 

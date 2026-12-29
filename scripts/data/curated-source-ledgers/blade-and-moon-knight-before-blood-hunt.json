@@ -5,12 +5,12 @@
     "provider": "project-curated",
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
     "retrievedAt": "2026-12-12",
-    "boundary": "Project-curated selection from Comic Book Herald's Blood Hunt guide, sections The Road to Blood Hunt and Blood Hunt Graphic Novel Reading Order, retrieved 2026-12-12. Each source-occurrence number is the comic's position among those sections' issue-bearing entries, with each printed range expanded. Positions 8 to 34 are Blade: Vampire Nation (2022) #1, Moon Knight (2021) #13 to #18, Moon Knight Annual (2022) #1, Bloodline: Daughter of Blade (2023) #1 to #5, Blade (2023) #1 to #10 and Vengeance of the Moon Knight (2024) #1 to #4. Positions 36 to 39 and 45 are Doctor Strange (2023) #11 to #14 and Avengers (2023) #13. The Avengers (2018) issues at positions 1 to 7, Vengeance of the Moon Knight (2024) #5 at position 35 and Avengers (2023) #12 at position 44 are not repeated because other timeline lists already read them. Positions 40 to 43 and 46 to 48 are left out because they belong to the event or come after it. 32 exact issues are published.",
-    "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
+    "boundary": "Project-curated selection from Comic Book Herald's Blood Hunt guide, sections The Road to Blood Hunt and Blood Hunt Graphic Novel Reading Order, retrieved 2026-12-12. Each source-occurrence number is the comic's position among those sections' issue-bearing entries, with each printed range expanded. Positions 8 to 34 are Blade: Vampire Nation (2022) #1, Moon Knight (2021) #13 to #18, Moon Knight Annual (2022) #1, Bloodline: Daughter of Blade (2023) #1 to #5, Blade (2023) #1 to #10 and Vengeance of the Moon Knight (2024) #1 to #4. Positions 36 to 39 and 45 are Doctor Strange (2023) #11 to #14 and Avengers (2023) #13. The Avengers (2018) issues at positions 1 to 7, Vengeance of the Moon Knight (2024) #5 at position 35 and Avengers (2023) #12 at position 44 are not repeated because other timeline lists already read them. Positions 40 to 43 and 46 to 48 are left out because they belong to the event or come after it. The 23 comics without a source-occurrence number come from Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026), retrieved 2026-12-29: Moon Knight (2021) #1 to #7 and #9 to #12 are read after position 8, and Moon Knight (2021) #19 to #30 after position 15. Moon Knight (2021) #8 is not repeated because Devil's Reign already reads it. 55 exact issues are published.",
+    "permission": "The coordinator approved this project-curated lead-up on 2026-12-12 under the owner's delegation. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred. The owner approved the additions from Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026) on 2026-12-29."
   },
   "counts": {
-    "intendedPositions": 32,
-    "resolved": 32,
+    "intendedPositions": 55,
+    "resolved": 55,
     "gaps": 0,
     "repeats": 0
   },
@@ -24,6 +24,127 @@
       "resolvedIssueTitle": "Blade: Vampire Nation (2022) #1",
       "seriesId": 34294,
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/99643/blade_vampire_nation_2022_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #1",
+      "selectedIssueId": 93848,
+      "resolvedIssueTitle": "Moon Knight (2021) #1",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93848/moon_knight_2021_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #2",
+      "selectedIssueId": 93849,
+      "resolvedIssueTitle": "Moon Knight (2021) #2",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93849/moon_knight_2021_2",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #3",
+      "selectedIssueId": 93850,
+      "resolvedIssueTitle": "Moon Knight (2021) #3",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93850/moon_knight_2021_3",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #4",
+      "selectedIssueId": 93851,
+      "resolvedIssueTitle": "Moon Knight (2021) #4",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93851/moon_knight_2021_4",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #5",
+      "selectedIssueId": 93852,
+      "resolvedIssueTitle": "Moon Knight (2021) #5",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93852/moon_knight_2021_5",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #6",
+      "selectedIssueId": 93853,
+      "resolvedIssueTitle": "Moon Knight (2021) #6",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93853/moon_knight_2021_6",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #7",
+      "selectedIssueId": 93854,
+      "resolvedIssueTitle": "Moon Knight (2021) #7",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93854/moon_knight_2021_7",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #9",
+      "selectedIssueId": 93856,
+      "resolvedIssueTitle": "Moon Knight (2021) #9",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93856/moon_knight_2021_9",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #10",
+      "selectedIssueId": 93857,
+      "resolvedIssueTitle": "Moon Knight (2021) #10",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93857/moon_knight_2021_10",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #11",
+      "selectedIssueId": 93858,
+      "resolvedIssueTitle": "Moon Knight (2021) #11",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93858/moon_knight_2021_11",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #12",
+      "selectedIssueId": 93859,
+      "resolvedIssueTitle": "Moon Knight (2021) #12",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/93859/moon_knight_2021_12",
       "resolutionStatus": "exact"
     },
     {
@@ -101,6 +222,138 @@
       "resolvedIssueTitle": "Moon Knight Annual (2022) #1",
       "seriesId": 34647,
       "marvelIssueUrl": "https://www.marvel.com/comics/issue/101175/moon_knight_annual_2022_1",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #19",
+      "selectedIssueId": 101504,
+      "resolvedIssueTitle": "Moon Knight (2021) #19",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101504/moon_knight_2021_19",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #20",
+      "selectedIssueId": 101505,
+      "resolvedIssueTitle": "Moon Knight (2021) #20",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101505/moon_knight_2021_20",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #21",
+      "selectedIssueId": 101506,
+      "resolvedIssueTitle": "Moon Knight (2021) #21",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101506/moon_knight_2021_21",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #22",
+      "selectedIssueId": 101507,
+      "resolvedIssueTitle": "Moon Knight (2021) #22",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101507/moon_knight_2021_22",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #23",
+      "selectedIssueId": 101508,
+      "resolvedIssueTitle": "Moon Knight (2021) #23",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101508/moon_knight_2021_23",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #24",
+      "selectedIssueId": 101509,
+      "resolvedIssueTitle": "Moon Knight (2021) #24",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/101509/moon_knight_2021_24",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #25",
+      "selectedIssueId": 105624,
+      "resolvedIssueTitle": "Moon Knight (2021) #25",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/105624/moon_knight_2021_25",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #26",
+      "selectedIssueId": 105625,
+      "resolvedIssueTitle": "Moon Knight (2021) #26",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/105625/moon_knight_2021_26",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #27",
+      "selectedIssueId": 105626,
+      "resolvedIssueTitle": "Moon Knight (2021) #27",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/105626/moon_knight_2021_27",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #28",
+      "selectedIssueId": 105627,
+      "resolvedIssueTitle": "Moon Knight (2021) #28",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/105627/moon_knight_2021_28",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #29",
+      "selectedIssueId": 105628,
+      "resolvedIssueTitle": "Moon Knight (2021) #29",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/105628/moon_knight_2021_29",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#17) Moon Knight / Blood Hunt",
+      "sourceRangeReference": "Moon Knight (2021) #30",
+      "selectedIssueId": 105629,
+      "resolvedIssueTitle": "Moon Knight (2021) #30",
+      "seriesId": 32071,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/105629/moon_knight_2021_30",
       "resolutionStatus": "exact"
     },
     {
@@ -370,6 +623,17 @@
   ],
   "resolvedVector": [
     99643,
+    93848,
+    93849,
+    93850,
+    93851,
+    93852,
+    93853,
+    93854,
+    93856,
+    93857,
+    93858,
+    93859,
     101498,
     101499,
     101500,
@@ -377,6 +641,18 @@
     101502,
     101503,
     101175,
+    101504,
+    101505,
+    101506,
+    101507,
+    101508,
+    101509,
+    105624,
+    105625,
+    105626,
+    105627,
+    105628,
+    105629,
     83369,
     83371,
     83372,
@@ -402,7 +678,7 @@
     109700,
     113839
   ],
-  "resolvedVectorSha256": "d0ad68180d830b60b03d8d433e2b7268ed0569714e6d145375473893254e67b9",
+  "resolvedVectorSha256": "84dc8a397e32f581588b4115eee880600185fa6a305053af44cc980e185aa19d",
   "sourceGaps": [],
   "repeats": [],
   "removals": [
@@ -437,18 +713,18 @@
       "reason": "Read in Blood Hunt itself or after it."
     }
   ],
-  "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
+  "ledgerDigest": "ba217e4b437f24189a5feac5f2595b2453fe0541bb4113d603b3c86241c63db9",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+    "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-    "reviewedAt": "2026-12-14T02:03:07Z",
+    "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+    "reviewedAt": "2026-12-29T18:02:00Z",
     "report": {
       "candidateId": "blade-and-moon-knight-before-blood-hunt",
-      "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
-      "candidateCount": 32,
-      "comparisonCount": 497,
+      "ledgerDigest": "ba217e4b437f24189a5feac5f2595b2453fe0541bb4113d603b3c86241c63db9",
+      "candidateCount": 55,
+      "comparisonCount": 555,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -476,6 +752,12 @@
         },
         {
           "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -523,6 +805,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "all-new-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-wolverine-after-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
           "sharedCount": 0,
           "sharedIds": [],
@@ -542,6 +836,12 @@
         },
         {
           "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -572,6 +872,12 @@
         },
         {
           "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -649,6 +955,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "black-bolt-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-by-ta-nehisi-coates",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "black-panther-reading-order",
           "sharedCount": 0,
           "sharedIds": [],
@@ -673,6 +991,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "blink-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "blood-and-thunder",
           "sharedCount": 0,
           "sharedIds": [],
@@ -686,6 +1010,18 @@
         },
         {
           "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bullseye-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cable-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -752,6 +1088,12 @@
         },
         {
           "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1021,6 +1363,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "cosmic-ghost-rider-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cyclops-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daken-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "damnation",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1028,6 +1388,12 @@
         },
         {
           "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-after-devils-reign",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1123,6 +1489,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "deadpool-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "death-of-doctor-strange",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1183,6 +1555,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "domino-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "donny-cates-marvel-universe-reading-order-2017",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1201,7 +1579,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "doop-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "elektra-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1273,6 +1663,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "fantastic-four-by-mark-waid",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "fantastic-four-by-ryan-north",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1315,6 +1711,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "galactus-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gambit-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "gang-war",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1328,6 +1736,18 @@
         },
         {
           "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "green-goblin-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1357,6 +1777,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "hawkeye-by-kelly-thompson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "hawkeye-by-matt-fraction",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1370,6 +1796,12 @@
         },
         {
           "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1430,6 +1862,12 @@
         },
         {
           "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-by-peter-david",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1501,6 +1939,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "inhumans-1998",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1543,9 +1999,26 @@
           "relationship": "none"
         },
         {
+          "orderId": "jean-grey-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "jed-mackay-reading-list",
-          "sharedCount": 16,
+          "sharedCount": 39,
           "sharedIds": [
+            "93848",
+            "93849",
+            "93850",
+            "93851",
+            "93852",
+            "93853",
+            "93854",
+            "93856",
+            "93857",
+            "93858",
+            "93859",
             "101498",
             "101499",
             "101500",
@@ -1553,6 +2026,18 @@
             "101502",
             "101503",
             "101175",
+            "101504",
+            "101505",
+            "101506",
+            "101507",
+            "101508",
+            "101509",
+            "105624",
+            "105625",
+            "105626",
+            "105627",
+            "105628",
+            "105629",
             "113016",
             "113017",
             "113018",
@@ -1566,7 +2051,19 @@
           "relationship": "partial"
         },
         {
+          "orderId": "jim-starlins-cosmic-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "juggernaut-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1578,7 +2075,25 @@
           "relationship": "none"
         },
         {
+          "orderId": "kang-the-conqueror-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kingpin-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kitty-pryde-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1652,6 +2167,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "legion-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "loki-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1659,6 +2180,12 @@
         },
         {
           "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magik-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2258,6 +2785,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "maximum-security",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2385,9 +2918,16 @@
         },
         {
           "orderId": "mcu-prep-moon-knight",
-          "sharedCount": 0,
-          "sharedIds": [],
-          "relationship": "none"
+          "sharedCount": 6,
+          "sharedIds": [
+            "93848",
+            "93849",
+            "93850",
+            "93851",
+            "93852",
+            "93853"
+          ],
+          "relationship": "partial"
         },
         {
           "orderId": "mcu-prep-ms-marvel",
@@ -2504,6 +3044,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "miracleman-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mister-sinister-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "modern-x-men-fast-track",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2535,17 +3087,51 @@
         },
         {
           "orderId": "moon-knight-reading-order",
-          "sharedCount": 7,
+          "sharedCount": 29,
           "sharedIds": [
+            "93848",
+            "93849",
+            "93850",
+            "93851",
+            "93852",
+            "93853",
+            "93854",
+            "93856",
+            "93857",
+            "93858",
+            "93859",
             "101498",
             "101499",
             "101500",
             "101501",
             "101502",
             "101503",
-            "101175"
+            "101175",
+            "101504",
+            "101505",
+            "101506",
+            "101507",
+            "101508",
+            "101509",
+            "105624",
+            "105625",
+            "105626",
+            "105627",
+            "105628"
           ],
           "relationship": "partial"
+        },
+        {
+          "orderId": "ms-marvel-after-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-by-g-willow-wilson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
         },
         {
           "orderId": "ms-marvel-kamala-khan-reading-order",
@@ -2573,6 +3159,12 @@
         },
         {
           "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mysterio-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2680,6 +3272,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "pete-wisdom-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "phalanx-covenant",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2722,6 +3326,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "psylocke-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "punisher-by-garth-ennis",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2729,6 +3339,12 @@
         },
         {
           "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "queen-in-black",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2782,7 +3398,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "rogue-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2879,6 +3507,12 @@
         },
         {
           "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3052,6 +3686,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "thanos-wins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3130,6 +3770,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "thor-after-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "thor-before-war-of-the-realms",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3137,6 +3783,12 @@
         },
         {
           "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-jason-aaron",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3196,6 +3848,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "ultimates-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimates-2-after-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimates-before-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "uncanny-avengers-before-axis",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3227,6 +3897,12 @@
         },
         {
           "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "vision-2015",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3460,13 +4136,24 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
+      "reportDigest": "6a25e1c1d4a95f24ccfa428ae9b47045c6d0c0c7b66c4466fcba65563fa2532f"
     },
     "decisions": [
       {
         "orderId": "jed-mackay-reading-list",
-        "sharedCount": 16,
+        "sharedCount": 39,
         "sharedIds": [
+          "93848",
+          "93849",
+          "93850",
+          "93851",
+          "93852",
+          "93853",
+          "93854",
+          "93856",
+          "93857",
+          "93858",
+          "93859",
           "101498",
           "101499",
           "101500",
@@ -3474,6 +4161,18 @@
           "101502",
           "101503",
           "101175",
+          "101504",
+          "101505",
+          "101506",
+          "101507",
+          "101508",
+          "101509",
+          "105624",
+          "105625",
+          "105626",
+          "105627",
+          "105628",
+          "105629",
           "113016",
           "113017",
           "113018",
@@ -3487,13 +4186,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 39 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-14T02:03:07Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 39 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 39 of this stop's 55 comics are also among the 243 in the other list, 23 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -3506,42 +4205,49 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-14T02:03:07Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 55 comics is also among the 131 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
-        "orderId": "moon-knight-reading-order",
-        "sharedCount": 7,
+        "orderId": "mcu-prep-moon-knight",
+        "sharedCount": 6,
         "sharedIds": [
-          "101498",
-          "101499",
-          "101500",
-          "101501",
-          "101502",
-          "101503",
-          "101175"
+          "93848",
+          "93849",
+          "93850",
+          "93851",
+          "93852",
+          "93853"
         ],
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight: MCU Prep is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-14T02:03:07Z"
-      }
-    ],
-    "dispositions": [
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight: MCU Prep is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 6 of this stop's 55 comics are also among the 17 in the other list, 6 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
+      },
       {
-        "orderId": "jed-mackay-reading-list",
-        "relationship": "partial",
-        "sharedCount": 16,
+        "orderId": "moon-knight-reading-order",
+        "sharedCount": 29,
         "sharedIds": [
+          "93848",
+          "93849",
+          "93850",
+          "93851",
+          "93852",
+          "93853",
+          "93854",
+          "93856",
+          "93857",
+          "93858",
+          "93859",
           "101498",
           "101499",
           "101500",
@@ -3549,6 +4255,66 @@
           "101502",
           "101503",
           "101175",
+          "101504",
+          "101505",
+          "101506",
+          "101507",
+          "101508",
+          "101509",
+          "105624",
+          "105625",
+          "105626",
+          "105627",
+          "105628"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 29 of this stop's 55 comics are also among the 383 in the other list, 22 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
+      }
+    ],
+    "dispositions": [
+      {
+        "orderId": "jed-mackay-reading-list",
+        "relationship": "partial",
+        "sharedCount": 39,
+        "sharedIds": [
+          "93848",
+          "93849",
+          "93850",
+          "93851",
+          "93852",
+          "93853",
+          "93854",
+          "93856",
+          "93857",
+          "93858",
+          "93859",
+          "101498",
+          "101499",
+          "101500",
+          "101501",
+          "101502",
+          "101503",
+          "101175",
+          "101504",
+          "101505",
+          "101506",
+          "101507",
+          "101508",
+          "101509",
+          "105624",
+          "105625",
+          "105626",
+          "105627",
+          "105628",
+          "105629",
           "113016",
           "113017",
           "113018",
@@ -3562,11 +4328,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "reviewedAt": "2026-12-14T02:03:07Z",
-        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 16 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
-        "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Jed MacKay Reading List is a separate list that also reads 39 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 39 of this stop's 55 comics are also among the 243 in the other list, 23 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "ba217e4b437f24189a5feac5f2595b2453fe0541bb4113d603b3c86241c63db9",
+        "reportDigest": "6a25e1c1d4a95f24ccfa428ae9b47045c6d0c0c7b66c4466fcba65563fa2532f"
       },
       {
         "orderId": "krakoa-fall-of-x",
@@ -3578,35 +4344,78 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "reviewedAt": "2026-12-14T02:03:07Z",
-        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
-        "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Krakoa Era: Fall of X is a separate list that also reads one comic from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 55 comics is also among the 131 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "ba217e4b437f24189a5feac5f2595b2453fe0541bb4113d603b3c86241c63db9",
+        "reportDigest": "6a25e1c1d4a95f24ccfa428ae9b47045c6d0c0c7b66c4466fcba65563fa2532f"
+      },
+      {
+        "orderId": "mcu-prep-moon-knight",
+        "relationship": "partial",
+        "sharedCount": 6,
+        "sharedIds": [
+          "93848",
+          "93849",
+          "93850",
+          "93851",
+          "93852",
+          "93853"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight: MCU Prep is a separate list that also reads 6 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 6 of this stop's 55 comics are also among the 17 in the other list, 6 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "ba217e4b437f24189a5feac5f2595b2453fe0541bb4113d603b3c86241c63db9",
+        "reportDigest": "6a25e1c1d4a95f24ccfa428ae9b47045c6d0c0c7b66c4466fcba65563fa2532f"
       },
       {
         "orderId": "moon-knight-reading-order",
         "relationship": "partial",
-        "sharedCount": 7,
+        "sharedCount": 29,
         "sharedIds": [
+          "93848",
+          "93849",
+          "93850",
+          "93851",
+          "93852",
+          "93853",
+          "93854",
+          "93856",
+          "93857",
+          "93858",
+          "93859",
           "101498",
           "101499",
           "101500",
           "101501",
           "101502",
           "101503",
-          "101175"
+          "101175",
+          "101504",
+          "101505",
+          "101506",
+          "101507",
+          "101508",
+          "101509",
+          "105624",
+          "105625",
+          "105626",
+          "105627",
+          "105628"
         ],
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, names-only renewal subagent rebind-names-3c71e9c0",
-        "reviewedAt": "2026-12-14T02:03:07Z",
-        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 7 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "edd936148ba06de4b08d3d0f1c30a37cfb78c677fb7623368e82913fff72125e",
-        "reportDigest": "b6471e063a07c6918d09d162ea823fcd284ac1e249218f4b049abfcf20fa7a76"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "The Road to Blood Hunt is a focused Modern Timeline stop leading into Blood Hunt. Moon Knight is a separate list that also reads 29 comics from it. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 29 of this stop's 55 comics are also among the 383 in the other list, 22 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "ba217e4b437f24189a5feac5f2595b2453fe0541bb4113d603b3c86241c63db9",
+        "reportDigest": "6a25e1c1d4a95f24ccfa428ae9b47045c6d0c0c7b66c4466fcba65563fa2532f"
       }
     ],
-    "approvalDigest": "9088349e0d0bb7d7b00000b0b4dc44b219b2ecb1a948934bf5d0e0fdf8923e96"
+    "approvalDigest": "5e7680aca0a20a28aec3d90d2959c85850cec870d9735702e59632f4529de016"
   }
 }

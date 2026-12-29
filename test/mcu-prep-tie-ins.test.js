@@ -624,7 +624,9 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   ].map((link) => [link.issueId, link]));
   assert.ok([...wrongVolume1864.keys()].every((issueId) => links.links
     .find((link) => link.issueId === issueId).source === 'maintainer-issue-1864'));
-  assert.equal(release550Viewers.length, 1456 + 1);
+  // The refresh after the 20 essentials stops matched one more, Black Panther (2016) #172.
+  assert.equal(release550Viewers.length, 1456 + 1 + 1);
+  assert.ok(release550Viewers.some(({ issueId, viewer }) => issueId === 66906 && viewer === 28220));
   assert.ok(release550Viewers.every(({ basis, source }) => basis === 'exact'
     && source === 'continuity-guide-discord-2026-11-19'));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)

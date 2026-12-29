@@ -8,7 +8,7 @@ import { labelledName } from '../lib/accname.js';
 import { isRead } from '../lib/model.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { isIosApp } from '../lib/platform.js';
-import { addContent, visitButton } from './shared/catalog-presentation.js';
+import { addContent, characterPageButtons, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import {
@@ -338,10 +338,10 @@ export function createPreviewView({
       ...(list.universeIds?.length ? presentation.listUniverseLines(list) : []),
     ].filter(Boolean);
     nodes.source.replaceChildren(...source);
-    const visit = visitButton(el, list, createIcon);
+    const visit = [visitButton(el, list, createIcon), ...characterPageButtons(el, list, createIcon)].filter(Boolean);
     if (nodes.visit) {
-      nodes.visit.replaceChildren(...(visit ? [visit] : []));
-      nodes.visit.hidden = !visit;
+      nodes.visit.replaceChildren(...visit);
+      nodes.visit.hidden = !visit.length;
     }
     if (nodes.about) nodes.about.hidden = !list.description && !source.length;
     paintAdd(list);

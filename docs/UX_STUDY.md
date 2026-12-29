@@ -86,7 +86,7 @@ Severity: 3, single-rater estimate
 Rationale: affects several primary flows, is permanent rather than transient, and splits the
 product's voice in two at exactly the moments a reader is deciding something
 Confidence: Observed
-Evidence: `src/js/main.js:2457-2459`, `src/js/views/reading.js:532-540`, `src/js/views/reading.js:557-574`, against
+Evidence: `src/js/main.js:2457-2459`, `src/js/views/reading.js:543-551`, `src/js/views/reading.js:568-585`, against
 `src/js/views/shared/feedback.js:308-331`
 Source: heuristic 4 sweep, code-only framing
 Impact: the application has a careful in-page notice system with live regions, and then reports
@@ -111,7 +111,7 @@ Severity: 3, single-rater estimate
 Rationale: irreversible, affects data the reader curated by hand, and the inconsistency with
 restore makes the gap harder to anticipate
 Confidence: Observed
-Evidence: `src/js/views/reading.js:557-574`, `src/js/views/data.js:405-433`
+Evidence: `src/js/views/reading.js:568-585`, `src/js/views/data.js:405-433`
 Source: heuristic 3 sweep, code-only framing
 Impact: deletion is guarded only by a native `confirm()` and there is no undo afterwards. Read
 progress survives, because it is global, but the list name and its curated order do not. Restoring
@@ -140,7 +140,7 @@ Severity: 2, single-rater estimate
 Rationale: affects repeat use rather than first use, and the cost is a slower path rather than a
 blocked one
 Confidence: Observed
-Evidence: `src/index.html:436-437`, `src/js/views/reading.js:1503-1523`
+Evidence: `src/index.html:436-437`, `src/js/views/reading.js:1545-1565`
 Source: heuristic 6 sweep, code-only framing
 Impact: the hero button carries a `kbd` hint, so the shortcut is discoverable at that one spot and
 nowhere else. There is no shortcut reference anywhere in the interface, so a reader who has
@@ -219,7 +219,7 @@ Not applicable, with reason:
 * 1.4.2 Audio Control, not applicable, for the same reason.
 * 2.2.2 Pause, Stop, Hide, not applicable, because the only moving element is a progress ring
   transition that already respects reduced motion. Evidence: `src/styles.css:900`,
-  `src/styles.css:2831-2833`.
+  `src/styles.css:2837-2839`.
 * 3.3.8 Accessible Authentication (Minimum), not applicable, because there is no authentication of
   any kind. Evidence: `absent: password|login|signin|oauth|token, grep across src/`.
 * 3.3.7 Redundant Entry, not applicable, because no flow asks for the same information twice.
@@ -277,7 +277,7 @@ fix
 Backlog item: BL-029
 Resolved: the single accent was split into `--red` for surfaces behind white text and
 `--red-text` for red used as text, at `src/styles.css:188-194`, and the `kbd` tint was removed at
-`src/styles.css:1135`. BL-166 has since renamed both to `--accent` and `--accent-text` and repainted
+`src/styles.css:1136`. BL-166 has since renamed both to `--accent` and `--accent-text` and repainted
 them purple, so the split survives under different names. The figures in the Evidence artifacts are
 the pre-fix measurements and are kept as the record of why the item was raised.
 
@@ -303,8 +303,8 @@ mark rather than through container opacity, so the state reads without dragging 
 the contrast floor
 Backlog item: BL-030
 Resolved: the container `opacity` was replaced with a dedicated `--read-fg` foreground plus a
-strikethrough, at `src/styles.css:1333-1334`. The only opacity left on a read row is on the cover
-image at `src/styles.css:1336`, which carries no text. Re-measured with six rows actually in the
+strikethrough, at `src/styles.css:1339-1340`. The only opacity left on a read row is on the cover
+image at `src/styles.css:1342`, which carries no text. Re-measured with six rows actually in the
 read state, axe 4.13.0 reported no contrast violations on the surface.
 
 #### UX-A-003: Hero text contrast is undeterminable because it sits on a blurred cover
@@ -317,7 +317,7 @@ the backdrop changes with every cover the reader reaches
 Confidence: Measured
 Evidence: `docs/ux-artifacts/axe-03-reading-seeded.json`,
 `docs/ux-artifacts/pa11y-reading-seeded.json`, `src/index.html:408-429`,
-`src/styles.css:957-961`
+`src/styles.css:958-962`
 Source: WCAG 2.2 Level AA sweep, criterion 1.4.3, carried from axe incomplete results
 Impact: axe returned 26 incomplete nodes here and pa11y returned 22 colour-contrast results all
 carrying `needsFurtherReview`. Both refuse to decide for the same reason: the hero paints a blurred
@@ -329,7 +329,7 @@ Recommendation: place a solid or sufficiently opaque scrim between the cover and
 computed background is fixed regardless of cover, which also makes the surface checkable
 Backlog item: BL-031
 Resolved as a side effect of BL-029: the hero scrim's top stop was raised from 60 to 88 percent
-alpha at `src/styles.css:962-969`. Sampling the rendered background across all eight catalog
+alpha at `src/styles.css:963-970`. Sampling the rendered background across all eight catalog
 series narrowed the spread from `#222325`-`#2e2d30` to `#1b1d22`-`#1e2126`, and the computed
 bound for a pure white cover is `#1f2228`, so the background is now fixed enough to check
 against whatever the reader imports rather than varying comic to comic.
@@ -358,7 +358,7 @@ Backlog item: BL-028
 Current responsive behavior: the read toggle and its grid column use the same target at both
 desktop and phone widths, at least 44 by 44 pixels. The measurements above remain the
 original audit baseline, not the current target size. The current rules are
-`src/styles.css:1350-1353` and `src/styles.css:1319-1322`, sizing both from `src/styles.css:82-83`.
+`src/styles.css:1356-1359` and `src/styles.css:1325-1328`, sizing both from `src/styles.css:82-83`.
 
 #### UX-A-005: Row actions are invisible until hover, so a touch user cannot see them
 
@@ -381,8 +381,8 @@ Backlog item: BL-028
 Resolved: all screen sizes now show a visible More actions control, and opening it reveals full text
 labels for every row action. Commands are built on first open, keeping all titles searchable.
 Closed actions take no layout space; hover alone does not reveal them.
-The responsive presentation is defined at `src/styles.css:1396-1444`, and the disclosure preserves
-keyboard focus and Escape handling at `src/js/views/reading.js:1264-1296`.
+The responsive presentation is defined at `src/styles.css:1402-1450`, and the disclosure preserves
+keyboard focus and Escape handling at `src/js/views/reading.js:1305-1337`.
 
 #### UX-A-006: Status messages are announced twice
 
@@ -447,7 +447,7 @@ emulated light preference the computed body background stays `rgb(15, 17, 21)` a
 taken under light and dark preference are byte-identical, so the reader's system preference has no
 effect at all. Forced colours and reduced motion are both handled, which shows the gap is a missing
 theme rather than a general disregard for user preferences. Evidence for that contrast:
-`src/styles.css:2831-2833`.
+`src/styles.css:2837-2839`.
 Recommendation: derive the palette from tokens and add a light theme behind `prefers-color-scheme`
 with a manual override, reusing the existing forced-colors work as the model
 Backlog item: BL-032
@@ -614,7 +614,7 @@ series. Only Progress by series shipped. A reader therefore has no single place 
 reading history across lists, and no way to find the issues they entered by hand, even though the
 data model already distinguishes both. The manual-entry marker in particular exists and is rendered
 per row, so the grouping view is the only missing piece. Evidence for the existing marker:
-`src/js/views/reading.js:1163`.
+`src/js/views/reading.js:1204`.
 Recommendation: add the two rail entries as filtered views over existing data, reusing the manual
 source marker and the global read map
 Backlog item: BL-038
@@ -636,7 +636,7 @@ Shift and Tab. Focus order matched reading order. Every stop carried a visible f
 3 pixel solid outline. No trap was found, and the reverse walk escaped cleanly to the document
 body. Exactly one stop was not visible, a 1 by 1 pixel input at zero opacity, and that is the
 standard visually-hidden filter radio paired with a visible label, not a stray control. Evidence:
-`src/styles.css:1213`, `src/js/views/reading.js:445-448`.
+`src/styles.css:1214`, `src/js/views/reading.js:456-459`.
 
 Dialog focus return was not testable, because the application contains no dialogs at all. The
 measured DOM has zero elements with `role="dialog"`, zero `dialog` elements and zero `aria-modal`
@@ -651,7 +651,7 @@ Severity: 3, single-rater estimate
 Rationale: breaks the product's only workflow shortcut at exactly the moment a reader would repeat
 it, and the failure is silent
 Confidence: Observed
-Evidence: `src/js/views/reading.js:1503-1523`, `src/index.html:436-437`
+Evidence: `src/js/views/reading.js:1545-1565`, `src/index.html:436-437`
 Source: heuristic 7 sweep, code-only framing, confirmed against the live tab ring
 Impact: the shortcut handler returns early when the active element is a button, link or input. The
 hero advertises D for Done, next. Clicking that button leaves it focused, so the very next press of
@@ -730,7 +730,7 @@ Backlog item: BL-028
 reduce, with a screenshot captured for each. The light and dark screenshots are byte-identical,
 which is the measurement behind UX-A-008. Reduced motion is genuinely honoured: the progress ring
 transition computes to `none` under the reduce preference. Evidence:
-`docs/ux-artifacts/live-inspection.json`, `src/styles.css:900`, `src/styles.css:2831-2833`.
+`docs/ux-artifacts/live-inspection.json`, `src/styles.css:900`, `src/styles.css:2837-2839`.
 
 ## Step 5: Information architecture and generative artifacts
 
@@ -797,7 +797,7 @@ Severity: 2, single-rater estimate
 Rationale: affects a control the reader is likely to set once and expect to keep, on every reload,
 though resetting to All is a safe default rather than a harmful one
 Confidence: Observed
-Evidence: `src/js/views/reading.js:194`, `src/js/lib/readingFilters.js:26-31`
+Evidence: `src/js/views/reading.js:195`, `src/js/lib/readingFilters.js:26-31`
 Source: Step 5 information architecture review, addressability
 Impact: the filter lives in a module-level variable initialised to `all` and is never persisted. A
 reader working through a long list with the Unread filter set loses it on every reload and silently
@@ -823,7 +823,7 @@ evidence value and the cheapest question that would confirm or kill it.
 | Relationship to Marvel Unlimited | Active subscriber who reads in the web reader | Strong. The entire product deep-links into the reader and the link contract was validated against a live subscription. `src/js/reader.js:3-5` | Is the subscription current, and is the web reader the usual way in rather than the mobile app? |
 | Primary device while reading | Desktop or laptop, with the tracker beside the reader | Moderate. The reflow and rail defects would be intolerable if a phone were the main device, and they shipped. `docs/ux-artifacts/viewport-sweep-reading.json` | On the last five reading sessions, what was the tracker open on? |
 | Reading style | Follows a long curated order end to end rather than dipping in | Strong. The product is built around order, resume and next-unread rather than around browsing. `src/index.html:408-429` | When a list is abandoned partway, what caused it? |
-| Tolerance for missing metadata | High, provided the app admits what it does not know | Strong. Pending and by-hand states are surfaced rather than hidden, and this was a deliberate decision. `src/js/views/reading.js:1162-1163` | Would you rather see a guess or a clearly marked gap? |
+| Tolerance for missing metadata | High, provided the app admits what it does not know | Strong. Pending and by-hand states are surfaced rather than hidden, and this was a deliberate decision. `src/js/views/reading.js:1203-1204` | Would you rather see a guess or a clearly marked gap? |
 | Attitude to cloud services | Actively prefers local-only and treats that as the point | Strong. Recorded as a product constraint and stated in the backlog's own out-of-scope list. `docs/archive/PRODUCT_BACKLOG.md:454-456` | If sync existed and was opt-in, would you turn it on? |
 | Accessibility needs | None known, and unasked | Weak. This is an assumption by absence. No accessibility requirement appears anywhere in the repository, and the shipped contrast and target sizes are consistent with nobody having needed otherwise. | Do you use any system accessibility setting, including text size, contrast or reduced motion? |
 
@@ -843,7 +843,7 @@ sentence frames rather than quotations. Nobody said these words.
   before I import it, so I can pick the essential path or the complete path deliberately. Traced to
   `src/js/views/preview.js:321-355`.
 * When an issue has no metadata yet, I want the app to say so plainly, so I can tell a pending
-  lookup apart from a comic that does not exist. Traced to `src/js/views/reading.js:1162-1163`.
+  lookup apart from a comic that does not exist. Traced to `src/js/views/reading.js:1203-1204`.
 * When I have read half of a long order across several sittings, I want to come back and see where
   I stopped, so I can resume without scrolling to find the boundary. Traced to
   `src/js/views/progress.js:53-113`.
