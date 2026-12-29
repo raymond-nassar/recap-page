@@ -5,6 +5,20 @@ saved data. It is intentionally not a versioned store input. Keep the approved r
 historical records and put approved wording in the next release's inputs only after the owner
 chooses it and the release version is known.
 
+## Owner decisions, December 28, 2026
+
+Relayed by the release coordinator from the owner's answers, quoted exactly:
+
+- Release version: "6.0.0 (Recommended)". Store inputs for 6.0.0 are written during release
+  preparation, not now.
+- Store copy (#1839): "Approve both texts as written". This approves the full-description
+  paragraph and the Microsoft Store short description below, exactly as worded, subject to the
+  label check in section 1. The App Store review notes and Microsoft Store certification notes
+  are **not approved yet**.
+- Boox (#1857): "Diagnose first; no second APK download this version (Recommended)". The
+  diagnosis needs the owner signed in to Play Console, so it has not started.
+- Reader reply (#1857): "Post the reply as written". The coordinator posted it on #1857.
+
 ## 1. Replace out-of-date store copy ([#1839](https://github.com/raymond-nassar/recap-page/issues/1839))
 
 **Recommendation:** Include this correction in the next store update. The older descriptions
