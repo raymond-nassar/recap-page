@@ -109,9 +109,9 @@ export const deadpoolWolverineActualData = {
       await click(page, '.brand[data-view="home"]');
       const homeGateway = '#view-home [data-category="marvel-on-screen"]';
       await page.waitForSelector(homeGateway, { visible: true });
+      // Owner, 2026-12-28: the Home card names MCU Prep with no count; the page below counts its lists.
       t.check(`${label} Home exposes MCU Prep with all current companions`,
-        await page.$eval(homeGateway, (node, count) => node.textContent.includes(`${count} Reading Lists`),
-          expectedTitles.length));
+        await page.$eval(homeGateway, (node) => node.textContent.includes('MCU Prep') && !/Reading Lists/.test(node.textContent)));
       await click(page, homeGateway);
       await page.waitForSelector('#marvel-on-screen-results .catalog-card');
       const homeTitles = await page.$$eval('#marvel-on-screen-results .catalog-card-title',
@@ -123,8 +123,7 @@ export const deadpoolWolverineActualData = {
       const browseGateway = '#view-home:not([hidden]) [data-category="marvel-on-screen"]';
       await page.waitForSelector(browseGateway, { visible: true });
       t.check(`${label} the Browse address opens Home's same current-companion gateway`,
-        await page.$eval(browseGateway, (node, count) => node.textContent.includes(`${count} Reading Lists`),
-          expectedTitles.length));
+        await page.$eval(browseGateway, (node) => node.textContent.includes('MCU Prep') && !/Reading Lists/.test(node.textContent)));
       await click(page, browseGateway);
       const selector = `#marvel-on-screen-results [data-story="list:${id}"]`;
       await page.waitForSelector(selector);

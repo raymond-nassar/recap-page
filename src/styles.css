@@ -1995,7 +1995,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
    row's main target and keeps 44px. The selector weighs the same as the rule above, so the Android
    overlay's 48px still replaces it (owner-approved second review). */
 @media (max-width: 700px) {
-  :where(#search-lists-results) .catalog-card-preview { min-height: var(--target); }
+  :where(#search-lists-results, #young-readers-results) .catalog-card-preview { min-height: var(--target); }
 }
 .catalog-card-title .catalog-card-preview {
   display: inline-block; max-width: 100%; padding: var(--space-1) 0; border: 0; background: none;
@@ -3240,6 +3240,18 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   .timeline-year-marker { padding-left: var(--space-7); }
   .timeline-year-marker::before { left: .6rem; }
   .timeline-year-marker::after, .timeline-year-marker.is-empty::after { left: .2rem; }
+}
+/* On a phone a Creators or Young readers guide spent a full row on its cover and left the space
+   beside it empty, so its title started 150px below the cover's top. The title and credit now sit
+   beside the cover whenever 12rem, and 12em at the reader's text size, remain for them; otherwise
+   the stack above stays (owner-approved second review). Only these two lists name the container,
+   so every other card, the desktop and the Android layout are untouched. */
+@media (max-width: 700px) {
+  :is(#creator-run-results, #young-readers-results) .catalog-card { container: guide-card / inline-size; }
+}
+@container guide-card (min-width: 20rem) and (min-width: calc(8rem + 12em)) {
+  .catalog-card-main { flex-direction: row; }
+  .catalog-card-text { flex: 1; width: auto; }
 }
 select, input[type="search"], input[type="text"], input[type="url"] {
   min-height: var(--target); font: inherit; font-size: var(--t-body); border-radius: var(--radius-md);

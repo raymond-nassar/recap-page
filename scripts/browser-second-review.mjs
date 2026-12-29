@@ -129,6 +129,59 @@ export const secondReviewSearch = {
   },
 };
 
+// Item 1. On a phone a Creators or Young readers guide sets its title beside its cover when 12rem and
+// 12em remain for the words, and keeps the stack at larger text; the desktop layout is untouched.
+export const secondReviewGuides = {
+  id: 'second-review-guides',
+  title: 'Creators and Young readers guides set the title beside the cover on a phone when there is room',
+  async run(page, t) {
+    try {
+      for (const [route, list, limit] of [['creators', '#creator-run-results', 190], ['young-readers', '#young-readers-results', 330]]) {
+        for (const [width, theme] of [[393, 'light'], [393, 'dark'], [393, 'forced'], [1280, 'light']]) {
+          const done = await prepare(page, { width, theme, route });
+          await page.waitForSelector(`#view-${route}:not([hidden]) ${list} .catalog-card .catalog-card-title`);
+          await page.evaluate(() => document.fonts.ready);
+          const measure = () => page.evaluate((selector) => {
+            const rect = (node) => { if (!node) return null; const r = node.getBoundingClientRect(); return { top: r.top, bottom: r.bottom, left: r.left, right: r.right, width: r.width, height: r.height }; };
+            const card = document.querySelector(`${selector} .catalog-card`);
+            const title = card.querySelector('.catalog-card-title');
+            const sources = [...document.querySelectorAll(`${selector} .result-source`)];
+            return {
+              card: rect(card), art: rect(card.querySelector('.ocard-art')), title: rect(title),
+              button: rect(card.querySelector('.catalog-card-preview')),
+              text: { grow: getComputedStyle(card.querySelector('.catalog-card-text')).flexGrow },
+              clipped: [...card.querySelectorAll('.catalog-card-text *')].some((node) => node.scrollWidth > node.clientWidth + 1 && getComputedStyle(node).overflow !== 'visible'),
+              sourcesShown: sources.every((node) => node.getClientRects().length > 0),
+              overflow: document.documentElement.scrollWidth - innerWidth,
+            };
+          }, list);
+          const m = await measure();
+          const label = `${route} ${width}px ${theme}`;
+          const beside = (x) => x.title.left >= x.art.right && x.title.top < x.art.bottom;
+          if (width === 393) {
+            t.check(`${label}: the first guide's title sits beside its cover`, beside(m), JSON.stringify(m));
+            t.check(`${label}: the first guide is no taller than ${limit}px`, m.card.height <= limit, String(m.card.height));
+            if (m.button) t.check(`${label}: the title button is at least 44px tall`, m.button.height >= 44, JSON.stringify(m.button));
+            t.check(`${label}: sources stay visible and nothing is clipped`, m.sourcesShown && !m.clipped, JSON.stringify(m));
+            // Doubling the reader's text size leaves less than 12em for the words, so the stack returns.
+            await page.evaluate(() => { document.body.style.fontSize = '200%'; });
+            await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+            const large = await measure();
+            t.check(`${label}: at double text the title moves below the cover`, large.title.top >= large.art.bottom, JSON.stringify(large));
+            t.check(`${label}: at double text nothing scrolls sideways`, large.overflow <= 0, String(large.overflow));
+          } else {
+            t.check(`${label}: the desktop text column keeps its own width`, m.text.grow === '0' && beside(m), JSON.stringify(m));
+          }
+          t.check(`${label}: nothing scrolls sideways`, m.overflow <= 0, String(m.overflow));
+          await done();
+        }
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
 // Item 4. On a phone Preview's two foot actions share one row at a 44px minimum and Close is a 44px
 // target; the desktop foot keeps its natural widths.
 export const secondReviewPreview = {

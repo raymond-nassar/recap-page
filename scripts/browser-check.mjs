@@ -25549,7 +25549,7 @@ const progressGlance = await import('./browser-progress-glance.mjs');
 SCENARIOS.push(progressGlance.progressGlance);
 MUTATIONS.push(...progressGlance.progressGlanceMutations);
 const secondReview = await import('./browser-second-review.mjs');
-SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview);
+SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview, secondReview.secondReviewGuides);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);
@@ -29717,7 +29717,7 @@ SCENARIOS.push({
       && await page.$eval('#view-home', (root) => root.querySelectorAll('[data-category="creators"]').length === 1
         && !root.querySelector('[data-creator-run], #creator-filters, #home-creator-runs'))
       && await page.$eval(gateway, (link, label) => link.getAttribute('href') === '#/creators'
-        && link.textContent.replace(/\s+/g, ' ').trim() === label, `Browse by creator Creators ${lists.length} Reading Lists`));
+        && link.textContent.replace(/\s+/g, ' ').trim() === label, 'Creators Browse by creator'));
     if (!present) return;
     const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
     const settingsBefore = await page.evaluate(() => localStorage.getItem('mrt.settings'));
