@@ -2414,7 +2414,9 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 
 /* ---------------------------------------------------------- reading paths */
 
-.home-categories { max-width: 72rem; }
+/* New to comics? shares Explore's limit, so on a wide screen the two end on one edge, as Continue
+   does. Without it the card ran 132px past the Explore cards at 1600px. */
+.home-categories, #home-new-reader { max-width: 72rem; }
 /* The empty Library's guide invitation is a plain text link, the owner's choice on 2026-12-28, so
    the block offers one button and this reads as a pointer rather than a second action. It keeps
    the tap height every control holds, by its own minimum height rather than a fill, and the label

@@ -5760,6 +5760,19 @@ const SCENARIOS = [
     async run(page, t) {
       await openFresh(page, '/?catalog=actual');
       await page.waitForSelector('#home-new-reader a[href="#/new-to-comics"]', { timeout: 15000 });
+      // The owner saw this card run past the Explore cards on a wide screen: Explore stops at 72rem
+      // and the card had no limit, so at 1600px it ended 132px further right.
+      const edges = [];
+      for (const width of [1280, 1600, 1920]) {
+        await page.setViewport({ width, height: 900 });
+        edges.push(await page.evaluate((w) => {
+          const right = (selector) => Math.round(document.querySelector(selector).getBoundingClientRect().right);
+          return { w, card: right('#home-new-reader .card'), explore: right('#home-categories .home-paths-primary') };
+        }, width));
+      }
+      await page.setViewport({ width: 1280, height: 900 });
+      t.check('the New to comics? card ends where the Explore cards end at every desktop width',
+        edges.every(({ card, explore }) => Math.abs(card - explore) <= 1), JSON.stringify(edges));
       const saved = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       const answers = () => page.evaluate(() => {
         const visible = (id) => !document.getElementById(id).hidden;
