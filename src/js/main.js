@@ -30,7 +30,7 @@ import { ResponseCache } from './cache.js';
 import { RateLimiter } from './lib/limiter.js';
 import { Hydrator } from './hydrate.js';
 import { openIssue as openIssueTab, detailUrl, isLaunchable } from './reader.js';
-import { readerAction, readerClosureNotice } from './lib/readerDestination.js';
+import { readerAction } from './lib/readerDestination.js';
 import { guardIdentityImport } from './lib/identityReconcile.js';
 import { createTemporaryReaderLinks } from './lib/temporaryReaderLink.js';
 import { createReaderLinkView } from './views/reader-link.js';
@@ -71,7 +71,6 @@ import { createHomeView } from './views/home.js';
 import { createCreatorsView } from './views/creators.js';
 import { homeUpdatesContent } from './lib/homeUpdatesContent.js';
 import { createHomeUpdatesSeen } from './lib/homeUpdatesSeen.js';
-import { createNoticeDismissal } from './lib/noticeDismissal.js';
 import { createHomeUpdatesView } from './views/home-updates.js';
 import { createCatalogPresentation } from './views/shared/catalog-presentation.js';
 import { createCatalogView } from './views/catalog.js';
@@ -2359,13 +2358,6 @@ function readerHelpAnchor(control) {
   return control.closest('.cta') ?? control;
 }
 
-// The Read notice explains what Read and Find on Marvel Comics do, so the first one that hands a comic
-// over is the reader having learned it (owner, 2026-12-12). It is remembered exactly as the notice's
-// own close button remembers it, under the same device-local key and identity, and nothing is added
-// to saved data or backups. The notice stays on screen for that press, so nothing moves under the
-// reader's finger, and the focus refresh on their return hides it.
-const closureDismissal = createNoticeDismissal({ storage: globalThis.localStorage });
-
 function openInReader(issue, event, source, control = event?.currentTarget, { app = true } = {}) {
   event?.preventDefault();
   function showHelp(message) {
@@ -2384,7 +2376,6 @@ function openInReader(issue, event, source, control = event?.currentTarget, { ap
     refuse(`${issue.title} has no Marvel reference recorded, so it cannot be opened.`);
     return;
   }
-  if (!closureDismissal.dismissed()) closureDismissal.dismiss();
   if (res.target === 'app') announce('Taking you to this comic in the Marvel Comics app.');
   else announce(`Opening the Marvel Comics website to find ${issue.title}. This is not a single-comic link.`);
   const action = readerAction(new Date(), { app: res.target === 'app' });
@@ -3728,17 +3719,8 @@ export function boot() {
     if (VIEWS.includes(shelf.key)) catalogView.wire(shelf.key);
   }
   homeView.wire();
-  const closureNotice = $('#reader-closure-notice');
-  $('#reader-closure-dismiss').addEventListener('click', () => {
-    closureDismissal.dismiss();
-    closureNotice.hidden = true;
-    $('#home-h').setAttribute('tabindex', '-1');
-    $('#home-h').focus({ preventScroll: true });
-  });
   let readerDayTimer;
   const refreshReaderDestinations = () => {
-    $('#reader-closure-text').textContent = readerClosureNotice();
-    closureNotice.hidden = closureDismissal.dismissed();
     readingView.refreshReader();
     homeView.refreshReader();
     issueView.refreshReader();

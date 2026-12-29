@@ -385,22 +385,18 @@ export const phoneContinue = {
         const read = action.getBoundingClientRect();
         const done = document.querySelector('#btn-chero-done').getBoundingClientRect();
         const head = document.querySelector('#view-home > .head').getBoundingClientRect();
-        const notice = document.querySelector('#reader-closure-notice').getBoundingClientRect();
         const card = document.querySelector('#home-continue').getBoundingClientRect();
         const rail = document.querySelector('.rail-header').getBoundingClientRect();
-        const noticeAfterCard = notice.top >= card.bottom;
         return { action: action.textContent.trim(), readBottom: read.bottom, readHeight: read.height,
           doneHeight: done.height, fold: rail.top > innerHeight / 2 ? rail.top : innerHeight,
-          noticeVisible: notice.height > 0, noticeAfterCard,
-          headGap: (noticeAfterCard ? card.top : notice.top) - head.bottom,
-          noticeGap: noticeAfterCard ? notice.top - card.bottom : card.top - notice.bottom };
+          noNotice: !document.querySelector('#reader-closure-notice'), headGap: card.top - head.bottom };
       });
       console.log(`PHONE-HOME-BAND ${JSON.stringify({ ...profile, theme, ...homeBand })}`);
-      checked(t, `${label}: Home notices and Continue have token spacing`, homeBand.headGap >= 7 && homeBand.noticeGap >= 7, homeBand);
+      checked(t, `${label}: Continue has token spacing below the Home head`, homeBand.headGap >= 7, homeBand);
       if (profile.platform !== 'desktop') {
         const target = profile.platform === 'android' ? 48 : 44;
-        checked(t, `${label}: Find on Marvel Comics clears the bar with the reading-link notice shown`,
-          homeBand.action === 'Find on Marvel Comics' && homeBand.noticeVisible && homeBand.readBottom <= homeBand.fold
+        checked(t, `${label}: Find on Marvel Comics clears the bar with no reading-link notice on Home`,
+          homeBand.action === 'Find on Marvel Comics' && homeBand.noNotice && homeBand.readBottom <= homeBand.fold
           && homeBand.readHeight >= target && homeBand.doneHeight >= target, homeBand);
       }
       await page.$eval('#home-continue', (node) => node.scrollIntoView({ block: 'center' }));
