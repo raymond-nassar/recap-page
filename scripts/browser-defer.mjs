@@ -305,6 +305,8 @@ function firstRunHelp(page) {
       help: document.querySelector('#hero-first-run') !== null,
       text: document.querySelector('#view-read').textContent.includes(text),
       after: progress?.previousElementSibling?.id ?? null,
+      overview: progress?.parentElement?.id === 'reading-overview',
+      visible: progress?.checkVisibility() ?? false,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
     };
   }, FIRST_RUN);
@@ -315,12 +317,17 @@ export const firstRunHelpScenario = {
   title: 'A list with nothing read shows no first-run help, and its progress follows the hero commands',
   async run(page, t) {
     await setup(page);
-    for (const [width, height] of [[1280, 900], [390, 900]]) {
+    // At 700px and below the list moves its progress into the overview panel on a media query
+    // listener, so each case waits for the layout its width selects rather than reading the page
+    // before the move lands. The full suite once caught the phone case mid-move.
+    for (const [width, height, phone] of [[1280, 900, false], [390, 900, true]]) {
       await page.setViewport({ width, height });
+      await page.waitForFunction((wanted) => (document.querySelector('#hero-progress')?.parentElement?.id
+        === 'reading-overview') === wanted, {}, phone);
       const shown = await firstRunHelp(page);
-      t.check(`${width}px: no first-run help, progress directly under the commands, no overflow`,
-        !shown.help && !shown.text && shown.after === 'hero-primary-actions' && !shown.overflow,
-        JSON.stringify(shown));
+      const placed = phone ? shown.overview : shown.after === 'hero-primary-actions';
+      t.check(`${width}px: no first-run help, progress ${phone ? 'in the list overview' : 'directly under the commands'}, no overflow`,
+        !shown.help && !shown.text && placed && shown.visible && !shown.overflow, JSON.stringify(shown));
     }
   },
 };
