@@ -99,6 +99,16 @@ test('a near-exhausted quota header backs off pre-emptively', () => {
   assert.ok(rl.waitMs() > 0);
 });
 
+test('an absent or blank remaining count does not slow every request', () => {
+  const clock = fakeClock();
+  const rl = new RateLimiter(clock);
+  rl.observe(new Headers());
+  rl.observe(new Headers({ 'x-ratelimit-remaining': ' ' }));
+  assert.equal(rl.waitMs(), 0);
+  rl.observe(new Headers({ 'x-ratelimit-remaining': '1' }));
+  assert.equal(rl.waitMs(), 2000);
+});
+
 test('malformed Retry-After is ignored rather than poisoning the clock', () => {
   const clock = fakeClock();
   const rl = new RateLimiter({ now: clock.now, sleep: clock.sleep });

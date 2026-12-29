@@ -68,7 +68,7 @@ function layout(page, id) {
       title: root.querySelector('h2')?.textContent ?? null,
       text: (root.querySelector('p') ?? root.querySelector('span'))?.textContent ?? null,
       controls, pageFits: document.documentElement.scrollWidth <= innerWidth,
-      afterClosure: document.getElementById('reader-closure-notice').compareDocumentPosition(root) === Node.DOCUMENT_POSITION_FOLLOWING,
+      afterHeading: Boolean(document.getElementById('home-h').compareDocumentPosition(root) & Node.DOCUMENT_POSITION_FOLLOWING),
       // A line of text running under a control is text the reader cannot read.
       textClear: (() => {
         const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
@@ -131,7 +131,7 @@ export const appWindowInvitationMutations = [
     id: 'app-window-notice-under-dismiss',
     breaks: 'app-window-invitation',
     why: 'the notice text no longer reserves room for its dismiss control and runs underneath it',
-    rewriteStyles: (source) => replaceOnce(source, ':is(#reader-closure-text, #app-window-notice-text)::before', '#reader-closure-text::before'),
+    rewriteStyles: (source) => replaceOnce(source, '#app-window-notice-text::before', '#app-window-notice-text-retired::before'),
   },
 ];
 
@@ -145,7 +145,7 @@ export const appWindowInvitation = {
         await load(page, { width, theme });
         const shown = await layout(page, 'app-window-invitation');
         t.check(`${width}px ${theme}: Edge on Windows is invited below the reader notice, in the approved words`,
-          !shown.hidden && shown.visible && shown.afterClosure && shown.title === TITLE && shown.text === TEXT
+          !shown.hidden && shown.visible && shown.afterHeading && shown.title === TITLE && shown.text === TEXT
             && shown.controls.map(({ text }) => text).join('|') === 'Install Recap Page|Not now',
           JSON.stringify(shown));
         t.check(`${width}px ${theme}: the invitation and its controls fit, each at least a 24px target`,
@@ -223,7 +223,7 @@ export const appWindowInvitation = {
         await load(page, { width, theme, offer: false });
         const notice = await layout(page, 'app-window-notice');
         t.check(`${width}px ${theme}: Firefox on Windows sees the app window notice in the approved words, and no invitation`,
-          !notice.hidden && notice.visible && notice.afterClosure && notice.text === NOTICE
+          !notice.hidden && notice.visible && notice.afterHeading && notice.text === NOTICE
             && (await layout(page, 'app-window-invitation')).hidden, JSON.stringify(notice));
         t.check(`${width}px ${theme}: the notice fits, clear of its dismiss control, a named target inside it`,
           notice.pageFits && notice.textClear && notice.controls.length === 1 && notice.controls[0].name === 'Dismiss the app window notice'

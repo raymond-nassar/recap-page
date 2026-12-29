@@ -21,13 +21,17 @@ import { isIosApp } from '../lib/platform.js';
 // restoring an older backup could lose ratings the question never mentioned. The card and all three
 // questions read this string now, as do the erase question and the line beside its button, and the
 // data view tests hold it to the keys a backup carries.
-const READING_DATA_CONTENTS = 'lists, notes, comic ratings, reading progress, deferrals, availability overrides and comics added by hand';
+const READING_DATA_CONTENTS = 'lists, notes, comic ratings, reading progress, deferrals, choices saved in older versions and comics added by hand';
+// When the library's comic details are gone, the replaced data goes to the kept copies rather than
+// the saved copy, so both restore questions and their outcomes say where it went instead.
+const LOST_LIBRARY_REPLACE = `This replaces all ${READING_DATA_CONTENTS}. Your current library is kept aside as a copy you can download, because its comic details are missing.`;
+const LOST_LIBRARY_RESTORED = 'Reading data restored. Your earlier library is kept aside under Copies kept after a failed read.';
 
 // ------------------------------------------------------------------ erase policy
 //
 // BL-113's decision, and the reason it is a pair of sentences rather than a wider erase.
 //
-// The rule at `src/js/storage.js:780-783` stands: nothing but the reader removes a salvage copy,
+// The rule at `src/js/storage.js:828-831` stands: nothing but the reader removes a salvage copy,
 // because no rule this app could apply would know whether they still want data it could not read
 // itself. So the erase is not widened to reach those copies, and the wording is narrowed to stop
 // claiming that it does. They are not undisclosed either way, which is what separates them from
@@ -201,16 +205,20 @@ export function createDataView({
     const nodes = elements();
     const offer = getRestoreOffer();
     nodes.undoRestore.hidden = !offer.available;
-    nodes.undoRestore.disabled = restoring || !!offer.identical;
+    // A copy this version cannot read is withdrawn here rather than refused after its question. The
+    // summary that names why is the whole line: followed by the sentences for a copy that restores,
+    // it said the copy could not be restored and then what restoring it would replace.
+    nodes.undoRestore.disabled = restoring || !!offer.identical || !!offer.unrestorable;
     nodes.undoRestore.textContent = offer.kind === 'undo' ? 'Undo last restore' : 'Restore saved reading-data copy';
     if (nodes.restoreCopySummary) {
       nodes.restoreCopySummary.textContent = !offer.ok ? offer.errors.join(' ')
         : !offer.available ? 'No saved reading-data copy is available.'
-          : `${offer.summary} ${offer.kind === 'undo'
-            ? `This is your reading data from before the last restore in ${isIos ? 'this app' : 'this tab'}.`
-            : 'Direction is not recorded for this retained copy. Restoring it replaces your current reading data.'}`
-            + (offer.edited ? ' Reading data has changed since that restore; Undo would replace those edits.' : '')
-            + (offer.identical ? ' This copy already matches your saved data.' : '');
+          : offer.unrestorable ? offer.summary
+            : `${offer.summary} ${offer.kind === 'undo'
+              ? `This is your reading data from before the last restore in ${isIos ? 'this app' : 'this tab'}.`
+              : 'Direction is not recorded for this retained copy. Restoring it replaces your current reading data.'}`
+              + (offer.edited ? ' Reading data has changed since that restore; Undo would replace those edits.' : '')
+              + (offer.identical ? ' This copy already matches your saved data.' : '');
     }
     if (nodes.btnExportRestoreCopy) {
       nodes.btnExportRestoreCopy.hidden = !offer.available;
@@ -351,7 +359,7 @@ export function createDataView({
       // store sees a backup it is already a string, which is the cost this avoids.
       const refusal = backupFileRefusal(file);
       if (refusal) {
-        restoreValidation.fail(`Reading data is unchanged. Choose a reading-data JSON backup from this app and try again. ${refusal}`);
+        restoreValidation.fail(refusal);
         e.target.value = '';
         return;
       }
@@ -372,14 +380,14 @@ export function createDataView({
         }
         const yes = await askConfirm({
           title: 'Replace reading data with this backup?',
-          body: `This replaces all ${READING_DATA_CONTENTS}. Your current reading data will be kept as a saved copy. Completion history and settings stay unchanged. Import draft source stays saved but needs Resume review before more comics can be applied.`,
+          body: expected?.lost ? LOST_LIBRARY_REPLACE : `This replaces all ${READING_DATA_CONTENTS}. Your current reading data will be kept as a saved copy. Completion history and settings stay unchanged. Import draft source stays saved but needs Resume review before more comics can be applied.`,
           confirmLabel: 'Restore reading data',
         });
         if (!yes) { cancelled = true; return; }
         restoreValidation.clear();
         replacementReached = true;
-        const res = onRestore(text, expected);
-        reportRestore(res, 'Reading data restored. Check the saved-copy summary for recovery. Completion history is unchanged.');
+        const res = await onRestore(text, expected);
+        reportRestore(res, expected?.lost ? LOST_LIBRARY_RESTORED : 'Reading data restored. Check the saved-copy summary for recovery. Completion history is unchanged.');
         if (!getRestoreOffer) nodes.undoRestore.hidden = !hasPreRestoreSnapshot();
       } catch (error) {
         if (replacementReached) reportRestore({ ok: false, changed: null, errors: [error.message] }, '');
@@ -407,12 +415,12 @@ export function createDataView({
       try {
         const yes = await askConfirm({
           title: offer?.kind === 'undo' ? 'Undo the last reading-data restore?' : 'Replace reading data with the saved copy?',
-          body: `${offer?.summary || ''} This replaces all current ${READING_DATA_CONTENTS}.${offer?.edited ? ' Reading data has changed since the restore; these intervening edits will be replaced.' : ''} The data you replace stays as the next saved copy, not another Undo. Completion history and settings stay unchanged. Import draft source is retained and needs Resume review.`,
+          body: offer?.lost ? `${offer.summary || ''} ${LOST_LIBRARY_REPLACE}` : `${offer?.summary || ''} This replaces all current ${READING_DATA_CONTENTS}.${offer?.edited ? ' Reading data has changed since the restore; these intervening edits will be replaced.' : ''} The data you replace stays as the next saved copy, not another Undo. Completion history and settings stay unchanged. Import draft source is retained and needs Resume review.`,
           confirmLabel: offer?.kind === 'undo' ? 'Undo restore' : 'Restore saved copy',
         });
         if (!yes) { cancelled = true; return; }
-        const res = onUndoRestore(offer);
-        reportRestore(res, offer?.kind === 'undo'
+        const res = await onUndoRestore(offer);
+        reportRestore(res, offer?.lost ? LOST_LIBRARY_RESTORED : offer?.kind === 'undo'
           ? 'Restore undone. The replaced reading data is retained as a saved copy, not another Undo.'
           : 'Saved reading-data copy restored. The replaced data is retained as the next saved copy.');
       } catch (error) {

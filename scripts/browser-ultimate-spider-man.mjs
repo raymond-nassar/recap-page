@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { openIssueActions } from './browser-owner-guide.mjs';
 import { buildMarkdown, selectedIssueIds } from './author-cbh-packet.mjs';
 import { placeholderId } from './lib/placeholder-id.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
@@ -200,6 +201,7 @@ export const ultimateSpiderManActualData = {
       JSON.stringify({ count: rendered.headings.length, fcbd: rendered.headings.find(
         (group) => group.includes('Ultimate Universe story only'),
       ), finale: rendered.headings.at(-1) }));
+    await openIssueActions(page, [gapId]);
     const renderedGap = await page.$eval(`#rows .row .rt[data-issue-id="${gapId}"]`, (node) => ({
       action: node.closest('.row')?.querySelector('.ract button[data-act="open"]:not([hidden])')?.textContent.trim(),
       hasInfo: Boolean(node.closest('.row')?.querySelector('.ract a[data-act="info"]')),

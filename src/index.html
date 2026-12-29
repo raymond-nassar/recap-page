@@ -130,6 +130,7 @@
             <button type="button" class="btn btn-g btn-icon notice-dismiss has-tooltip" id="btn-cloud-sync-dismiss" aria-label="Dismiss the progress notice and keep this device's progress" data-tooltip="Dismiss the progress notice and keep this device's progress"><span aria-hidden="true">&times;</span></button>
           </div>
 
+          <p id="reader-save-paused" class="blocked" hidden role="alert"></p>
           <section id="list-revision-uncertain-banner" class="blocked" hidden role="alert">
             <h2>Could not verify the list update</h2>
             <p>Your list may or may not have changed. Saving is paused. Close and reopen the app to check your list.</p>
@@ -187,8 +188,6 @@
               </details>
             </div>
 
-            <p id="reader-closure-notice" class="notice notice-warn"><span id="reader-closure-text">Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.</span> <button id="reader-closure-dismiss" type="button" class="btn btn-g btn-icon notice-dismiss has-tooltip" aria-label="Dismiss reading link notice" data-tooltip="Dismiss reading link notice"><span aria-hidden="true">&times;</span></button></p>
-
             <!-- #1412: Windows readers in Edge or Chrome are invited once to open Recap Page in its own
                  window; Firefox, Brave and Opera readers are told how. install.js decides which, if either, shows. -->
             <section id="app-window-invitation" class="card card-static" hidden aria-labelledby="app-window-invitation-h">
@@ -236,7 +235,7 @@
                   <p class="chero-next" id="chero-next"></p>
                   <div class="cta" id="chero-actions">
                     <div class="chero-primary-actions">
-                      <button type="button" class="btn" id="btn-chero-read">Open in Marvel app</button><button type="button" class="btn btn-g" id="btn-chero-done">Mark read and go next</button>
+                      <button type="button" class="btn" id="btn-chero-read">Open in Marvel app</button><button type="button" class="btn btn-g" id="btn-chero-done">Mark read</button>
                     </div>
                     <a href="#/read" class="btn btn-g" id="btn-chero-open">Open the list</a>
                     <button type="button" class="btn btn-g" id="btn-chero-deferred" hidden>See skipped comics</button>
@@ -254,8 +253,7 @@
             <section class="sec" id="home-new-reader" aria-labelledby="home-new-reader-h">
               <div class="card card-static guide-copy">
                 <h2 id="home-new-reader-h">New to comics?</h2>
-                <p><a href="#/catalog" class="btn primary" id="home-start-timeline" data-view="catalog" hidden>Start the Modern Timeline</a>
-                <a href="#/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">Find a starting point
+                <p><a href="#/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">Find a starting point
                   <svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#arrow-right"/></svg>
                 </a>
                 <a href="#/critics-picks" class="btn btn-g home-picks-link" data-view="critics-picks">Critic's Picks</a></p>
@@ -270,7 +268,7 @@
               <p class="rail-hint" id="home-paths-status" data-paths-status role="status">Loading ways to read…</p>
               <ul class="home-paths home-paths-primary" id="home-primary-paths" data-primary-paths hidden></ul>
               <section class="home-more-paths" id="home-more-paths" data-more-paths hidden aria-labelledby="home-more-h">
-                <div class="sec-h"><h3 id="home-more-h">Discover More</h3></div>
+                <div class="sec-h"><h3 id="home-more-h">Discover more</h3></div>
                 <ul class="home-paths home-paths-secondary" id="home-secondary-paths" data-secondary-paths></ul>
               </section>
             </section>
@@ -436,7 +434,7 @@
                           Open in Marvel app
                         </button>
                         <button type="button" class="btn btn-g has-tooltip" id="btn-hero-done" data-tooltip="Keyboard shortcut: D" aria-keyshortcuts="d">
-                          Mark read and go next
+                          Mark read
                         </button>
                       </div>
                       <div class="reading-options" id="hero-reading-options" hidden>
@@ -477,8 +475,8 @@
 
               <section id="reading-empty" class="empty-state" hidden aria-labelledby="reading-empty-h">
                 <h2 id="reading-empty-h">No comics yet</h2>
-                <p>No comics have been added to this Reading List. Add comics to start reading.</p>
-                <a href="#/add" class="btn" id="btn-empty-add" data-view="add">Search</a>
+                <p>Comics you add to this Reading List will show here.</p>
+                <a href="#/add" class="btn" id="btn-empty-add" data-view="add">Search for comics</a>
               </section>
 
               <div id="all-read" class="empty-state" hidden>
@@ -673,13 +671,11 @@
               <ul class="yours" id="library-yours-list"></ul>
             </section>
 
-            <section class="empty" id="library-empty" hidden>
+            <section class="empty-state" id="library-empty" hidden>
               <h2>No Reading Lists yet</h2>
-              <div class="actions">
-                <a href="#/browse" class="btn primary" data-view="home" data-at="categories">Browse</a>
-                <a href="#/add" class="btn btn-g" data-view="add">Search</a>
-              </div>
-              <p><a href="#/new-to-comics" class="home-guide-link" data-view="new-to-comics">New to comics? Start here</a></p>
+              <p>Reading Lists you add will show here.</p>
+              <a href="#/browse" class="btn primary" data-view="home" data-at="categories">Browse Reading Lists</a>
+              <p class="empty-state-guide"><a href="#/new-to-comics" class="home-guide-link" data-view="new-to-comics">New to comics? Start here</a></p>
             </section>
 
             <section class="sec" id="library-rated-shelf" aria-labelledby="library-rated-shelf-h">
@@ -1159,8 +1155,7 @@
             <section class="card card-static addpri add-page" id="sec-manual">
                 <p class="add-destination add-target"></p>
                 <p class="rail-hint">
-                  For comics missing from search, including post-2025 releases; hand entries still
-                  track, with availability left unknown.
+                  For comics missing from search, including post-2025 releases.
                 </p>
                 <form id="form-manual" class="stack">
                   <label for="manual-title">Title</label>
@@ -1293,7 +1288,7 @@
                       <button type="button" id="btn-export-md-2" class="btn btn-g">Export personal checklist</button>
                       <button type="button" id="btn-export-order-2" class="btn btn-g" aria-describedby="export-order-hint">Export order only</button>
                     </div>
-                    <p class="rail-hint" id="export-order-hint">The order-only export leaves out notes, summaries, progress and availability overrides. The personal checklist includes notes and read marks, but notes do not import back.</p>
+                    <p class="rail-hint" id="export-order-hint">The order-only export leaves out notes, summaries and progress. The personal checklist includes notes and read marks, but notes do not import back.</p>
                   </div>
                 </details>
               </div>
@@ -1604,7 +1599,7 @@
                   <li><a href="#/library" data-view="library">Library</a>: see saved lists and progress.</li>
                   <li><a href="#/add" data-view="add">Search</a>: find or add comics.</li>
                   <li><a href="#/data" data-view="data">Backup &amp; settings</a>: manage your data and preferences.</li>
-                  <li>Save a list. Open in Marvel app opens Marvel outside this app; Mark read and go next saves your place. The app does not contain comics.</li>
+                  <li>Save a list. Open in Marvel app opens Marvel outside this app; Mark read saves your place. The app does not contain comics.</li>
                 </ul>
               </div>
             </section>
@@ -1617,11 +1612,16 @@
               <label class="fp"><input type="radio" name="completed-filter" value="enjoyed" /><span>Enjoyed</span></label>
             </fieldset>
             <p id="completed-status" class="rail-hint"></p>
+            <div id="completed-empty" class="empty-state" hidden>
+              <div class="empty-glyph" aria-hidden="true">☐</div>
+              <p id="completed-empty-text"></p>
+              <a href="#/browse" class="btn btn-g" data-view="home" data-at="categories">Browse Reading Lists</a>
+            </div>
             <section id="completed-section" class="sec" aria-labelledby="completed-lists-h">
               <div class="sec-h"><h2 id="completed-lists-h">Your completed Reading Lists</h2></div>
               <ul id="completed-list" class="yours"></ul>
             </section>
-            <a href="#/data" class="btn btn-g" data-view="data">Backup &amp; settings</a>
+            <a href="#/data" id="completed-data" class="btn btn-g" data-view="data" hidden>Backup &amp; settings</a>
           </section>
           <section id="list-wrap-up" class="completion-wrapup card card-static" hidden aria-labelledby="list-wrap-up-h">
             <h2 id="list-wrap-up-h" tabindex="-1">Wrap up this Reading List</h2>

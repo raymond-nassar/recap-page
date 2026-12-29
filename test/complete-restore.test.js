@@ -23,6 +23,7 @@ import {
 } from '../src/js/storage.js';
 import { LIST_HISTORY_KEY, LIST_HISTORY_FORMAT } from '../src/js/lib/listHistory.js';
 import { DRAFT_FORMAT, DRAFT_VERSION, sourceOccurrences } from '../src/js/lib/importDraft.js';
+import { createReadingStorage } from '../src/js/lib/savedDetails.js';
 
 const API_BASE = 'https://metadata.example.test/v1';
 const DAY = KEEP_FINISHED_JOURNAL_MS;
@@ -946,6 +947,53 @@ test('a tab whose start overlaps the end of another tab\'s restore reloads befor
 });
 
 // ------------------------------------------------------------------ interruptions
+
+test('an interrupted complete restore reopens both large versions and can finish or return to the exact prior bytes', async () => {
+  const list = createList(createEmptyState(), { id: 'large', name: 'Large' });
+  const state = addIssuesToList(list, 'large', Array.from({ length: 2500 }, (_, i) =>
+    ({ issueId: i + 1, title: `Local comic ${i}` }))).state;
+  const incoming = exportBackup({ ...state, notes: { 1: 'Incoming' } });
+  const file = await captureCompleteBackup({
+    storage: memoryStorage([[KEY, JSON.stringify(incoming)]]), cryptoProvider: webcrypto,
+  });
+  for (const direction of ['forward', 'prior']) {
+    const env = environment([]);
+    const versions = new Map();
+    const open = async () => {
+      const storage = createReadingStorage(env.storage, {
+        database: {
+          read: async (id) => versions.get(id), write: async (id, value) => versions.set(id, value),
+          keys: async () => [...versions.keys()], remove: async (id) => versions.delete(id),
+        },
+        locks: { request: async (_, run) => run() }, cryptoProvider: webcrypto,
+      });
+      await storage.open();
+      return env.open({ storage });
+    };
+    const tab = await open();
+    const reader = new Store({ storage: tab.storage });
+    reader.load();
+    await reader.updatePrepared(() => state);
+    const prior = tab.storage.getItem(KEY);
+    env.journal.faults.progressAt = 3;
+    const interrupted = await tab.restore(file.text);
+    assert.equal(interrupted.ok, false);
+    assert.ok(env.storage.getItem(KEY).length < prior.length / 5);
+    assert.equal(tab.storage.getItem(PRERESTORE_KEY), prior);
+    await tab.releaseShared();
+    env.journal.faults.progressAt = null;
+    const next = await open();
+    const result = await next.recover(direction);
+    assert.ok(result.ok, result.error);
+    const saved = next.storage.getItem(KEY);
+    if (direction === 'prior') assert.ok(saved === prior);
+    else {
+      assert.deepEqual(JSON.parse(saved).issues, incoming.issues);
+      assert.equal(JSON.parse(saved).notes[1], 'Incoming');
+    }
+    await next.releaseShared();
+  }
+});
 
 test('every one of the six writes, interrupted before its checkpoint, is recovered from its bytes after a reload', async () => {
   for (let effect = 0; effect < 6; effect += 1) {

@@ -26,7 +26,9 @@ export function createProgressView({
     const chip = state === 'done'
       ? [' ', el('span', { class: 'badge badge-done' }, [el('span', { 'aria-hidden': 'true', text: '✓' }), ' Fully read'])]
       : state === 'unstarted'
-        ? [' ', el('span', { class: 'badge badge-none', text: 'Not started' })]
+        // Every row in this group repeats its heading, so the chip is read out but not drawn: five
+        // dashed copies of the heading looked like selectable filters (owner-approved second review).
+        ? [' ', el('span', { class: 'badge badge-none visually-hidden', text: 'Not started' })]
         : [];
     return el('div', { class: 'result' }, [
       el('div', { class: 'result-main' }, [
@@ -84,7 +86,7 @@ export function createProgressView({
         // answer and the disclosure stays hidden.
         results.append(el('div', { class: 'empty-state' }, [
           el('div', { class: 'empty-glyph', 'aria-hidden': 'true', text: '☐' }),
-          el('p', { text: 'Nothing tracked yet.' }),
+          el('p', { text: 'Reading Lists you start will show here with your progress.' }),
           // Home's reading-list categories, which the label promises (UX-15, #830).
           emptyAction({ label: 'Browse Reading Lists', view: 'home', at: HOME_CARDS }),
         ]));
@@ -94,9 +96,9 @@ export function createProgressView({
       const slice = rows.slice(0, shown);
       const sum = progressSummary(rows);
       results.append(listUi.summaryBand([
-        { figure: sum.series, label: 'series' },
-        { figure: `${sum.read.toLocaleString()} of ${sum.tracked.toLocaleString()}`, label: 'tracked comics read' },
-        { figure: sum.done, label: 'series fully read' },
+        { figure: sum.series, label: 'Series' },
+        { figure: `${sum.read.toLocaleString()} of ${sum.tracked.toLocaleString()}`, label: 'Tracked comics read' },
+        { figure: sum.done, label: 'Series fully read' },
       ]));
       if (rows.length > listUi.cap) {
         countLine = results.appendChild(listUi.shownLine(shown, rows.length));

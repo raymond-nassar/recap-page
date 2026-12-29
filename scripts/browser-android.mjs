@@ -25,7 +25,7 @@ import { universeDefinitions } from '../src/data/universeCatalog.js';
 import { catalogCardProfiles, catalogCardReadability } from './browser-android-catalog-cards.mjs';
 import { POSTER_COVER_SVG, issuePosterCheck, issuePosterFixtures, issuePosterProfiles } from './browser-android-issue-poster.mjs';
 import { ERA_TILES, ratio } from './check-palette.mjs';
-import { TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
+import { HOME_TILE_PARTS, TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
 import { escapeShellDialog, measureShellDialog, shellVerdicts } from './lib/dialog-shell.mjs';
 import { touchFeedbackCheck } from './lib/touch-feedback.mjs';
 import { singleListCatalog } from './lib/android-catalog-fixture.mjs';
@@ -1849,6 +1849,7 @@ async function categoryLabelReadability(page, label, viewport) {
         body: parseFloat(getComputedStyle(document.body).fontSize),
         root: parseFloat(getComputedStyle(document.documentElement).fontSize),
         overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
+        phone: matchMedia('(max-width: 620px)').matches,
         cards: [...document.querySelectorAll(`#view-${id} .home-path`)].map((card) => {
           const copy = card.querySelector('.home-path-copy');
           const outer = bounds(card);
@@ -1859,11 +1860,11 @@ async function categoryLabelReadability(page, label, viewport) {
             top: outer.top + parseFloat(cardStyle.borderTopWidth) + parseFloat(cardStyle.paddingTop),
             bottom: outer.bottom - parseFloat(cardStyle.borderBottomWidth) - parseFloat(cardStyle.paddingBottom),
           };
-          // Since #873 the gateway's copy lends its eyebrow, title and count to the card's own grid and
-          // has no box of its own, so their words are held to the card's content box instead.
+          // Since #873 the gateway's copy lends its title and label to the card's own grid and has no
+          // box of its own, so their words are held to the card's content box instead.
           const frame = getComputedStyle(copy).display === 'contents' ? content : bounds(copy);
           const words = [], broken = [], clipped = [];
-          const parts = ['label', 'title', 'count'].map((role) => {
+          const parts = ['title', 'label'].map((role) => {
             const node = card.querySelector(`.home-path-${role}`);
             const style = getComputedStyle(node);
             const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
@@ -1889,7 +1890,7 @@ async function categoryLabelReadability(page, label, viewport) {
           const arrow = bounds(card.querySelector('.home-path-arrow'));
           const meets = (a, b) => a.left < b.right - 0.5 && b.left < a.right - 0.5
             && a.top < b.bottom - 0.5 && b.top < a.bottom - 0.5;
-          const marks = [['icon', icon], ['arrow', arrow], ...parts.map((part, index) => [['label', 'title', 'count'][index], part.box])];
+          const marks = [['icon', icon], ['arrow', arrow], ...parts.map((part, index) => [['title', 'label'][index], part.box])];
           const overlaps = [];
           marks.forEach(([one, a], index) => marks.slice(index + 1).forEach(([other, b]) => {
             if (meets(a, b)) overlaps.push(`${one}/${other}`);
@@ -1907,44 +1908,54 @@ async function categoryLabelReadability(page, label, viewport) {
     check(result.root === 16 && result.body === (viewport.desktop ? 14 : 16) * scale,
       `${label} ${view}: text-only scaling leaves root spacing unchanged`);
     check(!result.overflow, `${label} ${view}: no horizontal page overflow`);
+    const widths = result.cards.map((card) => card.box.width);
     for (const [index, card] of result.cards.entries()) {
       const category = categories[index];
-      const count = `${category.count} ${category.count === 1
-        ? (category.singular ?? 'Reading List') : (category.plural ?? 'Reading Lists')}`;
       const categoryLabel = category.key === 'timeline' ? 'Recommended start here' : category.label;
-      check(card.key === category.key && card.name === `${categoryLabel}. ${category.heading}. ${count}.`
-        && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([categoryLabel, category.heading, count]),
+      // Owner, 2026-12-28: the title leads, the label follows as its subtitle, and no count is shown.
+      check(card.key === category.key && card.name === `${category.heading}. ${categoryLabel}.`
+        && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([category.heading, categoryLabel]),
       `${label} ${view}: ${category.key}: exact wording, order and accessible name`);
-      const caption = (viewport.desktop ? 12 : 14) * scale;
+      // Four across, the Modern Timeline takes a full-width lead row with its icon at the left.
+      const lead = category.key === 'timeline' && card.box.width > 1.5 * Math.min(...widths);
+      // The label is a subtitle at body size rather than a caption-sized eyebrow (owner, 2026-12-28).
+      const body = (viewport.desktop ? 14 : 16) * scale;
       // Since #1181 the primary title's floor is the subtitle token, so it grows with the reader's text
       // as the caption does; only the desktop's 1.8rem cap at normal text sits above that floor, and
       // its 2.4vw middle term wins only between the two, as at 1280px with 150% text (30.72px).
       // Since #1535 the Discover More cards across one desktop row take the subtitle size; once
       // text is too large for one row they fall back to two columns (#1565) and keep the full title size.
-      const title = category.tier === 'secondary' ? (oneRow ? 20 : 28) * scale
+      // On a one-column phone, up to 620px, they take Explore's size so the second row does not outrank
+      // the first (owner-approved visual fixes, 2026-12-28).
+      const title = category.tier === 'secondary' ? (oneRow || result.phone ? 20 : 28) * scale
         : Math.min(Math.max(20 * scale, viewport.width * 0.024), Math.max(28 * scale, 28.8));
-      check(card.parts[0].font === caption && Math.abs(card.parts[1].font - title) < 0.01
-        && card.parts[2].font === caption && card.parts.every((part) => part.family === card.parts[0].family),
+      check((lead ? card.parts[0].font > title : Math.abs(card.parts[0].font - title) < 0.01)
+        && card.parts[1].font === body && card.parts.every((part) => part.family === card.parts[0].family),
       `${label} ${view}: ${category.key}: existing computed type sizes ${JSON.stringify(card.parts)}`);
       check(card.box.width >= (viewport.desktop ? 44 : 48) && card.box.height >= (viewport.desktop ? 44 : 48),
         `${label} ${view}: ${category.key}: category touch target`);
-      check(card.words.length >= 5 && card.broken.length === 0,
+      check(card.words.length >= 3 && card.broken.length === 0,
         `${label} ${view}: ${category.key}: whole rendered words ${JSON.stringify(card.broken)}`);
       check(card.clipped.length === 0,
         `${label} ${view}: ${category.key}: text stays inside copy and clipping card ${JSON.stringify(card.clipped)}`);
       // #873: the icon is the card's emblem, larger than the 1.45rem glyph it replaces and at the
-      // card's top right above the text, with the arrow at the bottom right beside the count.
-      check(card.icon.width >= 40 && card.icon.height >= 40
-        && Math.abs(card.icon.right - card.content.right) <= 1 && card.icon.top <= card.content.top + 1
-        && card.icon.left >= card.box.left + card.box.width / 2
-        && card.parts.every((part) => card.icon.bottom <= part.box.top + 0.5)
-        && Math.abs(card.arrow.right - card.content.right) <= 1,
-      `${label} ${view}: ${category.key}: large icon at the card's top right above its text ${JSON.stringify({ icon: card.icon, arrow: card.arrow, content: card.content })}`);
+      // card's top right above the text, with the arrow at the bottom right beside the label. The lead
+      // card sets its icon at the left of its text instead.
+      check(lead
+        ? card.icon.width >= 40 && card.icon.height >= 40 && Math.abs(card.icon.left - card.content.left) <= 1
+          && card.parts.every((part) => card.icon.right <= part.box.left + 0.5)
+          && Math.abs(card.arrow.right - card.content.right) <= 1
+        : card.icon.width >= 40 && card.icon.height >= 40
+          && Math.abs(card.icon.right - card.content.right) <= 1 && card.icon.top <= card.content.top + 1
+          && card.icon.left >= card.box.left + card.box.width / 2
+          && card.parts.every((part) => card.icon.bottom <= part.box.top + 0.5)
+          && Math.abs(card.arrow.right - card.content.right) <= 1,
+      `${label} ${view}: ${category.key}: large icon ${lead ? 'at the lead card\'s left' : 'at the card\'s top right above its text'} ${JSON.stringify({ icon: card.icon, arrow: card.arrow, content: card.content })}`);
       check(card.overlaps.length === 0,
         `${label} ${view}: ${category.key}: icon, arrow and text do not overlap ${JSON.stringify(card.overlaps)}`);
       if (viewport.desktop) {
-        check(card.parts[0].transform === 'none' && !(card.parts[0].tracking > 0),
-          `${label} ${view}: ${category.key}: desktop eyebrow stays in sentence case without tracking`);
+        check(card.parts[1].transform === 'none' && !(card.parts[1].tracking > 0),
+          `${label} ${view}: ${category.key}: desktop label stays in sentence case without tracking`);
       }
     }
     check(new Set(result.cards.map((card) => card.symbol)).size === result.cards.length,
@@ -1970,10 +1981,10 @@ async function categoryLabelReadability(page, label, viewport) {
     for (const theme of ['dark', 'light']) {
       await page.evaluate((name) => { document.documentElement.dataset.theme = name; }, theme);
       for (const hover of [false, true]) {
-        const rows = await tileContrast(page, `#view-${view} .home-path`, { hover, parts: TILE_PARTS.filter(([part]) => part !== 'icon') });
+        const rows = await tileContrast(page, `#view-${view} .home-path`, { hover, parts: HOME_TILE_PARTS.filter(([part]) => part !== 'icon') });
         const low = rows.filter((row) => row.ratio < row.floor || row.pointed !== hover);
-        check(rows.length === categories.length * 2 && low.length === 0,
-          `${label} ${view} ${theme}${hover ? ' pointed at' : ''}: every eyebrow and count clears 4.5:1 on the painted wash ${JSON.stringify(low)}`);
+        check(rows.length === categories.length && low.length === 0,
+          `${label} ${view} ${theme}${hover ? ' pointed at' : ''}: every card label clears 4.5:1 on the painted wash ${JSON.stringify(low)}`);
       }
     }
     await page.evaluate((value) => {
@@ -2858,10 +2869,8 @@ async function alignmentCheck(page, profile) {
     `${id}: populated reading fixture on Home`);
   } else {
     check(await page.$eval('#home-primary-paths [data-category="timeline"]', (node) => !!node.getClientRects().length), `${id}: current fresh Home recommendation`);
-    // An empty global notice pane has a layout box but is not visible content.
-    check(await page.$eval('#view-home', (view) => [...view.children]
-      .find((node) => !node.matches('.head, #app-report:empty') && node.getClientRects().length)?.id === 'reader-closure-notice'),
-    `${id}: the closure notice stays first on a Home without Continue reading`);
+    check(await page.$('#reader-closure-notice') === null,
+      `${id}: Home without Continue reading carries no reading link notice`);
   }
   const home = await record('home', ['#view-home > .head', '.home-lockup', '#home-h',
     profile.theme === 'dark' ? '.home-wordmark--dark' : '.home-wordmark--light',
@@ -2993,6 +3002,9 @@ async function homeWordmark(page) {
       image: rect(artwork), fallbackColor: getComputedStyle(fallback).color,
       toggleLines: Math.max(...toggleRects.map((line) => line.top)) < Math.min(...toggleRects.map((line) => line.bottom)) ? 1 : 2, toggleRects: toggleRects.map((line) => line.toJSON()),
       box, top: box.top - view.getBoundingClientRect().top, offCenter: Math.abs((box.left + box.right) / 2 - center),
+      offStart: Math.abs(box.left - headBox.left - parseFloat(headStyle.paddingLeft)),
+      leftAligned: matchMedia('(min-width: 721px)').matches,
+      shortLandscape: matchMedia('(max-width: 880px) and (max-height: 500px)').matches,
       screen: document.documentElement.clientWidth, grid: headStyle.gridTemplateColumns, headWidth: headBox.width, toggle: rect(toggle),
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
       overlapping: nearby.filter((node) => {
@@ -3006,6 +3018,10 @@ async function homeWordmark(page) {
 async function homeWordmarkCheck(page, label, viewport) {
   await page.waitForSelector('#view-home:not([hidden])');
   const shown = await homeWordmark(page);
+  // From 721px the wordmark starts at the content's left edge (owner, 2026-12-28), as home-continue
+  // expects; narrower, and in the landscape phone's single row, where the overlay sets it between the
+  // menu and What's new, it is centered. The desktop entry loads no overlay, so it has no single row.
+  const leftAligned = shown.leftAligned && (viewport.desktop || !shown.shortLandscape);
   const misses = [
     JSON.stringify(shown.headings) !== '["home-h"]' && `page headings ${JSON.stringify(shown.headings)}`,
     shown.labelledBy !== 'home-h' && `Home named by ${shown.labelledBy}`,
@@ -3014,11 +3030,12 @@ async function homeWordmarkCheck(page, label, viewport) {
     (!shown.imageLoaded || !shown.imageShown || shown.visibleImages !== 1 || shown.fallbackShown) && 'artwork missing, duplicated or fallback exposed',
     shown.toggleLines !== 1 && `What's new has ${shown.toggleLines} lines ${JSON.stringify(shown)}`,
     (shown.box.left < 0 || shown.box.right > shown.screen || shown.overflow) && 'outside the screen',
-    shown.offCenter > 1 && `${shown.offCenter.toFixed(1)}px off center`,
+    leftAligned ? shown.offStart > 1 && `${shown.offStart.toFixed(1)}px from the content's left edge`
+      : shown.offCenter > 1 && `${shown.offCenter.toFixed(1)}px off center`,
     Math.abs((shown.image.left + shown.image.right - shown.box.left - shown.box.right) / 2) > 1 && 'artwork off center inside heading',
     shown.overlapping.length && `overlaps ${shown.overlapping.join(', ')}`,
   ].filter(Boolean);
-  check(!misses.length, `${label}: Home opens with centered artwork, its heading name and one-line What's new (${misses.join('; ')})`);
+  check(!misses.length, `${label}: Home opens with ${leftAligned ? 'left-aligned' : 'centered'} artwork, its heading name and one-line What's new (${misses.join('; ')})`);
   await screenshot(page, label, 'home-wordmark');
   if (viewport.forced) {
     const cdp = await page.createCDPSession();
@@ -3339,7 +3356,7 @@ async function focusedActionHiddenBeforeMediaCallback(page, label) {
 }
 
 async function undoEnding(page, label) {
-  const ended = 'You can no longer undo marking all comics read in "';
+  const ended = 'You can no longer undo marking all comics read in “';
   const before = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)).read, KEY);
   await click(page, '#android-list-options');
   await click(page, '#btn-mark-all-read');
@@ -3355,11 +3372,11 @@ async function undoEnding(page, label) {
     focus: document.activeElement !== document.body };
   }, name);
   await page.waitForFunction(() => [...document.querySelectorAll('#app-report button')]
-    .some((node) => node.textContent === 'End Undo'));
-  const offer = await measure('End Undo');
-  check(offer?.fits, `${label}: the Mark all read offer fits with its End Undo control ${JSON.stringify(offer)}`);
+    .some((node) => node.textContent === 'End undo'));
+  const offer = await measure('End undo');
+  check(offer?.fits, `${label}: the Mark all read offer fits with its End undo control ${JSON.stringify(offer)}`);
   await page.evaluate(() => [...document.querySelectorAll('#app-report button')]
-    .find((node) => node.textContent === 'End Undo').click());
+    .find((node) => node.textContent === 'End undo').click());
   await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ended);
   const ending = await measure('Dismiss');
   const undoLeft = await page.$$eval('#app-report button', (nodes) => nodes.some((node) => node.textContent === 'Undo mark all read'));
@@ -4473,6 +4490,8 @@ async function homeContinueCheck(page, label, viewport) {
       heading: box(document.querySelector('#home-h')), toggle: box(document.querySelector('#home-updates-toggle')),
       panel: document.querySelector('#home-updates').open ? box(document.querySelector('#home-updates-panel')) : null,
       offCenter: Math.round(Math.abs((heading.left + heading.right) / 2 - center) * 10) / 10,
+      offStart: Math.round(Math.abs(heading.left - (headBox.left + parseFloat(headStyle.paddingLeft))) * 10) / 10,
+      leftAligned: matchMedia('(min-width: 721px)').matches,
       width: document.documentElement.clientWidth,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
       focus: document.activeElement?.id || null,
@@ -4480,18 +4499,16 @@ async function homeContinueCheck(page, label, viewport) {
   });
   const opened = await measure();
   await screenshot(page, name, 'home-continue');
-  // #985: on a phone the closure notice is the same element moved below the card, so the accessibility
-  // tree reads the card first; Windows keeps the notice first. Its words and class do not change.
+  // #985 moved Home's reading link notice below this card on phones. Home no longer has that notice
+  // (owner, 2026-12-28), so the accessibility tree reads the card with no notice at all.
   const tree = [];
   const walk = (node) => { if (!node) return; tree.push(node); (node.children || []).forEach(walk); };
   walk(await page.accessibility.snapshot());
   const cardName = await page.$eval('#chero-h', (node) => node.textContent.trim());
-  const notice = await page.$eval('#reader-closure-notice', (node) => ({ text: node.querySelector('#reader-closure-text').textContent, className: node.className }));
   const cardAt = tree.findIndex((node) => node.role === 'heading' && node.name === cardName);
-  const noticeAt = tree.findIndex((node) => node.name === notice.text);
-  check(cardAt >= 0 && noticeAt >= 0 && (viewport.desktop ? noticeAt < cardAt : cardAt < noticeAt)
-    && notice.className === 'notice notice-warn' && notice.text === 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.',
-  `${name}: the accessibility tree reads ${viewport.desktop ? 'the closure notice, then Continue reading' : 'Continue reading, then the closure notice'} ${JSON.stringify({ cardAt, noticeAt, ...notice })}`);
+  const noticeAt = tree.findIndex((node) => node.name?.startsWith('Open in Marvel app opens a comic directly'));
+  check(cardAt >= 0 && noticeAt < 0 && await page.$('#reader-closure-notice') === null,
+    `${name}: the accessibility tree reads Continue reading with no reading link notice on Home ${JSON.stringify({ cardAt, noticeAt })}`);
   // #998: a word in the list's name longer than the line overflowed the heading and widened the page,
   // "presentation" to a 479px scroll width in a 317px heading at iOS's largest text in Edge. The
   // heading's box is logged at every size so normal text can be compared before and after.
@@ -4511,8 +4528,12 @@ async function homeContinueCheck(page, label, viewport) {
   }
   if (!viewport.desktop) {
     const sameRow = opened.toggle.top < opened.heading.bottom && opened.toggle.bottom > opened.heading.top;
-    check((viewport.oneRow ? sameRow : !sameRow && opened.toggle.top >= opened.heading.bottom) && opened.offCenter <= 1,
-      `${name}: What's new stays ${viewport.oneRow ? 'beside' : 'under'} the centered wordmark ${JSON.stringify(opened)}`);
+    // From 721px the wordmark starts at the content's left edge (owner, 2026-12-28); narrower, and in
+    // the landscape phone's single row, where it sits between the menu and What's new, it is centered.
+    const leftAligned = opened.leftAligned && !viewport.oneRow;
+    const placed = leftAligned ? opened.offStart <= 1 : opened.offCenter <= 1;
+    check((viewport.oneRow ? sameRow : !sameRow && opened.toggle.top >= opened.heading.bottom) && placed,
+      `${name}: What's new stays ${viewport.oneRow ? 'beside' : 'under'} the ${leftAligned ? 'left-aligned' : 'centered'} wordmark ${JSON.stringify(opened)}`);
   }
   if (viewport.oneRow) {
     // What's new opens where it is, as the Windows panel below it, instead of jumping to a row of its
@@ -4569,23 +4590,6 @@ async function homeContinueCheck(page, label, viewport) {
     check(focused.focus === id && control.top >= 0 && control.bottom <= focused.fold,
       `${name}: Tab brings ${id === 'btn-chero-read' ? 'Read' : 'Done'} into view clear of the bottom bar ${JSON.stringify({ control, fold: focused.fold, path })}`);
   }
-  await page.focus('#reader-closure-dismiss');
-  await settle();
-  const dismissalTarget = await page.$eval('#reader-closure-dismiss', (node) => {
-    const box = node.getBoundingClientRect();
-    const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
-    const bar = document.querySelector('.rail-header').getBoundingClientRect();
-    return { width: box.width, height: box.height, top: box.top, bottom: box.bottom,
-      fold: bar.top > innerHeight / 2 ? bar.top : innerHeight, reached: node === hit || node.contains(hit) };
-  });
-  check(dismissalTarget.width >= (viewport.desktop ? 44 : 48) && dismissalTarget.height >= (viewport.desktop ? 44 : 48)
-    && dismissalTarget.top >= 0 && dismissalTarget.bottom <= dismissalTarget.fold && dismissalTarget.reached,
-  `${name}: notice dismiss target is reachable above the bottom bar ${JSON.stringify(dismissalTarget)}`);
-  const readingBeforeDismiss = await readCount();
-  await page.keyboard.press('Enter');
-  check(await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden
-    && document.activeElement.id === 'home-h') && await readCount() === readingBeforeDismiss,
-  `${name}: keyboard dismissal hides only the notice and focuses Home`);
   if (!viewport.readAbove) {
     console.log(`CHECKED ${name}: Continue reading reached by focus ${JSON.stringify({ read: opened.read, fold: opened.fold })}`);
     return;
@@ -5022,8 +5026,8 @@ async function readingActionWrapCheck(page) {
       });
       const [read, done] = measured.buttons;
       const words = [...read.words, ...done.words];
-      check(read.text === expected && read.name?.includes(expected) && done.text === 'Mark read and go next'
-        && words.length === expected.split(' ').length + 'Mark read and go next'.split(' ').length
+      check(read.text === expected && read.name?.includes(expected) && done.text === 'Mark read'
+        && words.length === expected.split(' ').length + 'Mark read'.split(' ').length
         && words.every((word) => word.lines === 1 && word.inside)
         && measured.buttons.every(({ box }) => box.width >= 48 && box.height >= 48
           && box.left >= -1 && box.right <= profile.width + 1)

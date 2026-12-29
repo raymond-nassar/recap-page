@@ -100,7 +100,7 @@ test('completion-history events and stale origin-clear delivery read current sto
   assert.equal(storage.map.get(LIST_HISTORY_KEY), current);
 });
 
-test('453 foreign adoption retains valid temporary links but actual erase and unknown outcomes invalidate', () => {
+test('453 foreign adoption retains valid temporary links but actual erase and unknown outcomes invalidate', async () => {
   const storage = fakeStorage({ [KEY]: seedRaw() });
   const readerStore = new Store({ storage });
   readerStore.load();
@@ -120,17 +120,18 @@ test('453 foreign adoption retains valid temporary links but actual erase and un
   assert.equal(links.known, false);
   const main = readFileSync(new URL('../src/js/main.js', import.meta.url), 'utf8');
   const callbacks = ['onRestore', 'onUndoRestore'].map((name) => {
-    const match = main.match(new RegExp(`${name}: \\([^)]*\\) => \\{[\\s\\S]*?\\n  \\},`));
+    const match = main.match(new RegExp(`${name}: async \\([^)]*\\) => \\{[\\s\\S]*?\\n  \\},`));
     assert.ok(match, `${name} composition callback exists`);
     return runInNewContext(`({${match[0]}})`, {
       store: readerStore,
+      recoveryView: { renderSalvage() {} },
       readerLinkView: { reconcile: (outcome) => links.reconcile(readerStore.state, outcome) },
       readingView: { forgetDeleted() {} },
       importDraft: { invalidate: async () => ({ ok: true }) },
     })[name];
   });
-  for (const operation of [() => callbacks[0]('invalid backup'), () => callbacks[1]()]) {
-    assert.equal(operation().ok, false);
+  for (const operation of [() => callbacks[0]('invalid backup'), () => callbacks[1](readerStore.captureRestore())]) {
+    assert.equal((await operation()).ok, false);
     assert.equal(links.known, false, 'a no-change refusal cannot validate unreadable saved data');
     assert.equal(storage.getItem(KEY), 'invalid saved data');
     assert.equal(links.resolve(readerStore.state, readerStore.state.issues[1], { source: 'saved' }).ok, false);
@@ -142,10 +143,10 @@ test('453 foreign adoption retains valid temporary links but actual erase and un
   receive(seedRaw());
   assert.equal(links.known, true);
   links.use(readerStore.state, 1, 'https://read.marvel.com/#/book/22');
-  assert.equal(callbacks[0]('invalid backup').ok, false);
+  assert.equal((await callbacks[0]('invalid backup')).ok, false);
   assert.equal(links.get(readerStore.state, 1), 22, 'known no-change refusal retains a valid mapping');
   links.reconcile(readerStore.state, { changed: null });
-  assert.equal(callbacks[0](seedRaw()).ok, true);
+  assert.equal((await callbacks[0](seedRaw())).ok, true);
   assert.equal(links.known, true, 'successful actual replacement restores knowledge');
   receive(null);
   assert.equal(links.size, 0);

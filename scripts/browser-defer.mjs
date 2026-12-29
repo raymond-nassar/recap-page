@@ -5,7 +5,14 @@ import {
 const KEY = 'mrt.state.v2';
 const ids = [510001, 510002, 510003];
 const row = (id, act) => `#rows [data-key="${id}"][data-act="${act}"]`;
-const click = (page, selector) => page.$eval(selector, (element) => element.click());
+const click = async (page, selector) => {
+  if (selector.endsWith('[data-act="defer"]') || selector.endsWith('[data-act="remove"]')) {
+    await page.$eval(selector.replace(/\[data-act="[^"]+"\]$/, '[data-act="more"]'), (button) => {
+      if (button.getAttribute('aria-expanded') !== 'true') button.click();
+    });
+  }
+  await page.$eval(selector, (element) => element.click());
+};
 const raw = (page) => page.evaluate((key) => localStorage.getItem(key), KEY);
 const saved = async (page) => JSON.parse(await raw(page));
 
@@ -510,6 +517,7 @@ export const deferPersistence = {
       // replaced while that change was in flight instead of the one just opened (#1329).
       await page.goto('about:blank');
       await page.goto(`${page.__origin}/#/read/defer?full=1`, { waitUntil: 'load' });
+      await click(page, row(ids[0], 'more'));
       t.check('Reload paints retained intent on read rows with an explicit Clear action',
         await page.$eval(row(ids[0], 'defer'), (e) => e.textContent === 'Clear skip')
         && (await saved(page)).read[ids[0]] === 510);

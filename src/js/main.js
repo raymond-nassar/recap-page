@@ -6,8 +6,8 @@
 // replaced by a typographic tile.
 
 import {
-  createList, copyName, deleteList, setActive, addIssuesToList, isRead, upNext, listProgress, listItems, exportBackup, migrate,
-  coverUrl, listForCatalogId, SCHEMA_VERSION, MAX_BACKUP_BYTES, orderGapSentences,
+  createList, copyName, setActive, addIssuesToList, isRead, upNext, listProgress, listItems, exportBackup, migrate,
+  coverUrl, listForCatalogId, SCHEMA_VERSION, MAX_BACKUP_BYTES, MAX_READER_BYTES, orderGapSentences,
 } from './lib/model.js';
 import { chooseMarkdownExport } from './views/markdown-export.js';
 import { serializeReadingOrder, markdownFilename } from './lib/markdown.js';
@@ -22,6 +22,7 @@ import {
   modernTimelineFeaturedCard, LIBRARY_LINKS_ROUTE, ROUTED_CATEGORIES,
 } from './lib/catalog.js';
 import { Store, ImportDraftStore, IMPORT_DRAFT_KEY, PRERESTORE_KEY, KEY as STATE_KEY, SETTINGS_KEY, SIDEBAR_KEY, RESTORE_NOTICE_KEY, LIBRARY_LINKS_KEY } from './storage.js';
+import { createReadingStorage, DETAILS_UNAVAILABLE } from './lib/savedDetails.js';
 import { LIST_HISTORY_KEY, ListHistoryStore, eraseReaderAndHistory } from './lib/listHistory.js';
 import { createListRecommendationResolver } from './lib/listRecommendations.js';
 import { createCompletionView } from './views/completion.js';
@@ -30,7 +31,7 @@ import { ResponseCache } from './cache.js';
 import { RateLimiter } from './lib/limiter.js';
 import { Hydrator } from './hydrate.js';
 import { openIssue as openIssueTab, detailUrl, isLaunchable } from './reader.js';
-import { readerAction, readerClosureNotice } from './lib/readerDestination.js';
+import { readerAction } from './lib/readerDestination.js';
 import { guardIdentityImport } from './lib/identityReconcile.js';
 import { createTemporaryReaderLinks } from './lib/temporaryReaderLink.js';
 import { createReaderLinkView } from './views/reader-link.js';
@@ -71,7 +72,6 @@ import { createHomeView } from './views/home.js';
 import { createCreatorsView } from './views/creators.js';
 import { homeUpdatesContent } from './lib/homeUpdatesContent.js';
 import { createHomeUpdatesSeen } from './lib/homeUpdatesSeen.js';
-import { createNoticeDismissal } from './lib/noticeDismissal.js';
 import { createHomeUpdatesView } from './views/home-updates.js';
 import { createCatalogPresentation } from './views/shared/catalog-presentation.js';
 import { createCatalogView } from './views/catalog.js';
@@ -112,11 +112,14 @@ import { cloudEraseNote, cloudEraseOutcome, createCloudBackupView, createCloudSy
 import { isIosApp } from './lib/platform.js';
 import { shouldRevealMobileNavigation } from './lib/mobileNavigation.js';
 import { wirePressFeedback } from './lib/pressFeedback.js';
+import { removeRetiredDeviceKeys } from './lib/retiredKeys.js';
 export const CACHE_PURGE_KEY = 'mrt.cache-purge.v1';
 const iosApp = isIosApp();
 // Made before any owner of saved data, so the first write any of them attempts already passes its
 // guard. Static, so the offline copy of the app always holds the recovery path a crash may need.
-const completeRestore = new CompleteRestore();
+const readingStorage = createReadingStorage(globalThis.localStorage);
+await readingStorage?.open();
+const completeRestore = new CompleteRestore({ storage: readingStorage });
 // Every saved change of what a backup holds is reported here, by every owner at once, because they all
 // write through the one object below. Nothing listens until cloud backup is turned on.
 const savedChanges = createSavedChanges();
@@ -202,7 +205,7 @@ export function dispatchStorageEvent(
   } = {},
 ) {
   if (readerStore === store && event.key === PRERESTORE_KEY) {
-    dataView.renderRestoreOffer();
+    void readingStorage.open().then(() => dataView.renderRestoreOffer());
     return;
   }
   if (readerStore === store && (event.key === IMPORT_DRAFT_KEY || event.key === null)) {
@@ -225,7 +228,10 @@ export function dispatchStorageEvent(
     };
     if (readerStore === store) {
       clearTimeout(foreignStateSanitationTimer);
-      foreignStateSanitationTimer = setTimeout(sanitizeCurrent, 50);
+      foreignStateSanitationTimer = setTimeout(async () => {
+        await readingStorage.open();
+        sanitizeCurrent();
+      }, 50);
     } else {
       sanitizeCurrent();
     }
@@ -699,7 +705,10 @@ export function sanitizeStoredIssueDescriptions(
   }
   const needed = rawCarriesIssueDescriptions(currentRaw);
   if (!needed) {
-    if (adoptCurrent && !readerStore.blocked) onAdopt(currentRaw, readerStore.adoptForeignWrite(currentRaw));
+    if (adoptCurrent && !readerStore.blocked) {
+      // Replacing an identical list also drops the membership references that protect Undo.
+      onAdopt(currentRaw, currentRaw === readerStore.loadedRaw || readerStore.adoptForeignWrite(currentRaw));
+    }
     return { needed: false, cleared: true };
   }
 
@@ -769,7 +778,7 @@ async function runCachePurge() {
   // back left a browser that denies IndexedDB, which is also what makes its journal unreadable,
   // silently skipping the cache cleanup and its failure report (cache-generations, 2026-12-08).
   await completeRestore.checkedAtStart();
-  if (!completeRestore.writable()) return;
+  if (!completeRestore.writable() || store.detailsUnavailable) return;
   const mayRewrite = completeRestore.mayRewriteAtStart();
   const marker = cachePurgeMark(localStorage);
   if (mayRewrite) {
@@ -2032,6 +2041,23 @@ function showView(next, {
 }
 
 function renderBreadcrumbs() {
+  paintBreadcrumbs();
+  hideEchoedIssueContext();
+}
+
+// Reading journey #2 (owner, 2026-12-28): arriving from a list, the line under the comic's heading
+// only repeated the list name the breadcrumb already links to. It is hidden only while that same link
+// is drawn, so a phone breadcrumb showing just Back, a direct visit, a collected-in edition or the
+// skipped note keeps the line.
+function hideEchoedIssueContext() {
+  const context = $('#issue-focus-context');
+  if (!context) return;
+  const text = context.textContent.trim();
+  context.hidden = view === 'issue' && !!text && [...document.querySelectorAll('#view-issue .breadcrumb a')]
+    .some((link) => link.textContent.trim() === text && link.getClientRects().length > 0);
+}
+
+function paintBreadcrumbs() {
   const section = $(`#view-${view}`);
   for (const breadcrumb of document.querySelectorAll('.breadcrumb')) {
     if (!section?.contains(breadcrumb)) breadcrumb.remove();
@@ -2359,13 +2385,6 @@ function readerHelpAnchor(control) {
   return control.closest('.cta') ?? control;
 }
 
-// The Read notice explains what Read and Find on Marvel Comics do, so the first one that hands a comic
-// over is the reader having learned it (owner, 2026-12-12). It is remembered exactly as the notice's
-// own close button remembers it, under the same device-local key and identity, and nothing is added
-// to saved data or backups. The notice stays on screen for that press, so nothing moves under the
-// reader's finger, and the focus refresh on their return hides it.
-const closureDismissal = createNoticeDismissal({ storage: globalThis.localStorage });
-
 function openInReader(issue, event, source, control = event?.currentTarget, { app = true } = {}) {
   event?.preventDefault();
   function showHelp(message) {
@@ -2384,7 +2403,6 @@ function openInReader(issue, event, source, control = event?.currentTarget, { ap
     refuse(`${issue.title} has no Marvel reference recorded, so it cannot be opened.`);
     return;
   }
-  if (!closureDismissal.dismissed()) closureDismissal.dismiss();
   if (res.target === 'app') announce('Taking you to this comic in the Marvel Comics app.');
   else announce(`Opening the Marvel Comics website to find ${issue.title}. This is not a single-comic link.`);
   const action = readerAction(new Date(), { app: res.target === 'app' });
@@ -2513,32 +2531,14 @@ async function importCurated(list, btn, {
       notify(report, refusal, 'error', importKey);
       return null;
     };
-    // Checked on the whole order before the list record is written, because the two writes below
-    // would otherwise leave a list shell behind a refusal of its comics.
-    settle(store.state, whole(store.state));
+    // Publish the whole order once. A reader can switch lists while detail storage is preparing.
+    const saved = await store.updatePrepared((s) => settle(s, whole(s)));
     if (conflict) return refuseConflict();
-    const created = store.update((s) => (asCopy ? settle(s, whole(s)) : shell(s)));
-    if (conflict) return refuseConflict();
-    if (!store.lastUpdateOk) {
-      notify(report, `${order.name} could not be saved, so nothing was imported.`, 'error', importKey);
+    if (!saved.ok) {
+      notify(report, saved.uncertain ? saved.error : `${order.name} could not be saved, so nothing was imported.`, 'error', importKey);
       return null;
     }
-    const listId = created.listOrder[created.listOrder.length - 1];
-    if (!asCopy) store.update((s) => settle(s, addCuratedIssues(s, listId)));
-    // A collision found only now still leaves the shell, which the cleanup below removes.
-    if (!asCopy && (conflict || !store.lastUpdateOk)) {
-      // The list record is written before its issues, so a failure here leaves a shell claiming
-      // the catalog entry with nothing in it. That is not merely untidy: it blocks the undo offer
-      // for a deleted copy of the same order, and `undoDelete` would then discard the reader's
-      // real list in favour of an artefact of a write that failed. Storage being full is the
-      // expected reason to land here, and this second write is the larger of the two, so the
-      // half-import is rolled back rather than left standing.
-      store.update((s) => deleteList(s, listId));
-      notify(report, store.lastUpdateOk
-        ? refusal ?? `${order.name} could not be saved, so nothing was imported.`
-        : `${order.name} was created but its comics could not be saved.`, 'error', importKey);
-      return null;
-    }
+    const listId = saved.state.listOrder.at(-1);
     if (navigate) {
       store.update((s) => setActive(s, listId));
       if (!store.lastUpdateOk) {
@@ -2562,7 +2562,7 @@ async function importCurated(list, btn, {
     // that looks wrong for no reason. The counts come from the items rather than from the
     // order's own `placeholders` field, which records raw flags but not whether an item later
     // gained launch metadata, and carries no count for records that arrived empty.
-    const parts = [`${navigate ? 'Imported' : 'Added'} ${created.lists[listId].name}: ${added} comics.`];
+    const parts = [`${navigate ? 'Imported' : 'Added'} ${saved.state.lists[listId].name}: ${added} comics.`];
     parts.push(...orderGapSentences(order));
     parts.push('Any comics you had already read stay read.');
     if (!navigate) parts.push('It is now in your Library.');
@@ -2630,10 +2630,17 @@ export function describeSize(bytes) {
 // Returns the sentence to show, or null to go ahead and read the file. Split out from the handler
 // so the decision can be measured directly: a test that reads the handler's source instead would
 // still pass with the comparison deleted, because the constant's name survives in the import list.
-export function backupFileRefusal(file) {
+export function backupFileRefusal(file, limit = MAX_READER_BYTES) {
   const size = Number(file?.size);
-  if (!Number.isFinite(size) || size <= MAX_BACKUP_BYTES) return null;
-  return `That file is ${describeSize(size)}. A backup this app writes is far smaller than the ${describeSize(MAX_BACKUP_BYTES)} limit, so this one was not read and nothing was changed.`;
+  if (!Number.isFinite(size) || size <= limit) return null;
+  return `That file is ${describeSize(size)}. The limit is ${describeSize(limit)}. Nothing was changed.`;
+}
+
+export function readingBackupText(backup, limit = MAX_READER_BYTES) {
+  const formatted = JSON.stringify(backup, null, 2);
+  if (new Blob([formatted]).size <= limit) return formatted;
+  const compact = JSON.stringify(backup);
+  return new Blob([compact]).size <= limit ? compact : null;
 }
 
 async function exportMarkdown() {
@@ -2668,7 +2675,8 @@ const recoveryView = createRecoveryView({
     verifySalvage: $('#verify-salvage'),
     salvageList: $('#salvage-list'),
   }),
-  isBlocked: () => store.blocked && !isListRevisionVerificationPaused(store),
+  isBlocked: () => store.blocked && !store.saveUncertain && (!store.detailsUnavailable || store.detailsLost)
+    && !isListRevisionVerificationPaused(store),
   blockedReason: () => store.blockedReason,
   hasPreRestoreSnapshot: () => store.hasPreRestoreSnapshot(),
   clearRecoveryNotice: () => clearNotice('recovery-copy'),
@@ -2733,7 +2741,13 @@ const dataView = createDataView({
   },
   onRestoreDraft: (text, expected) => importDraft.restore(text, expected),
   onExportJson: async () => {
-    const result = await download('recap-page-backup.json', JSON.stringify(exportBackup(store.state), null, 2), 'application/json');
+    const backup = exportBackup(store.state);
+    const text = readingBackupText(backup);
+    if (text === null) {
+      notify('#restore-report', 'This backup is too large to restore. No file was downloaded.', 'error');
+      return;
+    }
+    const result = await download('recap-page-backup.json', text, 'application/json');
     if (!result) return;
     announce(downloadMessage(result, 'Backup'));
   },
@@ -2748,15 +2762,17 @@ const dataView = createDataView({
     const result = await download('recap-reading-data-saved-copy.json', captured.snapshot, 'application/json');
     if (result) announce(downloadMessage(result, 'Saved reading-data copy'));
   },
-  onRestore: (text, expected) => {
-    const res = store.restore(text, { expected });
+  onRestore: async (text, expected) => {
+    const res = await store.restorePrepared(text, expected);
+    recoveryView.renderSalvage();
     readerLinkView.reconcile({ changed: res.changed });
     if (res.changed !== false) void importDraft.invalidate();
     if (res.ok) readingView.forgetDeleted();
     return res;
   },
-  onUndoRestore: (expected) => {
-    const res = store.undoRestore(expected);
+  onUndoRestore: async (expected) => {
+    const res = await store.restorePrepared(expected.snapshot, expected, true);
+    recoveryView.renderSalvage();
     readerLinkView.reconcile({ changed: res.changed });
     if (res.changed !== false) void importDraft.invalidate();
     if (res.ok) readingView.forgetDeleted();
@@ -2834,12 +2850,10 @@ const dataView = createDataView({
     let draftKept = null;
     if (result.readerErased === true) {
       if (!draftRemoved.ok) notify('#save-report', `Reading data was erased, but import draft cleanup did not finish. ${draftRemoved.error}`, 'error', 'import-draft-save');
-      try {
-        if (await cache.clear() !== true) {
-          cacheFailure = "Couldn't clear saved comic details. Try again in Backup & settings.";
-        }
-      } catch (error) {
-        console.warn('Saved comic details could not be cleared.', error);
+      const [details, responses] = await Promise.allSettled([readingStorage.collect(), cache.clear()]);
+      if (details.status === 'rejected' || responses.status === 'rejected' || responses.value !== true) {
+        if (details.status === 'rejected') console.warn('Stored library details could not be cleared.', details.reason);
+        if (responses.status === 'rejected') console.warn('Cached details could not be cleared.', responses.reason);
         cacheFailure = "Couldn't clear saved comic details. Try again in Backup & settings.";
       }
       listHistory.load();
@@ -3342,7 +3356,8 @@ function ensurePublishingViews() {
     }, [
       el('div', { class: 'head' }, [
         el('div', { class: 'head-left' }, [
-          el('h1', { id: `${category.route}-h`, text: `Browse ${category.heading}` }),
+          // Genres is the one generated page named by a common noun; the rest are names (owner, 2026-12-28).
+          el('h1', { id: `${category.route}-h`, text: `Browse ${category.key === 'genres' ? 'genres' : category.heading}` }),
           el('p', { class: 'sub publishing-description', text: category.description }),
           // The owner read the visible range, count and highlight row as controls that did nothing
           // (#1297), so the page says what it holds in one line. The count stays as a hidden polite
@@ -3365,7 +3380,7 @@ function ensurePublishingViews() {
         hidden: true,
         'aria-labelledby': `${category.route}-categories-h`,
       }, [
-        el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a Period' })),
+        el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a period' })),
         el('ul', { id: `${category.route}-category-list`, class: 'home-paths home-paths-secondary' }),
       ])]),
       linksBox,
@@ -3646,6 +3661,12 @@ function renderAll() {
   // clears the block, and leaving the banner up would push the user toward "Start fresh",
   // which would then wipe the backup they had just restored.
   $('#list-revision-uncertain-banner').hidden = !isListRevisionVerificationPaused(store, { uncertainOnly: true });
+  const paused = $('#reader-save-paused');
+  // A permanent loss is explained by the recovery panel, so only a failure reopening can fix shows
+  // the reopen advice here.
+  paused.hidden = !store.saveUncertain && (!store.detailsUnavailable || store.detailsLost);
+  paused.textContent = paused.hidden ? '' : store.saveUncertain ? store.blockedReason : DETAILS_UNAVAILABLE;
+  $('#btn-export-json').disabled = store.detailsUnavailable || store.saveUncertain;
   recoveryView.render();
   dataView.renderRestoreOffer();
   renderBreadcrumbs();
@@ -3727,17 +3748,8 @@ export function boot() {
     if (VIEWS.includes(shelf.key)) catalogView.wire(shelf.key);
   }
   homeView.wire();
-  const closureNotice = $('#reader-closure-notice');
-  $('#reader-closure-dismiss').addEventListener('click', () => {
-    closureDismissal.dismiss();
-    closureNotice.hidden = true;
-    $('#home-h').setAttribute('tabindex', '-1');
-    $('#home-h').focus({ preventScroll: true });
-  });
   let readerDayTimer;
   const refreshReaderDestinations = () => {
-    $('#reader-closure-text').textContent = readerClosureNotice();
-    closureNotice.hidden = closureDismissal.dismissed();
     readingView.refreshReader();
     homeView.refreshReader();
     issueView.refreshReader();
@@ -3748,6 +3760,20 @@ export function boot() {
     readerDayTimer = setTimeout(refreshReaderDestinations, next.getTime() - now.getTime() + 10);
   };
   globalThis.addEventListener('focus', refreshReaderDestinations);
+  document.addEventListener('visibilitychange', async () => {
+    if (document.hidden || store.blocked) return;
+    await readingStorage.open();
+    try {
+      readingStorage.getItem(STATE_KEY);
+    } catch (error) {
+      if (error?.name !== 'SavedDetailsError') {
+        console.warn(error);
+        return;
+      }
+      store.load();
+      renderAll();
+    }
+  });
   refreshReaderDestinations();
   homeUpdatesView.wire();
   const aboutWhatsNew = $('#about-whats-new');
@@ -3782,6 +3808,8 @@ export function boot() {
     const aboutTraversal = typeof history.state?.aboutOpen === 'boolean';
     if (bootRoute) applyRoute(bootRoute, { focus: false, filterIfAbsent: readingView.currentFilter(), aboutTraversal, keepList });
     else showView('home', { focus: false, aboutTraversal });
+    // A followed path also carries the active list. Startup cleanup no longer redraws identical data.
+    if (bootRoute?.view === 'catalog' && bootRoute.pathId && !bootRoute.listId) syncHash();
   };
   // An address naming a list other than the active one saves that choice, so it waits for the startup
   // check like every other automatic write, with the address left exactly as it arrived until then. A
@@ -3850,6 +3878,9 @@ export function boot() {
       'error',
     );
   });
+  // Here rather than in the page's entry file, because the Android and iOS apps call boot() from
+  // entry files of their own, and 5.4.0 saved this setting on all three.
+  removeRetiredDeviceKeys(globalThis.localStorage);
 
   // Nothing reports store.lastError here. Every writer of it calls onChange in the same step, and
   // that callback already notifies #save-report, so a line here can only repeat what is on screen.
@@ -4001,10 +4032,7 @@ const addView = createAddView({
   },
   seriesUniverseLines: (seriesId) => catalogPresentation.seriesUniverseLines(seriesId),
   showView,
-  updateState: (updater) => {
-    const state = store.update(updater);
-    return { ok: store.lastUpdateOk, state };
-  },
+  updateState: (updater) => store.updatePrepared(updater),
   warmNameIndex: (kind) => api.warmNameIndex(kind),
   withSaveEducation,
   comicThumb: (issue) => searchCover(coverUrl(issue, 'portrait_medium')),
@@ -4024,6 +4052,7 @@ function wireSeriesCredits() {
     search: {
       series: (query, options) => api.searchSeries(query, options),
       seriesIssuesWithStatus: (id, options) => api.seriesIssuesWithStatus(id, options),
+      cachedIssue: (id) => api.cachedIssue(id),
       issue: (id, options) => api.issue(id, options),
     },
   });
@@ -4285,8 +4314,6 @@ const homeView = createHomeView({
     yoursSection: $('#home-yours'),
     yoursList: $('#home-yours-list'),
     firstRun: $('#home-first-run'),
-    startTimeline: $('#home-start-timeline'),
-    findStart: $('#home-find-start'),
     gateways: [...document.querySelectorAll('[data-category-gateway]')],
     copyrights: [...document.querySelectorAll('[data-marvel-copyright]')],
   }),
@@ -4854,6 +4881,9 @@ const completionView = createCompletionView({
     similarHint: $('#list-similar-hint'),
     collectionCount: $('#completed-count'),
     collectionStatus: $('#completed-status'),
+    collectionEmpty: $('#completed-empty'),
+    collectionEmptyText: $('#completed-empty-text'),
+    collectionData: $('#completed-data'),
     collectionSection: $('#completed-section'),
     collectionResults: $('#completed-list'),
     collectionFilters: document.querySelectorAll('input[name="completed-filter"]'),
@@ -4888,7 +4918,7 @@ const completionView = createCompletionView({
     showView('catalog', { push: true });
   },
   askConfirm,
-  backupFileRefusal,
+  backupFileRefusal: (file) => backupFileRefusal(file, MAX_BACKUP_BYTES),
   download,
   notify,
   announce,
@@ -4923,9 +4953,9 @@ async function exportReadingOrder() {
   try {
     const md = serializeReadingOrder({ name: list.name, items: listItems(store.state, id), source });
     const yes = await askConfirm({
-      title: `Export only the order for "${list.name}"?`,
+      title: `Export only the order for \u201c${list.name}\u201d?`,
       body: 'This local Markdown file includes the list name, ordered comic titles, official links and section labels. '
-        + 'It excludes notes, descriptions, read marks, timestamps and availability overrides; every checkbox starts unread. '
+        + 'It excludes notes, descriptions, read marks and timestamps; every checkbox starts unread. '
         + (source ? 'Available source credit is included. ' : 'Source attribution is unavailable in the loaded catalog. ')
         + 'Nothing is uploaded or changed. Personal Markdown keeps notes and read checkboxes, but notes do not re-import. '
         + 'Use the JSON backup for lossless reader data.',

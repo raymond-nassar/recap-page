@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { openIssueActions } from './browser-owner-guide.mjs';
 
 import { buildMarkdown } from './author-cbh-packet.mjs';
 import { placeholderId } from './lib/placeholder-id.mjs';
@@ -181,6 +182,7 @@ export const onslaughtActualData = {
       [expected[36].issueId, expected[68].issueId, expected[72].issueId, expected[73].issueId]
         .join(',') === '52990,10453,23388,16337'
         && JSON.stringify(reading.headings) === JSON.stringify(groups));
+    await openIssueActions(page, gapIds);
     const gapActions = await page.$$eval('#rows .row .rt', (nodes, ids) =>
       nodes.filter((node) => ids.includes(Number(node.dataset.issueId))).map((node) => ({
         issueId: Number(node.dataset.issueId),

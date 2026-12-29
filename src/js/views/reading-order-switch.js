@@ -123,7 +123,7 @@ export function createReadingOrderSwitch({
       held.applying = true;
       let result;
       try {
-        result = saveSwitch(held.id, held.signature, target);
+        result = await saveSwitch(held.id, held.signature, target);
       } catch (error) {
         log('Recap Page could not confirm the reading order switch:', error);
         status(NOT_CONFIRMED);

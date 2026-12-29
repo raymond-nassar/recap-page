@@ -297,7 +297,7 @@ test('Home leaves Setup recommendations and Preview actions to the browse pages'
 
 test('Home uses concise action headings for both discovery tiers', () => {
   assert.match(markup, /id="home-cat-h"[^>]*>Explore<\/h2>/);
-  assert.match(markup, /id="home-more-h">Discover More<\/h3>/);
+  assert.match(markup, /id="home-more-h">Discover more<\/h3>/);
   assert.doesNotMatch(markup, /id="browse-(?:cat|more)-h"/, 'Browse returned with a second copy of the headings');
   assert.doesNotMatch(markup, />Ways to read<|>More ways to read</);
 });
@@ -344,7 +344,9 @@ test('Young readers takes the retired path entry\'s place and counts its Reading
   assert.equal('singular' in entry || 'plural' in entry, false);
   assert.equal(HOME_CATEGORIES.some(({ key, route }) => key === 'reading-paths' || route === 'reading-paths'), false);
   assert.match(mainSource, /availableHomeCategories\(catalogEntries\(catalog\.lists\), HOME_CATEGORIES\)/);
+  // Owner, 2026-12-28: Home cards show no count; the Marvel Ages era tiles keep theirs.
   assert.match(homeSource, /category\.singular \?\? 'Reading List'/);
+  assert.match(homeSource, /const homeTile = \(category\) => categoryTile\(category, \{ home: true \}\);/);
   assert.equal([...markup.matchAll(/data-category-gateway/g)].length, 1);
 });
 

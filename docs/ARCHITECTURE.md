@@ -66,13 +66,15 @@ filtering changes neither saved progress nor the other browsing shelves.
 ## Marking one issue read
 
 A screen asks the Store, the object responsible for saving reading progress, to apply a data
-change. It saves first, then the screens show the result. A failed save restores the previous
-state and reports the failure instead of claiming success.
+change. It reads the saved value back before reporting success. A refused change rolls back;
+an uncertain result pauses saving until the reader reopens the app.
 See [saving, Undo and import contracts](ARCHITECTURE_REFERENCE.md#marking-one-issue-read).
 
 ## Where a reader's data lives
 
-Reading data uses `mrt.state.v2` in localStorage. Completion history, preferences, recovery copies,
+Reading data uses `mrt.state.v2` in localStorage. Large libraries also need their saved comic
+details in IndexedDB. A backup contains both parts, not a reference to this device.
+Completion history, preferences, recovery copies,
 cached metadata and offline app files have separate owners and lifetimes. Do not treat clearing
 a cache as permission to erase progress. Changing the desktop address or browser profile selects
 different saved data, not a fresh view of the same data.

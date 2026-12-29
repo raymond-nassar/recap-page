@@ -26,7 +26,7 @@ import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { labelledName, shownName } from '../lib/accname.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
-import { issuePresentation } from '../lib/issueFocus.js';
+import { echoesTitle, issuePresentation } from '../lib/issueFocus.js';
 import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/readingFilters.js';
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
@@ -545,7 +545,7 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) return;
       const note = await askNote({
-        title: `Note on "${list.name}"`,
+        title: `Note on \u201c${list.name}\u201d`,
         body: 'Only you see this. It is saved on this device and travels in your backup file.',
         label: 'Your note about this Reading List',
         value: list.note || '',
@@ -560,7 +560,7 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) return;
       const yes = await askConfirm({
-        title: `Remove "${list.name}" from your library?`,
+        title: `Remove \u201c${list.name}\u201d from your library?`,
         body: 'This removes your library copy, its personal note and custom order. Comic read progress is kept. Bundled Reading Lists are unchanged. You can undo this removal during this session.',
         confirmLabel: 'Remove from library',
       });
@@ -814,6 +814,7 @@ export function createReadingView({
     refreshHeroReader(issue);
 
     $('#hero-by').textContent = presentation.byline;
+    $('#hero-by').hidden = echoesTitle(presentation.byline, issue.title);
     $('#hero-desc').hidden = !presentation.description;
     $('#hero-desc').textContent = presentation.description;
     const cardFacts = presentation.facts.filter((item) => !item.detailsOnly);
@@ -1059,7 +1060,7 @@ export function createReadingView({
       const hasEditions = runs.some((run) => run.name);
 
       if (!items.length) {
-        desired.push(el('li', { class: 'rail-hint', text: 'Nothing matches this filter.' }));
+        desired.push(el('li', { class: 'rail-hint', text: 'No comics match this filter.' }));
         commitRows(rows, desired);
         return;
       }
@@ -1273,6 +1274,32 @@ export function createReadingView({
       'aria-controls': panelId, 'aria-label': `More actions for ${item.title}`,
       text: 'More actions', dataset: { key: item.issueId, act: 'more' },
     });
+    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } });
+    const root = el('div', { class: 'row-actions' }, [toggle, panel]);
+    let options = null;
+    const setOpen = (open) => {
+      if (open && !panel.childNodes.length) {
+        options = fillRowActions(panel, toggle, item, listId, optionsExpanded);
+      }
+      root.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      if (!open) options?.setOpen(false);
+    };
+    if (expanded) setOpen(true);
+    toggle.addEventListener('click', () => setOpen(!root.classList.contains('is-open')));
+    root.addEventListener('focusout', (event) => {
+      if (!root.contains(event.relatedTarget)) setOpen(false);
+    });
+    root.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !root.classList.contains('is-open')) return;
+      event.preventDefault();
+      setOpen(false);
+      focusRemovalTarget(toggle, { avoidFilters: true });
+    });
+    return root;
+  }
+
+  function fillRowActions(panel, toggle, item, listId, optionsExpanded) {
     const reader = readerPresentation(item, 'saved');
     const app = Boolean(appLinkFor(item));
     const rating = issueRating(getState(), item.issueId);
@@ -1302,16 +1329,12 @@ export function createReadingView({
       });
       options.wire();
       options.paint(item, choices);
-      options.setOpen(expanded && optionsExpanded);
+      options.setOpen(optionsExpanded);
     }
-    // UX-13 (#830): the commands come in groups set apart by a rule: opening the comic, its place in
-    // the order and its availability, each a group named for assistive technology, then deferral,
-    // then removal last and alone. As nine equal buttons in one grid, Remove carried the weight of
-    // Move up and no availability choice showed which one was in force.
     const group = (name, children, props = {}) => el('div', {
       class: 'ract-group', role: name ? 'group' : null, 'aria-label': name, ...props,
     }, children);
-    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } }, [
+    const groups = [
       group('Open', [
         el('button', {
           type: 'button', class: 'mini',
@@ -1399,25 +1422,9 @@ export function createReadingView({
         el('span', { class: 'mini-icon', 'aria-hidden': 'true', text: '✕' }),
         el('span', { class: 'mini-label', text: 'Remove from list' }),
       ])]),
-    ]);
-    const root = el('div', { class: 'row-actions' }, [toggle, panel]);
-    const setOpen = (open) => {
-      root.classList.toggle('is-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      if (!open) options?.setOpen(false);
-    };
-    setOpen(expanded);
-    toggle.addEventListener('click', () => setOpen(!root.classList.contains('is-open')));
-    root.addEventListener('focusout', (event) => {
-      if (!root.contains(event.relatedTarget)) setOpen(false);
-    });
-    root.addEventListener('keydown', (event) => {
-      if (event.key !== 'Escape' || !root.classList.contains('is-open')) return;
-      event.preventDefault();
-      setOpen(false);
-      focusRemovalTarget(toggle, { avoidFilters: true });
-    });
-    return root;
+    ];
+    panel.append(...groups.filter(Boolean));
+    return options;
   }
 
   function toggleSavedRead(item, isCurrent = () => true) {
@@ -1483,7 +1490,7 @@ export function createReadingView({
       return;
     }
     const note = await askNote({
-      title: `Note on "${held.title}"`,
+      title: `Note on \u201c${held.title}\u201d`,
       body: 'Only you see this. It is saved on this device and travels in your backup file.',
       label: 'Your note about this comic',
       value: getState().notes[held.issueId] || '',

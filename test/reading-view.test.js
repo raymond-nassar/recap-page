@@ -58,6 +58,13 @@ function walk(root, visit) {
   for (const child of root.childNodes ?? []) walk(child, visit);
 }
 
+function openRowActions(h, id) {
+  walk(h.nodes.rows, (node) => {
+    if (node.dataset?.act === 'more' && (id == null || Number(node.dataset.key) === id)
+      && node.getAttribute('aria-expanded') !== 'true') node.fire('click');
+  });
+}
+
 function queryAll(root, selector) {
   const found = [];
   walk(root, (node) => {
@@ -1278,6 +1285,7 @@ test('950 hero options stay current across the former cutoff and follow their li
   let restoreDate = installDate('2026-12-06T23:59:59.999');
   const h = harness({ state });
   const rowOptions = () => {
+    openRowActions(h, 4216);
     let found;
     walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'reading-options') found = entry; });
     return found;
@@ -1356,6 +1364,7 @@ test('950 row offers two verified library destinations even when Read is unavail
     h.view.render();
     let options;
     let open;
+    openRowActions(h, 4216);
     walk(h.nodes.rows, (entry) => {
       if (entry.dataset?.act === 'reading-options') options = entry;
       if (entry.dataset?.act === 'open') open = entry;
@@ -1373,6 +1382,7 @@ test('UX05 reorder announces the persisted comic position and never claims a fai
   try {
     h.view.renderRows();
     const action = (id, act) => {
+      openRowActions(h, id);
       let found;
       walk(h.nodes.rows, (entry) => {
         if (entry.dataset?.key === id && entry.dataset?.act === act) found = entry;
@@ -1397,6 +1407,7 @@ test('rows show no Marvel Unlimited date or choices, and keep a saved override u
     h.state().issues[2].mu = '2000-01-01';
     h.state().overrides[2] = 'unavailable';
     h.view.renderRows();
+    openRowActions(h);
     const texts = [];
     const acts = [];
     walk(h.nodes.rows, (entry) => {
@@ -1429,6 +1440,9 @@ test('UX-13 row commands come in named groups and keep Remove apart and last', (
       return out;
     };
     h.view.renderRows();
+    assert.equal(panel(2).childNodes.length, 0);
+    openRowActions(h, 2);
+    assert.equal(panel(1).childNodes.length, 0);
     const groups = panel(2).childNodes;
     assert.deepEqual(groups.map((group) => [group.role ?? null, group.getAttribute('aria-label') ?? null, acts(group)]), [
       ['group', 'Open', ['open', 'info']],
@@ -1444,8 +1458,7 @@ test('UX-13 row commands come in named groups and keep Remove apart and last', (
     walk(panel(2), (child) => { if (child.dataset?.act === 'remove') remove = child; });
     assert.ok(remove.className.split(' ').includes('mini-danger'), 'Remove keeps its danger treatment');
 
-    // A read row offers no Defer, so its groups close up rather than leaving an empty one. The stub
-    // keeps the null child the app's el() skips, so it is filtered here.
+    openRowActions(h, 1);
     assert.deepEqual(panel(1).childNodes.filter(Boolean).map(acts), [['open', 'info'], ['up', 'down'], ['note', 'rate'], ['remove']]);
   } finally { h.restore(); }
 });
@@ -1642,6 +1655,7 @@ test('453 legacy temporary-link flags do not add captions or change stored rows'
     assert.equal(h.nodes.btnHeroRead.textContent, 'Find on Marvel Comics');
     assert.match(h.nodes.btnHeroRead.attributes['aria-label'], /^Find on Marvel Comics: Marvel Comics website to find .* \(not a single-comic link\)$/);
     assert.notDeepEqual(h.nodes.rows.childNodes, oldRows, 'effective presentation participates in cache key');
+    openRowActions(h);
     const actions = [];
     walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'open') actions.push(entry); });
     assert.ok(actions.length);
@@ -1694,6 +1708,7 @@ test('a saved title-only manual comic has a website action and keeps its checkma
     h.view.render();
     let action;
     let checkmark;
+    openRowActions(h, issueId);
     walk(h.nodes.rows, (entry) => {
       if (entry.dataset?.act === 'open') action = entry;
       if (entry.dataset?.act === 'read') checkmark = entry;
@@ -1846,6 +1861,7 @@ test('441 removing the last issue restores the empty state without deleting the 
     h.view.render();
     assert.equal(h.nodes.allRead.hidden, true);
     let remove;
+    openRowActions(h);
     walk(h.nodes.rows, (entry) => {
       if (entry.dataset?.act === 'remove') remove = entry;
     });
@@ -2204,6 +2220,7 @@ function removalHarness(overrides = {}) {
 }
 
 function removalAction(h, issueId) {
+  openRowActions(h, issueId);
   let found;
   walk(h.nodes.rows, (entry) => {
     if (entry.dataset?.act === 'remove' && Number(entry.dataset.key) === issueId) found = entry;
@@ -2433,6 +2450,7 @@ test('510 Reading deferral, Done, shelf and review agree without false completio
     assert.equal(globalThis.document.activeElement.value, 'deferred');
     assert.deepEqual(h.calls.showView.at(-1), { name: 'read', opts: { push: true, focus: false } });
     const actions = [];
+    openRowActions(h);
     walk(h.nodes.rows, (entry) => { if (entry.dataset?.act === 'defer') actions.push(entry); });
     assert.equal(actions.length, 2);
     actions[0].fire('click');
@@ -3244,6 +3262,7 @@ test('E2.5 a row Skip, navigation and the next Done each leave no Skip offer beh
   const h = removalHarness();
   try {
     let rowSkip;
+    openRowActions(h, 3);
     walk(h.nodes.rows, (entry) => {
       if (entry.dataset?.act === 'defer' && Number(entry.dataset.key) === 3) rowSkip = entry;
     });
