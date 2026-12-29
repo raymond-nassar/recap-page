@@ -42,8 +42,8 @@ Home's **New to comics?** card comes before **Explore** and opens a short starti
 spotlights** and **MCU Prep**, followed by a **Discover more** group for Marvel Ages and Young readers.
 Search is in the navigation
 bar. The existing Setup guide remains on Modern Timeline and the other browse pages.
-Its short introduction keeps the guide optional; **About this starting point** opens the full
-historical explanation.
+On Modern Timeline it waits behind **Earlier stories (optional)**; on the other browse pages a
+short introduction keeps it optional and **About this starting point** opens the full explanation.
 
 The link above a page title opens its immediate parent, such as **Home** or **Library**.
 It replaces the full breadcrumb trail and current title. Android Back follows your history;

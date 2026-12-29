@@ -4717,6 +4717,7 @@ const catalogView = createCatalogView({
       go: $('#catalog-next-go'),
       browse: $('#catalog-next-browse'),
     }),
+    timelineProgress: () => $('#catalog-progress'),
   },
   getState: () => store.state,
   isCurrent: (key) => view === key,

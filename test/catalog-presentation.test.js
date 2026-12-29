@@ -178,6 +178,24 @@ test('Road remains an Era and draws one direct unbadged timeline stop before Sec
   }
 });
 
+test('the current stop leads with You are here and carries only a followed path\'s own count', () => {
+  for (const progress of [null, 'Stop 2 of 5 · 1 of 5 stops complete']) {
+    const body = el('div', { class: 'catalog-card-text' });
+    body.prepend = (node) => body.children.unshift(node);
+    const card = el('article', { class: 'catalog-card', dataset: { story: 'list:here' } });
+    card.setAttribute = (name, value) => { card[name] = value; };
+    card.querySelector = (selector) => (selector === '.catalog-card-text' ? body : null);
+    const root = el('div');
+    root.querySelectorAll = (selector) => (selector === '.catalog-card' ? [card] : []);
+    presentation.paintTimelinePosition(root, {
+      kind: 'current', storyKey: 'list:here', completed: 1, total: 233,
+    }, { visibleStoryKeys: new Set(['list:here']), message: 'You are here.', progress });
+    const [marker] = body.children;
+    assert.deepEqual(descendants(marker).map((node) => node.text).filter(Boolean),
+      ['You are here', ...(progress ? [progress] : [])]);
+  }
+});
+
 test('hidden-position recovery keeps the whole-timeline label and accepts the followed-path Clear filters label', () => {
   for (const showFullLabel of [undefined, 'Clear filters']) {
     const root = el('div');
