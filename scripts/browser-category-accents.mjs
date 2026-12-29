@@ -266,8 +266,20 @@ export const categoryPageHeaders = {
     const forced = await pageHeaders(page);
     t.check('forced colors give every category page header one system color for its top bar and no wash',
       forced.length === 8 && new Set(forced.map(({ edge }) => edge)).size === 1 && forced[0].edge !== 'none'
-      && forced.every(({ wash, tint, channel }) => wash === 'none' && !tint.includes(channel)),
-      JSON.stringify(forced.map(({ key, edge, wash, tint }) => ({ key, edge, wash, tint }))));
+      && forced.every(({ wash }) => wash === 'none'),
+      JSON.stringify(forced.map(({ key, edge, wash }) => ({ key, edge, wash }))));
+    // Forced colors repaint every background with the system color before it can be read, so the
+    // tint would look absent whether or not the stylesheet removes it. Opting the headers out of that
+    // repaint exposes the author's forced-colors rule, which must leave no tint at all.
+    await page.evaluate(() => {
+      const style = document.createElement('style');
+      style.textContent = '[id^="view-"] > .head { forced-color-adjust: none !important; }';
+      document.head.append(style);
+    });
+    const authored = await pageHeaders(page);
+    t.check('forced colors: the stylesheet itself removes each category header\'s tint',
+      authored.length === 8 && authored.every(({ tint }) => tint === 'rgba(0, 0, 0, 0)'),
+      JSON.stringify(authored.map(({ key, tint }) => [key, tint])));
     await open(page, { width: 1280 });
   },
 };
