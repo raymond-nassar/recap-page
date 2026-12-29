@@ -18000,6 +18000,10 @@ SCENARIOS.push({
       const expected = reopened.captureRestore();
       const undo = await reopened.restorePrepared(expected.snapshot, expected, true);
       const exact = JSON.stringify(reopened.state.issues) === JSON.stringify(JSON.parse(before).issues);
+      // One more restore makes the large library itself the saved copy, so the deletion below takes
+      // that copy's comic details too. Without its read marks it differs from the library beside
+      // it, so a disabled Restore can only come from the copy being unreadable.
+      const again = await reopened.restorePrepared(JSON.stringify({ ...JSON.parse(before), read: {} }), reopened.captureRestore());
       const raw = localStorage.getItem(KEY);
       await new Promise((resolve, reject) => {
         const deletion = indexedDB.deleteDatabase('mrt-saved-details-v1');
@@ -18007,7 +18011,7 @@ SCENARIOS.push({
         deletion.onerror = () => reject(deletion.error);
         deletion.onblocked = () => reject(new Error('Details database still open'));
       });
-      return { restored: restored.ok, undo: undo.ok, kept: expected.snapshot === before, exact, raw };
+      return { restored: restored.ok, undo: undo.ok, kept: expected.snapshot === before, exact, raw, again: again.ok };
     });
     t.check('a large saved copy survives closure of the original store and restores every saved comic',
       result.restored && result.undo && result.kept && result.exact);
@@ -18054,6 +18058,11 @@ SCENARIOS.push({
         kept: localStorage.getItem('mrt.state.v2') === prior,
         downloaded: file?.text === prior,
         snapshot: localStorage.getItem('mrt.state.prerestore'),
+        copyLine: document.querySelector('#restore-copy-summary').textContent,
+        copyShown: !document.querySelector('#btn-undo-restore').hidden,
+        copyRestoreOff: document.querySelector('#btn-undo-restore').disabled,
+        copyDownload: !document.querySelector('#btn-export-restore-copy').hidden
+          && !document.querySelector('#btn-export-restore-copy').disabled,
       };
     }, result.raw);
     const shown = JSON.stringify({ ...lost, snapshot: undefined });
@@ -18061,6 +18070,9 @@ SCENARIOS.push({
       lost.banner && !lost.paused && lost.why === "Your library's comic details are missing from this browser, and reopening won't bring them back. Restore a backup in Backup & settings, or start fresh.", shown);
     t.check('the library left behind stays in place, downloads byte for byte and still refuses an empty file export',
       lost.kept && lost.downloaded && lost.exportOff, shown);
+    t.check('a saved copy whose comic details are gone says only why, with Restore disabled and Download still offered',
+      result.again && lost.copyLine === "This saved copy's comic details are missing, so it can't be restored."
+        && lost.copyShown && lost.copyRestoreOff && lost.copyDownload, shown);
     const entry = ACTUAL_CATALOG.lists.find((list) => list.id === 'house-of-m');
     const backup = await page.evaluate(async ({ id, name, description, file }) => {
       const model = await import('./js/lib/model.js');

@@ -1169,6 +1169,7 @@ export class Store {
       const state = checked.state;
       this.snapshotSummary = {
         raw: snapshot,
+        restorable: checked.ok,
         text: checked.ok
           ? `${state.listOrder.length} lists, ${Object.keys(state.issues).length} comics and ${Object.keys(state.read).length} read marks.`
           : this.storage.lost?.(PRERESTORE_KEY) === snapshot ? SNAPSHOT_DETAILS_LOST
@@ -1178,6 +1179,7 @@ export class Store {
     const undo = !this.blocked && this.undoSnapshot === snapshot;
     return {
       ...captured, available: true, kind: undo ? 'undo' : 'copy',
+      ...(this.snapshotSummary.restorable ? {} : { unrestorable: true }),
       edited: undo && main !== this.undoMain, identical: sameReaderCopy(main, snapshot),
       summary: this.snapshotSummary.text,
     };

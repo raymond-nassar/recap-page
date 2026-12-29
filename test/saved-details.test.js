@@ -489,6 +489,7 @@ test('a saved copy whose comic details are gone no longer blocks restoring a bac
   assert.equal(expected.ok, true, expected.errors?.join(' '));
   assert.equal(expected.snapshot, snapshot, 'the lost copy reads as its stored bytes');
   assert.equal(store.restoreOffer().summary, "This saved copy's comic details are missing, so it can't be restored.");
+  assert.equal(store.restoreOffer().unrestorable, true);
   const result = await store.restorePrepared(JSON.stringify(exportBackup(library(3, 'Backup'))), expected);
   assert.equal(result.ok, true, result.errors?.join(' '));
   assert.deepEqual(JSON.parse(store.storage.getItem(KEY)).listOrder, ['backup']);

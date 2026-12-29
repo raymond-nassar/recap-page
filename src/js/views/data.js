@@ -205,16 +205,20 @@ export function createDataView({
     const nodes = elements();
     const offer = getRestoreOffer();
     nodes.undoRestore.hidden = !offer.available;
-    nodes.undoRestore.disabled = restoring || !!offer.identical;
+    // A copy this version cannot read is withdrawn here rather than refused after its question. The
+    // summary that names why is the whole line: followed by the sentences for a copy that restores,
+    // it said the copy could not be restored and then what restoring it would replace.
+    nodes.undoRestore.disabled = restoring || !!offer.identical || !!offer.unrestorable;
     nodes.undoRestore.textContent = offer.kind === 'undo' ? 'Undo last restore' : 'Restore saved reading-data copy';
     if (nodes.restoreCopySummary) {
       nodes.restoreCopySummary.textContent = !offer.ok ? offer.errors.join(' ')
         : !offer.available ? 'No saved reading-data copy is available.'
-          : `${offer.summary} ${offer.kind === 'undo'
-            ? `This is your reading data from before the last restore in ${isIos ? 'this app' : 'this tab'}.`
-            : 'Direction is not recorded for this retained copy. Restoring it replaces your current reading data.'}`
-            + (offer.edited ? ' Reading data has changed since that restore; Undo would replace those edits.' : '')
-            + (offer.identical ? ' This copy already matches your saved data.' : '');
+          : offer.unrestorable ? offer.summary
+            : `${offer.summary} ${offer.kind === 'undo'
+              ? `This is your reading data from before the last restore in ${isIos ? 'this app' : 'this tab'}.`
+              : 'Direction is not recorded for this retained copy. Restoring it replaces your current reading data.'}`
+              + (offer.edited ? ' Reading data has changed since that restore; Undo would replace those edits.' : '')
+              + (offer.identical ? ' This copy already matches your saved data.' : '');
     }
     if (nodes.btnExportRestoreCopy) {
       nodes.btnExportRestoreCopy.hidden = !offer.available;

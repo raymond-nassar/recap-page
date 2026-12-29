@@ -1984,13 +1984,13 @@
     "fp": "7362f2fdd079e04b",
     "head": "if (store.lastUpdateOk) announce(msg);"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1186-1322|0": {
-    "anchor": "src/js/storage.js:1186-1322",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1188-1324|0": {
+    "anchor": "src/js/storage.js:1188-1324",
     "fp": "fc466a555f7bfc47",
     "head": "async restorePrepared(rawJson, expected, recovering = false) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1428-1438|0": {
-    "anchor": "src/js/storage.js:1428-1438",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/storage.js:1430-1440|0": {
+    "anchor": "src/js/storage.js:1430-1440",
     "fp": "9592a0355b1daf0b",
     "head": "// A successful restore is a deliberate overwrite, so it also clears the block."
   },
@@ -2294,18 +2294,18 @@
     "fp": "c87adbea67ccb312",
     "head": "askAgain() {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1459-1477|0": {
-    "anchor": "src/js/storage.js:1459-1477",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1461-1479|0": {
+    "anchor": "src/js/storage.js:1461-1479",
     "fp": "2622b3e4ec196631",
     "head": "rewindSnapshot(held, written) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1479-1496|0": {
-    "anchor": "src/js/storage.js:1479-1496",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-prerestore|src/js/storage.js:1481-1498|0": {
+    "anchor": "src/js/storage.js:1481-1498",
     "fp": "a2ad781c4215c805",
     "head": "undoRestore(expected) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-restore-tmp|src/js/storage.js:1307-1323|0": {
-    "anchor": "src/js/storage.js:1307-1323",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-restore-tmp|src/js/storage.js:1309-1325|0": {
+    "anchor": "src/js/storage.js:1309-1325",
     "fp": "eb720b40e6afb55a",
     "head": "if (isIosApp()) {"
   },
@@ -2369,13 +2369,13 @@
     "fp": "85bf581749dfdb4a",
     "head": "removeRetiredDeviceKeys(globalThis.localStorage);"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1566-1575|0": {
-    "anchor": "src/js/storage.js:1566-1575",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1568-1577|0": {
+    "anchor": "src/js/storage.js:1568-1577",
     "fp": "11e555e0eea228a3",
     "head": "export const SETTINGS_KEY = 'mrt.settings';"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1587|0": {
-    "anchor": "src/js/storage.js:1587",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives|src/js/storage.js:1589|0": {
+    "anchor": "src/js/storage.js:1589",
     "fp": "fe8260d14210eff2",
     "head": "export const LIBRARY_LINKS_KEY = 'mrt.library-links.v1';"
   },
@@ -6699,8 +6699,8 @@
     "fp": "f9313994893928f8",
     "head": "function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null, { passive = false }"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/data.js:401-429|0": {
-    "anchor": "src/js/views/data.js:401-429",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/data.js:405-433|0": {
+    "anchor": "src/js/views/data.js:405-433",
     "fp": "06c78cd096a333e4",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
