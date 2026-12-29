@@ -466,6 +466,16 @@ export const readingCardPoster = {
         }
         t.check(`${name}: the card leaves the Unlimited record to Comic details and shows no position`,
           !/Unlimited|Position/.test(seen.facts), seen.facts);
+        if (width === 1280 && !text) {
+          // The cover link carries an address, so without its own rule the browser underlined the
+          // stand-in's series name, initials and number, drawing a black slab under each initial.
+          const cover = await page.evaluate(() => {
+            const link = document.querySelector('#hero-cover-link');
+            return { href: link.hasAttribute('href'), line: getComputedStyle(link).textDecorationLine };
+          });
+          t.check(`${name}: the cover link draws no underline across the cover art`,
+            cover.href && cover.line === 'none', JSON.stringify(cover));
+        }
         await undo();
       }
     }

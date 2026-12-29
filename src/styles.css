@@ -3580,7 +3580,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    shows it is a link only on hover, so the card does not read as a page of underlined text. */
 .hero-title-link { color: inherit; text-decoration: none; }
 .hero-title-link[href]:hover { text-decoration: underline; text-underline-offset: .12em; }
-.hero-cover-link { display: block; color: inherit; }
+.hero-cover-link { display: block; color: inherit; text-decoration: none; }
 .hero-cover-link[href] { cursor: pointer; }
 /* `.ring` sets a display, which beats the hidden attribute, and the ring stays hidden while the
    comic panel carries the count: in Edge the progress-glance check spoke "3 of 12 read" twice. */
