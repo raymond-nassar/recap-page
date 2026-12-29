@@ -148,6 +148,12 @@ export const issueRatings = {
       };
     });
     await page.setViewport({ width: 390, height: 844 });
+    await page.$$eval('#rows .row-actions-toggle', (buttons) => {
+      for (const button of buttons) {
+        button.click();
+        button.click();
+      }
+    });
     const phone = await phoneRows();
     t.check('on a phone, saved notes and ratings stay in the row and only the empty prompts move to More actions',
       phone.notedRow && !phone.unratedRow && phone.ratedRow && !phone.emptyNoteRow

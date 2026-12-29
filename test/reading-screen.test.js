@@ -28,9 +28,8 @@ test('responsive read boxes allocate real nonoverlapping row space', () => {
   const tokens = rootTokens(css);
   assert.equal(tokens.get('--target-min'), '24px');
   assert.equal(tokens.get('--target'), '44px');
-  assert.match(css, /\.cb \{[^}]*width: var\(--target-min\); height: var\(--target-min\)/);
+  assert.match(css, /\.cb \{[^}]*width: var\(--target\); height: var\(--target\)/);
   assert.match(css, /grid-template-columns: var\(--target\) 44px minmax\(0, 1fr\) auto/);
-  assert.match(css, /\.row \.cb \{ width: var\(--target\); height: var\(--target\); \}/);
 });
 
 test('narrow hero prose and idle list commands use their available width', () => {
@@ -230,7 +229,7 @@ test('UX-05 Done is named by its visible label and carries no repeated descripti
   const cta = html.match(/<div class="cta" id="hero-primary-actions"[^>]*>[\s\S]*?<\/div>/)[0];
   const done = cta.match(/(<button[^>]*id="btn-hero-done"[^>]*>)([\s\S]*?)<\/button>/);
   assert.ok(done, 'Done is gone from the hero command group');
-  assert.equal(done[2].trim(), 'Mark read and go next', 'the visible label changed');
+  assert.equal(done[2].trim(), 'Mark read', 'the visible label changed');
   assert.doesNotMatch(done[1], /aria-describedby/, 'Done still points at a description');
   assert.doesNotMatch(html, /id="hero-done-help"/, 'the hidden description is still in the page');
   assert.ok(done[1].includes('data-tooltip="Keyboard shortcut: D"'), 'the visual tooltip changed');

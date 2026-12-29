@@ -30,7 +30,7 @@
 // Modern Timeline contract is the exception: its boundary and aggregate assertions intentionally
 // run against the checked-in snapshot because the exact first entry and totals are the contract.
 
-import { retiredReaderHelp, retiredManualLink, legacyReaderBackup, dismissClosureNotice } from './browser-marvel-interim.mjs';
+import { retiredReaderHelp, retiredManualLink, legacyReaderBackup, homeWithoutReadingNotice } from './browser-marvel-interim.mjs';
 import { createStaticServer, DEFAULT_PORT, HOST } from '../server.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { constants, homedir } from 'node:os';
@@ -47,7 +47,7 @@ import {
   availablePublishingCategories, catalogEntries, eraSections, parseCatalog, publishingAgeGroups,
   shelfSections, firstSentence, updatedLabel, modernTimelineFeaturedCard,
   publishingCategoryStories, resolveReadingPaths, storyYear,
-  STORY_TYPES, timelineDrawOrder,
+  timelineDrawOrder,
 } from '../src/js/lib/catalog.js';
 import { parseColour, ratio } from './check-palette.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -917,7 +917,7 @@ const MUTATIONS = [
     // 23ms after load in seven of eight runs and replaced every tile, so the scenario caught the
     // paragraph only in the run where load came last (#888).
     rewriteHome: (source) => source.replace(
-      "el('span', { class: 'home-path-count', text: count }),",
+      "el('span', { class: 'home-path-label' }, [label]),",
       "$&\n        el('p', { class: 'home-path-explanation', text: 'Use this route when you want the stories arranged around publication milestones.' }),",
     ),
   },
@@ -2300,9 +2300,9 @@ const SCENARIOS = [
     },
   },
   {
-    id: 'notice-dismissal',
-    title: 'Home notice dismisses locally with version, failure and keyboard safety',
-    run: (page, t) => dismissClosureNotice(page, t, { seedFixtureState, click, savedStateDifference }),
+    id: 'home-reading-notice',
+    title: 'Home shows no reading link notice, and About keeps its sentence',
+    run: (page, t) => homeWithoutReadingNotice(page, t, { seedFixtureState }),
   },
   {
     id: 'home-updates',
@@ -4251,28 +4251,30 @@ const SCENARIOS = [
         context.heading === 'Recap Page' && context.explanatoryLines === 0,
         JSON.stringify(context));
       t.check('the discovery tiers use concise action headings',
-        JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover More']),
+        JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover more']),
         JSON.stringify(context.sectionHeadings));
-      // #1617: MCU Prep moved from Discover More into Explore, once, with its own words and count.
-      t.check('the four Explore paths carry compact labels and content counts',
+      // #1617: MCU Prep moved from Discover More into Explore, once, with its own words. Owner,
+      // 2026-12-28: no card shows a count; the category page shows it beside the lists.
+      t.check('the four Explore paths carry compact titles and labels and no counts',
         JSON.stringify(context.paths) === JSON.stringify([
-          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline', count: '14 Reading Lists' },
-          { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages', count: '16 Reading Lists' },
-          { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
-          { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
+          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline' },
+          { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages' },
+          { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights' },
+          { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep' },
         ]),
         JSON.stringify(context.paths));
       t.check('the shared Marvel Ages gateway replaces peer age tiles',
         JSON.stringify(context.secondary) === JSON.stringify([
-          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
-          { key: 'young-readers', label: 'Stories for kids', title: 'Young readers', count: '1 Reading List' }, { key: 'universes', label: 'Browse realities', title: 'Universes', count: '31 universes' },
-          { key: 'creators', label: 'Browse by creator', title: 'Creators', count: '2 Reading Lists' },
+          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres' },
+          { key: 'young-readers', label: 'Stories for kids', title: 'Young readers' }, { key: 'universes', label: 'Browse realities', title: 'Universes' },
+          { key: 'creators', label: 'Browse by creator', title: 'Creators' },
         ]),
         JSON.stringify(context.secondary));
-      t.check('the primary paths remain equal choices on one desktop row',
+      t.check('on a desktop the Modern Timeline leads its own row and the other three are equal choices beneath it',
         context.tops.length === 4
-        && new Set(context.tops).size === 1
-        && Math.max(...context.heights) - Math.min(...context.heights) <= 1,
+        && context.tops[1] > context.tops[0]
+        && new Set(context.tops.slice(1)).size === 1
+        && Math.max(...context.heights.slice(1)) - Math.min(...context.heights.slice(1)) <= 1,
         JSON.stringify({ tops: context.tops, heights: context.heights }));
       t.check('the secondary paths remain equal height when labels wrap',
         context.secondaryHeights.length > 1
@@ -4292,8 +4294,9 @@ const SCENARIOS = [
           && Math.max(...cards.map(({ height }) => height)) - Math.min(...cards.map(({ height }) => height)) <= 1,
           JSON.stringify(cards));
       }
-      // #1617: Explore holds four cards, so it shows them four across, two by two or in one column,
-      // and never leaves one alone on a row (#1536). At 640px doubled text leaves too little room for two.
+      // #1617: Explore holds four cards, so it shows them two by two or in one column and never leaves one
+      // alone on a row (#1536), except where the four-across room lets the Modern Timeline lead its own
+      // full row above the other three (owner, 2026-12-28). At 640px doubled text leaves too little room for two.
       for (const width of [1440, 1280, 1024, 640, 620]) {
         for (const text of ['100%', '200%']) {
           await page.setViewport({ width, height: 900 });
@@ -4308,7 +4311,7 @@ const SCENARIOS = [
             return [...counts.values()];
           });
           const expected = width <= 620 || (width === 640 && text === '200%') ? [1, 1, 1, 1]
-            : width >= 1280 && text === '100%' ? [4] : [2, 2];
+            : width >= 1280 && text === '100%' ? [1, 3] : [2, 2];
           t.check(`${width}px at ${text} text: Explore lays its four cards out in rows of ${JSON.stringify(expected)}`,
             JSON.stringify(rows) === JSON.stringify(expected), JSON.stringify(rows));
         }
@@ -4387,7 +4390,8 @@ const SCENARIOS = [
       }, chosenTheme);
 
       // #873: each category's icon is its card's emblem, clearly larger than the 1.45rem glyph it
-      // replaces and at the card's top right, with the eyebrow, title, count and arrow beneath it.
+      // replaces and at the card's top right, with the title, label and arrow beneath it. Four across,
+      // the Modern Timeline leads its own row with the icon at its left instead (owner, 2026-12-28).
       // Held at every width and text size the Issue names, on Home's one gateway, in both themes and
       // forced colors: nothing overlaps, no line leaves the card's content box, and the page never
       // scrolls sideways.
@@ -4410,7 +4414,8 @@ const SCENARIOS = [
               top: outer.top + parseFloat(style.borderTopWidth) + parseFloat(style.paddingTop),
               bottom: outer.bottom - parseFloat(style.borderBottomWidth) - parseFloat(style.paddingBottom),
             };
-            const marks = Object.fromEntries(['icon', 'label', 'title', 'count', 'arrow']
+            const lead = style.gridTemplateAreas.includes('"icon title arrow"');
+            const marks = Object.fromEntries(['icon', 'label', 'title', 'arrow']
               .map((role) => [role, box(card.querySelector(`.home-path-${role}`))]));
             const overlaps = [];
             const roles = Object.keys(marks);
@@ -4418,7 +4423,7 @@ const SCENARIOS = [
               if (meets(marks[one], marks[other])) overlaps.push(`${one}/${other}`);
             }));
             const clipped = [];
-            for (const role of ['label', 'title', 'count']) {
+            for (const role of ['label', 'title']) {
               const range = document.createRange();
               range.selectNodeContents(card.querySelector(`.home-path-${role}`));
               for (const line of range.getClientRects()) {
@@ -4427,12 +4432,17 @@ const SCENARIOS = [
               }
             }
             return {
-              key: card.dataset.category,
+              key: card.dataset.category, lead,
               symbol: card.querySelector('.home-path-icon use')?.getAttribute('href'),
               icon: marks.icon, arrow: marks.arrow, content,
-              topRight: Math.abs(marks.icon.right - content.right) <= 1 && marks.icon.top <= content.top + 1
-                && marks.icon.left >= (outer.left + outer.right) / 2,
-              above: ['label', 'title', 'count'].every((role) => marks.icon.bottom <= marks[role].top + 0.5),
+              topRight: lead
+                ? card.dataset.category === 'timeline' && Math.abs(marks.icon.left - content.left) <= 1
+                : Math.abs(marks.icon.right - content.right) <= 1 && marks.icon.top <= content.top + 1
+                  && marks.icon.left >= (outer.left + outer.right) / 2,
+              above: lead
+                ? ['label', 'title'].every((role) => marks.icon.right <= marks[role].left + 0.5)
+                : ['label', 'title'].every((role) => marks.icon.bottom <= marks[role].top + 0.5),
+              noCount: card.querySelector('.home-path-count') === null,
               arrowRight: Math.abs(marks.arrow.right - content.right) <= 1 && marks.arrow.bottom <= content.bottom + 1,
               overlaps, clipped,
             };
@@ -4461,7 +4471,7 @@ const SCENARIOS = [
               await settleLayout();
               const { overflow, root, cards } = await emblems(view, secondaryOnly);
               const scale = root / 16;
-              const wrong = cards.filter((card) => !card.topRight || !card.above || !card.arrowRight
+              const wrong = cards.filter((card) => !card.topRight || !card.above || !card.arrowRight || !card.noCount
                 || card.icon.width < 40 * scale || card.icon.height < 40 * scale
                 || card.overlaps.length || card.clipped.length);
               if (overflow || cards.length !== cardCount || new Set(cards.map(({ symbol }) => symbol)).size !== cardCount
@@ -5802,6 +5812,7 @@ const SCENARIOS = [
       const gapActions = await page.$$eval('#rows .row', (nodes) => nodes
         .filter((node) => Number(node.querySelector('.rt')?.dataset.issueId) < 0)
         .map((node) => {
+          node.querySelector('.row-actions-toggle').click();
           const button = node.querySelector('.ract button[data-act="open"]:not([hidden])');
           return {
             position: nodes.indexOf(node) + 1,
@@ -6141,7 +6152,7 @@ const SCENARIOS = [
         };
       });
       t.check('at 390 pixels Modern Timeline and bottom-bar Search are visible without opening Navigation',
-        intermediate.browseName.includes('Recommended start here. Modern Timeline.')
+        intermediate.browseName.includes('Modern Timeline. Recommended start here.')
         && intermediate.addName === 'Search'
         && [intermediate.browse, intermediate.add].every((rect) => rect
           && rect.top >= 0 && rect.bottom <= 844 && rect.left >= 0 && rect.right <= 390
@@ -6362,23 +6373,23 @@ const SCENARIOS = [
       });
       await open(page, '/?catalog=actual#/home');
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]', { timeout: 15000 });
+      // Owner, 2026-12-28: Home cards show no count; the Timeline page counts its own lists.
       const home = await page.evaluate(() => ({
         recommendation: !!document.querySelector('#home-recommended'),
-        homeCount: document.querySelector(
-          '#home-primary-paths [data-category="timeline"] .home-path-count',
-        )?.textContent.trim() ?? '',
+        homeName: document.querySelector('#home-primary-paths [data-category="timeline"]')?.getAttribute('aria-label') ?? '',
+        homeCount: document.querySelector('#home-primary-paths [data-category="timeline"] .home-path-count') !== null,
       }));
       await page.evaluate(() => { location.hash = '#/browse'; });
       await page.waitForFunction(() => document.querySelector('#view-home')?.hidden === false);
-      const browseCount = await page.$eval(
-        '#view-home [data-primary-paths] [data-category="timeline"] .home-path-count',
-        (node) => node.textContent.trim(),
+      const browseName = await page.$eval(
+        '#view-home [data-primary-paths] [data-category="timeline"]',
+        (node) => node.getAttribute('aria-label'),
       );
-      t.check(`Home omits Setup guidance and counts ${timelineCount} Reading Lists, also through the Browse address`,
-        !home.recommendation
-        && home.homeCount === `${timelineCount} Reading Lists`
-        && browseCount === `${timelineCount} Reading Lists`,
-        JSON.stringify({ ...home, browseCount }));
+      t.check(`Home omits Setup guidance and its Modern Timeline card shows no count of the ${timelineCount} Reading Lists, also through the Browse address`,
+        !home.recommendation && !home.homeCount
+        && home.homeName === 'Modern Timeline. Recommended start here.'
+        && browseName === home.homeName,
+        JSON.stringify({ ...home, browseName }));
       await open(page, '/?catalog=actual#/home');
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]', { timeout: 15000 });
       await page.focus('#home-primary-paths [data-category="timeline"]');
@@ -9989,6 +10000,25 @@ const SCENARIOS = [
       await page.waitForFunction(() => document.querySelector('#restore-report').textContent.includes('Saved reading-data copy restored'));
       t.check('explicit saved-copy restoration deliberately recovers the two-list replacement',
         (await readState(page)).listOrder.length === 2 && !!(await readState(page)).lists.intervening);
+      const prior = await page.evaluate(() => {
+        const write = Storage.prototype.setItem;
+        let snapshots = 0;
+        Storage.prototype.setItem = function (key, text) {
+          if (key === 'mrt.state.v2' || (key === 'mrt.state.prerestore' && ++snapshots > 1)) {
+            throw new DOMException('Injected refusal', 'QuotaExceededError');
+          }
+          write.call(this, key, text);
+        };
+        return localStorage.getItem('mrt.state.prerestore');
+      });
+      await pick();
+      await click(page, '#ask-ok');
+      await page.waitForFunction(() => !document.querySelector('#restore-file').disabled);
+      t.check('if both restore and repair fail, the earlier copy is immediately offered for download',
+        await page.evaluate((expected) => {
+          const button = document.querySelector('#salvage-list [data-act="download"]');
+          return !!expected && !!button && localStorage.getItem(button.dataset.key) === expected;
+        }, prior));
     },
   },
   {
@@ -10093,6 +10123,24 @@ const SCENARIOS = [
         await page.evaluate(() => document.activeElement.id === 'restore-file'
           && document.activeElement.getAttribute('aria-invalid') === 'true'
           && document.activeElement.getAttribute('aria-describedby').includes('restore-report')));
+      const oversized = await page.evaluate(async () => {
+        const { setDownloadHandler, browserDownload } = await import('./js/lib/download.js');
+        const ActualBlob = window.Blob;
+        let downloads = 0;
+        try {
+          // Exercise both the indented and compact size checks without a 25 MB library in every run.
+          window.Blob = class extends ActualBlob { get size() { return 25 * 1024 * 1024; } };
+          setDownloadHandler(() => { downloads += 1; return false; });
+          document.querySelector('#btn-export-json').click();
+          return { downloads, message: document.querySelector('#restore-report').textContent };
+        } finally {
+          window.Blob = ActualBlob;
+          setDownloadHandler(browserDownload);
+        }
+      });
+      t.check('an oversized reading backup explains the refusal without starting a download',
+        oversized.downloads === 0 && oversized.message === 'This backup is too large to restore. No file was downloaded.',
+        JSON.stringify(oversized));
       await page.evaluate(() => localStorage.setItem('mrt.list-history.v1', 'unreadable history fixture'));
       await page.reload({ waitUntil: 'load' });
       await page.waitForSelector('#view-data:not([hidden])');
@@ -10785,19 +10833,13 @@ const SCENARIOS = [
       t.check('carrying the website destination rather than the recorded Unlimited book', websiteOnly(native), url);
       t.check('and opened without handing over a window reference', (opened[0]?.features ?? '').includes('noopener'), opened[0]?.features);
 
-      // S3 (owner, 2026-12-12): the first Read that hands a comic over retires the Read notice, under the
-      // close button's own key and identity. It stays put during the press and is gone on return.
-      const noticeAfter = await page.evaluate((key) => ({
-        stored: localStorage.getItem(key),
-        stillShown: !document.querySelector('#reader-closure-notice').hidden,
-      }), noticeKey);
-      await page.evaluate(() => dispatchEvent(new Event('focus')));
-      const noticeReturned = await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden);
-      t.check('the first Read remembers the Read notice as seen, leaving it in place until the reader returns',
-        noticeBefore === null && noticeAfter.stored === 'marvel-comics-app-viewer' && noticeAfter.stillShown && noticeReturned,
-        JSON.stringify({ noticeBefore, noticeAfter, noticeReturned }));
+      // Owner, 2026-12-28: Home no longer carries the reading link notice, so a Read writes no dismissal.
+      const noticeAfter = await page.evaluate((key) => localStorage.getItem(key), noticeKey);
+      t.check('the first Read leaves the retired notice dismissal unwritten',
+        noticeBefore === null && noticeAfter === null, JSON.stringify({ noticeBefore, noticeAfter }));
 
       // The second issue has no digitalId. It must still open synchronously, the same way.
+      await revealReadingControl(page, 'button.mini[data-act="open"][data-key="900002"]');
       await page.evaluate(() => {
         window.__opened = [];
         const btn = document.querySelector('button.mini[data-act="open"][data-key="900002"]');
@@ -12933,6 +12975,12 @@ const SCENARIOS = [
         link.click();
       });
       await page.waitForSelector('#view-issue:not([hidden]) #issue-focus-card:not([hidden])');
+      for (const width of [390, 1280]) {
+        await page.setViewport({ width, height: 900 });
+        const rect = await page.$eval('#view-issue .breadcrumb a', (link) => link.getBoundingClientRect().toJSON());
+        t.check(`${width}: Home in the comic breadcrumb has a full touch target`,
+          rect.width >= 44 && rect.height >= 44, JSON.stringify(rect));
+      }
       const focused = await page.evaluate(() => ({
         hash: location.hash,
         title: document.querySelector('#issue-focus-h')?.textContent.trim(),
@@ -13502,7 +13550,7 @@ const SCENARIOS = [
       t.check('an empty list offers Search without filters or no-match controls',
         initial.fullHidden && initial.filtersHidden && !initial.noMatch
         && await page.$eval('#btn-empty-add', (button) => button.checkVisibility()
-          && button.textContent.trim() === 'Search' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
+          && button.textContent.trim() === 'Search for comics' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
 
       await click(page, '.brand[data-view="home"]');
       const homeEmpty = await page.evaluate(() => ({
@@ -13585,6 +13633,7 @@ const SCENARIOS = [
       await openFullOrder(page);
       for (const id of ids) {
         const selector = `#rows button[data-act="remove"][data-key="${id}"]`;
+        await revealReadingControl(page, selector);
         await page.focus(selector);
         await click(page, selector);
       }
@@ -14424,8 +14473,8 @@ const SCENARIOS = [
       t.check('Home leads to no retired page, and Young readers holds the place its card had',
         homeEntry.retired === 0
         && homeEntry.secondary.join('|') === 'genres|young-readers|universes|creators'
-        && homeEntry.title === 'Young readers' && homeEntry.count === '1 Reading List'
-        && homeEntry.label === 'Stories for kids. Young readers. 1 Reading List.',
+        && homeEntry.title === 'Young readers' && homeEntry.count === undefined
+        && homeEntry.label === 'Young readers. Stories for kids.',
         JSON.stringify(homeEntry));
       await page.focus('#view-home [data-category="young-readers"]');
       await page.keyboard.press('Enter');
@@ -14789,7 +14838,7 @@ const SCENARIOS = [
         reference.wrap.join('/') === '24/32/48/32'
         && reference.rail.join('/') === '12/12/16/12'
         && reference.row.gap === 12
-        && reference.row.padding.join('/') === '8/8/8/8'
+        && reference.row.padding.join('/') === '4/8/4/8'
         && reference.button.join('/') === '12/24/12/24'
         && reference.card.join('/') === '16/16/16/16',
         JSON.stringify(reference));
@@ -18018,6 +18067,216 @@ SCENARIOS.push({
 });
 
 SCENARIOS.push({
+  id: 'large-library-offline',
+  title: 'a library larger than local storage reopens with exact saved details after clearing the response cache',
+  async run(page, t) {
+    const orders = [...ACTUAL_CATALOG.lists].sort((a, b) => b.count - a.count).slice(0, 25);
+    await open(page, '/#/data');
+    const measured = await page.evaluate(async (orders) => {
+      const model = await import('./js/lib/model.js');
+      const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+      const { Store, KEY } = await import('./js/storage.js');
+      const { captureCompleteBackup } = await import('./js/lib/completeBackup.js');
+      const { ResponseCache } = await import('./js/cache.js');
+      let state = model.createEmptyState();
+      for (const { id, name, description, file } of orders) {
+        const order = await (await fetch(`./data/${file}`)).json();
+        state = model.createList(state, { name, id, catalogId: id, description });
+        state = model.addIssuesToList(state, id, order.items.map((item) => ({ ...item, source: 'curated' }))).state;
+      }
+      const storage = createReadingStorage(localStorage);
+      const store = new Store({ storage });
+      store.load();
+      const initial = await store.updatePrepared(() => state);
+      if (!initial.ok) throw new Error(initial.error);
+      const first = state.lists[orders[0].id].itemIds[0];
+      const started = performance.now();
+      store.update((s) => model.markRead(s, first, true, 1234));
+      const elapsed = performance.now() - started;
+      if (!store.lastUpdateOk) throw new Error(store.lastError);
+      const captured = await captureCompleteBackup({ storage });
+      const reader = captured.backup.components.reader;
+      const old = new Store({ storage: localStorage });
+      old.load();
+      const cleared = await new ResponseCache({ baseUrl: 'https://example.test' }).clear();
+      localStorage.setItem('mrt.settings', JSON.stringify({ covers: false }));
+      return {
+        first, title: state.issues[first].title, chars: localStorage.getItem(KEY).length,
+        bytes: new Blob([captured.text]).size, exact: JSON.stringify(reader.issues) === JSON.stringify(state.issues),
+        count: Object.keys(reader.issues).length, elapsed, cleared, downgradeBlocked: old.blocked,
+      };
+    }, orders);
+    t.check('25 orders exceed the old file and storage limits but still have complete portable details',
+      measured.exact && measured.bytes > 8 * 1024 * 1024 && measured.chars < 1024 * 1024
+        && measured.downgradeBlocked && measured.cleared, JSON.stringify(measured));
+    await openFresh(page, `/#/read/${orders[0].id}`);
+    await page.waitForSelector('#view-read:not([hidden])');
+    await page.setViewport({ width: 390, height: 844 });
+    await page.emulateCPUThrottling(4);
+    const rows = await page.evaluate(async (first) => {
+      const start = performance.now();
+      document.querySelector('#full').open = true;
+      await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      return {
+        ms: performance.now() - start, count: document.querySelectorAll('#rows .row').length,
+        nodes: document.querySelectorAll('#rows *').length, unused: document.querySelectorAll('#rows .ract *').length,
+        title: document.querySelector(`#rows .rt[data-issue-id="${first}"]`)?.textContent.trim(),
+        read: JSON.parse(localStorage.getItem('mrt.state.v2')).read[first],
+      };
+    }, measured.first);
+    await page.emulateCPUThrottling(1);
+    t.check('the longest order exposes all titles without the closed action contents, preserving the checkmark',
+      rows.count === orders[0].count && rows.unused === 0 && rows.title === measured.title && rows.read === 1234,
+      JSON.stringify(rows));
+    console.log('Large library:', JSON.stringify({ ...measured, rows }));
+    const result = await page.evaluate(async () => {
+      const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+      const { Store, KEY } = await import('./js/storage.js');
+      const { exportBackup, createEmptyState } = await import('./js/lib/model.js');
+      const storage = createReadingStorage(localStorage);
+      await storage.open();
+      const store = new Store({ storage });
+      store.load();
+      const before = storage.getItem(KEY);
+      const empty = JSON.stringify(exportBackup(createEmptyState()));
+      const restored = await store.restorePrepared(empty, store.captureRestore());
+      const fresh = createReadingStorage(localStorage);
+      await fresh.open();
+      const reopened = new Store({ storage: fresh });
+      reopened.load();
+      const expected = reopened.captureRestore();
+      const undo = await reopened.restorePrepared(expected.snapshot, expected, true);
+      const exact = JSON.stringify(reopened.state.issues) === JSON.stringify(JSON.parse(before).issues);
+      // One more restore makes the large library itself the saved copy, so the deletion below takes
+      // that copy's comic details too. Without its read marks it differs from the library beside
+      // it, so a disabled Restore can only come from the copy being unreadable.
+      const again = await reopened.restorePrepared(JSON.stringify({ ...JSON.parse(before), read: {} }), reopened.captureRestore());
+      const raw = localStorage.getItem(KEY);
+      await new Promise((resolve, reject) => {
+        const deletion = indexedDB.deleteDatabase('mrt-saved-details-v1');
+        deletion.onsuccess = resolve;
+        deletion.onerror = () => reject(deletion.error);
+        deletion.onblocked = () => reject(new Error('Details database still open'));
+      });
+      return { restored: restored.ok, undo: undo.ok, kept: expected.snapshot === before, exact, raw, again: again.ok };
+    });
+    t.check('a large saved copy survives closure of the original store and restores every saved comic',
+      result.restored && result.undo && result.kept && result.exact);
+    // Reopening can fix a database that does not answer, so that case keeps the reopen advice and
+    // offers nothing that would replace the library.
+    const unanswered = await page.evaluateOnNewDocument(() => {
+      const openDatabase = IDBFactory.prototype.open;
+      IDBFactory.prototype.open = function (name, ...rest) {
+        if (name === 'mrt-saved-details-v1') throw new DOMException('Synthetic unanswered open', 'UnknownError');
+        return openDatabase.call(this, name, ...rest);
+      };
+    });
+    const settled = () => !document.querySelector('#reader-save-paused').hidden || !document.querySelector('#blocked-banner').hidden;
+    await openFresh(page, '/#/data');
+    await page.waitForFunction(settled);
+    const paused = await page.evaluate((prior) => ({
+      line: document.querySelector('#reader-save-paused').textContent,
+      banner: !document.querySelector('#blocked-banner').hidden,
+      exportOff: document.querySelector('#btn-export-json').disabled,
+      kept: localStorage.getItem('mrt.state.v2') === prior,
+    }), result.raw);
+    await page.removeScriptToEvaluateOnNewDocument(unanswered.identifier);
+    t.check('a details database that does not answer pauses saving with the reopen advice and refuses an empty file export',
+      paused.line.includes('saved comic details') && paused.line.includes('Reopen') && !paused.banner
+        && paused.exportOff && paused.kept, JSON.stringify(paused));
+    // The deleted database answers without the version, which reopening cannot bring back.
+    await openFresh(page, '/#/data');
+    await page.waitForFunction(settled);
+    const lost = await page.evaluate(async (prior) => {
+      const { setDownloadHandler, browserDownload } = await import('./js/lib/download.js');
+      let file = null;
+      setDownloadHandler((download) => { file = download; return true; });
+      try {
+        document.querySelector('#btn-download-salvage').click();
+        for (let i = 0; i < 100 && !file; i += 1) await new Promise((resolve) => setTimeout(resolve, 20));
+      } finally {
+        setDownloadHandler(browserDownload);
+      }
+      return {
+        why: document.querySelector('#blocked-why').textContent,
+        banner: !document.querySelector('#blocked-banner').hidden,
+        paused: !document.querySelector('#reader-save-paused').hidden,
+        exportOff: document.querySelector('#btn-export-json').disabled,
+        kept: localStorage.getItem('mrt.state.v2') === prior,
+        downloaded: file?.text === prior,
+        snapshot: localStorage.getItem('mrt.state.prerestore'),
+        copyLine: document.querySelector('#restore-copy-summary').textContent,
+        copyShown: !document.querySelector('#btn-undo-restore').hidden,
+        copyRestoreOff: document.querySelector('#btn-undo-restore').disabled,
+        copyDownload: !document.querySelector('#btn-export-restore-copy').hidden
+          && !document.querySelector('#btn-export-restore-copy').disabled,
+      };
+    }, result.raw);
+    const shown = JSON.stringify({ ...lost, snapshot: undefined });
+    t.check('a deleted details database shows the recovery panel with both ways out instead of the reopen advice',
+      lost.banner && !lost.paused && lost.why === "Your library's comic details are missing from this browser, and reopening won't bring them back. Restore a backup in Backup & settings, or start fresh.", shown);
+    t.check('the library left behind stays in place, downloads byte for byte and still refuses an empty file export',
+      lost.kept && lost.downloaded && lost.exportOff, shown);
+    t.check('a saved copy whose comic details are gone says only why, with Restore disabled and Download still offered',
+      result.again && lost.copyLine === "This saved copy's comic details are missing, so it can't be restored."
+        && lost.copyShown && lost.copyRestoreOff && lost.copyDownload, shown);
+    const entry = ACTUAL_CATALOG.lists.find((list) => list.id === 'house-of-m');
+    const backup = await page.evaluate(async ({ id, name, description, file }) => {
+      const model = await import('./js/lib/model.js');
+      const order = await (await fetch(`./data/${file}`)).json();
+      let state = model.createList(model.createEmptyState(), { name, id, catalogId: id, description });
+      state = model.addIssuesToList(state, id, order.items.map((item) => ({ ...item, source: 'curated' }))).state;
+      return { text: JSON.stringify(model.exportBackup(state)), first: state.lists[id].itemIds[0] };
+    }, { id: entry.id, name: entry.name, description: entry.description, file: entry.file });
+    await page.evaluate((text) => {
+      const files = new DataTransfer();
+      files.items.add(new File([text], 'recap-reading-data.json', { type: 'application/json' }));
+      const input = document.querySelector('#restore-file');
+      input.files = files.files;
+      input.dispatchEvent(new Event('change', { bubbles: true }));
+    }, backup.text);
+    await page.waitForFunction(() => document.querySelector('#ask').open || document.querySelector('#restore-report').textContent.length > 0);
+    const asked = await page.evaluate(() => (document.querySelector('#ask').open
+      ? { open: true, body: document.querySelector('#ask-body').textContent }
+      : { open: false, report: document.querySelector('#restore-report').textContent }));
+    t.check('a backup file restore asks with the approved words for a library whose comic details are missing',
+      asked.open && asked.body === 'This replaces all lists, notes, comic ratings, reading progress, deferrals, choices saved in older versions and comics added by hand. Your current library is kept aside as a copy you can download, because its comic details are missing.',
+      JSON.stringify(asked));
+    if (!asked.open) return;
+    await click(page, '#ask-ok');
+    await page.waitForFunction(() => document.querySelector('#restore-report').textContent.length > 0);
+    const replaced = await page.evaluate((prior, snapshot, id) => {
+      const copies = Object.keys(localStorage).filter((key) => key.startsWith('mrt.state.salvage'));
+      return {
+        report: document.querySelector('#restore-report').textContent,
+        banner: !document.querySelector('#blocked-banner').hidden,
+        paused: !document.querySelector('#reader-save-paused').hidden,
+        exportOn: !document.querySelector('#btn-export-json').disabled,
+        list: Boolean(JSON.parse(localStorage.getItem('mrt.state.v2')).lists?.[id]),
+        kept: copies.some((key) => localStorage.getItem(key) === prior),
+        rows: document.querySelectorAll('#salvage-list .salvage-row').length,
+        snapshot: localStorage.getItem('mrt.state.prerestore') === snapshot,
+      };
+    }, result.raw, lost.snapshot, entry.id);
+    t.check('the backup replaces the library and says where the earlier one is kept',
+      replaced.report.includes('Reading data restored. Your earlier library is kept aside under Copies kept after a failed read.')
+        && !replaced.banner && !replaced.paused && replaced.exportOn && replaced.list, JSON.stringify(replaced));
+    t.check('the earlier library is listed under the kept copies byte for byte, and the saved copy is untouched',
+      replaced.kept && replaced.rows > 0 && replaced.snapshot, JSON.stringify(replaced));
+    await openFresh(page, `/#/read/${entry.id}?full=1`);
+    await page.waitForSelector('#rows .row');
+    await click(page, `#rows .cb[data-key="${backup.first}"]`);
+    const resumed = await page.evaluate((first) => ({
+      banner: !document.querySelector('#blocked-banner').hidden,
+      paused: !document.querySelector('#reader-save-paused').hidden,
+      read: Boolean(JSON.parse(localStorage.getItem('mrt.state.v2')).read?.[first]),
+    }), backup.first);
+    t.check('after reopening, saving works again and nothing is paused', resumed.read && !resumed.banner && !resumed.paused,
+      JSON.stringify(resumed));
+  },
+});
+
+SCENARIOS.push({
   id: 'issue-443-row-actions',
   title: 'Reading List rows and first/last actions remain unobscured at narrow and desktop sizes',
   async run(page, t) {
@@ -18039,6 +18298,26 @@ SCENARIOS.push({
     t.check('the reproduction has all 20 House of M issues with covers off',
       await page.evaluate(() => document.querySelectorAll('#rows .row').length === 20
         && document.body.classList.contains('nocovers')));
+    t.check('closed rows expose every title but build no unused command groups',
+      await page.evaluate(() => document.querySelectorAll('#rows .row-focus-title').length === 20
+        && document.querySelectorAll('#rows .ract:empty').length === 20));
+    for (const width of [1280, 390]) {
+      await page.setViewport({ width, height: 900 });
+      const small = await page.evaluate(() => {
+        const options = document.querySelector('#list-actions');
+        options.open = true;
+        const selectors = '#rows .row:first-child :is(.cb,.rt,.rnote,.rrate), .list-tools .quiet, #shelf .tile-read';
+        const targets = [...document.querySelectorAll(selectors)].filter((node) => node.checkVisibility());
+        const short = targets.filter((node) => {
+          const rect = node.getBoundingClientRect();
+          return rect.width < 44 || rect.height < 44;
+        }).map((node) => node.id || node.className);
+        options.open = false;
+        return { short, count: targets.length };
+      });
+      t.check(`${width}: visible row, list and upcoming comic controls have 44px targets`,
+        small.count >= 9 && small.short.length === 0, JSON.stringify(small));
+    }
     const savedState = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
     // Observe real trusted activation at capture, without launching external sites or mutating
     // progress. This scenario owns layout and targeting; existing journeys own action semantics.
@@ -18370,7 +18649,10 @@ SCENARIOS.push({
       return {
         read: box('#btn-issue-read'), mark: box('#btn-issue-mark-read'), note: box('#btn-issue-note'),
         rate: box('#issue-rating-trigger'), row: box('#issue-focus-card .issue-actions'),
-        art: box('#issue-focus-card .art'), byline: box('#issue-focus-by'),
+        art: box('#issue-focus-card .art'),
+        // Reading journey #2 hides a byline that only repeats the heading, so the text column starts
+        // with whichever of its lines is drawn first.
+        byline: [...document.querySelectorAll('#issue-focus-card .hero-body > *')].map((node) => node.id && box(`#${node.id}`)).find(Boolean) ?? null,
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       };
     });
@@ -18380,7 +18662,7 @@ SCENARIOS.push({
       commands.every(Boolean)
       && Math.max(...commands.map((box) => box.top)) < Math.min(...commands.map((box) => box.bottom))
       && commands.every((box, index) => index === 0 || box.left >= commands[index - 1].right), JSON.stringify(wide));
-    t.check('the row tops the text column beside the cover, above the byline',
+    t.check('the row tops the text column beside the cover, above the first line of text',
       Boolean(wide.row && wide.art && wide.byline) && wide.row.left >= wide.art.right
       && Math.abs(wide.row.top - wide.art.top) <= 2 && wide.byline.top >= wide.row.bottom,
       JSON.stringify({ row: wide.row, art: wide.art, byline: wide.byline }));
@@ -19910,10 +20192,11 @@ SCENARIOS.push({
         title: node.querySelector('.home-path-title')?.textContent.trim(),
         count: node.querySelector('.home-path-count')?.textContent.trim(),
       }));
-      t.check(`${width}px: Home exposes every independent MCU Prep reading choice`,
-        home.visible && home.title === 'MCU Prep' && home.count === expectedScreenCount,
+      // Owner, 2026-12-28: the Home card shows no count; the MCU Prep page counts its lists below.
+      t.check(`${width}px: Home offers MCU Prep without a count`,
+        home.visible && home.title === 'MCU Prep' && home.count === undefined,
         JSON.stringify(home));
-      if (!home.visible || home.count !== expectedScreenCount) return;
+      if (!home.visible) return;
       await click(page, homeSelector);
       const cardSelector = `#marvel-on-screen-results [data-story="list:${id}"]`;
       const homeHash = formatRoute({ view: 'marvel-on-screen', listId: before.active });
@@ -20000,6 +20283,7 @@ SCENARIOS.push({
       await page.evaluate(() => {
         window.__opened = [];
         for (const issueId of [20751, 20752]) {
+          document.querySelector(`.row-actions-toggle[data-key="${issueId}"]`).click();
           const button = document.querySelector(`button.mini[data-act="open"][data-key="${issueId}"]`);
           if (!button) throw new Error(`missing Read button for ${issueId}`);
           window.__dispatching = true;
@@ -20062,6 +20346,13 @@ async function openFresh(page, path) {
 // not clickable while it is perfectly present and wired. Dispatching the click from inside the
 // page is what the app's own handlers see anyway.
 async function revealReadingControl(page, selector) {
+  if ((selector.startsWith('#rows ') || selector.startsWith('button.mini['))
+    && /\[data-act="(?:open|info|up|down|defer|remove|reading-options)"\]/.test(selector)) {
+    const key = selector.match(/\[data-key="-?\d+"\]/)?.[0];
+    const toggle = key ? `#rows .row-actions-toggle${key}` : `${selector.split(' .ract')[0].split(' [data-act=')[0]} .row-actions-toggle`;
+    await page.waitForSelector(toggle);
+    await page.$eval(toggle, (button) => { if (button.getAttribute('aria-expanded') !== 'true') button.click(); });
+  }
   await page.waitForSelector(selector, { timeout: 15000 });
   await page.evaluate((s) => {
     const target = document.querySelector(s);
@@ -20943,19 +21234,14 @@ SCENARIOS.push(
     async run(page, t) {
       try {
         const { currentReadingCensus } = await import('../test/helpers/current-reading-library.mjs');
-        const expectedGenres = ACTUAL_CATALOG.lists.filter((list) => list.type !== 'screen-companion'
-          && Array.isArray(list.storyTypes) && list.storyTypes.some((tag) => Object.hasOwn(STORY_TYPES, tag))).length;
         await open(page, '/?catalog=actual');
         await page.evaluate((saved) => {
           localStorage.setItem('mrt.state.v2', JSON.stringify(saved));
         }, fixtureReadingState());
         await page.reload({ waitUntil: 'load' });
         await page.waitForSelector('#view-home:not([hidden])', { timeout: 15000 });
-        await page.waitForSelector('#view-home [data-category="genres"] .home-path-count', { timeout: 15000 });
+        await page.waitForSelector('#view-home [data-category="genres"]', { timeout: 15000 });
         const savedBefore = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
-        const census = await page.$$eval('#view-home [data-category]', (nodes) => Object.fromEntries(
-          nodes.map((node) => [node.dataset.category, node.querySelector('.home-path-count')?.textContent.trim()]),
-        ));
         const initialHistory = await page.evaluate(() => history.length);
         await page.goto(`${page.__origin}/?catalog=actual#/lines?query=Civil+War`, { waitUntil: 'load' });
         await page.waitForSelector('#view-genres:not([hidden])', { timeout: 15000 });
@@ -20987,11 +21273,11 @@ SCENARIOS.push(
           alias.length === beforeAlias + 1, JSON.stringify({ beforeAlias, alias }));
         t.check('opening old addresses leaves saved reading data unchanged',
           await page.evaluate(() => localStorage.getItem('mrt.state.v2')) === savedBefore);
-        t.check('the bundled catalog reports the current Timeline and Genres lists',
-          census.timeline === `${currentReadingCensus.modernTimeline} Reading Lists`
-            && ACTUAL_CATALOG.lists.length === currentReadingCensus.visible
-            && census.genres === `${expectedGenres} Reading Lists`,
-          JSON.stringify(census));
+        // Home cards show no count since 2026-12-28; test/home-categories.test.js holds the Timeline and
+        // Genres counts against the same census.
+        t.check('the bundled catalog holds the current number of Reading Lists',
+          ACTUAL_CATALOG.lists.length === currentReadingCensus.visible,
+          JSON.stringify({ lists: ACTUAL_CATALOG.lists.length, visible: currentReadingCensus.visible }));
 
         await chooseGenre(page, 'political');
         const searched = await page.evaluate(() => [...document.querySelectorAll(
@@ -24826,8 +25112,11 @@ async function galaRemovalUndo(page, t, kind) {
   const add = '#catalog-results [data-story="list:krakoa-before-fall-of-the-house-of-x"] [data-act="import"]';
   await page.waitForSelector(add);
   await click(page, add);
-  await page.waitForFunction(() => Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
-    .some((list) => list.catalogId === 'krakoa-before-fall-of-the-house-of-x'));
+  await page.waitForFunction(() => {
+    const { lists, active } = JSON.parse(localStorage.getItem('mrt.state.v2'));
+    return lists[active]?.catalogId === 'krakoa-before-fall-of-the-house-of-x'
+      && !document.querySelector('#view-read').hidden;
+  });
   const merged = await readState(page);
   t.check(`Gala ${kind} Undo: adding Krakoa settles both source identities while the buffer is held`,
     merged.read[canonical] === saved.read[emma] && !merged.read[emma] && !merged.read[hope]
@@ -25720,6 +26009,8 @@ MUTATIONS.push(...selectLists.selectListsMutations);
 const progressGlance = await import('./browser-progress-glance.mjs');
 SCENARIOS.push(progressGlance.progressGlance);
 MUTATIONS.push(...progressGlance.progressGlanceMutations);
+const secondReview = await import('./browser-second-review.mjs');
+SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview, secondReview.secondReviewGuides, secondReview.secondReviewCredits, secondReview.readingJourney);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);
@@ -28969,7 +29260,10 @@ SCENARIOS.push({
   title: 'The transparent wordmark follows explicit and system themes without changing its accessible name',
   async run(page, t) {
     const { decodePng } = await import('./lib/painted-contrast.mjs');
-    await page.setViewport({ width: 1280, height: 900 });
+    // Since 2026-12-28 the desktop wordmark is 17rem wide, which draws its 3-unit outline 0.82px wide,
+    // so at 1x no pixel is purely the outline color. At 2x it covers 1.6 device pixels, more than the
+    // 30rem wordmark's 1.4 at 1x, so the exact-color counts below still hold.
+    await page.setViewport({ width: 1280, height: 900, deviceScaleFactor: 2 });
     await open(page, '/#/home');
     for (const [system, explicit, expected] of [
       ['dark', 'light', [109, 40, 217]],
@@ -29062,12 +29356,17 @@ SCENARIOS.push({
     }));
     const home = await page.$eval('#home-categories [data-category="universes"]', (node) => ({
       href: node.getAttribute('href'),
+      title: node.querySelector('.home-path-title')?.textContent.trim(),
+      label: node.querySelector('.home-path-label')?.textContent.trim(),
+      count: node.querySelector('.home-path-count') !== null,
       text: node.textContent.replace(/\s+/g, ' ').trim(),
       visible: node.checkVisibility(),
     }));
-    t.check('Home names a real Universe destination and counts universes rather than Reading Lists',
-      home.href === '#/universes' && home.visible && home.text.includes('31 universes')
-      && !home.text.includes('Reading List'), JSON.stringify(home));
+    // Owner, 2026-12-28: Home cards show no count. The Universe index counts universes, as its
+    // filtered counts below check.
+    t.check('Home names a real Universe destination with no count and no mention of Reading Lists',
+      home.href === '#/universes' && home.visible && home.title === 'Universes' && home.label === 'Browse realities'
+      && !home.count && !/\d/.test(home.text) && !home.text.includes('Reading List'), JSON.stringify(home));
     await click(page, '#home-categories [data-category="universes"]');
     await page.waitForSelector('#view-universes:not([hidden]) #universes-results .universe-card');
     await page.goBack({ waitUntil: 'domcontentloaded' });
@@ -29887,7 +30186,7 @@ SCENARIOS.push({
       && await page.$eval('#view-home', (root) => root.querySelectorAll('[data-category="creators"]').length === 1
         && !root.querySelector('[data-creator-run], #creator-filters, #home-creator-runs'))
       && await page.$eval(gateway, (link, label) => link.getAttribute('href') === '#/creators'
-        && link.textContent.replace(/\s+/g, ' ').trim() === label, `Browse by creator Creators ${lists.length} Reading Lists`));
+        && link.textContent.replace(/\s+/g, ' ').trim() === label, 'Creators Browse by creator'));
     if (!present) return;
     const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
     const settingsBefore = await page.evaluate(() => localStorage.getItem('mrt.settings'));

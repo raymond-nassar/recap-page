@@ -466,6 +466,16 @@ export const readingCardPoster = {
         }
         t.check(`${name}: the card leaves the Unlimited record to Comic details and shows no position`,
           !/Unlimited|Position/.test(seen.facts), seen.facts);
+        if (width === 1280 && !text) {
+          // The cover link carries an address, so without its own rule the browser underlined the
+          // stand-in's series name, initials and number, drawing a black slab under each initial.
+          const cover = await page.evaluate(() => {
+            const link = document.querySelector('#hero-cover-link');
+            return { href: link.hasAttribute('href'), line: getComputedStyle(link).textDecorationLine };
+          });
+          t.check(`${name}: the cover link draws no underline across the cover art`,
+            cover.href && cover.line === 'none', JSON.stringify(cover));
+        }
         await undo();
       }
     }
@@ -617,7 +627,7 @@ function offerState(page) {
   });
 }
 
-async function checkPhoneUndo(page, t, { width, height, note = '', reduced = false, clearance = 8 }) {
+async function checkPhoneUndo(page, t, { width, height, note = '', reduced = false, clearance = 8, mayOpenClear = false }) {
   await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: reduced ? 'reduce' : 'no-preference' }]);
   const clean = await setup(page, { width, height, theme: 'dark', note, touch: true });
   const name = `${width}x${height}${note ? ' with a list note' : ''}${reduced ? ' with reduced motion' : ''}`;
@@ -627,7 +637,7 @@ async function checkPhoneUndo(page, t, { width, height, note = '', reduced = fal
   if (before.reached) await page.touchscreen.tap(before.x, before.y);
   await settle(page);
   const offered = await offerState(page);
-  const covered = clearance === 8;
+  const covered = mayOpenClear ? offered.inserted?.covered === true : clearance === 8;
   const expectedScroll = offered.inserted
     ? Math.max(0, offered.inserted.bottom - (height - offered.inserted.padding)) : 0;
   const minimal = offered.calls.length === 1 && offered.calls[0].options?.block === 'nearest'
@@ -661,10 +671,13 @@ export const readingCardUndo = {
     page.on('pageerror', (error) => errors.push(error.message));
     for (const [width, height] of phoneSizes) {
       for (const note of ['', 'Read the Avengers issues first.']) {
-        // Every profile covers the offer now: the two-line Open in Marvel app and Mark read and go
-        // next labels made the shared row 84px tall at 390px, and the offer's bottom moved from
-        // 765 to 794 against a bar at 789. The uncovered case is reading-card-undo-still's.
-        await checkPhoneUndo(page, t, { width, height, note });
+        // On phones taller than 800px Done already sits clear of the bar, so whether the offer opens
+        // covered depends on how the row above it wraps. The two-line Mark read and go next label
+        // covered it, ending at 794 against a bar at 789 at 390x844, and the one-line Mark read
+        // (owner, 2026-12-28) ends it at 787.7 against 788.6. There the check follows the measured
+        // cover and asks for the matching reveal or stillness; the two shorter profiles always open
+        // covered, and reading-card-undo-still keeps its own uncovered case.
+        await checkPhoneUndo(page, t, { width, height, note, mayOpenClear: height > 800 });
       }
     }
     await checkPhoneUndo(page, t, { width: 360, height: 800, reduced: true });
@@ -830,7 +843,7 @@ function heroActions(page) {
 
 export const readingCardStack = {
   id: 'reading-card-stack',
-  title: 'on a narrow phone Open in Marvel app and Mark read and go next each take one full-width line',
+  title: 'on a narrow phone Open in Marvel app and Mark read each take one full-width line',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -859,7 +872,7 @@ export const readingCardStack = {
         t.check(`${name}: each action is one line tall`, m.read.lines === 1 && m.done.lines === 1, JSON.stringify(m));
       }
       if (!pass.text && pass.width < 500) {
-        t.check(`${name}: Mark read and go next opens above the bottom bar`,
+        t.check(`${name}: Mark read opens above the bottom bar`,
           m.scrollY === 0 && m.done.bottom <= m.fold, JSON.stringify(m));
       }
       if (pass.forced) {

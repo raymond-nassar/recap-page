@@ -109,7 +109,6 @@ test('shared reader handoff visibly distinguishes conditional intent and exact r
   const events = [];
   let outcome = { ok: true, issue };
   let opened = { ok: true, target: 'comics', window: null };
-  let noticeDismissals = 0;
   const state = { read: { 900002: false }, listOrder: ['fixture'] };
   const before = JSON.stringify(state);
   const context = {
@@ -118,11 +117,6 @@ test('shared reader handoff visibly distinguishes conditional intent and exact r
     openIssueTab: () => { events.push('open'); return opened; },
     readerAction,
     announce: (message) => events.push(message),
-    // S3: the first handoff that opens retires the Read notice, through the same device-local dismissal.
-    createNoticeDismissal: () => {
-      let seen = false;
-      return { dismissed: () => seen, dismiss: () => { seen = true; noticeDismissals += 1; } };
-    },
   };
   runInNewContext(`${source.slice(start, end)}\nthis.open = openInReader;\nthis.retire = retireReaderHelp;`, context);
   const rows = [];
@@ -143,7 +137,6 @@ test('shared reader handoff visibly distinguishes conditional intent and exact r
   }
   measure('plain paragraph, not a second live announcement', ['class', 'id', 'text'],
     Object.keys(helper().props).sort());
-  measure('the first handoff that opens retires the Read notice, once', 1, noticeDismissals);
   outcome = { ok: false, error: 'Synthetic comic source no longer exists.' };
   context.open(issue, click(dom.controls.issue), 'synthetic');
   measure('resolver refusal visible', [1, outcome.error], shown());
@@ -252,7 +245,7 @@ test('reading groups Read and Done together, with comic details and infrequent a
   for (const id of ['btn-chero-read', 'btn-hero-read', 'btn-issue-read']) {
     assert.match(html, new RegExp(`<button\\b[^>]*id="${id}"[^>]*>\\s*Open in Marvel app\\s*<\\/button>`), id);
   }
-  assert.match(primary, /id="btn-hero-done"[^>]*>\s*Mark read and go next\s*<\/button>/);
+  assert.match(primary, /id="btn-hero-done"[^>]*>\s*Mark read\s*<\/button>/);
   assert.match(primary, /data-tooltip="Keyboard shortcut: D"/);
   assert.match(primary, /aria-keyshortcuts="d"/);
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);
@@ -397,7 +390,7 @@ test('backup and restore precede optional exports while reports and recovery sta
   assert.ok(settings.indexOf('id="restore-file"') < settings.indexOf('id="backup-export-options"'));
   assert.match(exporting, /id="btn-export-md-2"/);
   assert.match(exporting, /id="btn-export-order-2"[^>]*aria-describedby="export-order-hint"/);
-  assert.match(exporting, /The order-only export leaves out notes, summaries, progress and availability overrides\./);
+  assert.match(exporting, /The order-only export leaves out notes, summaries and progress\./);
   for (const id of ['restore-report', 'btn-undo-restore', 'salvage-list', 'salvage-report', 'api-report', 'cache-report', 'btn-wipe']) {
     assert.ok(settings.includes(`id="${id}"`));
     assert.ok(!exporting.includes(`id="${id}"`) && !advanced.includes(`id="${id}"`), `${id} must not be hidden by optional configuration`);

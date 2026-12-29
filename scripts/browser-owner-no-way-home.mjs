@@ -8,8 +8,6 @@ const legacyId = 'spider-man-no-way-home';
 const mapping = readJson(new URL(`./data/owner-mcu-prep/${id}.mapping.json`, import.meta.url));
 const legacy = readJson(new URL('../src/data/spider_man_no_way_home.json', import.meta.url));
 const payload = readJson(new URL('../src/data/spider_man_no_way_home_owner_selected.json', import.meta.url));
-const catalog = readJson(new URL('../src/data/catalog.json', import.meta.url));
-const screenCount = catalog.lists.filter(({ type }) => type === 'screen-companion').length;
 const expected = mapping.rows.map((row) => ({
   position: row.row, issueId: row.selectedIssueId, title: row.selectedTitle, section: row.collectionTitle,
 }));
@@ -58,6 +56,8 @@ async function saved(page) {
 
 async function launch(page, issueId) {
   return page.evaluate((key) => {
+    const toggle = document.querySelector(`#rows .row-actions-toggle[data-key="${key}"]`);
+    if (toggle.getAttribute('aria-expanded') !== 'true') toggle.click();
     const button = document.querySelector(`#rows button[data-act="open"][data-key="${key}"]`);
     if (!button) throw new Error(`Missing Read control for original issue ${key}`);
     window.__opened = [];
@@ -130,9 +130,10 @@ export const ownerNoWayHomeActualData = {
       await goto('home');
       const home = '#view-home [data-category="marvel-on-screen"]';
       await page.waitForSelector(home, { visible: true });
-      const homeCount = await page.$eval(`${home} .home-path-count`, (node) => node.textContent.trim());
-      t.check(`${width}px Home exposes the existing MCU Prep gateway with all current companions`,
-        homeCount === `${screenCount} Reading Lists`, homeCount);
+      // Owner, 2026-12-28: the Home card shows no count; the MCU Prep page lists every companion.
+      const homeName = await page.$eval(home, (node) => node.getAttribute('aria-label'));
+      t.check(`${width}px Home exposes the existing MCU Prep gateway`,
+        homeName === 'MCU Prep. Movies and streaming.', homeName);
       await click(page, home);
       await page.waitForSelector('#marvel-on-screen-results .catalog-card');
       const discovered = await page.evaluate((owner, original, retiredId, viewport) => ({
@@ -158,8 +159,8 @@ export const ownerNoWayHomeActualData = {
       await goto('browse');
       const browse = '#view-home:not([hidden]) [data-category="marvel-on-screen"]';
       await page.waitForSelector(browse, { visible: true });
-      const browseCount = await page.$eval(`${browse} .home-path-count`, (node) => node.textContent.trim());
-      t.check(`${width}px the Browse address opens Home's MCU Prep card with the same count`, browseCount === homeCount, browseCount);
+      const browseName = await page.$eval(browse, (node) => node.getAttribute('aria-label'));
+      t.check(`${width}px the Browse address opens Home's same MCU Prep card`, browseName === homeName, browseName);
       await click(page, browse);
       await page.waitForSelector(card(legacyId));
       await preview(legacyId, legacyExpected, width);

@@ -34,7 +34,7 @@ export function createBulkReadView({
   }
 
   function ended(record) {
-    return `You can no longer undo marking all comics read in "${record.name}". You can still mark comics unread in Full Reading List.`;
+    return `You can no longer undo marking all comics read in \u201c${record.name}\u201d. You can still mark comics unread in Full Reading List.`;
   }
 
   // Any later saved reading-data change ends the offer, including ones the reader did not make
@@ -69,7 +69,7 @@ export function createBulkReadView({
     const id = ++reported;
     shown = id;
     notify('#app-report', message, kind, NOTICE, action, end
-      ? { label: 'End Undo', onClick: () => endUndo(end) }
+      ? { label: 'End undo', onClick: () => endUndo(end) }
       : {
         label: 'Dismiss',
         onClick: () => {
@@ -84,7 +84,7 @@ export function createBulkReadView({
 
   function save(updater) {
     const state = store.update(updater);
-    if (!store.lastUpdateOk) return { ok: false, storeReported: true };
+    if (!store.lastUpdateOk) return { ok: false, storeReported: !store.saveUncertain, error: store.lastError };
     let error;
     try {
       if (canonicalReaderValue(store.storage.getItem(KEY), state, store.seenToken)) return { ok: true, state };
@@ -137,8 +137,8 @@ export function createBulkReadView({
         undo = null;
         // A Store refusal wrote nothing; anything else could not be verified either way.
         report(result.storeReported
-          ? `Undo could not be saved for "${record.name}". You can no longer undo that Mark all read action.`
-          : `We couldn't confirm whether Undo was saved for "${record.name}". Undo is no longer available, so check your reading progress before making more changes.`);
+          ? `Undo could not be saved for \u201c${record.name}\u201d. You can no longer undo that Mark all read action.`
+          : `We couldn't confirm whether Undo was saved for \u201c${record.name}\u201d. Undo is no longer available, so check your reading progress before making more changes.`);
       }
       render();
       if (retry) focusRetry();
@@ -166,7 +166,7 @@ export function createBulkReadView({
     render();
     try {
       const yes = await askConfirm({
-        title: `Mark all comics in "${list.name}" as read?`,
+        title: `Mark all comics in \u201c${list.name}\u201d as read?`,
         body: `This marks ${ids.length} unread comic${ids.length === 1 ? '' : 's'} as read. Read progress is shared with every list containing those comics.`,
         confirmLabel: 'Mark all read',
       });

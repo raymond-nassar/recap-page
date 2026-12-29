@@ -12,7 +12,7 @@ import { attachClearButton } from './shared/clear-field.js';
 export const COPY = Object.freeze({
   seriesLabel: 'Series name',
   find: 'Find series',
-  noSeries: (q) => `No series matches "${q}".`,
+  noSeries: (q) => `No series matches \u201c${q}\u201d.`,
   seriesFailed: 'The series list could not be opened. Try again.',
   choose: (name) => `Show ${name}`,
   issueCount: (n) => (n == null ? '' : ` (${n.toLocaleString()} comic${n === 1 ? '' : 's'})`),
@@ -42,7 +42,7 @@ export const COPY = Object.freeze({
   notLoaded: 'Not checked yet',
   failed: 'Could not load',
   matchesCaption: (n) => `${n.toLocaleString()} matching issue${n === 1 ? '' : 's'}`,
-  noMatches: 'No issues match these filters.',
+  noMatches: 'No comics match these filters.',
   unknownCaption: (n) => `${n.toLocaleString()} issue${n === 1 ? '' : 's'} missing the credit needed to check`,
 });
 

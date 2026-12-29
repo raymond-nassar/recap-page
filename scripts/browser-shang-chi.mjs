@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { openIssueActions } from './browser-owner-guide.mjs';
 
 import { buildMarkdown } from './author-cbh-packet.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
@@ -187,6 +188,7 @@ export const shangChiActualData = {
       JSON.stringify(reading.headings) === JSON.stringify(groups)
       && reading.headings.includes(correctedHeading),
       JSON.stringify({ headings: reading.headings.length }));
+    await openIssueActions(page, gaps.map((row) => row.issueId));
     const gapActions = await page.$$eval('#rows .row .rt', (nodes, ids) =>
       nodes.filter((node) => ids.includes(Number(node.dataset.issueId))).map((node) => ({
         issueId: Number(node.dataset.issueId),

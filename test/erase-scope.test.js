@@ -76,6 +76,7 @@ function eraseFixture({ locks = { request: async (_name, operation) => operation
         return h.cloudResult ?? { ok: true, problems: [] };
       },
     },
+    readingStorage: { async collect() { if (h.detailsFailure) throw h.detailsFailure; } },
     cache: { async clear(...args) { calls.cache.push(args); cacheStarted.resolve(); return clear(h, ...args); } },
     readerLinkView: { reconcile(result) { calls.links.push(result); if (result.changed === true || result.changed === null) h.temporaryLink = null; } },
     readingView: { forgetDeleted() { calls.forget += 1; h.undo = null; } },
@@ -201,6 +202,15 @@ test('actual erase honors cache boolean policy and never reports unreadable fina
       } else assert.ok(h.calls.notify.some((args) => args[2] === 'warn'), outcome);
     }
   }
+});
+
+test('a failed details cleanup leaves the cache erase in force without claiming full erasure', async () => {
+  const h = eraseFixture();
+  h.detailsFailure = new Error('details unavailable');
+  await h.run();
+  assert.deepEqual(h.calls.cache, [[]]);
+  assert.deepEqual(h.calls.announce, []);
+  assert.match(h.calls.notify.at(-1)[1], /Couldn't clear saved comic details/);
 });
 
 // The branch with nothing to disclose, which is not the branch with nothing to correct. It used

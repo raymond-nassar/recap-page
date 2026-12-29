@@ -11,7 +11,7 @@ import { createHash } from 'node:crypto';
 import { homeUpdatesContent } from '../src/js/lib/homeUpdatesContent.js';
 import { saveDownload, setDownloadHandler, browserDownload } from '../src/js/lib/download.js';
 import { prepareAndroid } from '../scripts/prepare-android.mjs';
-import { rootTokens } from '../scripts/check-spacing.mjs';
+import { declarations, rootTokens } from '../scripts/check-spacing.mjs';
 
 function fixture() {
   const listeners = new Map();
@@ -59,6 +59,57 @@ test('the Android overlay sizes every control for touch through the shared token
   const css = await readFile(new URL('../packaging/android/web/mobile.css', import.meta.url), 'utf8');
   assert.match(css, /body :is\(button, \.btn, select, summary, \.checkbox, \.fp > span, \.path > span\) \{\s*min-height: var\(--target-touch\);\s*min-width: var\(--target-touch\);\s*\}/);
   assert.doesNotMatch(css, /min-(?:height|width): 48px/);
+});
+
+const bySpecificity = (a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+function selectorList(list) {
+  const out = [];
+  let depth = 0;
+  let start = 0;
+  for (let at = 0; at < list.length; at += 1) {
+    if (list[at] === '(') depth += 1;
+    else if (list[at] === ')') depth -= 1;
+    else if (list[at] === ',' && depth === 0) { out.push(list.slice(start, at)); start = at + 1; }
+  }
+  return [...out, list.slice(start)].map((selector) => selector.trim()).filter(Boolean);
+}
+// [ids, classes, types] for the selector forms these sheets write: :where() counts nothing, and :is(),
+// :not() and :has() count their most specific argument.
+function specificity(selector) {
+  const total = [0, 0, 0];
+  const rest = selector
+    .replace(/:(where|is|not|has)\(((?:[^()]|\([^()]*\))*)\)/g, (_, name, args) => {
+      if (name !== 'where') selectorList(args).map(specificity).sort(bySpecificity).at(-1).forEach((n, at) => { total[at] += n; });
+      return '';
+    })
+    .replace(/::[\w-]+/g, () => { total[2] += 1; return ''; })
+    .replace(/\[[^\]]*\]/g, () => { total[1] += 1; return ''; });
+  total[0] += (rest.match(/#[\w-]+/g) || []).length;
+  total[1] += (rest.match(/\.[\w-]+|:[\w-]+/g) || []).length;
+  total[2] += (rest.match(/(?:^|[\s>+~])[a-z][\w-]*/gi) || []).length;
+  return total;
+}
+
+// #1830 gave the list commands the full 44px target in the shared sheet. Written as two classes, that
+// floor outranked the overlay's touch rule, one class and two types, and Reading List options measured
+// its commands at 44px rather than 48px on every phone the Android mobile-ui check covers.
+test('the shared list command floor leaves the Android touch rule in charge', async () => {
+  const [css, shared] = await Promise.all([
+    readFile(new URL('../packaging/android/web/mobile.css', import.meta.url), 'utf8'),
+    readFile(new URL('../src/styles.css', import.meta.url), 'utf8'),
+  ]);
+  const touch = css.match(/(body :is\([^)]*\)) \{\s*min-height: var\(--target-touch\)/);
+  assert.ok(touch, 'the overlay sizes controls for touch');
+  assert.deepEqual(specificity(touch[1]), [0, 1, 2]);
+  const floors = declarations(shared).filter(({ property, selector }) => /^min-(?:height|width)$/.test(property)
+    && /\.(?:list-tools|completion-wrapup)\b/.test(selector));
+  assert.ok(floors.some(({ property, value }) => property === 'min-height' && value === 'var(--target)'),
+    'list commands keep the shared 44px floor');
+  for (const { selector } of floors) {
+    for (const each of selectorList(selector.slice(selector.lastIndexOf('{') + 1))) {
+      assert.ok(bySpecificity(specificity(each), specificity(touch[1])) < 0, `${each} ranks below ${touch[1]}`);
+    }
+  }
 });
 
 // UX-08 (#836): behind List actions, with Export a second disclosure inside it, most list commands took

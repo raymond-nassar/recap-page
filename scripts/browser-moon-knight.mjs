@@ -143,8 +143,9 @@ export const moonKnightActualData = {
         const tile = await page.$eval(target, (node) => ({
           text: node.textContent.trim(), name: node.getAttribute('aria-label'),
         }));
+        // Owner, 2026-12-28: the Home card's name carries no count; the page below counts its choices.
         t.check(`${label}: MCU Prep exposes every independent reading choice`,
-          tile.text.includes('MCU Prep') && tile.name.includes(`${screenTitles.length} Reading Lists`),
+          tile.text.includes('MCU Prep') && tile.name.startsWith('MCU Prep') && !/Reading Lists/.test(tile.name),
           JSON.stringify(tile));
         await click(page, target);
         await page.waitForSelector(card);
@@ -214,6 +215,7 @@ export const moonKnightActualData = {
 
     await page.evaluate(() => {
       window.__opened = [];
+      document.querySelector('#rows .row-actions-toggle[data-key="49078"]').click();
       const button = document.querySelector('#rows [data-act="open"][data-key="49078"]');
       window.__dispatching = true;
       try {

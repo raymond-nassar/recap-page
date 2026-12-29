@@ -501,6 +501,78 @@ async function runUpgrade({ puppeteer, edge, mutation }) {
         !returned.blocked && returned.raw === candidate.raw
         && JSON.stringify(returned.state) === JSON.stringify(candidate.state));
       await stale.close();
+
+      const priorDir = join(base, 'RecapPage-5.4.0');
+      await installHistorical({ repo: REPO, ref: 'v5.4.0', dest: priorDir });
+      await stopServer(server);
+      server = await startServer(priorDir, port);
+      await boot(page, origin);
+      const legacy = await page.evaluate(async () => {
+        const model = await import('./js/lib/model.js');
+        const { Store, KEY } = await import('./js/storage.js');
+        const store = window.__priorReader = new Store();
+        store.load();
+        const list = model.createList(model.createEmptyState(), { id: 'legacy', name: 'Saved offline' });
+        const items = Array.from({ length: 2400 }, (_, i) => ({ issueId: i + 1, title: `Older details ${i}` }));
+        store.update(() => model.addIssuesToList(list, 'legacy', items).state);
+        return { ok: store.lastUpdateOk, token: store.seenToken, raw: localStorage.getItem(KEY) };
+      });
+      const inline = JSON.parse(legacy.raw);
+      const saved = legacy.ok && inline.issues[2400]?.title === 'Older details 2399';
+      check('legacy-library', '5.4.0 saves the complete large inline library', saved);
+      if (!saved) return rows;
+      check('legacy-notice', "5.4.0's own close button saves its Home notice dismissal",
+        await dismissOldNotice(page) === OLD_NOTICE_ID);
+      await stopServer(server);
+      server = await startServer(newDir, port);
+      const upgraded = await browser.newPage();
+      await upgraded.evaluateOnNewDocument(OFFLINE_STUB);
+      await upgraded.setViewport({ width: 1280, height: 900 });
+      await boot(upgraded, origin);
+      check('notice-key-removed', 'the upgraded start deletes that dismissal', await retiredNoticeGone(upgraded));
+      await upgraded.waitForFunction((key) => JSON.parse(localStorage.getItem(key)).schemaVersion === 5
+        || document.querySelector('#save-report')?.textContent.trim(), { timeout: 20000 }, STATE_KEY);
+      const moved = await upgraded.evaluate((key) => localStorage.getItem(key), STATE_KEY);
+      const local = JSON.parse(moved);
+      const switched = local.schemaVersion === 5 && local.writeToken !== legacy.token && moved.length < legacy.raw.length / 5;
+      check('local-schema', 'the verified move changes the token and separates the details', switched,
+        switched ? `${legacy.raw.length} to ${moved.length} characters` : await upgraded.$eval('#save-report', (el) => el.textContent));
+      if (!switched) return rows;
+      const staleSave = await page.evaluate(async () => {
+        const model = await import('./js/lib/model.js');
+        const store = window.__priorReader;
+        store.update((state) => model.markRead(state, 1, true));
+        return store.lastUpdateOk;
+      });
+      check('stale-5.4', 'a 5.4.0 tab cannot write over the new local format', !staleSave
+        && await upgraded.evaluate((key) => localStorage.getItem(key), STATE_KEY) === moved);
+      await stopServer(server);
+      server = await startServer(priorDir, port);
+      await boot(page, origin);
+      const downgraded = await page.evaluate(async () => {
+        const { Store, KEY } = await import('./js/storage.js');
+        const store = new Store();
+        store.load();
+        return { blocked: store.blocked, raw: localStorage.getItem(KEY) };
+      });
+      check('fresh-5.4', 'a fresh 5.4.0 reader pauses and preserves the new local commit',
+        downgraded.blocked && downgraded.raw === moved);
+      check('rollback-notice', 'after the rollback, 5.4.0 saves a new dismissal',
+        await dismissOldNotice(page) === OLD_NOTICE_ID);
+      await stopServer(server);
+      server = await startServer(newDir, port);
+      await boot(upgraded, origin);
+      check('notice-key-removed-again', 'the next upgraded start deletes that one too', await retiredNoticeGone(upgraded));
+      const reopened = await upgraded.evaluate(async () => {
+        const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+        const { KEY } = await import('./js/storage.js');
+        const storage = createReadingStorage(localStorage);
+        await storage.open();
+        return JSON.parse(storage.getItem(KEY));
+      });
+      check('return-after-5.4', 'returning after 5.4.0 recovers all offline comic details',
+        JSON.stringify(reopened.issues) === JSON.stringify(inline.issues));
+      await upgraded.close();
     }
   } finally {
     await browser?.close().catch(() => {});
@@ -509,6 +581,25 @@ async function runUpgrade({ puppeteer, edge, mutation }) {
   }
 
   return rows;
+}
+
+// 6.0.0 deletes the setting 5.4.0's Home notice saved when it was closed (owner, 2026-12-28: "Delete
+// the unused setting on upgrade to 6.0.0"). The value comes from 5.4.0's own close button rather than
+// a seeded string, so the check follows what that build really saves. Clicked until the value lands,
+// because the button does nothing until 5.4.0 has finished starting.
+const RETIRED_NOTICE_KEY = 'mrt.readerClosure.dismissed.v1';
+const OLD_NOTICE_ID = 'marvel-comics-app-viewer';
+
+async function dismissOldNotice(page) {
+  return page.waitForFunction((key) => {
+    document.querySelector('#reader-closure-dismiss')?.click();
+    return localStorage.getItem(key);
+  }, { timeout: 20000 }, RETIRED_NOTICE_KEY).then((handle) => handle.jsonValue(), () => null);
+}
+
+async function retiredNoticeGone(page) {
+  return page.waitForFunction((key) => localStorage.getItem(key) === null, { timeout: 20000 }, RETIRED_NOTICE_KEY)
+    .then(() => true, () => false);
 }
 
 function report(rows, { quiet = false } = {}) {

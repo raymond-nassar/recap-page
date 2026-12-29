@@ -1,7 +1,7 @@
 import { labelledName } from '../lib/accname.js';
 import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
-import { issuePresentation, resolveIssueFocus } from '../lib/issueFocus.js';
+import { echoesTitle, issuePresentation, resolveIssueFocus } from '../lib/issueFocus.js';
 import { isDeferred, isRead } from '../lib/model.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { createReadingOptions, readingChoices } from './shared/reading-options.js';
@@ -107,6 +107,7 @@ export function createIssueView({
     nodes.number.textContent = presentation.number;
     paintBackground(nodes.background, issue);
     nodes.byline.textContent = presentation.byline;
+    nodes.byline.hidden = echoesTitle(presentation.byline, presentation.title);
     nodes.description.textContent = presentation.description;
     nodes.description.hidden = !presentation.description;
     nodes.facts.replaceChildren(...presentation.facts.map((item) => (

@@ -292,11 +292,11 @@ export const doneUndo = {
 // and continue.", because "Done" alone said nothing. The label now says it, so the owner approved
 // removing the description on 2026-12-13: a screen reader would otherwise hear the same action twice.
 // Turning D off strips the tooltip and the shortcut and must not bring a description back.
-const DONE_LABEL = 'Mark read and go next';
+const DONE_LABEL = 'Mark read';
 
 export const doneDescription = {
   id: 'done-description',
-  title: 'Mark read and go next is named by its visible label alone, with no repeated description, with D on or off',
+  title: 'Mark read is named by its visible label alone, with no repeated description, with D on or off',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -312,7 +312,7 @@ export const doneDescription = {
       };
     };
     const wide = await exposed();
-    t.check('Done keeps the visible label Mark read and go next as its name and carries no description',
+    t.check('Done keeps the visible label Mark read as its name and carries no description',
       wide.role === 'button' && wide.name === DONE_LABEL && wide.label === DONE_LABEL && wide.keys === 'd'
       && wide.description === null && wide.describedBy === null && wide.helpers === 0, JSON.stringify(wide));
 

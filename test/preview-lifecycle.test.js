@@ -170,7 +170,7 @@ test('Preview offers a separate updated copy without changing an older snapshot'
   assert.match(notice.text, /add an updated copy to keep both lists/i);
   assert.match(notice.text, /completion date or enjoyment choice/i);
   assert.match(notice.text, /skipped comics, customized editions/i);
-  assert.match(notice.text, /saved comic details, read progress, comic notes, ratings and availability choices/i);
+  assert.match(notice.text, /saved comic details, read progress, comic notes and ratings,/i);
   assert.equal(h.nodes.add.children[0].href, '#/read/existing');
   assert.deepEqual(saved.itemIds, [1, 3]);
   const copy = h.nodes.secondary.children.find((child) => child.dataset?.act === 'add-copy');

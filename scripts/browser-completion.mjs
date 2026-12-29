@@ -741,8 +741,8 @@ export const completionPersistence = {
     }, KEY);
     await click(page, '#btn-wipe');
     await confirm(page);
-    await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes('erase did not match'));
-    t.check('an unverified silent reader erase preserves exact reader and history bytes',
+    await page.waitForFunction(() => document.querySelector('#save-report').textContent.includes("That change wasn't saved. Try again."));
+    t.check('a refused silent reader erase preserves exact reader and history bytes',
       await raw(page) === beforeErase && await raw(page, LIST_HISTORY_KEY) === historyBeforeErase);
     await page.evaluate((key) => {
       window.__completionRestoreSet();
@@ -1191,6 +1191,12 @@ export const completionDestinationLinks = {
     await complete(page);
     await page.waitForFunction(() => !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
     await openMore(page);
+    for (const width of [390, 1280]) {
+      await page.setViewport({ width, height: 900 });
+      const rect = await page.$eval('#btn-recommendation-browse', (node) => node.getBoundingClientRect().toJSON());
+      t.check(`${width}: Browse Reading Lists has a full touch target at the end of a list`,
+        rect.width >= 44 && rect.height >= 44, JSON.stringify(rect));
+    }
     const read = (selector) => page.$eval(selector, (node) => ({
       tag: node.tagName, href: node.getAttribute('href'), text: node.textContent.trim(),
     }));

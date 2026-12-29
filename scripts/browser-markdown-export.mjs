@@ -82,6 +82,7 @@ export const readableMarkdownExport = {
       return page.evaluate(() => window.__mrtDownloads.at(-1));
     };
 
+    await page.$eval('#rows [data-act="more"][data-key="2"]', (node) => node.click());
     await open('#btn-export-md');
     t.check('reading export keeps the filtered read comic and an actually deferred comic in exact order',
       await preview() === expected && await page.$eval('#rows [data-act="defer"][data-key="2"]',

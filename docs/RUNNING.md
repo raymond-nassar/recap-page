@@ -294,9 +294,9 @@ Use a normal browser window, not an editor preview, and allow pop-ups for the lo
 
 ### Comic details and reading actions
 
-Reading keeps **Open in Marvel app** and **Mark read and go next** together. After **Mark read and go next**, a message beneath it names the comic it
+Reading keeps **Open in Marvel app** and **Mark read** together. After **Mark read**, a message beneath it names the comic it
 marked read and offers **Undo** for ten seconds, or for as long as you point at it or keep keyboard
-focus in it. **Continue reading** on Home has **Mark read and go next** beside **Open in Marvel app** too, for the comic it names; its
+focus in it. **Continue reading** on Home has **Mark read** beside **Open in Marvel app** too, for the comic it names; its
 message and **Undo** appear under the card's buttons and end when you leave Home. **About this comic**
 opens its details without marking it read. **Skip, links and more** contains **Skip for now** and
 the external issue-page link. A completed list offers **Browse Reading Lists**; skipped comics retain
@@ -347,6 +347,8 @@ data is retained and downloadable. **Undo last restore** is a one-shot offer in 
 After Undo or reload, **Restore saved reading-data copy** names the retained copy without inventing
 its direction. The summary describes its scope and warns about intervening edits. A change while
 confirmation is open refuses replacement; review the current data before trying again.
+A copy this version cannot restore, such as one whose comic details are missing, says only why:
+its restore button is disabled, and it can still be downloaded.
 Completion history is independent. Its saved-value/retry tools are inside troubleshooting, which
 opens when history needs attention. A malformed backup leaves its data unchanged and names the
 correct backup file to choose before technical details.

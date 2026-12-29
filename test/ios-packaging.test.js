@@ -1526,6 +1526,36 @@ test('T03 reveals nearby passive text without an overshooting native drag', () =
   assert.match(reveal, /if abs\(displacement\) <= usableFrame\.height \/ 2 \{\s*start\.press\(forDuration: 0\.1, thenDragTo: end,\s*withVelocity: \.slow, thenHoldForDuration: 0\.2\)\s*\} else \{\s*start\.press\(forDuration: 0\.1, thenDragTo: end\)/);
 });
 
+test('T03 proves passive text inside the bottom bar tap search only after lifting it clear, then restores the top', () => {
+  const auditStart = presentationTests.indexOf('private func performAccessibilityAudit(');
+  const liftStart = presentationTests.indexOf('private static let bottomBarTapReach');
+  const liftEnd = presentationTests.indexOf('func testBottomBarTapReachUsesTheMeasuredSEGeometry()');
+  assert.ok(auditStart >= 0 && liftStart > auditStart && liftEnd > liftStart,
+    'the bottom-bar lift follows the audit handler, outside the guard slice');
+  const audit = presentationTests.slice(auditStart, liftStart);
+  // The classifier keeps text the bar covers; a lift that fails is a failure, never an ordinary tap
+  // that WebKit would send to the bar, as run 52531797334's SE did.
+  assert.match(audit, /classifyBottomNavigationOcclusion\(element, in: app, routeState: routeState\)[\s\S]*?if let proved = try self\.acceptPassiveFindingClearOfBottomBar\(\s*element, in: app, routeState: routeState\) \{\s*if proved \{[\s\S]*?return true\s*\}\s*\} else if try self\.acceptPassiveFinding\(element, in: app, routeState: routeState\) \{/);
+  const lift = presentationTests.slice(liftStart, liftEnd);
+  assert.match(lift, /private static let bottomBarTapReach: CGFloat = 16\r?\n/);
+  assert.match(lift, /textFrame\.maxY <= barTop else \{ return nil \}/);
+  assert.match(lift, /\(proof\["scrollY"\] as\? NSNumber\)\?\.doubleValue == 0,/);
+  assert.match(lift, /let navigation = proof\["navigationOcclusions"\] as\? \[String: Any\],/);
+  // The lift stays inside the scroll where the page keeps its bar in view, so neither the bar nor
+  // its class moves under the proof.
+  assert.match(lift, /private static let bottomBarStaysWithin = 32\.0\r?\n/);
+  assert.match(read('src/js/main.js'), /const y = Math\.max\(0, window\.scrollY\);[\s\S]*?if \(y <= 32 \|\| distance <= -16\) paint\(\);/);
+  assert.match(lift, /let room = CGFloat\(Self\.bottomBarStaysWithin - scrolled\) \* scale\s*let travel = min\(needed \+ 24, room\)/);
+  assert.match(lift, /withVelocity: \.slow, thenHoldForDuration: 0\.2\)/);
+  assert.match(lift, /cleared = routeKept && barKept && \(remaining \?\? 1\) <= 0 && frame\.maxY <= barTop && element\.isHittable/);
+  // The proof itself is unchanged, mutation check included.
+  assert.match(lift, /if cleared \{\s*proved = try acceptPassiveFinding\(element, in: app, routeState: routeState\)\r?\n/);
+  assert.doesNotMatch(lift, /checksDOMUnchanged/);
+  assert.match(lift, /let atTop = afterY == 0 && afterX == scrollX/);
+  assert.match(lift, /let unchanged = afterDOM == dom && afterClass == navigationClass && restoredFrame == textFrame/);
+  assert.match(lift, /if proved \{\s*XCTAssertTrue\(restored,[\s\S]*?return cleared && proved && restored/);
+});
+
 test('phone-bar reveal avoids the added toggle query in wide native fixtures', () => {
   const reveal = presentationTests.slice(presentationTests.indexOf('func revealBottomBar('),
     presentationTests.indexOf('func revealNativeTarget('));
@@ -1919,7 +1949,7 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
   const controls = [
     makeControl('back', 'Back'),
     makeControl('btn-chero-read', 'Open in Marvel app', true),
-    makeControl('btn-chero-done', 'Mark read and go next', true),
+    makeControl('btn-chero-done', 'Mark read', true),
     makeControl('btn-chero-open', 'Open the list: fixture'),
     makeControl('btn-chero-deferred', 'Deferred comics', true),
     makeControl('preview-copy', 'Use updated copy', true),
@@ -2545,7 +2575,7 @@ test('a stuck probe cleanup does not hide a journal open deadline (#1249)', asyn
     let timer;
     return Promise.race([
       window.recapRestoreTargetJournal.completeRestore(
-        [{ KEY: 'reader', PRERESTORE_KEY: 'undo' }, model, complete, engine],
+        [{ KEY: 'reader', PRERESTORE_KEY: 'undo' }, model, complete, engine, { ...localStorage, open: async () => {} }],
         { targetChars: 0, cjk: false },
       ),
       new Promise((_, reject) => {

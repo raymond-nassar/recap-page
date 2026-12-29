@@ -179,6 +179,10 @@ export class MarvelApi {
     return toIssue(data);
   }
 
+  async cachedIssue(id) {
+    return toIssue(await this.cache.get(`/issues/${Number(id)}`));
+  }
+
   // Series and creator search is local, not a request.
   //
   // `/series?q=…` and `/creators?q=…` accept the parameter and silently ignore it: the response

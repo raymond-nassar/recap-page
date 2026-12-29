@@ -26,7 +26,7 @@ An example with made-up progress:
 3. Choose **Open in Marvel app**. When a comic has a Marvel Comics app link, it opens that link in the Marvel Comics
    app or in your browser.
    For other comics, Find on Marvel Comics opens the general Marvel Comics website, not a link to a single comic.
-4. Return and choose **Mark read and go next**. **New Avengers (2004) #21** is next.
+4. Return and choose **Mark read**. **New Avengers (2004) #21** is next.
    Reading isn't detected automatically.
 5. Reopen the list in the same browser profile to resume.
 

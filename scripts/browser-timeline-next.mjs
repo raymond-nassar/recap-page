@@ -147,18 +147,33 @@ export const sourceLinkReach = {
 
 export const homeFrontDoor = {
   id: 'home-front-door',
-  title: 'Home leads a new reader to the Modern Timeline and steps back once a list is saved',
+  title: 'Home leads with the Modern Timeline card, and the guide card offers the starting point first',
   async run(page, t) {
+    // Owner, 2026-12-28: the Modern Timeline leads Explore as a full-width card on a desktop, its title
+    // first with "Recommended start here" beneath, and the guide card no longer repeats it, so Find a
+    // starting point is the guide card's one filled button whether or not anything is saved.
     const readDoor = () => page.evaluate(() => {
-      const start = document.querySelector('#home-start-timeline');
       const find = document.querySelector('#home-find-start');
+      const lead = document.querySelector('#home-primary-paths [data-category="timeline"]');
+      const items = [...document.querySelectorAll('#home-primary-paths > li')];
+      const grid = document.querySelector('#home-primary-paths').getBoundingClientRect();
+      const boxes = items.map((item) => item.getBoundingClientRect());
+      const title = lead?.querySelector('.home-path-title');
+      const label = lead?.querySelector('.home-path-label');
       return {
-        start: Boolean(start?.checkVisibility()),
-        startText: start?.textContent.trim() ?? null,
-        startPrimary: Boolean(start?.classList.contains('primary')),
+        start: document.querySelector('#home-start-timeline') !== null,
+        guideTimeline: document.querySelector('#home-new-reader').textContent.includes('Modern Timeline'),
         findPrimary: Boolean(find?.classList.contains('primary')),
         findVisible: Boolean(find?.checkVisibility()),
-        eyebrow: document.querySelector('#home-primary-paths [data-category="timeline"]')?.textContent.includes('Recommended start here') ?? false,
+        leadFirst: items[0]?.contains(lead) ?? false,
+        titleFirst: Boolean(title && label && (title.compareDocumentPosition(label) & Node.DOCUMENT_POSITION_FOLLOWING)
+          && label.textContent.trim() === 'Recommended start here'
+          && title.getBoundingClientRect().bottom <= label.getBoundingClientRect().top + 1),
+        noCount: document.querySelector('#home-categories .home-path-count') === null,
+        leadSpans: Math.abs(boxes[0].width - grid.width) <= 1,
+        restShareRow: boxes.length === 4 && boxes.slice(1).every((box) => Math.abs(box.top - boxes[1].top) <= 1)
+          && boxes[1].top >= boxes[0].bottom,
+        stacked: boxes.every((box, index) => index === 0 || box.top >= boxes[index - 1].bottom),
         overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
       };
     });
@@ -175,21 +190,23 @@ export const homeFrontDoor = {
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]', { timeout: 15000 });
     };
 
-    for (const width of [1280, 390]) {
-      await openHome(null, width);
-      const empty = await readDoor();
-      t.check(`${width}px: with nothing saved, Start the Modern Timeline is the one filled button`,
-        empty.start && empty.startText === 'Start the Modern Timeline' && empty.startPrimary
-        && empty.findVisible && !empty.findPrimary && empty.eyebrow && !empty.overflow, JSON.stringify(empty));
+    for (const [state, name] of [[null, 'with nothing saved'], [seeded(), 'with a saved list']]) {
+      for (const width of [1280, 390]) {
+        await openHome(state, width);
+        const door = await readDoor();
+        t.check(`${width}px ${name}: Find a starting point is the guide card's filled button and the card does not repeat the Timeline`,
+          !door.start && !door.guideTimeline && door.findPrimary && door.findVisible && !door.overflow, JSON.stringify(door));
+        t.check(`${width}px ${name}: the Modern Timeline card leads Explore, title first, with no count`,
+          door.leadFirst && door.titleFirst && door.noCount, JSON.stringify(door));
+        t.check(width === 1280
+          ? `${width}px ${name}: the Modern Timeline card takes the full row and the other three share the next`
+          : `${width}px ${name}: the four Explore cards stack in one column`,
+        width === 1280 ? door.leadSpans && door.restShareRow : door.stacked && door.leadSpans, JSON.stringify(door));
+      }
     }
-    await page.$eval('#home-start-timeline', (link) => link.click());
+    await page.$eval('#home-primary-paths [data-category="timeline"]', (link) => link.click());
     await page.waitForSelector('#view-catalog:not([hidden])', { timeout: 15000 });
-    t.check('Start the Modern Timeline opens the Timeline', await page.evaluate(() => location.hash.startsWith('#/catalog')));
-
-    await openHome(seeded(), 1280);
-    const returning = await readDoor();
-    t.check('with a saved list the card is as it was: Find a starting point filled, no Timeline button',
-      !returning.start && returning.findPrimary && returning.findVisible && returning.eyebrow, JSON.stringify(returning));
+    t.check('the Modern Timeline card opens the Timeline', await page.evaluate(() => location.hash.startsWith('#/catalog')));
   },
 };
 
@@ -222,9 +239,12 @@ export const timelineNextMutations = [
     ),
   },
   {
-    id: 'home-front-door-static',
+    id: 'home-lead-card-unspanned',
     breaks: 'home-front-door',
-    why: 'with nothing saved the Timeline button must appear and the starting point step back',
-    rewriteHome: (source) => source.replace('startTimeline.hidden = populated;', 'startTimeline.hidden = true;'),
+    why: 'on a desktop the Modern Timeline card must take the full row above the other three',
+    rewriteStyles: (source) => source.replace(
+      '#home-categories .home-paths-primary > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }',
+      '',
+    ),
   },
 ];
