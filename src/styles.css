@@ -2407,6 +2407,13 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 [data-category-gateway] .home-path-title { grid-area: title; }
 [data-category-gateway] .home-path-icon { grid-area: icon; justify-self: end; width: 2.75rem; height: 2.75rem; }
 [data-category-gateway] .home-path-arrow { grid-area: arrow; justify-self: end; align-self: end; }
+/* At 200% text on a 320px phone the label's longest word, "Recommended", is wider than the space
+   beside the arrow, so where the gateway is under ten of its own text widths the label takes the
+   whole row and the arrow moves beneath it. The em follows Android's text scaling, which leaves the
+   root size alone. */
+@container home-explore (max-width: 10em) {
+  [data-category-gateway] .home-path { grid-template-rows: 1fr auto auto auto; grid-template-areas: ". icon" "title title" "label label" ". arrow"; }
+}
 /* Four across, the Modern Timeline, the recommended start, takes a full-width lead row with the
    other three beneath it, so the one card Home recommends reads first instead of as one of four
    equals (owner, 2026-12-28). It keeps the four-across threshold, so two-up and phone stacking are

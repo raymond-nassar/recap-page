@@ -1917,7 +1917,8 @@ async function categoryLabelReadability(page, label, viewport) {
       `${label} ${view}: ${category.key}: exact wording, order and accessible name`);
       // Four across, the Modern Timeline takes a full-width lead row with its icon at the left.
       const lead = category.key === 'timeline' && card.box.width > 1.5 * Math.min(...widths);
-      const caption = (viewport.desktop ? 12 : 14) * scale;
+      // The label is a subtitle at body size rather than a caption-sized eyebrow (owner, 2026-12-28).
+      const body = (viewport.desktop ? 14 : 16) * scale;
       // Since #1181 the primary title's floor is the subtitle token, so it grows with the reader's text
       // as the caption does; only the desktop's 1.8rem cap at normal text sits above that floor, and
       // its 2.4vw middle term wins only between the two, as at 1280px with 150% text (30.72px).
@@ -1926,7 +1927,7 @@ async function categoryLabelReadability(page, label, viewport) {
       const title = category.tier === 'secondary' ? (oneRow ? 20 : 28) * scale
         : Math.min(Math.max(20 * scale, viewport.width * 0.024), Math.max(28 * scale, 28.8));
       check((lead ? card.parts[0].font > title : Math.abs(card.parts[0].font - title) < 0.01)
-        && card.parts[1].font === caption && card.parts.every((part) => part.family === card.parts[0].family),
+        && card.parts[1].font === body && card.parts.every((part) => part.family === card.parts[0].family),
       `${label} ${view}: ${category.key}: existing computed type sizes ${JSON.stringify(card.parts)}`);
       check(card.box.width >= (viewport.desktop ? 44 : 48) && card.box.height >= (viewport.desktop ? 44 : 48),
         `${label} ${view}: ${category.key}: category touch target`);
