@@ -31,7 +31,7 @@ import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/re
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
 import { paintGlance } from '../lib/progressGlance.js';
-import { homeButton, visitButton } from './shared/catalog-presentation.js';
+import { visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import { positionProviders } from '../lib/libraryLinks.js';
@@ -279,8 +279,7 @@ export function createReadingView({
       aboutHasSource = false;
       aboutSectionalPart = null;
       source.replaceChildren();
-      // A catalog list waits for its entry, so a project button never flashes before an outside one.
-      showVisit(list && (!list.catalogId || !loadCatalog) ? homeButton(el, createIcon) : null);
+      showVisit(null);
     }
     if (typeof open === 'boolean') disclosure.open = open;
     else if (changed || arrival) disclosure.open = true;

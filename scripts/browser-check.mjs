@@ -2033,7 +2033,7 @@ const SCENARIOS = [
           open: about.open, hidden: about.hidden,
           summary: about.querySelector('summary')?.textContent,
           text: about.textContent,
-          inAbout: Boolean(about.querySelector('.list-source-link, .list-home-link')),
+          inAbout: Boolean(about.querySelector('.list-source-link')),
           shown: Boolean(rect?.width && rect?.height),
           label: link?.textContent,
           name: link?.getAttribute('aria-label'),
@@ -2250,11 +2250,22 @@ const SCENARIOS = [
       await page.evaluate(() => { location.hash = '#/read/custom-list'; });
       await page.waitForSelector('#view-read:not([hidden])');
       const custom = await readAbout('#order-desc', '#order-visit');
-      t.check('a custom list has no empty About and links the project home page without claiming it as a source',
-        custom.hidden && !custom.inAbout && custom.shown && custom.label === 'Visit the Recap Page website'
-        && custom.name === 'Visit the Recap Page website (opens in your browser)'
-        && custom.href === 'https://raymond-nassar.github.io/recap-page/'
-        && custom.target === '_blank' && custom.rel === 'noopener noreferrer', JSON.stringify(custom));
+      // Owner decision, 2026-12-29 ("visit_button=move"): the project's website is linked from About
+      // this app, so a list with no outside website shows no Visit button.
+      const customVisitHidden = await page.$eval('#order-visit', (node) => node.hidden && node.children.length === 0);
+      t.check('a custom list has no empty About and no Visit button',
+        custom.hidden && !custom.inAbout && !custom.shown && customVisitHidden, JSON.stringify(custom));
+      await page.evaluate(() => { location.hash = '#/about'; });
+      await page.waitForSelector('#view-about:not([hidden])');
+      const aboutHome = await page.$eval('#about-home-link', (link) => {
+        const rect = link.getBoundingClientRect();
+        return { label: link.textContent.trim(), href: link.getAttribute('href'), target: link.target, rel: link.rel,
+          shown: Boolean(rect.width && rect.height) };
+      });
+      t.check('About this app links the project website in a new browser tab',
+        aboutHome.shown && aboutHome.label === 'Visit the Recap Page website (opens in your browser)'
+        && aboutHome.href === 'https://raymond-nassar.github.io/recap-page/'
+        && aboutHome.target === '_blank' && aboutHome.rel === 'noopener noreferrer', JSON.stringify(aboutHome));
       await page.evaluate(() => {
         sessionStorage.setItem('about.fail', '1');
         sessionStorage.setItem('about.hold', '1');

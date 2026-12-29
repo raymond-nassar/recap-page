@@ -338,7 +338,11 @@ export function createPreviewView({
       ...(list.universeIds?.length ? presentation.listUniverseLines(list) : []),
     ].filter(Boolean);
     nodes.source.replaceChildren(...source);
-    nodes.visit?.replaceChildren(visitButton(el, list, createIcon));
+    const visit = visitButton(el, list, createIcon);
+    if (nodes.visit) {
+      nodes.visit.replaceChildren(...(visit ? [visit] : []));
+      nodes.visit.hidden = !visit;
+    }
     if (nodes.about) nodes.about.hidden = !list.description && !source.length;
     paintAdd(list);
     const offline = elements().offline;

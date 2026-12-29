@@ -2034,13 +2034,13 @@
     "fp": "775a8312879f7e43",
     "head": "export async function persistSearchSelection(readerStore, items, destination = {}, onSaved = () => n"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1427-1445|0": {
-    "anchor": "src/js/views/reading.js:1427-1445",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1426-1444|0": {
+    "anchor": "src/js/views/reading.js:1426-1444",
     "fp": "836cd067a6aef5d3",
     "head": "function toggleSavedRead(item, isCurrent = () => true) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1789-1803|0": {
-    "anchor": "src/js/views/reading.js:1789-1803",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1788-1802|0": {
+    "anchor": "src/js/views/reading.js:1788-1802",
     "fp": "c25557f274159486",
     "head": "function doneContext(listId, issueId, state = getState(), surface = 'hero') {"
   },
@@ -2049,8 +2049,8 @@
     "fp": "2ce9cb5e784ef76c",
     "head": "export function commitRows(container, desired) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:946|0": {
-    "anchor": "src/js/views/reading.js:946",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:945|0": {
+    "anchor": "src/js/views/reading.js:945",
     "fp": "931bd75b9e4067fe",
     "head": "preservingFocus(rows, () => {"
   },
@@ -2234,8 +2234,8 @@
     "fp": "0c6537943c08c527",
     "head": "<script type=\"module\" src=\"./dev-faults.js\"></script>"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1832|0": {
-    "anchor": "src/index.html:1832",
+  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1835|0": {
+    "anchor": "src/index.html:1835",
     "fp": "9f74c3a9fa356fa2",
     "head": "<script type=\"module\" src=\"./js/app.js\"></script>"
   },
@@ -6084,13 +6084,13 @@
     "fp": "09aeeaf91e964f56",
     "head": "// #1789: story summaries are no longer loaded, so the description slot holds only the reason a comi"
   },
-  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:798|0": {
-    "anchor": "src/js/views/reading.js:798",
+  "docs/DATA_PROVENANCE.md|the-size-of-the-question-measured-and-what-was-d|src/js/views/reading.js:797|0": {
+    "anchor": "src/js/views/reading.js:797",
     "fp": "42086f8a6620293c",
     "head": "description: detailsHint(issue),"
   },
-  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1489-1493|0": {
-    "anchor": "src/index.html:1489-1493",
+  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1492-1496|0": {
+    "anchor": "src/index.html:1492-1496",
     "fp": "c8626bc672697869",
     "head": "Comic, series and creator details come from"
   },
@@ -6404,9 +6404,9 @@
     "fp": "ec402d5548694459",
     "head": "export function validateBackup(raw) {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/preview.js:321-351|0": {
-    "anchor": "src/js/views/preview.js:321-351",
-    "fp": "007df9e45472470c",
+  "docs/UX_STUDY.md|job-stories|src/js/views/preview.js:321-355|0": {
+    "anchor": "src/js/views/preview.js:321-355",
+    "fp": "1b0ce2afffaf21c3",
     "head": "function paint(list) {"
   },
   "docs/UX_STUDY.md|job-stories|src/js/views/progress.js:53-113|0": {
@@ -6414,13 +6414,13 @@
     "fp": "8c1c6bdb97408661",
     "head": "function render() {"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1163-1164|0": {
-    "anchor": "src/js/views/reading.js:1163-1164",
+  "docs/UX_STUDY.md|job-stories|src/js/views/reading.js:1162-1163|0": {
+    "anchor": "src/js/views/reading.js:1162-1163",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
-  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:446-449|0": {
-    "anchor": "src/js/views/reading.js:446-449",
+  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:445-448|0": {
+    "anchor": "src/js/views/reading.js:445-448",
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
@@ -6444,8 +6444,8 @@
     "fp": "facef7270dd9a47e",
     "head": "// Each issue opens in its own tab. Single-tab reuse was tested on 2026-08-03 against a live"
   },
-  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1163-1164|0": {
-    "anchor": "src/js/views/reading.js:1163-1164",
+  "docs/UX_STUDY.md|proto-persona#tolerance-for-missing-metadata|src/js/views/reading.js:1162-1163|0": {
+    "anchor": "src/js/views/reading.js:1162-1163",
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
@@ -6574,8 +6574,8 @@
     "fp": "794303dfb176f300",
     "head": "--target: 44px;"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1265-1297|0": {
-    "anchor": "src/js/views/reading.js:1265-1297",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/js/views/reading.js:1264-1296|0": {
+    "anchor": "src/js/views/reading.js:1264-1296",
     "fp": "001c992735786ec0",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
@@ -6659,8 +6659,8 @@
     "fp": "0c13bbed47c568da",
     "head": "export function isTextEntry(el) {"
   },
-  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1504-1524|0": {
-    "anchor": "src/js/views/reading.js:1504-1524",
+  "docs/UX_STUDY.md|ux-d-003-the-advertised-keyboard-shortcut-stops-|src/js/views/reading.js:1503-1523|0": {
+    "anchor": "src/js/views/reading.js:1503-1523",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6684,13 +6684,13 @@
     "fp": "38cfb1c5d0e1620d",
     "head": "// `report` is where a failure is written. This used to be alert(), which was the only path in"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:533-541|0": {
-    "anchor": "src/js/views/reading.js:533-541",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:532-540|0": {
+    "anchor": "src/js/views/reading.js:532-540",
     "fp": "b88dc597b86a6fbe",
     "head": "$('#btn-rename-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:558-575|0": {
-    "anchor": "src/js/views/reading.js:558-575",
+  "docs/UX_STUDY.md|ux-h-002-native-browser-dialogs-run-alongside-th|src/js/views/reading.js:557-574|0": {
+    "anchor": "src/js/views/reading.js:557-574",
     "fp": "5d29c07278f83e08",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
@@ -6704,13 +6704,13 @@
     "fp": "a1ab6c3ba9fd18e5",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:558-575|0": {
-    "anchor": "src/js/views/reading.js:558-575",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/reading.js:557-574|0": {
+    "anchor": "src/js/views/reading.js:557-574",
     "fp": "5d29c07278f83e08",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1513-1524|0": {
-    "anchor": "src/index.html:1513-1524",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1516-1527|0": {
+    "anchor": "src/index.html:1516-1527",
     "fp": "68749cc54ae7e9c1",
     "head": "<h3>Keyboard shortcuts</h3>"
   },
@@ -6719,8 +6719,8 @@
     "fp": "e8f1f72336930748",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Keyboard shortc"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1504-1524|0": {
-    "anchor": "src/js/views/reading.js:1504-1524",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/js/views/reading.js:1503-1523|0": {
+    "anchor": "src/js/views/reading.js:1503-1523",
     "fp": "2ce6e2593dd4bccc",
     "head": "function wireShortcuts() {"
   },
@@ -6749,8 +6749,8 @@
     "fp": "1768140b312d2590",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1164|0": {
-    "anchor": "src/js/views/reading.js:1164",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/js/views/reading.js:1163|0": {
+    "anchor": "src/js/views/reading.js:1163",
     "fp": "bd66076a7b8dce19",
     "head": "item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,"
   },

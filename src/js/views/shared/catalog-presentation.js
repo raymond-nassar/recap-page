@@ -748,23 +748,12 @@ export function sourceButton(el, list, createIcon = null) {
   }, visitContent(label, createIcon));
 }
 
-export const PROJECT_HOME = 'https://raymond-nassar.github.io/recap-page/';
-
-// The owner's decision on 2026-11-16: every Reading List screen carries a Visit button. A list with
-// no outside website (a project selection, a reader's own list, a retired one) links the project's
-// home page, and its name claims to be no list's source.
-export function homeButton(el, createIcon = null) {
-  return el('a', {
-    class: 'btn btn-g list-home-link',
-    href: PROJECT_HOME,
-    target: '_blank',
-    rel: 'noopener noreferrer',
-    'aria-label': 'Visit the Recap Page website (opens in your browser)',
-  }, visitContent('Visit the Recap Page website', createIcon));
-}
-
+// Owner decision, 2026-12-29 ("visit_button=move"): the project's own website is linked once, from
+// About this app, so a list with no outside website (a project selection, a reader's own list, a
+// retired one) shows no Visit button. This replaces the 2026-11-16 rule that every Reading List
+// screen carried one.
 export function visitButton(el, list, createIcon = null) {
-  return (list && sourceButton(el, list, createIcon)) || homeButton(el, createIcon);
+  return (list && sourceButton(el, list, createIcon)) || null;
 }
 
 // The plus is the sprite's, drawn before the label; the label alone names the button.

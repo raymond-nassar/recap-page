@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { createCatalogPresentation, creditsOnlyOwnSite, PROJECT_HOME, sourceButton, visitButton } from '../src/js/views/shared/catalog-presentation.js';
+import { createCatalogPresentation, creditsOnlyOwnSite, sourceButton, visitButton } from '../src/js/views/shared/catalog-presentation.js';
 import {
   catalogEntries, eraSections, groupCatalog, modernTimelineEventBadge, modernTimelineLists,
   parseCatalog, shelfKey, timelineCheckpointTargets, timelineDrawOrder, updatedLabel,
@@ -310,19 +310,17 @@ test('list source pills name the curator and keep the exact private new-tab dest
   }
 });
 
-test('missing, unsafe and project-owned sources do not invent a curator pill', () => {
+test('missing, unsafe and project-owned sources show no Visit button; About this app links the project', () => {
   for (const source of [null, '', 'not a URL', 'javascript:alert(1)', 'http://example.org/',
     'https://github.com/raymond-nassar/recap-page/issues/759']) {
     assert.equal(sourceButton(el, { ...list, source }), null);
-    const link = visitButton(el, { ...list, source });
-    assert.equal(link.href, PROJECT_HOME, 'a list with no outside website links the project home page');
-    assert.equal(link.class, 'btn btn-g list-home-link');
-    assert.equal(link.target, '_blank');
-    assert.equal(link.rel, 'noopener noreferrer');
-    assert.equal(text(link), 'Visit the Recap Page website');
-    assert.equal(link['aria-label'], 'Visit the Recap Page website (opens in your browser)', 'it claims to be no list\'s source');
+    assert.equal(visitButton(el, { ...list, source }), null, 'a list with no outside website shows no Visit button');
   }
-  assert.equal(visitButton(el, null).href, PROJECT_HOME, 'a retired list has no entry to read');
+  assert.equal(visitButton(el, null), null, 'a retired list has no entry to read');
+  // Owner decision, 2026-12-29 ("visit_button=move"): the project's website moved to About this app.
+  const about = readFileSync(new URL('../src/index.html', import.meta.url), 'utf8')
+    .match(/<section id="view-about"[\s\S]*?<\/section>/)[0];
+  assert.match(about, /<a id="about-home-link" href="https:\/\/raymond-nassar\.github\.io\/recap-page\/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Visit the Recap Page website \(opens in your browser\)<\/a>/);
   assert.equal(visitButton(el, list).href, list.source);
   const mixed = { ...list, sourceOrigin: `${list.sourceOrigin}, with owner-selected additions` };
   assert.ok(text(presentation.attributionLine(mixed)).includes(mixed.sourceOrigin));
@@ -333,11 +331,11 @@ test('missing, unsafe and project-owned sources do not invent a curator pill', (
 // decorative, so the label and the spoken name stay exactly as approved.
 test('Visit buttons carry the decorative external-link glyph after an unchanged label', () => {
   const createIcon = (name, className) => el('svg', { icon: name, class: className, text: '' });
-  for (const link of [visitButton(el, list, createIcon), visitButton(el, null, createIcon)]) {
+  for (const link of [visitButton(el, list, createIcon)]) {
     const glyph = link.children.at(-1);
     assert.equal(glyph.icon, 'external');
     assert.equal(glyph.class, 'gi list-visit-glyph');
-    assert.match(text(link), /^Visit (Comic Book Herald|the Recap Page website)$/);
+    assert.equal(text(link), 'Visit Comic Book Herald');
     assert.match(link['aria-label'], /\(opens in your browser\)$/);
   }
 });

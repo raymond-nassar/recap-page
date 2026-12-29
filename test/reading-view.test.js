@@ -21,7 +21,7 @@ import { DEFAULT_FILTER, READING_FILTERS } from '../src/js/lib/readingFilters.js
 import { isLaunchable } from '../src/js/reader.js';
 import { eventReadingOrders, retainedEventReadingOrders } from '../src/data/eventReadingOrders.js';
 import { parseRoute } from '../src/js/lib/route.js';
-import { createCatalogPresentation, PROJECT_HOME } from '../src/js/views/shared/catalog-presentation.js';
+import { createCatalogPresentation } from '../src/js/views/shared/catalog-presentation.js';
 import {
   createReadingView,
   commitRows,
@@ -991,12 +991,13 @@ test('stale source results and failures cannot paint or focus a different list; 
       assert.equal(h.nodes.orderSource.childNodes.length, 0);
       assert.equal(h.nodes.orderDesc.hidden, true);
       assert.equal(globalThis.document.activeElement, h.nodes.orderName);
-      assert.equal(h.nodes.orderVisit.querySelector('a').href, PROJECT_HOME, 'a stale source never replaces the home button');
+      assert.equal(h.nodes.orderVisit.querySelector('a'), null, 'a stale source never shows a Visit button');
+      assert.equal(h.nodes.orderVisit.hidden, true);
     } finally { h.restore(); }
   }
 });
 
-test('lists without an outside website link the project home page without claiming it as their source', async () => {
+test('lists without an outside website show no Visit button', async () => {
   const state = seededState();
   state.lists['list-b'].catalogId = null;
   const catalog = { lists: [{ id: 'cat-a', name: 'Owner pick', source: 'https://github.com/raymond-nassar/recap-page/issues/1' }] };
@@ -1004,13 +1005,8 @@ test('lists without an outside website link the project home page without claimi
   const h = harness({ state, loadCatalog: async () => catalog, listAttribution: shared.attributionLine });
   try {
     const home = () => {
-      assert.equal(h.nodes.orderVisit.hidden, false);
-      const link = h.nodes.orderVisit.querySelector('a');
-      assert.equal(link.href, PROJECT_HOME);
-      assert.equal(heldText(link), 'Visit the Recap Page website');
-      assert.equal(link.getAttribute('aria-label'), 'Visit the Recap Page website (opens in your browser)');
-      assert.equal(link.target, '_blank');
-      assert.equal(link.rel, 'noopener noreferrer');
+      assert.equal(h.nodes.orderVisit.hidden, true);
+      assert.equal(h.nodes.orderVisit.querySelector('a'), null);
     };
     h.view.render();
     await new Promise(setImmediate);
@@ -1027,7 +1023,7 @@ test('lists without an outside website link the project home page without claimi
   const offline = harness({ state: seededState() });
   try {
     offline.view.render();
-    assert.equal(offline.nodes.orderVisit.querySelector('a').href, PROJECT_HOME, 'no catalog loader still links somewhere');
+    assert.equal(offline.nodes.orderVisit.querySelector('a'), null, 'no catalog loader shows no Visit button');
   } finally { offline.restore(); }
 });
 
