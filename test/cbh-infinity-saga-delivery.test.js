@@ -266,11 +266,12 @@ test('Infinity Saga pinned payload and catalog preserve historical Storylines me
   assert.equal(entry.emptyRecordCount, 11);
   assert.ok(!Object.hasOwn(entry, 'spotlightKind'));
   assert.equal(entry.source, ledger.sourceUrl);
-  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 276); // X-Men Red (2022) joins the events, then the three Hickman Avengers lead-ups, seven more event lead-ups, eleven 2020s event lead-ups and eight Comic Book Reading Orders events from the 1990s.
+  // The 5.5.0 batch adds Queen in Black to the events and 28 spotlights to the character runs.
+  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 276 + 1); // X-Men Red (2022) joins the events, then the three Hickman Avengers lead-ups, seven more event lead-ups, eleven 2020s event lead-ups and eight Comic Book Reading Orders events from the 1990s.
   assert.equal(catalog.lists.filter((row) => row.type === 'era').length,
     // Three later Comic Book Herald best-of pages are each delivered as one era list.
     20 + installmentPartIds.length + installmentStorylineIds.length);
-  assert.equal(catalog.lists.filter((row) => row.type === 'character-run').length, 108);
+  assert.equal(catalog.lists.filter((row) => row.type === 'character-run').length, 108 + 28);
   const normalized = parseCatalog(catalog);
   const storylines = shelfStories(groupCatalog(normalized.lists), 'lines');
   const acrossEras = decadeSections(storylines).find((section) => section.key === 'across-eras');

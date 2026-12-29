@@ -18,6 +18,7 @@ import {
 } from './helpers/mcu-tie-in-history.mjs';
 import { beforeIdentityJson } from './helpers/owner-identity-history.mjs';
 import { reviewed2025Pairs } from './helpers/reviewed-2025-viewer-links.mjs';
+import { cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
 
 const read = (file) => JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), 'utf8'));
 const digest = (ids) => createHash('sha256').update(JSON.stringify(ids)).digest('hex');
@@ -592,6 +593,25 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...creatorRunViewers].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The refresh after the 5.5.0 spotlight batch and Queen in Black matched 1,462 comics to exact
+  // viewers: 1,456 only the batch holds, and six Deadpool comics that Civil War to Secret Invasion
+  // already listed with no viewer until the Deadpool spotlight brought them into the match.
+  const batchOnly = new Set(cbroSpotlightBatchIds.flatMap((batchId) => read(read('catalog.json').lists
+    .find((entry) => entry.id === batchId).file).items.map(({ issueId }) => issueId)));
+  for (const entry of read('catalog.json').lists) {
+    if (cbroSpotlightBatchIds.includes(entry.id)) continue;
+    for (const { issueId } of read(entry.file).items) batchOnly.delete(issueId);
+  }
+  const deadpoolCivilWar = new Map([[16461, 9351], [16462, 9354], [17220, 9355], [17350, 9353], [17590, 9357],
+    [20644, 9356]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => deadpoolCivilWar.has(issueId)),
+    [...deadpoolCivilWar].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
+  const release550Viewers = links.links.filter(({ issueId }) => batchOnly.has(issueId));
+  assert.equal(release550Viewers.length, 1456);
+  assert.ok(release550Viewers.every(({ basis, source }) => basis === 'exact'
+    && source === 'continuity-guide-discord-2026-11-19'));
   const previous = links.links.filter(({ issueId }) => !slugIds.has(issueId)
     && !additions.has(issueId) && !xmenEra.has(issueId)
     && !reviewed2025.has(issueId) && !wolverine18.has(issueId) && issueId !== fcbd
@@ -602,7 +622,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
-    && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId));
+    && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId)
+    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId));
   assert.equal(previous.length, 17663);
   assert.equal(digest(previous), '0bec147ce327f7287cd5d6a02f6c303295a5f51c78da9f43a9a3be6e981d219f');
   const { unapprovedIssueIds: currentPending, ...frozenMu } = mu;
@@ -632,13 +653,18 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   const laterPending = new Set([
     ...actsPending, ...krakoaPending, ...fullListPending, ...modernAdditionPending, ...cbhPagePending, ...spotlightPending,
     ...release530Pending, ...hellfireGalaPending, ...marvelAgesPending,
+    // Comics only the 5.5.0 batch holds that have no exact viewer yet; pending, not dropped.
+    ...currentPending.filter((id) => batchOnly.has(id)),
   ]);
   assert.ok([...laterPending].every((id) => currentPending.includes(id)
     && !links.links.some(({ issueId }) => issueId === id) && !mu.issueIds.includes(id)));
   // World War Hulk Prologue: World Breaker #1 left the pending list when it gained its viewer on
-  // 2026-12-07, so it is restored here to reconstruct the earlier approval.
-  const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507].sort((a, b) => a - b);
+  // 2026-12-07, and the six Civil War to Secret Invasion Deadpool comics left it in 5.5.0, so they
+  // are restored here to reconstruct the earlier approval.
+  const unapprovedIssueIds = [...currentPending.filter((id) => !laterPending.has(id)), 13507,
+    ...deadpoolCivilWar.keys()].sort((a, b) => a - b);
   assert.ok(!currentPending.includes(13507));
+  assert.ok([...deadpoolCivilWar.keys()].every((id) => !currentPending.includes(id)));
   // Only these reviewed comics moved from MU to direct viewers; reconstruct the earlier approval
   // rather than replacing its digest with one that could hide an unrelated edit.
   assert.equal(new Set(mu.issueIds).size, mu.issueIds.length);

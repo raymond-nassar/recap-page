@@ -164,7 +164,8 @@ test('Moon Knight publishes one selected MCU Prep card, not a character guide or
     .select(catalogEntries(catalog.lists)).map((story) => story.lists[0].id)), expectedScreenIds);
   // 87 at main 6c218f01; the 5.3.0 batch adds six spotlights: wolverine-1982, silver-surfer-thanos-quest,
   // hulk-future-imperfect-1992, wolverine-1988-100, inhumans-1998 and age-of-apocalypse-selected-stories.
-  assert.equal(shelfLists(catalog.lists, 'spotlights').length, 87 + 6);
+  // The 5.5.0 batch adds 28 Comic Book Reading Orders spotlights.
+  assert.equal(shelfLists(catalog.lists, 'spotlights').length, 87 + 6 + 28);
   assert.ok(!shelfLists(catalog.lists, 'spotlights').some((item) => item.id === id));
   assert.equal(catalog.paths.some((path) => path.steps.includes(id)), false);
   assert.equal(pathPlacements(catalog.paths, catalog.lists).has(`list:${id}`), false);

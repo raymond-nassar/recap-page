@@ -1,5 +1,5 @@
 import { beforeXmenEraManifest } from './helpers/xmen-era-history.mjs';
-import { currentReadingCensus } from './helpers/current-reading-library.mjs';
+import { cbroSpotlightBatchIds, currentReadingCensus } from './helpers/current-reading-library.mjs';
 import { readPreSuccessorWolverinePublication } from './helpers/wolverine-correction-history.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -57,6 +57,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const laterCreatorRunIds = Object.freeze(['hulk-by-peter-david', 'jim-starlins-cosmic-saga', 'fantastic-four-by-mark-waid',
   'thor-by-jason-aaron']);
 const withoutLaterCreatorRuns = (lists) => lists.filter((entry) => !laterCreatorRunIds.includes(entry.id));
+// The spotlight batch and Queen in Black came after Moon Knight's renewed review too, under their own.
+const moonKnightLaterIds = Object.freeze([...laterCreatorRunIds, ...cbroSpotlightBatchIds]);
 const abominationCandidateId = 'abomination-reading-order';
 const candidateId = 'white-tiger-ava-ayala';
 const blackPantherCandidateId = 'black-panther-reading-order';
@@ -3890,7 +3892,7 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
   // library, later guides included, so the report is rebuilt from that library rather than replayed.
   const currentReport = await buildLiveReportForMapping(
     path.join(root, `scripts/data/cbh-mappings/${moonKnightCandidateId}.json`), [],
-    { excludedOrderIds: laterCreatorRunIds },
+    { excludedOrderIds: moonKnightLaterIds },
   );
 
   assert.equal(record.deliveryStatus, 'shipped');
@@ -4038,7 +4040,7 @@ test('Moon Knight settles issue 310 with exact identities and availability exclu
     mapping,
     report,
     currentLibraryDigest: libraryDigestExcludingOrders(reviewedLibrary,
-      [moonKnightCandidateId, ...laterCreatorRunIds]),
+      [moonKnightCandidateId, ...moonKnightLaterIds]),
     expectedOrderIds: report.comparisons.map((comparison) => comparison.orderId),
   }));
 });
@@ -4820,9 +4822,10 @@ test('the first character batch stays exact through evidence, catalog, and gener
   assert.equal(new Set(allBatchIds).size, 81);
   assert.equal(catalog.lists.length, currentReadingCensus.visible);
   const characterRuns = catalog.lists.filter((entry) => entry.type === 'character-run');
-  assert.equal(characterRuns.length, 108);
+  // The 5.5.0 batch adds 28 Comic Book Reading Orders spotlights, none of them grouped.
+  assert.equal(characterRuns.length, 108 + 28);
   // The retired X-Men pair shared one group; its replacements are two separately addable guides.
-  assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 108);
+  assert.equal(new Set(characterRuns.map((entry) => entry.group ?? entry.id)).size, 108 + 28);
 
 });
 

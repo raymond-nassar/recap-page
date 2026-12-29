@@ -11,6 +11,7 @@ import { composeOwnerAdditions, ownerAdditionsDigestFor } from '../scripts/lib/c
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { validateVendoredCatalog } from '../scripts/vendor-orders.mjs';
+import { cbroSpotlightBatchComparison, cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 
@@ -173,9 +174,18 @@ test('the authoring route publishes the sealed 38 with the seven reviewed additi
   await Promise.all([dir('src', 'data'), dir('scripts', 'data'), options.mappingsDir, options.packetsDir,
     options.overlapsDir, options.ownerAdditionsDir].map((folder) => mkdir(folder, { recursive: true })));
   const real = (...parts) => path.join(ROOT, ...parts);
-  const manifest = JSON.parse(await readFile(real('src', 'data', 'curated-lists.json'), 'utf8'));
+  const current = JSON.parse(await readFile(real('src', 'data', 'curated-lists.json'), 'utf8'));
+  // The 5.5.0 spotlight batch came after this review and shares some of the additions. Its own batch
+  // review approved those shared comics, so the route runs against the library the additions saw.
+  const batchShared = Object.fromEntries(cbroSpotlightBatchIds
+    .map((laterId) => [laterId, cbroSpotlightBatchComparison(laterId, id).sharedIds
+      .filter((issueId) => ['8456', '32585', '32586', '44870', '46038', '46040', '46042'].includes(issueId))])
+    .filter(([, shared]) => shared.length));
+  assert.deepEqual(Object.keys(batchShared), ['apocalypse-spotlight', 'deadpool-spotlight', 'psylocke-spotlight']);
+  assert.equal(batchShared['deadpool-spotlight'].length, 7);
+  const manifest = { ...current, lists: current.lists.filter((entry) => !cbroSpotlightBatchIds.includes(entry.id)) };
   await Promise.all([
-    copyFile(real('src', 'data', 'curated-lists.json'), options.manifestFile),
+    writeFile(options.manifestFile, JSON.stringify(manifest, null, 2), 'utf8'),
     ...manifest.lists.map((entry) => entry.out || `${entry.id}.json`)
       .map((file) => copyFile(real('src', 'data', file), dir('src', 'data', file))),
     ...['modern', 'supplemental', 'character', 'ultimate', 'young-readers', 'mcu-companion']

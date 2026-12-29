@@ -9,6 +9,7 @@ import {
 import { buildReportForMapping } from '../scripts/report-order-overlap.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { identityCorrections } from '../src/data/identityCorrections.js';
+import { cbroSpotlightBatchIds } from './helpers/current-reading-library.mjs';
 
 const baseline = 'a75bad94eca054c584980ab40633f7077462444f';
 const read = (file) => JSON.parse(readFileSync(file, 'utf8'));
@@ -64,7 +65,7 @@ test('Gala overlap reports use the same corrected library in both directions', a
       excludedOrderIds: ['infinity-gauntlet', 'infinity-war', 'infinity-crusade', 'maximum-carnage',
         'siege-of-darkness', 'over-the-edge', 'age-of-apocalypse', 'heroes-reborn-1996-cbro',
         'avengers-by-kurt-busiek', 'hulk-by-peter-david', 'jim-starlins-cosmic-saga',
-        'fantastic-four-by-mark-waid', 'thor-by-jason-aaron'],
+        'fantastic-four-by-mark-waid', 'thor-by-jason-aaron', ...cbroSpotlightBatchIds],
     });
     assert.deepEqual(stored, actual);
     const other = id === emma ? hope : emma;

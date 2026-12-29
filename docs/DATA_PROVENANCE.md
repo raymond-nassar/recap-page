@@ -429,14 +429,14 @@ There are 515 pinned reading-order payloads under
 [`src/data/`](../src/data): 509 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 511 active files hold
-42,174 issue records covering 22,012 distinct tracked identities. The visible files hold 40,784 of those records;
+discovery but stay readable for saved lists and offline copies. The 540 active files hold
+49,842 issue records covering 23,575 distinct tracked identities. The visible files hold 48,452 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 511 active payloads, 34,861
-records carry a cover URL and 32,648 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 540 active payloads, 42,509
+records carry a cover URL and 40,029 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -5243,8 +5243,11 @@ Every comic was resolved to a single marvel.com issue identity in
 another list, and no marvel.com or read.marvel.com page was read. Details come from 5,318 individual comic records: 5,297 read on 2026-12-29
 within the app's request budget, one reused, and 20 recorded refusals (HTTP 404). The refusals are Queen in
 Black's 18 comics and two in Carnage, which keep their identity with no inferred details. The
-offline reading-link refresh added 1,470 exact Marvel Comics app links; 257 new comics keep no app
-link rather than borrowing another comic's. Ten published rows
+offline reading-link refresh added 1,462 exact Marvel Comics app links; 265 new comics keep no app
+link rather than borrowing another comic's. Eight of those 265 are comics that Blood Hunt, Civil
+War II, Secret Empire and Wolverine already show by their app viewer alone, so the viewer stays with
+those lists and the two copies keep separate progress until
+[#1880](https://github.com/raymond-nassar/recap-page/issues/1880) settles one identity. Ten published rows
 follow the volume the guide names rather than its Marvel Comics app link, which opens a different
 volume; [#1864](https://github.com/raymond-nassar/recap-page/issues/1864) tracks those links. They
 are Cable at source positions 388 to 390, Domino at 289 to 291, Rogue at 129 and 130, and

@@ -5929,9 +5929,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-166|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:25-166",
-    "fp": "a5e5ecedbdd5c7d1",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-187|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:25-187",
+    "fp": "319f30f1e71ce6b7",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
@@ -6089,13 +6089,13 @@
     "fp": "c8626bc672697869",
     "head": "Comic, series and creator details come from"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:225-254|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:225-254",
-    "fp": "22883d716899bf33",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:226-259|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:226-259",
+    "fp": "22dbf5557512b8c4",
     "head": "export function importNewCatalog(input, muInput, items, rows) {"
   },
-  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:421-488|0": {
-    "anchor": "scripts/marvel-comics-app-links.mjs:421-488",
+  "docs/MAINTAINING.md|refresh-comic-reading-links|scripts/marvel-comics-app-links.mjs:426-493|0": {
+    "anchor": "scripts/marvel-comics-app-links.mjs:426-493",
     "fp": "8ce0d62ef8c0eeb3",
     "head": "export function buildMuModule(input, items, viewerLinks) {"
   },

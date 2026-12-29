@@ -2057,11 +2057,12 @@ series-title, issue-number and on-sale-year rules against the entire catalog. Wh
 an exact match, it can use an existing Marvel details address whose full slug matches the export's
 series, volume start year and issue number. The slug must refer to the same catalog ID and be
 unique on both sides. A conflicting identity, number, edition, or sale date rules the match out.
-The import only adds links for identities without an existing viewer. A verified viewer
+The import only adds links for identities without an existing viewer. It also leaves a viewer to
+any guide comic already listed by that viewer alone, so one comic never gets a second checkmark. A verified viewer
 match supersedes any matching legacy number approval or exclusion: the source approval stays
 intact, but its generated number list omits that comic. Earlier viewer links are not revised, and
 the runtime reads only the verified viewer table, not the legacy number list
-(`scripts/marvel-comics-app-links.mjs:225-254`, `scripts/marvel-comics-app-links.mjs:421-488`,
+(`scripts/marvel-comics-app-links.mjs:226-259`, `scripts/marvel-comics-app-links.mjs:426-493`,
 `src/js/lib/marvelComicsApp.js:8-25`). Repeated runs make no further changes unless the catalog
 or unresolved match changes.
 

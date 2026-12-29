@@ -305,6 +305,22 @@ test('new catalog import does not turn a Find-only comic into a direct or legacy
     /Find-only comic 2/);
 });
 
+test('new catalog import leaves a viewer already held by a viewer-only guide comic to that comic', () => {
+  // Blood Hunt lists Midnight Sons: Blood Hunt #1 by its viewer alone. Linking the same viewer to the
+  // provider number a later guide resolved would give that comic a second checkmark (#1601).
+  const base = inputFrom({ rows: [row(1, 'exact', [101])] });
+  const held = { issueId: viewerKey(102), appViewer: 102 };
+  const items = [{ issueId: 1 }, { issueId: 2 }, { issueId: 3 }, held];
+  const mu = { status: 'owner-approved', asOf: '2026-11-18', approvedGroups: ['unknown-unlimited'], issueIds: [] };
+  const rows = [exportRow(2, 'exact', [102]), exportRow(3, 'exact', [103])];
+  const result = importNewCatalog(base, mu, items, rows);
+  assert.deepEqual(result.input.links.map(({ issueId, viewer: number }) => [issueId, number]), [[1, 101], [3, 103]]);
+  assert.deepEqual(result.muInput.unapprovedIssueIds, [2]);
+  const untagged = importNewCatalog(base, mu, [{ issueId: 1 }, { issueId: 2 }, { issueId: 3 },
+    { issueId: viewerKey(102) }], rows);
+  assert.equal(untagged.added, 2, 'a key without its own viewer field holds nothing');
+});
+
 test('private export merges exact selections without extending the year-shift approval', () => {
   const base = inputFrom({ rows: [row(1, 'exact', [101]), row(2, 'exact', [102])] });
   const matches = {

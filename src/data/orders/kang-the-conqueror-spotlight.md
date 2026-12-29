@@ -113,7 +113,7 @@ The [source ledger](../../../scripts/data/curated-source-ledgers/kang-the-conque
 - [ ] [Universe X (2000) #9 <!-- mrt:source-occurrence=107 -->](https://www.marvel.com/comics/issue/11913/universe_x_2000_9)
 - [ ] [Universe X (2000) #10 <!-- mrt:source-occurrence=108 -->](https://www.marvel.com/comics/issue/11903/universe_x_2000_10)
 - [ ] [Universe X (2000) #11 <!-- mrt:source-occurrence=109 -->](https://www.marvel.com/comics/issue/11904/universe_x_2000_11)
-- [ ] [Universe X Special: Iron Men  (2001) #1 <!-- mrt:source-occurrence=110 -->](https://www.marvel.com/comics/issue/11916/universe_x_special_iron_men_2001_1)
+- [ ] [Universe X Special: Iron Men (2001) #1 <!-- mrt:source-occurrence=110 -->](https://www.marvel.com/comics/issue/11916/universe_x_special_iron_men_2001_1)
 - [ ] [Universe X (2000) #12 <!-- mrt:source-occurrence=111 -->](https://www.marvel.com/comics/issue/11905/universe_x_2000_12)
 - [ ] [Avengers (1998) #41 <!-- mrt:source-occurrence=112 -->](https://www.marvel.com/comics/issue/17525/avengers_1998_41)
 - [ ] [Avengers (1998) #42 <!-- mrt:source-occurrence=113 -->](https://www.marvel.com/comics/issue/17526/avengers_1998_42)
