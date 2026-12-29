@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { webcrypto } from 'node:crypto';
-import { Store, KEY, PRERESTORE_KEY } from '../src/js/storage.js';
+import { Store, KEY, PRERESTORE_KEY, SALVAGE_KEY } from '../src/js/storage.js';
 import { addIssuesToList, createEmptyState, createList, exportBackup, markRead, migrate, upsertIssue } from '../src/js/lib/model.js';
-import { captureCompleteBackup } from '../src/js/lib/completeBackup.js';
+import { captureCompleteBackup, parseCompleteBackup, prepareCompleteRestore } from '../src/js/lib/completeBackup.js';
 import { createReadingStorage } from '../src/js/lib/savedDetails.js';
 import { CompleteRestore, reconcileAtStart } from '../src/js/lib/completeRestore.js';
 import { observeSavedWrites } from '../src/js/lib/cloudCoordinator.js';
@@ -414,4 +414,130 @@ test('replaying a legacy journal can put a nonstandard prior value back verbatim
     await storage.prepare([{ key: KEY, value: current }], () => storage.setItem(KEY, current));
     assert.equal(storage.getItem(KEY), current);
   }
+});
+
+// Chromium erases an IndexedDB store that reports corruption and leaves localStorage alone, so a
+// large library can open with its comic details gone for good (review r5088980032 on #1884).
+function library(count, name) {
+  const id = name.toLowerCase();
+  const items = Array.from({ length: count }, (_, i) => ({ issueId: i + 1, title: `${name} comic ${i}`, mu: '2000-01-01' }));
+  return addIssuesToList(createList(createEmptyState(), { name, id }), id, items).state;
+}
+
+const keptCopies = (disk) => [...disk.keys()].filter((key) => key.startsWith(SALVAGE_KEY)).map((key) => disk.get(key));
+
+for (const [label, damage] of [
+  ['removed', (records) => records.clear()],
+  ['altered', (records) => { for (const id of records.keys()) records.set(id, '{}'); }],
+]) {
+  test(`comic details ${label} for good let the reader start fresh, keeping what is left byte for byte`, async () => {
+    const { disk, records, open } = fixture();
+    const first = await open();
+    await first.updatePrepared(() => markRead(library(2200, 'Large'), 1, true, 5));
+    const complete = await captureCompleteBackup({ storage: first.storage, cryptoProvider: webcrypto });
+    const backup = await parseCompleteBackup(complete.text, { cryptoProvider: webcrypto });
+    const stored = disk.get(KEY);
+    damage(records);
+    const store = await open();
+    assert.ok(store.blocked && store.detailsLost);
+    assert.match(store.blockedReason, /^Your library's comic details are missing from this browser, and reopening won't bring them back\./);
+    store.update((s) => createList(s, { name: 'Must refuse' }));
+    assert.equal(store.lastUpdateOk, false, 'ordinary saves stay paused');
+    await assert.rejects(captureCompleteBackup({ storage: store.storage, cryptoProvider: webcrypto }));
+    assert.throws(() => prepareCompleteRestore({ backup, storage: store.storage, isExclusive: () => true }), {
+      message: "Your library's comic details are missing. Start fresh first, then restore this backup. Nothing was replaced.",
+    });
+    assert.equal(disk.size, 1, 'nothing is written before the reader chooses');
+    assert.equal(store.salvagedRaw(), stored, 'Download offers the stored bytes');
+    assert.deepEqual(store.salvageCopies(), []);
+    assert.equal(store.startFresh(), true, store.lastError);
+    assert.deepEqual(JSON.parse(store.storage.getItem(KEY)).listOrder, []);
+    assert.deepEqual(keptCopies(disk), [stored], 'starting fresh keeps the stored bytes aside');
+    assert.ok(!store.detailsUnavailable && !store.detailsLost);
+    const reopened = await open();
+    assert.equal(reopened.blocked, false, 'no second offer after the choice');
+    assert.equal(reopened.salvageCopies()?.length, 1);
+  });
+}
+
+test('a details database that does not answer still refuses every replacement and keeps nothing aside', async () => {
+  const { disk, database, open } = fixture();
+  const first = await open();
+  await first.updatePrepared(() => library(2200, 'Large'));
+  const stored = disk.get(KEY);
+  database.read = async () => { throw Object.assign(new Error('timeout'), { name: 'SavedDetailsError' }); };
+  const store = await open();
+  assert.ok(store.blocked && store.detailsUnavailable && !store.detailsLost);
+  assert.match(store.blockedReason, /Reopen the app to try again/);
+  assert.equal(store.captureRestore().ok, false);
+  assert.equal(store.startFresh(), false);
+  assert.equal(disk.size, 1, 'nothing is set aside for a failure that reopening can fix');
+  assert.equal(disk.get(KEY), stored);
+});
+
+test('a saved copy whose comic details are gone no longer blocks restoring a backup', async () => {
+  const { disk, records, open } = fixture();
+  const first = await open();
+  await first.updatePrepared(() => library(2200, 'Large'));
+  assert.ok((await first.restorePrepared(JSON.stringify(exportBackup(library(5, 'Small'))), first.captureRestore())).ok);
+  const snapshot = disk.get(PRERESTORE_KEY);
+  assert.ok(snapshot.includes('"detailId":'));
+  records.clear();
+  const store = await open();
+  assert.equal(store.blocked, false);
+  const expected = store.captureRestore();
+  assert.equal(expected.ok, true, expected.errors?.join(' '));
+  assert.equal(expected.snapshot, snapshot, 'the lost copy reads as its stored bytes');
+  assert.equal(store.restoreOffer().summary, "This saved copy's comic details are missing, so it can't be restored.");
+  const result = await store.restorePrepared(JSON.stringify(exportBackup(library(3, 'Backup'))), expected);
+  assert.equal(result.ok, true, result.errors?.join(' '));
+  assert.deepEqual(JSON.parse(store.storage.getItem(KEY)).listOrder, ['backup']);
+});
+
+test('a backup replaces a library whose comic details are gone, keeping what was left and the saved copy', async () => {
+  const { disk, records, open } = fixture();
+  const first = await open();
+  await first.updatePrepared(() => library(5, 'Small'));
+  assert.ok((await first.restorePrepared(JSON.stringify(exportBackup(library(2200, 'Large'))), first.captureRestore())).ok);
+  const stored = disk.get(KEY);
+  const snapshot = disk.get(PRERESTORE_KEY);
+  assert.ok(stored.includes('"detailId":') && !snapshot.includes('"detailId":'), 'a lost library beside a restorable saved copy');
+  records.clear();
+  const store = await open();
+  const expected = store.captureRestore();
+  assert.equal(expected.ok, true, expected.errors?.join(' '));
+  assert.equal(expected.lost, true);
+  assert.equal(expected.main, stored);
+  const result = await store.restorePrepared(JSON.stringify(exportBackup(library(2300, 'Backup'))), expected);
+  assert.equal(result.ok, true, result.errors?.join(' '));
+  assert.deepEqual(JSON.parse(store.storage.getItem(KEY)).listOrder, ['backup']);
+  assert.ok(disk.get(KEY).includes('"detailId":'), 'the large backup keeps its details in the database');
+  assert.deepEqual(keptCopies(disk), [stored], 'what was left is kept byte for byte');
+  assert.equal(disk.get(PRERESTORE_KEY), snapshot, 'the saved copy that still restores is untouched');
+  const offer = store.restoreOffer();
+  assert.equal(offer.kind, 'copy', 'no Undo is offered to a library that cannot be restored');
+  assert.match(offer.summary, /^1 lists, 5 comics/);
+  store.update((s) => markRead(s, 1, true, 7));
+  assert.equal(store.lastUpdateOk, true, 'saving resumes');
+  assert.equal((await open()).blocked, false);
+});
+
+test('a library whose comic details are gone is never replaced unless its kept copy reads back', async () => {
+  const { disk, raw, records, open } = fixture();
+  const first = await open();
+  await first.updatePrepared(() => library(2200, 'Large'));
+  const stored = disk.get(KEY);
+  records.clear();
+  const setItem = raw.setItem;
+  raw.setItem = (key, value) => { if (!key.startsWith(SALVAGE_KEY)) setItem(key, value); };
+  const store = await open();
+  const expected = store.captureRestore();
+  assert.equal(expected.lost, true);
+  const result = await store.restorePrepared(JSON.stringify(exportBackup(library(3, 'Backup'))), expected);
+  assert.equal(result.ok, false);
+  assert.equal(result.changed, false);
+  assert.equal(disk.get(KEY), stored);
+  assert.equal(store.startFresh(), false);
+  assert.equal(disk.get(KEY), stored);
+  assert.ok(store.blocked && store.detailsLost);
 });

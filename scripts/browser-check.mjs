@@ -18011,12 +18011,109 @@ SCENARIOS.push({
     });
     t.check('a large saved copy survives closure of the original store and restores every saved comic',
       result.restored && result.undo && result.kept && result.exact);
+    // Reopening can fix a database that does not answer, so that case keeps the reopen advice and
+    // offers nothing that would replace the library.
+    const unanswered = await page.evaluateOnNewDocument(() => {
+      const openDatabase = IDBFactory.prototype.open;
+      IDBFactory.prototype.open = function (name, ...rest) {
+        if (name === 'mrt-saved-details-v1') throw new DOMException('Synthetic unanswered open', 'UnknownError');
+        return openDatabase.call(this, name, ...rest);
+      };
+    });
+    const settled = () => !document.querySelector('#reader-save-paused').hidden || !document.querySelector('#blocked-banner').hidden;
     await openFresh(page, '/#/data');
-    await page.waitForSelector('#reader-save-paused:not([hidden])');
-    t.check('a missing database pauses saving, preserves the main value and refuses an empty file export',
-      await page.evaluate((prior) => document.querySelector('#btn-export-json').disabled
-        && document.querySelector('#reader-save-paused').textContent.includes('saved comic details')
-        && localStorage.getItem('mrt.state.v2') === prior, result.raw));
+    await page.waitForFunction(settled);
+    const paused = await page.evaluate((prior) => ({
+      line: document.querySelector('#reader-save-paused').textContent,
+      banner: !document.querySelector('#blocked-banner').hidden,
+      exportOff: document.querySelector('#btn-export-json').disabled,
+      kept: localStorage.getItem('mrt.state.v2') === prior,
+    }), result.raw);
+    await page.removeScriptToEvaluateOnNewDocument(unanswered.identifier);
+    t.check('a details database that does not answer pauses saving with the reopen advice and refuses an empty file export',
+      paused.line.includes('saved comic details') && paused.line.includes('Reopen') && !paused.banner
+        && paused.exportOff && paused.kept, JSON.stringify(paused));
+    // The deleted database answers without the version, which reopening cannot bring back.
+    await openFresh(page, '/#/data');
+    await page.waitForFunction(settled);
+    const lost = await page.evaluate(async (prior) => {
+      const { setDownloadHandler, browserDownload } = await import('./js/lib/download.js');
+      let file = null;
+      setDownloadHandler((download) => { file = download; return true; });
+      try {
+        document.querySelector('#btn-download-salvage').click();
+        for (let i = 0; i < 100 && !file; i += 1) await new Promise((resolve) => setTimeout(resolve, 20));
+      } finally {
+        setDownloadHandler(browserDownload);
+      }
+      return {
+        why: document.querySelector('#blocked-why').textContent,
+        banner: !document.querySelector('#blocked-banner').hidden,
+        paused: !document.querySelector('#reader-save-paused').hidden,
+        exportOff: document.querySelector('#btn-export-json').disabled,
+        kept: localStorage.getItem('mrt.state.v2') === prior,
+        downloaded: file?.text === prior,
+        snapshot: localStorage.getItem('mrt.state.prerestore'),
+      };
+    }, result.raw);
+    const shown = JSON.stringify({ ...lost, snapshot: undefined });
+    t.check('a deleted details database shows the recovery panel with both ways out instead of the reopen advice',
+      lost.banner && !lost.paused && lost.why === "Your library's comic details are missing from this browser, and reopening won't bring them back. Restore a backup in Backup & settings, or start fresh.", shown);
+    t.check('the library left behind stays in place, downloads byte for byte and still refuses an empty file export',
+      lost.kept && lost.downloaded && lost.exportOff, shown);
+    const entry = ACTUAL_CATALOG.lists.find((list) => list.id === 'house-of-m');
+    const backup = await page.evaluate(async ({ id, name, description, file }) => {
+      const model = await import('./js/lib/model.js');
+      const order = await (await fetch(`./data/${file}`)).json();
+      let state = model.createList(model.createEmptyState(), { name, id, catalogId: id, description });
+      state = model.addIssuesToList(state, id, order.items.map((item) => ({ ...item, source: 'curated' }))).state;
+      return { text: JSON.stringify(model.exportBackup(state)), first: state.lists[id].itemIds[0] };
+    }, { id: entry.id, name: entry.name, description: entry.description, file: entry.file });
+    await page.evaluate((text) => {
+      const files = new DataTransfer();
+      files.items.add(new File([text], 'recap-reading-data.json', { type: 'application/json' }));
+      const input = document.querySelector('#restore-file');
+      input.files = files.files;
+      input.dispatchEvent(new Event('change', { bubbles: true }));
+    }, backup.text);
+    await page.waitForFunction(() => document.querySelector('#ask').open || document.querySelector('#restore-report').textContent.length > 0);
+    const asked = await page.evaluate(() => (document.querySelector('#ask').open
+      ? { open: true, body: document.querySelector('#ask-body').textContent }
+      : { open: false, report: document.querySelector('#restore-report').textContent }));
+    t.check('a backup file restore asks with the approved words for a library whose comic details are missing',
+      asked.open && asked.body === 'This replaces all lists, notes, comic ratings, reading progress, deferrals, choices saved in older versions and comics added by hand. Your current library is kept aside as a copy you can download, because its comic details are missing.',
+      JSON.stringify(asked));
+    if (!asked.open) return;
+    await click(page, '#ask-ok');
+    await page.waitForFunction(() => document.querySelector('#restore-report').textContent.length > 0);
+    const replaced = await page.evaluate((prior, snapshot, id) => {
+      const copies = Object.keys(localStorage).filter((key) => key.startsWith('mrt.state.salvage'));
+      return {
+        report: document.querySelector('#restore-report').textContent,
+        banner: !document.querySelector('#blocked-banner').hidden,
+        paused: !document.querySelector('#reader-save-paused').hidden,
+        exportOn: !document.querySelector('#btn-export-json').disabled,
+        list: Boolean(JSON.parse(localStorage.getItem('mrt.state.v2')).lists?.[id]),
+        kept: copies.some((key) => localStorage.getItem(key) === prior),
+        rows: document.querySelectorAll('#salvage-list .salvage-row').length,
+        snapshot: localStorage.getItem('mrt.state.prerestore') === snapshot,
+      };
+    }, result.raw, lost.snapshot, entry.id);
+    t.check('the backup replaces the library and says where the earlier one is kept',
+      replaced.report.includes('Reading data restored. Your earlier library is kept aside under Copies kept after a failed read.')
+        && !replaced.banner && !replaced.paused && replaced.exportOn && replaced.list, JSON.stringify(replaced));
+    t.check('the earlier library is listed under the kept copies byte for byte, and the saved copy is untouched',
+      replaced.kept && replaced.rows > 0 && replaced.snapshot, JSON.stringify(replaced));
+    await openFresh(page, `/#/read/${entry.id}?full=1`);
+    await page.waitForSelector('#rows .row');
+    await click(page, `#rows .cb[data-key="${backup.first}"]`);
+    const resumed = await page.evaluate((first) => ({
+      banner: !document.querySelector('#blocked-banner').hidden,
+      paused: !document.querySelector('#reader-save-paused').hidden,
+      read: Boolean(JSON.parse(localStorage.getItem('mrt.state.v2')).read?.[first]),
+    }), backup.first);
+    t.check('after reopening, saving works again and nothing is paused', resumed.read && !resumed.banner && !resumed.paused,
+      JSON.stringify(resumed));
   },
 });
 

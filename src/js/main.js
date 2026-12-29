@@ -2675,7 +2675,8 @@ const recoveryView = createRecoveryView({
     verifySalvage: $('#verify-salvage'),
     salvageList: $('#salvage-list'),
   }),
-  isBlocked: () => store.blocked && !store.saveUncertain && !store.detailsUnavailable && !isListRevisionVerificationPaused(store),
+  isBlocked: () => store.blocked && !store.saveUncertain && (!store.detailsUnavailable || store.detailsLost)
+    && !isListRevisionVerificationPaused(store),
   blockedReason: () => store.blockedReason,
   hasPreRestoreSnapshot: () => store.hasPreRestoreSnapshot(),
   clearRecoveryNotice: () => clearNotice('recovery-copy'),
@@ -3661,8 +3662,10 @@ function renderAll() {
   // which would then wipe the backup they had just restored.
   $('#list-revision-uncertain-banner').hidden = !isListRevisionVerificationPaused(store, { uncertainOnly: true });
   const paused = $('#reader-save-paused');
-  paused.hidden = !store.saveUncertain && !store.detailsUnavailable;
-  paused.textContent = paused.hidden ? '' : store.detailsUnavailable ? DETAILS_UNAVAILABLE : store.blockedReason;
+  // A permanent loss is explained by the recovery panel, so only a failure reopening can fix shows
+  // the reopen advice here.
+  paused.hidden = !store.saveUncertain && (!store.detailsUnavailable || store.detailsLost);
+  paused.textContent = paused.hidden ? '' : store.saveUncertain ? store.blockedReason : DETAILS_UNAVAILABLE;
   $('#btn-export-json').disabled = store.detailsUnavailable || store.saveUncertain;
   recoveryView.render();
   dataView.renderRestoreOffer();
