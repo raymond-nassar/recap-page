@@ -2234,8 +2234,8 @@
     "fp": "0c6537943c08c527",
     "head": "<script type=\"module\" src=\"./dev-faults.js\"></script>"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1834|0": {
-    "anchor": "src/index.html:1834",
+  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1833|0": {
+    "anchor": "src/index.html:1833",
     "fp": "9f74c3a9fa356fa2",
     "head": "<script type=\"module\" src=\"./js/app.js\"></script>"
   },
@@ -6424,8 +6424,8 @@
     "fp": "94990e1841fd1e69",
     "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
-  "docs/UX_STUDY.md|keyboard|src/styles.css:1214|0": {
-    "anchor": "src/styles.css:1214",
+  "docs/UX_STUDY.md|keyboard|src/styles.css:1216|0": {
+    "anchor": "src/styles.css:1216",
     "fp": "7077ab405dd69458",
     "head": ".fp input { position: absolute; opacity: 0; width: 1px; height: 1px; }"
   },
@@ -6479,8 +6479,8 @@
     "fp": "db259222d4972b1d",
     "head": "function wire(key) {"
   },
-  "docs/UX_STUDY.md|sweep-result|src/styles.css:2859-2861|0": {
-    "anchor": "src/styles.css:2859-2861",
+  "docs/UX_STUDY.md|sweep-result|src/styles.css:2861-2863|0": {
+    "anchor": "src/styles.css:2861-2863",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6504,8 +6504,8 @@
     "fp": "3cbc7d76b21e95fa",
     "head": "// Generated from src/data/hickman_full.json - real issues and real covers. The synopses this"
   },
-  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:2859-2861|0": {
-    "anchor": "src/styles.css:2859-2861",
+  "docs/UX_STUDY.md|user-preference-emulation|src/styles.css:2861-2863|0": {
+    "anchor": "src/styles.css:2861-2863",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6534,13 +6534,13 @@
     "fp": "ba9fc4d401e78741",
     "head": "/* Two purples, because one cannot serve both jobs on a dark page. `--accent` is a"
   },
-  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1339-1340|0": {
-    "anchor": "src/styles.css:1339-1340",
+  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1341-1342|0": {
+    "anchor": "src/styles.css:1341-1342",
     "fp": "4867cdf75f778888",
     "head": ".row.is-read .rt { color: var(--read-fg); text-decoration: line-through; }"
   },
-  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1342|0": {
-    "anchor": "src/styles.css:1342",
+  "docs/UX_STUDY.md|ux-a-002-read-rows-are-dimmed-by-a-blanket-opaci|src/styles.css:1344|0": {
+    "anchor": "src/styles.css:1344",
     "fp": "6ba162a32bf16415",
     "head": ".row.is-read img { opacity: .5; }"
   },
@@ -6559,13 +6559,13 @@
     "fp": "d9fb3bc05f56276d",
     "head": "/* The top stop was #171a2099 (60% opaque). At that alpha the blurred cover art"
   },
-  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1325-1328|0": {
-    "anchor": "src/styles.css:1325-1328",
+  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1327-1330|0": {
+    "anchor": "src/styles.css:1327-1330",
     "fp": "34198f053a33a7cc",
     "head": ".row {"
   },
-  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1356-1359|0": {
-    "anchor": "src/styles.css:1356-1359",
+  "docs/UX_STUDY.md|ux-a-004-row-controls-are-below-24-by-24-pixels-|src/styles.css:1358-1361|0": {
+    "anchor": "src/styles.css:1358-1361",
     "fp": "0731dd156b509578",
     "head": ".cb {"
   },
@@ -6579,8 +6579,8 @@
     "fp": "001c992735786ec0",
     "head": "function issueRowActions(item, listId, expanded = false, optionsExpanded = false) {"
   },
-  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/styles.css:1402-1450|0": {
-    "anchor": "src/styles.css:1402-1450",
+  "docs/UX_STUDY.md|ux-a-005-row-actions-are-invisible-until-hover-s|src/styles.css:1404-1452|0": {
+    "anchor": "src/styles.css:1404-1452",
     "fp": "1cbfba0451f7bb2c",
     "head": ".row-actions { position: relative; justify-self: end; text-align: right; }"
   },
@@ -6634,8 +6634,8 @@
     "fp": "53b9bb8e0988cf2b",
     "head": "color-scheme: dark;"
   },
-  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/styles.css:2859-2861|0": {
-    "anchor": "src/styles.css:2859-2861",
+  "docs/UX_STUDY.md|ux-a-008-the-interface-is-locked-to-a-dark-schem|src/styles.css:2861-2863|0": {
+    "anchor": "src/styles.css:2861-2863",
     "fp": "6505ad8d84b22c24",
     "head": "@media (prefers-reduced-motion: reduce) {"
   },
@@ -6809,23 +6809,23 @@
     "fp": "955a5533014388f9",
     "head": ".btn-g { background: rgb(var(--tint-base) / 5.882%); color: var(--text); border-color: var(--line-2)"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2487-2489|0": {
-    "anchor": "src/styles.css:2487-2489",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2489-2491|0": {
+    "anchor": "src/styles.css:2489-2491",
     "fp": "bf510b9aee0c8441",
     "head": "background:"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2507-2509|0": {
-    "anchor": "src/styles.css:2507-2509",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2509-2511|0": {
+    "anchor": "src/styles.css:2509-2511",
     "fp": "5dbffdc9196107f3",
     "head": "background:"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2899|0": {
-    "anchor": "src/styles.css:2899",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2901|0": {
+    "anchor": "src/styles.css:2901",
     "fp": "3a5c838f7187d084",
     "head": "background: color-mix(in srgb, var(--warn) 12%, var(--panel));"
   },
-  "scripts/check-palette.mjs|preamble|src/styles.css:2923|0": {
-    "anchor": "src/styles.css:2923",
+  "scripts/check-palette.mjs|preamble|src/styles.css:2925|0": {
+    "anchor": "src/styles.css:2925",
     "fp": "1eef54d530f1e5d5",
     "head": ".blocked .btn-g { border-color: var(--muted); }"
   },

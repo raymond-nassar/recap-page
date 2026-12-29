@@ -780,7 +780,7 @@ a { color: var(--blue); }
 
 .mobile-link, .mobile-home-label { display: none; }
 .brand, .ri, .home-path, .yours a { text-decoration: none; }
-.library-list-links { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: var(--space-3) var(--space-4); }
+.library-list-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-3) var(--space-4); }
 .library-list-links a { min-height: var(--target); display: inline-flex; align-items: center; }
 
 @media (max-width: 880px) {
@@ -1146,6 +1146,8 @@ kbd { font: inherit; font-size: var(--t-caption); border: var(--stroke-1) solid 
 .sec-h { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--space-5); gap: var(--space-6); }
 .sec-h h2 { font-size: var(--t-subtitle); margin: 0; font-weight: 600; }
 .sec-h span { color: var(--muted); font-size: var(--t-caption); }
+/* At doubled text the saved-list count wraps under its heading instead of squeezing it. */
+:is(#home-yours, #library-yours) > .sec-h { flex-wrap: wrap; row-gap: var(--space-2); }
 
 /* A wrapping grid rather than a horizontal scroller. Measured at 1280x900 the scroller clipped the
    eighth tile at the right edge, so it answered "what is coming up" with seven eighths of the
@@ -3108,6 +3110,16 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   #series-progress .sumfig { font-size: var(--t-body); letter-spacing: normal; min-width: 0; overflow-wrap: anywhere; }
   #series-progress .result-main { overflow-wrap: anywhere; }
   #series-progress .result progress { flex: none; width: 22%; }
+  /* Everything read and Added by hand take the same single bordered tally, three rows rather than
+     three cards. Their figure stays first, because each caption finishes a phrase that starts with
+     it: "12 comics read", "3 in no list" (third review). */
+  :is(#view-library-read, #view-library-manual) .sumbar {
+    gap: var(--space-2); padding: var(--space-5); background: var(--card);
+    border: var(--stroke-1) solid var(--line); border-radius: var(--radius-lg);
+  }
+  :is(#view-library-read, #view-library-manual) .sumcell { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--space-3); padding: 0; background: none; border: 0; }
+  :is(#view-library-read, #view-library-manual) .sumlab { margin: 0; font-size: var(--t-body); }
+  :is(#view-library-read, #view-library-manual) .sumfig { font-size: var(--t-body); letter-spacing: normal; min-width: 0; overflow-wrap: anywhere; }
 }
 .sumcell { background: var(--card); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-lg); padding: var(--space-5) var(--space-5); }
 .sumfig { font-size: var(--t-title); font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--text); line-height: 1.1; }

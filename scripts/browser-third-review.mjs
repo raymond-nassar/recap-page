@@ -193,3 +193,60 @@ export const thirdReviewWidths = {
     }
   },
 };
+
+// Item 5. On a phone Everything read and Added by hand show their counts as one bordered tally with
+// the figure first, the "In" before a comic's lists sits level with its links, and at doubled text
+// the saved-list count on Home and Library wraps rather than squeezing its heading.
+export const thirdReviewLibrary = {
+  id: 'third-review-library',
+  title: 'Library pages share one compact tally on a phone, and their headings wrap at doubled text',
+  async run(page, t) {
+    try {
+      for (const theme of ['light', 'dark', 'forced']) {
+        for (const route of ['library-read', 'library-manual']) {
+          const done = await prepare(page, { width: 393, theme, route, state: libraryState() });
+          await page.waitForSelector(`#view-${route}:not([hidden]) .sumbar`, { timeout: 15000 });
+          const m = await page.evaluate((id) => {
+            const box = (n) => n.getBoundingClientRect();
+            const bar = document.querySelector(`#${id} .sumbar`);
+            const cells = [...bar.querySelectorAll('.sumcell')].map((cell) => {
+              const fig = box(cell.querySelector('.sumfig')), lab = box(cell.querySelector('.sumlab'));
+              return { figureFirst: fig.right <= lab.left + 1 && fig.top < lab.bottom && lab.top < fig.bottom,
+                border: getComputedStyle(cell).borderTopStyle, height: box(cell).height };
+            });
+            const links = document.querySelector(`#${id} .library-list-links`);
+            const text = (n) => { const r = document.createRange(); r.selectNodeContents(n); return r.getClientRects()[0]; };
+            const prefix = links && text(links.querySelector('span')), link = links && text(links.querySelector('a'));
+            return { bar: box(bar).height, barBorder: getComputedStyle(bar).borderTopStyle, cells,
+              inOffset: links ? Math.abs((prefix.top + prefix.height / 2) - (link.top + link.height / 2)) : null };
+          }, `view-${route}`);
+          const label = `${route} 393px ${theme}`;
+          t.check(`${label}: the counts are one bordered group of three rows, not three cards`,
+            m.barBorder === 'solid' && m.cells.length === 3 && m.cells.every((cell) => cell.border === 'none') && m.bar <= 130,
+            JSON.stringify(m));
+          t.check(`${label}: each figure comes first on its row`, m.cells.every((cell) => cell.figureFirst), JSON.stringify(m.cells));
+          t.check(`${label}: "In" sits level with the list link beside it`, m.inOffset !== null && m.inOffset <= 2, String(m.inOffset));
+          await done();
+        }
+      }
+      for (const route of ['home', 'library']) {
+        const done = await prepare(page, { width: 360, route, state: libraryState() });
+        const section = route === 'home' ? '#home-yours' : '#library-yours';
+        await page.waitForSelector(`${section}:not([hidden]) .yours > li`, { timeout: 15000 });
+        await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+        await frames(page);
+        const m = await page.evaluate((selector) => {
+          const head = document.querySelector(`${selector} > .sec-h`);
+          const h2 = head.querySelector('h2').getBoundingClientRect(), count = head.querySelector('span');
+          return { wraps: getComputedStyle(head).flexWrap, h2: [h2.width, h2.right], head: head.getBoundingClientRect().right,
+            count: count ? count.getBoundingClientRect().top >= h2.bottom - 1 : null, overflow: document.documentElement.scrollWidth - innerWidth };
+        }, section);
+        t.check(`${route} 360px doubled text: the saved-list heading wraps its count instead of squeezing`,
+          m.wraps === 'wrap' && m.h2[1] <= m.head + 1 && m.count !== false && m.overflow <= 0, JSON.stringify(m));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
