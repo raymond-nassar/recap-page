@@ -14,6 +14,7 @@ import {
   beforeReadingListCorrectionEntry, beforeReadingListCorrectionOrders,
   beforeReadingListCorrectionPayloadText, beforeReadingListCorrectionCatalogEntry,
 } from './reading-list-correction-history.mjs';
+import { withoutCharacterPages } from './character-pages-history.mjs';
 
 const ultimateLaterContained = ['ultimate-comics-spider-man-by-brian-michael-bendis'];
 
@@ -95,6 +96,8 @@ export function beforeUltimateSelectionPayloadText(file, text) {
 }
 
 export function beforeUltimateSelectionCatalogEntry(entry) {
+  // The approved Marvel.com links (2026-12-29) came after both recorded selections.
+  entry = withoutCharacterPages(entry);
   entry = beforeXmenFirstClassCatalogEntry(entry);
   entry = beforeReadingListCorrectionCatalogEntry(entry);
   if (entry.id !== ultimateSelection.id) return entry;

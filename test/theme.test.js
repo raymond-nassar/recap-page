@@ -1011,9 +1011,9 @@ function declaredPixelMinHeight(selector) {
 
 test('pills are kept for chips: Visit takes the button shape and a list card states its progress in words', () => {
   const radius = (selector) => css.match(new RegExp(`\\n${selector} \\{[^}]*border-radius: (var\\(--[\\w-]+\\))`))?.[1];
-  assert.equal(radius('\\.btn:is\\(\\.list-source-link, \\.list-home-link\\)'), radius('\\.btn'));
-  assert.match(css, /\.btn:is\(\.list-source-link, \.list-home-link\) \{[^}]*color: var\(--blue\); border-color: var\(--blue\)/,
-    'Visit keeps the blue the owner asked for');
+  assert.equal(radius('\\.btn:is\\(\\.list-source-link, \\.list-home-link, \\.list-character-link\\)'), radius('\\.btn'));
+  assert.match(css, /\.btn:is\(\.list-source-link, \.list-home-link, \.list-character-link\) \{[^}]*color: var\(--blue\); border-color: var\(--blue\)/,
+    'Visit and the Marvel.com links keep the blue the owner asked for');
   assert.match(css, /\.yours \.badge \{ justify-self: start; border: 0; border-radius: 0; padding: 0;/);
   const home = read('src/index.html');
   assert.match(home, /<a href="#\/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">/,
