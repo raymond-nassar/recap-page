@@ -11,6 +11,11 @@ chooses it and the release version is known.
 describe a service the app no longer opens. Keep other copy unchanged unless the current store
 field differs from the repository draft or the next release needs a separate correction.
 
+**Before this copy is final:** The wording below names the in-app labels Open in Marvel app and
+Find on Marvel Comics. Other work in this release may rename them
+([#950](https://github.com/raymond-nassar/recap-page/issues/950)). Check them against the
+released app's labels and update every quoted block below to match.
+
 **App Store, Google Play, and Microsoft Store full descriptions:** Replace the old reading
 paragraph with:
 
