@@ -153,8 +153,9 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
   const offTimeline = ['captain-america-2025-hells-angel', 'captain-america-2025-dooms-shadow'];
   // The 5.4.0 lead-ups joined these years after the owner approved each year order, each directly
   // before its own event, which the Modern Timeline unit tests pin. They are left out here so the
-  // approved order of everything else is still compared exactly.
-  const laterLeadUps = ['spider-man-before-gang-war', 'doctor-doom-before-one-world-under-doom'];
+  // approved order of everything else is still compared exactly. Queen in Black (#1887) joined 2026
+  // after Avengers: Armageddon was approved, and the Modern Timeline browser check pins it there.
+  const laterLeadUps = ['spider-man-before-gang-war', 'doctor-doom-before-one-world-under-doom', 'queen-in-black'];
   const inMarvelAges = offTimeline.includes(contract.id);
   const event = contract.surface === 'modern-timeline' && !inMarvelAges;
   // Young readers' lists are found on Young readers, the one screen #897 gave them, by name among
