@@ -20,6 +20,7 @@ window.recapRestoreTargetProbe = (() => {
     load('js/lib/model.js'),
     load('js/lib/completeBackup.js'),
     load('js/lib/completeRestore.js'),
+    load('js/lib/savedDetails.js').then(({ createReadingStorage }) => createReadingStorage(localStorage)),
   ]);
   const canonical = (value) => JSON.stringify(value, (_key, item) => (item && typeof item === 'object' && !Array.isArray(item)
     ? Object.fromEntries(Object.entries(item).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)))
@@ -100,11 +101,11 @@ window.recapRestoreTargetProbe = (() => {
     return low;
   };
 
-  const save = (storage, state) => {
-    const store = new storage.Store({ storage: localStorage });
+  const save = async (storage, reading, state) => {
+    const store = new storage.Store({ storage: reading });
     store.load();
-    store.update(() => structuredClone(state));
-    if (!store.lastUpdateOk) throw new Error(`The prior reading data was not saved: ${store.lastError}`);
+    const saved = await store.updatePrepared(() => structuredClone(state));
+    if (!saved.ok) throw new Error(`The prior reading data was not saved: ${saved.error}`);
   };
 
   // The restore refuses with "could not check for a recovery copy" whenever its journal read fails, and
@@ -210,13 +211,14 @@ window.recapRestoreTargetProbe = (() => {
     });
   });
 
-  const completeRestore = async ([storage, model, complete, restoreEngine], { targetChars, cjk }) => {
+  const completeRestore = async ([storage, model, complete, restoreEngine, reading], { targetChars, cjk }) => {
     const incoming = readerOfSize(model, targetChars, { cjk, seed: 1 });
     const raw = JSON.stringify({ writeToken: 'generated', ...model.exportBackup(incoming) });
     const captured = await complete.captureCompleteBackup({
       storage: { getItem: (key) => key === storage.KEY ? raw : null },
     });
-    const priorMain = localStorage.getItem(storage.KEY);
+    await reading.open();
+    const priorMain = reading.getItem(storage.KEY);
     const roomBefore = room();
     const databaseName = `mrt-complete-restore-target-${crypto.randomUUID()}`;
     const { journal, check } = observedJournal(restoreEngine, {
@@ -224,7 +226,7 @@ window.recapRestoreTargetProbe = (() => {
     });
     const locks = { request: async (_name, _options, callback) => callback({}) };
     const engine = new restoreEngine.CompleteRestore({
-      storage: localStorage, locks, journal, events: null, reload: () => {},
+      storage: reading, locks, journal, events: null, reload: () => {},
     });
     let result;
     let journalCleanup;
@@ -236,8 +238,9 @@ window.recapRestoreTargetProbe = (() => {
       await journal.close();
       journalCleanup = await removeProbeJournal(indexedDB, databaseName);
     }
-    const saved = localStorage.getItem(storage.KEY);
-    const kept = localStorage.getItem(storage.PRERESTORE_KEY);
+    await reading.open();
+    const saved = reading.getItem(storage.KEY);
+    const kept = reading.getItem(storage.PRERESTORE_KEY);
     // Key order is not part of the data: the capture writes lists in its own canonical order.
     const measured = {
       mix: cjk ? 'cjk' : 'ascii',
@@ -258,17 +261,18 @@ window.recapRestoreTargetProbe = (() => {
     return measured;
   };
 
-  const fileRestore = async ([storage, model], { targetChars, cjk }) => {
-    const store = new storage.Store({ storage: localStorage });
+  const fileRestore = async ([storage, model, , , reading], { targetChars, cjk }) => {
+    const store = new storage.Store({ storage: reading });
     store.load();
     const raw = JSON.stringify(model.exportBackup(readerOfSize(model, targetChars, { cjk, seed: 1 })));
     const incoming = store.inspectBackup(raw);
     if (!incoming.ok) throw new Error(incoming.errors.join(' '));
-    const priorMain = localStorage.getItem(storage.KEY);
+    const priorMain = reading.getItem(storage.KEY);
     const roomBefore = room();
-    const result = store.restore(raw);
-    const saved = localStorage.getItem(storage.KEY);
-    const kept = localStorage.getItem(storage.PRERESTORE_KEY);
+    const result = await store.restorePrepared(raw, store.captureRestore());
+    await reading.open();
+    const saved = reading.getItem(storage.KEY);
+    const kept = reading.getItem(storage.PRERESTORE_KEY);
     const measured = {
       mix: cjk ? 'cjk' : 'ascii', priorChars: priorMain?.length ?? 0, roomBefore,
       ok: result.ok, error: result.errors.join(' ') || null,
@@ -280,9 +284,9 @@ window.recapRestoreTargetProbe = (() => {
     };
     if (result.ok && priorMain !== null) {
       const expected = store.inspectBackup(priorMain);
-      const undo = store.undoRestore();
+      const undo = await store.restorePrepared(kept, store.captureRestore(), true);
       measured.undoRestored = expected.ok && undo.ok
-        && readerContent(localStorage.getItem(storage.KEY)) === readerContent(model.exportBackup(expected.state))
+        && readerContent(reading.getItem(storage.KEY)) === readerContent(model.exportBackup(expected.state))
         && store.restoreOffer().kind === 'copy';
     }
     localStorage.clear();
@@ -291,7 +295,7 @@ window.recapRestoreTargetProbe = (() => {
 
   // The time an ordinary save takes at the owner's size, as 4.5.0 wrote it and as this version does,
   // so a slower Done mark would show. Medians of several marks.
-  const persistTiming = async ([storage, model], { cjk, marks = 5 }) => {
+  const persistTiming = async ([storage, model, , , reading], { cjk, marks = 5 }) => {
     localStorage.clear();
     const state = readerOfSize(model, OWNER_CHARS, { cjk, seed: 3 });
     const ids = Object.keys(state.issues);
@@ -312,10 +316,10 @@ window.recapRestoreTargetProbe = (() => {
       narrowed.push(timed(() => localStorage.setItem(storage.KEY, storage.narrowJson(JSON.stringify(written)))));
     }
     localStorage.clear();
-    const store = new storage.Store({ storage: localStorage });
+    const store = new storage.Store({ storage: reading });
     store.load();
-    store.update(() => structuredClone(state));
-    let ok = store.lastUpdateOk === true;
+    const saved = await store.updatePrepared(() => structuredClone(state));
+    let ok = saved.ok;
     for (let mark = 0; mark < marks; mark += 1) {
       const id = ids[marks + mark];
       update.push(timed(() => store.update((draft) => model.markRead(draft, id, true, Date.UTC(2026, 10, 9) + mark))));
@@ -344,15 +348,15 @@ window.recapRestoreTargetProbe = (() => {
   } = {}) {
     const started = Date.now();
     const loaded = await modules();
-    const [storage, model] = loaded;
+    const [storage, model, , , reading] = loaded;
     if (phase === 'seed') {
       localStorage.clear();
-      save(storage, readerOfSize(model, targetChars, { cjk, seed: 2 }));
+      await save(storage, reading, readerOfSize(model, targetChars, { cjk, seed: 2 }));
       // WebKit commits stored values in batches, so the write is given time to land before the app ends.
       await new Promise((resolve) => setTimeout(resolve, 2000));
       return JSON.stringify({
         probe: 'recap-restore-target-v1', phase, mix: cjk ? 'cjk' : 'ascii',
-        seededChars: localStorage.getItem(storage.KEY)?.length ?? 0,
+        seededChars: reading.getItem(storage.KEY)?.length ?? 0,
         durationMs: Date.now() - started,
       });
     }
@@ -369,7 +373,7 @@ window.recapRestoreTargetProbe = (() => {
     for (const mix of [false, true]) {
       for (const prior of ['empty', 'saved', 'legacy-wide']) {
         localStorage.clear();
-        if (prior === 'saved') save(storage, readerOfSize(model, targetChars, { cjk: mix, seed: 2 }));
+        if (prior === 'saved') await save(storage, reading, readerOfSize(model, targetChars, { cjk: mix, seed: 2 }));
         if (prior === 'legacy-wide') {
           const state = readerOfSize(model, targetChars, { cjk: mix, seed: 2 });
           const raw = JSON.stringify({ writeToken: 'generated-legacy', ...model.exportBackup(state) });
@@ -377,7 +381,7 @@ window.recapRestoreTargetProbe = (() => {
           localStorage.setItem(storage.KEY, raw);
         }
         cases.push({ prior, ...await completeRestore(loaded, { targetChars, cjk: mix }) });
-        if (prior === 'saved') save(storage, readerOfSize(model, targetChars, { cjk: mix, seed: 2 }));
+        if (prior === 'saved') await save(storage, reading, readerOfSize(model, targetChars, { cjk: mix, seed: 2 }));
         if (prior === 'legacy-wide') {
           localStorage.setItem(storage.KEY, JSON.stringify({
             writeToken: 'generated-legacy', ...model.exportBackup(readerOfSize(model, targetChars, { cjk: mix, seed: 2 })),

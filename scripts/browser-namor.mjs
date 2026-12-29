@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { openIssueActions } from './browser-owner-guide.mjs';
 import { createHash } from 'node:crypto';
 import { buildMarkdown } from './author-cbh-packet.mjs';
 import { placeholderId } from './lib/placeholder-id.mjs';
@@ -218,6 +219,7 @@ export const namorActualData = {
     const rendered = await renderedRows(page, 'reading');
     checkVector(t, 'Reading List shows the complete approved order without duplicates',
       rendered.rows, persistedVisible);
+    await openIssueActions(page, persistedGapIds);
     const gapActions = await page.$$eval('#rows .row .rt', (nodes, ids) =>
       nodes.filter((node) => ids.includes(Number(node.dataset.issueId))).map((node) => ({
         issueId: Number(node.dataset.issueId),

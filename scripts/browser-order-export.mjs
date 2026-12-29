@@ -104,7 +104,7 @@ export const orderOnlyExport = {
     await page.waitForSelector('#ask[open]');
     const disclosure = await page.$eval('#ask', (node) => node.textContent);
     t.check('the pre-download dialog names exclusions, local behavior and the lossless backup',
-      /excludes notes, descriptions, read marks, timestamps and availability overrides/.test(disclosure)
+      /excludes notes, descriptions, read marks and timestamps/.test(disclosure)
       && /every checkbox starts unread/.test(disclosure)
       && /Nothing is uploaded or changed/.test(disclosure)
       && /notes do not re-import/.test(disclosure)

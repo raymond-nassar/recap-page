@@ -72,20 +72,20 @@ export function mergeSearchSelection(state, items, { listId = null, name = '' } 
   };
 }
 
-export function persistSearchSelection(readerStore, items, destination = {}, onSaved = () => null) {
+export async function persistSearchSelection(readerStore, items, destination = {}, onSaved = () => null) {
   let merged;
-  readerStore.update((state) => {
+  const saved = await readerStore.updatePrepared((state) => {
     merged = mergeSearchSelection(state, items, destination);
     return merged.state;
   });
-  if (merged.error || !readerStore.lastUpdateOk) {
+  if (merged.error || !saved.ok) {
     return {
       ok: false,
       state: readerStore.state,
       listId: destination.listId ?? null,
       added: 0,
       skipped: 0,
-      error: merged.error || readerStore.lastError,
+      error: merged.error || saved.error, uncertain: saved.uncertain,
     };
   }
   return {
@@ -396,7 +396,7 @@ export function createAddView({
     }
   }
 
-  function saveSelected(config) {
+  async function saveSelected(config) {
     if (saving) return;
     const { builder } = config;
     const report = `#${config.prefix}-selection-report`;
@@ -410,22 +410,28 @@ export function createAddView({
       return;
     }
     const creating = !destinationId;
+    const submitted = [...selected.values()];
+    const destination = { listId: destinationId || null, name: draftName };
     saving = true;
     refreshBuilders();
     let result;
     try {
-      result = saveSelection([...selected.values()], { listId: destinationId || null, name: draftName });
+      result = await saveSelection(submitted, destination);
     } finally {
       saving = false;
       refreshBuilders();
     }
     if (!result.ok) {
-      notify(report, `Nothing was saved. Your selected comics are still here. ${result.error}`, 'error');
+      notify(report, result.uncertain ? result.error : `Nothing was saved. Your selected comics are still here. ${result.error}`, 'error');
       return;
     }
-    selected.clear();
-    destinationId = result.listId;
-    nameEdited = false;
+    for (const item of submitted) {
+      if (selected.get(item.issueId) === item) selected.delete(item.issueId);
+    }
+    if (destination.listId === (destinationId || null) && destination.name === draftName) {
+      destinationId = result.listId;
+      nameEdited = false;
+    }
     const message = creating
       ? `Created “${result.listName}” with ${comics(result.added)}.`
       : `Added ${comics(result.added)} to “${result.listName}”${result.skipped ? `; ${comics(result.skipped)} already in that list` : ''}.`;
@@ -1493,7 +1499,7 @@ export function createAddView({
     }
   }
 
-  function doManual() {
+  async function doManual() {
     const title = $('#manual-title').value.trim();
     const url = $('#manual-url').value.trim();
     if (!title) {
@@ -1533,7 +1539,7 @@ export function createAddView({
     let added = 0;
     let skipped = 0;
     const filled = manualMatch ? factsSummary(manualMatch.facts) : '';
-    const operation = updateState((state) => {
+    const operation = await updateState((state) => {
       const result = addIssuesToList(state, listId, [{
         issueId,
         title,
@@ -1550,16 +1556,18 @@ export function createAddView({
     if (!operation.ok || added === 0) {
       notify(
         '#manual-report',
-        skipped > 0
+        operation.uncertain ? operation.error : skipped > 0
           ? `“${title}” is already in that list, so nothing was added.`
           : `“${title}” could not be added. Your other lists are unchanged.`,
         skipped > 0 ? 'warn' : 'error',
       );
       return;
     }
-    $('#manual-title').value = '';
-    $('#manual-url').value = '';
-    clearManualMatch();
+    if ($('#manual-title').value.trim() === title && $('#manual-url').value.trim() === url) {
+      $('#manual-title').value = '';
+      $('#manual-url').value = '';
+      clearManualMatch();
+    }
     const transition = onNonEmptyListSave({ ok: true, added, listId });
     notify(
       '#manual-report',
@@ -1644,7 +1652,7 @@ export function createAddView({
       reportError: (message) => { importMessage = message; renderImportDraft(); },
       invalidMessage: 'Paste a Reading List first.',
     });
-    $('#form-manual').addEventListener('submit', (event) => { event.preventDefault(); doManual(); });
+    $('#form-manual').addEventListener('submit', (event) => { event.preventDefault(); return doManual(); });
     $('#btn-manual-lookup').addEventListener('click', doManualLookup);
     $('#manual-title').addEventListener('input', () => {
       if (manualMatch && $('#manual-title').value.trim() !== manualMatch.title) {

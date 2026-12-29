@@ -206,6 +206,7 @@ export default [
       'scripts/browser-select-lists.mjs',
       'scripts/browser-pwa.mjs',
       'scripts/browser-progress-glance.mjs',
+      'scripts/browser-second-review.mjs',
       'scripts/browser-axe.mjs',
       'scripts/lib/painted-contrast.mjs',
       'scripts/lib/dialog-shell.mjs',

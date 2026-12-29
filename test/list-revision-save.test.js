@@ -52,9 +52,9 @@ function fixture() {
 
 const revised = [{ issueId: 1, title: 'One' }, { issueId: 2, title: 'Two' }];
 
-test('a list update reports success only after its complete saved state is read back', () => {
+test('a list update reports success only after its complete saved state is read back', async () => {
   const { store, storage, expected } = fixture();
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, true);
   assert.equal(result.changed, true);
   assert.deepEqual(JSON.parse(storage.getItem(KEY)).lists.saved.itemIds, [1, 2]);
@@ -62,12 +62,12 @@ test('a list update reports success only after its complete saved state is read 
   assert.equal(JSON.parse(storage.getItem(KEY)).writeToken, store.seenToken);
 });
 
-test('a thrown or silent update leaves the prior durable list and reports failure', () => {
+test('a thrown or silent update leaves the prior durable list and reports failure', async () => {
   for (const mode of ['throw', 'silent']) {
     const { store, storage, expected } = fixture();
     const before = storage.getItem(KEY);
     storage.mode = mode;
-    const result = saveListRevision(store, 'saved', expected, revised);
+    const result = await saveListRevision(store, 'saved', expected, revised);
     assert.equal(result.ok, false, mode);
     assert.equal(result.changed, false, mode);
     assert.equal(result.error, 'The update was not saved. Your list is unchanged.', mode);
@@ -78,10 +78,10 @@ test('a thrown or silent update leaves the prior durable list and reports failur
   }
 });
 
-test('a pre-write validation failure reports its own reason after a successful save', () => {
+test('a pre-write validation failure reports its own reason after a successful save', async () => {
   const { store, storage, expected } = fixture();
   const before = storage.getItem(KEY);
-  const result = saveListRevision(store, 'saved', expected, [{ issueId: 1, title: '' }]);
+  const result = await saveListRevision(store, 'saved', expected, [{ issueId: 1, title: '' }]);
   const message = 'The published order has an invalid comic.';
   assert.equal(result.ok, false);
   assert.equal(result.changed, false);
@@ -91,7 +91,7 @@ test('a pre-write validation failure reports its own reason after a successful s
   assert.equal(storage.getItem(KEY), before);
 });
 
-test('a pre-write validation failure replaces a previous conflict report', () => {
+test('a pre-write validation failure replaces a previous conflict report', async () => {
   const { store, storage, values } = fixture();
   const foreign = JSON.parse(values.get(KEY));
   foreign.writeToken = 'foreign-write';
@@ -104,7 +104,7 @@ test('a pre-write validation failure replaces a previous conflict report', () =>
   const expected = JSON.stringify(store.state.lists.saved);
   const reports = [];
   store.onChange = (_state, error) => { if (error) reports.push(error); };
-  const result = saveListRevision(store, 'saved', expected, [{ issueId: 1, title: '' }]);
+  const result = await saveListRevision(store, 'saved', expected, [{ issueId: 1, title: '' }]);
   const message = 'The published order has an invalid comic.';
   assert.equal(result.ok, false);
   assert.equal(result.changed, false);
@@ -116,7 +116,7 @@ test('a pre-write validation failure replaces a previous conflict report', () =>
   assert.equal(store.state.lists.saved.name, 'Edited elsewhere');
 });
 
-test('a concurrent change during a no-op does not inherit a previous conflict report', () => {
+test('a concurrent change during a no-op does not inherit a previous conflict report', async () => {
   const { store, storage, values } = fixture();
   const foreign = JSON.parse(values.get(KEY));
   foreign.writeToken = 'first-writer';
@@ -136,7 +136,7 @@ test('a concurrent change during a no-op does not inherit a previous conflict re
     }
     return read(key);
   };
-  const result = saveListRevision(store, 'saved', expected, [revised[0]]);
+  const result = await saveListRevision(store, 'saved', expected, [revised[0]]);
   const message = 'The saved data changed while the update was being verified. Check your list before trying again.';
   assert.equal(result.ok, false);
   assert.equal(result.changed, false);
@@ -145,7 +145,7 @@ test('a concurrent change during a no-op does not inherit a previous conflict re
   assert.equal(store.state.lists.saved.name, 'Changed again');
 });
 
-test('an unreadable readback after no update write does not claim an uncertain update', () => {
+test('an unreadable readback after no update write does not claim an uncertain update', async () => {
   for (const items of [[{ issueId: 1, title: '' }], [revised[0]]]) {
     const { store, storage, expected } = fixture();
     const read = storage.getItem.bind(storage);
@@ -154,7 +154,7 @@ test('an unreadable readback after no update write does not claim an uncertain u
       if (key === KEY && ++reads === 2) throw new Error('read unavailable');
       return read(key);
     };
-    const result = saveListRevision(store, 'saved', expected, items);
+    const result = await saveListRevision(store, 'saved', expected, items);
     assert.equal(result.ok, false);
     assert.equal(result.changed, false);
     assert.equal(isListRevisionVerificationPaused(store), true);
@@ -162,10 +162,10 @@ test('an unreadable readback after no update write does not claim an uncertain u
   }
 });
 
-test('an unreadable or concurrently replaced update is not reported as saved', () => {
+test('an unreadable or concurrently replaced update is not reported as saved', async () => {
   const unreadable = fixture();
   unreadable.storage.mode = 'unreadable';
-  const unknown = saveListRevision(unreadable.store, 'saved', unreadable.expected, revised);
+  const unknown = await saveListRevision(unreadable.store, 'saved', unreadable.expected, revised);
   assert.equal(unknown.ok, false);
   assert.equal(unknown.changed, null);
   assert.equal(unreadable.store.blocked, true);
@@ -176,7 +176,7 @@ test('an unreadable or concurrently replaced update is not reported as saved', (
 
   const foreign = fixture();
   foreign.storage.mode = 'foreign';
-  const replaced = saveListRevision(foreign.store, 'saved', foreign.expected, revised);
+  const replaced = await saveListRevision(foreign.store, 'saved', foreign.expected, revised);
   assert.equal(replaced.ok, false);
   assert.equal(replaced.changed, null);
   assert.equal(foreign.store.blocked, false);
@@ -184,10 +184,10 @@ test('an unreadable or concurrently replaced update is not reported as saved', (
   assert.equal(foreign.store.seenToken, 'foreign-write');
 });
 
-test('an uncertain update is distinguishable from an unreadable-data recovery incident', () => {
+test('an uncertain update is distinguishable from an unreadable-data recovery incident', async () => {
   const { store, storage, expected } = fixture();
   storage.mode = 'unreadable';
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.changed, null);
   const isUncertain = () => isListRevisionVerificationPaused(store);
   assert.equal(isUncertain(), true);
@@ -197,10 +197,10 @@ test('an uncertain update is distinguishable from an unreadable-data recovery in
   assert.equal(isUncertain(), false);
 });
 
-test('ordinary writes during a verification pause keep the approved reopening guidance', () => {
+test('ordinary writes during a verification pause keep the approved reopening guidance', async () => {
   const { store, storage, expected } = fixture();
   storage.mode = 'unreadable';
-  saveListRevision(store, 'saved', expected, revised);
+  await saveListRevision(store, 'saved', expected, revised);
   storage.unreadable = false;
   const before = storage.getItem(KEY);
   store.update((state) => createList(state, { id: 'later', name: 'Later' }));
@@ -211,31 +211,31 @@ test('ordinary writes during a verification pause keep the approved reopening gu
   assert.match(store.lastError, /Choose what to do about the data/);
 });
 
-test('a display failure after a write reports that the update was saved', () => {
+test('a display failure after a write reports that the update was saved', async () => {
   const { store, storage, expected } = fixture();
   store.onChange = () => { throw new Error('render failed'); };
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, true);
   assert.match(result.error, /saved.*render failed/i);
   assert.deepEqual(JSON.parse(storage.getItem(KEY)).lists.saved.itemIds, [1, 2]);
 });
 
-test('a second foreign change during reconciliation pauses further writes', () => {
+test('a second foreign change during reconciliation pauses further writes', async () => {
   const { store, storage, expected } = fixture();
   storage.mode = 'foreign-again';
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, null);
   assert.equal(store.blocked, true);
   assert.match(result.error, /changed again/i);
 });
 
-test('a display failure while adopting a foreign write pauses further saving', () => {
+test('a display failure while adopting a foreign write pauses further saving', async () => {
   const { store, storage, expected } = fixture();
   storage.mode = 'foreign';
   store.onChange = () => { throw new Error('render failed'); };
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, null);
   assert.equal(store.blocked, true);
@@ -243,11 +243,11 @@ test('a display failure while adopting a foreign write pauses further saving', (
   assert.equal(JSON.parse(storage.getItem(KEY)).lists.saved.name, 'Changed in another tab');
 });
 
-test('a display failure cannot undo the safety pause after unreadable verification', () => {
+test('a display failure cannot undo the safety pause after unreadable verification', async () => {
   const { store, storage, expected } = fixture();
   storage.mode = 'unreadable';
   store.onChange = () => { throw new Error('render failed'); };
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, null);
   assert.equal(store.blocked, true);
@@ -255,10 +255,10 @@ test('a display failure cannot undo the safety pause after unreadable verificati
   assert.match(result.error, /render failed/i);
 });
 
-test('a malformed foreign value is preserved and saving is paused', () => {
+test('a malformed foreign value is preserved and saving is paused', async () => {
   const { store, storage, expected } = fixture();
   storage.mode = 'invalid-foreign';
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, null);
   assert.equal(store.blocked, true);
@@ -266,7 +266,7 @@ test('a malformed foreign value is preserved and saving is paused', () => {
   assert.deepEqual(store.state.lists.saved.itemIds, [1]);
 });
 
-test('a concurrent tokenless legacy write is not overwritten', () => {
+test('a concurrent tokenless legacy write is not overwritten', async () => {
   const { storage, values } = fixture();
   const legacy = JSON.parse(storage.getItem(KEY));
   delete legacy.writeToken;
@@ -276,14 +276,14 @@ test('a concurrent tokenless legacy write is not overwritten', () => {
   const expected = JSON.stringify(store.state.lists.saved);
   legacy.lists.saved.name = 'Edited elsewhere';
   values.set(KEY, JSON.stringify(legacy));
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, false);
   assert.equal(JSON.parse(storage.getItem(KEY)).lists.saved.name, 'Edited elsewhere');
   assert.deepEqual(JSON.parse(storage.getItem(KEY)).lists.saved.itemIds, [1]);
 });
 
-test('unreadable tokenless data before an update is protected from later writes', () => {
+test('unreadable tokenless data before an update is protected from later writes', async () => {
   const { storage, values } = fixture();
   const legacy = JSON.parse(storage.getItem(KEY));
   delete legacy.writeToken;
@@ -292,17 +292,17 @@ test('unreadable tokenless data before an update is protected from later writes'
   store.load();
   const expected = JSON.stringify(store.state.lists.saved);
   values.set(KEY, '{"lists":[]}');
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(store.blocked, true);
   store.update((state) => createList(state, { id: 'later', name: 'Later' }));
   assert.equal(storage.getItem(KEY), '{"lists":[]}');
 });
 
-test('a failed pre-update read pauses later writes until the data can be checked', () => {
+test('a failed pre-update read pauses later writes until the data can be checked', async () => {
   const { store, storage, expected } = fixture();
   storage.unreadable = true;
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(store.blocked, true);
   assert.equal(isListRevisionVerificationPaused(store), true);
@@ -314,7 +314,7 @@ test('a failed pre-update read pauses later writes until the data can be checked
   assert.equal(storage.getItem(KEY), before);
 });
 
-test('preflight validation and reconciliation pauses do not claim an attempted write', () => {
+test('preflight validation and reconciliation pauses do not claim an attempted write', async () => {
   for (const fault of ['invalid', 'second-write']) {
     const { store, storage, values, expected } = fixture();
     if (fault === 'invalid') values.set(KEY, '{"lists":[]}');
@@ -325,7 +325,7 @@ test('preflight validation and reconciliation pauses do not claim an attempted w
       values.set(KEY, JSON.stringify(foreign));
       storage.mode = 'foreign-again';
     }
-    const result = saveListRevision(store, 'saved', expected, revised);
+    const result = await saveListRevision(store, 'saved', expected, revised);
     assert.equal(store.blocked, true, fault);
     assert.equal(result.changed, false, fault);
     assert.equal(isListRevisionVerificationPaused(store), true, fault);
@@ -333,11 +333,11 @@ test('preflight validation and reconciliation pauses do not claim an attempted w
   }
   const after = fixture();
   after.storage.mode = 'unreadable';
-  saveListRevision(after.store, 'saved', after.expected, revised);
+  await saveListRevision(after.store, 'saved', after.expected, revised);
   assert.equal(isListRevisionVerificationPaused(after.store, { uncertainOnly: true }), true);
 });
 
-test('a conflict during persistence uses the approved comparison message and keeps the store report', () => {
+test('a conflict during persistence uses the approved comparison message and keeps the store report', async () => {
   const { store, storage, values, expected } = fixture();
   const read = storage.getItem.bind(storage);
   let reads = 0;
@@ -352,14 +352,14 @@ test('a conflict during persistence uses the approved comparison message and kee
   };
   const reports = [];
   store.onChange = (_state, error) => { if (error) reports.push(error); };
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.error, 'Saved data changed elsewhere. Compare the list again before updating.');
   assert.ok(reports.some((message) => /newer data/.test(message)));
   assert.equal(store.state.lists.saved.name, 'Racing writer');
 });
 
-test('a concurrent tokenless erase is adopted before an update', () => {
+test('a concurrent tokenless erase is adopted before an update', async () => {
   const { storage, values } = fixture();
   const legacy = JSON.parse(storage.getItem(KEY));
   delete legacy.writeToken;
@@ -368,7 +368,7 @@ test('a concurrent tokenless erase is adopted before an update', () => {
   store.load();
   const expected = JSON.stringify(store.state.lists.saved);
   storage.removeItem(KEY);
-  const result = saveListRevision(store, 'saved', expected, revised);
+  const result = await saveListRevision(store, 'saved', expected, revised);
   assert.equal(result.ok, false);
   assert.equal(result.changed, false);
   assert.equal(store.blocked, false);
@@ -376,7 +376,7 @@ test('a concurrent tokenless erase is adopted before an update', () => {
   assert.equal(storage.getItem(KEY), null);
 });
 
-test('a tokenless legacy list that already matches is not reported as a save failure', () => {
+test('a tokenless legacy list that already matches is not reported as a save failure', async () => {
   const { storage, values } = fixture();
   const legacy = JSON.parse(storage.getItem(KEY));
   delete legacy.writeToken;
@@ -384,7 +384,7 @@ test('a tokenless legacy list that already matches is not reported as a save fai
   values.set(KEY, before);
   const store = new Store({ storage });
   store.load();
-  const result = saveListRevision(store, 'saved', JSON.stringify(store.state.lists.saved), [revised[0]]);
+  const result = await saveListRevision(store, 'saved', JSON.stringify(store.state.lists.saved), [revised[0]]);
   assert.equal(result.ok, true);
   assert.equal(result.changed, false);
   assert.equal(storage.getItem(KEY), before);
@@ -392,7 +392,7 @@ test('a tokenless legacy list that already matches is not reported as a save fai
 
 test('an updated list remains valid in a complete backup', async () => {
   const { store, storage, expected } = fixture();
-  assert.equal(saveListRevision(store, 'saved', expected, revised).ok, true);
+  assert.equal((await saveListRevision(store, 'saved', expected, revised)).ok, true);
   const { text } = await captureCompleteBackup({ storage, cryptoProvider: webcrypto });
   const backup = await parseCompleteBackup(text, { cryptoProvider: webcrypto });
   assert.deepEqual(backup.components.reader.lists.saved.itemIds, [1, 2]);

@@ -152,9 +152,9 @@ test('the Progress controller owns scope changes and renders list and all-list c
   assert.deepEqual(harness.nodes.results.children[0], {
     kind: 'summary',
     cells: [
-      { figure: 1, label: 'series' },
-      { figure: '1 of 2', label: 'tracked comics read' },
-      { figure: 0, label: 'series fully read' },
+      { figure: 1, label: 'Series' },
+      { figure: '1 of 2', label: 'Tracked comics read' },
+      { figure: 0, label: 'Series fully read' },
     ],
   });
 

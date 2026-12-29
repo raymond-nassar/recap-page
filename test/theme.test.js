@@ -1047,7 +1047,7 @@ test('the reading row note and rating controls meet the minimum target by themse
   for (const selector of ['.rnote', '.rrate']) {
     const body = new RegExp(`\\n\\${selector} \\{([^}]*)\\}`).exec(css)?.[1];
     assert.ok(body, `${selector} has its own rule`);
-    assert.match(body, /min-height: var\(--target-min\);/, `${selector} is at least the minimum target`);
+    assert.match(body, /min-height: var\(--target\);/, `${selector} uses the full touch target`);
   }
 });
 

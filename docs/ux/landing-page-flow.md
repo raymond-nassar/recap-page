@@ -22,7 +22,7 @@ App launch, or selecting the brand lockup in the sidebar.
    - **Character spotlights** with the compact label **Browse heroes and teams**
    - **MCU Prep** opens preparation lists for Marvel Cinematic Universe titles.
 6. Each tile shows its Reading List count and opens the matching browse screen.
-7. Additional populated categories appear under **Discover More**. The whole group remains
+7. Additional populated categories appear under **Discover more**. The whole group remains
    hidden while no additional category has content:
    - **Marvel Ages** opens one chronological gateway for populated publishing periods.
    - **Young readers** opens lists selected for younger readers.

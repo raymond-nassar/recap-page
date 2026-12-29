@@ -337,7 +337,21 @@ test('single-kind backups and other files are refused by name, so the reader kno
   }
 });
 
-test('the complete file has a 32 MiB ceiling of its own, and the 8 MiB single-kind limit is unchanged', async () => {
+test('large reading data survives complete capture, verification and journal preparation', async () => {
+  const { state, storage } = completeFixture();
+  for (let i = 6; i <= 30000; i += 1) state.issues[i] = normalizeIssue({ issueId: i, title: `Comic ${i}` });
+  const raw = JSON.stringify(exportBackup(state));
+  assert.ok(raw.length > MAX_BACKUP_BYTES);
+  storage.setItem(KEY, raw);
+  const captured = await captureCompleteBackup({ storage, ...crypto });
+  const backup = await parseCompleteBackup(captured.text, crypto);
+  const prepared = prepareCompleteRestore({ backup, storage, isExclusive: () => true });
+  const reader = restorePlan(prepared, backup).components[0];
+  assert.deepEqual(JSON.parse(reader.effects.at(-1).value).issues, state.issues);
+  assert.equal(reader.effects.at(-1).before, raw);
+});
+
+test('the complete file has a 32 MiB ceiling of its own, and the 8 MiB draft limit is unchanged', async () => {
   assert.equal(MAX_COMPLETE_BACKUP_BYTES, 32 * 1024 * 1024);
   assert.equal(MAX_BACKUP_BYTES, 8 * 1024 * 1024);
   await assert.rejects(parseCompleteBackup(' '.repeat(MAX_COMPLETE_BACKUP_BYTES + 1), crypto), (error) => error.code === 'oversize');

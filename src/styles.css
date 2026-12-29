@@ -248,7 +248,7 @@
   --cyan-line: 91 208 233;
   --jade-line: 78 208 182;
   /* The placeholder shown where a cover has not loaded. The hue comes from the series name at
-     `src/js/main.js:864`; these pairs supply saturation and lightness where that local hue is
+     `src/js/main.js:873`; these pairs supply saturation and lightness where that local hue is
      consumed. Keeping the hue reference on the cover avoids resolving it before the cover exists. */
   --fallback-a: 42% 26%;
   --fallback-b: 38% 14%;
@@ -593,9 +593,10 @@ a { color: var(--blue); }
 }
 .rail-list { list-style: none; margin: 0; padding: 0; }
 
-/* Dividers, option C. Two tiers, both CSS borders rather than <hr>, so a screen reader
-   is never handed a separator for something that is purely visual rhythm. */
-.rail-list > li:not(:last-child) { border-bottom: var(--stroke-1) solid rgb(var(--tint-base) / 5%); }
+/* Group dividers only, as a CSS border rather than <hr>, so a screen reader is never handed a
+   separator for something that is purely visual rhythm. A lighter rule once ran under every item
+   too; eleven of them ruled the rail like a form, and the group headings, 44px rows and the
+   selected item's bar, surface and weight already separate the items. */
 .nav-group + .nav-group, .nav-scroll + .nav-foot {
   border-top: var(--stroke-1) solid rgb(var(--tint-base) / 10%);
   margin-top: var(--space-5); padding-top: var(--space-5);
@@ -884,6 +885,8 @@ main { min-width: 0; }
 .breadcrumb li { display: flex; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 .breadcrumb li + li::before { content: "/"; content: "/" / ""; margin-right: var(--space-4); color: var(--dim); }
 .breadcrumb a { color: var(--blue); text-underline-offset: .16em; }
+#view-issue .breadcrumb { margin-bottom: var(--space-4); }
+#view-issue .breadcrumb a { display: inline-flex; align-items: center; min-width: var(--target); min-height: var(--target); }
 .breadcrumb [aria-current="page"] { color: var(--text); font-weight: 600; }
 
 .ring { display: flex; align-items: center; gap: var(--space-4); color: var(--muted); font-size: var(--t-caption); font-variant-numeric: tabular-nums; }
@@ -942,6 +945,7 @@ main { min-width: 0; }
 .empty-state h2 { margin: 0 0 var(--space-4); font-size: var(--t-subtitle); color: var(--text); font-weight: 600; }
 .empty-state p { margin: 0 auto; max-width: 52ch; font-size: var(--t-body); }
 .empty-state .btn { margin-top: var(--space-5); }
+.empty-state p.empty-state-guide { margin-top: var(--space-5); }
 #all-deferred .all-deferred-actions { justify-content: center; align-items: center; margin-top: var(--space-5); }
 #all-deferred .all-deferred-actions .btn { margin-top: 0; }
 
@@ -992,6 +996,13 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 
 .eyebrow { font-size: var(--t-caption); color: var(--accent-text); font-weight: 600; margin: 0; }
 .hero h2 { font-size: var(--t-title-lg); line-height: 1.1; margin: var(--space-4) 0 var(--space-3); letter-spacing: -.028em; font-weight: 600; text-wrap: balance; }
+/* Reading journey #1: on a phone the list's next comic was an oversized headline that broke "House of
+   M (2005) #2" over two lines. The title size fits it on one, the link keeps a 44px target as it
+   wraps, and nothing truncates, so the issue number is always shown. */
+@media (max-width: 700px) {
+  #hero-title { font-size: var(--t-title); margin-bottom: var(--space-5); }
+  #hero-title-link { display: inline-flex; align-items: center; min-height: var(--target); max-width: 100%; }
+}
 .issue-focus { margin-top: var(--space-6); }
 .issue-focus-note {
   max-width: 58ch; margin: 0 0 var(--space-6); padding: var(--space-5) var(--space-5);
@@ -1037,6 +1048,50 @@ body.nocovers .fallback, .fallback.show { display: flex; }
   #btn-issue-read { min-height: var(--target-touch); width: 100%; justify-content: center; }
   #btn-issue-reading-options, #btn-hero-reading-options { min-height: var(--target-touch); width: 100%; justify-content: center; }
   .reading-options-list .mini { min-height: var(--target-touch); }
+}
+/* Second review, item 2: on a phone the 96 px cover sat alone on a 311 px row and the credits spilled
+   below it in two uneven lines. When the cover and the credits are both there, no description needs
+   the width and the card has room for names, the credits sit beside the cover like a book's inside
+   cover, which lifted the links from y=809 to 656 at 393 px. Anything else keeps the stack. The
+   placement is visual only, so source and focus order are unchanged. Android shows the card as
+   display: contents, which makes no container, so its own layout is untouched. */
+@media (max-width: 700px) {
+  #issue-focus-card { container: issue-hero / inline-size; }
+}
+@container issue-hero (min-width: calc(96px + 1rem + 12em + 3rem)) {
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) {
+    grid-template-columns: 96px minmax(0, 1fr); column-gap: var(--space-6); row-gap: var(--space-5); align-items: start;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) > .issue-reading-controls {
+    grid-column: 1 / -1; grid-row: 1;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) > .art {
+    grid-column: 1; grid-row: 2 / span 2; width: 100%;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) > .hero-body {
+    display: contents;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > * {
+    grid-column: 1 / -1; min-width: 0;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-by {
+    grid-column: 2; grid-row: 2; margin: 0;
+  }
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-facts {
+    grid-column: 2; grid-row: 3; display: grid; gap: var(--space-4); margin: 0;
+  }
+  /* With the series line hidden as an echo of the heading, the credits take its place at the top. */
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-by[hidden] + * + #issue-focus-facts {
+    grid-row: 2 / span 2;
+  }
+}
+/* Reading journey #3 (owner, 2026-12-28): on a phone Mark read and Add note bunched at the left under
+   the full-width open button. They now share that row half and half, wrapping to a row each when a
+   label grows, and the rating stays on its own row. */
+@media (max-width: 700px) {
+  .issue-actions :is(#btn-issue-mark-read, #btn-issue-note) {
+    flex: 1 1 calc(50% - var(--space-5) / 2); min-width: fit-content; min-height: var(--target-touch); justify-content: center;
+  }
 }
 .byline { color: var(--dim); margin: 0 0 var(--space-6); font-size: var(--t-body); }
 .desc { color: var(--dim); font-size: var(--t-body); margin: 0 0 var(--space-6); max-width: 58ch; }
@@ -1106,12 +1161,18 @@ kbd { font: inherit; font-size: var(--t-caption); border: var(--stroke-1) solid 
 .tile { display: flex; flex-direction: column; min-width: 0; max-width: 168px; }
 .tile-focus { display: block; margin-bottom: var(--space-3); color: inherit; text-decoration: none; border-radius: var(--radius-md); }
 .tile-read {
-  width: 100%; margin-top: auto; padding: var(--space-3) var(--space-4); border: var(--stroke-1) solid var(--line-2);
+  width: 100%; min-height: var(--target); margin-top: auto; padding: var(--space-3) var(--space-4); border: var(--stroke-1) solid var(--line-2);
   border-radius: var(--radius-md); background: rgb(var(--tint-base) / 5.882%); color: var(--text);
   font: inherit; font-size: var(--t-caption); font-weight: 600;
 }
 .tile img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-md); border: var(--stroke-1) solid var(--line); display: block; }
 body.nocovers .tile img, .tile img[hidden] { display: none; }
+/* Reading journey #4 (owner, 2026-12-28): at 1280px every Coming up button wrapped its label beside
+   unused room. Wide screens give each tile 144px rather than 112px, inside the same cap and gap, which
+   measured 124 to 147px a tile with every label on one line. */
+@media (min-width: 1100px) {
+  #shelf { grid-template-columns: repeat(auto-fill, minmax(144px, 1fr)); }
+}
 .tile .tf {
   display: none; width: 100%; aspect-ratio: 2/3; border-radius: var(--radius-md);
   border: var(--stroke-1) solid var(--line-2); padding: var(--space-4);
@@ -1168,6 +1229,16 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
   border-color: var(--accent-text);
 }
 .fp input:focus-visible + span { outline: var(--focus-width) solid var(--blue); outline-offset: var(--focus-offset); }
+/* Reading journey #5 (owner, 2026-12-28): the open Full Reading List said its own name twice, once as
+   the heading and again as "Hide full Reading List". Open, the second is hidden from sight only, so a
+   screen reader still hears it and the chevron still turns; closed, "View all" stays. The list's
+   filter pills keep a 44px target each. */
+#full[open] #full-heading { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+#full[open] #full-action {
+  position: absolute; width: 1px; height: 1px; margin: calc(-1 * var(--space-1) / 2);
+  padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+:where(#reading-filters) .fp > span { display: inline-flex; align-items: center; justify-content: center; min-width: var(--target); min-height: var(--target); }
 .spotlight-controls { display: flex; align-items: center; gap: var(--space-5); flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
 .spotlight-controls .filters { margin: 0; min-width: 0; }
 .spotlight-filters { justify-content: flex-end; }
@@ -1253,8 +1324,8 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 .row-group.host-divider:first-child { margin-top: var(--space-1); }
 .host-name { margin: 0; font-size: var(--t-body-lg); font-weight: 600; overflow-wrap: anywhere; }
 .row {
-  display: grid; grid-template-columns: 26px 44px minmax(0, 1fr) auto; gap: var(--space-5);
-  align-items: center; padding: var(--space-4) var(--space-4); border-radius: var(--radius-md); border: var(--stroke-1) solid transparent;
+  display: grid; grid-template-columns: var(--target) 44px minmax(0, 1fr) auto; gap: var(--space-5);
+  align-items: center; padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); border: var(--stroke-1) solid transparent;
 }
 .row:hover { background: rgb(var(--tint-base) / 2.745%); border-color: var(--line); }
 /* The row you are on. Selection, not danger, though until `--accent-line` existed it was drawn in
@@ -1273,7 +1344,7 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 
 .row .thumb { position: relative; }
 .row-focus-cover { display: block; border-radius: var(--radius-compact); }
-.row-focus-title { display: inline-block; }
+.row-focus-title { display: flex; align-items: center; width: fit-content; min-width: var(--target); min-height: var(--target); }
 .row img { width: 44px; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-compact); border: var(--stroke-1) solid var(--line); display: block; }
 body.nocovers .row img, .row img[hidden] { display: none; }
 .row .rf {
@@ -1284,7 +1355,7 @@ body.nocovers .row img, .row img[hidden] { display: none; }
 body.nocovers .row .rf, .row .rf.show { display: flex; }
 
 .cb {
-  width: var(--target-min); height: var(--target-min); border-radius: var(--radius-compact); border: var(--stroke-checkbox) solid var(--cb-line);
+  width: var(--target); height: var(--target); border-radius: var(--radius-compact); border: var(--stroke-checkbox) solid var(--cb-line);
   background: none; display: grid; place-items: center; color: var(--on-accent); font-size: var(--t-caption); padding: 0;
 }
 .row.is-read .cb { background: var(--teal); border-color: var(--teal); color: var(--bg); }
@@ -1297,24 +1368,23 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    the editor shows all of it. `text-align: left` is set because a button centres by default and
    a centred paragraph of prose reads as a label rather than as the reader's own writing. */
 .rnote {
-  margin-top: var(--space-2); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
+  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-width: var(--target); min-height: var(--target);
   color: var(--muted); font: inherit; font-size: var(--t-caption); text-align: left; cursor: pointer;
   max-width: 60ch; white-space: pre-wrap;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  display: -webkit-inline-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; vertical-align: middle;
 }
 .rnote:hover { color: var(--text); }
 .rnote.has-note { color: var(--text); border-left: var(--stroke-2) solid var(--line-2); padding-left: var(--space-4); }
-/* Rating from the list sits under the note in the note's own quiet register, so a row gains a line of
-   text rather than a second button outline. `display: flex` puts it on its own line below the note
-   whether or not a note is clamped beside it. */
+/* Let the two prompts share a line so larger targets don't add a row of empty space per comic. */
 .rrate {
-  display: flex; gap: var(--space-2); align-items: center; width: fit-content;
-  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target-min);
+  display: inline-flex; gap: var(--space-2); align-items: center; width: fit-content; vertical-align: middle;
+  margin-top: var(--space-1); padding: var(--space-1) 0; border: 0; background: none; min-height: var(--target);
   color: var(--muted); font: inherit; font-size: var(--t-caption); cursor: pointer;
 }
 .rrate:hover { color: var(--text); }
 .rrate.is-rated { color: var(--text); font-variant-numeric: tabular-nums; }
 .rrate:disabled { cursor: default; color: var(--muted); }
+.rnote + .rrate { margin-inline-start: var(--space-5); }
 
 .list-note {
   margin: 0 0 var(--space-6); padding: var(--space-4) var(--space-5); border-left: var(--stroke-2) solid var(--line);
@@ -1325,6 +1395,9 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    and nothing is lost. Cut a label back to a bare glyph and the outline becomes the state indicator,
    at which point it has to reach 3:1. */
 .badge { font-size: var(--t-caption); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-pill); padding: var(--space-1) var(--space-3); white-space: nowrap; }
+/* The chip rule above comes later than the shared utility, so its padding and border would keep a
+   visually hidden chip 14px wide on screen. */
+.badge.visually-hidden { padding: 0; border: 0; }
 .badge-unknown { color: var(--muted); }
 
 .row-actions { position: relative; justify-self: end; text-align: right; }
@@ -1609,6 +1682,10 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
    filter pill, with a heavier label so it is not told apart by colour alone; focus stays the shared
    ring. Each scope is a full 44 pixel target. */
 .search-page { max-width: 64rem; }
+/* Search is a destination, not a form inside a page, so its results and Browse by cards sit on the
+   page like every other list instead of in a gray panel, and the field starts at the heading's edge.
+   The other add pages keep the panel. */
+#view-add > .search-page { border: 0; border-radius: 0; background: none; padding: 0; }
 .search-scopes { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-6) 0 var(--space-4); }
 .search-scope, .order-choice {
   min-height: var(--target); padding: var(--space-2) var(--space-6); border: var(--stroke-1) solid var(--line-2);
@@ -1634,6 +1711,19 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 }
 .search-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .search-thumb .search-thumb-icon { inset: 25%; width: 50%; height: 50%; object-fit: contain; }
+#search-lists-results.search-uncovered .search-thumb { display: none; }
+/* On a phone a Reading List result gives its words the whole row and its action the next, so a
+   House of M title fits one line instead of two (owner-approved second review). The title and the
+   source link each keep a 44px target. */
+@media (max-width: 700px) {
+  #search-lists-results .result-main { display: grid; gap: var(--space-2); flex-basis: 100%; }
+  #search-lists-results .result-main :is(h3, p) { margin: 0; }
+  /* iOS treats a tap within 15 points of a button as a tap on that button. With 4px under the title
+     the comic count's center sat 13px from Preview, so tapping the count opened it (iOS run
+     52506280489); 8px puts the count 17px away and a Critic's pick badge 20px away. */
+  #search-lists-results .result-main > .result-title { margin-bottom: var(--space-2); }
+  #search-lists-results .result-source a { display: inline-flex; align-items: center; min-height: var(--target); padding-block: 0; }
+}
 .search-quiet-links { display: flex; flex-wrap: wrap; gap: var(--space-6); margin: var(--space-6) 0 0; }
 .search-quiet-links a { display: inline-flex; align-items: center; min-height: var(--target); }
 /* Top shows the first three comics. The rest, the filter and Select all stay built and only hide,
@@ -1984,6 +2074,12 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
    `overflow-wrap: anywhere`, which would let a long title split beside the art again at 200 per
    cent text. */
 .catalog-card-preview { min-height: var(--target-min); }
+/* Where a phone sets a title beside its cover or across a search result's full row, the title is the
+   row's main target and keeps 44px. The selector weighs the same as the rule above, so the Android
+   overlay's 48px still replaces it (owner-approved second review). */
+@media (max-width: 700px) {
+  :where(#search-lists-results, #young-readers-results) .catalog-card-preview { min-height: var(--target); }
+}
 .catalog-card-title .catalog-card-preview {
   display: inline-block; max-width: 100%; padding: var(--space-1) 0; border: 0; background: none;
   color: inherit; font: inherit; text-align: inherit; overflow-wrap: inherit; cursor: pointer;
@@ -2010,6 +2106,11 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
   margin-top: auto; padding: 0 var(--space-5) var(--space-5);
 }
 .catalog-card-actions .btn { justify-content: center; min-height: var(--target); }
+/* Preview repeats what the title already opens, and on the Timeline it is drawn on every card, so it
+   keeps its outline, which is what reads as a button (E4.9), but drops the fill that made it the
+   equal of Add. Its fill returns on hover, so the cue under the pointer is the same as Add's. */
+.catalog-card-actions .catalog-card-preview-action { background: transparent; }
+.catalog-card-actions .catalog-card-preview-action:hover { background: rgb(var(--tint-base) / 5.882%); filter: none; }
 /* One timeline card offering several existing readings of the same event. Each reading keeps the
    card title's Preview cue and its own Add or Open, so a saved copy is continued from its row. */
 .placement-card .catalog-card-text { padding: var(--space-5) var(--space-5) 0; }
@@ -2184,6 +2285,13 @@ progress { accent-color: var(--accent); height: 6px; }
   #home-updates-toggle { width: max-content; max-width: 100%; margin-left: auto; }
   .home-updates-list { flex-wrap: wrap; }
 }
+/* On a desktop the wordmark is smaller and starts at the content's left edge rather than centered
+   at 30rem, so Home opens on its content instead of a banner (owner, 2026-12-28). */
+@media (min-width: 721px) {
+  .home-lockup { justify-items: start; text-align: start; padding: var(--space-2) 0 0; }
+  #view-home .home-brand { width: min(100%, 17rem); }
+  .home-wordmark { margin-inline: 0; }
+}
 @media (max-width: 600px) {
   #view-home .home-brand { width: min(100%, 160px); }
   .home-lockup { padding: var(--space-2) 0; }
@@ -2248,6 +2356,28 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 #chero-bar { margin-bottom: var(--space-2); }
 .chero-next { color: var(--muted); font-size: var(--t-body); margin: var(--space-1) 0 var(--space-6); }
 .chero-next b { color: var(--text); font-weight: 600; }
+/* Reading journey #1 (owner, 2026-12-28): the next comic read like a footnote under an oversized list
+   name. In a card with a comic to continue, the list name steps down to the subtitle size and the next
+   comic rises to meet it in the page's own text color, so the comic is what the card leads with. */
+#home-continue:not(.continue-empty) #chero-h { font-size: var(--t-subtitle); line-height: 1.25; text-wrap: balance; }
+#home-continue:not(.continue-empty) #chero-next { margin-block: var(--space-5) var(--space-6); }
+#home-continue:has(#btn-chero-done:not([hidden])) #chero-next {
+  font-size: var(--t-subtitle); font-weight: 600; line-height: 1.3; color: var(--text); text-wrap: balance;
+}
+/* Once nothing is next, the card's sentence is a status rather than a comic, so it keeps the quiet body
+   style. It keeps the room one line of the comic took, because Mark read on the last comic must not move
+   the commands under the reader's finger: at 390px the sentence wrapped to two subtitle lines and
+   pushed them 26px down. */
+#home-continue:not(.continue-empty):has(#btn-chero-done[hidden]) #chero-next { min-height: calc(var(--t-subtitle) * 1.3); }
+/* On a phone the two primary buttons formed a staircase of unequal widths. They now share the row
+   half and half, or each fill a row of its own when a label needs more, and Open the list keeps its
+   quieter link look. */
+@media (max-width: 620px) {
+  #home-continue:not(.continue-empty) { padding: var(--space-6); }
+  .chero-primary-actions { gap: var(--space-5); }
+  .chero-primary-actions > .btn { flex: 1 1 calc(50% - var(--space-5) / 2); min-width: fit-content; min-height: var(--target-touch); }
+  .chero-primary-actions > #btn-chero-read { padding-block: var(--space-5); }
+}
 
 /* The fill is a width, and the count beneath it repeats the same numbers as text, so the
    bar is never the only way to read the progress. */
@@ -2281,26 +2411,23 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 /* ---------------------------------------------------------- reading paths */
 
 .home-categories { max-width: 72rem; }
-/* The guide invitation is a soft accent pill, the owner's choice, so it reads as an offer beside
-   Explore rather than as plain text or a second heading. The fill and border are the same accent
-   tints the selected filter pill and the current row use, and the label stays `--accent-text`,
-   which is gated at 4.5:1 against the page. The pill keeps its natural one-line width beside
-   Explore; when the two cannot share the row it moves whole onto its own line below the heading,
-   and only a row too narrow for the whole label breaks it, between words, never mid-word. Capping
-   it at half the row instead split "New to Marvel / Comics?" on a 393 px iPhone with room to spare. */
+/* The empty Library's guide invitation is a plain text link, the owner's choice on 2026-12-28, so
+   the block offers one button and this reads as a pointer rather than a second action. It keeps
+   the tap height every control holds, by its own minimum height rather than a fill, and the label
+   stays `--accent-text`, which is gated at 4.5:1 against the page. A row too narrow for the whole
+   label breaks it between words, never mid-word. */
 .home-guide-link {
   display: inline-flex; align-items: center; justify-content: center; min-width: 0; max-width: 100%;
-  min-height: var(--target); padding: var(--space-2) var(--space-6);
-  border: var(--stroke-1) solid rgb(var(--accent-line) / 30%); border-radius: var(--radius-pill);
-  background: rgb(var(--accent-line) / 10%); color: var(--accent-text);
+  min-height: var(--target); padding: var(--space-2) var(--space-2);
+  color: var(--accent-text);
   font-size: var(--t-body); font-weight: 600; line-height: 1.25; text-align: center;
-  text-decoration: none; overflow-wrap: normal;
+  text-decoration: underline; text-underline-offset: 0.2em; overflow-wrap: normal;
 }
-.home-guide-link:hover { background: rgb(var(--accent-line) / 16%); border-color: var(--accent-text); }
+.home-guide-link:hover { text-decoration-thickness: var(--stroke-2); }
 #home-categories > .sec-h { flex-wrap: wrap; row-gap: var(--space-3); }
 .sec-h > .home-guide-link { flex: 0 0 auto; align-self: center; }
 @media (forced-colors: active) {
-  .home-guide-link { border-color: LinkText; color: LinkText; background: Canvas; }
+  .home-guide-link { color: LinkText; }
 }
 #home-new-reader .btn { flex: none; max-inline-size: 100%; }
 #home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
@@ -2371,7 +2498,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   line-height: 1;
 }
 .home-path-copy { min-width: 0; display: grid; gap: var(--space-2); align-self: end; }
-.home-path-label { margin: 0; color: var(--dim); }
+.home-path-label { margin: 0; color: var(--dim); font-weight: 400; }
 .home-path-title {
   font-size: clamp(var(--t-subtitle), 2.4vw, max(var(--t-title), 1.8rem)); font-weight: 600;
   letter-spacing: -.02em; line-height: 1.1; overflow-wrap: anywhere;
@@ -2390,21 +2517,45 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .creator-run-cards > li { display: flex; min-width: 0; }
 .creator-run-card { width: 100%; color: var(--text); text-decoration: none; }
 .creator-run-card:hover { border-color: var(--accent-text); background: var(--card-2); }
-/* In the Home and Browse gateways the icon is the card's emblem, large and at the top right (#873).
-   The card's text joins the card's own grid so the eyebrow and title run the full width beneath the
-   icon's row, which is what keeps their words whole at 200% text on a 320px phone; the count sits
-   beside the arrow. The age and period tiles share the component and keep their layout. */
+/* In the Home gateway the icon is the card's emblem, large and at the top right (#873). The card's
+   text joins the card's own grid so the title runs the full width beneath the icon's row, which is
+   what keeps its words whole at 200% text on a 320px phone. The title leads and the label follows as
+   its subtitle beside the arrow, and the count is left to the category page (owner, 2026-12-28).
+   The age and period tiles share the component and keep their layout. */
 [data-category-gateway] .home-path {
-  grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto auto;
-  grid-template-areas: ". icon" "label label" "title title" "count arrow"; row-gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto;
+  grid-template-areas: ". icon" "title title" "label arrow"; row-gap: var(--space-2);
 }
 [data-category-gateway] .home-path-copy { display: contents; }
-[data-category-gateway] :is(.home-path-label, .home-path-title, .home-path-count) { min-width: 0; }
+[data-category-gateway] :is(.home-path-label, .home-path-title) { min-width: 0; }
 [data-category-gateway] .home-path-label { grid-area: label; }
 [data-category-gateway] .home-path-title { grid-area: title; }
-[data-category-gateway] .home-path-count { grid-area: count; }
 [data-category-gateway] .home-path-icon { grid-area: icon; justify-self: end; width: 2.75rem; height: 2.75rem; }
-[data-category-gateway] .home-path-arrow { grid-area: arrow; justify-self: end; align-self: center; }
+[data-category-gateway] .home-path-arrow { grid-area: arrow; justify-self: end; align-self: end; }
+/* At 200% text on a 320px phone the label's longest word, "Recommended", is wider than the space
+   beside the arrow, so where the gateway is under ten of its own text widths the label takes the
+   whole row and the arrow moves beneath it. The em follows Android's text scaling, which leaves the
+   root size alone. */
+@container home-explore (max-width: 10em) {
+  [data-category-gateway] .home-path { grid-template-rows: 1fr auto auto auto; grid-template-areas: ". icon" "title title" "label label" ". arrow"; }
+}
+/* Four across, the Modern Timeline, the recommended start, takes a full-width lead row with the
+   other three beneath it, so the one card Home recommends reads first instead of as one of four
+   equals (owner, 2026-12-28). It keeps the four-across threshold, so two-up and phone stacking are
+   unchanged. */
+@container home-explore (min-width: calc(4 * 13rem + 3rem)) {
+  #home-categories .home-paths-primary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #home-categories .home-paths-primary > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }
+  [data-category-gateway] .home-path[data-category="timeline"] {
+    min-height: 9rem; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto;
+    grid-template-areas: "icon title arrow" "icon label arrow"; column-gap: var(--space-7); align-content: center;
+  }
+  [data-category-gateway] .home-path[data-category="timeline"] .home-path-icon {
+    justify-self: start; align-self: center; width: 4rem; height: 4rem;
+  }
+  [data-category-gateway] .home-path[data-category="timeline"] .home-path-arrow { align-self: center; }
+  [data-category-gateway] .home-path[data-category="timeline"] .home-path-title { font-size: var(--t-title-lg); }
+}
 
 .publishing-periods { margin-top: var(--space-6); }
 .publishing-periods .sec-h h2 { margin: 0; font-size: var(--t-subtitle); font-weight: 600; }
@@ -2572,6 +2723,15 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 .edition-attribution { list-style: none; }
 .preview-foot { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-6); }
 .preview-foot .btn { min-height: var(--target); scroll-margin: var(--space-3); }
+/* On a phone the two foot actions stacked unevenly against the left edge, leaving a strip of empty
+   foot that still covered the list. They now share one row when both labels fit and each takes a
+   full row when one does not, as a longer offline state or larger text makes them (owner-approved
+   second review). The foot went from 142 to 85px at 393px. */
+@media (max-width: 700px) {
+  .preview-foot > :is(#preview-add, #preview-offline) { flex: 1 1 max-content; min-width: 0; }
+  .preview-foot .btn { width: 100%; justify-content: center; padding-inline: var(--space-4); }
+}
+#preview-close { min-height: var(--target); }
 .preview-offline { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
 #preview-add > #preview-secondary { display: contents; }
 .preview > :is(#preview-secondary, #preview-offline) { margin-block: var(--space-4); }
@@ -2834,7 +2994,9 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 }
 
 /* The expanded command group owns the edge; individual commands gain weight only when reached.
-   Their names, tab order and confirmations do not depend on the disclosure's presentation. */
+   Their names, tab order and confirmations do not depend on the disclosure's presentation. The floor
+   is one class: at two it outranked the Android touch rule and held these commands at 44px, not 48. */
+:where(.list-tools, .completion-wrapup) .quiet { min-height: var(--target); min-width: var(--target); }
 .list-tools .quiet { border-color: transparent; padding: var(--space-3) var(--space-4); }
 .list-tools .quiet:hover, .list-tools .quiet:focus-visible { border-color: var(--line-2); }
 .list-tools .quiet-danger:hover { border-color: rgb(var(--red-line) / 40%); }
@@ -2897,7 +3059,22 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
    and the query below drops them to one column on a phone, where three cells abreast are unreadable.
    Each cell sits on a card so the figures read as a panel rather than as loose text. */
 .sumbar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-4); margin: var(--space-2) 0 var(--space-6); }
-@media (max-width: 640px) { .sumbar { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .sumbar { grid-template-columns: 1fr; }
+  /* Progress's three counts stacked as three full-width cards took 250px before the first series on
+     a 393px phone. They read as one tally instead, the label leading and the figure at the end of
+     its row, which is 101px, and a large figure wraps rather than truncates (owner-approved second
+     review). The bar column no longer shrinks with its title, so every bar starts at the same x. */
+  #series-progress .sumbar {
+    gap: var(--space-2); padding: var(--space-5); background: var(--card);
+    border: var(--stroke-1) solid var(--line); border-radius: var(--radius-lg);
+  }
+  #series-progress .sumcell { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--space-4); padding: 0; background: none; border: 0; }
+  #series-progress .sumlab { order: -1; margin: 0 auto 0 0; font-size: var(--t-body); }
+  #series-progress .sumfig { font-size: var(--t-body); letter-spacing: normal; min-width: 0; overflow-wrap: anywhere; }
+  #series-progress .result-main { overflow-wrap: anywhere; }
+  #series-progress .result progress { flex: none; width: 22%; }
+}
 .sumcell { background: var(--card); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-lg); padding: var(--space-5) var(--space-5); }
 .sumfig { font-size: var(--t-title); font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--text); line-height: 1.1; }
 .sumlab { color: var(--muted); font-size: var(--t-caption); margin-top: var(--space-1); }
@@ -3163,8 +3340,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
 .row-info .badge { max-width: 100%; white-space: normal; }
 .row-actions > .ract { gap: var(--space-4); }
 @media (max-width: 700px) {
-  .row { grid-template-columns: var(--target) 44px minmax(0, 1fr) auto; }
-  .row .cb { width: var(--target); height: var(--target); }
+  .row { row-gap: var(--space-3); }
   .row-info, .row-actions { grid-column: 1 / -1; }
   .row-actions { justify-self: stretch; min-width: 0; }
   .row-actions > .ract { flex-wrap: wrap; }
@@ -3175,6 +3351,18 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
   .timeline-year-marker { padding-left: var(--space-7); }
   .timeline-year-marker::before { left: .6rem; }
   .timeline-year-marker::after, .timeline-year-marker.is-empty::after { left: .2rem; }
+}
+/* On a phone a Creators or Young readers guide spent a full row on its cover and left the space
+   beside it empty, so its title started 150px below the cover's top. The title and credit now sit
+   beside the cover whenever 12rem, and 12em at the reader's text size, remain for them; otherwise
+   the stack above stays (owner-approved second review). Only these two lists name the container,
+   so every other card, the desktop and the Android layout are untouched. */
+@media (max-width: 700px) {
+  :is(#creator-run-results, #young-readers-results) .catalog-card { container: guide-card / inline-size; }
+}
+@container guide-card (min-width: 20rem) and (min-width: calc(8rem + 12em)) {
+  .catalog-card-main { flex-direction: row; }
+  .catalog-card-text { flex: 1; width: auto; }
 }
 select, input[type="search"], input[type="text"], input[type="url"] {
   min-height: var(--target); font: inherit; font-size: var(--t-body); border-radius: var(--radius-md);
@@ -3341,9 +3529,9 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   .rail-header.bar-two-rows :is(.brand, .mobile-link, .rail-toggle) { flex-direction: row; gap: var(--space-3); }
 }
 
-:is(#reader-closure-notice, #app-window-notice) { position: relative; min-height: calc(var(--target-touch) + 2 * var(--space-2) + 2 * var(--stroke-1)); }
-:is(#reader-closure-text, #app-window-notice-text)::before { content: ""; float: right; width: var(--target); height: var(--target); }
-:is(#reader-closure-dismiss, #app-window-notice-dismiss) { position: absolute; inset-block-start: var(--space-2); inset-inline-end: var(--space-2); }
+#app-window-notice { position: relative; min-height: calc(var(--target-touch) + 2 * var(--space-2) + 2 * var(--stroke-1)); }
+#app-window-notice-text::before { content: ""; float: right; width: var(--target); height: var(--target); }
+#app-window-notice-dismiss { position: absolute; inset-block-start: var(--space-2); inset-inline-end: var(--space-2); }
 #view-home > .head, #view-home > .notice, #view-home > #home-continue, #view-home > #app-window-invitation, #view-home > #startup-consent, #view-home > #app-report:not(:empty) { margin-bottom: var(--space-4); }
 :is(#app-window-invitation, #startup-consent) p { margin: 0 0 var(--space-5); }
 
@@ -3418,7 +3606,11 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 
 /* Each Discover More category's own page takes its Home card's color as a top bar over a soft
    wash, so the page is recognisably the one the card opened. The title keeps the text color: the
-   owner declined tinted titles. Other pages keep a plain header. */
+   owner declined tinted titles. Other pages keep a plain header. The header stops at the reading
+   column on every category page: three of them are wide views, so their bar ran to the canvas edge
+   while the others stopped at the column, and moving between categories made the bar jump in
+   length. The wash is one flat tint across the header rather than a diagonal fade from its corner,
+   which left a smudge behind the start of the title. */
 #view-catalog { --page-line: var(--accent-line); }
 #view-genres { --page-line: var(--amber-line); }
 #view-spotlights { --page-line: var(--teal-line); }
@@ -3432,7 +3624,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   /* Bleeds into the page gutter, never narrower than this padding, so the title keeps the left
      edge every other view's heading starts at (UX-21). */
   margin-inline: calc(-1 * var(--space-6));
-  background: linear-gradient(145deg, rgb(var(--page-line) / 13%), transparent 10rem);
+  max-width: calc(var(--column) + 2 * var(--space-6));
+  background: rgb(var(--page-line) / 6%);
 }
 :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head::before {
   content: ""; position: absolute; inset: 0 0 auto; height: 4px;
@@ -3494,6 +3687,11 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 }
 @media (max-width: 620px) {
   #home-secondary-paths { grid-template-columns: 1fr; }
+  /* One column needs no shared height: measured in Edge at 360 and 393px, the 9rem minimum above
+     only left 5.6px of empty card under each Explore icon. Discover More's titles also ran a step
+     larger than Explore's, 28px against 20px, so the secondary row outranked the first. */
+  [data-category-gateway] .home-path { min-height: 0; }
+  #home-secondary-paths .home-path-title { font-size: var(--t-subtitle); }
 }
 #critics-picks-results .catalog-card-main { display: grid; grid-template-columns: minmax(0, 1fr); }
 #critics-picks-results .ocard-art { justify-self: center; }
@@ -3586,7 +3784,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    shows it is a link only on hover, so the card does not read as a page of underlined text. */
 .hero-title-link { color: inherit; text-decoration: none; }
 .hero-title-link[href]:hover { text-decoration: underline; text-underline-offset: .12em; }
-.hero-cover-link { display: block; color: inherit; }
+.hero-cover-link { display: block; color: inherit; text-decoration: none; }
 .hero-cover-link[href] { cursor: pointer; }
 /* `.ring` sets a display, which beats the hidden attribute, and the ring stays hidden while the
    comic panel carries the count: in Edge the progress-glance check spoke "3 of 12 read" twice. */

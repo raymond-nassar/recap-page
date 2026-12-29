@@ -57,10 +57,13 @@ export function observeSavedWrites(storage, onWrite, keys = CAPTURE_KEYS) {
     try { onWrite(key); } catch { /* observation never owns a save */ }
   };
   return {
+    prepare: storage.prepare,
+    needsMigration: storage.needsMigration,
+    lost: storage.lost,
     get length() { return storage.length; },
     key: (index) => storage.key(index),
     getItem: (key) => storage.getItem(key),
-    setItem(key, value) { storage.setItem(key, value); report(key); },
+    setItem(key, value, options) { storage.setItem(key, value, options); report(key); },
     removeItem(key) { storage.removeItem(key); report(key); },
     clear() { storage.clear(); report(null); },
   };

@@ -224,19 +224,24 @@ test('Data paints local connection and cache status through its interface', () =
   assert.equal(iosNodes.cacheUsage.textContent, 'Cache unavailable in this app. The app still works, just with more network requests.');
 });
 
-test('restore notifies error for oversized file', async () => {
+test('restore reports only the size refusal and clears the picker without reading the file', async () => {
   const notifications = [];
   const nodes = stubElements();
+  const refusal = 'That file is 25.0 MB. The limit is 24.0 MB. Nothing was changed.';
   const view = createDataView(stubDeps({
     elements: () => nodes,
-    backupFileRefusal: () => 'too big',
+    backupFileRefusal: () => refusal,
     notify: (sel, msg, kind) => notifications.push({ sel, msg, kind }),
   }));
   view.wire();
-  await nodes.restoreFile._fire({ target: { files: [{ size: 999999999 }], value: 'x' } });
-  assert.equal(notifications.length, 1);
-  assert.match(notifications[0].msg, /^Reading data is unchanged\..*Choose.*too big/);
-  assert.equal(notifications[0].kind, 'error');
+  let reads = 0;
+  nodes.restoreFile.files = [{ text: async () => { reads += 1; } }];
+  nodes.restoreFile.value = 'reading.json';
+  await nodes.restoreFile._fire({ target: nodes.restoreFile });
+  assert.equal(reads, 0);
+  assert.equal(nodes.restoreFile.value, '');
+  assert.equal(nodes.restoreFile.focused, true);
+  assert.deepEqual(notifications, [{ sel: '#restore-report', msg: refusal, kind: 'error' }]);
 });
 
 test('restore confirms captured replacement, cancels safely and restores focus after reenable', async () => {
@@ -266,6 +271,26 @@ test('restore confirms captured replacement, cancels safely and restores focus a
   assert.match(calls.at(-1).body, /intervening edits/);
   assert.equal(nodes.undoRestore.focused, true);
   assert.equal(nodes.undoRestore.disabled, false);
+});
+
+test('a saved copy that cannot be restored says only why, with Restore disabled and Download still offered', () => {
+  const lost = "This saved copy's comic details are missing, so it can't be restored.";
+  const newer = 'This saved copy cannot be restored by this version. Download it before trying another version or troubleshooting.';
+  const nodes = stubElements();
+  let offer = { ok: true, available: true, kind: 'copy', main: 'current', snapshot: 'copy', summary: '5 lists.' };
+  const view = createDataView(stubDeps({ elements: () => nodes, getRestoreOffer: () => offer }));
+  view.renderRestoreOffer();
+  assert.match(nodes.restoreCopySummary.textContent, /^5 lists\. Direction is not recorded/);
+  assert.equal(nodes.undoRestore.disabled, false, 'a copy that restores keeps its button');
+  for (const [summary, kind, edited] of [[lost, 'copy', false], [newer, 'undo', true]]) {
+    offer = { ...offer, kind, edited, summary, unrestorable: true };
+    view.renderRestoreOffer();
+    assert.equal(nodes.restoreCopySummary.textContent, summary, 'nothing about restoring follows the reason');
+    assert.equal(nodes.undoRestore.hidden, false);
+    assert.equal(nodes.undoRestore.disabled, true);
+    assert.equal(nodes.btnExportRestoreCopy.hidden, false);
+    assert.equal(nodes.btnExportRestoreCopy.disabled, false, 'the copy can still be downloaded');
+  }
 });
 
 test('invalid reading backups and failed file reads lead with non-mutation and next action', async () => {
@@ -341,7 +366,7 @@ const REPLACED = {
   active: ['lists'],
   issues: ['comics added by hand'],
   read: ['reading progress'],
-  overrides: ['availability overrides'],
+  overrides: ['choices saved in older versions'],
   notes: ['notes'],
   ratings: ['comic ratings'],
 };

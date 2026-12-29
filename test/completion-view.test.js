@@ -54,6 +54,7 @@ function fixture({ isIos = false, catalog: given = null } = {}) {
     'recommendations', 'recommendationHeading', 'suggestions', 'recommendationStatus', 'recommendationRetry',
     'recommendationBrowse', 'recommendationActions', 'moreBody', 'timelineBack', 'timelineBackLink',
     'similar', 'similarHeading', 'similarSuggestions', 'similarHint', 'collectionCount', 'collectionStatus', 'collectionSection',
+    'collectionEmpty', 'collectionEmptyText', 'collectionData',
     'collectionResults', 'home', 'homeYours', 'library', 'libraryYours', 'dataSafety',
     'historyControls', 'historyStatus', 'historyExport', 'historyCopy', 'historyRetry', 'historyRestore',
     'backupHistory', 'historyTroubleshooting',
@@ -309,6 +310,29 @@ test('completed gallery selects intentional and enjoyed records with truthful st
   await h.view.render();
   assert.match(h.nodes.collectionCount.textContent, /unavailable, not an empty/);
   assert.match(h.nodes.collectionStatus.textContent, /Cannot read saved history/);
+});
+
+test('an empty completed collection uses the shared empty state and offers Backup & settings only when history is unreadable', async () => {
+  const h = fixture();
+  h.current = 'completed';
+  await h.view.render();
+  assert.equal(h.nodes.collectionEmpty.hidden, false);
+  assert.equal(h.nodes.collectionEmptyText.textContent, 'Reading Lists you finish will show here.');
+  assert.equal(h.nodes.collectionStatus.hidden, true);
+  assert.equal(h.nodes.collectionData.hidden, true);
+  h.nodes.collectionFilters[1].listeners.change();
+  assert.equal(h.nodes.collectionEmptyText.textContent, 'Lists you mark as enjoyed will show here.');
+  h.history.known = false;
+  h.history.lastError = 'Cannot read saved history';
+  await h.view.render();
+  assert.equal(h.nodes.collectionEmpty.hidden, true);
+  assert.equal(h.nodes.collectionStatus.hidden, false);
+  assert.equal(h.nodes.collectionData.hidden, false);
+  h.history.known = true;
+  h.records.set('a', { completedAt: 1000, rating: 'up' });
+  await h.view.render();
+  assert.equal(h.nodes.collectionEmpty.hidden, true);
+  assert.equal(h.nodes.collectionData.hidden, true);
 });
 
 test('thumb feedback remains opt-in, clears selected choices and restores dialog focus', async () => {
@@ -719,11 +743,11 @@ test('history controls separate backups, bound file reads and confirm only valid
   let read = 0;
   const file = { text: async () => { read += 1; return JSON.stringify({ format: 'recap-page-list-history', version: 1, records: [] }); } };
   h.nodes.historyRestore.files = [file];
-  h.fileRefusal = 'File is too large';
+  h.fileRefusal = 'That file is 25.0 MB. The limit is 8.0 MB. Nothing was changed.';
   h.nodes.historyRestore.listeners.change({ target: h.nodes.historyRestore });
   await h.flush();
   assert.equal(read, 0);
-  assert.match(h.calls.notify.at(-1)[1], /too large/);
+  assert.equal(h.calls.notify.at(-1)[1], h.fileRefusal);
   h.fileRefusal = null;
   h.nodes.historyRestore.listeners.change({ target: h.nodes.historyRestore });
   await h.flush();
