@@ -1474,7 +1474,7 @@ async function guidePillContrast(page, mode) {
 
 export const guideLinkPill = {
   id: 'guide-link-pill',
-  title: 'The New to comics? button stays readable, sized and unwrapped mid-word, and the Library guide link stays a pill',
+  title: 'The New to comics? button stays readable, sized and unwrapped mid-word, and the Library guide link is a target-sized text link',
   async run(page, t, selected) {
     const androidOnly = selected?.every((profile) => profile.platform === 'android');
     const chosen = androidOnly ? guidePillProfiles.filter((profile) => profile.platform === 'android') : guidePillProfiles;
@@ -1495,7 +1495,8 @@ export const guideLinkPill = {
           const box = node.getBoundingClientRect();
           return { id: node.closest('section')?.id, want, background: css.backgroundColor, color: css.color,
             border: css.borderTopColor, borderWidth: css.borderTopWidth, radius: parseFloat(css.borderTopLeftRadius),
-            underline: css.textDecorationLine, height: box.height, rendered: box.height > 0, name: node.textContent.trim() };
+            underline: css.textDecorationLine, height: box.height, rendered: box.height > 0, name: node.textContent.trim(),
+            forced: matchMedia('(forced-colors: active)').matches };
         });
       });
       const target = profile.platform === 'android' ? 48 : 44;
@@ -1509,11 +1510,27 @@ export const guideLinkPill = {
       });
       checked(t, `${label}: the guide button includes a visible forward arrow inside the same link`,
         cue.href?.endsWith('#arrow-right') && cue.width > 0 && cue.right <= cue.inside, cue);
-      checked(t, `${label}: the empty Library guide link is an accent-tint pill without underline`,
+      // Forced colors replaces the author colors with the system's LinkText, so only the shape is compared there.
+      checked(t, `${label}: the empty Library guide link is a plain underlined accent link, target-sized without a fill or border`,
         style.length === 1 && style[0].id === 'library-empty'
-        && style.every((link) => link.background === link.want.background && link.color === link.want.color
-          && link.border === link.want.border && link.borderWidth === '1px' && link.radius >= 999 && link.underline === 'none')
+        && style.every((link) => (link.forced || (link.background === 'rgba(0, 0, 0, 0)' && link.color === link.want.color))
+          && link.borderWidth === '0px' && link.underline.includes('underline'))
         && style.filter((link) => link.rendered).every((link) => link.height >= target), style);
+      // The fixture keeps saved lists, so the empty Library is shown for the measurement and hidden again.
+      await open(page, 'library');
+      const shown = await page.evaluate(() => {
+        const empty = document.querySelector('#library-empty');
+        const wasHidden = empty.hidden;
+        empty.hidden = false;
+        const link = empty.querySelector('a.home-guide-link').getBoundingClientRect();
+        empty.hidden = wasHidden;
+        return { height: link.height, width: link.width };
+      });
+      checked(t, `${label}: the empty Library guide link keeps the ${target}px tap height as a text link`,
+        shown.height >= target && shown.width > 0, { ...shown, target });
+      await open(page, 'home');
+      await page.$eval('#home-new-reader', (node) => node.scrollIntoView({ block: 'center' }));
+      await settle(page);
       const contrast = [await guidePillContrast(page, 'rest')];
       if (profile.platform === 'desktop') contrast.push(await guidePillContrast(page, 'hover'), await guidePillContrast(page, 'focus'));
       console.log(`GUIDE-PILL-CONTRAST ${JSON.stringify({ ...profile, theme, contrast })}`);
