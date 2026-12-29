@@ -252,7 +252,7 @@ export function createRatedComicsView({
     } else if (indexState === 'error') {
       els.notice.append(notice('Character guide choices could not be loaded.', retry));
     } else if (stale) {
-      els.notice.append(notice(`Character guide filter not applied. No reading guide uses "${committed.character}" now.`, {
+      els.notice.append(notice(`Character guide filter not applied. No reading guide uses \u201c${committed.character}\u201d now.`, {
         act: 'clear-character',
         label: 'Clear character filter',
         run: () => { commit({ ...committed, character: '' }); els.character.focus(); },
@@ -282,7 +282,7 @@ export function createRatedComicsView({
       if (!all.length) {
         els.results.append(el('div', { class: 'empty-state' }, [
           el('div', { class: 'empty-glyph', 'aria-hidden': 'true', text: '\u2606' }),
-          el('p', { text: 'You have not rated any comics yet. Open a comic\u2019s Comic details to give it a score.' }),
+          el('p', { text: 'Comics you rate will show here. To rate one, open Comic details from any comic.' }),
           // Home's reading-list categories, which the label promises (UX-15, #830).
           emptyAction({ label: 'Browse Reading Lists', view: 'home', at: HOME_CARDS }),
         ]));

@@ -378,8 +378,8 @@ test('Home offers the newcomer guide as its own card after saved lists and befor
   assert.match(card, /aria-labelledby="home-new-reader-h"/);
   assert.match(card, /<h2 id="home-new-reader-h">New to comics\?<\/h2>/);
   assert.equal((card.match(/<p>/g) ?? []).length, 1, 'the only paragraph holds the button; no body sentence');
-  assert.match(card, /<p><a href="#\/catalog"[^>]*\bhidden>Start the Modern Timeline<\/a>\s*<a href="#\/new-to-comics"/,
-    'with nothing saved, Start the Modern Timeline leads the card; home.js reveals it');
+  assert.doesNotMatch(card, /Start the Modern Timeline|home-start-timeline/,
+    'the Explore lead card is the Modern Timeline\'s one way in, so the guide card does not repeat it');
   const links = [...home.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)]
     .filter(([, attrs]) => /href="#\/new-to-comics"/.test(attrs));
   assert.equal(links.length, 1, 'the card replaces the small link beside Explore');
@@ -420,12 +420,15 @@ test('the shared el() helper writes aria-hidden="true" for a true ARIA value and
 
 test('the no-list Library state owns the guide link, not an empty saved list', () => {
   const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
-  const start = html.indexOf('<section class="empty" id="library-empty"');
+  const start = html.indexOf('<section class="empty-state" id="library-empty"');
   const end = html.indexOf('</section>', start);
   assert.ok(start >= 0 && end > start, 'the existing Library empty state exists');
   const empty = html.slice(start, end);
   assert.match(empty, /<a\b[^>]*href="#\/new-to-comics"[^>]*>New to comics\? Start here<\/a>/,
     'the zero-list Library state has its guide link');
+  // One next step (owner, 2026-12-28): Search stays in the menu rather than in the empty state.
+  assert.deepEqual([...empty.matchAll(/class="btn[^"]*"[^>]*>([^<]+)</g)].map((match) => match[1]), ['Browse Reading Lists']);
+  assert.match(empty, /<p>Reading Lists you add will show here\.<\/p>/);
   const main = readFileSync(join(ROOT, 'src/js/main.js'), 'utf8');
   assert.match(main, /\$\('#library-empty'\)\.hidden = store\.state\.listOrder\.length !== 0;/,
     'the existing saved-list count remains authoritative');
@@ -450,13 +453,13 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
     assert.equal(gatewayEntry.nodes.status.classList.contains('visually-hidden'), true);
   }
   const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
-  // #905: the eyebrow, title and count in the order the card shows them.
-  assert.equal(tile.attributes['aria-label'], 'Recommended start here. Modern Timeline. 2 Reading Lists.');
+  // #905: the title and its subtitle in the order the card shows them, with no count (owner, 2026-12-28).
+  assert.equal(tile.attributes['aria-label'], 'Modern Timeline. Recommended start here.');
   // And the card's own text keeps them apart as words, which a reader of the text, the axe rules
-  // pass among them, would otherwise run together as "Browse by yearModern Timeline2 Reading Lists".
+  // pass among them, would otherwise run together as "Modern TimelineRecommended start here".
   const text = (part) => (typeof part === 'string' ? part : part.textContent || part.children.map(text).join(''));
   const copy = tile.children.find((child) => child.classList?.contains('home-path-copy'));
-  assert.equal(text(copy), 'Recommended start here Modern Timeline 2 Reading Lists');
+  assert.equal(text(copy), 'Modern Timeline Recommended start here');
   tile.onclick();
   assert.deepEqual(h.calls.navigate, ['catalog']);
 
@@ -480,30 +483,23 @@ test('Home has no introductory or global Search shortcut before or after adding 
   assert.equal(findById(h.nodes.categoriesRoot, 'home-first-run'), null);
 });
 
-test('with nothing saved, the guide card leads with Start the Modern Timeline and the starting point steps back', () => {
+test('the guide card offers only the starting point and Critic\'s Picks, saved lists or not', () => {
   const h = harness({ catalogLoader: () => new Promise(() => {}) });
-  const startTimeline = node({ hidden: true });
   const findStart = node({ class: 'btn primary' });
-  Object.assign(h.nodes, { startTimeline, findStart });
+  Object.assign(h.nodes, { findStart });
   h.view.render();
-  assert.equal(startTimeline.hidden, false, 'no saved list');
-  assert.equal(findStart.classList.contains('primary'), false);
-  assert.equal(findStart.classList.contains('btn-g'), true);
+  assert.equal(findStart.classList.contains('primary'), true, 'no saved list');
+  assert.equal(findStart.classList.contains('btn-g'), false);
 
   h.state.listOrder.push('a');
   h.state.lists.a = { id: 'a', name: 'Alpha order', itemIds: [] };
   h.view.render();
-  assert.equal(startTimeline.hidden, true, 'a returning reader sees the card as it was');
-  assert.equal(findStart.classList.contains('primary'), true);
+  assert.equal(findStart.classList.contains('primary'), true, 'a saved list');
   assert.equal(findStart.classList.contains('btn-g'), false);
 
-  h.state.listOrder.length = 0;
-  delete h.state.lists.a;
-  h.view.render();
-  assert.equal(startTimeline.hidden, false, 'deleting the last list brings it back');
-
   const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
-  assert.match(html, /<a href="#\/catalog" class="btn primary" id="home-start-timeline" data-view="catalog" hidden>Start the Modern Timeline<\/a>/);
+  assert.doesNotMatch(html, /id="home-start-timeline"/);
+  assert.match(html, /<a href="#\/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">/);
 });
 
 test('Home Explore heading stays visible as Reading Lists are added and removed', () => {
@@ -722,7 +718,7 @@ test('Home keeps the local Universe gateway when the Reading List catalog fails'
   assert.equal(gateway.more.hidden, false);
   const link = gateway.secondary.children[0].children[0];
   assert.equal(link.href, '#/universes');
-  assert.match(link.attributes['aria-label'], /31 universes/);
+  assert.equal(link.attributes['aria-label'], 'Universes. Browse realities.');
   assert.equal(h.calls.failures.length, 1);
 });
 

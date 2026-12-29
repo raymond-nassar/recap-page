@@ -15,6 +15,8 @@ export const TILE_PARTS = [
   ['count', '.home-path-count', 4.5],
   ['icon', '.home-path-icon', 3],
 ];
+// Home's cards carry no count since 2026-12-28 (owner), so their label is the only small text.
+export const HOME_TILE_PARTS = TILE_PARTS.filter(([part]) => part !== 'count');
 
 // Enough PNG to read a screenshot: eight bits a channel, RGB or RGBA and not interlaced, which is what
 // Chromium writes. Anything else is refused rather than misread.

@@ -127,23 +127,14 @@ export function createHomeView({
     const populated = getState().listOrder.length > 0;
     nodes.categoriesHeading.classList.remove('visually-hidden');
     renderContinue(populated);
-    renderFrontDoor(populated);
     renderSavedLists(nodes.yoursSection, nodes.yoursList);
     void renderGateways();
   }
 
-  // With nothing saved, the Modern Timeline is the one filled button on the guide card and the
-  // starting-point questions step back to a secondary one. Derived on every render, so deleting the
-  // last list brings it back and nothing is stored.
-  function renderFrontDoor(populated) {
-    const { startTimeline, findStart } = elements();
-    if (!startTimeline || !findStart) return;
-    startTimeline.hidden = populated;
-    findStart.classList.toggle('primary', populated);
-    findStart.classList.toggle('btn-g', !populated);
-  }
-
-  function categoryTile(category) {
+  // On Home the title leads and the label follows as its subtitle, and the count is left to the
+  // category page, which shows it beside the lists themselves (owner, 2026-12-28). The Marvel Ages
+  // era tiles share this tile and keep their eyebrow and count.
+  function categoryTile(category, { home = false } = {}) {
     const label = category.key === 'timeline' ? 'Recommended start here' : category.label;
     const count = `${category.count} ${category.count === 1
       ? (category.singular ?? 'Reading List')
@@ -151,7 +142,7 @@ export function createHomeView({
     return el('li', {}, el('a', {
       href: formatRoute({ view: category.route }),
       class: `home-path home-path-${category.tier}`,
-      'aria-label': shownName([label, category.heading, count]),
+      'aria-label': shownName(home ? [category.heading, label] : [label, category.heading, count]),
       dataset: { category: category.key },
       onclick: (event) => {
         if (!isPlainNavigation(event)) return;
@@ -166,7 +157,10 @@ export function createHomeView({
       // "Browse by yearModern Timeline152 Reading Lists", which no name can contain (#905). The space
       // is inside each piece rather than between them because on Home the wrapper is laid out with
       // `display: contents`, and axe drops text whose parent draws no box of its own.
-      el('span', { class: 'home-path-copy' }, [
+      el('span', { class: 'home-path-copy' }, home ? [
+        el('span', { class: 'home-path-title' }, [category.heading, ' ']),
+        el('span', { class: 'home-path-label' }, [label]),
+      ] : [
         el('span', { class: 'eyebrow home-path-label' }, [label, ' ']),
         el('span', { class: 'home-path-title' }, [category.heading, ' ']),
         el('span', { class: 'home-path-count', text: count }),
@@ -183,8 +177,9 @@ export function createHomeView({
       const secondary = gateway.querySelector('[data-secondary-paths]');
       const more = gateway.querySelector('[data-more-paths]');
       const status = gateway.querySelector('[data-paths-status]');
-      primary.replaceChildren(...primaryCategories.map(categoryTile));
-      secondary.replaceChildren(...secondaryCategories.map(categoryTile));
+      const homeTile = (category) => categoryTile(category, { home: true });
+      primary.replaceChildren(...primaryCategories.map(homeTile));
+      secondary.replaceChildren(...secondaryCategories.map(homeTile));
       primary.hidden = primaryCategories.length === 0;
       more.hidden = secondaryCategories.length === 0;
       const statusText = categories.length

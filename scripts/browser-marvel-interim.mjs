@@ -4,38 +4,14 @@ import { openIssueActions } from './browser-owner-guide.mjs';
 
 const APPROVED_NOTICE = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there\u2019s no direct link, use Find on Marvel Comics to open the website.';
 
-export async function dismissClosureNotice(page, t, { seedFixtureState, click, savedStateDifference }) {
+// Owner, 2026-12-28: "Remove it from Home, keep it in About and Privacy". Home carries no reading
+// link notice in any theme or width, opening a comic leaves the retired dismissal key alone, and
+// About still explains both reading actions.
+export async function homeWithoutReadingNotice(page, t, { seedFixtureState }) {
   await localClock(page);
-  // A reload resets the injected clock to the day before the cutoff, so a later day that must
-  // survive a reload is carried in session storage.
-  await page.evaluateOnNewDocument(() => {
-    const later = sessionStorage.getItem('marvel-clock');
-    if (later) window.__marvelClock = Number(later);
-  });
   await seedFixtureState(page);
   await route(page, '#/home', '#view-home:not([hidden])');
-  const button = '#reader-closure-dismiss';
-  await page.waitForSelector(button, { timeout: 5000 });
-  const snapshot = () => page.evaluate(() => ({
-    reader: localStorage.getItem('mrt.state.v2'),
-    history: localStorage.getItem('mrt.list-history.v1'),
-    settings: localStorage.getItem('mrt.settings'),
-  }));
-  const before = await snapshot();
   const key = 'mrt.readerClosure.dismissed.v1';
-  const identity = 'marvel-comics-app-viewer';
-  const ax = await page.createCDPSession();
-  const { nodes } = await ax.send('Accessibility.getFullAXTree');
-  await ax.detach();
-  t.check('screen-reader tree names one button without speaking the decorative glyph',
-    nodes.filter((node) => !node.ignored && node.role?.value === 'button'
-      && node.name?.value === 'Dismiss reading link notice').length === 1);
-  t.check('the notice no longer exposes the retired Marvel FAQ link',
-    await page.$(button) !== null && await page.$('#reader-closure-faq') === null);
-  t.check('the approved notice is announced with the app and Find on Marvel Comics',
-    nodes.some((node) => !node.ignored && node.role?.value === 'StaticText'
-      && node.name?.value === APPROVED_NOTICE));
-  await page.focus(button);
   for (const theme of ['light', 'dark', 'system']) {
     for (const width of [1280, 320]) {
       await page.setViewport({ width, height: 900 });
@@ -43,148 +19,27 @@ export async function dismissClosureNotice(page, t, { seedFixtureState, click, s
         if (theme === 'system') document.documentElement.removeAttribute('data-theme');
         else document.documentElement.dataset.theme = theme;
       }, theme);
-      t.check(`${theme} at ${width}px keeps the corner control clear of the text and inside the notice`,
-        await page.$eval(button, (node) => {
-          const box = node.getBoundingClientRect(), notice = node.parentElement.getBoundingClientRect();
-          const prose = document.createRange();
-          prose.selectNodeContents(document.querySelector('#reader-closure-text'));
-          return box.left >= notice.left && box.right <= notice.right && box.top >= notice.top
-            && box.bottom <= notice.bottom && box.width >= 44 && box.height >= 44
-            && [...prose.getClientRects()].every((rect) =>
-              rect.right <= box.left || rect.top >= box.bottom || rect.bottom <= box.top)
-            && document.documentElement.scrollWidth <= innerWidth;
-        }));
+      t.check(`${theme} at ${width}px shows no reading link notice on Home`, await page.evaluate((text) =>
+        !document.querySelector('#reader-closure-notice, #reader-closure-dismiss')
+        && !document.querySelector('#view-home').textContent.includes(text)
+        && document.documentElement.scrollWidth <= innerWidth, APPROVED_NOTICE));
     }
   }
   await page.setViewport({ width: 1280, height: 900 });
   await page.evaluate(() => document.documentElement.removeAttribute('data-theme'));
+  const ax = await page.createCDPSession();
+  const { nodes } = await ax.send('Accessibility.getFullAXTree');
+  await ax.detach();
+  t.check('the screen-reader tree names no reading link notice control',
+    !nodes.some((node) => !node.ignored && node.name?.value === 'Dismiss reading link notice'));
   await page.evaluate(() => dispatchEvent(new Event('focus')));
-  t.check('reader destination refresh preserves the dismiss control', await page.$(button) !== null);
-  await page.focus(button);
-  const focus = await page.$eval(button, (node) => {
-    const style = getComputedStyle(node), box = node.getBoundingClientRect();
-    return { ring: style.outlineStyle !== 'none' && parseFloat(style.outlineWidth) > 0,
-      width: box.width, height: box.height, hint: node.dataset.tooltip };
-  });
-  t.check('keyboard focus and target size use shared icon-button conventions',
-    focus.ring && focus.width >= 24 && focus.height >= 24 && focus.hint === 'Dismiss reading link notice', JSON.stringify(focus));
-  const scroll = await page.evaluate(() => scrollY);
-  await page.keyboard.press('Enter');
-  t.check('Enter hides the notice and orients focus without scrolling', await page.evaluate((y) =>
-    document.querySelector('#reader-closure-notice').hidden && document.activeElement.id === 'home-h'
-    && scrollY === y, scroll));
-  const afterDismissal = await snapshot();
-  t.check('dismissal leaves saved reader facts unchanged', JSON.stringify(afterDismissal) === JSON.stringify(before),
-    JSON.stringify(savedStateDifference(JSON.stringify(before), JSON.stringify(afterDismissal))));
-  await page.reload({ waitUntil: 'load' });
-  t.check('dismissal survives reload', await page.$eval('#reader-closure-notice', (node) => node.hidden));
-  t.check('the dismissal is remembered under the approved notice identity',
-    await page.evaluate((key) => localStorage.getItem(key), key) === identity);
-  const shown = () => page.$eval('#reader-closure-notice', (node, text) => !node.hidden
-    && node.querySelector('#reader-closure-text').textContent === text, APPROVED_NOTICE);
-  // #1601: the notice no longer changes on December 7, 2026, so a dismissal holds across that day.
-  await page.evaluate(() => {
-    window.__marvelClock = new Date(2026, 11, 7).getTime();
-    dispatchEvent(new Event('focus'));
-  });
-  t.check('a page left open across the old cutoff keeps the dismissed notice hidden',
-    await page.$eval('#reader-closure-notice', (node) => node.hidden));
-  await page.evaluate(() => sessionStorage.setItem('marvel-clock', String(new Date(2026, 11, 7).getTime())));
-  await page.reload({ waitUntil: 'load' });
-  t.check('the dismissal still hides the notice after the old cutoff and a reload',
-    await page.$eval('#reader-closure-notice', (node) => node.hidden)
-    && await page.evaluate((key) => localStorage.getItem(key), key) === identity);
-  await page.evaluate(() => sessionStorage.removeItem('marvel-clock'));
-  // Both identities the phased notice stored dismissed different words, so neither hides this one.
-  for (const legacy of ['marvel-comics-app-unlimited', 'marvel-comics-app-comics']) {
-    await page.evaluate((key, value) => localStorage.setItem(key, value), key, legacy);
-    await page.reload({ waitUntil: 'load' });
-    t.check(`a legacy ${legacy} dismissal cannot hide the approved notice`, await shown());
-    t.check('the notice refresh still has no FAQ link', await page.$('#reader-closure-faq') === null);
-  }
-  await page.evaluate((key) => localStorage.setItem(key, '{malformed'), key);
-  await page.reload({ waitUntil: 'load' });
-  t.check('malformed dismissal shows the notice', await page.$eval('#reader-closure-notice', (node) => !node.hidden));
-  await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
-  const media = await page.createCDPSession();
-  await media.send('Emulation.setEmulatedMedia', {
-    features: [{ name: 'forced-colors', value: 'active' }, { name: 'prefers-reduced-motion', value: 'reduce' }],
-  });
-  await page.setViewport({ width: 320, height: 900 });
-  const largeNoticeFont = await page.evaluate(() => {
-    const size = parseFloat(getComputedStyle(document.querySelector('#reader-closure-notice')).fontSize) * 2;
-    document.documentElement.style.setProperty('--t-body', `${size}px`);
-    return size;
-  });
-  for (const forced of [true, false]) {
-    await media.send('Emulation.setEmulatedMedia', {
-      features: [{ name: 'forced-colors', value: forced ? 'active' : 'none' }, { name: 'prefers-reduced-motion', value: 'reduce' }],
-    });
-    t.check(`320px at 200% text${forced ? ' in forced colors' : ''} wraps below the button without overlap`,
-      await page.$eval(button, (node, expectedFont) => {
-        const box = node.getBoundingClientRect(), notice = node.parentElement;
-        const prose = document.createRange();
-        prose.selectNodeContents(document.querySelector('#reader-closure-text'));
-        const rects = [...prose.getClientRects()];
-        const height = notice.getBoundingClientRect().height;
-        const previous = notice.style.paddingInlineEnd;
-        notice.style.paddingInlineEnd = 'calc(var(--space-11) + var(--space-5))';
-        const columnHeight = notice.getBoundingClientRect().height;
-        notice.style.paddingInlineEnd = previous;
-        return getComputedStyle(notice).display === 'block'
-          && parseFloat(getComputedStyle(notice).fontSize) === expectedFont
-          && rects.every((rect) => rect.right <= box.left || rect.top >= box.bottom || rect.bottom <= box.top)
-          && rects.some((rect) => rect.top >= box.bottom && rect.right > box.left)
-          && height < columnHeight
-          && document.documentElement.scrollWidth <= innerWidth;
-      }, largeNoticeFont));
-  }
-  await media.send('Emulation.setEmulatedMedia', {
-    features: [{ name: 'forced-colors', value: 'active' }, { name: 'prefers-reduced-motion', value: 'reduce' }],
-  });
-  await page.focus(button);
-  t.check('forced colors retains a visible focus outline', await page.$eval(button, (node) => {
-    const style = getComputedStyle(node);
-    return style.outlineStyle !== 'none' && parseFloat(style.outlineWidth) > 0;
-  }));
-  await media.send('Emulation.setEmulatedMedia', { features: [] });
-  await media.detach();
-  await page.emulateMediaFeatures([]);
-  await page.evaluate(() => document.documentElement.style.removeProperty('--t-body'));
-  await page.setViewport({ width: 1280, height: 900 });
-  for (const fault of ['read', 'write']) {
-    const faulty = await page.browserContext().newPage();
-    try {
-      await faulty.setViewport({ width: 1280, height: 900 });
-      await faulty.evaluateOnNewDocument((key, fault) => {
-        const get = Storage.prototype.getItem, set = Storage.prototype.setItem;
-        Storage.prototype.getItem = function (name) {
-          if (name === key && fault === 'read') throw new Error('read refused');
-          return get.call(this, name);
-        };
-        Storage.prototype.setItem = function (name, value) {
-          if (name === key && fault === 'write') throw new Error('write refused');
-          return set.call(this, name, value);
-        };
-      }, key, fault);
-      await page.evaluate((key, identity) => localStorage.setItem(key, identity), key, identity);
-      if (fault === 'write') await page.evaluate((key) => localStorage.removeItem(key), key);
-      await faulty.goto(new URL('/#/home', page.url()).href, { waitUntil: 'load' });
-      await faulty.waitForSelector(button);
-      t.check(`${fault} failure shows the notice`, await faulty.$eval('#reader-closure-notice', (node) => !node.hidden));
-      await click(faulty, button);
-      t.check(`${fault} failure still dismisses for this page without an alarming notice`,
-        await faulty.evaluate(() => document.querySelector('#reader-closure-notice').hidden
-          && !document.querySelector('#app-report .notice-error')));
-      await faulty.reload({ waitUntil: 'load' });
-      t.check(`${fault} failure shows again on reload`, await faulty.$eval('#reader-closure-notice', (node) => !node.hidden));
-    } finally { await faulty.close(); }
-  }
-  await page.evaluate((key) => localStorage.removeItem(key), key);
+  t.check('a reader destination refresh adds no notice back', await page.$('#reader-closure-notice') === null);
+  t.check('Home leaves the retired dismissal key unwritten',
+    await page.evaluate((key) => localStorage.getItem(key), key) === null);
   await iosClosureTargets(page, t);
   await route(page, '#/about', '#view-about:not([hidden])');
   t.check('About keeps the approved reading-link notice without a cutoff date', await page.$eval('#view-about',
-    (node, text) => node.textContent.includes(text) && !node.textContent.includes('December 7, 2026'), APPROVED_NOTICE));
+    (node, text) => node.textContent.replace(/\s+/g, ' ').includes(text) && !node.textContent.includes('December 7, 2026'), APPROVED_NOTICE));
 }
 
 async function iosClosureTargets(page, t) {
@@ -201,7 +56,6 @@ async function iosClosureTargets(page, t) {
     ]) {
       await ios.setViewport({ width, height });
       await ios.goto(new URL('/#/home', page.url()).href, { waitUntil: 'load' });
-      await ios.waitForSelector('#reader-closure-notice', { visible: true });
       // The seed's empty first load can remember this batch after the fixture clears that record
       // (#1447). About reveals the real control regardless of that earlier write.
       await route(ios, '#/about', '#view-about:not([hidden])');
@@ -226,17 +80,14 @@ async function iosClosureTargets(page, t) {
         scrollTo(0, 0);
       });
       const observed = await ios.evaluate((seenKey) => {
-        const dismiss = document.querySelector('#reader-closure-dismiss');
         const image = [...document.querySelectorAll('.home-wordmark')].find((node) => node.checkVisibility()).getBoundingClientRect();
         const updates = document.querySelector('#home-updates');
         const toggleNode = document.querySelector('#home-updates-toggle');
         const toggle = toggleNode.getBoundingClientRect();
         const hit = document.elementFromPoint((image.left + image.right) / 2, (image.top + image.bottom) / 2);
         return {
-          dismissName: dismiss.getAttribute('aria-label'),
-          dismissWidth: dismiss.getBoundingClientRect().width,
-          dismissHeight: dismiss.getBoundingClientRect().height,
           noOverlap: toggle.top >= image.bottom,
+          noNotice: !document.querySelector('#reader-closure-notice'),
           updatesVisible: toggleNode.checkVisibility() && toggle.width > 0 && toggle.height > 0,
           updates: {
             hidden: updates.hidden, open: updates.open, display: getComputedStyle(updates).display,
@@ -260,9 +111,7 @@ async function iosClosureTargets(page, t) {
         };
       }, HOME_UPDATES_SEEN_KEY);
       const label = `iOS overlay ${width}x${height} ${largest ? 'largest' : 'default'} ${theme}`;
-      t.check(`${label} keeps the reading-link dismissal named and large enough to use`,
-        observed.dismissName === 'Dismiss reading link notice'
-          && observed.dismissWidth >= 24 && observed.dismissHeight >= 24, JSON.stringify(observed));
+      t.check(`${label} shows no reading link notice`, observed.noNotice, JSON.stringify(observed));
       t.check(`${label} stacks updates clear of the wordmark without horizontal overflow`,
         observed.updatesVisible && observed.noOverlap && observed.imageHit && !observed.overflow, JSON.stringify(observed));
     }
@@ -721,10 +570,8 @@ export async function retiredReaderHelp(page, t, { seedFixtureState, click, open
     }
     await route(page, '#/home', '#view-home:not([hidden])');
     await read('#btn-chero-read');
-    t.check(`Home shows the approved notice without the old FAQ ${date} the former cutoff`, await page.$eval('#reader-closure-notice',
-      (node, text) => node.querySelector('#reader-closure-text').textContent === text
-        && node.querySelector('#reader-closure-dismiss').getAttribute('aria-label') === 'Dismiss reading link notice'
-        && !node.querySelector('#reader-closure-faq'), APPROVED_NOTICE));
+    t.check(`Home shows no reading link notice ${date} the former cutoff`,
+      await page.$('#reader-closure-notice, #reader-closure-faq') === null);
     await route(page, '#/read/fixture', '#view-read:not([hidden])');
     await read('#btn-hero-read');
     await openFullOrder(page);

@@ -30,7 +30,7 @@
 // Modern Timeline contract is the exception: its boundary and aggregate assertions intentionally
 // run against the checked-in snapshot because the exact first entry and totals are the contract.
 
-import { retiredReaderHelp, retiredManualLink, legacyReaderBackup, dismissClosureNotice } from './browser-marvel-interim.mjs';
+import { retiredReaderHelp, retiredManualLink, legacyReaderBackup, homeWithoutReadingNotice } from './browser-marvel-interim.mjs';
 import { createStaticServer, DEFAULT_PORT, HOST } from '../server.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { constants, homedir } from 'node:os';
@@ -47,7 +47,7 @@ import {
   availablePublishingCategories, catalogEntries, eraSections, parseCatalog, publishingAgeGroups,
   shelfSections, firstSentence, updatedLabel, modernTimelineFeaturedCard,
   publishingCategoryStories, resolveReadingPaths, storyYear,
-  STORY_TYPES, timelineDrawOrder,
+  timelineDrawOrder,
 } from '../src/js/lib/catalog.js';
 import { parseColour, ratio } from './check-palette.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -917,7 +917,7 @@ const MUTATIONS = [
     // 23ms after load in seven of eight runs and replaced every tile, so the scenario caught the
     // paragraph only in the run where load came last (#888).
     rewriteHome: (source) => source.replace(
-      "el('span', { class: 'home-path-count', text: count }),",
+      "el('span', { class: 'home-path-label' }, [label]),",
       "$&\n        el('p', { class: 'home-path-explanation', text: 'Use this route when you want the stories arranged around publication milestones.' }),",
     ),
   },
@@ -2300,9 +2300,9 @@ const SCENARIOS = [
     },
   },
   {
-    id: 'notice-dismissal',
-    title: 'Home notice dismisses locally with version, failure and keyboard safety',
-    run: (page, t) => dismissClosureNotice(page, t, { seedFixtureState, click, savedStateDifference }),
+    id: 'home-reading-notice',
+    title: 'Home shows no reading link notice, and About keeps its sentence',
+    run: (page, t) => homeWithoutReadingNotice(page, t, { seedFixtureState }),
   },
   {
     id: 'home-updates',
@@ -4104,28 +4104,30 @@ const SCENARIOS = [
         context.heading === 'Recap Page' && context.explanatoryLines === 0,
         JSON.stringify(context));
       t.check('the discovery tiers use concise action headings',
-        JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover More']),
+        JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover more']),
         JSON.stringify(context.sectionHeadings));
-      // #1617: MCU Prep moved from Discover More into Explore, once, with its own words and count.
-      t.check('the four Explore paths carry compact labels and content counts',
+      // #1617: MCU Prep moved from Discover More into Explore, once, with its own words. Owner,
+      // 2026-12-28: no card shows a count; the category page shows it beside the lists.
+      t.check('the four Explore paths carry compact titles and labels and no counts',
         JSON.stringify(context.paths) === JSON.stringify([
-          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline', count: '14 Reading Lists' },
-          { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages', count: '16 Reading Lists' },
-          { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights', count: '14 Reading Lists' },
-          { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep', count: '5 Reading Lists' },
+          { key: 'timeline', label: 'Recommended start here', title: 'Modern Timeline' },
+          { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages' },
+          { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights' },
+          { key: 'marvel-on-screen', label: 'Movies and streaming', title: 'MCU Prep' },
         ]),
         JSON.stringify(context.paths));
       t.check('the shared Marvel Ages gateway replaces peer age tiles',
         JSON.stringify(context.secondary) === JSON.stringify([
-          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres', count: '32 Reading Lists' },
-          { key: 'young-readers', label: 'Stories for kids', title: 'Young readers', count: '1 Reading List' }, { key: 'universes', label: 'Browse realities', title: 'Universes', count: '31 universes' },
-          { key: 'creators', label: 'Browse by creator', title: 'Creators', count: '2 Reading Lists' },
+          { key: 'genres', label: 'Browse by genre and tone', title: 'Genres' },
+          { key: 'young-readers', label: 'Stories for kids', title: 'Young readers' }, { key: 'universes', label: 'Browse realities', title: 'Universes' },
+          { key: 'creators', label: 'Browse by creator', title: 'Creators' },
         ]),
         JSON.stringify(context.secondary));
-      t.check('the primary paths remain equal choices on one desktop row',
+      t.check('on a desktop the Modern Timeline leads its own row and the other three are equal choices beneath it',
         context.tops.length === 4
-        && new Set(context.tops).size === 1
-        && Math.max(...context.heights) - Math.min(...context.heights) <= 1,
+        && context.tops[1] > context.tops[0]
+        && new Set(context.tops.slice(1)).size === 1
+        && Math.max(...context.heights.slice(1)) - Math.min(...context.heights.slice(1)) <= 1,
         JSON.stringify({ tops: context.tops, heights: context.heights }));
       t.check('the secondary paths remain equal height when labels wrap',
         context.secondaryHeights.length > 1
@@ -4145,8 +4147,9 @@ const SCENARIOS = [
           && Math.max(...cards.map(({ height }) => height)) - Math.min(...cards.map(({ height }) => height)) <= 1,
           JSON.stringify(cards));
       }
-      // #1617: Explore holds four cards, so it shows them four across, two by two or in one column,
-      // and never leaves one alone on a row (#1536). At 640px doubled text leaves too little room for two.
+      // #1617: Explore holds four cards, so it shows them two by two or in one column and never leaves one
+      // alone on a row (#1536), except where the four-across room lets the Modern Timeline lead its own
+      // full row above the other three (owner, 2026-12-28). At 640px doubled text leaves too little room for two.
       for (const width of [1440, 1280, 1024, 640, 620]) {
         for (const text of ['100%', '200%']) {
           await page.setViewport({ width, height: 900 });
@@ -4161,7 +4164,7 @@ const SCENARIOS = [
             return [...counts.values()];
           });
           const expected = width <= 620 || (width === 640 && text === '200%') ? [1, 1, 1, 1]
-            : width >= 1280 && text === '100%' ? [4] : [2, 2];
+            : width >= 1280 && text === '100%' ? [1, 3] : [2, 2];
           t.check(`${width}px at ${text} text: Explore lays its four cards out in rows of ${JSON.stringify(expected)}`,
             JSON.stringify(rows) === JSON.stringify(expected), JSON.stringify(rows));
         }
@@ -4240,7 +4243,8 @@ const SCENARIOS = [
       }, chosenTheme);
 
       // #873: each category's icon is its card's emblem, clearly larger than the 1.45rem glyph it
-      // replaces and at the card's top right, with the eyebrow, title, count and arrow beneath it.
+      // replaces and at the card's top right, with the title, label and arrow beneath it. Four across,
+      // the Modern Timeline leads its own row with the icon at its left instead (owner, 2026-12-28).
       // Held at every width and text size the Issue names, on Home's one gateway, in both themes and
       // forced colors: nothing overlaps, no line leaves the card's content box, and the page never
       // scrolls sideways.
@@ -4263,7 +4267,8 @@ const SCENARIOS = [
               top: outer.top + parseFloat(style.borderTopWidth) + parseFloat(style.paddingTop),
               bottom: outer.bottom - parseFloat(style.borderBottomWidth) - parseFloat(style.paddingBottom),
             };
-            const marks = Object.fromEntries(['icon', 'label', 'title', 'count', 'arrow']
+            const lead = style.gridTemplateAreas.includes('"icon title arrow"');
+            const marks = Object.fromEntries(['icon', 'label', 'title', 'arrow']
               .map((role) => [role, box(card.querySelector(`.home-path-${role}`))]));
             const overlaps = [];
             const roles = Object.keys(marks);
@@ -4271,7 +4276,7 @@ const SCENARIOS = [
               if (meets(marks[one], marks[other])) overlaps.push(`${one}/${other}`);
             }));
             const clipped = [];
-            for (const role of ['label', 'title', 'count']) {
+            for (const role of ['label', 'title']) {
               const range = document.createRange();
               range.selectNodeContents(card.querySelector(`.home-path-${role}`));
               for (const line of range.getClientRects()) {
@@ -4280,12 +4285,17 @@ const SCENARIOS = [
               }
             }
             return {
-              key: card.dataset.category,
+              key: card.dataset.category, lead,
               symbol: card.querySelector('.home-path-icon use')?.getAttribute('href'),
               icon: marks.icon, arrow: marks.arrow, content,
-              topRight: Math.abs(marks.icon.right - content.right) <= 1 && marks.icon.top <= content.top + 1
-                && marks.icon.left >= (outer.left + outer.right) / 2,
-              above: ['label', 'title', 'count'].every((role) => marks.icon.bottom <= marks[role].top + 0.5),
+              topRight: lead
+                ? card.dataset.category === 'timeline' && Math.abs(marks.icon.left - content.left) <= 1
+                : Math.abs(marks.icon.right - content.right) <= 1 && marks.icon.top <= content.top + 1
+                  && marks.icon.left >= (outer.left + outer.right) / 2,
+              above: lead
+                ? ['label', 'title'].every((role) => marks.icon.right <= marks[role].left + 0.5)
+                : ['label', 'title'].every((role) => marks.icon.bottom <= marks[role].top + 0.5),
+              noCount: card.querySelector('.home-path-count') === null,
               arrowRight: Math.abs(marks.arrow.right - content.right) <= 1 && marks.arrow.bottom <= content.bottom + 1,
               overlaps, clipped,
             };
@@ -4314,7 +4324,7 @@ const SCENARIOS = [
               await settleLayout();
               const { overflow, root, cards } = await emblems(view, secondaryOnly);
               const scale = root / 16;
-              const wrong = cards.filter((card) => !card.topRight || !card.above || !card.arrowRight
+              const wrong = cards.filter((card) => !card.topRight || !card.above || !card.arrowRight || !card.noCount
                 || card.icon.width < 40 * scale || card.icon.height < 40 * scale
                 || card.overlaps.length || card.clipped.length);
               if (overflow || cards.length !== cardCount || new Set(cards.map(({ symbol }) => symbol)).size !== cardCount
@@ -5995,7 +6005,7 @@ const SCENARIOS = [
         };
       });
       t.check('at 390 pixels Modern Timeline and bottom-bar Search are visible without opening Navigation',
-        intermediate.browseName.includes('Recommended start here. Modern Timeline.')
+        intermediate.browseName.includes('Modern Timeline. Recommended start here.')
         && intermediate.addName === 'Search'
         && [intermediate.browse, intermediate.add].every((rect) => rect
           && rect.top >= 0 && rect.bottom <= 844 && rect.left >= 0 && rect.right <= 390
@@ -6216,23 +6226,23 @@ const SCENARIOS = [
       });
       await open(page, '/?catalog=actual#/home');
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]', { timeout: 15000 });
+      // Owner, 2026-12-28: Home cards show no count; the Timeline page counts its own lists.
       const home = await page.evaluate(() => ({
         recommendation: !!document.querySelector('#home-recommended'),
-        homeCount: document.querySelector(
-          '#home-primary-paths [data-category="timeline"] .home-path-count',
-        )?.textContent.trim() ?? '',
+        homeName: document.querySelector('#home-primary-paths [data-category="timeline"]')?.getAttribute('aria-label') ?? '',
+        homeCount: document.querySelector('#home-primary-paths [data-category="timeline"] .home-path-count') !== null,
       }));
       await page.evaluate(() => { location.hash = '#/browse'; });
       await page.waitForFunction(() => document.querySelector('#view-home')?.hidden === false);
-      const browseCount = await page.$eval(
-        '#view-home [data-primary-paths] [data-category="timeline"] .home-path-count',
-        (node) => node.textContent.trim(),
+      const browseName = await page.$eval(
+        '#view-home [data-primary-paths] [data-category="timeline"]',
+        (node) => node.getAttribute('aria-label'),
       );
-      t.check(`Home omits Setup guidance and counts ${timelineCount} Reading Lists, also through the Browse address`,
-        !home.recommendation
-        && home.homeCount === `${timelineCount} Reading Lists`
-        && browseCount === `${timelineCount} Reading Lists`,
-        JSON.stringify({ ...home, browseCount }));
+      t.check(`Home omits Setup guidance and its Modern Timeline card shows no count of the ${timelineCount} Reading Lists, also through the Browse address`,
+        !home.recommendation && !home.homeCount
+        && home.homeName === 'Modern Timeline. Recommended start here.'
+        && browseName === home.homeName,
+        JSON.stringify({ ...home, browseName }));
       await open(page, '/?catalog=actual#/home');
       await page.waitForSelector('#home-primary-paths [data-category="timeline"]', { timeout: 15000 });
       await page.focus('#home-primary-paths [data-category="timeline"]');
@@ -10676,17 +10686,10 @@ const SCENARIOS = [
       t.check('carrying the website destination rather than the recorded Unlimited book', websiteOnly(native), url);
       t.check('and opened without handing over a window reference', (opened[0]?.features ?? '').includes('noopener'), opened[0]?.features);
 
-      // S3 (owner, 2026-12-12): the first Read that hands a comic over retires the Read notice, under the
-      // close button's own key and identity. It stays put during the press and is gone on return.
-      const noticeAfter = await page.evaluate((key) => ({
-        stored: localStorage.getItem(key),
-        stillShown: !document.querySelector('#reader-closure-notice').hidden,
-      }), noticeKey);
-      await page.evaluate(() => dispatchEvent(new Event('focus')));
-      const noticeReturned = await page.evaluate(() => document.querySelector('#reader-closure-notice').hidden);
-      t.check('the first Read remembers the Read notice as seen, leaving it in place until the reader returns',
-        noticeBefore === null && noticeAfter.stored === 'marvel-comics-app-viewer' && noticeAfter.stillShown && noticeReturned,
-        JSON.stringify({ noticeBefore, noticeAfter, noticeReturned }));
+      // Owner, 2026-12-28: Home no longer carries the reading link notice, so a Read writes no dismissal.
+      const noticeAfter = await page.evaluate((key) => localStorage.getItem(key), noticeKey);
+      t.check('the first Read leaves the retired notice dismissal unwritten',
+        noticeBefore === null && noticeAfter === null, JSON.stringify({ noticeBefore, noticeAfter }));
 
       // The second issue has no digitalId. It must still open synchronously, the same way.
       await revealReadingControl(page, 'button.mini[data-act="open"][data-key="900002"]');
@@ -13400,7 +13403,7 @@ const SCENARIOS = [
       t.check('an empty list offers Search without filters or no-match controls',
         initial.fullHidden && initial.filtersHidden && !initial.noMatch
         && await page.$eval('#btn-empty-add', (button) => button.checkVisibility()
-          && button.textContent.trim() === 'Search' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
+          && button.textContent.trim() === 'Search for comics' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
 
       await click(page, '.brand[data-view="home"]');
       const homeEmpty = await page.evaluate(() => ({
@@ -14323,8 +14326,8 @@ const SCENARIOS = [
       t.check('Home leads to no retired page, and Young readers holds the place its card had',
         homeEntry.retired === 0
         && homeEntry.secondary.join('|') === 'genres|young-readers|universes|creators'
-        && homeEntry.title === 'Young readers' && homeEntry.count === '1 Reading List'
-        && homeEntry.label === 'Stories for kids. Young readers. 1 Reading List.',
+        && homeEntry.title === 'Young readers' && homeEntry.count === undefined
+        && homeEntry.label === 'Young readers. Stories for kids.',
         JSON.stringify(homeEntry));
       await page.focus('#view-home [data-category="young-readers"]');
       await page.keyboard.press('Enter');
@@ -19930,10 +19933,11 @@ SCENARIOS.push({
         title: node.querySelector('.home-path-title')?.textContent.trim(),
         count: node.querySelector('.home-path-count')?.textContent.trim(),
       }));
-      t.check(`${width}px: Home exposes every independent MCU Prep reading choice`,
-        home.visible && home.title === 'MCU Prep' && home.count === expectedScreenCount,
+      // Owner, 2026-12-28: the Home card shows no count; the MCU Prep page counts its lists below.
+      t.check(`${width}px: Home offers MCU Prep without a count`,
+        home.visible && home.title === 'MCU Prep' && home.count === undefined,
         JSON.stringify(home));
-      if (!home.visible || home.count !== expectedScreenCount) return;
+      if (!home.visible) return;
       await click(page, homeSelector);
       const cardSelector = `#marvel-on-screen-results [data-story="list:${id}"]`;
       const homeHash = formatRoute({ view: 'marvel-on-screen', listId: before.active });
@@ -20947,19 +20951,14 @@ SCENARIOS.push(
     async run(page, t) {
       try {
         const { currentReadingCensus } = await import('../test/helpers/current-reading-library.mjs');
-        const expectedGenres = ACTUAL_CATALOG.lists.filter((list) => list.type !== 'screen-companion'
-          && Array.isArray(list.storyTypes) && list.storyTypes.some((tag) => Object.hasOwn(STORY_TYPES, tag))).length;
         await open(page, '/?catalog=actual');
         await page.evaluate((saved) => {
           localStorage.setItem('mrt.state.v2', JSON.stringify(saved));
         }, fixtureReadingState());
         await page.reload({ waitUntil: 'load' });
         await page.waitForSelector('#view-home:not([hidden])', { timeout: 15000 });
-        await page.waitForSelector('#view-home [data-category="genres"] .home-path-count', { timeout: 15000 });
+        await page.waitForSelector('#view-home [data-category="genres"]', { timeout: 15000 });
         const savedBefore = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
-        const census = await page.$$eval('#view-home [data-category]', (nodes) => Object.fromEntries(
-          nodes.map((node) => [node.dataset.category, node.querySelector('.home-path-count')?.textContent.trim()]),
-        ));
         const initialHistory = await page.evaluate(() => history.length);
         await page.goto(`${page.__origin}/?catalog=actual#/lines?query=Civil+War`, { waitUntil: 'load' });
         await page.waitForSelector('#view-genres:not([hidden])', { timeout: 15000 });
@@ -20991,11 +20990,11 @@ SCENARIOS.push(
           alias.length === beforeAlias + 1, JSON.stringify({ beforeAlias, alias }));
         t.check('opening old addresses leaves saved reading data unchanged',
           await page.evaluate(() => localStorage.getItem('mrt.state.v2')) === savedBefore);
-        t.check('the bundled catalog reports the current Timeline and Genres lists',
-          census.timeline === `${currentReadingCensus.modernTimeline} Reading Lists`
-            && ACTUAL_CATALOG.lists.length === currentReadingCensus.visible
-            && census.genres === `${expectedGenres} Reading Lists`,
-          JSON.stringify(census));
+        // Home cards show no count since 2026-12-28; test/home-categories.test.js holds the Timeline and
+        // Genres counts against the same census.
+        t.check('the bundled catalog holds the current number of Reading Lists',
+          ACTUAL_CATALOG.lists.length === currentReadingCensus.visible,
+          JSON.stringify({ lists: ACTUAL_CATALOG.lists.length, visible: currentReadingCensus.visible }));
 
         await chooseGenre(page, 'political');
         const searched = await page.evaluate(() => [...document.querySelectorAll(

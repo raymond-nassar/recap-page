@@ -385,22 +385,18 @@ export const phoneContinue = {
         const read = action.getBoundingClientRect();
         const done = document.querySelector('#btn-chero-done').getBoundingClientRect();
         const head = document.querySelector('#view-home > .head').getBoundingClientRect();
-        const notice = document.querySelector('#reader-closure-notice').getBoundingClientRect();
         const card = document.querySelector('#home-continue').getBoundingClientRect();
         const rail = document.querySelector('.rail-header').getBoundingClientRect();
-        const noticeAfterCard = notice.top >= card.bottom;
         return { action: action.textContent.trim(), readBottom: read.bottom, readHeight: read.height,
           doneHeight: done.height, fold: rail.top > innerHeight / 2 ? rail.top : innerHeight,
-          noticeVisible: notice.height > 0, noticeAfterCard,
-          headGap: (noticeAfterCard ? card.top : notice.top) - head.bottom,
-          noticeGap: noticeAfterCard ? notice.top - card.bottom : card.top - notice.bottom };
+          noNotice: !document.querySelector('#reader-closure-notice'), headGap: card.top - head.bottom };
       });
       console.log(`PHONE-HOME-BAND ${JSON.stringify({ ...profile, theme, ...homeBand })}`);
-      checked(t, `${label}: Home notices and Continue have token spacing`, homeBand.headGap >= 7 && homeBand.noticeGap >= 7, homeBand);
+      checked(t, `${label}: Continue has token spacing below the Home head`, homeBand.headGap >= 7, homeBand);
       if (profile.platform !== 'desktop') {
         const target = profile.platform === 'android' ? 48 : 44;
-        checked(t, `${label}: Find on Marvel Comics clears the bar with the reading-link notice shown`,
-          homeBand.action === 'Find on Marvel Comics' && homeBand.noticeVisible && homeBand.readBottom <= homeBand.fold
+        checked(t, `${label}: Find on Marvel Comics clears the bar with no reading-link notice on Home`,
+          homeBand.action === 'Find on Marvel Comics' && homeBand.noNotice && homeBand.readBottom <= homeBand.fold
           && homeBand.readHeight >= target && homeBand.doneHeight >= target, homeBand);
       }
       await page.$eval('#home-continue', (node) => node.scrollIntoView({ block: 'center' }));
@@ -1604,8 +1600,8 @@ export const phoneExploreHierarchy = {
         const cards = await page.$$eval('#home-primary-paths .home-path', (nodes) => nodes.map((node) => {
           const title = node.querySelector('.home-path-title');
           const label = node.querySelector('.home-path-label');
-          const count = node.querySelector('.home-path-count');
           return {
+            lead: node.dataset.category === 'timeline',
             title: title.textContent.trim(),
             titleSize: parseFloat(getComputedStyle(title).fontSize),
             labelSize: parseFloat(getComputedStyle(label).fontSize),
@@ -1613,17 +1609,18 @@ export const phoneExploreHierarchy = {
             titleScrollWidth: title.scrollWidth,
             labelWidth: label.clientWidth,
             labelScrollWidth: label.scrollWidth,
-            countWidth: count.clientWidth,
-            countScrollWidth: count.scrollWidth,
-            fits: [title, label, count].every((text) => text.scrollWidth <= text.clientWidth + 1),
+            noCount: node.querySelector('.home-path-count') === null,
+            fits: [title, label].every((text) => text.scrollWidth <= text.clientWidth + 1),
           };
         }));
         checked(t, `${profile.platform} ${profile.width} ${theme} ${size}: every Explore title is larger than its label and all card text fits`,
           cards.some((card) => card.title === 'Character spotlights')
-            && cards.every((card) => card.titleSize > card.labelSize && card.fits), cards);
+            && cards.every((card) => card.titleSize > card.labelSize && card.fits && card.noCount), cards);
         if (profile.platform === 'desktop' && profile.width === 1280 && size === 'ordinary') {
-          checked(t, `desktop ${theme}: Explore titles retain their original maximum size`,
-            cards.length > 0 && cards.every((card) => Math.abs(card.titleSize - 28.8) < 0.02), cards);
+          // The Modern Timeline leads its own row at a larger title (owner, 2026-12-28).
+          checked(t, `desktop ${theme}: Explore titles retain their original maximum size beside a larger lead`,
+            cards.length > 0 && cards.filter((card) => !card.lead).every((card) => Math.abs(card.titleSize - 28.8) < 0.02)
+              && cards.filter((card) => card.lead).every((card) => card.titleSize > 28.8), cards);
         }
         await capture(page, profile, theme, `explore-${size}`);
       }

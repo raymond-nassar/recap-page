@@ -31,7 +31,7 @@ import { ResponseCache } from './cache.js';
 import { RateLimiter } from './lib/limiter.js';
 import { Hydrator } from './hydrate.js';
 import { openIssue as openIssueTab, detailUrl, isLaunchable } from './reader.js';
-import { readerAction, readerClosureNotice } from './lib/readerDestination.js';
+import { readerAction } from './lib/readerDestination.js';
 import { guardIdentityImport } from './lib/identityReconcile.js';
 import { createTemporaryReaderLinks } from './lib/temporaryReaderLink.js';
 import { createReaderLinkView } from './views/reader-link.js';
@@ -72,7 +72,6 @@ import { createHomeView } from './views/home.js';
 import { createCreatorsView } from './views/creators.js';
 import { homeUpdatesContent } from './lib/homeUpdatesContent.js';
 import { createHomeUpdatesSeen } from './lib/homeUpdatesSeen.js';
-import { createNoticeDismissal } from './lib/noticeDismissal.js';
 import { createHomeUpdatesView } from './views/home-updates.js';
 import { createCatalogPresentation } from './views/shared/catalog-presentation.js';
 import { createCatalogView } from './views/catalog.js';
@@ -2368,13 +2367,6 @@ function readerHelpAnchor(control) {
   return control.closest('.cta') ?? control;
 }
 
-// The Read notice explains what Read and Find on Marvel Comics do, so the first one that hands a comic
-// over is the reader having learned it (owner, 2026-12-12). It is remembered exactly as the notice's
-// own close button remembers it, under the same device-local key and identity, and nothing is added
-// to saved data or backups. The notice stays on screen for that press, so nothing moves under the
-// reader's finger, and the focus refresh on their return hides it.
-const closureDismissal = createNoticeDismissal({ storage: globalThis.localStorage });
-
 function openInReader(issue, event, source, control = event?.currentTarget, { app = true } = {}) {
   event?.preventDefault();
   function showHelp(message) {
@@ -2393,7 +2385,6 @@ function openInReader(issue, event, source, control = event?.currentTarget, { ap
     refuse(`${issue.title} has no Marvel reference recorded, so it cannot be opened.`);
     return;
   }
-  if (!closureDismissal.dismissed()) closureDismissal.dismiss();
   if (res.target === 'app') announce('Taking you to this comic in the Marvel Comics app.');
   else announce(`Opening the Marvel Comics website to find ${issue.title}. This is not a single-comic link.`);
   const action = readerAction(new Date(), { app: res.target === 'app' });
@@ -3346,7 +3337,8 @@ function ensurePublishingViews() {
     }, [
       el('div', { class: 'head' }, [
         el('div', { class: 'head-left' }, [
-          el('h1', { id: `${category.route}-h`, text: `Browse ${category.heading}` }),
+          // Genres is the one generated page named by a common noun; the rest are names (owner, 2026-12-28).
+          el('h1', { id: `${category.route}-h`, text: `Browse ${category.key === 'genres' ? 'genres' : category.heading}` }),
           el('p', { class: 'sub publishing-description', text: category.description }),
           // The owner read the visible range, count and highlight row as controls that did nothing
           // (#1297), so the page says what it holds in one line. The count stays as a hidden polite
@@ -3369,7 +3361,7 @@ function ensurePublishingViews() {
         hidden: true,
         'aria-labelledby': `${category.route}-categories-h`,
       }, [
-        el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a Period' })),
+        el('div', { class: 'sec-h' }, el('h2', { id: `${category.route}-categories-h`, text: 'Choose a period' })),
         el('ul', { id: `${category.route}-category-list`, class: 'home-paths home-paths-secondary' }),
       ])]),
       linksBox,
@@ -3735,17 +3727,8 @@ export function boot() {
     if (VIEWS.includes(shelf.key)) catalogView.wire(shelf.key);
   }
   homeView.wire();
-  const closureNotice = $('#reader-closure-notice');
-  $('#reader-closure-dismiss').addEventListener('click', () => {
-    closureDismissal.dismiss();
-    closureNotice.hidden = true;
-    $('#home-h').setAttribute('tabindex', '-1');
-    $('#home-h').focus({ preventScroll: true });
-  });
   let readerDayTimer;
   const refreshReaderDestinations = () => {
-    $('#reader-closure-text').textContent = readerClosureNotice();
-    closureNotice.hidden = closureDismissal.dismissed();
     readingView.refreshReader();
     homeView.refreshReader();
     issueView.refreshReader();
@@ -4307,8 +4290,6 @@ const homeView = createHomeView({
     yoursSection: $('#home-yours'),
     yoursList: $('#home-yours-list'),
     firstRun: $('#home-first-run'),
-    startTimeline: $('#home-start-timeline'),
-    findStart: $('#home-find-start'),
     gateways: [...document.querySelectorAll('[data-category-gateway]')],
     copyrights: [...document.querySelectorAll('[data-marvel-copyright]')],
   }),
@@ -4876,6 +4857,9 @@ const completionView = createCompletionView({
     similarHint: $('#list-similar-hint'),
     collectionCount: $('#completed-count'),
     collectionStatus: $('#completed-status'),
+    collectionEmpty: $('#completed-empty'),
+    collectionEmptyText: $('#completed-empty-text'),
+    collectionData: $('#completed-data'),
     collectionSection: $('#completed-section'),
     collectionResults: $('#completed-list'),
     collectionFilters: document.querySelectorAll('input[name="completed-filter"]'),
@@ -4945,7 +4929,7 @@ async function exportReadingOrder() {
   try {
     const md = serializeReadingOrder({ name: list.name, items: listItems(store.state, id), source });
     const yes = await askConfirm({
-      title: `Export only the order for "${list.name}"?`,
+      title: `Export only the order for \u201c${list.name}\u201d?`,
       body: 'This local Markdown file includes the list name, ordered comic titles, official links and section labels. '
         + 'It excludes notes, descriptions, read marks and timestamps; every checkbox starts unread. '
         + (source ? 'Available source credit is included. ' : 'Source attribution is unavailable in the loaded catalog. ')

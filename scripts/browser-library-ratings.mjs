@@ -361,7 +361,7 @@ export const libraryRatingsFailures = {
     await page.$eval('#library-rated-notice [data-act="clear-character"]', (n) => n.click());
     await page.waitForFunction(() => location.hash === '#/library-rated');
     t.check('a character label no guide uses is named and can be cleared',
-      staleNotice.includes('No reading guide uses "Nobody Fixture" now.')
+      staleNotice.includes('No reading guide uses “Nobody Fixture” now.')
         && await page.evaluate(() => document.activeElement?.id === 'rated-character'), staleNotice);
 
     // A deferred response settled after the reader left the view.
@@ -439,7 +439,7 @@ export const libraryRatingsFailures = {
     // Its label promises the reading-list categories, so that is where it goes (UX-15, #830).
     t.check('with no ratings both surfaces explain how to rate and offer a next step',
       shelfEmpty === 'Comics you rate from their Comic details will appear here.'
-        && await page.$eval('#library-rated-results', (n) => n.textContent.includes('You have not rated any comics yet')
+        && await page.$eval('#library-rated-results', (n) => n.textContent.includes('Comics you rate will show here.')
           && [...n.querySelectorAll('a.btn')].some((a) => a.textContent === 'Browse Reading Lists' && a.getAttribute('href') === '#/browse')),
       await page.$eval('#library-rated-results', (n) => `${n.textContent} ${n.querySelector('a')?.getAttribute('href')}`));
     await page.$eval('#library-rated-results a.btn', (n) => n.click());

@@ -36,7 +36,7 @@ export const LIBRARY_VIEWS = [
     // survives the deletion of the list that introduced it, deliberately, so this is the only
     // place an issue you read inside an order you have since deleted still appears.
     sort: 'Newest first',
-    empty: 'Nothing is marked read yet.',
+    empty: 'Comics you mark read will show here.',
     // The empty state offers the thing to do rather than describing it. It used to end with
     // "Open a reading order and tick issues off as you go", which is an instruction a reader has
     // to carry to a different screen and act on from memory. It opens Home's reading-list
@@ -66,7 +66,7 @@ export const LIBRARY_VIEWS = [
     value: 'library-manual',
     label: 'Added by hand',
     sort: 'Title order',
-    empty: 'Nothing has been added by hand yet.',
+    empty: 'Comics you add by hand will show here.',
     // Named the rail button in prose before, which asked the reader to find a control by its
     // label rather than handing it to them.
     emptyAction: { label: 'Add a comic by hand', view: 'add-manual' },
@@ -90,7 +90,7 @@ export const LIBRARY_VIEWS = [
     value: 'library-missing',
     label: 'Missing details',
     sort: 'Title order',
-    empty: 'Your comics have the details shown here.',
+    empty: 'All your comics have their details.',
     markHandAdded: false,
     summarise: () => [],
     group: (rows) => titleGroups(rows),
