@@ -25,7 +25,7 @@ import { universeDefinitions } from '../src/data/universeCatalog.js';
 import { catalogCardProfiles, catalogCardReadability } from './browser-android-catalog-cards.mjs';
 import { POSTER_COVER_SVG, issuePosterCheck, issuePosterFixtures, issuePosterProfiles } from './browser-android-issue-poster.mjs';
 import { ERA_TILES, ratio } from './check-palette.mjs';
-import { HOME_TILE_PARTS, TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
+import { HOME_TILE_PARTS, PERIOD_TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
 import { escapeShellDialog, measureShellDialog, shellVerdicts } from './lib/dialog-shell.mjs';
 import { touchFeedbackCheck } from './lib/touch-feedback.mjs';
 import { singleListCatalog } from './lib/android-catalog-fixture.mjs';
@@ -1783,8 +1783,9 @@ async function marvelAgesTouchTarget(page, label, viewport) {
   console.log(`CHECKED ${label}: Marvel Ages browse-all ${JSON.stringify(result)}`);
 }
 
-// #875: every era tile the bundled catalog shows wears its own era's accent, and its eyebrow, count and
-// icon keep their floors on the wash painted behind them, at rest and pointed at, in both themes.
+// #875: every era tile the bundled catalog shows wears its own era's accent, and its dates keep their
+// floor on the wash painted behind them, at rest and pointed at, in both themes. Since the owner's
+// decision of 2026-12-29 a period tile shows only its name and dates, with no emblem or count.
 async function eraTileAccents(page, label) {
   await route(page, 'marvel-ages');
   const selector = '.marvel-ages-group .home-path';
@@ -1800,18 +1801,18 @@ async function eraTileAccents(page, label) {
       return {
         key: tile.dataset.category, accent: channel ? `rgb(${channel.split(/\s+/).join(', ')})` : null,
         edge: getComputedStyle(tile, '::before').backgroundColor,
-        icon: getComputedStyle(tile.querySelector('.home-path-icon')).color,
+        icon: tile.querySelector('.home-path-icon') ? getComputedStyle(tile.querySelector('.home-path-icon')).color : null,
       };
     }), ERA_TILES);
     check(JSON.stringify(tiles.map(({ key }) => key)) === JSON.stringify(expected)
-      && tiles.every(({ accent, edge, icon }) => accent && edge === accent && icon === accent)
+      && tiles.every(({ accent, edge, icon }) => accent && edge === accent && icon === null)
       && new Set(tiles.map(({ edge }) => edge)).size === tiles.length,
-    `${label} ${theme}: each era tile wears its own era's accent as edge and icon ${JSON.stringify(tiles)}`);
+    `${label} ${theme}: each era tile wears its own era's accent as its edge, with no emblem ${JSON.stringify(tiles)}`);
     for (const hover of [false, true]) {
-      const rows = await tileContrast(page, selector, { hover });
+      const rows = await tileContrast(page, selector, { hover, parts: PERIOD_TILE_PARTS });
       const low = rows.filter((row) => row.ratio < row.floor || row.pointed !== hover);
-      check(rows.length === expected.length * TILE_PARTS.length && low.length === 0,
-        `${label} ${theme}${hover ? ' pointed at' : ''}: era eyebrows and counts clear 4.5:1 and icons 3:1 on the painted wash ${JSON.stringify(low)}`);
+      check(rows.length === expected.length * PERIOD_TILE_PARTS.length && low.length === 0,
+        `${label} ${theme}${hover ? ' pointed at' : ''}: era dates clear 4.5:1 on the painted wash ${JSON.stringify(low)}`);
     }
     await page.$eval('#marvel-ages-earlier', (node) => node.scrollIntoView({ block: 'start' }));
     await screenshot(page, `${label} ${theme}`, 'era-tiles');

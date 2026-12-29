@@ -17,6 +17,9 @@ export const TILE_PARTS = [
 ];
 // Home's cards carry no count since 2026-12-28 (owner), so their label is the only small text.
 export const HOME_TILE_PARTS = TILE_PARTS.filter(([part]) => part !== 'count');
+// Period cards on Marvel Ages and Modern Age carry only a name and dates since 2026-12-29 (owner), so
+// their dates are the only part drawn over the wash at a size the floor applies to.
+export const PERIOD_TILE_PARTS = TILE_PARTS.filter(([part]) => part === 'eyebrow');
 
 // Enough PNG to read a screenshot: eight bits a channel, RGB or RGBA and not interlaced, which is what
 // Chromium writes. Anything else is refused rather than misread.

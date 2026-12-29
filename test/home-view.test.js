@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { createHomeView } from '../src/js/views/home.js';
 import { createCreatorsView } from '../src/js/views/creators.js';
 import { createCatalogPresentation } from '../src/js/views/shared/catalog-presentation.js';
-import { HOME_CATEGORIES } from '../src/js/lib/catalog.js';
+import { HOME_CATEGORIES, PUBLISHING_CATEGORIES } from '../src/js/lib/catalog.js';
 import { registeredCreatorGuides } from './helpers/current-reading-library.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -480,6 +480,23 @@ test('the iOS first-run check expects the name Home gives the Modern Timeline ti
   const swift = readFileSync(join(ROOT, 'packaging/ios/RecapPageUITests/PresentationUITests.swift'), 'utf8');
   assert.equal(swift.match(/static let firstRunTileName = "([^"\\]*)"/)?.[1], tile.attributes['aria-label'],
     'PresentationUITests.swift expects the name Home renders for the recommended tile');
+});
+
+test('a period tile shows its name, then its dates, with no emblem or count, and is named in that order', () => {
+  // Owner, 2026-12-29: Marvel Ages and Modern Age cards lead with the period's name and drop the
+  // hourglass and the Reading List count.
+  const icons = [];
+  const view = createHomeView({
+    el: (tag, props = {}, children = []) => ({ tag, props, children: [children].flat() }),
+    createIcon: (name, className) => { icons.push(className); return { tag: 'svg', props: { class: className }, children: [] }; },
+  });
+  const silver = PUBLISHING_CATEGORIES.find(({ key }) => key === 'silver');
+  const tile = view.categoryTile({ ...silver, count: 5, tier: 'secondary' }).children[0];
+  const copy = tile.children.find((child) => child.props?.class === 'home-path-copy');
+  assert.deepEqual(copy.children.map(({ props }) => props.class), ['home-path-title', 'eyebrow home-path-label']);
+  assert.deepEqual(icons, ['gi home-path-arrow']);
+  assert.ok(tile.props['aria-label'].startsWith('Silver Age'), tile.props['aria-label']);
+  assert.doesNotMatch(tile.props['aria-label'], /Reading List/);
 });
 
 test('Home has no introductory or global Search shortcut before or after adding a list', () => {

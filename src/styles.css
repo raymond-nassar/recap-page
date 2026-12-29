@@ -2588,6 +2588,25 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .home-path[data-category="all-new-all-different"] { --home-path-line: var(--cyan-line); }
 .home-path[data-category="fresh-start"] { --home-path-line: var(--jade-line); }
 .home-path[data-category="current"] { --home-path-line: var(--green-line); }
+/* One period card on Marvel Ages and Modern Age: the period's name, its dates beneath, one arrow, and
+   no emblem or count (owner, 2026-12-29). The rows take their own height instead of the tallest
+   card's, so a phone shows more periods per screen. auto-fill rather than auto-fit keeps empty
+   columns, so Earlier Marvel and Modern Age share the same column lines and a group of one or three
+   is never stretched across the row. The title is a 1fr row above the dates, so where one title
+   wraps, the dates of its row still share a line. */
+.publishing-periods .home-paths-secondary {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); grid-auto-rows: auto;
+}
+.publishing-periods .home-path {
+  min-height: 0; padding: var(--space-6); column-gap: var(--space-5); align-items: stretch;
+  grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "copy arrow";
+}
+.publishing-periods .home-path-copy {
+  grid-area: copy; align-self: stretch; grid-template-rows: 1fr auto; row-gap: var(--space-2);
+}
+.publishing-periods .home-path-title { font-size: var(--t-subtitle); line-height: 1.2; align-self: start; }
+.publishing-periods .home-path-label { font-size: var(--t-body); }
+.publishing-periods .home-path-arrow { grid-area: arrow; align-self: center; }
 
 .mcu-prep-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-5); }
 .mcu-prep-search { flex: 1 1 22rem; min-width: 0; }
