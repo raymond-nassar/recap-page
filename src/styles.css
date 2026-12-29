@@ -2005,6 +2005,11 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
   margin-top: auto; padding: 0 var(--space-5) var(--space-5);
 }
 .catalog-card-actions .btn { justify-content: center; min-height: var(--target); }
+/* Preview repeats what the title already opens, and on the Timeline it is drawn on every card, so it
+   keeps its outline, which is what reads as a button (E4.9), but drops the fill that made it the
+   equal of Add. Its fill returns on hover, so the cue under the pointer is the same as Add's. */
+.catalog-card-actions .catalog-card-preview-action { background: transparent; }
+.catalog-card-actions .catalog-card-preview-action:hover { background: rgb(var(--tint-base) / 5.882%); filter: none; }
 /* One timeline card offering several existing readings of the same event. Each reading keeps the
    card title's Preview cue and its own Add or Open, so a saved copy is continued from its row. */
 .placement-card .catalog-card-text { padding: var(--space-5) var(--space-5) 0; }
