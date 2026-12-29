@@ -31,6 +31,7 @@ import { parseChecklist } from '../src/js/lib/markdown.js';
 import { taggedViewer, appViewerFromUrl } from '../src/js/lib/marvelComicsAppUrl.js';
 import { parseCatalog } from '../src/js/lib/catalog.js';
 import { readElsewherePart, relatedGuidePart, sectionalReadingRows } from '../src/js/lib/sectionalGuide.js';
+import { hostDividerPart } from '../src/js/lib/hostDividers.js';
 import { parseManifest } from '../src/js/lib/curated.js';
 import { parseIssueNumber, reconcileIssueTitleNumber } from './lib/issue-number.mjs';
 import { RateLimiter } from '../src/js/lib/limiter.js';
@@ -65,6 +66,7 @@ import {
 import { findOnlyChecklistTitle } from './lib/cbh-checklist-title.mjs';
 import { loadReviewedVendorFields, parseReviewedVendorFields } from './lib/reviewed-vendor-fields.mjs';
 import { applyCriticPicks, parseCriticPicks } from './lib/critic-picks.mjs';
+import { applyCharacterPages, parseCharacterPages } from './lib/character-pages.mjs';
 import {
   assertTranscribedDetailsConsumed, loadOwnerTranscribedDetails, transcribedDetailsFor,
 } from './lib/owner-transcribed-details.mjs';
@@ -608,6 +610,22 @@ export function relatedGuidesEntry(order, payload, payloadById) {
   return record;
 }
 
+// Host dividers are pinned to the comics the owner approved them against, the same way: any change
+// to the list stops the build here, so a host's name is re-approved rather than carried onto other
+// comics.
+export function hostDividersEntry(order, payload) {
+  const issueIds = payload.items.map((item) => item.issueId);
+  if (digestCanonicalJson(issueIds) !== order.hostDividers.sourceVectorDigest) {
+    throw new Error(`${order.id} comics changed since its host dividers were approved`);
+  }
+  const record = {
+    issueIds,
+    dividers: order.hostDividers.dividers.map(({ beforePosition, beforeIssueId, label }) => ({ beforePosition, beforeIssueId, label })),
+  };
+  hostDividerPart(record);
+  return record;
+}
+
 async function parseSourceOrder(order) {
   const md = await loadOrderText(order);
   const mapping = await loadCbhMapping(order);
@@ -1124,10 +1142,10 @@ async function main() {
     addCatalogOutputs(order, parsedOrder, payload, { writeChildren: catalogOnly });
   }
 
-  const assembled = applyCriticPicks(
+  const assembled = applyCharacterPages(applyCriticPicks(
     orders.flatMap((order) => catalogById.get(order.id)),
     parseCriticPicks(JSON.parse(await readFile(join(SCRIPT_DATA_DIR, 'critic-picks.json'), 'utf8'))),
-  );
+  ), parseCharacterPages(JSON.parse(await readFile(join(SCRIPT_DATA_DIR, 'character-pages.json'), 'utf8'))));
   const containsById = catalogContains(new Map(assembled.map((entry) => [entry.id, payloadByCatalogId.get(entry.id)])));
   // Beside the writers, ahead of the count, and only on a list that contains another, so every
   // other entry keeps its exact bytes.
@@ -1139,9 +1157,12 @@ async function main() {
     // Added once every payload is known, because a link is checked against the list it opens too.
     // Only a list that has one gains the key, so every other entry keeps its exact bytes.
     const order = orders.find((candidate) => candidate.id === entry.id);
-    return order?.relatedGuides
+    const linked = order?.relatedGuides
       ? { ...entry, relatedGuides: relatedGuidesEntry(order, payloadByCatalogId.get(entry.id), payloadByCatalogId) }
       : entry;
+    return order?.hostDividers
+      ? { ...linked, hostDividers: hostDividersEntry(order, payloadByCatalogId.get(entry.id)) }
+      : linked;
   });
   const catalogData = {
     lists: catalog,

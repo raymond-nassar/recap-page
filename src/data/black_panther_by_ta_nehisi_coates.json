@@ -1,0 +1,1614 @@
+{
+  "id": "black-panther-by-ta-nehisi-coates",
+  "name": "Black Panther by Ta-Nehisi Coates",
+  "description": "T'Challa faces an uprising at home in Wakanda, then a war among the stars.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:41:58.530Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 50,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 57382,
+      "title": "Black Panther (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/57382/black_panther_2016_1",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-04-06T00:00:00+0000",
+      "mu": "2016-10-03T00:00:00+0000",
+      "digitalId": 41240,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/567065cfebad5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57383,
+      "title": "Black Panther (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/57383/black_panther_2016_2",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-05-11T00:00:00+0000",
+      "mu": "2016-11-14T00:00:00+0000",
+      "digitalId": 41513,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/571e49e13973d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57384,
+      "title": "Black Panther (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/57384/black_panther_2016_3",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-06-29T00:00:00+0000",
+      "mu": "2017-01-02T00:00:00+0000",
+      "digitalId": 41783,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/576964c7608b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57385,
+      "title": "Black Panther (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/57385/black_panther_2016_4",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-07-27T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 42092,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/03/579124ca43487",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57386,
+      "title": "Black Panther (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/57386/black_panther_2016_5",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-08-10T00:00:00+0000",
+      "mu": "2017-02-13T00:00:00+0000",
+      "digitalId": 42282,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/57a35f88422fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57387,
+      "title": "Black Panther (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/57387/black_panther_2016_6",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-09-14T00:00:00+0000",
+      "mu": "2017-03-20T00:00:00+0000",
+      "digitalId": 42633,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/57c9863d18b63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57388,
+      "title": "Black Panther (2016) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/57388/black_panther_2016_7",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42901,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/57f549f6748e0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57389,
+      "title": "Black Panther (2016) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/57389/black_panther_2016_8",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-11-16T00:00:00+0000",
+      "mu": "2017-05-22T00:00:00+0000",
+      "digitalId": 43216,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/e0/5817661862227",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57390,
+      "title": "Black Panther (2016) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/57390/black_panther_2016_9",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43404,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/585a9b3746e89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57391,
+      "title": "Black Panther (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/57391/black_panther_2016_10",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/5878fb16e91a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57392,
+      "title": "Black Panther (2016) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/57392/black_panther_2016_11",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44036,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/58a20e8ace545",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57393,
+      "title": "Black Panther (2016) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/57393/black_panther_2016_12",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44269,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/58c9ab3ee36c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60929,
+      "title": "Black Panther (2016) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/60929/black_panther_2016_13",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-04-26T00:00:00+0000",
+      "digitalId": 44550,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58f7906eb4bfb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60930,
+      "title": "Black Panther (2016) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/60930/black_panther_2016_14",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-05-24T00:00:00+0000",
+      "mu": "2017-11-27T00:00:00+0000",
+      "digitalId": 44736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/591c9b69506ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Jacen Burrows",
+          "role": "penciler"
+        },
+        {
+          "name": "Wilfredo Torres",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60931,
+      "title": "Black Panther (2016) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/60931/black_panther_2016_15",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 44961,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/594c292184d2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Gorham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Pallot",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Wilfredo Torres",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60932,
+      "title": "Black Panther (2016) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/60932/black_panther_2016_16",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-07-26T00:00:00+0000",
+      "mu": "2018-01-29T00:00:00+0000",
+      "digitalId": 45211,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/596d07f0bc7df",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60933,
+      "title": "Black Panther (2016) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/60933/black_panther_2016_17",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-08-30T00:00:00+0000",
+      "mu": "2018-03-05T00:00:00+0000",
+      "digitalId": 45422,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/59934cc186f38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dexter Vines",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60934,
+      "title": "Black Panther (2016) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/60934/black_panther_2016_18",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2018-04-02T00:00:00+0000",
+      "digitalId": 45694,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/59c288209b15f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64968,
+      "title": "Black Panther (2016) #166",
+      "number": "166",
+      "url": "https://www.marvel.com/comics/issue/64968/black_panther_2016_166",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-10-25T00:00:00+0000",
+      "mu": "2018-04-30T00:00:00+0000",
+      "digitalId": 46045,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/59e7af8d60851",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65059,
+      "title": "Black Panther (2016) #167",
+      "number": "167",
+      "url": "https://www.marvel.com/comics/issue/65059/black_panther_2016_167",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46415,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5a0c6953ad216",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Leonard Kirk",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65268,
+      "title": "Black Panther (2016) #168",
+      "number": "168",
+      "url": "https://www.marvel.com/comics/issue/65268/black_panther_2016_168",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2017-12-27T00:00:00+0000",
+      "mu": "2018-07-02T00:00:00+0000",
+      "digitalId": 46816,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/5a31a18b4653f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65901,
+      "title": "Black Panther (2016) #169",
+      "number": "169",
+      "url": "https://www.marvel.com/comics/issue/65901/black_panther_2016_169",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2018-01-24T00:00:00+0000",
+      "mu": "2018-07-30T00:00:00+0000",
+      "digitalId": 47116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/80/5a61111fadba9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66269,
+      "title": "Black Panther (2016) #170",
+      "number": "170",
+      "url": "https://www.marvel.com/comics/issue/66269/black_panther_2016_170",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2018-02-28T00:00:00+0000",
+      "mu": "2018-09-03T00:00:00+0000",
+      "digitalId": 47321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5a8de718d2af0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Philip J. Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66534,
+      "title": "Black Panther (2016) #171",
+      "number": "171",
+      "url": "https://www.marvel.com/comics/issue/66534/black_panther_2016_171",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2018-03-28T00:00:00+0000",
+      "mu": "2018-10-01T00:00:00+0000",
+      "digitalId": 47575,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/5ab2abcd421c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66906,
+      "title": "Black Panther (2016) #172",
+      "number": "172",
+      "url": "https://www.marvel.com/comics/issue/66906/black_panther_2016_172",
+      "seriesId": 20912,
+      "seriesName": "Black Panther (2016 - 2018)",
+      "onSale": "2018-04-18T00:00:00+0000",
+      "mu": "2018-10-22T00:00:00+0000",
+      "digitalId": 47799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5ac27de67712e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Leonard Kirk",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67315,
+      "title": "Black Panther (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67315/black_panther_2018_1",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-05-23T00:00:00+0000",
+      "mu": "2018-11-26T00:00:00+0000",
+      "digitalId": 47988,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5afc7ec776ea2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67865,
+      "title": "Black Panther (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/67865/black_panther_2018_2",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-06-27T00:00:00+0000",
+      "mu": "2018-12-31T00:00:00+0000",
+      "digitalId": 48317,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5b2c0f59a8a8f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67867,
+      "title": "Black Panther (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/67867/black_panther_2018_3",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-08-22T00:00:00+0000",
+      "mu": "2019-02-25T00:00:00+0000",
+      "digitalId": 48613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5b748e8b65f63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "In-Hyuk Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67868,
+      "title": "Black Panther (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/67868/black_panther_2018_4",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-09-26T00:00:00+0000",
+      "mu": "2019-04-01T00:00:00+0000",
+      "digitalId": 49176,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/04/5b9ff0697bafe",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paolo Rivera",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67869,
+      "title": "Black Panther (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67869/black_panther_2018_5",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-10-31T00:00:00+0000",
+      "mu": "2019-05-06T00:00:00+0000",
+      "digitalId": 49562,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5bd206ae7d23d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67870,
+      "title": "Black Panther (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/67870/black_panther_2018_6",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-11-28T00:00:00+0000",
+      "mu": "2019-06-03T00:00:00+0000",
+      "digitalId": 49790,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5bf477aead255",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jen Bartel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67872,
+      "title": "Black Panther (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/67872/black_panther_2018_7",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2018-12-12T00:00:00+0000",
+      "mu": "2018-12-12T00:00:00+0000",
+      "digitalId": 50032,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/5c081c2623469",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67874,
+      "title": "Black Panther (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/67874/black_panther_2018_8",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-01-16T00:00:00+0000",
+      "mu": "2019-07-22T00:00:00+0000",
+      "digitalId": 50397,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/5c379536aa832",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67877,
+      "title": "Black Panther (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/67877/black_panther_2018_9",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-02-27T00:00:00+0000",
+      "mu": "2019-09-02T00:00:00+0000",
+      "digitalId": 50660,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5c6ddb4164604",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67879,
+      "title": "Black Panther (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/67879/black_panther_2018_10",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-03-27T00:00:00+0000",
+      "mu": "2019-09-30T00:00:00+0000",
+      "digitalId": 50970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5c93f62725bb3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67882,
+      "title": "Black Panther (2018) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/67882/black_panther_2018_11",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-04-24T00:00:00+0000",
+      "mu": "2019-10-28T00:00:00+0000",
+      "digitalId": 51169,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/50/5cb89e6d1d78f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kev Walker",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67883,
+      "title": "Black Panther (2018) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/67883/black_panther_2018_12",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-05-29T00:00:00+0000",
+      "mu": "2019-12-02T00:00:00+0000",
+      "digitalId": 51446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5ce401d25ce62",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jen Bartel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paolo Rivera",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70738,
+      "title": "Black Panther (2018) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/70738/black_panther_2018_13",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-06-26T00:00:00+0000",
+      "mu": "2019-12-30T00:00:00+0000",
+      "digitalId": 51767,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/5d08f21993840",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70739,
+      "title": "Black Panther (2018) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/70739/black_panther_2018_14",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-07-31T00:00:00+0000",
+      "mu": "2020-02-03T00:00:00+0000",
+      "digitalId": 51990,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/40/5d3880bb8e1bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70740,
+      "title": "Black Panther (2018) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/70740/black_panther_2018_15",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-08-28T00:00:00+0000",
+      "mu": "2020-03-02T00:00:00+0000",
+      "digitalId": 52401,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/5d5d4cdadd9ff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70741,
+      "title": "Black Panther (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/70741/black_panther_2018_16",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-09-25T00:00:00+0000",
+      "mu": "2020-03-30T00:00:00+0000",
+      "digitalId": 52583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d81477e1bf04",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "C Cafu",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70742,
+      "title": "Black Panther (2018) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/70742/black_panther_2018_17",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-10-30T00:00:00+0000",
+      "mu": "2020-05-04T00:00:00+0000",
+      "digitalId": 52722,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5daf69e62b014",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77788,
+      "title": "Black Panther (2018) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/77788/black_panther_2018_18",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-11-27T00:00:00+0000",
+      "mu": "2020-06-01T00:00:00+0000",
+      "digitalId": 52974,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5dc9dbc3782a8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77789,
+      "title": "Black Panther (2018) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/77789/black_panther_2018_19",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2019-12-18T00:00:00+0000",
+      "digitalId": 53218,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/60/5defb2da1222a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Meghan Hetrick",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77790,
+      "title": "Black Panther (2018) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/77790/black_panther_2018_20",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2020-01-22T00:00:00+0000",
+      "mu": "2020-01-22T00:00:00+0000",
+      "digitalId": 53537,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/5e1c8cbc59cc2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77791,
+      "title": "Black Panther (2018) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/77791/black_panther_2018_21",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2020-02-26T00:00:00+0000",
+      "mu": "2020-02-26T00:00:00+0000",
+      "digitalId": 53936,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5e4c3658ddd09",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77792,
+      "title": "Black Panther (2018) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/77792/black_panther_2018_22",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2020-03-25T00:00:00+0000",
+      "mu": "2020-03-25T00:00:00+0000",
+      "digitalId": 54245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5e62ac963e733",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77793,
+      "title": "Black Panther (2018) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/77793/black_panther_2018_23",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2021-02-24T00:00:00+0000",
+      "mu": "2021-02-24T00:00:00+0000",
+      "digitalId": 54587,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/6030364318fa3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alitha E. Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ryan Bodenheim",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Danny Lore",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 77794,
+      "title": "Black Panther (2018) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/77794/black_panther_2018_24",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2021-03-24T00:00:00+0000",
+      "mu": "2021-03-24T00:00:00+0000",
+      "digitalId": 54858,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/60464dfc851c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alitha E. Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Danny Lore",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 90058,
+      "title": "Black Panther (2018) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/90058/black_panther_2018_25",
+      "seriesId": 24291,
+      "seriesName": "Black Panther (2018 - 2021)",
+      "onSale": "2021-05-26T00:00:00+0000",
+      "mu": "2021-08-30T00:00:00+0000",
+      "digitalId": 55058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/60afe2fac44e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "Alitha E. Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Stelfreeze",
+          "role": "penciler"
+        },
+        {
+          "name": "Danny Lore",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

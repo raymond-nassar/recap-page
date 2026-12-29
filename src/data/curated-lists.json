@@ -697,6 +697,109 @@
       "description": "The multiverse is collapsing, and the pieces become Battleworld. Follow the main Secret Wars series and selected tie-ins across its rival kingdoms."
     },
     {
+      "id": "vision-2015",
+      "name": "Vision (2015)",
+      "description": "The Vision builds himself a family and moves to the suburbs, and the secrets they keep slowly turn a quiet life into a tragedy.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "everyday-life"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "vision-2015.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "vision_2015.json",
+      "characters": [
+        "Vision"
+      ],
+      "keywords": [
+        "Tom King",
+        "Vision"
+      ],
+      "expect": 12,
+      "timeline": 2015,
+      "coverIssueId": 57306
+    },
+    {
+      "id": "all-new-wolverine",
+      "name": "All-New Wolverine",
+      "description": "Laura Kinney takes up the name Wolverine after Logan's death and goes after the people who made clones of her.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "all-new-wolverine.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "all_new_wolverine.json",
+      "characters": [
+        "Wolverine",
+        "Laura Kinney"
+      ],
+      "keywords": [
+        "Tom Taylor",
+        "All-New Wolverine",
+        "Laura Kinney"
+      ],
+      "expect": 7,
+      "timeline": 2015,
+      "coverIssueId": 56424
+    },
+    {
+      "id": "ms-marvel-by-g-willow-wilson",
+      "name": "Ms. Marvel by G. Willow Wilson",
+      "description": "Kamala Khan juggles school, family and a spot on the Avengers as Ms. Marvel.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ms-marvel-by-g-willow-wilson.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "ms_marvel_by_g_willow_wilson.json",
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "keywords": [
+        "G. Willow Wilson",
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "expect": 6,
+      "timeline": 2015,
+      "coverIssueId": 56116
+    },
+    {
       "id": "monsters-unleashed",
       "name": "Monsters Unleashed",
       "description": "Monsters break loose in 2017, and the Avengers, X-Men, Doctor Strange and the Guardians of the Galaxy are among the heroes in their way. Monsters Unleashed anchors the crossover, with battleground stories from Avengers, Spider-Man/Deadpool, Champions and more.",
@@ -907,6 +1010,107 @@
       "expect": 10,
       "timeline": 2017,
       "coverIssueId": 63963
+    },
+    {
+      "id": "ultimates-2-after-secret-empire",
+      "name": "Ultimates 2 after Secret Empire",
+      "description": "The last Ultimates issues pick up after Secret Empire and close out the team's story.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ultimates-2-after-secret-empire.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "ultimates_2_after_secret_empire.json",
+      "characters": [
+        "The Ultimates"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates 2"
+      ],
+      "expect": 3,
+      "timeline": 2017,
+      "coverIssueId": 63204
+    },
+    {
+      "id": "black-bolt-2017",
+      "name": "Black Bolt",
+      "description": "Black Bolt, king of the Inhumans, wakes up in a cosmic prison and has to escape alongside the other prisoners.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "black-bolt-2017.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "black_bolt_2017.json",
+      "characters": [
+        "Black Bolt",
+        "Inhumans"
+      ],
+      "keywords": [
+        "Saladin Ahmed",
+        "Black Bolt",
+        "Inhumans"
+      ],
+      "expect": 12,
+      "timeline": 2017,
+      "coverIssueId": 63431
+    },
+    {
+      "id": "thanos-wins",
+      "name": "Thanos Wins",
+      "description": "Thanos is taken to a future where he has already won, and meets the older version of himself who did it.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "thanos-wins.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "thanos_wins.json",
+      "characters": [
+        "Thanos"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Thanos",
+        "Thanos Wins"
+      ],
+      "expect": 6,
+      "timeline": 2017,
+      "coverIssueId": 61709
     },
     {
       "id": "infinity-countdown-wars",
@@ -1216,6 +1420,41 @@
       "coverIssueId": 71322
     },
     {
+      "id": "cosmic-ghost-rider-2018",
+      "name": "Cosmic Ghost Rider",
+      "description": "Frank Castle, now a Ghost Rider from the future, travels back in time with a risky plan for a baby Thanos.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "cosmic-ghost-rider-2018.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "cosmic_ghost_rider_2018.json",
+      "characters": [
+        "Cosmic Ghost Rider",
+        "Thanos"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Cosmic Ghost Rider",
+        "Frank Castle"
+      ],
+      "expect": 5,
+      "timeline": 2018,
+      "coverIssueId": 67319
+    },
+    {
       "id": "age-of-x-man",
       "name": "Age of X-Man",
       "description": "An alternate X-Men world where the X-Men confront a society without love.",
@@ -1271,6 +1510,7 @@
       "variant": null,
       "sourceFile": "thor-before-war-of-the-realms.md",
       "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's War of the Realms guide",
       "sourceLicense": null,
       "out": "thor_before_war_of_the_realms.json",
@@ -1290,7 +1530,7 @@
         "Malekith",
         "War of the Realms"
       ],
-      "expect": 51,
+      "expect": 76,
       "timeline": 2019,
       "coverIssueId": 44198
     },
@@ -1667,6 +1907,39 @@
       "expect": 5,
       "timeline": 2019,
       "coverIssueId": 73999
+    },
+    {
+      "id": "thor-after-war-of-the-realms",
+      "name": "Thor after War of the Realms",
+      "description": "Thor takes the throne of Asgard after War of the Realms, and the far future King Thor tells his last story.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "thor-after-war-of-the-realms.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "thor_after_war_of_the_realms.json",
+      "characters": [
+        "Thor"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Thor",
+        "King Thor"
+      ],
+      "expect": 4,
+      "timeline": 2019,
+      "coverIssueId": 70794
     },
     {
       "id": "iron-man-2020",
@@ -2570,6 +2843,42 @@
       "coverIssueId": 98724
     },
     {
+      "id": "daredevil-after-devils-reign",
+      "name": "Daredevil after Devil's Reign",
+      "description": "Matt Murdock and Elektra, now a second Daredevil, take over the Hand to turn it toward good.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "martial-arts"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "daredevil-after-devils-reign.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "daredevil_after_devils_reign.json",
+      "characters": [
+        "Daredevil",
+        "Elektra"
+      ],
+      "keywords": [
+        "Chip Zdarsky",
+        "Daredevil",
+        "Elektra"
+      ],
+      "expect": 14,
+      "timeline": 2022,
+      "coverIssueId": 101077
+    },
+    {
       "id": "the-death-of-ms-marvel",
       "name": "The Death of Ms. Marvel",
       "description": "Follow the six-part Amazing Spider-Man story leading to Kamala Khan's death, then the Fallen Friend tribute one-shot.",
@@ -3384,6 +3693,7 @@
       "variant": null,
       "sourceFile": "blade-and-moon-knight-before-blood-hunt.md",
       "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceSection": "The Road to Blood Hunt",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Blood Hunt guide",
       "sourceLicense": null,
@@ -3402,7 +3712,7 @@
         "Vampires",
         "Blood Hunt"
       ],
-      "expect": 32,
+      "expect": 55,
       "timeline": 2024,
       "coverIssueId": 99643
     },
@@ -3586,6 +3896,7 @@
       "variant": null,
       "sourceFile": "moon-knight-fist-of-khonshu.md",
       "sourcePage": "https://github.com/raymond-nassar/recap-page/issues/1703",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "out": "moon_knight_fist_of_khonshu.json",
@@ -3599,7 +3910,7 @@
         "Moon Knight",
         "Khonshu"
       ],
-      "expect": 5,
+      "expect": 15,
       "timeline": 2024,
       "coverIssueId": 115539
     },
@@ -3714,7 +4025,7 @@
     {
       "id": "doctor-doom-before-one-world-under-doom",
       "name": "The Road to One World Under Doom",
-      "description": "Read four Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
+      "description": "Read Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
       "type": "event",
       "depth": "essential",
       "storyTypes": [
@@ -3730,6 +4041,7 @@
       "variant": null,
       "sourceFile": "doctor-doom-before-one-world-under-doom.md",
       "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceSection": "The Road to One World Under Doom",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's One World Under Doom guide",
       "sourceLicense": null,
@@ -3745,7 +4057,7 @@
         "Latveria",
         "One World Under Doom"
       ],
-      "expect": 4,
+      "expect": 20,
       "timeline": 2025,
       "coverIssueId": 98730
     },
@@ -7804,7 +8116,117 @@
       ],
       "expect": 643,
       "timeline": null,
-      "coverIssueId": 10590
+      "coverIssueId": 10590,
+      "hostDividers": {
+        "sourceVectorDigest": "60e1e2398ca27d1220d4c337743cb805c78009e4888629969febcab68392b83d",
+        "dividers": [
+          {
+            "beforePosition": 1,
+            "beforeIssueId": 10590,
+            "label": "Peter Parker"
+          },
+          {
+            "beforePosition": 10,
+            "beforeIssueId": 6702,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 162,
+            "beforeIssueId": 14512,
+            "label": "Cloned symbiote (later named Mania)"
+          },
+          {
+            "beforePosition": 180,
+            "beforeIssueId": 576,
+            "label": "Eddie Brock, then Angelo Fortunato, then Mac Gargan"
+          },
+          {
+            "beforePosition": 195,
+            "beforeIssueId": 5812,
+            "label": "Mac Gargan"
+          },
+          {
+            "beforePosition": 244,
+            "beforeIssueId": 38594,
+            "label": "Flash Thompson"
+          },
+          {
+            "beforePosition": 401,
+            "beforeIssueId": 70054,
+            "label": "Eddie Brock; Tel-Kar (Kree \"first host\")"
+          },
+          {
+            "beforePosition": 406,
+            "beforeIssueId": 61739,
+            "label": "Lee Price"
+          },
+          {
+            "beforePosition": 411,
+            "beforeIssueId": 61744,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 490,
+            "beforeIssueId": 95879,
+            "label": "Dylan Brock (Eddie Brock as King in Black / Meridius)"
+          },
+          {
+            "beforePosition": 527,
+            "beforeIssueId": 93344,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 537,
+            "beforeIssueId": 107182,
+            "label": "Alternate-universe hosts"
+          },
+          {
+            "beforePosition": 547,
+            "beforeIssueId": 114560,
+            "label": "Eddie Brock vs. Dylan Brock"
+          },
+          {
+            "beforePosition": 583,
+            "beforeIssueId": 120382,
+            "label": "Alternate-universe hosts"
+          },
+          {
+            "beforePosition": 590,
+            "beforeIssueId": 121332,
+            "label": "Eddie Brock (Carnage symbiote)"
+          },
+          {
+            "beforePosition": 599,
+            "beforeIssueId": 121127,
+            "label": "Mary Jane Watson"
+          },
+          {
+            "beforePosition": 605,
+            "beforeIssueId": 121337,
+            "label": "Eddie Brock (Carnage symbiote)"
+          },
+          {
+            "beforePosition": 610,
+            "beforeIssueId": 130716,
+            "label": "Knull (no Venom host)"
+          },
+          {
+            "beforePosition": 615,
+            "beforeIssueId": 128932,
+            "label": "Mary Jane Watson"
+          },
+          {
+            "beforePosition": 637,
+            "beforeIssueId": 135245,
+            "label": "Eddie Brock (no symbiote)"
+          },
+          {
+            "beforePosition": 643,
+            "beforeIssueId": 135830,
+            "label": "Mary Jane Watson"
+          }
+        ]
+      }
     },
     {
       "id": "loki-reading-order",
@@ -14017,6 +14439,42 @@
       "coverIssueId": 55440
     },
     {
+      "id": "ultimates-before-civil-war-ii",
+      "name": "The Road to Civil War II",
+      "description": "Black Panther, Captain Marvel, Blue Marvel, Ms. America and Spectrum form the Ultimates to stop the biggest threats before they happen. Their work sets up the fight that splits the heroes in Civil War II.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ultimates-before-civil-war-ii.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "ultimates_before_civil_war_ii.json",
+      "characters": [
+        "The Ultimates",
+        "Black Panther",
+        "Captain Marvel"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates",
+        "Civil War II"
+      ],
+      "expect": 6,
+      "timeline": 2016,
+      "coverIssueId": 57251
+    },
+    {
       "id": "civil-war-ii",
       "name": "Civil War II",
       "description": "A young Inhuman named Ulysses sees a disaster coming, and the heroes stop it. Carol Danvers wants to act on his next warning before anyone gets hurt. Tony Stark draws the line at treating a vision as proof. Then a vision points to one of their own.",
@@ -15144,6 +15602,179 @@
       "expect": 20,
       "timeline": 2016,
       "coverIssueId": 61594
+    },
+    {
+      "id": "all-new-wolverine-after-civil-war-ii",
+      "name": "All-New Wolverine after Civil War II",
+      "description": "Laura Kinney keeps going as Wolverine, looking after her young clone sister Gabby while old enemies come for them both.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "all-new-wolverine-after-civil-war-ii.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "all_new_wolverine_after_civil_war_ii.json",
+      "characters": [
+        "Wolverine",
+        "Laura Kinney"
+      ],
+      "keywords": [
+        "Tom Taylor",
+        "All-New Wolverine",
+        "Laura Kinney"
+      ],
+      "expect": 23,
+      "timeline": 2016,
+      "coverIssueId": 56444
+    },
+    {
+      "id": "ms-marvel-after-civil-war-ii",
+      "name": "Ms. Marvel after Civil War II",
+      "description": "After Civil War II, Kamala Khan rebuilds her friendships and keeps watch over Jersey City.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ms-marvel-after-civil-war-ii.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "ms_marvel_after_civil_war_ii.json",
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "keywords": [
+        "G. Willow Wilson",
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "expect": 27,
+      "timeline": 2016,
+      "coverIssueId": 56127
+    },
+    {
+      "id": "black-panther-by-ta-nehisi-coates",
+      "name": "Black Panther by Ta-Nehisi Coates",
+      "description": "T'Challa faces an uprising at home in Wakanda, then a war among the stars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "black-panther-by-ta-nehisi-coates.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "black_panther_by_ta_nehisi_coates.json",
+      "characters": [
+        "Black Panther"
+      ],
+      "keywords": [
+        "Ta-Nehisi Coates",
+        "Black Panther",
+        "Wakanda"
+      ],
+      "expect": 50,
+      "timeline": 2016,
+      "coverIssueId": 57382
+    },
+    {
+      "id": "hawkeye-by-kelly-thompson",
+      "name": "Hawkeye by Kelly Thompson",
+      "description": "Kate Bishop moves to Los Angeles and opens her own detective agency.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted",
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "hawkeye-by-kelly-thompson.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "hawkeye_by_kelly_thompson.json",
+      "characters": [
+        "Hawkeye",
+        "Kate Bishop"
+      ],
+      "keywords": [
+        "Kelly Thompson",
+        "Hawkeye",
+        "Kate Bishop"
+      ],
+      "expect": 16,
+      "timeline": 2016,
+      "coverIssueId": 61276
+    },
+    {
+      "id": "ultimates-2",
+      "name": "Ultimates 2",
+      "description": "The Ultimates travel past the edge of the universe to face a threat to all of reality.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ultimates-2.md",
+      "sourcePage": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "ultimates_2.json",
+      "characters": [
+        "The Ultimates"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates 2"
+      ],
+      "expect": 6,
+      "timeline": 2016,
+      "coverIssueId": 57267
     },
     {
       "id": "daredevil-by-frank-miller",

@@ -1,0 +1,171 @@
+{
+  "id": "cosmic-ghost-rider-2018",
+  "name": "Cosmic Ghost Rider",
+  "description": "Frank Castle, now a Ghost Rider from the future, travels back in time with a risky plan for a baby Thanos.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:42:05.026Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 67319,
+      "title": "Cosmic Ghost Rider (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/67319/cosmic_ghost_rider_2018_1",
+      "seriesId": 24329,
+      "seriesName": "Cosmic Ghost Rider (2018)",
+      "onSale": "2018-07-04T00:00:00+0000",
+      "mu": "2019-01-07T00:00:00+0000",
+      "digitalId": 48539,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5b340884f147b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dylan Burnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67320,
+      "title": "Cosmic Ghost Rider (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/67320/cosmic_ghost_rider_2018_2",
+      "seriesId": 24329,
+      "seriesName": "Cosmic Ghost Rider (2018)",
+      "onSale": "2018-08-01T00:00:00+0000",
+      "mu": "2019-02-04T00:00:00+0000",
+      "digitalId": 48936,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/5b58d1ef11580",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dylan Burnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67321,
+      "title": "Cosmic Ghost Rider (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/67321/cosmic_ghost_rider_2018_3",
+      "seriesId": 24329,
+      "seriesName": "Cosmic Ghost Rider (2018)",
+      "onSale": "2018-09-05T00:00:00+0000",
+      "mu": "2019-03-11T00:00:00+0000",
+      "digitalId": 49111,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/40/5b8829f9d72c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dylan Burnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67322,
+      "title": "Cosmic Ghost Rider (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/67322/cosmic_ghost_rider_2018_4",
+      "seriesId": 24329,
+      "seriesName": "Cosmic Ghost Rider (2018)",
+      "onSale": "2018-10-03T00:00:00+0000",
+      "mu": "2019-04-08T00:00:00+0000",
+      "digitalId": 49457,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5bae6af5421a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dylan Burnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67323,
+      "title": "Cosmic Ghost Rider (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67323/cosmic_ghost_rider_2018_5",
+      "seriesId": 24329,
+      "seriesName": "Cosmic Ghost Rider (2018)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2019-05-20T00:00:00+0000",
+      "digitalId": 49749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5be372e50a26a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dylan Burnett",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

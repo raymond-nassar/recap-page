@@ -93,8 +93,20 @@ export function cbroSpotlightBatchComparison(laterId, orderId) {
 // Miracleman was reviewed after the spotlight batch, against the whole library including it, so its
 // own overlap report holds every relationship it has with an earlier guide.
 const laterCbhIds = Object.freeze(['miracleman-reading-order']);
-export const laterReviewedIds = Object.freeze([...cbroSpotlightBatchIds, ...laterCbhIds]);
+// The fifteen Modern Timeline stops from the 20 essentials since Secret Wars article came later still.
+// They have no ledger, so one record holds each stop's report against the whole library, and a
+// comparison counts only once that record is approved.
+const cbh20Relationships = JSON.parse(readFileSync(
+  new URL('../../scripts/data/cbh-20-essentials-relationships.json', import.meta.url), 'utf8',
+));
+const cbh20StopIds = Object.freeze(cbh20Relationships.candidates.map(({ candidateId }) => candidateId));
+export const laterReviewedIds = Object.freeze([...cbroSpotlightBatchIds, ...laterCbhIds, ...cbh20StopIds]);
 export function laterReviewedComparison(laterId, orderId) {
+  if (cbh20StopIds.includes(laterId)) {
+    assert.equal(cbh20Relationships.status, 'approved', 'the 20 essentials stops await their relationship review');
+    return cbh20Relationships.candidates.find(({ candidateId }) => candidateId === laterId)
+      .report.comparisons.find((entry) => entry.orderId === orderId);
+  }
   if (!laterCbhIds.includes(laterId)) return cbroSpotlightBatchComparison(laterId, orderId);
   const report = JSON.parse(readFileSync(
     new URL(`../../scripts/data/cbh-overlaps/${laterId}.json`, import.meta.url), 'utf8',

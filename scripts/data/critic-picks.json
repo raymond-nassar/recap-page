@@ -149,11 +149,18 @@
       "title": "The 10 Best Wolverine Comics!",
       "url": "https://www.comicbookherald.com/best-wolverine-comics/",
       "retrieved": "2026-12-04"
+    },
+    "cbh-20-essential-since-secret-wars": {
+      "site": "Comic Book Herald",
+      "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+      "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "retrieved": "2026-12-29"
     }
   },
   "lists": {
     "krakoa-house-of-x-powers-of-x": [
-      "cbh-decade-2010s"
+      "cbh-decade-2010s",
+      "cbh-20-essential-since-secret-wars"
     ],
     "marvel-knights-to-planet-x-02": [
       "cbh-top-100-since-2000"
@@ -177,12 +184,14 @@
     "immortal-hulk": [
       "cbh-decade-2010s",
       "cbh-best-2021",
-      "cbh-best-2020"
+      "cbh-best-2020",
+      "cbh-20-essential-since-secret-wars"
     ],
     "hickman-x-men": [
       "cbh-decade-2010s",
       "cbh-best-2021",
-      "cbh-best-2020"
+      "cbh-best-2020",
+      "cbh-20-essential-since-secret-wars"
     ],
     "fantastic-four-hickman": [
       "cbh-decade-2010s",
@@ -281,7 +290,7 @@
     ],
     "wolverine-best-of": [
       "cbh-wolverine-best-of"
-    ],
+    ],
     "x-men-red-2022": [
       "cbh-best-2023"
     ],
@@ -290,20 +299,141 @@
     ],
     "fantastic-four-by-ryan-north": [
       "cbh-best-2024",
-      "cbh-best-2025"
+      "cbh-best-2025",
+      "cbh-20-essential-since-secret-wars"
     ],
     "ultimate-spider-man-2024": [
       "cbh-best-2024",
-      "cbh-best-2025"
+      "cbh-best-2025",
+      "cbh-20-essential-since-secret-wars"
     ],
     "the-ultimates-by-deniz-camp": [
-      "cbh-best-2025"
+      "cbh-best-2025",
+      "cbh-20-essential-since-secret-wars"
     ],
     "aliens-vs-avengers": [
       "cbh-best-2025"
     ],
     "one-world-under-doom": [
-      "cbh-best-2025"
+      "cbh-best-2025",
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "thor-before-war-of-the-realms": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "blade-and-moon-knight-before-blood-hunt": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "doctor-doom-before-one-world-under-doom": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "moon-knight-fist-of-khonshu": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "secret-empire-event": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "war-of-the-realms": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "venom-before-king-in-black": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "king-in-black": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "donny-cates-marvel-universe-reading-order-2017": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "daredevil-before-devils-reign": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "devils-reign": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "krakoa-dawn-of-x": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "krakoa-reign-of-x": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "krakoa-destiny-of-x": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "krakoa-fall-of-x": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "eternals-before-judgment-day": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "judgment-day": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "blood-hunt": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "new-ultimate-universe": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "new-ultimate-universe-trades": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "captain-america-2025-our-secret-wars": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "captain-america-2025-dooms-shadow": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "captain-america-2025-hells-angel": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "avengers-armageddon": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "ultimates-before-civil-war-ii": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "vision-2015": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "all-new-wolverine": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "ms-marvel-by-g-willow-wilson": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "all-new-wolverine-after-civil-war-ii": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "ms-marvel-after-civil-war-ii": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "black-panther-by-ta-nehisi-coates": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "hawkeye-by-kelly-thompson": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "ultimates-2": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "ultimates-2-after-secret-empire": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "black-bolt-2017": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "thanos-wins": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "cosmic-ghost-rider-2018": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "thor-after-war-of-the-realms": [
+      "cbh-20-essential-since-secret-wars"
+    ],
+    "daredevil-after-devils-reign": [
+      "cbh-20-essential-since-secret-wars"
     ]
   }
 }

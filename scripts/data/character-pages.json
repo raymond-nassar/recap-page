@@ -1,0 +1,836 @@
+{
+  "lists": {
+    "the-vision-reading-order": [
+      {
+        "name": "Vision",
+        "url": "https://www.marvel.com/characters/vision/in-comics"
+      }
+    ],
+    "emma-frost-reading-order": [
+      {
+        "name": "Emma Frost",
+        "url": "https://www.marvel.com/characters/emma-frost"
+      }
+    ],
+    "doctor-octopus-otto-octavius-reading-order": [
+      {
+        "name": "Doctor Octopus",
+        "url": "https://www.marvel.com/characters/doctor-octopus-otto-octavius/in-comics"
+      }
+    ],
+    "shang-chi-master-of-kung-fu-reading-order": [
+      {
+        "name": "Shang-Chi",
+        "url": "https://www.marvel.com/characters/shang-chi/in-comics"
+      }
+    ],
+    "thunderbolts-reading-order": [
+      {
+        "name": "Thunderbolts",
+        "url": "https://www.marvel.com/teams-and-groups/thunderbolts"
+      }
+    ],
+    "namor-sub-mariner-reading-order": [
+      {
+        "name": "Namor",
+        "url": "https://www.marvel.com/characters/namor/in-comics"
+      }
+    ],
+    "nebula-reading-order": [
+      {
+        "name": "Nebula",
+        "url": "https://www.marvel.com/characters/nebula/in-comics"
+      }
+    ],
+    "hawkeye-reading-order": [
+      {
+        "name": "Hawkeye",
+        "url": "https://www.marvel.com/characters/hawkeye-clint-barton/in-comics"
+      }
+    ],
+    "agents-of-atlas-reading-order": [
+      {
+        "name": "Agents of Atlas",
+        "url": "https://www.marvel.com/teams-and-groups/agents-of-atlas"
+      }
+    ],
+    "white-tiger-ava-ayala": [
+      {
+        "name": "White Tiger",
+        "url": "https://www.marvel.com/characters/white-tiger-ava-ayala/in-comics"
+      }
+    ],
+    "nova-reading-order": [
+      {
+        "name": "Nova",
+        "url": "https://www.marvel.com/characters/nova-richard-rider"
+      }
+    ],
+    "marvels-best-phoenix-comics": [
+      {
+        "name": "Jean Grey",
+        "url": "https://www.marvel.com/characters/phoenix-jean-grey"
+      }
+    ],
+    "agatha-harkness-reading-order": [
+      {
+        "name": "Agatha Harkness",
+        "url": "https://www.marvel.com/characters/agatha-harkness/in-comics"
+      }
+    ],
+    "punisher-reading-order": [
+      {
+        "name": "Punisher",
+        "url": "https://www.marvel.com/characters/punisher-frank-castle/in-comics"
+      }
+    ],
+    "rocket-raccoon-reading-order": [
+      {
+        "name": "Rocket Raccoon",
+        "url": "https://www.marvel.com/characters/rocket/in-comics"
+      }
+    ],
+    "best-ultron-reading-order": [
+      {
+        "name": "Ultron",
+        "url": "https://www.marvel.com/characters/ultron/in-comics"
+      }
+    ],
+    "mephisto-reading-order": [
+      {
+        "name": "Mephisto",
+        "url": "https://www.marvel.com/characters/mephisto"
+      }
+    ],
+    "spider-man-2099-reading-order": [
+      {
+        "name": "Spider-Man 2099",
+        "url": "https://www.marvel.com/characters/spider-man-2099-miguel-o-hara"
+      }
+    ],
+    "silver-surfer-reading-order": [
+      {
+        "name": "Silver Surfer",
+        "url": "https://www.marvel.com/characters/silver-surfer"
+      }
+    ],
+    "abomination-reading-order": [
+      {
+        "name": "Abomination",
+        "url": "https://www.marvel.com/characters/abomination"
+      }
+    ],
+    "the-defenders-reading-order": [
+      {
+        "name": "The Defenders",
+        "url": "https://www.marvel.com/teams-and-groups/defenders/in-comics"
+      }
+    ],
+    "runaways-reading-order": [
+      {
+        "name": "Runaways",
+        "url": "https://www.marvel.com/teams-and-groups/runaways/in-comics"
+      }
+    ],
+    "adam-warlock-reading-order": [
+      {
+        "name": "Adam Warlock",
+        "url": "https://www.marvel.com/characters/magus-adam-warlock/in-comics"
+      }
+    ],
+    "black-panther-reading-order": [
+      {
+        "name": "Black Panther",
+        "url": "https://www.marvel.com/characters/black-panther-t-challa/in-comics"
+      }
+    ],
+    "groot-reading-order": [
+      {
+        "name": "Groot",
+        "url": "https://www.marvel.com/characters/groot/in-comics"
+      }
+    ],
+    "silk-cindy-moon-reading-order": [
+      {
+        "name": "Silk",
+        "url": "https://www.marvel.com/characters/silk-cindy-moon"
+      }
+    ],
+    "spider-gwen-reading-order": [
+      {
+        "name": "Spider-Gwen",
+        "url": "https://www.marvel.com/characters/ghost-spider-gwen-stacy/in-comics"
+      }
+    ],
+    "star-lord-reading-order": [
+      {
+        "name": "Star-Lord",
+        "url": "https://www.marvel.com/characters/star-lord-peter-quill/in-comics"
+      }
+    ],
+    "iron-man-reading-order": [
+      {
+        "name": "Iron Man",
+        "url": "https://www.marvel.com/characters/iron-man-tony-stark/in-comics"
+      }
+    ],
+    "modern-x-men-fast-track": [
+      {
+        "name": "X-Men",
+        "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+      }
+    ],
+    "thanos-reading-order": [
+      {
+        "name": "Thanos",
+        "url": "https://www.marvel.com/characters/thanos/in-comics"
+      }
+    ],
+    "ant-man-reading-order": [
+      {
+        "name": "Hank Pym",
+        "url": "https://www.marvel.com/characters/hank-pym/in-comics"
+      },
+      {
+        "name": "Scott Lang",
+        "url": "https://www.marvel.com/characters/ant-man-scott-lang/in-comics"
+      }
+    ],
+    "winter-soldier-bucky-barnes-reading-order": [
+      {
+        "name": "Winter Soldier",
+        "url": "https://www.marvel.com/characters/winter-soldier-bucky-barnes/in-comics"
+      }
+    ],
+    "wolverine-reading-order": [
+      {
+        "name": "Wolverine",
+        "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+      }
+    ],
+    "hope-summers-reading-order": [
+      {
+        "name": "Hope Summers",
+        "url": "https://www.marvel.com/characters/hope-summers"
+      }
+    ],
+    "question-of-the-week-do-you-have-a-hulk-reading-order": [
+      {
+        "name": "Hulk",
+        "url": "https://www.marvel.com/characters/hulk-bruce-banner/in-comics"
+      }
+    ],
+    "black-widow-reading-order": [
+      {
+        "name": "Black Widow",
+        "url": "https://www.marvel.com/characters/black-widow-natasha-romanova/in-comics"
+      }
+    ],
+    "daredevil-reading-order": [
+      {
+        "name": "Daredevil",
+        "url": "https://www.marvel.com/characters/daredevil-matthew-murdock/in-comics"
+      }
+    ],
+    "iron-fist-reading-order": [
+      {
+        "name": "Iron Fist",
+        "url": "https://www.marvel.com/characters/iron-fist-danny-rand/in-comics"
+      }
+    ],
+    "the-maker-reading-order": [
+      {
+        "name": "The Maker",
+        "url": "https://www.marvel.com/characters/mister-fantastic-ultimate"
+      }
+    ],
+    "ultimate-spider-man-reading-order": [
+      {
+        "name": "Ultimate Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-ultimate"
+      }
+    ],
+    "venom-reading-order": [
+      {
+        "name": "Venom",
+        "url": "https://www.marvel.com/characters/venom-eddie-brock/in-comics"
+      }
+    ],
+    "loki-reading-order": [
+      {
+        "name": "Loki",
+        "url": "https://www.marvel.com/characters/loki/in-comics"
+      }
+    ],
+    "miracleman-reading-order": [
+      {
+        "name": "Miracleman",
+        "url": "https://www.marvel.com/characters/miracleman-michael-moran"
+      }
+    ],
+    "moon-knight-reading-order": [
+      {
+        "name": "Moon Knight",
+        "url": "https://www.marvel.com/characters/moon-knight-marc-spector/in-comics"
+      }
+    ],
+    "guardians-of-the-galaxy-reading-order": [
+      {
+        "name": "Guardians of the Galaxy",
+        "url": "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/in-comics"
+      }
+    ],
+    "doctor-strange-reading-order": [
+      {
+        "name": "Doctor Strange",
+        "url": "https://www.marvel.com/characters/doctor-strange-stephen-strange/in-comics"
+      }
+    ],
+    "inhumans-reading-order": [
+      {
+        "name": "Inhumans",
+        "url": "https://www.marvel.com/teams-and-groups/inhumans/in-comics"
+      }
+    ],
+    "young-avengers-reading-order": [
+      {
+        "name": "Young Avengers",
+        "url": "https://www.marvel.com/teams-and-groups/young-avengers"
+      }
+    ],
+    "magneto-reading-order": [
+      {
+        "name": "Magneto",
+        "url": "https://www.marvel.com/characters/magneto-max-eisenhardt/in-comics"
+      }
+    ],
+    "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order": [
+      {
+        "name": "Apocalypse",
+        "url": "https://www.marvel.com/characters/apocalypse-en-sabah-nur"
+      }
+    ],
+    "xmen-silver-age": [
+      {
+        "name": "X-Men",
+        "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+      }
+    ],
+    "xmen-claremont-era": [
+      {
+        "name": "X-Men",
+        "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+      }
+    ],
+    "shadow-king-reading-order": [
+      {
+        "name": "Shadow King",
+        "url": "https://www.marvel.com/characters/shadow-king/in-comics"
+      }
+    ],
+    "professor-x-reading-order": [
+      {
+        "name": "Professor X",
+        "url": "https://www.marvel.com/characters/professor-x/in-comics"
+      }
+    ],
+    "captain-marvel-ms-marvel-reading-order": [
+      {
+        "name": "Captain Marvel",
+        "url": "https://www.marvel.com/characters/captain-marvel-carol-danvers/in-comics"
+      }
+    ],
+    "ms-marvel-kamala-khan-reading-order": [
+      {
+        "name": "Ms. Marvel",
+        "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/in-comics"
+      }
+    ],
+    "captain-america-best-of": [
+      {
+        "name": "Captain America",
+        "url": "https://www.marvel.com/characters/captain-america-steve-rogers/in-comics"
+      }
+    ],
+    "captain-america-reading-order-modern-marvel-era": [
+      {
+        "name": "Captain America",
+        "url": "https://www.marvel.com/characters/captain-america-steve-rogers/in-comics"
+      }
+    ],
+    "doctor-doom-primer": [
+      {
+        "name": "Doctor Doom",
+        "url": "https://www.marvel.com/characters/doctor-doom-victor-von-doom/in-comics"
+      }
+    ],
+    "spider-man-best-of": [
+      {
+        "name": "Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+      }
+    ],
+    "thor-best-of": [
+      {
+        "name": "Thor",
+        "url": "https://www.marvel.com/characters/thor-thor-odinson/in-comics"
+      }
+    ],
+    "deadpool-best-of": [
+      {
+        "name": "Deadpool",
+        "url": "https://www.marvel.com/characters/deadpool-wade-wilson/in-comics"
+      }
+    ],
+    "blade-best-of": [
+      {
+        "name": "Blade",
+        "url": "https://www.marvel.com/characters/blade-eric-brooks/in-comics"
+      }
+    ],
+    "carnage-best-of": [
+      {
+        "name": "Carnage",
+        "url": "https://www.marvel.com/characters/carnage-cletus-kasady"
+      }
+    ],
+    "daredevil-best-of": [
+      {
+        "name": "Daredevil",
+        "url": "https://www.marvel.com/characters/daredevil-matthew-murdock/in-comics"
+      }
+    ],
+    "ghost-rider-best-of": [
+      {
+        "name": "Johnny Blaze",
+        "url": "https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics"
+      },
+      {
+        "name": "Danny Ketch",
+        "url": "https://www.marvel.com/characters/ghost-rider-daniel-ketch"
+      },
+      {
+        "name": "Robbie Reyes",
+        "url": "https://www.marvel.com/characters/ghost-rider-robbie-reyes/in-comics"
+      }
+    ],
+    "hawkeye-best-of": [
+      {
+        "name": "Hawkeye",
+        "url": "https://www.marvel.com/characters/hawkeye-clint-barton/in-comics"
+      }
+    ],
+    "hulk-best-of": [
+      {
+        "name": "Hulk",
+        "url": "https://www.marvel.com/characters/hulk-bruce-banner/in-comics"
+      }
+    ],
+    "kang-best-of": [
+      {
+        "name": "Kang the Conqueror",
+        "url": "https://www.marvel.com/characters/kang/in-comics"
+      }
+    ],
+    "loki-best-of": [
+      {
+        "name": "Loki",
+        "url": "https://www.marvel.com/characters/loki/in-comics"
+      }
+    ],
+    "magneto-best-of": [
+      {
+        "name": "Magneto",
+        "url": "https://www.marvel.com/characters/magneto-max-eisenhardt/in-comics"
+      }
+    ],
+    "moon-knight-best-of": [
+      {
+        "name": "Moon Knight",
+        "url": "https://www.marvel.com/characters/moon-knight-marc-spector/in-comics"
+      }
+    ],
+    "sinister-six-best-of": [
+      {
+        "name": "Sinister Six",
+        "url": "https://www.marvel.com/teams-and-groups/sinister-six"
+      }
+    ],
+    "venom-best-of": [
+      {
+        "name": "Venom",
+        "url": "https://www.marvel.com/characters/venom-eddie-brock/in-comics"
+      }
+    ],
+    "wolverine-best-of": [
+      {
+        "name": "Wolverine",
+        "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+      }
+    ],
+    "scarlet-witch-best-of": [
+      {
+        "name": "Scarlet Witch",
+        "url": "https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/in-comics"
+      }
+    ],
+    "essential-avengers": [
+      {
+        "name": "Avengers",
+        "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+      }
+    ],
+    "x-force-reading-order": [
+      {
+        "name": "X-Force",
+        "url": "https://www.marvel.com/teams-and-groups/x-force"
+      }
+    ],
+    "x-23-reading-order": [
+      {
+        "name": "Laura Kinney",
+        "url": "https://www.marvel.com/characters/wolverine-laura-kinney/in-comics"
+      }
+    ],
+    "wolverine-1982": [
+      {
+        "name": "Wolverine",
+        "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+      }
+    ],
+    "silver-surfer-thanos-quest": [
+      {
+        "name": "Thanos",
+        "url": "https://www.marvel.com/characters/thanos/in-comics"
+      }
+    ],
+    "hulk-future-imperfect-1992": [
+      {
+        "name": "Hulk",
+        "url": "https://www.marvel.com/characters/hulk-bruce-banner/in-comics"
+      }
+    ],
+    "wolverine-1988-100": [
+      {
+        "name": "Wolverine",
+        "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+      }
+    ],
+    "inhumans-1998": [
+      {
+        "name": "Inhumans",
+        "url": "https://www.marvel.com/teams-and-groups/inhumans/in-comics"
+      }
+    ],
+    "falcon-sam-wilson-captain-america-reading-order": [
+      {
+        "name": "Sam Wilson",
+        "url": "https://www.marvel.com/characters/sam-wilson/in-comics"
+      }
+    ],
+    "fantastic-four-reading-order": [
+      {
+        "name": "Fantastic Four",
+        "url": "https://www.marvel.com/teams-and-groups/fantastic-four/in-comics"
+      }
+    ],
+    "nick-fury-reading-order": [
+      {
+        "name": "Nick Fury",
+        "url": "https://www.marvel.com/characters/nick-fury-sr"
+      }
+    ],
+    "miles-morales-best-of": [
+      {
+        "name": "Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-miles-morales/in-comics"
+      }
+    ],
+    "nightcrawler-best-of": [
+      {
+        "name": "Nightcrawler",
+        "url": "https://www.marvel.com/characters/nightcrawler"
+      }
+    ],
+    "miles-morales-spider-man-reading-order": [
+      {
+        "name": "Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-miles-morales/in-comics"
+      }
+    ],
+    "amazing-spider-man-reading-order-modern-marvel-era": [
+      {
+        "name": "Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+      }
+    ],
+    "franklin-richards-one-shots": [
+      {
+        "name": "Franklin Richards",
+        "url": "https://www.marvel.com/characters/franklin-richards/in-comics"
+      }
+    ],
+    "marvel-adventures-the-avengers": [
+      {
+        "name": "Avengers",
+        "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+      }
+    ],
+    "spidey": [
+      {
+        "name": "Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+      }
+    ],
+    "moon-girl-and-devil-dinosaur": [
+      {
+        "name": "Moon Girl",
+        "url": "https://www.marvel.com/characters/moon-girl-lunella-lafayette/in-comics"
+      }
+    ],
+    "thor-the-mighty-avenger": [
+      {
+        "name": "Thor",
+        "url": "https://www.marvel.com/characters/thor-thor-odinson/in-comics"
+      }
+    ],
+    "the-unbeatable-squirrel-girl": [
+      {
+        "name": "Squirrel Girl",
+        "url": "https://www.marvel.com/characters/squirrel-girl-doreen-green/in-comics"
+      }
+    ],
+    "power-pack-pack-attack-and-team-ups": [
+      {
+        "name": "Power Pack",
+        "url": "https://www.marvel.com/teams-and-groups/power-pack"
+      }
+    ],
+    "marvel-rising": [
+      {
+        "name": "Ms. Marvel",
+        "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/in-comics"
+      },
+      {
+        "name": "Squirrel Girl",
+        "url": "https://www.marvel.com/characters/squirrel-girl-doreen-green/in-comics"
+      }
+    ],
+    "marvel-action-avengers": [
+      {
+        "name": "Avengers",
+        "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+      }
+    ],
+    "marvel-action-spider-man": [
+      {
+        "name": "Spider-Man",
+        "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+      }
+    ],
+    "marvel-action-black-panther": [
+      {
+        "name": "Black Panther",
+        "url": "https://www.marvel.com/characters/black-panther-t-challa/in-comics"
+      }
+    ],
+    "marvel-action-captain-marvel": [
+      {
+        "name": "Captain Marvel",
+        "url": "https://www.marvel.com/characters/captain-marvel-carol-danvers/in-comics"
+      }
+    ],
+    "marvel-universe-guardians-of-the-galaxy-infinite-comic": [
+      {
+        "name": "Guardians of the Galaxy",
+        "url": "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/in-comics"
+      }
+    ],
+    "fantastic-four-and-power-pack": [
+      {
+        "name": "Fantastic Four",
+        "url": "https://www.marvel.com/teams-and-groups/fantastic-four/in-comics"
+      },
+      {
+        "name": "Power Pack",
+        "url": "https://www.marvel.com/teams-and-groups/power-pack"
+      }
+    ],
+    "kingpin-spotlight": [
+      {
+        "name": "Kingpin",
+        "url": "https://www.marvel.com/characters/kingpin/in-comics"
+      }
+    ],
+    "elektra-spotlight": [
+      {
+        "name": "Elektra",
+        "url": "https://www.marvel.com/characters/elektra/in-comics"
+      }
+    ],
+    "bullseye-spotlight": [
+      {
+        "name": "Bullseye",
+        "url": "https://www.marvel.com/characters/bullseye"
+      }
+    ],
+    "ghost-rider-spotlight": [
+      {
+        "name": "Johnny Blaze",
+        "url": "https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics"
+      },
+      {
+        "name": "Danny Ketch",
+        "url": "https://www.marvel.com/characters/ghost-rider-daniel-ketch"
+      },
+      {
+        "name": "Robbie Reyes",
+        "url": "https://www.marvel.com/characters/ghost-rider-robbie-reyes/in-comics"
+      }
+    ],
+    "deadpool-spotlight": [
+      {
+        "name": "Deadpool",
+        "url": "https://www.marvel.com/characters/deadpool-wade-wilson/in-comics"
+      }
+    ],
+    "jean-grey-spotlight": [
+      {
+        "name": "Jean Grey",
+        "url": "https://www.marvel.com/characters/phoenix-jean-grey"
+      }
+    ],
+    "kang-the-conqueror-spotlight": [
+      {
+        "name": "Kang the Conqueror",
+        "url": "https://www.marvel.com/characters/kang/in-comics"
+      }
+    ],
+    "galactus-spotlight": [
+      {
+        "name": "Galactus",
+        "url": "https://www.marvel.com/characters/galactus/in-comics"
+      }
+    ],
+    "carnage-spotlight": [
+      {
+        "name": "Carnage",
+        "url": "https://www.marvel.com/characters/carnage-cletus-kasady"
+      }
+    ],
+    "green-goblin-spotlight": [
+      {
+        "name": "Green Goblin",
+        "url": "https://www.marvel.com/characters/green-goblin-norman-osborn/in-comics"
+      }
+    ],
+    "mysterio-spotlight": [
+      {
+        "name": "Mysterio",
+        "url": "https://www.marvel.com/characters/mysterio-quentin-beck"
+      }
+    ],
+    "apocalypse-spotlight": [
+      {
+        "name": "Apocalypse",
+        "url": "https://www.marvel.com/characters/apocalypse-en-sabah-nur"
+      }
+    ],
+    "gambit-spotlight": [
+      {
+        "name": "Gambit",
+        "url": "https://www.marvel.com/characters/gambit"
+      }
+    ],
+    "blink-spotlight": [
+      {
+        "name": "Blink",
+        "url": "https://www.marvel.com/characters/blink-clarice-ferguson/in-comics"
+      }
+    ],
+    "rogue-spotlight": [
+      {
+        "name": "Rogue",
+        "url": "https://www.marvel.com/characters/rogue/in-comics"
+      }
+    ],
+    "magik-spotlight": [
+      {
+        "name": "Magik",
+        "url": "https://www.marvel.com/characters/magik-illyana-rasputin/in-comics"
+      }
+    ],
+    "psylocke-spotlight": [
+      {
+        "name": "Psylocke",
+        "url": "https://www.marvel.com/characters/psylocke"
+      }
+    ],
+    "cable-spotlight": [
+      {
+        "name": "Cable",
+        "url": "https://www.marvel.com/characters/cable-nathan-summers/in-comics"
+      }
+    ],
+    "cyclops-spotlight": [
+      {
+        "name": "Cyclops",
+        "url": "https://www.marvel.com/characters/cyclops-scott-summers"
+      }
+    ],
+    "kitty-pryde-spotlight": [
+      {
+        "name": "Kitty Pryde",
+        "url": "https://www.marvel.com/characters/kitty-pryde"
+      }
+    ],
+    "mister-sinister-spotlight": [
+      {
+        "name": "Mister Sinister",
+        "url": "https://www.marvel.com/characters/mister-sinister"
+      }
+    ],
+    "domino-spotlight": [
+      {
+        "name": "Domino",
+        "url": "https://www.marvel.com/characters/domino-neena-thurman/in-comics"
+      }
+    ],
+    "juggernaut-spotlight": [
+      {
+        "name": "Juggernaut",
+        "url": "https://www.marvel.com/characters/juggernaut-cain-marko"
+      }
+    ],
+    "daken-spotlight": [
+      {
+        "name": "Daken",
+        "url": "https://www.marvel.com/characters/daken"
+      }
+    ],
+    "doop-spotlight": [
+      {
+        "name": "Doop",
+        "url": "https://www.marvel.com/characters/doop"
+      }
+    ],
+    "legion-spotlight": [
+      {
+        "name": "Legion",
+        "url": "https://www.marvel.com/characters/legion-david-haller/in-comics"
+      }
+    ],
+    "sabretooth-spotlight": [
+      {
+        "name": "Sabretooth",
+        "url": "https://www.marvel.com/characters/sabretooth"
+      }
+    ],
+    "pete-wisdom-spotlight": [
+      {
+        "name": "Pete Wisdom",
+        "url": "https://www.marvel.com/characters/peter-wisdom"
+      }
+    ]
+  }
+}
