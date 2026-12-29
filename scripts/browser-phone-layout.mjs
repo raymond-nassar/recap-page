@@ -1240,12 +1240,13 @@ function referenceFile(ref, path) {
   return referenceFiles.get(key);
 }
 
-// The card was centered for phones only (#1175). Above 620px every layer must still render main's card
-// before #1178, so the reference is that commit's stylesheets and action classes swapped into the same page.
-const MAIN_BEFORE_CARD = '4f6453e296ce15437c1ebd06be92ffef84f084ba';
-const PHONE_CARD = 'a595e4090783e9a56ab329a4b36a306f2737f1b4';
-// #1601: at 375 x 667 the old iOS line-height pushed Find 36.59px behind the bottom bar.
-const IOS_PHONE_CARD = '9886626b404145b1c283515bb4706d5737da8cfa';
+// The reference is a commit's stylesheets and action classes swapped into the same page. Until
+// reading-journey item 1 (owner, 2026-12-28) the wide card was pinned to main before #1178 and the phone
+// cards to a595e409 and, for iOS, 9886626b. That item restyles the populated card at every width (the
+// next comic at the subtitle size) and on phones (padding and actions sharing a row), so every profile
+// moved: the card went from 294 to 287px tall at 820 x 1180 and from 648 to 538px at 360 x 800. Every
+// layer now has to keep the card that commit shipped.
+const HOME_CARD = 'f4b36d1af1b760c8946804dd0723803cbff1a0ee';
 
 async function measureContinueCard(page) {
   await settle(page);
@@ -1339,23 +1340,23 @@ function sameCard(now, then) {
 }
 
 const wideCardProfiles = [
-  { width: 1280, height: 900, platform: 'desktop', ref: MAIN_BEFORE_CARD },
-  { width: 820, height: 1180, platform: 'desktop', ref: MAIN_BEFORE_CARD },
-  { width: 844, height: 390, platform: 'desktop', ref: MAIN_BEFORE_CARD },
-  { width: 820, height: 1180, platform: 'ios', ref: MAIN_BEFORE_CARD },
-  { width: 844, height: 390, platform: 'ios', ref: MAIN_BEFORE_CARD },
-  { width: 820, height: 1180, platform: 'android', ref: MAIN_BEFORE_CARD },
-  { width: 844, height: 390, platform: 'android', ref: MAIN_BEFORE_CARD },
-  { width: 393, height: 852, platform: 'ios', ref: IOS_PHONE_CARD },
-  { width: 360, height: 800, platform: 'android', ref: PHONE_CARD },
-  // A short phone landscape keeps a595's side-by-side card and its Done bar, and so does split screen.
-  { width: 592, height: 360, platform: 'android', ref: PHONE_CARD },
-  { width: 400, height: 480, platform: 'android', ref: PHONE_CARD },
+  { width: 1280, height: 900, platform: 'desktop', ref: HOME_CARD },
+  { width: 820, height: 1180, platform: 'desktop', ref: HOME_CARD },
+  { width: 844, height: 390, platform: 'desktop', ref: HOME_CARD },
+  { width: 820, height: 1180, platform: 'ios', ref: HOME_CARD },
+  { width: 844, height: 390, platform: 'ios', ref: HOME_CARD },
+  { width: 820, height: 1180, platform: 'android', ref: HOME_CARD },
+  { width: 844, height: 390, platform: 'android', ref: HOME_CARD },
+  { width: 393, height: 852, platform: 'ios', ref: HOME_CARD },
+  { width: 360, height: 800, platform: 'android', ref: HOME_CARD },
+  // A short phone landscape keeps the side-by-side card and its Done bar, and so does split screen.
+  { width: 592, height: 360, platform: 'android', ref: HOME_CARD },
+  { width: 400, height: 480, platform: 'android', ref: HOME_CARD },
 ];
 
 export const continueWideMatchesMain = {
   id: 'continue-wide-matches-main',
-  title: 'Continue keeps main\'s card above 620px on every layer and the phone card at 620px and below',
+  title: 'Continue keeps the approved card on every layer, wide and phone',
   async run(page, t, selected) {
     const androidOnly = selected?.every((profile) => profile.platform === 'android');
     const chosen = androidOnly ? wideCardProfiles.filter((profile) => profile.platform === 'android') : wideCardProfiles;
@@ -1366,9 +1367,6 @@ export const continueWideMatchesMain = {
       const now = await measureContinueCard(page);
       const swaps = await applyReferenceCard(page, profile.ref);
       const then = await measureContinueCard(page);
-      // The desktop gap above the card deliberately differs from main's, which moves the in-flow
-      // confirmation by that gap, so the Done bar is compared only against the phone reference.
-      if (profile.ref === MAIN_BEFORE_CARD) delete then.boxes['done-result'];
       const drift = sameCard(now, then);
       checked(t, `${label}: Continue card geometry and action styling match ${profile.ref.slice(0, 8)}`,
         swaps.length > 0 && drift.length === 0, { swaps, drift });
