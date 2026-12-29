@@ -273,6 +273,26 @@ test('restore confirms captured replacement, cancels safely and restores focus a
   assert.equal(nodes.undoRestore.disabled, false);
 });
 
+test('a saved copy that cannot be restored says only why, with Restore disabled and Download still offered', () => {
+  const lost = "This saved copy's comic details are missing, so it can't be restored.";
+  const newer = 'This saved copy cannot be restored by this version. Download it before trying another version or troubleshooting.';
+  const nodes = stubElements();
+  let offer = { ok: true, available: true, kind: 'copy', main: 'current', snapshot: 'copy', summary: '5 lists.' };
+  const view = createDataView(stubDeps({ elements: () => nodes, getRestoreOffer: () => offer }));
+  view.renderRestoreOffer();
+  assert.match(nodes.restoreCopySummary.textContent, /^5 lists\. Direction is not recorded/);
+  assert.equal(nodes.undoRestore.disabled, false, 'a copy that restores keeps its button');
+  for (const [summary, kind, edited] of [[lost, 'copy', false], [newer, 'undo', true]]) {
+    offer = { ...offer, kind, edited, summary, unrestorable: true };
+    view.renderRestoreOffer();
+    assert.equal(nodes.restoreCopySummary.textContent, summary, 'nothing about restoring follows the reason');
+    assert.equal(nodes.undoRestore.hidden, false);
+    assert.equal(nodes.undoRestore.disabled, true);
+    assert.equal(nodes.btnExportRestoreCopy.hidden, false);
+    assert.equal(nodes.btnExportRestoreCopy.disabled, false, 'the copy can still be downloaded');
+  }
+});
+
 test('invalid reading backups and failed file reads lead with non-mutation and next action', async () => {
   for (const mode of ['invalid', 'read']) {
     const nodes = stubElements();

@@ -41,6 +41,13 @@ const platformText = (web, ios) => isIosApp() ? ios : web;
 const WRITE_TOKEN = 'writeToken';
 const SAVE_UNCERTAIN = "We couldn't check whether your change was saved. Reopen the app before making more changes.";
 const SAVE_REFUSED = "That change wasn't saved. Try again.";
+// Reopening fixes a database that did not answer, but not one that answered without the version,
+// so a permanent loss names the two ways out instead of the reopen advice.
+const detailsLostReason = () => platformText(
+  "Your library's comic details are missing from this browser, and reopening won't bring them back. Restore a backup in Backup & settings, or start fresh.",
+  "Your library's comic details are missing from this app, and reopening won't bring them back. Restore a backup in Backup & settings, or start fresh.",
+);
+const SNAPSHOT_DETAILS_LOST = "This saved copy's comic details are missing, so it can't be restored.";
 const TOKEN_PREFIX_CHARS = 128;
 const TOKEN_PATTERN = /^\s*\{\s*"writeToken"\s*:\s*"([^"]*)"/;
 
@@ -517,6 +524,7 @@ export class Store {
   // raw value is copied aside and the store is latched read-only until the user decides.
   load() {
     this.detailsUnavailable = false;
+    this.detailsLost = false;
     try {
       const raw = this.storage?.getItem(KEY);
       // Recorded before the parse, and deliberately outside the failure it can raise. The token
@@ -537,8 +545,7 @@ export class Store {
       this.state = createEmptyState();
       this.blocked = true;
       if (err?.name === 'SavedDetailsError') {
-        this.detailsUnavailable = true;
-        this.blockedReason = err.message;
+        this.latchDetails(err);
         return this.state;
       }
       this.salvage();
@@ -554,6 +561,29 @@ export class Store {
       this.blockedReason = `Could not read your saved data (${err.message}).`;
     }
     return this.state;
+  }
+
+  // Saving pauses whenever the comic details behind the main slot cannot be read. Whether they are
+  // gone for good is asked of storage, so a timeout keeps the reopen advice and only a loss that
+  // reopening cannot fix offers to replace the library.
+  latchDetails(error) {
+    this.blocked = true;
+    this.detailsUnavailable = true;
+    this.detailsLost = typeof this.storage?.lost?.(KEY) === 'string';
+    this.blockedReason = this.detailsLost ? detailsLostReason() : error.message;
+  }
+
+  // The main slot's value, or its stored bytes when the comic details they name are gone for good,
+  // so recovery can keep those bytes aside and replace them. Every other failure still throws, and
+  // ordinary saves never come here, so nothing builds on a library that cannot be read.
+  readMain() {
+    try {
+      return { raw: this.storage?.getItem(KEY), lost: false };
+    } catch (error) {
+      const raw = error?.name === 'SavedDetailsError' ? this.storage?.lost?.(KEY) : null;
+      if (typeof raw !== 'string') throw error;
+      return { raw, lost: true };
+    }
   }
 
   // Sets this incident's value aside and reports whether a copy verifiably exists.
@@ -576,7 +606,7 @@ export class Store {
   // copy silently never lands.
   salvage() {
     try {
-      const raw = this.storage?.getItem(KEY);
+      const raw = this.readMain().raw;
       if (!raw) {
         this.salvageKey = null;
         return true; // nothing on disk to lose
@@ -653,7 +683,7 @@ export class Store {
         const copy = this.storage?.getItem(this.salvageKey);
         if (copy) return copy;
       }
-      return this.storage?.getItem(KEY) ?? null;
+      return this.readMain().raw ?? null;
     } catch {
       return null;
     }
@@ -696,7 +726,7 @@ export class Store {
     }
     let original;
     try {
-      original = this.storage?.getItem(KEY);
+      original = this.readMain().raw;
     } catch (error) {
       this.lastError = `Nothing was cleared: the original could not be checked (${error.message}). Try again.`;
       this.onChange(this.state, this.lastError);
@@ -723,6 +753,8 @@ export class Store {
       // than on the way in, because the write below can fail and leave the store latched, and
       // the read failure would still be the reason.
       this.blockedReason = null;
+      this.detailsUnavailable = false;
+      this.detailsLost = false;
     } else {
       this.blocked = true; // could not write the empty state; stay latched
       // Kept, not replaced: the data still cannot be read, which is why saving is paused, while
@@ -758,7 +790,7 @@ export class Store {
   salvageCopies() {
     const out = [];
     try {
-      const current = this.storage?.getItem(KEY) ?? null;
+      const current = this.readMain().raw ?? null;
       const total = this.storage?.length ?? 0;
       for (let i = 0; i < total; i += 1) {
         const key = this.storage.key(i);
@@ -812,7 +844,7 @@ export class Store {
       // backstop that reads the same two per-tab flags as the screen fails in the same case the
       // screen does. A copy holding exactly what the main slot holds is the second of two records
       // of that data, and the main slot is the one an unblocked tab overwrites on its next edit.
-      const current = this.storage.getItem(KEY);
+      const current = this.readMain().raw;
       if (current !== null && this.storage.getItem(key) === current) return false;
       this.storage.removeItem(key);
       // Read back for the same reason the write is: removeItem can be a no-op behind a storage
@@ -986,12 +1018,13 @@ export class Store {
     // stale snapshot over everything a second tab had saved since, and nothing reported it.
     let held;
     try {
-      held = this.storage.getItem(KEY);
+      // Only a confirmed replacement names what it replaces, and only it may compare against the
+      // stored bytes of a library whose details are gone. Ordinary saves keep refusing that library.
+      held = expectedRaw === undefined ? this.storage.getItem(KEY) : this.readMain().raw;
     } catch (err) {
       if (err?.name === 'SavedDetailsError') {
-        this.blocked = true;
-        this.detailsUnavailable = true;
-        this.blockedReason = this.lastError = err.message;
+        this.latchDetails(err);
+        this.lastError = this.blockedReason;
         return false;
       }
       // A read that fails is not a licence to write. What is on disk is unknown, and the one thing
@@ -1025,7 +1058,7 @@ export class Store {
     }
     let actual;
     try {
-      actual = this.storage.getItem(KEY);
+      actual = expectedRaw === undefined ? this.storage.getItem(KEY) : this.readMain().raw;
     } catch (err) {
       console.warn(SAVE_UNCERTAIN, err);
     }
@@ -1114,7 +1147,10 @@ export class Store {
   captureRestore() {
     try {
       if (!this.storage) throw new Error(platformText('Browser storage is unavailable', 'App storage is unavailable'));
-      return { ok: true, main: this.storage.getItem(KEY) ?? '', snapshot: this.storage.getItem(PRERESTORE_KEY) };
+      const main = this.readMain();
+      return {
+        ok: true, ...(main.lost ? { lost: true } : {}), main: main.raw ?? '', snapshot: this.storage.getItem(PRERESTORE_KEY),
+      };
     } catch (error) {
       return { ok: false, errors: [platformText(
         `Could not check saved reading data and its recovery copy (${error.message}). Reload and try again.`,
@@ -1133,14 +1169,17 @@ export class Store {
       const state = checked.state;
       this.snapshotSummary = {
         raw: snapshot,
+        restorable: checked.ok,
         text: checked.ok
           ? `${state.listOrder.length} lists, ${Object.keys(state.issues).length} comics and ${Object.keys(state.read).length} read marks.`
-          : 'This saved copy cannot be restored by this version. Download it before trying another version or troubleshooting.',
+          : this.storage.lost?.(PRERESTORE_KEY) === snapshot ? SNAPSHOT_DETAILS_LOST
+            : 'This saved copy cannot be restored by this version. Download it before trying another version or troubleshooting.',
       };
     }
     const undo = !this.blocked && this.undoSnapshot === snapshot;
     return {
       ...captured, available: true, kind: undo ? 'undo' : 'copy',
+      ...(this.snapshotSummary.restorable ? {} : { unrestorable: true }),
       edited: undo && main !== this.undoMain, identical: sameReaderCopy(main, snapshot),
       summary: this.snapshotSummary.text,
     };
@@ -1157,6 +1196,7 @@ export class Store {
     if (conflict) return conflict;
     const state = reconcileIdentities(checked.state);
     const serialized = serializeReader(state);
+    if (expected?.lost) return this.restoreOverLost(state, expected, serialized);
     const writes = [
       { key: KEY, value: serialized },
       { key: PRERESTORE_KEY, value: narrowCopy(expected.main) },
@@ -1182,6 +1222,40 @@ export class Store {
     }
   }
 
+  // A library whose comic details are gone for good cannot become the saved copy: that slot is
+  // restored through the same expansion that refuses it, and writing it there would also replace a
+  // saved copy that still restores. So its stored bytes are kept aside first, under the rules Start
+  // fresh uses and read back, the saved copy is left alone, and the main slot is written last. There
+  // is nothing restorable to go back to, so no Undo is offered.
+  async restoreOverLost(state, expected, serialized) {
+    if (!this.salvage()) return { ok: false, changed: false, errors: [SAVE_REFUSED] };
+    let started = false;
+    try {
+      return await this.storage.prepare([{ key: KEY, value: serialized }], () => {
+        const conflict = this.restoreConflict(expected);
+        if (conflict) return conflict;
+        started = true;
+        this.blocked = false;
+        if (!this.persist(state, expected.main, serialized)) {
+          this.blocked = true;
+          const result = {
+            ok: false, changed: this.saveUncertain || this.conflicted ? null : false, errors: [this.lastError],
+          };
+          // The restore report carries the error; this repaints the pause without repeating it.
+          this.onChange(this.state, null);
+          return result;
+        }
+        this.undoSnapshot = null;
+        this.undoMain = null;
+        return this.adoptRestored(state);
+      });
+    } catch (error) {
+      if (started) throw error;
+      console.warn(SAVE_REFUSED, error);
+      return { ok: false, changed: false, errors: [SAVE_REFUSED] };
+    }
+  }
+
   restore(rawJson, { expected, recovering = false } = {}) {
     const checked = this.inspectBackup(rawJson);
     if (!checked.ok) return { ok: false, changed: false, invalid: true, errors: checked.errors };
@@ -1193,7 +1267,8 @@ export class Store {
   restoreConflict(expected) {
     const current = this.captureRestore();
     if (!current.ok) return { ok: false, changed: false, errors: current.errors };
-    if (current.main !== expected.main || current.snapshot !== expected.snapshot) {
+    if (current.main !== expected.main || current.snapshot !== expected.snapshot
+      || Boolean(current.lost) !== Boolean(expected.lost)) {
       return { ok: false, changed: false, errors: ['Reading data or the saved copy changed while you were choosing. Review the current data and try again; nothing was overwritten.'] };
     }
     return null;
@@ -1356,6 +1431,7 @@ export class Store {
   adoptRestored(state) {
     this.blocked = false;
     this.detailsUnavailable = false;
+    this.detailsLost = false;
     this.lastError = null;
     this.blockedReason = null;
     this.state = state;

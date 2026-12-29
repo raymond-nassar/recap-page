@@ -122,6 +122,11 @@ export function createReadingStorage(raw, {
   const loaded = new Map();
   const cache = new Map();
   const prepared = new Map();
+  // Versions the database answered for without holding them intact. Chromium erases a store that
+  // reports corruption and leaves localStorage alone, so reopening never brings these back, unlike a
+  // database that did not answer at all.
+  const gone = new Set();
+  const isGone = (id) => gone.has(id) && !loaded.has(id);
   function keys() {
     const all = [...READER_KEYS];
     for (let i = 0; i < raw.length; i += 1) {
@@ -157,6 +162,9 @@ export function createReadingStorage(raw, {
     if (cached && cached.physical === physical && (!cached.local || loaded.has(cached.local.detailId))) return cached.logical;
     const local = reference(physical);
     if (key === KEY && local && !local.writeToken) throw unavailable();
+    // A recovery slot whose version is gone reads as the bytes it holds, so it can still be listed,
+    // downloaded or replaced. Only the main slot is saved over or exported, so only it refuses.
+    if (local && key !== KEY && isGone(local.detailId)) return physical;
     const logical = local ? expand(local, loaded.get(local.detailId)) : physical;
     cache.set(key, { physical, logical, local });
     return logical;
@@ -220,8 +228,12 @@ export function createReadingStorage(raw, {
         ref = reference(raw.getItem(key));
         if (!ref) continue;
         const text = await database.read(ref.detailId);
-        if (typeof text !== 'string' || await address(text) !== ref.detailId) throw unavailable();
+        if (typeof text !== 'string' || await address(text) !== ref.detailId) {
+          gone.add(ref.detailId);
+          throw unavailable();
+        }
         loaded.set(ref.detailId, JSON.parse(text));
+        gone.delete(ref.detailId);
       } catch (error) {
         // A failed lookup must stay a refused read, not the absence of the local key.
         if (ref) loaded.delete(ref.detailId);
@@ -297,8 +309,17 @@ export function createReadingStorage(raw, {
     });
   }
 
+  // The bytes a reading-data slot holds when the version they name is gone, else null. Recovery
+  // keeps these aside before replacing them; nothing else may treat them as a library.
+  function lost(key) {
+    if (!READER_KEYS.includes(key) && !key.startsWith(SALVAGE_KEY)) return null;
+    const physical = raw.getItem(key);
+    const local = reference(physical);
+    return local && isGone(local.detailId) ? physical : null;
+  }
+
   return {
-    open, prepare, getItem, setItem, needsMigration,
+    open, prepare, getItem, setItem, needsMigration, lost,
     async collect() {
       if (locks?.request) return locks.request(DATABASE, () => prune(true));
       // No version can be published without the lock. Do not claim to have removed any that

@@ -1,0 +1,5730 @@
+{
+  "schemaVersion": 1,
+  "id": "green-goblin-spotlight",
+  "guideIssue": 1860,
+  "source": {
+    "provider": "comic-book-reading-orders",
+    "url": "https://comicbookreadingorders.com/marvel/characters/green-goblin-reading-order/",
+    "retrievedAt": "2026-12-29",
+    "contentSha256": "68e8b749de4f43490317e147989420c3bc76df9c8258fb12048ba2a651c7d827",
+    "originalByteCount": 65791,
+    "boundary": "The single-issue checklist in displayed order, with each event card expanded to its listed issues.",
+    "totalSourcePositions": 83,
+    "permission": "Credited and linked factual character orders permitted by Comic Book Reading Orders; no prose, images or page layout copied."
+  },
+  "counts": {
+    "sourcePositions": 83,
+    "resolved": 81,
+    "gaps": 2,
+    "repeats": 0,
+    "reviewRequired": 24
+  },
+  "sourceRows": [
+    {
+      "sourcePosition": 1,
+      "sourceKey": "amazing-spider-man-14",
+      "sourceIssueReference": "Amazing Spider-Man #14",
+      "sourceIssueYear": 1964,
+      "sourceViewer": 2505,
+      "selectedIssueId": 6527,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #14",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6527/the_amazing_spider-man_1963_14",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 2,
+      "sourceKey": "amazing-spider-man-17",
+      "sourceIssueReference": "Amazing Spider-Man #17",
+      "sourceIssueYear": 1964,
+      "sourceViewer": 2507,
+      "selectedIssueId": 6560,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #17",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6560/the_amazing_spider-man_1963_17",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 3,
+      "sourceKey": "amazing-spider-man-23",
+      "sourceIssueReference": "Amazing Spider-Man #23",
+      "sourceIssueYear": 1965,
+      "sourceViewer": 2511,
+      "selectedIssueId": 6627,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #23",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6627/the_amazing_spider-man_1963_23",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 4,
+      "sourceKey": "amazing-spider-man-26",
+      "sourceIssueReference": "Amazing Spider-Man #26",
+      "sourceIssueYear": 1965,
+      "sourceViewer": 2514,
+      "selectedIssueId": 6660,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #26",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6660/the_amazing_spider-man_1963_26",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 5,
+      "sourceKey": "amazing-spider-man-27",
+      "sourceIssueReference": "Amazing Spider-Man #27",
+      "sourceIssueYear": 1965,
+      "sourceViewer": 2518,
+      "selectedIssueId": 6671,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #27",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6671/the_amazing_spider-man_1963_27",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 6,
+      "sourceKey": "amazing-spider-man-37",
+      "sourceIssueReference": "Amazing Spider-Man #37",
+      "sourceIssueYear": 1966,
+      "sourceViewer": 2529,
+      "selectedIssueId": 6782,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #37",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6782/the_amazing_spider-man_1963_37",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 7,
+      "sourceKey": "amazing-spider-man-38",
+      "sourceIssueReference": "Amazing Spider-Man #38",
+      "sourceIssueYear": 1966,
+      "sourceViewer": 2526,
+      "selectedIssueId": 6793,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #38",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6793/the_amazing_spider-man_1963_38",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 8,
+      "sourceKey": "amazing-spider-man-39",
+      "sourceIssueReference": "Amazing Spider-Man #39",
+      "sourceIssueYear": 1966,
+      "sourceViewer": 2527,
+      "selectedIssueId": 6804,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #39",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6804/the_amazing_spider-man_1963_39",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 9,
+      "sourceKey": "amazing-spider-man-40",
+      "sourceIssueReference": "Amazing Spider-Man #40",
+      "sourceIssueYear": 1966,
+      "sourceViewer": 2530,
+      "selectedIssueId": 6816,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #40",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6816/the_amazing_spider-man_1963_40",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 10,
+      "sourceKey": "amazing-spider-man-96",
+      "sourceIssueReference": "Amazing Spider-Man #96",
+      "sourceIssueYear": 1971,
+      "sourceViewer": 2640,
+      "selectedIssueId": 6919,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #96",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6919/the_amazing_spider-man_1963_96",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 11,
+      "sourceKey": "amazing-spider-man-97",
+      "sourceIssueReference": "Amazing Spider-Man #97",
+      "sourceIssueYear": 1971,
+      "sourceViewer": 2637,
+      "selectedIssueId": 6920,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #97",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6920/the_amazing_spider-man_1963_97",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 12,
+      "sourceKey": "amazing-spider-man-98",
+      "sourceIssueReference": "Amazing Spider-Man #98",
+      "sourceIssueYear": 1971,
+      "sourceViewer": 2641,
+      "selectedIssueId": 6921,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #98",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6921/the_amazing_spider-man_1963_98",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 13,
+      "sourceKey": "amazing-spider-man-121",
+      "sourceIssueReference": "Amazing Spider-Man #121",
+      "sourceIssueYear": 1973,
+      "sourceViewer": 2684,
+      "selectedIssueId": 6507,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #121",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6507/the_amazing_spider-man_1963_121",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 14,
+      "sourceKey": "amazing-spider-man-122",
+      "sourceIssueReference": "Amazing Spider-Man #122",
+      "sourceIssueYear": 1973,
+      "sourceViewer": 2688,
+      "selectedIssueId": 6508,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #122",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6508/the_amazing_spider-man_1963_122",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 15,
+      "sourceKey": "amazing-spider-man-136",
+      "sourceIssueReference": "Amazing Spider-Man #136",
+      "sourceIssueYear": 1974,
+      "sourceViewer": 2717,
+      "selectedIssueId": 6523,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #136",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6523/the_amazing_spider-man_1963_136",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 16,
+      "sourceKey": "amazing-spider-man-137",
+      "sourceIssueReference": "Amazing Spider-Man #137",
+      "sourceIssueYear": 1974,
+      "sourceViewer": 2719,
+      "selectedIssueId": 6524,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #137",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6524/the_amazing_spider-man_1963_137",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 17,
+      "sourceKey": "amazing-spider-man-176",
+      "sourceIssueReference": "Amazing Spider-Man #176",
+      "sourceIssueYear": 1978,
+      "sourceViewer": 2794,
+      "selectedIssueId": 6567,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #176",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6567/the_amazing_spider-man_1963_176",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 18,
+      "sourceKey": "amazing-spider-man-177",
+      "sourceIssueReference": "Amazing Spider-Man #177",
+      "sourceIssueYear": 1978,
+      "sourceViewer": 2795,
+      "selectedIssueId": 6568,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #177",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6568/the_amazing_spider-man_1963_177",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 19,
+      "sourceKey": "amazing-spider-man-178",
+      "sourceIssueReference": "Amazing Spider-Man #178",
+      "sourceIssueYear": 1978,
+      "sourceViewer": 2802,
+      "selectedIssueId": 6569,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #178",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6569/the_amazing_spider-man_1963_178",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 20,
+      "sourceKey": "amazing-spider-man-179",
+      "sourceIssueReference": "Amazing Spider-Man #179",
+      "sourceIssueYear": 1978,
+      "sourceViewer": 2801,
+      "selectedIssueId": 6570,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #179",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6570/the_amazing_spider-man_1963_179",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 21,
+      "sourceKey": "amazing-spider-man-180",
+      "sourceIssueReference": "Amazing Spider-Man #180",
+      "sourceIssueYear": 1978,
+      "sourceViewer": 2804,
+      "selectedIssueId": 6572,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #180",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6572/the_amazing_spider-man_1963_180",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 22,
+      "sourceKey": "web-of-spider-man-47",
+      "sourceIssueReference": "Web of Spider-Man #47",
+      "sourceIssueYear": 1989,
+      "sourceViewer": 7165,
+      "selectedIssueId": 12044,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Web of Spider-Man (1985) #47",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12044/web_of_spider-man_1985_47",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 23,
+      "sourceKey": "amazing-spider-man-312",
+      "sourceIssueReference": "Amazing Spider-Man #312",
+      "sourceIssueYear": 1989,
+      "sourceViewer": 3068,
+      "selectedIssueId": 6719,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (1963) #312",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/6719/the_amazing_spider-man_1963_312",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 24,
+      "sourceKey": "web-of-spider-man-66",
+      "sourceIssueReference": "Web of Spider-Man #66",
+      "sourceIssueYear": 1990,
+      "sourceViewer": 7185,
+      "selectedIssueId": null,
+      "resolutionStatus": "metadata-gap",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2092/issues?limit=200&offset=0",
+          "responseSha256": "69050dfcec7c430194cd3a2320a7f6987c850bdafe37c03fc444b2a6f461b92d",
+          "seriesName": "Web of Spider-Man (1985 - 1995)",
+          "exactMatchCount": 0
+        }
+      ],
+      "gapReason": "The metadata provider lists the series but no single record for this issue number.",
+      "gapIssue": null
+    },
+    {
+      "sourcePosition": 25,
+      "sourceKey": "web-of-spider-man-67",
+      "sourceIssueReference": "Web of Spider-Man #67",
+      "sourceIssueYear": 1990,
+      "sourceViewer": 7186,
+      "selectedIssueId": null,
+      "resolutionStatus": "metadata-gap",
+      "failedLookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2092/issues?limit=200&offset=0",
+          "responseSha256": "69050dfcec7c430194cd3a2320a7f6987c850bdafe37c03fc444b2a6f461b92d",
+          "seriesName": "Web of Spider-Man (1985 - 1995)",
+          "exactMatchCount": 0
+        }
+      ],
+      "gapReason": "The metadata provider lists the series but no single record for this issue number.",
+      "gapIssue": null
+    },
+    {
+      "sourcePosition": 26,
+      "sourceKey": "spectacular-spider-man-179",
+      "sourceIssueReference": "Spectacular Spider-Man #179",
+      "sourceIssueYear": 1991,
+      "sourceViewer": 26090,
+      "selectedIssueId": 14630,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #179",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14630/peter_parker_the_spectacular_spider-man_1976_179",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 27,
+      "sourceKey": "spectacular-spider-man-180",
+      "sourceIssueReference": "Spectacular Spider-Man #180",
+      "sourceIssueYear": 1991,
+      "sourceViewer": 26091,
+      "selectedIssueId": 14632,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #180",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14632/peter_parker_the_spectacular_spider-man_1976_180",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 28,
+      "sourceKey": "spectacular-spider-man-181",
+      "sourceIssueReference": "Spectacular Spider-Man #181",
+      "sourceIssueYear": 1991,
+      "sourceViewer": 26092,
+      "selectedIssueId": 14633,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #181",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14633/peter_parker_the_spectacular_spider-man_1976_181",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 29,
+      "sourceKey": "spectacular-spider-man-182",
+      "sourceIssueReference": "Spectacular Spider-Man #182",
+      "sourceIssueYear": 1991,
+      "sourceViewer": 26093,
+      "selectedIssueId": 14634,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #182",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14634/peter_parker_the_spectacular_spider-man_1976_182",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 30,
+      "sourceKey": "spectacular-spider-man-183",
+      "sourceIssueReference": "Spectacular Spider-Man #183",
+      "sourceIssueYear": 1991,
+      "sourceViewer": 35921,
+      "selectedIssueId": 14635,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #183",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14635/peter_parker_the_spectacular_spider-man_1976_183",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 31,
+      "sourceKey": "spectacular-spider-man-184",
+      "sourceIssueReference": "Spectacular Spider-Man #184",
+      "sourceIssueYear": 1992,
+      "sourceViewer": 26094,
+      "selectedIssueId": 14636,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #184",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14636/peter_parker_the_spectacular_spider-man_1976_184",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 32,
+      "sourceKey": "spectacular-spider-man-189",
+      "sourceIssueReference": "Spectacular Spider-Man #189",
+      "sourceIssueYear": 1992,
+      "sourceViewer": 26097,
+      "selectedIssueId": 14641,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #189",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14641/peter_parker_the_spectacular_spider-man_1976_189",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 33,
+      "sourceKey": "spectacular-spider-man-190",
+      "sourceIssueReference": "Spectacular Spider-Man #190",
+      "sourceIssueYear": 1992,
+      "sourceViewer": 26099,
+      "selectedIssueId": 14643,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #190",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14643/peter_parker_the_spectacular_spider-man_1976_190",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 34,
+      "sourceKey": "spectacular-spider-man-200",
+      "sourceIssueReference": "Spectacular Spider-Man #200",
+      "sourceIssueYear": 1993,
+      "sourceViewer": 26113,
+      "selectedIssueId": 14655,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #200",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14655/peter_parker_the_spectacular_spider-man_1976_200",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 35,
+      "sourceKey": "web-of-spider-man-125",
+      "sourceIssueReference": "Web of Spider-Man #125",
+      "sourceIssueYear": 1995,
+      "sourceViewer": 7211,
+      "selectedIssueId": 12002,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Web of Spider-Man (1985) #125",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/12002/web_of_spider-man_1985_125",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 36,
+      "sourceKey": "spectacular-spider-man-225",
+      "sourceIssueReference": "Spectacular Spider-Man #225",
+      "sourceIssueYear": 1995,
+      "sourceViewer": 26136,
+      "selectedIssueId": 14682,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #225",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14682/peter_parker_the_spectacular_spider-man_1976_225",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 37,
+      "sourceKey": "green-goblin-1",
+      "sourceIssueReference": "Green Goblin #1",
+      "sourceIssueYear": 1995,
+      "sourceViewer": 11054,
+      "selectedIssueId": 68445,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68445/green_goblin_1995_1",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 38,
+      "sourceKey": "green-goblin-2",
+      "sourceIssueReference": "Green Goblin #2",
+      "sourceIssueYear": 1995,
+      "sourceViewer": 11055,
+      "selectedIssueId": 68446,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68446/green_goblin_1995_2",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 39,
+      "sourceKey": "green-goblin-3",
+      "sourceIssueReference": "Green Goblin #3",
+      "sourceIssueYear": 1995,
+      "sourceViewer": 11057,
+      "selectedIssueId": 61240,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61240/green_goblin_1995_3",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 40,
+      "sourceKey": "green-goblin-4",
+      "sourceIssueReference": "Green Goblin #4",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11058,
+      "selectedIssueId": 68447,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #4",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68447/green_goblin_1995_4",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 41,
+      "sourceKey": "green-goblin-5",
+      "sourceIssueReference": "Green Goblin #5",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11056,
+      "selectedIssueId": 68448,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #5",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68448/green_goblin_1995_5",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 42,
+      "sourceKey": "green-goblin-6",
+      "sourceIssueReference": "Green Goblin #6",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11063,
+      "selectedIssueId": 68449,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #6",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68449/green_goblin_1995_6",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 43,
+      "sourceKey": "green-goblin-7",
+      "sourceIssueReference": "Green Goblin #7",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11061,
+      "selectedIssueId": 68450,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #7",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68450/green_goblin_1995_7",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 44,
+      "sourceKey": "green-goblin-8",
+      "sourceIssueReference": "Green Goblin #8",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11062,
+      "selectedIssueId": 68451,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #8",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68451/green_goblin_1995_8",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 45,
+      "sourceKey": "green-goblin-9",
+      "sourceIssueReference": "Green Goblin #9",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11065,
+      "selectedIssueId": 68452,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68452/green_goblin_1995_9",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 46,
+      "sourceKey": "green-goblin-10",
+      "sourceIssueReference": "Green Goblin #10",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11070,
+      "selectedIssueId": 68453,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68453/green_goblin_1995_10",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 47,
+      "sourceKey": "green-goblin-11",
+      "sourceIssueReference": "Green Goblin #11",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11069,
+      "selectedIssueId": 68454,
+      "seriesId": 7077,
+      "seriesName": "Green Goblin (1995 - 1996)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-series-listing",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68454/green_goblin_1995_11",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/7077/issues?limit=200&offset=0",
+          "responseSha256": "7a6e0301db9929d6c6f2c3e48f5a035b96490e2776ec50b97e0c63eabb4820fc",
+          "seriesName": "Green Goblin (1995 - 1996)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 48,
+      "sourceKey": "green-goblin-12",
+      "sourceIssueReference": "Green Goblin #12",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 20821,
+      "selectedIssueId": 23910,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/23910/green_goblin_1995_12",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 49,
+      "sourceKey": "green-goblin-13",
+      "sourceIssueReference": "Green Goblin #13",
+      "sourceIssueYear": 1996,
+      "sourceViewer": 11074,
+      "selectedIssueId": 68455,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Green Goblin (1995) #13",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/68455/green_goblin_1995_13",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 50,
+      "sourceKey": "spectacular-spider-man-258",
+      "sourceIssueReference": "Spectacular Spider-Man #258",
+      "sourceIssueYear": 1998,
+      "sourceViewer": 26155,
+      "selectedIssueId": 14718,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #258",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14718/peter_parker_the_spectacular_spider-man_1976_258",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 51,
+      "sourceKey": "spectacular-spider-man-259",
+      "sourceIssueReference": "Spectacular Spider-Man #259",
+      "sourceIssueYear": 1998,
+      "sourceViewer": 26156,
+      "selectedIssueId": 14719,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #259",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14719/peter_parker_the_spectacular_spider-man_1976_259",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 52,
+      "sourceKey": "spectacular-spider-man-260",
+      "sourceIssueReference": "Spectacular Spider-Man #260",
+      "sourceIssueYear": 1998,
+      "sourceViewer": 26157,
+      "selectedIssueId": 14721,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #260",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14721/peter_parker_the_spectacular_spider-man_1976_260",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 53,
+      "sourceKey": "spectacular-spider-man-261",
+      "sourceIssueReference": "Spectacular Spider-Man #261",
+      "sourceIssueYear": 1998,
+      "sourceViewer": 26158,
+      "selectedIssueId": 14722,
+      "seriesId": 2271,
+      "seriesName": "Peter Parker, the Spectacular Spider-Man (1976 - 1998)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-alias:series-alias",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Peter Parker, the Spectacular Spider-Man (1976) #261",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/14722/peter_parker_the_spectacular_spider-man_1976_261",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=0",
+          "responseSha256": "894baa3bef050ffb7904b80fe08e8b6dca86f0baa9ba9966c9c839adc37c79b6"
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/2271/issues?limit=200&offset=200",
+          "responseSha256": "fa39e07ce7c485d256283cbc5afd34b855038133a20206cd21c4095625e869af"
+        }
+      ]
+    },
+    {
+      "sourcePosition": 54,
+      "sourceKey": "spider-man-revenge-of-the-green-goblin-1",
+      "sourceIssueReference": "Spider-Man: Revenge of the Green Goblin #1",
+      "sourceIssueYear": 2000,
+      "sourceViewer": 36806,
+      "selectedIssueId": 18815,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Spider-Man: Revenge of the Green Goblin (2000) #1",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18815/spider-man_revenge_of_the_green_goblin_2000_1",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 55,
+      "sourceKey": "spider-man-revenge-of-the-green-goblin-2",
+      "sourceIssueReference": "Spider-Man: Revenge of the Green Goblin #2",
+      "sourceIssueYear": 2000,
+      "sourceViewer": 36805,
+      "selectedIssueId": 18816,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Spider-Man: Revenge of the Green Goblin (2000) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18816/spider-man_revenge_of_the_green_goblin_2000_2",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 56,
+      "sourceKey": "spider-man-revenge-of-the-green-goblin-3",
+      "sourceIssueReference": "Spider-Man: Revenge of the Green Goblin #3",
+      "sourceIssueYear": 2000,
+      "sourceViewer": 21101,
+      "selectedIssueId": 18817,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Spider-Man: Revenge of the Green Goblin (2000) #3",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/18817/spider-man_revenge_of_the_green_goblin_2000_3",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 57,
+      "sourceKey": "amazing-spider-man-v2-25",
+      "sourceIssueReference": "Amazing Spider-Man Vol. 2 #25",
+      "sourceIssueYear": 2001,
+      "sourceViewer": 8577,
+      "selectedIssueId": 48521,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Amazing Spider-Man (1999) #25",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48521/amazing_spider-man_1999_25",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 58,
+      "sourceKey": "peter-parker-spider-man-v2-25",
+      "sourceIssueReference": "Peter Parker: Spider-Man Vol. 2 #25",
+      "sourceIssueYear": 2001,
+      "sourceViewer": 8485,
+      "selectedIssueId": 10534,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Peter Parker: Spider-Man (1999) #25",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10534/peter_parker_spider-man_1999_25",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 59,
+      "sourceKey": "spider-mans-tangled-web-13",
+      "sourceIssueReference": "Spider-Man's Tangled Web #13",
+      "sourceIssueYear": 2002,
+      "sourceViewer": 9012,
+      "selectedIssueId": 10914,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Spider-Man's Tangled Web (2001) #13",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10914/spider-mans_tangled_web_2001_13",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 60,
+      "sourceKey": "peter-parker-spider-man-v2-44",
+      "sourceIssueReference": "Peter Parker: Spider-Man Vol. 2 #44",
+      "sourceIssueYear": 2002,
+      "sourceViewer": 8515,
+      "selectedIssueId": 10555,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Peter Parker: Spider-Man (1999) #44",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10555/peter_parker_spider-man_1999_44",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 61,
+      "sourceKey": "peter-parker-spider-man-v2-45",
+      "sourceIssueReference": "Peter Parker: Spider-Man Vol. 2 #45",
+      "sourceIssueYear": 2002,
+      "sourceViewer": 8513,
+      "selectedIssueId": 10556,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Peter Parker: Spider-Man (1999) #45",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10556/peter_parker_spider-man_1999_45",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 62,
+      "sourceKey": "peter-parker-spider-man-v2-46",
+      "sourceIssueReference": "Peter Parker: Spider-Man Vol. 2 #46",
+      "sourceIssueYear": 2002,
+      "sourceViewer": 8514,
+      "selectedIssueId": 10557,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Peter Parker: Spider-Man (1999) #46",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10557/peter_parker_spider-man_1999_46",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 63,
+      "sourceKey": "peter-parker-spider-man-v2-47",
+      "sourceIssueReference": "Peter Parker: Spider-Man Vol. 2 #47",
+      "sourceIssueYear": 2002,
+      "sourceViewer": 8519,
+      "selectedIssueId": 10558,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "Peter Parker: Spider-Man (1999) #47",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/10558/peter_parker_spider-man_1999_47",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 64,
+      "sourceKey": "superior-spider-man-26",
+      "sourceIssueReference": "superior spider man #26",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48034,
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man (2013) #26",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48034/superior_spider-man_2013_26",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17554/issues?limit=200&offset=0",
+          "responseSha256": "55580063b43d76ffba452b9edc45ab162e01e600ebcd6f6cc2fcbf0661c836cb",
+          "seriesName": "Superior Spider-Man (2013 - 2014)",
+          "exactMatchCount": 1
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/26005/issues?limit=200&offset=0",
+          "responseSha256": "9f786d9892ba4487efb9e5cf7279f05ddbf2ffb77d9c9e7601d66cb6099e9ae8",
+          "seriesName": "Superior Spider-Man (2018 - 2019)",
+          "exactMatchCount": 0
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/37835/issues?limit=200&offset=0",
+          "responseSha256": "0494f0e602e006dbd5e0d4501acce49e96962a2ebfe118dd502dbf2341dc0908",
+          "seriesName": "Superior Spider-Man (2023 - Present)",
+          "exactMatchCount": 0
+        }
+      ]
+    },
+    {
+      "sourcePosition": 65,
+      "sourceKey": "superior-spider-man-team-up-9",
+      "sourceIssueReference": "superior spider man team up #9",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48829,
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man Team-Up (2013) #9",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48829/superior_spider-man_team-up_2013_9",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/18102/issues?limit=200&offset=0",
+          "responseSha256": "d13bb280202cb66107fdbc3809f7d1bfa5409552c4e81680cdcfa15c229d6204",
+          "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 66,
+      "sourceKey": "superior-spider-man-team-up-10",
+      "sourceIssueReference": "superior spider man team up #10",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48830,
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man Team-Up (2013) #10",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48830/superior_spider-man_team-up_2013_10",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/18102/issues?limit=200&offset=0",
+          "responseSha256": "d13bb280202cb66107fdbc3809f7d1bfa5409552c4e81680cdcfa15c229d6204",
+          "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 67,
+      "sourceKey": "superior-spider-man-27",
+      "sourceIssueReference": "superior spider man #27",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48035,
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man (2013) #27",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48035/superior_spider-man_2013_27",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17554/issues?limit=200&offset=0",
+          "responseSha256": "55580063b43d76ffba452b9edc45ab162e01e600ebcd6f6cc2fcbf0661c836cb",
+          "seriesName": "Superior Spider-Man (2013 - 2014)",
+          "exactMatchCount": 1
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/26005/issues?limit=200&offset=0",
+          "responseSha256": "9f786d9892ba4487efb9e5cf7279f05ddbf2ffb77d9c9e7601d66cb6099e9ae8",
+          "seriesName": "Superior Spider-Man (2018 - 2019)",
+          "exactMatchCount": 0
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/37835/issues?limit=200&offset=0",
+          "responseSha256": "0494f0e602e006dbd5e0d4501acce49e96962a2ebfe118dd502dbf2341dc0908",
+          "seriesName": "Superior Spider-Man (2023 - Present)",
+          "exactMatchCount": 0
+        }
+      ]
+    },
+    {
+      "sourcePosition": 68,
+      "sourceKey": "superior-spider-man-28",
+      "sourceIssueReference": "superior spider man #28",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48036,
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man (2013) #28",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48036/superior_spider-man_2013_28",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17554/issues?limit=200&offset=0",
+          "responseSha256": "55580063b43d76ffba452b9edc45ab162e01e600ebcd6f6cc2fcbf0661c836cb",
+          "seriesName": "Superior Spider-Man (2013 - 2014)",
+          "exactMatchCount": 1
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/26005/issues?limit=200&offset=0",
+          "responseSha256": "9f786d9892ba4487efb9e5cf7279f05ddbf2ffb77d9c9e7601d66cb6099e9ae8",
+          "seriesName": "Superior Spider-Man (2018 - 2019)",
+          "exactMatchCount": 0
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/37835/issues?limit=200&offset=0",
+          "responseSha256": "0494f0e602e006dbd5e0d4501acce49e96962a2ebfe118dd502dbf2341dc0908",
+          "seriesName": "Superior Spider-Man (2023 - Present)",
+          "exactMatchCount": 0
+        }
+      ]
+    },
+    {
+      "sourcePosition": 69,
+      "sourceKey": "superior-spider-man-29",
+      "sourceIssueReference": "superior spider man #29",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48037,
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man (2013) #29",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48037/superior_spider-man_2013_29",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17554/issues?limit=200&offset=0",
+          "responseSha256": "55580063b43d76ffba452b9edc45ab162e01e600ebcd6f6cc2fcbf0661c836cb",
+          "seriesName": "Superior Spider-Man (2013 - 2014)",
+          "exactMatchCount": 1
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/26005/issues?limit=200&offset=0",
+          "responseSha256": "9f786d9892ba4487efb9e5cf7279f05ddbf2ffb77d9c9e7601d66cb6099e9ae8",
+          "seriesName": "Superior Spider-Man (2018 - 2019)",
+          "exactMatchCount": 0
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/37835/issues?limit=200&offset=0",
+          "responseSha256": "0494f0e602e006dbd5e0d4501acce49e96962a2ebfe118dd502dbf2341dc0908",
+          "seriesName": "Superior Spider-Man (2023 - Present)",
+          "exactMatchCount": 0
+        }
+      ]
+    },
+    {
+      "sourcePosition": 70,
+      "sourceKey": "superior-spider-man-annual-2",
+      "sourceIssueReference": "superior spider man Annual #2",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 50435,
+      "seriesId": 17897,
+      "seriesName": "Superior Spider-Man Annual (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man Annual (2013) #2",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/50435/superior_spider-man_annual_2013_2",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17897/issues?limit=200&offset=0",
+          "responseSha256": "96ccfc0d2a4f292cc296efc9633bc6599fe0752ed5106ef7ef685c1fe935edd1",
+          "seriesName": "Superior Spider-Man Annual (2013 - 2014)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 71,
+      "sourceKey": "superior-spider-man-team-up-11",
+      "sourceIssueReference": "superior spider man team up #11",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48831,
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man Team-Up (2013) #11",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48831/superior_spider-man_team-up_2013_11",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/18102/issues?limit=200&offset=0",
+          "responseSha256": "d13bb280202cb66107fdbc3809f7d1bfa5409552c4e81680cdcfa15c229d6204",
+          "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 72,
+      "sourceKey": "superior-spider-man-30",
+      "sourceIssueReference": "superior spider man #30",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48038,
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man (2013) #30",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48038/superior_spider-man_2013_30",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17554/issues?limit=200&offset=0",
+          "responseSha256": "55580063b43d76ffba452b9edc45ab162e01e600ebcd6f6cc2fcbf0661c836cb",
+          "seriesName": "Superior Spider-Man (2013 - 2014)",
+          "exactMatchCount": 1
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/26005/issues?limit=200&offset=0",
+          "responseSha256": "9f786d9892ba4487efb9e5cf7279f05ddbf2ffb77d9c9e7601d66cb6099e9ae8",
+          "seriesName": "Superior Spider-Man (2018 - 2019)",
+          "exactMatchCount": 0
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/37835/issues?limit=200&offset=0",
+          "responseSha256": "0494f0e602e006dbd5e0d4501acce49e96962a2ebfe118dd502dbf2341dc0908",
+          "seriesName": "Superior Spider-Man (2023 - Present)",
+          "exactMatchCount": 0
+        }
+      ]
+    },
+    {
+      "sourcePosition": 73,
+      "sourceKey": "superior-spider-man-31",
+      "sourceIssueReference": "superior spider man #31",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48039,
+      "seriesId": 17554,
+      "seriesName": "Superior Spider-Man (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man (2013) #31",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48039/superior_spider-man_2013_31",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/17554/issues?limit=200&offset=0",
+          "responseSha256": "55580063b43d76ffba452b9edc45ab162e01e600ebcd6f6cc2fcbf0661c836cb",
+          "seriesName": "Superior Spider-Man (2013 - 2014)",
+          "exactMatchCount": 1
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/26005/issues?limit=200&offset=0",
+          "responseSha256": "9f786d9892ba4487efb9e5cf7279f05ddbf2ffb77d9c9e7601d66cb6099e9ae8",
+          "seriesName": "Superior Spider-Man (2018 - 2019)",
+          "exactMatchCount": 0
+        },
+        {
+          "url": "https://marvel.emreparker.com/v1/series/37835/issues?limit=200&offset=0",
+          "responseSha256": "0494f0e602e006dbd5e0d4501acce49e96962a2ebfe118dd502dbf2341dc0908",
+          "seriesName": "Superior Spider-Man (2023 - Present)",
+          "exactMatchCount": 0
+        }
+      ]
+    },
+    {
+      "sourcePosition": 74,
+      "sourceKey": "superior-spider-man-team-up-12",
+      "sourceIssueReference": "superior spider man team up #12",
+      "sourceIssueYear": null,
+      "sourceViewer": null,
+      "selectedIssueId": 48832,
+      "seriesId": 18102,
+      "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "provider-match-inferred-year:event-year-window",
+      "reviewRequired": true,
+      "resolvedIssueTitle": "Superior Spider-Man Team-Up (2013) #12",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/48832/superior_spider-man_team-up_2013_12",
+      "lookups": [
+        {
+          "url": "https://marvel.emreparker.com/v1/series/18102/issues?limit=200&offset=0",
+          "responseSha256": "d13bb280202cb66107fdbc3809f7d1bfa5409552c4e81680cdcfa15c229d6204",
+          "seriesName": "Superior Spider-Man Team-Up (2013 - 2014)",
+          "exactMatchCount": 1
+        }
+      ]
+    },
+    {
+      "sourcePosition": 75,
+      "sourceKey": "amazing-spider-man-797",
+      "sourceIssueReference": "Amazing Spider-Man #797",
+      "sourceIssueYear": 2018,
+      "sourceViewer": 27348,
+      "selectedIssueId": 66388,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2017) #797",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66388/the_amazing_spider-man_2017_797",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 76,
+      "sourceKey": "amazing-spider-man-798",
+      "sourceIssueReference": "Amazing Spider-Man #798",
+      "sourceIssueYear": 2018,
+      "sourceViewer": 27352,
+      "selectedIssueId": 66663,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2017) #798",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66663/the_amazing_spider-man_2017_798",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 77,
+      "sourceKey": "amazing-spider-man-799",
+      "sourceIssueReference": "Amazing Spider-Man #799",
+      "sourceIssueYear": 2018,
+      "sourceViewer": 27351,
+      "selectedIssueId": 66825,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2017) #799",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66825/the_amazing_spider-man_2017_799",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 78,
+      "sourceKey": "amazing-spider-man-800",
+      "sourceIssueReference": "Amazing Spider-Man #800",
+      "sourceIssueYear": 2018,
+      "sourceViewer": 35878,
+      "selectedIssueId": 67304,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2017) #800",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/67304/the_amazing_spider-man_2017_800",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 79,
+      "sourceKey": "amazing-spider-man-v6-50",
+      "sourceIssueReference": "Amazing Spider-Man Vol. 6 #50",
+      "sourceIssueYear": 2024,
+      "sourceViewer": 34160,
+      "selectedIssueId": 109637,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2022) #50",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109637/the_amazing_spider-man_2022_50",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 80,
+      "sourceKey": "amazing-spider-man-v6-51",
+      "sourceIssueReference": "Amazing Spider-Man Vol. 6 #51",
+      "sourceIssueYear": 2024,
+      "sourceViewer": 34161,
+      "selectedIssueId": 109638,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2022) #51",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109638/the_amazing_spider-man_2022_51",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 81,
+      "sourceKey": "amazing-spider-man-v6-52",
+      "sourceIssueReference": "Amazing Spider-Man Vol. 6 #52",
+      "sourceIssueYear": 2024,
+      "sourceViewer": 34164,
+      "selectedIssueId": 109639,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2022) #52",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109639/the_amazing_spider-man_2022_52",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 82,
+      "sourceKey": "amazing-spider-man-v6-53",
+      "sourceIssueReference": "Amazing Spider-Man Vol. 6 #53",
+      "sourceIssueYear": 2024,
+      "sourceViewer": 35778,
+      "selectedIssueId": 109640,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2022) #53",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109640/the_amazing_spider-man_2022_53",
+      "lookups": []
+    },
+    {
+      "sourcePosition": 83,
+      "sourceKey": "amazing-spider-man-v6-54",
+      "sourceIssueReference": "Amazing Spider-Man Vol. 6 #54",
+      "sourceIssueYear": 2024,
+      "sourceViewer": 34169,
+      "selectedIssueId": 109641,
+      "seriesId": null,
+      "seriesName": null,
+      "resolutionStatus": "exact",
+      "resolutionOrigin": "existing-catalog-identity",
+      "reviewRequired": false,
+      "resolvedIssueTitle": "The Amazing Spider-Man (2022) #54",
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/109641/the_amazing_spider-man_2022_54",
+      "lookups": []
+    }
+  ],
+  "repeats": [],
+  "resolvedVector": [
+    6527,
+    6560,
+    6627,
+    6660,
+    6671,
+    6782,
+    6793,
+    6804,
+    6816,
+    6919,
+    6920,
+    6921,
+    6507,
+    6508,
+    6523,
+    6524,
+    6567,
+    6568,
+    6569,
+    6570,
+    6572,
+    12044,
+    6719,
+    14630,
+    14632,
+    14633,
+    14634,
+    14635,
+    14636,
+    14641,
+    14643,
+    14655,
+    12002,
+    14682,
+    68445,
+    68446,
+    61240,
+    68447,
+    68448,
+    68449,
+    68450,
+    68451,
+    68452,
+    68453,
+    68454,
+    23910,
+    68455,
+    14718,
+    14719,
+    14721,
+    14722,
+    18815,
+    18816,
+    18817,
+    48521,
+    10534,
+    10914,
+    10555,
+    10556,
+    10557,
+    10558,
+    48034,
+    48829,
+    48830,
+    48035,
+    48036,
+    48037,
+    50435,
+    48831,
+    48038,
+    48039,
+    48832,
+    66388,
+    66663,
+    66825,
+    67304,
+    109637,
+    109638,
+    109639,
+    109640,
+    109641
+  ],
+  "crossovers": [],
+  "universePlacement": "Main continuity; no new Earth-616 association.",
+  "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+  "relationshipReview": {
+    "status": "approved",
+    "reviewer": "claude-opus-5.5",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+    "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+    "batchApproval": {
+      "file": "scripts/data/cbro-spotlights-batch-approval.json",
+      "sha256": "175f878ebade7597a8c0a46c063623ccda5f441b9b4b4e0771a7d8967a7bf071",
+      "approvalDigest": "e227ce20a249a252f3b7e8e251feb5b3a3c8c9ec552730817045d1adc62d1c7c"
+    },
+    "report": {
+      "candidateId": "green-goblin-spotlight",
+      "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+      "candidateCount": 81,
+      "comparisonCount": 539,
+      "comparisons": [
+        {
+          "orderId": "abomination-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "acts-of-vengeance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "adam-warlock-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse-selected-stories",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-ultron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-x-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "agents-of-atlas-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "al-ewing-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "aliens-vs-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-all-different-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+          "sharedCount": 68,
+          "sharedIds": [
+            "6527",
+            "6560",
+            "6627",
+            "6660",
+            "6671",
+            "6782",
+            "6793",
+            "6804",
+            "6816",
+            "6919",
+            "6920",
+            "6921",
+            "6507",
+            "6508",
+            "6523",
+            "6524",
+            "6567",
+            "6568",
+            "6569",
+            "6570",
+            "6572",
+            "6719",
+            "14630",
+            "14632",
+            "14633",
+            "14634",
+            "14635",
+            "14636",
+            "14641",
+            "14643",
+            "14655",
+            "12002",
+            "14682",
+            "61240",
+            "14718",
+            "14719",
+            "14721",
+            "14722",
+            "18815",
+            "18816",
+            "18817",
+            "48521",
+            "10534",
+            "10914",
+            "10555",
+            "10556",
+            "10557",
+            "10558",
+            "48034",
+            "48829",
+            "48830",
+            "48035",
+            "48036",
+            "48037",
+            "50435",
+            "48831",
+            "48038",
+            "48039",
+            "48832",
+            "66388",
+            "66663",
+            "66825",
+            "67304",
+            "109637",
+            "109638",
+            "109639",
+            "109640",
+            "109641"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "annihilation-conquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ant-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "apocalypse-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "atlantis-attacks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-armageddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-defenders-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-disassembled-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-doomsday-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-enemy-within",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-road-to-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-standoff",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-time-runs-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-ultron-unlimited",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "best-ultron-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-reign-at-dusk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-widow-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blink-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-and-thunder",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bullseye-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cable-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-dooms-shadow",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-hells-angel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-2025-our-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-by-ed-brubaker",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-reading-order-modern-marvel-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-america-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-in-pursuit-of-flight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-ms-marvel-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "captain-marvel-re-entry",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-best-of",
+          "sharedCount": 4,
+          "sharedIds": [
+            "66388",
+            "66663",
+            "66825",
+            "67304"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "carnage-spotlight",
+          "sharedCount": 4,
+          "sharedIds": [
+            "66388",
+            "66663",
+            "66825",
+            "67304"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "childs-play",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "chip-zdarsky-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-after-world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-avengers-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-cosmic-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-daredevil-iron-fist-and-penance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-fantastic-four-black-panther-and-silver-surfer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-iron-man-and-captain-america-before-secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-new-heroes-and-teams",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-odd-ones-out",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-other-worlds-and-futures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-1",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-3",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-4",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-5",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-6",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-7",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-8",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-part-9",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-road-to-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-street-level-heroes",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-teams-and-legends",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-civil-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "civil-war-to-secret-invasion-x-men-after-messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "clone-conspiracy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-champions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "contest-of-chaos",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cyclops-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daken-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "damnation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dan-slott-reading-list",
+          "sharedCount": 10,
+          "sharedIds": [
+            "48034",
+            "48035",
+            "48036",
+            "48037",
+            "48038",
+            "48039",
+            "66388",
+            "66663",
+            "66825",
+            "67304"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-by-frank-miller",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-hell-breaks-loose",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-reign-before-siege",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-past",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "days-of-future-present",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "dead-mans-hand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-blood-bond",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "deadpool-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "decimation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-doom-primer",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 24,
+          "sharedIds": [
+            "6527",
+            "6560",
+            "6627",
+            "6660",
+            "6671",
+            "6782",
+            "6793",
+            "6919",
+            "6920",
+            "6921",
+            "6507",
+            "6508",
+            "48034",
+            "48829",
+            "48830",
+            "48035",
+            "48036",
+            "48037",
+            "50435",
+            "48831",
+            "48038",
+            "48039",
+            "48832",
+            "67304"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-life",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-multiverse-of-madness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "domino-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "donny-cates-marvel-universe-reading-order-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doom-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doomwar",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doop-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "elektra-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "emma-frost-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "essential-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "eternals-before-judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "evolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "falcon-sam-wilson-captain-america-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-house-x-rise-powers-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-hulks",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fall-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-and-power-pack",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-john-byrne",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-mark-waid",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-by-ryan-north",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fantastic-four-reading-order",
+          "sharedCount": 2,
+          "sharedIds": [
+            "12044",
+            "6719"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "fantastic-four-whatever-happened",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fatal-attractions",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "fear-itself",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "franklin-richards-one-shots",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "galactus-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gambit-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "generations",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ghost-rider-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-matt-fraction",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-2021",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroic-age-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-full",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-minimal",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hickman-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "history-of-the-marvel-universe-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hope-summers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "house-of-m-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-by-peter-david",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-future-imperfect-1992",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hunt-for-xavier",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "immortal-thor-all-weather",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "imperial",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "incredible-hulk-age-of-monsters",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inferno",
+          "sharedCount": 2,
+          "sharedIds": [
+            "12044",
+            "6719"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "infinite-destinies",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-countdown-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-1998",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "inhumans-vs-x-men",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-fist-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-2020",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "iron-man-stark-roxxon-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jean-grey-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jim-starlins-cosmic-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "judgment-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "juggernaut-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kang-the-conqueror-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kingpin-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kitty-pryde-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-dawn-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-destiny-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-fall-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-house-of-x-powers-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-reign-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kravens-last-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kree-skrull-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "last-annihilation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "legion-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "loki-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magik-spotlight",
+          "sharedCount": 2,
+          "sharedIds": [
+            "12044",
+            "6719"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "magneto-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "magneto-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-1602",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-2099",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-black-panther",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-captain-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-action-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-adventures-the-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-fresh-start-avengers",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x",
+          "sharedCount": 5,
+          "sharedIds": [
+            "10534",
+            "10555",
+            "10556",
+            "10557",
+            "10558"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-01",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-02",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-03",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-04",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-05",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-06",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-07",
+          "sharedCount": 1,
+          "sharedIds": [
+            "10534"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-08",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-09",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-10",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-11",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-12",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-13",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-14",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-15",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-16",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-17",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-18",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-19",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-20",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-21",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-22",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-23",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-24",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-25",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-26",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-27",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-28",
+          "sharedCount": 4,
+          "sharedIds": [
+            "10555",
+            "10556",
+            "10557",
+            "10558"
+          ],
+          "relationship": "existing-subset"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-29",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-30",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-31",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-32",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-33",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-34",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-35",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-36",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-37",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-38",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-39",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-40",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-41",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-42",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-43",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-44",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-45",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-46",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-47",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-48",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-49",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-50",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-51",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-52",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-53",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-54",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-55",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-56",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-57",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-58",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-59",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-60",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-61",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-62",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-63",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-64",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-65",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-66",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-67",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-68",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-69",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-70",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-71",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-72",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-73",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-74",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-75",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-76",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-77",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-knights-to-planet-x-78",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-rising",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-hero-adventures",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-super-heroes-secret-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-universe-guardians-of-the-galaxy-infinite-comic",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-what-if",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvel-zombies-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-1994",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-best-phoenix-comics",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "marvels-infinity-saga-gauntlet-wars-crusade-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "maximum-security",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mc2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-agatha-all-along",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ant-man-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-age-of-ultron-2015",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-avengers-infinity-war-endgame",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-black-panther-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-brave-new-world",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-civil-war-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-first-avenger-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-america-the-winter-soldier-2014",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-captain-marvel-2019",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-daredevil-born-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-deadpool-and-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-doctor-strange-2016",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-eternals",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-fantastic-four-first-steps",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-guardians-of-the-galaxy",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2-2010",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-iron-man-3-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-moon-knight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-she-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-spider-man-brand-new-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-avengers-2012",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-the-incredible-hulk-2008",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-2011",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-ragnarok-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thor-the-dark-world-2013",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-thunderbolts",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mcu-prep-visionquest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mephisto-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-complex",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "messiah-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "midnight-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "miles-morales-spider-man-reading-order",
+          "sharedCount": 4,
+          "sharedIds": [
+            "66388",
+            "66663",
+            "66825",
+            "67304"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "miles-morales-straight-out-of-brooklyn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "minimum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mister-sinister-spotlight",
+          "sharedCount": 2,
+          "sharedIds": [
+            "12044",
+            "6719"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "modern-x-men-fast-track",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "monsters-unleashed",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-girl-and-devil-dinosaur",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-fist-of-khonshu",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "moon-knight-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-kamala-khan-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-new-mutant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "muir-island-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mutant-massacre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mysterio-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "namor-sub-mariner-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nebula-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "necrosha",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2004-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2010-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-avengers-2013-by-jonathan-hickman",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-ultimate-universe-trades",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "new-x-men-by-grant-morrison",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nick-fury-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nightcrawler-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "nova-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-galactic-storm",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "operation-zero-tolerance",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-clone-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "original-sin",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "pete-wisdom-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-covenant",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phalanx-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "phoenix-saga",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "planet-hulk-reading-order-and-greg-pak-hulk-comics-guide",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "power-pack-pack-attack-and-team-ups",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "professor-x-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "psylocke-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-by-garth-ennis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "queen-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "6527"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "realm-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reckoning-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "reed-richards-and-sue-storms-wedding",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "revolutionary-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rise-of-the-midnight-sons",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "road-to-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rocket-raccoon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "rogue-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "scarlet-witch-last-door",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "second-clone-saga",
+          "sharedCount": 5,
+          "sharedIds": [
+            "12002",
+            "68445",
+            "68446",
+            "61240",
+            "68455"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "second-coming",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-empire-event",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-invasion-essential",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-2015-event-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "secret-wars-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "setup-to-modern-timeline",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadow-king-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shadowland",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "shang-chi-master-of-kung-fu-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-dark-reign-prelude",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-of-darkness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "siege-tie-ins",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silent-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silk-cindy-moon-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-by-dan-slott",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "silver-surfer-thanos-quest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sinister-six-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sins-of-sinister",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "skrulls-before-empyre",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-geddon",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-ghost-spider",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-gwen-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-island",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-2099-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-best-of",
+          "sharedCount": 15,
+          "sharedIds": [
+            "6527",
+            "6560",
+            "6627",
+            "6660",
+            "6671",
+            "6782",
+            "6793",
+            "6804",
+            "6816",
+            "6919",
+            "6920",
+            "6921",
+            "14641",
+            "14643",
+            "14655"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "spider-man-far-from-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-identity-crisis",
+          "sharedCount": 1,
+          "sharedIds": [
+            "14718"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "spider-man-no-way-home",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-the-other",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-verse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spidey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "star-lord-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "storm-earths-mightiest",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-imperative",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+          "sharedCount": 9,
+          "sharedIds": [
+            "6527",
+            "6560",
+            "6627",
+            "6660",
+            "6671",
+            "6782",
+            "6793",
+            "6507",
+            "6508"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "the-55-best-marvel-comics-of-the-1980s",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-8-deaths-of-spider-man",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-best-marvel-cosmic-stories-of-all-time",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "23910"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "the-death-of-ms-marvel",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-defenders-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-maker-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-night-gwen-stacy-died",
+          "sharedCount": 2,
+          "sharedIds": [
+            "6507",
+            "6508"
+          ],
+          "relationship": "existing-subset"
+        },
+        {
+          "orderId": "the-ultimates-by-deniz-camp",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-unbeatable-squirrel-girl",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "the-vision-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-before-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-jason-aaron",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-by-walt-simonson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thor-the-mighty-avenger",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thunderbolts-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "time-and-time-again",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-comics-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-marvel-intro",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-2024",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-by-brian-michael-bendis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimate-spider-man-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "uncanny-avengers-before-axis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-absolute-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-before-king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "venom-reading-order",
+          "sharedCount": 1,
+          "sharedIds": [
+            "48034"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wandavision",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-kings",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "weapon-x-1991",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "white-tiger-ava-ayala",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "winter-soldier-bucky-barnes-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1982",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-1988-100",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-goes-to-hell",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wolverine-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "world-war-hulk-aftersmash",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "wraith-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-23-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-cutioners-song",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-force-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-manhunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-revelation",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-age-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-battle-of-the-atom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-curse-of-the-mutants",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-divided-we-stand",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-extermination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-manifest-destiny",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-nation-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-red-2022",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-regenesis",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-schism",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-trial-of-jean-grey",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-men-utopia",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-of-swords",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-termination",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "x-tinction-agenda",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-claremont-era",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "xmen-silver-age",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "young-avengers-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        }
+      ],
+      "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+    },
+    "sourceReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+      "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+      "rationale": "All 28 CBRO ledger source blocks verified: cached page bytes and SHA-256 match the manifest and ledger, URL pattern and status 200, retrieval dates match, and an independent re-parse of each cached page reproduces every source key sequence and totalSourcePositions. Ledger digests, resolvedVector, counts and the 4 repeats (same key and ID as their first occurrence) recompute."
+    },
+    "resolutionReview": {
+      "decision": "approved",
+      "authorityType": "stronger-model",
+      "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+      "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+      "rationale": "1,387 review-required rows checked mechanically (IDs present in cited or sibling cached provider listings with matching numbers, 8 by shipped-list reuse, event-window dates, 124 alias rows judged by hand) and sampled by hand. None rejected. Round 2: 39 rows now also cite the cached sibling page that holds their ID (hashes verified); the remaining caveat in review-report.md is the 10 source-volume-fit-overrides-app-link rows (Cable 388 to 390, Domino 289 to 291, Rogue 129 and 130, Sabretooth 194 and 195) whose ID is on an uncited sibling page, tracked under #1864."
+    },
+    "dispositions": [
+      {
+        "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
+        "relationship": "partial",
+        "sharedCount": 68,
+        "sharedIds": [
+          "6527",
+          "6560",
+          "6627",
+          "6660",
+          "6671",
+          "6782",
+          "6793",
+          "6804",
+          "6816",
+          "6919",
+          "6920",
+          "6921",
+          "6507",
+          "6508",
+          "6523",
+          "6524",
+          "6567",
+          "6568",
+          "6569",
+          "6570",
+          "6572",
+          "6719",
+          "14630",
+          "14632",
+          "14633",
+          "14634",
+          "14635",
+          "14636",
+          "14641",
+          "14643",
+          "14655",
+          "12002",
+          "14682",
+          "61240",
+          "14718",
+          "14719",
+          "14721",
+          "14722",
+          "18815",
+          "18816",
+          "18817",
+          "48521",
+          "10534",
+          "10914",
+          "10555",
+          "10556",
+          "10557",
+          "10558",
+          "48034",
+          "48829",
+          "48830",
+          "48035",
+          "48036",
+          "48037",
+          "50435",
+          "48831",
+          "48038",
+          "48039",
+          "48832",
+          "66388",
+          "66663",
+          "66825",
+          "67304",
+          "109637",
+          "109638",
+          "109639",
+          "109640",
+          "109641"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 68 of this list's 81 issues also appear in the shipped order amazing-spider-man-reading-order-modern-marvel-era (2144 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (1963) #14 (6527); The Amazing Spider-Man (1963) #17 (6560); The Amazing Spider-Man (1963) #23 (6627). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "carnage-best-of",
+        "relationship": "partial",
+        "sharedCount": 4,
+        "sharedIds": [
+          "66388",
+          "66663",
+          "66825",
+          "67304"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 4 of this list's 81 issues also appear in the shipped order carnage-best-of (55 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (2017) #797 (66388); The Amazing Spider-Man (2017) #798 (66663); The Amazing Spider-Man (2017) #799 (66825). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "carnage-spotlight",
+        "relationship": "partial",
+        "sharedCount": 4,
+        "sharedIds": [
+          "66388",
+          "66663",
+          "66825",
+          "67304"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 4 of this list's 81 issues also appear in the batch peer carnage-spotlight (258 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (2017) #797 (66388); The Amazing Spider-Man (2017) #798 (66663); The Amazing Spider-Man (2017) #799 (66825). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "dan-slott-reading-list",
+        "relationship": "partial",
+        "sharedCount": 10,
+        "sharedIds": [
+          "48034",
+          "48035",
+          "48036",
+          "48037",
+          "48038",
+          "48039",
+          "66388",
+          "66663",
+          "66825",
+          "67304"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 10 of this list's 81 issues also appear in the shipped order dan-slott-reading-list (347 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Superior Spider-Man (2013) #26 (48034); Superior Spider-Man (2013) #27 (48035); Superior Spider-Man (2013) #28 (48036). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "doctor-octopus-otto-octavius-reading-order",
+        "relationship": "partial",
+        "sharedCount": 24,
+        "sharedIds": [
+          "6527",
+          "6560",
+          "6627",
+          "6660",
+          "6671",
+          "6782",
+          "6793",
+          "6919",
+          "6920",
+          "6921",
+          "6507",
+          "6508",
+          "48034",
+          "48829",
+          "48830",
+          "48035",
+          "48036",
+          "48037",
+          "50435",
+          "48831",
+          "48038",
+          "48039",
+          "48832",
+          "67304"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 24 of this list's 81 issues also appear in the shipped order doctor-octopus-otto-octavius-reading-order (492 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (1963) #14 (6527); The Amazing Spider-Man (1963) #17 (6560); The Amazing Spider-Man (1963) #23 (6627). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "fantastic-four-reading-order",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "12044",
+          "6719"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 2 of this list's 81 issues also appear in the shipped order fantastic-four-reading-order (973 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Web of Spider-Man (1985) #47 (12044); The Amazing Spider-Man (1963) #312 (6719). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "inferno",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "12044",
+          "6719"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 2 of this list's 81 issues also appear in the shipped order inferno (39 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Web of Spider-Man (1985) #47 (12044); The Amazing Spider-Man (1963) #312 (6719). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "magik-spotlight",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "12044",
+          "6719"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 2 of this list's 81 issues also appear in the batch peer magik-spotlight (494 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Web of Spider-Man (1985) #47 (12044); The Amazing Spider-Man (1963) #312 (6719). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "marvel-knights-to-planet-x",
+        "relationship": "partial",
+        "sharedCount": 5,
+        "sharedIds": [
+          "10534",
+          "10555",
+          "10556",
+          "10557",
+          "10558"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 5 of this list's 81 issues also appear in the shipped order marvel-knights-to-planet-x (487 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Peter Parker: Spider-Man (1999) #25 (10534); Peter Parker: Spider-Man (1999) #44 (10555); Peter Parker: Spider-Man (1999) #45 (10556). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "marvel-knights-to-planet-x-07",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "10534"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 1 of this list's 81 issues also appear in the shipped order marvel-knights-to-planet-x-07 (7 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Peter Parker: Spider-Man (1999) #25 (10534). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "marvel-knights-to-planet-x-28",
+        "relationship": "existing-subset",
+        "sharedCount": 4,
+        "sharedIds": [
+          "10555",
+          "10556",
+          "10557",
+          "10558"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Existing subset, approved: every one of the 4 issues of the shipped order marvel-knights-to-planet-x-28 (4 issues) appears in this 81-issue Green Goblin spotlight, which reads that story in full as part of the character's broader path (where the source page shows it as an event card, the card is expanded from that page's own issue keys). The spotlight is broader, not a duplicate, and both keep their scope and unchanged issue identities. First shared: Peter Parker: Spider-Man (1999) #44 (10555); Peter Parker: Spider-Man (1999) #45 (10556); Peter Parker: Spider-Man (1999) #46 (10557). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "miles-morales-spider-man-reading-order",
+        "relationship": "partial",
+        "sharedCount": 4,
+        "sharedIds": [
+          "66388",
+          "66663",
+          "66825",
+          "67304"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 4 of this list's 81 issues also appear in the shipped order miles-morales-spider-man-reading-order (385 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (2017) #797 (66388); The Amazing Spider-Man (2017) #798 (66663); The Amazing Spider-Man (2017) #799 (66825). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "mister-sinister-spotlight",
+        "relationship": "partial",
+        "sharedCount": 2,
+        "sharedIds": [
+          "12044",
+          "6719"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 2 of this list's 81 issues also appear in the batch peer mister-sinister-spotlight (410 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Web of Spider-Man (1985) #47 (12044); The Amazing Spider-Man (1963) #312 (6719). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "question-of-the-week-do-you-have-a-hulk-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "6527"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 1 of this list's 81 issues also appear in the shipped order question-of-the-week-do-you-have-a-hulk-reading-order (1149 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (1963) #14 (6527). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "second-clone-saga",
+        "relationship": "partial",
+        "sharedCount": 5,
+        "sharedIds": [
+          "12002",
+          "68445",
+          "68446",
+          "61240",
+          "68455"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 5 of this list's 81 issues also appear in the shipped order second-clone-saga (141 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Web of Spider-Man (1985) #125 (12002); Green Goblin (1995) #1 (68445); Green Goblin (1995) #2 (68446). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "spider-man-best-of",
+        "relationship": "partial",
+        "sharedCount": 15,
+        "sharedIds": [
+          "6527",
+          "6560",
+          "6627",
+          "6660",
+          "6671",
+          "6782",
+          "6793",
+          "6804",
+          "6816",
+          "6919",
+          "6920",
+          "6921",
+          "14641",
+          "14643",
+          "14655"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 15 of this list's 81 issues also appear in the shipped order spider-man-best-of (233 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (1963) #14 (6527); The Amazing Spider-Man (1963) #17 (6560); The Amazing Spider-Man (1963) #23 (6627). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "spider-man-identity-crisis",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "14718"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 1 of this list's 81 issues also appear in the shipped order spider-man-identity-crisis (8 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Peter Parker, the Spectacular Spider-Man (1976) #258 (14718). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "the-25-essential-trades-to-marvel-comics-from-1961-to-2000",
+        "relationship": "partial",
+        "sharedCount": 9,
+        "sharedIds": [
+          "6527",
+          "6560",
+          "6627",
+          "6660",
+          "6671",
+          "6782",
+          "6793",
+          "6507",
+          "6508"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 9 of this list's 81 issues also appear in the shipped order the-25-essential-trades-to-marvel-comics-from-1961-to-2000 (319 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: The Amazing Spider-Man (1963) #14 (6527); The Amazing Spider-Man (1963) #17 (6560); The Amazing Spider-Man (1963) #23 (6627). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "23910"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 1 of this list's 81 issues also appear in the shipped order the-complete-marvel-reading-order-guide-x-men-onslaught-reading-order (74 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Green Goblin (1995) #12 (23910). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "the-night-gwen-stacy-died",
+        "relationship": "existing-subset",
+        "sharedCount": 2,
+        "sharedIds": [
+          "6507",
+          "6508"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Existing subset, approved: every one of the 2 issues of the shipped order the-night-gwen-stacy-died (2 issues) appears in this 81-issue Green Goblin spotlight, which reads that story in full as part of the character's broader path (where the source page shows it as an event card, the card is expanded from that page's own issue keys). The spotlight is broader, not a duplicate, and both keep their scope and unchanged issue identities. First shared: The Amazing Spider-Man (1963) #121 (6507); The Amazing Spider-Man (1963) #122 (6508). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      },
+      {
+        "orderId": "venom-reading-order",
+        "relationship": "partial",
+        "sharedCount": 1,
+        "sharedIds": [
+          "48034"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Partial, approved: 1 of this list's 81 issues also appear in the shipped order venom-reading-order (643 issues), and neither list contains the other. The shared issues are where the Green Goblin spotlight and that order read the same stories; overlap between curated reading paths is expected, and both keep their full scope and unchanged issue identities. First shared: Superior Spider-Man (2013) #26 (48034). Shared IDs and count recomputed independently from the ledger resolvedVector and the shipped payload, and identical to the report and the request.",
+        "reviewedAt": "2026-12-28T21:42:16.0559624-08:00",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "ledgerDigest": "f3c73d193e3a7f7e5995f3a009cfcc09d353119ad26a20ba3ba3135b488d1547",
+        "reportDigest": "b7b8634e769b732e3ef91cde0c19c7bbe485df20bce06449a3c36af30b5e65b5"
+      }
+    ],
+    "approvalDigest": "102b2edf72883df48d10e4579dc2901f4f95e48660297e6c0f1f4b4862c05f29"
+  }
+}

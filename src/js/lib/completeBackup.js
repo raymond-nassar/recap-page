@@ -406,7 +406,13 @@ export function prepareCompleteRestore({ backup, storage, isExclusive, draftReco
       ? 'Close other copies of Recap Page, then try again. Nothing was replaced.'
       : 'Close other Recap Page tabs, then try again. Nothing was replaced.', 'blocked');
     try { return readImage(storage, RESTORE_KEYS); }
-    catch { refuse('Saved data could not be read, so it could not be kept for recovery. Nothing was replaced.', 'storage'); }
+    catch {
+      // The journaled restore is unchanged for a library whose comic details are gone. Start fresh keeps
+      // its stored bytes aside first, and then this restore has a readable library to replace.
+      refuse(typeof storage.lost?.(READER_RESTORE_KEYS.main) === 'string'
+        ? "Your library's comic details are missing. Start fresh first, then restore this backup. Nothing was replaced."
+        : 'Saved data could not be read, so it could not be kept for recovery. Nothing was replaced.', 'storage');
+    }
   };
   const before = read();
   let owners;

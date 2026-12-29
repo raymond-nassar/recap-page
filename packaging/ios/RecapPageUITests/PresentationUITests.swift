@@ -1963,7 +1963,13 @@ final class PresentationUITests: XCTestCase {
                                 print("T03 classified a bottom-navigation-obscured hitRegion finding")
                                 return true
                             }
-                            if try self.acceptPassiveFinding(element, in: app, routeState: routeState) {
+                            if let proved = try self.acceptPassiveFindingClearOfBottomBar(
+                                element, in: app, routeState: routeState) {
+                                if proved {
+                                    print("T03 accepted proven passive-text hitRegion finding clear of the bottom bar: \(element.label)")
+                                    return true
+                                }
+                            } else if try self.acceptPassiveFinding(element, in: app, routeState: routeState) {
                                 print("T03 accepted proven passive-text hitRegion finding: \(element.label)")
                                 return true
                             }
@@ -2003,6 +2009,203 @@ final class PresentationUITests: XCTestCase {
         }
         continueAfterFailure = previousFailurePolicy
         XCTAssertEqual(unreviewedFindings, 0, "every finding without a complete passive guard proof remains a failure")
+    }
+
+    // iOS WebKit sends a tap that lands on nothing interactive to an interactive element within its
+    // tap search: 15 points on the SE, probing at most 15 points below the tap and rounding each
+    // probe to a whole point (qualifyingNodeAtViewportLocation in FrameIOS.mm, WebKit 3335f461). On
+    // the iOS 18 SE in run 52531797334 the guard tapped Search's "69 comics" at y 601.5, 8.5 points
+    // above the bar's top at 610, and WebKit opened Home from the bar, so the proof tested the bar
+    // rather than the text.
+    private static let bottomBarTapReach: CGFloat = 16
+    // The page keeps its bottom bar in view while scrolled 32 CSS pixels or less (onScroll in
+    // src/js/main.js), so a lift within that leaves the bar and its class as the audit found them.
+    private static let bottomBarStaysWithin = 32.0
+
+    /// How far a passive proof's tap must rise to leave the fixed bottom bar's tap search, or nil
+    /// when it is already clear or the text is not wholly above the bar. Text the bar covers stays
+    /// with classifyBottomNavigationOcclusion.
+    private func bottomBarTapShortfall(tapPoint: CGPoint, textFrame: CGRect, barTop: CGFloat) -> CGFloat? {
+        guard tapPoint.y.isFinite, barTop.isFinite, !textFrame.isEmpty, !textFrame.isInfinite,
+              textFrame.maxY <= barTop else { return nil }
+        let shortfall = Self.bottomBarTapReach - (barTop - tapPoint.y)
+        return shortfall > 0 ? shortfall : nil
+    }
+
+    /// The point acceptPassiveFinding would tap for this text in this sample, chosen the same way.
+    /// The guard still chooses its own point when it runs.
+    private func passiveGuardTapPoint(
+        label: String, nativeFrame: CGRect, webFrame: CGRect, state: [String: Any]
+    ) -> CGPoint? {
+        guard let proof = state["guard"] as? [String: Any],
+              let candidates = proof["candidates"] as? [[String: Any]],
+              let viewport = (proof["viewportWidth"] as? NSNumber)?.doubleValue, viewport > 0,
+              !nativeFrame.isEmpty, webFrame.contains(nativeFrame) else { return nil }
+        let scale = webFrame.width / viewport
+        var points: [CGPoint] = []
+        for candidate in candidates {
+            guard candidate["label"] as? String == label,
+                  let container = candidate["container"] as? String,
+                  container == state["view"] as? String || container == "sidebar-nav",
+                  let hitPoints = candidate["hitPoints"] as? [[String: Any]],
+                  let rect = candidate["rect"] as? [String: Any],
+                  let x = (rect["x"] as? NSNumber)?.doubleValue,
+                  let y = (rect["y"] as? NSNumber)?.doubleValue,
+                  let width = (rect["width"] as? NSNumber)?.doubleValue,
+                  let height = (rect["height"] as? NSNumber)?.doubleValue,
+                  width > 0 && height > 0 else { continue }
+            let domFrame = CGRect(x: webFrame.minX + x * scale, y: webFrame.minY + y * scale,
+                                  width: width * scale, height: height * scale)
+            guard domOwnerContainsNativeFrame(nativeFrame, ownerFrame: domFrame, allowance: 2) else { continue }
+            let inside = hitPoints.compactMap { value -> CGPoint? in
+                guard let x = (value["x"] as? NSNumber)?.doubleValue,
+                      let y = (value["y"] as? NSNumber)?.doubleValue else { return nil }
+                let point = CGPoint(x: webFrame.minX + x * scale, y: webFrame.minY + y * scale)
+                return nativeFrame.contains(point) && webFrame.contains(point) ? point : nil
+            }
+            if let point = inside.first { points.append(point) }
+        }
+        return points.count == 1 ? points[0] : nil
+    }
+
+    /// Proves a passive-text finding whose guard tap would land within the fixed bottom bar's tap
+    /// search from a scroll position clear of it, then returns the page to the top where the audit
+    /// found the text. Returns nil for every other finding, which the caller proves where it stands.
+    /// Only a page at its top is moved, because a pull past the top returns it there exactly and a
+    /// drag does not: the two slow drags in the iOS 18 SE logs of runs 50821611996 and 52531797334
+    /// scrolled 10 and 9.5 points less than their drag distance.
+    private func acceptPassiveFindingClearOfBottomBar(
+        _ element: XCUIElement, in app: XCUIApplication, routeState: [String: Any]
+    ) throws -> Bool? {
+        guard element.exists, element.elementType == .staticText else { return nil }
+        let label = element.label
+        let textFrame = element.frame
+        let webFrame = app.webViews.firstMatch.frame
+        let before = try freshPassiveState(of: app)
+        guard before["view"] as? String == routeState["view"] as? String,
+              before["href"] as? String == routeState["href"] as? String,
+              let proof = before["guard"] as? [String: Any], proof["valid"] as? Bool == true,
+              let dom = proof["dom"] as? String, !dom.isEmpty,
+              (proof["scrollY"] as? NSNumber)?.doubleValue == 0,
+              let navigation = proof["navigationOcclusions"] as? [String: Any],
+              let navigationRect = navigation["rect"] as? [String: Any],
+              let top = (navigationRect["top"] as? NSNumber)?.doubleValue, top.isFinite,
+              let viewport = (proof["viewportWidth"] as? NSNumber)?.doubleValue, viewport > 0,
+              webFrame.contains(textFrame),
+              let point = passiveGuardTapPoint(label: label, nativeFrame: textFrame, webFrame: webFrame,
+                                               state: before) else { return nil }
+        let scale: CGFloat = webFrame.width / viewport
+        let barTop: CGFloat = webFrame.minY + top * scale
+        guard let shortfall = bottomBarTapShortfall(tapPoint: point, textFrame: textFrame, barTop: barTop) else {
+            return nil
+        }
+        let scrollX = (proof["scrollX"] as? NSNumber)?.doubleValue
+        let navigationClass = (proof["navigationState"] as? [String: Any])?["className"] as? String
+        var attempts: [[String: Any]] = []
+        var cleared = false
+        var needed = shortfall
+        var scrolled = 0.0
+        for attempt in 1...3 {
+            // About 10 points of each slow drag never reach the page, so 24 more than the shortfall
+            // clears it, and the room cap keeps even a lossless drag where the page shows the bar.
+            let room = CGFloat(Self.bottomBarStaysWithin - scrolled) * scale
+            let travel = min(needed + 24, room)
+            guard travel > 0 else { break }
+            let start = app.coordinate(withNormalizedOffset: .zero)
+                .withOffset(CGVector(dx: webFrame.midX, dy: webFrame.midY))
+            start.press(forDuration: 0.1, thenDragTo: start.withOffset(CGVector(dx: 0, dy: -travel)),
+                        withVelocity: .slow, thenHoldForDuration: 0.2)
+            let frame = settledFrame(of: element)
+            let lifted = try freshPassiveState(of: app)
+            let liftedProof = lifted["guard"] as? [String: Any]
+            scrolled = (liftedProof?["scrollY"] as? NSNumber)?.doubleValue ?? scrolled
+            let liftedPoint = passiveGuardTapPoint(label: label, nativeFrame: frame,
+                                                   webFrame: app.webViews.firstMatch.frame, state: lifted)
+            let remaining = liftedPoint.map { Self.bottomBarTapReach - (barTop - $0.y) }
+            let routeKept = lifted["view"] as? String == before["view"] as? String
+                && lifted["href"] as? String == before["href"] as? String
+            let liftedClass = (liftedProof?["navigationState"] as? [String: Any])?["className"] as? String
+            let barKept = liftedClass == navigationClass
+            cleared = routeKept && barKept && (remaining ?? 1) <= 0 && frame.maxY <= barTop && element.isHittable
+            attempts.append([
+                "attempt": attempt, "travel": Double(travel), "scrollY": liftedProof?["scrollY"] ?? NSNull(),
+                "nativeFrame": NSCoder.string(for: frame),
+                "tapPoint": liftedPoint.map { NSCoder.string(for: $0) as Any } ?? NSNull(),
+                "barKept": barKept, "cleared": cleared,
+            ])
+            guard !cleared, routeKept, barKept, let more = remaining, more > 0 else { break }
+            needed = more
+        }
+        var proved = false
+        if cleared {
+            proved = try acceptPassiveFinding(element, in: app, routeState: routeState)
+        } else {
+            print("T03 passive text did not clear the bottom bar's tap search: \(attempts)")
+        }
+        let raised = try freshPassiveState(of: app)
+        let raisedY = ((raised["guard"] as? [String: Any])?["scrollY"] as? NSNumber)?.doubleValue ?? 0
+        if raisedY != 0 {
+            // Pulled past its top, the page springs back to exactly 0.
+            let pull = app.coordinate(withNormalizedOffset: .zero)
+                .withOffset(CGVector(dx: webFrame.midX, dy: webFrame.minY + webFrame.height * 0.3))
+            pull.press(forDuration: 0.1,
+                       thenDragTo: pull.withOffset(CGVector(dx: 0, dy: CGFloat(raisedY) * scale + 64)),
+                       withVelocity: .slow, thenHoldForDuration: 0.2)
+        }
+        var after = try freshPassiveState(of: app)
+        var polls = 0
+        while polls < 6, ((after["guard"] as? [String: Any])?["scrollY"] as? NSNumber)?.doubleValue != 0 {
+            after = try freshPassiveState(of: app)
+            polls += 1
+        }
+        let restoredFrame = settledFrame(of: element)
+        after = try freshPassiveState(of: app)
+        let afterProof = after["guard"] as? [String: Any]
+        let afterClass = (afterProof?["navigationState"] as? [String: Any])?["className"] as? String
+        let afterY = (afterProof?["scrollY"] as? NSNumber)?.doubleValue
+        let afterX = (afterProof?["scrollX"] as? NSNumber)?.doubleValue
+        let afterDOM = afterProof?["dom"] as? String
+        let routeRestored = after["view"] as? String == before["view"] as? String
+            && after["href"] as? String == before["href"] as? String
+        let atTop = afterY == 0 && afterX == scrollX
+        let unchanged = afterDOM == dom && afterClass == navigationClass && restoredFrame == textFrame
+        let restored = routeRestored && atTop && unchanged
+        try record("t03-bottom-bar-reach", [
+            "label": label, "nativeFrame": NSCoder.string(for: textFrame),
+            "tapPoint": NSCoder.string(for: point), "barTop": Double(barTop),
+            "shortfall": Double(shortfall), "reach": Double(Self.bottomBarTapReach),
+            "attempts": attempts, "cleared": cleared, "proved": proved, "restored": restored,
+            "restoredFrame": NSCoder.string(for: restoredFrame),
+            "afterScrollY": afterProof?["scrollY"] ?? NSNull(),
+            "afterClass": afterClass.map { $0 as Any } ?? NSNull(),
+            "domUnchanged": afterDOM == dom,
+        ])
+        XCTAssertTrue(cleared, "the passive text's guard tap clears the bottom bar's tap search before its proof")
+        if proved {
+            XCTAssertTrue(restored, "the page returns to the top where the audit found the text, unchanged")
+        }
+        return cleared && proved && restored
+    }
+
+    func testBottomBarTapReachUsesTheMeasuredSEGeometry() throws {
+        let count = CGRect(x: 29, y: 594, width: 59, height: 15)
+        XCTAssertEqual(bottomBarTapShortfall(tapPoint: CGPoint(x: 58.4, y: 601.5), textFrame: count, barTop: 610),
+                       7.5, "run 52531797334's SE count, tapped 8.5 points above the bar, rises 7.5")
+        XCTAssertNil(bottomBarTapShortfall(tapPoint: CGPoint(x: 123.4, y: 570.5),
+                                           textFrame: CGRect(x: 94, y: 563, width: 59, height: 15), barTop: 610),
+                     "main's SE count, proved 39.5 points above the bar in run 50821611996, stays where it is")
+        XCTAssertNil(bottomBarTapShortfall(tapPoint: CGPoint(x: 58.4, y: 594),
+                                           textFrame: CGRect(x: 29, y: 586.5, width: 59, height: 15), barTop: 610),
+                     "a tap 16 points above the bar is clear of a 15-point probe rounded to a whole point")
+        XCTAssertEqual(bottomBarTapShortfall(tapPoint: CGPoint(x: 58.4, y: 594.5),
+                                             textFrame: CGRect(x: 29, y: 587, width: 59, height: 15), barTop: 610),
+                       0.5, "a tap 15.5 points above the bar can still round into it")
+        XCTAssertNil(bottomBarTapShortfall(tapPoint: CGPoint(x: 195, y: 771),
+                                           textFrame: CGRect(x: 29, y: 766, width: 332, height: 10), barTop: 753),
+                     "the measured crop the bar covers stays with the occlusion classifier")
+        XCTAssertNil(bottomBarTapShortfall(tapPoint: CGPoint(x: 58.4, y: 605),
+                                           textFrame: CGRect(x: 29, y: 600, width: 59, height: 15), barTop: 610),
+                     "text the bar partly covers is not lifted")
     }
 
     func testComicPageRetainsNativeHeadingAndActionsAtBothTextSizes() throws {

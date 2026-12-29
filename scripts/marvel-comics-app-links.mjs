@@ -13,6 +13,7 @@ import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { matchExportCsv } from './lib/marvel-comics-app-export.mjs';
+import { taggedViewer } from '../src/js/lib/marvelComicsAppUrl.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const INPUT_PATH = join(ROOT, 'scripts', 'data', 'marvel-comics-app-links', 'links.json');
@@ -227,10 +228,14 @@ export function importNewCatalog(input, muInput, items, rows) {
   const newIds = new Set(items.filter((item) => validId(item.issueId) && !knownViewerIds.has(item.issueId))
     .map((item) => item.issueId));
   const findOnlyIds = new Set(items.filter((item) => item.findOnly === true).map((item) => item.issueId));
+  // A guide that lists a comic by its viewer alone already owns that viewer. Linking it to a provider
+  // number as well gave Midnight Sons: Blood Hunt #1 and seven others a second checkmark (#1601).
+  const heldViewers = new Set(items.map(taggedViewer).filter(Boolean).map(Number));
   // Match against the entire catalog before filtering: an older comic can make a new one ambiguous.
   const selection = selectLinks({ source: EXPORT_SOURCE, rows });
   if (Object.values(selection.refused).some((n) => n > 0)) throw new Error('Refusing invalid export rows');
-  const added = selection.links.filter((link) => newIds.has(link.issueId) && !findOnlyIds.has(link.issueId));
+  const added = selection.links.filter((link) => newIds.has(link.issueId) && !findOnlyIds.has(link.issueId)
+    && !heldViewers.has(Number(link.viewer)));
   const merged = added.length ? mergeExportInput(input, {
     source: EXPORT_SOURCE, generatedAt: EXPORT_PROVENANCE.receivedAt,
     rows: added.map((link) => ({

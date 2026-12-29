@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "id": "miracleman-reading-order",
+  "inventoryId": "miracleman-marvelman-comics-reading-order",
+  "sourceUrl": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+  "sourceRetrievedAt": "2026-12-29",
+  "sourceProvider": "comic-book-herald",
+  "sourceContentSha256": "2ed2ea20534e3dc628573cf1fe896b489d636b37b8cbab3e3cab33fc66e96e80",
+  "sourceBoundary": "The twelve entries under The Miracleman Graphic Novel Reading Order, in printed order, one position per issue that an entry's Collects line names. The owner left out four entries on 2026-12-29: the Omnibus, the Kimota! companion and Avengers: Armageddon, plus the original Eclipse edition of The Golden Age, for which the list follows Marvel's reprint that the page names in brackets. That leaves 36 positions: 15 exact comics and 21 metadata gaps tracked in issues #1885 and #1886.",
+  "excludedSourceReferences": [
+    "Miracleman Omnibus: an alternate collected format of Vol. 1 to 3, left out by the owner on 2026-12-29",
+    "Kimota! The Miracleman Companion: interviews, scripts and art rather than a comic issue, left out by the owner on 2026-12-29",
+    "Miracleman (1985) #17-22 and material from Total Eclipse #4: the original Eclipse edition of The Golden Age; the owner chose Marvel's reprint on 2026-12-29",
+    "Avengers: Armageddon: prose that names no issues, left out by the owner on 2026-12-29; the event has its own list"
+  ],
+  "sourceOccurrenceCount": 36,
+  "canonicalSourcePositions": true,
+  "sourceGaps": [
+    {
+      "sourcePosition": 5,
+      "sourceIssueReference": "Miracleman (2014) #5",
+      "sourceRangeReference": "Miracleman (2014) #5-10",
+      "sourceGroup": "Miracleman Vol. 2: The Red King Syndrome",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "5",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "a8a08923da0136445b05ad1f8c05a994de376609b414378c99f32699ad4c91a2"
+    },
+    {
+      "sourcePosition": 6,
+      "sourceIssueReference": "Miracleman (2014) #6",
+      "sourceRangeReference": "Miracleman (2014) #5-10",
+      "sourceGroup": "Miracleman Vol. 2: The Red King Syndrome",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "6",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "1dc25e459562f1e2e21be49af39a313dd77342f2e23cbb879d702aea42b90f55"
+    },
+    {
+      "sourcePosition": 7,
+      "sourceIssueReference": "Miracleman (2014) #7",
+      "sourceRangeReference": "Miracleman (2014) #5-10",
+      "sourceGroup": "Miracleman Vol. 2: The Red King Syndrome",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "7",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "2a8ac58a297bf3edc56150384d1a4e4166cee46b4463ce23972a1fafaff843d1"
+    },
+    {
+      "sourcePosition": 8,
+      "sourceIssueReference": "Miracleman (2014) #8",
+      "sourceRangeReference": "Miracleman (2014) #5-10",
+      "sourceGroup": "Miracleman Vol. 2: The Red King Syndrome",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "8",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "6e917ba3099fc5ab5f7677082754031db9c5f59964654241eebbe017de6df016"
+    },
+    {
+      "sourcePosition": 9,
+      "sourceIssueReference": "Miracleman (2014) #9",
+      "sourceRangeReference": "Miracleman (2014) #5-10",
+      "sourceGroup": "Miracleman Vol. 2: The Red King Syndrome",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "9",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "c0502492b911071040e402cab6055ddec6e3668703e5322326f194d75ba2aa91"
+    },
+    {
+      "sourcePosition": 10,
+      "sourceIssueReference": "Miracleman (2014) #10",
+      "sourceRangeReference": "Miracleman (2014) #5-10",
+      "sourceGroup": "Miracleman Vol. 2: The Red King Syndrome",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "10",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "295597de801b22d3546116afacc0a525ce3020758ec0a08a36363133aed17b7f"
+    },
+    {
+      "sourcePosition": 11,
+      "sourceIssueReference": "Miracleman (2014) #11",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "11",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "d6989e61d444769ebc66c754740bc44f3b35cf22ef793353a65fb0a6464731b6"
+    },
+    {
+      "sourcePosition": 13,
+      "sourceIssueReference": "Miracleman (2014) #13",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "13",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "3714ef6489068982c498f049b25a9e94ae1d31500054c514958adc305d0c36a3"
+    },
+    {
+      "sourcePosition": 14,
+      "sourceIssueReference": "Miracleman (2014) #14",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "14",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "f112cf0f002737d335e1709ff7ab59b50f258cd493e3ab86bb56f48b26392df2"
+    },
+    {
+      "sourcePosition": 15,
+      "sourceIssueReference": "Miracleman (2014) #15",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "15",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "8d43b839e2d7a1d3052be252cf7d5cdf8b13d0d0dfc7bd7af097a65b90f5d6ed"
+    },
+    {
+      "sourcePosition": 16,
+      "sourceIssueReference": "Miracleman (2014) #16",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "16",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman (2014 - 2015), series 18688, holds only #1 to #4 and #12 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18688/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "1189ba4e7f833568577658c503693c8cbee8e71507faffee62c81a62a6981eae"
+    },
+    {
+      "sourcePosition": 17,
+      "sourceIssueReference": "All-New Miracleman Annual #1",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "All-New Miracleman Annual",
+      "seriesYear": 2014,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the provider's full series index has no All-New Miracleman Annual series (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "947d3f09aba1e32e6b6cb3e5b2d850774518e11129a23ad5476633c6f311e18a"
+    },
+    {
+      "sourcePosition": 18,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham #1",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham #1-6",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Golden Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham",
+      "seriesYear": 2015,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman by Gaiman & Buckingham (2015 - 2016), series 18826, holds only #6. The page names this Marvel reprint in brackets for the Golden Age, and the owner chose it over the original Eclipse issues on 2026-12-29 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18826/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "cf1b7b15f90d301af9421c1cfbd65623451fca21ef7b85b85dcc496bc1257f11"
+    },
+    {
+      "sourcePosition": 19,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham #2",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham #1-6",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Golden Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham",
+      "seriesYear": 2015,
+      "issueNumber": "2",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman by Gaiman & Buckingham (2015 - 2016), series 18826, holds only #6. The page names this Marvel reprint in brackets for the Golden Age, and the owner chose it over the original Eclipse issues on 2026-12-29 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18826/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "53c7ae4749674995da11c515f9b9e5e6e528d705020f5c6700b76b8cb3f613b9"
+    },
+    {
+      "sourcePosition": 20,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham #3",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham #1-6",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Golden Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham",
+      "seriesYear": 2015,
+      "issueNumber": "3",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman by Gaiman & Buckingham (2015 - 2016), series 18826, holds only #6. The page names this Marvel reprint in brackets for the Golden Age, and the owner chose it over the original Eclipse issues on 2026-12-29 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18826/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "520c3636bba7e47b9f87a8648ab38a8ebda437194d43c73e9ab66b4fd8dc2620"
+    },
+    {
+      "sourcePosition": 21,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham #4",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham #1-6",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Golden Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham",
+      "seriesYear": 2015,
+      "issueNumber": "4",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman by Gaiman & Buckingham (2015 - 2016), series 18826, holds only #6. The page names this Marvel reprint in brackets for the Golden Age, and the owner chose it over the original Eclipse issues on 2026-12-29 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18826/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "ebd6efa1eb79afde804d1eda28089d32c3841c4221359b05f60bc80d45ab5556"
+    },
+    {
+      "sourcePosition": 22,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham #5",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham #1-6",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Golden Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham",
+      "seriesYear": 2015,
+      "issueNumber": "5",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman by Gaiman & Buckingham (2015 - 2016), series 18826, holds only #6. The page names this Marvel reprint in brackets for the Golden Age, and the owner chose it over the original Eclipse issues on 2026-12-29 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/18826/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "12ed2e8352535912b20c279b658cc2284374dce104c8cb3995c9436e72b1d270"
+    },
+    {
+      "sourcePosition": 24,
+      "sourceIssueReference": "Miracleman: Apocrypha #1",
+      "sourceRangeReference": "Miracleman: Apocrypha #1-3",
+      "sourceGroup": "Miracleman: Apocrypha",
+      "normalizedSeriesTitle": "Miracleman: Apocrypha",
+      "seriesYear": null,
+      "issueNumber": "1",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the provider's full series index has no Miracleman: Apocrypha series (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1886",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "159a731bb79d328fcad0aa0e10163bee86844e03c8abff0b62fdb94cbc2b840b"
+    },
+    {
+      "sourcePosition": 25,
+      "sourceIssueReference": "Miracleman: Apocrypha #2",
+      "sourceRangeReference": "Miracleman: Apocrypha #1-3",
+      "sourceGroup": "Miracleman: Apocrypha",
+      "normalizedSeriesTitle": "Miracleman: Apocrypha",
+      "seriesYear": null,
+      "issueNumber": "2",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the provider's full series index has no Miracleman: Apocrypha series (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1886",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "4e36ad4dd0f7ad9e0a2cba3ee5732cb2252a8fc14240557b7c0553329955cdc9"
+    },
+    {
+      "sourcePosition": 26,
+      "sourceIssueReference": "Miracleman: Apocrypha #3",
+      "sourceRangeReference": "Miracleman: Apocrypha #1-3",
+      "sourceGroup": "Miracleman: Apocrypha",
+      "normalizedSeriesTitle": "Miracleman: Apocrypha",
+      "seriesYear": null,
+      "issueNumber": "3",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the provider's full series index has no Miracleman: Apocrypha series (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1886",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "f1a8316d01f1e908da3c246c282749591107ae72289190109fa8c2e608d2493e"
+    },
+    {
+      "sourcePosition": 33,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #6",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "6",
+      "kind": "published-metadata-gap",
+      "status": "open",
+      "checkedAt": "2026-12-29",
+      "auditBasis": "The page prints this issue, but no metadata record matches it. Missing metadata: the complete provider listing for Miracleman by Gaiman & Buckingham: The Silver Age (2022 - 2023), series 21367, holds #1 to #5 and #7 but not #6 (2026-12-29).",
+      "evidenceSources": [
+        {
+          "kind": "guide",
+          "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "metadata-api",
+          "url": "https://marvel.emreparker.com/v1/series/21367/issues?limit=200&offset=0",
+          "retrievedAt": "2026-12-29"
+        },
+        {
+          "kind": "tracking-issue",
+          "url": "https://github.com/raymond-nassar/recap-page/issues/1885",
+          "retrievedAt": "2026-12-29"
+        }
+      ],
+      "evidenceDigest": "05c245a7850903ac6ca7e69974e2c98253576040b6170e17c1a7476506f90d9a"
+    }
+  ],
+  "expectedCount": 15,
+  "proposedManifest": {
+    "id": "miracleman-reading-order",
+    "name": "Miracleman",
+    "description": "Michael Moran remembers a forgotten magic word and becomes Miracleman again, and the hero he becomes remakes the world. The original saga comes first, then the Golden Age and the Silver Age, with Marvel's first glimpses of the character to close. Marvel's new Miracleman, David Colton, gains his powers in the 2026 event Avengers: Armageddon, which has its own list.",
+    "type": "character-run",
+    "spotlightKind": "other",
+    "depth": "partial",
+    "beginner": false,
+    "group": null,
+    "groupName": null,
+    "variant": null,
+    "sourceFile": "miracleman-reading-order.md",
+    "sourcePage": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+    "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+    "sourceLicense": null,
+    "out": "miracleman_reading_order.json",
+    "characters": [
+      "Miracleman",
+      "Michael Moran",
+      "Kid Miracleman",
+      "Young Miracleman",
+      "Miraclewoman"
+    ],
+    "keywords": [
+      "Miracleman",
+      "Marvelman",
+      "Golden Age",
+      "Silver Age",
+      "Comic Book Herald"
+    ],
+    "expect": 15,
+    "timeline": null,
+    "coverIssueId": 49601
+  },
+  "insertionAnchor": {
+    "beforeId": "moon-knight-reading-order"
+  },
+  "sourceReview": {
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+    "decision": "approved",
+    "rationale": "Recomputed, not taken from the packet: source.html (Comic Book Herald post 70452, read 2026-12-29) hashes to the recorded sourceContentSha256, and its section The Miracleman Graphic Novel Reading Order holds the twelve entries in the order the packet follows. The 36 positions are exactly the issues the Collects lines name, in printed order: Miracleman (2014) #1 to #16 with All-New Miracleman Annual #1 after #16, Miracleman by Gaiman & Buckingham #1 to #6 (the Marvel reprint the page names in brackets, owner decision mm_c=marvel_reprint), Miracleman: Apocrypha #1 to #3, Miracleman (2022) #0, The Silver Age #1 to #7, Marvel Comics (2019) #1000 and Timeless (2021) #1. The only source content left out is what the owner decided on 2026-12-29 (mm_a, mm_b, mm_c, mm_d): the Omnibus, the Kimota! companion, the Eclipse edition of The Golden Age, and Avengers: Armageddon, which names no issues; all four are recorded in excludedSourceReferences, and the approved note about Avengers: Armageddon closes the description. Each of the 15 exact rows is the only issue with that number in the complete cached provider listing (status 200, has_next false, total equal to items, response hash verified) for the named series and start year. Each of the 21 gaps is absent from its cited listing (Miracleman (2014 - 2015) 18688, Miracleman by Gaiman & Buckingham (2015 - 2016) 18826, The Silver Age 21367) or, for All-New Miracleman Annual and Miracleman: Apocrypha, from the 6,990-series provider index, which has no Apocrypha or All-New Miracleman series; each carries the guide, the provider evidence and its tracking Issue (18 under #1885, 3 under #1886), and every evidenceDigest recomputes. Nothing is invented, substituted or silently dropped; validatePacketProposal accepts the draft. Not checked: the gap Issues on GitHub (no online reads in this review) and the relationship report, which is round 2.",
+    "reviewedAt": "2026-12-29T07:17:37.7398149-08:00",
+    "reviewedDraftSha256": "dbf5fa892ab9b46bac3de93e4a3595508511fa548ec704ae871587860342c020",
+    "reviewedDraftPacketDigest": "fadb52bacbc7b1513490aee777096ba4690cd8402d6d388551389033c9ec4a69",
+    "sourceContentSha256": "2ed2ea20534e3dc628573cf1fe896b489d636b37b8cbab3e3cab33fc66e96e80"
+  },
+  "rows": [
+    {
+      "sourcePosition": 1,
+      "sourceIssueReference": "Miracleman (2014) #1",
+      "sourceRangeReference": "Miracleman (2014) #1-4",
+      "sourceGroup": "Miracleman Vol. 1: A Dream Of Flying",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "1",
+      "seriesId": 18688,
+      "candidateIssueId": 49601,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 2,
+      "sourceIssueReference": "Miracleman (2014) #2",
+      "sourceRangeReference": "Miracleman (2014) #1-4",
+      "sourceGroup": "Miracleman Vol. 1: A Dream Of Flying",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "2",
+      "seriesId": 18688,
+      "candidateIssueId": 49607,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 3,
+      "sourceIssueReference": "Miracleman (2014) #3",
+      "sourceRangeReference": "Miracleman (2014) #1-4",
+      "sourceGroup": "Miracleman Vol. 1: A Dream Of Flying",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "3",
+      "seriesId": 18688,
+      "candidateIssueId": 49611,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 4,
+      "sourceIssueReference": "Miracleman (2014) #4",
+      "sourceRangeReference": "Miracleman (2014) #1-4",
+      "sourceGroup": "Miracleman Vol. 1: A Dream Of Flying",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "4",
+      "seriesId": 18688,
+      "candidateIssueId": 49615,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 12,
+      "sourceIssueReference": "Miracleman (2014) #12",
+      "sourceRangeReference": "Miracleman (2014) #11-16, All-New Miracleman Annual #1",
+      "sourceGroup": "Miracleman Vol. 3: Olympus",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2014,
+      "issueNumber": "12",
+      "seriesId": 18688,
+      "candidateIssueId": 49632,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 23,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham #6",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham #1-6",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Golden Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham",
+      "seriesYear": 2015,
+      "issueNumber": "6",
+      "seriesId": 18826,
+      "candidateIssueId": 50331,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "Marvel's reprint, which the page names in brackets for the Golden Age. The owner chose it over the original Eclipse issues on 2026-12-29."
+    },
+    {
+      "sourcePosition": 27,
+      "sourceIssueReference": "Miracleman (2022) #0",
+      "sourceRangeReference": "Miracleman (2022) #0",
+      "sourceGroup": "Miracleman (2022) #0",
+      "normalizedSeriesTitle": "Miracleman",
+      "seriesYear": 2022,
+      "issueNumber": "0",
+      "seriesId": 34646,
+      "candidateIssueId": 101174,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The provider titles this issue Miracleman (2022) and numbers it 0."
+    },
+    {
+      "sourcePosition": 28,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "1",
+      "seriesId": 21367,
+      "candidateIssueId": 58527,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 29,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #2",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "2",
+      "seriesId": 21367,
+      "candidateIssueId": 58530,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 30,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #3",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "3",
+      "seriesId": 21367,
+      "candidateIssueId": 58533,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 31,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #4",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "4",
+      "seriesId": 21367,
+      "candidateIssueId": 58538,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 32,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #5",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "5",
+      "seriesId": 21367,
+      "candidateIssueId": 58544,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 34,
+      "sourceIssueReference": "Miracleman By Gaiman & Buckingham: The Silver Age #7",
+      "sourceRangeReference": "Miracleman By Gaiman & Buckingham: The Silver Age #1-7",
+      "sourceGroup": "Miracleman By Gaiman & Buckingham: The Silver Age",
+      "normalizedSeriesTitle": "Miracleman by Gaiman & Buckingham: The Silver Age",
+      "seriesYear": 2022,
+      "issueNumber": "7",
+      "seriesId": 21367,
+      "candidateIssueId": 59979,
+      "manualSeriesSelectionApproved": false
+    },
+    {
+      "sourcePosition": 35,
+      "sourceIssueReference": "Marvel Comics #1000",
+      "sourceRangeReference": "Marvel Comics #1000",
+      "sourceGroup": "Marvel Comics #1000",
+      "normalizedSeriesTitle": "Marvel Comics",
+      "seriesYear": 2019,
+      "issueNumber": "1000",
+      "seriesId": 27020,
+      "candidateIssueId": 75125,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The 2019 issue 1000 of Marvel Comics that the page describes, not the 1939 series."
+    },
+    {
+      "sourcePosition": 36,
+      "sourceIssueReference": "Timeless (2021) #1",
+      "sourceRangeReference": "Timeless (2021) #1",
+      "sourceGroup": "Timeless (2021) #1",
+      "normalizedSeriesTitle": "Timeless",
+      "seriesYear": 2021,
+      "issueNumber": "1",
+      "seriesId": 34231,
+      "candidateIssueId": 99309,
+      "manualSeriesSelectionApproved": false,
+      "selectionNote": "The page places this issue for its closing teaser page and says Miracleman does not appear directly."
+    }
+  ],
+  "packetDigest": "d83faa85dac01177aa0d505d92728cf909fecc4afbd264ed11e51bcddda20482"
+}

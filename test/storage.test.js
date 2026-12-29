@@ -1425,10 +1425,12 @@ test('legacy, invalid, missing and unreadable retained copies have truthful non-
   store.load();
   assert.equal(store.restoreOffer().kind, 'copy');
   assert.equal(store.restoreOffer().identical, true);
+  assert.equal(store.restoreOffer().unrestorable, undefined, 'a copy that restores is offered as before');
   for (const raw of ['opaque bytes', JSON.stringify({ schemaVersion: 99 })]) {
     storage.map.set(PRERESTORE_KEY, raw);
     assert.equal(store.restoreOffer().snapshot, raw);
     assert.match(store.restoreOffer().summary, /cannot be restored/);
+    assert.equal(store.restoreOffer().unrestorable, true);
     const before = new Map(storage.map);
     assert.equal(store.undoRestore(store.captureRestore()).ok, false);
     assert.deepEqual(storage.map, before);

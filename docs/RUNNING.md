@@ -347,6 +347,8 @@ data is retained and downloadable. **Undo last restore** is a one-shot offer in 
 After Undo or reload, **Restore saved reading-data copy** names the retained copy without inventing
 its direction. The summary describes its scope and warns about intervening edits. A change while
 confirmation is open refuses replacement; review the current data before trying again.
+A copy this version cannot restore, such as one whose comic details are missing, says only why:
+its restore button is disabled, and it can still be downloaded.
 Completion history is independent. Its saved-value/retry tools are inside troubleshooting, which
 opens when history needs attention. A malformed backup leaves its data unchanged and names the
 correct backup file to choose before technical details.

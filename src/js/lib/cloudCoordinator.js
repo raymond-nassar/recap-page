@@ -59,6 +59,7 @@ export function observeSavedWrites(storage, onWrite, keys = CAPTURE_KEYS) {
   return {
     prepare: storage.prepare,
     needsMigration: storage.needsMigration,
+    lost: storage.lost,
     get length() { return storage.length; },
     key: (index) => storage.key(index),
     getItem: (key) => storage.getItem(key),

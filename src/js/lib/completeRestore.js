@@ -483,6 +483,7 @@ export class CompleteRestore {
     this.storage = raw ? {
       prepare: raw.prepare,
       needsMigration: raw.needsMigration,
+      lost: raw.lost,
       get length() { return raw.length; },
       key: (index) => raw.key(index),
       getItem: (key) => raw.getItem(key),
