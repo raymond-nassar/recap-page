@@ -391,6 +391,16 @@ test('the compatible catalog route remains Modern Timeline', () => {
     'the region remains named only by the Timeline heading');
 });
 
+// One rule for every page header (owner, 2026-12-29): a title plus at most one short line, and no
+// colored eyebrow line above a title that already names the page.
+test('no page header puts an eyebrow above its title', () => {
+  const markup = read('src/index.html');
+  const heads = [...markup.matchAll(/<div class="head">([\s\S]*?)<h1 id="([^"]+)"/g)];
+  assert.ok(heads.length >= 10, `${heads.length} page headers found`);
+  const eyebrowed = heads.filter(([, before]) => /class="eyebrow"/.test(before)).map(([, , id]) => id);
+  assert.deepEqual(eyebrowed, []);
+});
+
 test('the library views are routable, not just the seven typed ones', () => {
   for (const { value } of LIBRARY_VIEWS) {
     assert.ok(VIEWS.includes(value), `${value} is showable but not routable`);

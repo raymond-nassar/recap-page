@@ -2234,8 +2234,8 @@
     "fp": "0c6537943c08c527",
     "head": "<script type=\"module\" src=\"./dev-faults.js\"></script>"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1835|0": {
-    "anchor": "src/index.html:1835",
+  "docs/ARCHITECTURE_REFERENCE.md|the-three-entry-points|src/index.html:1834|0": {
+    "anchor": "src/index.html:1834",
     "fp": "9f74c3a9fa356fa2",
     "head": "<script type=\"module\" src=\"./js/app.js\"></script>"
   },
@@ -6089,8 +6089,8 @@
     "fp": "42086f8a6620293c",
     "head": "description: detailsHint(issue),"
   },
-  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1492-1496|0": {
-    "anchor": "src/index.html:1492-1496",
+  "docs/DATA_PROVENANCE.md|what-the-first-hand-s-own-terms-said|src/index.html:1491-1495|0": {
+    "anchor": "src/index.html:1491-1495",
     "fp": "c8626bc672697869",
     "head": "Comic, series and creator details come from"
   },
@@ -6339,8 +6339,8 @@
     "fp": "182990f15d2fff5a",
     "head": "el('p', { class: 'sub publishing-description', text: category.description }),"
   },
-  "docs/UX_STUDY.md|as-is-journey-map#checking-progress|src/index.html:724-727|0": {
-    "anchor": "src/index.html:724-727",
+  "docs/UX_STUDY.md|as-is-journey-map#checking-progress|src/index.html:723-726|0": {
+    "anchor": "src/index.html:723-726",
     "fp": "304cd20dbf0268d7",
     "head": "<div class=\"head\"><div class=\"head-left\"><h1 id=\"progress-h\">Progress by series</h1></div></div>"
   },
@@ -6354,8 +6354,8 @@
     "fp": "7a710b85d00d41f5",
     "head": "<nav id=\"sidebar-nav\" aria-label=\"Main\">"
   },
-  "docs/UX_STUDY.md|information-architecture-review|src/index.html:660-720|0": {
-    "anchor": "src/index.html:660-720",
+  "docs/UX_STUDY.md|information-architecture-review|src/index.html:659-719|0": {
+    "anchor": "src/index.html:659-719",
     "fp": "1768140b312d2590",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
@@ -6389,13 +6389,13 @@
     "fp": "e8f1f72336930748",
     "head": "<button type=\"button\" class=\"btn btn-g has-tooltip\" id=\"btn-hero-done\" data-tooltip=\"Keyboard shortc"
   },
-  "docs/UX_STUDY.md|job-stories|src/index.html:724-727|0": {
-    "anchor": "src/index.html:724-727",
+  "docs/UX_STUDY.md|job-stories|src/index.html:723-726|0": {
+    "anchor": "src/index.html:723-726",
     "fp": "304cd20dbf0268d7",
     "head": "<div class=\"head\"><div class=\"head-left\"><h1 id=\"progress-h\">Progress by series</h1></div></div>"
   },
-  "docs/UX_STUDY.md|job-stories|src/index.html:726-730|0": {
-    "anchor": "src/index.html:726-730",
+  "docs/UX_STUDY.md|job-stories|src/index.html:725-729|0": {
+    "anchor": "src/index.html:725-729",
     "fp": "2318f8472fc086b9",
     "head": "<fieldset class=\"filters\" id=\"progress-scope\" aria-describedby=\"progress-subject\">"
   },
@@ -6469,8 +6469,8 @@
     "fp": "e4a8a4c444dd83ef",
     "head": "<!-- Shown only when saved data could not be read. Saving stays paused until the"
   },
-  "docs/UX_STUDY.md|sweep-result|src/index.html:912-917|0": {
-    "anchor": "src/index.html:912-917",
+  "docs/UX_STUDY.md|sweep-result|src/index.html:911-916|0": {
+    "anchor": "src/index.html:911-916",
     "fp": "74f08e8cc2c18652",
     "head": "<form id=\"form-catalog-search\" class=\"stack\" role=\"search\">"
   },
@@ -6584,8 +6584,8 @@
     "fp": "1cbfba0451f7bb2c",
     "head": ".row-actions { position: relative; justify-self: end; text-align: right; }"
   },
-  "docs/UX_STUDY.md|ux-a-006-status-messages-are-announced-twice|src/index.html:1049|0": {
-    "anchor": "src/index.html:1049",
+  "docs/UX_STUDY.md|ux-a-006-status-messages-are-announced-twice|src/index.html:1048|0": {
+    "anchor": "src/index.html:1048",
     "fp": "7a1f8a1e2c6321e7",
     "head": "<div id=\"search-results\" class=\"results\"></div>"
   },
@@ -6709,8 +6709,8 @@
     "fp": "5d29c07278f83e08",
     "head": "$('#btn-delete-list').addEventListener('click', async () => {"
   },
-  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1516-1527|0": {
-    "anchor": "src/index.html:1516-1527",
+  "docs/UX_STUDY.md|ux-h-004-the-advertised-keyboard-shortcut-is-doc|src/index.html:1515-1526|0": {
+    "anchor": "src/index.html:1515-1526",
     "fp": "68749cc54ae7e9c1",
     "head": "<h3>Keyboard shortcuts</h3>"
   },
@@ -6744,8 +6744,8 @@
     "fp": "4b2c34e3e004c761",
     "head": "<h3>Library</h3>"
   },
-  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/index.html:660-720|0": {
-    "anchor": "src/index.html:660-720",
+  "docs/UX_STUDY.md|ux-i-003-two-library-sub-views-from-the-adopted-|src/index.html:659-719|0": {
+    "anchor": "src/index.html:659-719",
     "fp": "1768140b312d2590",
     "head": "<section id=\"view-library\" class=\"view\" hidden aria-labelledby=\"library-h\">"
   },
