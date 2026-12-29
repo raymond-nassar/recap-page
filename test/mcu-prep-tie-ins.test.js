@@ -556,6 +556,11 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
   assert.deepEqual(links.links.filter(({ issueId }) => issueId === lastRites), [{
     issueId: lastRites, viewer: 23332, basis: 'maintainer-supplied', source: 'maintainer-issue-1821',
   }]);
+  // The owner supplied Queen in Black: Thor's viewer on 2026-12-29 after confirming the comic.
+  const queenInBlackThor = 135830;
+  assert.deepEqual(links.links.filter(({ issueId }) => issueId === queenInBlackThor), [{
+    issueId: queenInBlackThor, viewer: 36355, basis: 'maintainer-supplied', source: 'maintainer-issue-1543',
+  }]);
   // The offline refresh after the Marvel Ages and Busiek guides (5.4.0) matched 49 of their comics
   // to exact viewers from the owner's export; every one belongs to those nine new payloads.
   const marvelAgesFiles = ['age_of_apocalypse.json', 'heroes_reborn_1996_cbro.json', 'infinity_crusade.json',
@@ -622,6 +627,7 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !modernAdditionViewers.has(issueId) && !cbhPageViewers.has(issueId) && !criticPickViewers.has(issueId)
     && !spotlightAdded.has(issueId) && !blankFirstAppearance.has(issueId) && !release530Viewers.has(issueId)
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
+    && issueId !== queenInBlackThor
     && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId)
     && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId));
   assert.equal(previous.length, 17663);

@@ -4724,11 +4724,12 @@ position 17, Venom (2025) #261; position 18, Black Cat (2025) #14; and position 
 [#1548](https://github.com/raymond-nassar/recap-page/issues/1548) record them and their lookups.
 
 Position 12, listed by the owner as Thor (2026) #1, is published as QUEEN IN BLACK: THOR (2026) #1,
-issue 135830, because the Marvel Comics app lists that comic under this event in the same month.
-The identity awaits the owner's own check. The independent stronger-model review of 2026-12-28
-approved every comparison with the existing library, recorded in the
-[batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and left position 12 to the
-owner.
+issue 135830, the comic the Marvel Comics app lists under this event in the same month. The owner
+confirmed that identity on 2026-12-29 and supplied its Marvel Comics app link, viewer 36355, which
+is recorded on [#1543](https://github.com/raymond-nassar/recap-page/issues/1543#issuecomment-8189620640).
+The independent stronger-model review of 2026-12-28 approved every comparison with the existing
+library, recorded in the [batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and
+left position 12 to the owner.
 
 ## Modern Timeline lead-ups to Infinity and Secret Wars
 
