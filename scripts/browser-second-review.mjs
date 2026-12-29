@@ -1,7 +1,7 @@
 // The owner-approved second visual review, item by item, in a real browser. Each scenario measures the
 // phone layout the review approved at 393px, in light, dark and forced colors, and checks that the
 // 1280px desktop layout it was told to leave alone is unchanged. Runs on the ephemeral port.
-import { createEmptyState, createList, addIssuesToList, markRead, exportBackup } from '../src/js/lib/model.js';
+import { createEmptyState, createList, addIssuesToList, markRead, exportBackup, setDeferred } from '../src/js/lib/model.js';
 import { SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE } from '../src/js/lib/saveEducation.js';
 import { catalogCoverUrl } from '../src/js/lib/catalog.js';
 import { readFileSync } from 'node:fs';
@@ -418,6 +418,163 @@ export const secondReviewCredits = {
         t.check(`1280px ${theme}: the desktop keeps its cover column and its row of facts`,
           m.factsDisplay === 'flex' && m.facts.left >= m.art.right && m.controls.left >= m.art.right, JSON.stringify(m));
         t.check(`1280px ${theme}: focus order matches the phone`, m.order.join('|') === order, JSON.stringify([m.order, order]));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
+// Reading journey fixtures: the House of M list saved with its first comic read, as the owner's review
+// walked it, Home to the list to the comic.
+const houseOfM = JSON.parse(readFileSync(new URL('../src/data/house_of_m.json', import.meta.url), 'utf8'));
+const houseEntry = actualCatalog.lists.find((list) => list.id === 'house-of-m');
+function journeyState({ skipNext = false } = {}) {
+  let state = createList(createEmptyState(), { id: 'house-of-m', name: houseEntry.name, catalogId: 'house-of-m' });
+  state = addIssuesToList(state, 'house-of-m', houseOfM.items).state;
+  state = markRead(state, houseOfM.items[0].issueId, true, 1000);
+  if (skipNext) state = setDeferred(state, 'house-of-m', houseOfM.items[1].issueId, true);
+  return { ...state, active: 'house-of-m' };
+}
+
+
+export const readingJourney = {
+  id: 'reading-journey',
+  title: 'Reading journey: the next comic leads Home, the list and the comic without echoes, at phone and desktop',
+  async run(page, t) {
+    try {
+      for (const theme of THEMES) {
+        for (const width of [393, 1280]) {
+          const label = `${width}px ${theme}`;
+          const done = await prepare(page, { width, theme, route: 'home', state: journeyState() });
+          await page.waitForSelector('#home-continue:not([hidden]) #btn-chero-done');
+          const home = await page.evaluate(() => {
+            const rect = (node) => { if (!node || !node.getClientRects().length) return null; const r = node.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), left: Math.round(r.left), right: Math.round(r.right), width: r.width, height: r.height }; };
+            const probe = document.createElement('span');
+            probe.style.color = 'var(--text)';
+            document.body.append(probe);
+            const text = getComputedStyle(probe).color;
+            probe.remove();
+            const next = document.querySelector('#chero-next');
+            const card = document.querySelector('#home-continue');
+            const open = document.querySelector('#btn-chero-open');
+            return {
+              listSize: getComputedStyle(document.querySelector('#chero-h')).fontSize,
+              nextSize: getComputedStyle(next).fontSize, nextWeight: getComputedStyle(next).fontWeight,
+              nextColor: getComputedStyle(next).color, text, nextText: next.textContent,
+              padding: getComputedStyle(card).paddingTop,
+              read: rect(document.querySelector('#btn-chero-read')), done: rect(document.querySelector('#btn-chero-done')),
+              doneText: document.querySelector('#btn-chero-done').textContent.trim(),
+              row: rect(document.querySelector('.chero-primary-actions')),
+              openBg: getComputedStyle(open).backgroundColor, openDecoration: getComputedStyle(open).textDecorationLine,
+            };
+          });
+          t.check(`${label}: Home leads with the next comic at the subtitle size, as large as the list name, in weight 600`,
+            home.nextSize === '20px' && home.listSize === '20px' && Number(home.nextWeight) >= 600 && /^Next: /.test(home.nextText),
+            JSON.stringify(home));
+          if (theme !== 'forced') t.check(`${label}: the next comic is drawn in the page's text color`, home.nextColor === home.text, JSON.stringify([home.nextColor, home.text]));
+          t.check(`${label}: Home's button reads Mark read`, home.doneText === 'Mark read', home.doneText);
+          if (width === 393) {
+            const shared = home.read.top === home.done.top && Math.abs(home.read.width - home.done.width) <= 1
+              && home.done.right - home.read.left >= home.row.width - 1;
+            const ownRows = [home.read, home.done].every((button) => button.width >= home.row.width - 1);
+            t.check(`${label}: the Home card pads by 16px and its two buttons fill their rows, half and half or one each`,
+              home.padding === '16px' && (shared || ownRows) && home.read.height >= 48 && home.done.height >= 48,
+              JSON.stringify(home));
+            if (theme !== 'forced') {
+              t.check(`${label}: Open the list keeps its quieter link look`,
+                home.openBg === 'rgba(0, 0, 0, 0)' && home.openDecoration.includes('underline'), JSON.stringify([home.openBg, home.openDecoration]));
+            }
+          }
+
+          await page.evaluate(() => { location.hash = '#/read'; });
+          await page.waitForSelector('#view-read:not([hidden]) #hero:not([hidden]) #hero-title-link[href]');
+          const read = await page.evaluate(() => {
+            const rect = (node) => { if (!node || !node.getClientRects().length) return null; const r = node.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), left: Math.round(r.left), right: Math.round(r.right), width: r.width, height: r.height }; };
+            const link = document.querySelector('#hero-title-link');
+            const range = document.createRange();
+            range.selectNodeContents(link);
+            const lines = new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size;
+            const tiles = [...document.querySelectorAll('#shelf .tile-read')].map((button) => {
+              const r = document.createRange();
+              r.selectNodeContents(button);
+              return { width: rect(button.closest('.tile'))?.width, lines: new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size };
+            });
+            return {
+              titleSize: getComputedStyle(document.querySelector('#hero-title')).fontSize,
+              title: link.textContent, link: rect(link), lines, overflow: link.scrollWidth - link.clientWidth,
+              byHidden: document.querySelector('#hero-by').hidden, byText: document.querySelector('#hero-by').textContent,
+              doneText: document.querySelector('#btn-hero-done').textContent.trim(), tiles,
+            };
+          });
+          t.check(`${label}: the list's button reads Mark read`, read.doneText === 'Mark read', read.doneText);
+          t.check(`${label}: the list hides a series line that only repeats its heading`,
+            read.byText === 'House of M (2005)' && read.byHidden === true && read.title === 'House of M (2005) #2', JSON.stringify(read));
+          if (width === 393) {
+            t.check(`${label}: the list's next comic is a one-line title-size link with a 44px target and its number`,
+              read.titleSize === '28px' && read.lines === 1 && read.link.height >= 44 && read.overflow <= 0, JSON.stringify(read));
+          } else {
+            t.check(`${label}: Coming up gives each tile 144px and every label one line`,
+              read.tiles.length > 0 && read.tiles.every((tile) => tile.width >= 140 && tile.lines === 1), JSON.stringify(read.tiles));
+          }
+
+          await page.evaluate(() => { document.querySelector('#full > summary').click(); });
+          await page.waitForSelector('#full[open] #reading-filters .fp');
+          const full = await page.evaluate(() => {
+            const rect = (node) => { if (!node || !node.getClientRects().length) return null; const r = node.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), left: Math.round(r.left), right: Math.round(r.right), width: r.width, height: r.height }; };
+            const action = document.querySelector('#full-action');
+            return {
+              action: rect(action), actionText: action.textContent.trim(), actionHidden: action.closest('[aria-hidden="true"]') !== null,
+              actionDisplay: getComputedStyle(action).display, chev: rect(document.querySelector('#full .chev')),
+              heading: rect(document.querySelector('#full-heading')),
+              pills: [...document.querySelectorAll('#reading-filters .fp:not([hidden]) > span')].map((span) => rect(span)),
+            };
+          });
+          t.check(`${label}: the open Full Reading List says its name once, keeps Hide for a screen reader and keeps the chevron`,
+            full.action && full.action.width <= 1 && full.action.height <= 1 && /^Hide/.test(full.actionText) && !full.actionHidden
+            && full.actionDisplay !== 'none' && full.chev && full.chev.width > 0 && full.chev.top < full.heading.bottom, JSON.stringify(full));
+          t.check(`${label}: every list filter keeps a 44 by 44 target`,
+            full.pills.length > 0 && full.pills.every((pill) => pill.width >= 44 && pill.height >= 44), JSON.stringify(full.pills));
+          await page.evaluate(() => { document.querySelector('#full > summary').click(); });
+          const closed = await page.evaluate(() => ({ text: document.querySelector('#full-action').textContent.trim(), width: document.querySelector('#full-action').getBoundingClientRect().width }));
+          t.check(`${label}: the closed list still shows View all`, /^View all/.test(closed.text) && closed.width > 1, JSON.stringify(closed));
+
+          await page.evaluate(() => { document.querySelector('#hero-title-link').click(); });
+          await page.waitForFunction(() => document.querySelector('#issue-focus-h')?.textContent.trim() === 'House of M (2005) #2'
+            && !document.querySelector('#issue-focus-card').hidden);
+          const issue = await page.evaluate(() => {
+            const rect = (node) => { if (!node || !node.getClientRects().length) return null; const r = node.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), left: Math.round(r.left), right: Math.round(r.right), width: r.width, height: r.height }; };
+            const crumbs = [...document.querySelectorAll('#view-issue .breadcrumb a')].filter((a) => a.getClientRects().length).map((a) => a.textContent.trim());
+            const context = document.querySelector('#issue-focus-context');
+            return {
+              crumbs, contextText: context.textContent.trim(), contextHidden: context.hidden,
+              byHidden: document.querySelector('#issue-focus-by').hidden,
+              art: rect(document.querySelector('#issue-focus-card .hero-in > .art')), facts: rect(document.querySelector('#issue-focus-facts')),
+              open: rect(document.querySelector('#btn-issue-read')),
+              mark: rect(document.querySelector('#btn-issue-mark-read')), note: rect(document.querySelector('#btn-issue-note')),
+              rating: rect(document.querySelector('#issue-rating-root:not([hidden]) .rating-trigger')),
+              row: rect(document.querySelector('.issue-actions')),
+            };
+          });
+          t.check(`${label}: the comic hides the list name the visible breadcrumb already links to`,
+            issue.crumbs.includes(houseEntry.name) && issue.contextText === houseEntry.name && issue.contextHidden, JSON.stringify(issue));
+          t.check(`${label}: the comic hides a series line that only repeats its heading`, issue.byHidden === true, JSON.stringify(issue));
+          if (width === 393) {
+            t.check(`${label}: with the series line gone the credits start level with the cover`,
+              issue.facts.left >= issue.art.right && Math.abs(issue.facts.top - issue.art.top) <= 1, JSON.stringify([issue.art, issue.facts]));
+            t.check(`${label}: Mark read and Add note share the row below the open button half and half, 48px tall`,
+              issue.mark.top === issue.note.top && issue.mark.top >= issue.open.bottom && Math.abs(issue.mark.width - issue.note.width) <= 1
+              && issue.note.right - issue.mark.left >= issue.row.width - 1 && issue.mark.height >= 48 && issue.note.height >= 48,
+              JSON.stringify(issue));
+            if (issue.rating) t.check(`${label}: the rating stays on its own row`, issue.rating.top >= issue.mark.bottom, JSON.stringify(issue.rating));
+          }
+          await done();
+        }
+        const done = await prepare(page, { theme, route: `issue/${houseOfM.items[1].issueId}?list=house-of-m`, state: journeyState({ skipNext: true }) });
+        await page.waitForFunction(() => /Skipped/.test(document.querySelector('#issue-focus-context')?.textContent ?? ''));
+        const skipped = await page.evaluate(() => ({ hidden: document.querySelector('#issue-focus-context').hidden, text: document.querySelector('#issue-focus-context').textContent }));
+        t.check(`393px ${theme}: a skipped comic keeps its context line, which says more than the breadcrumb`, skipped.hidden === false, JSON.stringify(skipped));
         await done();
       }
     } finally {

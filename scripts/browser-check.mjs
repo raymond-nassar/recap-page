@@ -18226,7 +18226,10 @@ SCENARIOS.push({
       return {
         read: box('#btn-issue-read'), mark: box('#btn-issue-mark-read'), note: box('#btn-issue-note'),
         rate: box('#issue-rating-trigger'), row: box('#issue-focus-card .issue-actions'),
-        art: box('#issue-focus-card .art'), byline: box('#issue-focus-by'),
+        art: box('#issue-focus-card .art'),
+        // Reading journey #2 hides a byline that only repeats the heading, so the text column starts
+        // with whichever of its lines is drawn first.
+        byline: [...document.querySelectorAll('#issue-focus-card .hero-body > *')].map((node) => node.id && box(`#${node.id}`)).find(Boolean) ?? null,
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       };
     });
@@ -18236,7 +18239,7 @@ SCENARIOS.push({
       commands.every(Boolean)
       && Math.max(...commands.map((box) => box.top)) < Math.min(...commands.map((box) => box.bottom))
       && commands.every((box, index) => index === 0 || box.left >= commands[index - 1].right), JSON.stringify(wide));
-    t.check('the row tops the text column beside the cover, above the byline',
+    t.check('the row tops the text column beside the cover, above the first line of text',
       Boolean(wide.row && wide.art && wide.byline) && wide.row.left >= wide.art.right
       && Math.abs(wide.row.top - wide.art.top) <= 2 && wide.byline.top >= wide.row.bottom,
       JSON.stringify({ row: wide.row, art: wide.art, byline: wide.byline }));
@@ -25549,7 +25552,7 @@ const progressGlance = await import('./browser-progress-glance.mjs');
 SCENARIOS.push(progressGlance.progressGlance);
 MUTATIONS.push(...progressGlance.progressGlanceMutations);
 const secondReview = await import('./browser-second-review.mjs');
-SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview, secondReview.secondReviewGuides, secondReview.secondReviewCredits);
+SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview, secondReview.secondReviewGuides, secondReview.secondReviewCredits, secondReview.readingJourney);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);

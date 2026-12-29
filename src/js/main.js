@@ -2031,6 +2031,23 @@ function showView(next, {
 }
 
 function renderBreadcrumbs() {
+  paintBreadcrumbs();
+  hideEchoedIssueContext();
+}
+
+// Reading journey #2 (owner, 2026-12-28): arriving from a list, the line under the comic's heading
+// only repeated the list name the breadcrumb already links to. It is hidden only while that same link
+// is drawn, so a phone breadcrumb showing just Back, a direct visit, a collected-in edition or the
+// skipped note keeps the line.
+function hideEchoedIssueContext() {
+  const context = $('#issue-focus-context');
+  if (!context) return;
+  const text = context.textContent.trim();
+  context.hidden = view === 'issue' && !!text && [...document.querySelectorAll('#view-issue .breadcrumb a')]
+    .some((link) => link.textContent.trim() === text && link.getClientRects().length > 0);
+}
+
+function paintBreadcrumbs() {
   const section = $(`#view-${view}`);
   for (const breadcrumb of document.querySelectorAll('.breadcrumb')) {
     if (!section?.contains(breadcrumb)) breadcrumb.remove();

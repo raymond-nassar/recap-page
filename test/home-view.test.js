@@ -113,7 +113,7 @@ function harness({
     continueSeries: node(),
     continueNumber: node(),
     continueRead: node({ text: 'Open in Marvel app' }),
-    continueDone: node({ text: 'Mark read and go next' }),
+    continueDone: node({ text: 'Mark read' }),
     continueOpen: node({ text: 'Open Reading List' }),
     continueDeferred: node(),
     yoursSection: node(),
@@ -786,7 +786,7 @@ test('UX-41 Home\'s Done follows Read as a secondary command, named as the hero\
   const row = card.match(/<div class="cta" id="chero-actions">([\s\S]*?)<\/div>/)?.[1] ?? '';
   const buttons = [...row.matchAll(/<button([^>]*)>([^<]*)<\/button>/g)]
     .map(([, attributes, label]) => ({ attributes, label: label.trim() }));
-  assert.deepEqual(buttons.slice(0, 2).map(({ label }) => label), ['Open in Marvel app', 'Mark read and go next'], 'Done sits directly after Read');
+  assert.deepEqual(buttons.slice(0, 2).map(({ label }) => label), ['Open in Marvel app', 'Mark read'], 'Done sits directly after Read');
   const [read, done] = buttons;
   assert.match(read.attributes, /class="btn"/, 'Read stays the primary command');
   assert.equal(buttons.filter(({ attributes }) => /class="btn"/.test(attributes)).length, 1, 'and the only one');

@@ -96,7 +96,7 @@ its queue and two rolling windows at `src/js/lib/limiter.js:11-20`, so separate 
 independent budgets. Save education state is instance-owned too.
 
 **Changing the API base replaces the client and cache.** The replacement goes to the Hydrator at
-`src/js/main.js:2770-2772`. The Store stays in place, as does the rate limiter: its budget belongs to the reader's
+`src/js/main.js:2787-2789`. The Store stays in place, as does the rate limiter: its budget belongs to the reader's
 connection, not the configured service.
 
 **The app supplies one limiter and cache.** `MarvelApi` can construct its own at `src/js/api.js:70-71`,
@@ -192,7 +192,7 @@ flowchart TD
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
 at `scripts/vendor-orders.mjs:1105-1227`. Runtime shares the same-origin catalog load and permits
-an explicit retry at `src/js/main.js:2396-2418`, independently of the metadata service.
+an explicit retry at `src/js/main.js:2413-2435`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics
 from the API into a read-only preview. Issue, series, and creator results share an in-memory selection;
@@ -267,7 +267,7 @@ sequenceDiagram
     end
 ```
 
-**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1423-1441` passes
+**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1424-1442` passes
 a function to the Store. That transform returns new state without side effects at
 `src/js/lib/model.js:874-876`. The write, result, and notification are handled together at
 `src/js/storage.js:816-843`.
@@ -279,26 +279,26 @@ Announcements at `src/js/main.js:377-378` depend on save success, so a screen re
 **Failed writes repaint too.** The callback receives the previous state and failure reason.
 The UI restores the row and shows a notice rather than making an unsaved change look saved.
 
-**Undo after Mark read and go next reverses one saved mark, and only while nothing it depends on has changed.** It is
-offered only after the mark is saved. The next **Mark read and go next**, a change of view, and ten seconds
+**Undo after Mark read reverses one saved mark, and only while nothing it depends on has changed.** It is
+offered only after the mark is saved. The next **Mark read**, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
-comic's read timestamp and the list's queue, at `src/js/views/reading.js:1785-1799`. The first
+comic's read timestamp and the list's queue, at `src/js/views/reading.js:1786-1800`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
-about the offer is saved. Home's Continue reading has **Mark read and go next** for the list its card shows,
+about the offer is saved. Home's Continue reading has **Mark read** for the list its card shows,
 and it shares the same single offer: the result goes under the card's commands, and that offer
-stands only while Home is the view, so leaving Home or using **Mark read and go next** in the reading view ends it.
+stands only while Home is the view, so leaving Home or using **Mark read** in the reading view ends it.
 
 **Refreshing shared state does not mean rebuilding every view.** The callback runs the shared
-refresh fan-out at `src/js/main.js:3620-3649`, including the rail, reading view, Home, Library hub
+refresh fan-out at `src/js/main.js:3637-3666`, including the rail, reading view, Home, Library hub
 and detail, Progress, API queue, Add destination, blocked state, breadcrumbs and route
 synchronization. Catalog and generated publishing panels render when their routes need them. Inside
 the reading view, each row is compared against a cache key built from the whole item and its node is
 reused when nothing changed, while the full order is skipped entirely when its container is closed.
 Focus is captured before a rebuild and restored by identity afterwards, at
-`src/js/views/reading.js:948`, which is what keeps the keyboard where the reader left it. The row list is
+`src/js/views/reading.js:949`, which is what keeps the keyboard where the reader left it. The row list is
 committed by moving nodes rather than replacing the container, at
 `src/js/views/reading.js:55-63`.
 
@@ -871,7 +871,7 @@ change.
 
 **The transport.** Below the protocol is one transport per page, the only way the engine reaches a
 provider, and no token ever crosses it. It is installed through one registration point in the page's
-wiring, at `src/js/main.js:2923`: the Windows host's fetch transport, or the bridge the Android app or
+wiring, at `src/js/main.js:2940`: the Windows host's fetch transport, or the bridge the Android app or
 the iOS app (#949) supplies. Its four operations act on the app's own area of one account, and each
 names the connection the page's consent was for:
 
@@ -1051,8 +1051,8 @@ page. Since #1603 the whole Timeline offers no path chooser: a path is followed 
 a return from one of its stops, and following one narrows the Timeline to that path's stops in the
 path's own order, each led by the reading the path names, at
 `src/js/views/catalog.js:128-140`. The controller gives the catalog view the control's elements and
-its history effects rather than those concrete owners, at `src/js/main.js:4659-4668` and
-`src/js/main.js:4697-4698`. The followed id lives only in the validated `path` query of the
+its history effects rather than those concrete owners, at `src/js/main.js:4676-4685` and
+`src/js/main.js:4714-4715`. The followed id lives only in the validated `path` query of the
 Timeline's hash route, not in saved reader state, at `src/js/lib/route.js:339-341`. The retired
 page's addresses parse to the Timeline following the path they name, with the first path as the
 page's own fallback, at `src/js/lib/route.js:395-401`.
@@ -1070,14 +1070,14 @@ unread or deferred comics never finish one. Each stop is counted and drawn by th
 whose catalog id exactly matches the stop, then the first imported sibling in catalog order, then
 the reading the path names, at `src/js/views/catalog.js:51-67` and `src/js/views/catalog.js:104-126`. The
 place and the path's own progress are repainted in place by the Timeline's position-only refresh,
-which every Store-driven render calls at `src/js/main.js:3631`, preserving the way back, the stops
+which every Store-driven render calls at `src/js/main.js:3648`, preserving the way back, the stops
 and their DOM identities.
 
 Each stop is the Timeline's own card, with its Preview and its Add or Open. A followed path keeps the
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
 **You are here**, at `src/js/views/catalog.js:537-561`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
-any selection has settled, while its source address is retained, at `src/js/main.js:4397-4416`. After Back renders that path,
+any selection has settled, while its source address is retained, at `src/js/main.js:4414-4433`. After Back renders that path,
 focus returns to the control and brings it into view at `src/js/views/catalog.js:563-574`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
@@ -1086,7 +1086,7 @@ Catalog shelves, Preview and generated publishing pages share one constructed pr
 contract for individually titled cards, exact-list inspection and source attribution.
 That internal module imports neither the controller nor another concrete view; the controller injects
 navigation, imports, Store effects and publishing-page orchestration at
-`src/js/main.js:4418-4795`.
+`src/js/main.js:4435-4812`.
 
 Closing an unchanged Preview leaves its source cards and focus intact. A changed library refreshes
 the source, including an Add that finishes after dismissal. Each refresh belongs to its specific
@@ -1113,8 +1113,8 @@ The shared presentation contract removes the previous positional state and paint
 current label, hidden message, completion state or unavailable message at
 `src/js/views/shared/catalog-presentation.js:391-456`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
-`src/js/main.js:4645-4699`, while the existing Store-driven render path calls the position-only
-refresh at `src/js/main.js:3620-3649`. That refresh leaves cards, controls, focus and scroll
+`src/js/main.js:4662-4716`, while the existing Store-driven render path calls the position-only
+refresh at `src/js/main.js:3637-3666`. That refresh leaves cards, controls, focus and scroll
 intact across same-tab and cross-tab state changes.
 
 ## Universes are a reviewed catalog projection
@@ -1348,9 +1348,9 @@ The control uses the existing hash-history position and scroll restoration. Andr
 iPhone and iPad rely on that Back control, with no edge-swipe gesture. Neither changes the storage origin or
 saved data.
 
-At 620px and below, Home's Continue card puts its cover above **Open in Marvel app** and **Mark read and go next**, with the remaining actions
+At 620px and below, Home's Continue card puts its cover above **Open in Marvel app** and **Mark read**, with the remaining actions
 as wrapping links. Wider screens, phones in landscape included, keep the cover beside the buttons.
-Action notices give their message a complete row above wrapping actions. The phone **Mark read and go next** notice bounds
+Action notices give their message a complete row above wrapping actions. The phone **Mark read** notice bounds
 its scrollable message to 30% of the content height above the bottom bar, keeping Undo visible; an
 overflowing message becomes keyboard-focusable without changing its announcement.
 

@@ -992,6 +992,13 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 
 .eyebrow { font-size: var(--t-caption); color: var(--accent-text); font-weight: 600; margin: 0; }
 .hero h2 { font-size: var(--t-title-lg); line-height: 1.1; margin: var(--space-4) 0 var(--space-3); letter-spacing: -.028em; font-weight: 600; text-wrap: balance; }
+/* Reading journey #1: on a phone the list's next comic was an oversized headline that broke "House of
+   M (2005) #2" over two lines. The title size fits it on one, the link keeps a 44px target as it
+   wraps, and nothing truncates, so the issue number is always shown. */
+@media (max-width: 700px) {
+  #hero-title { font-size: var(--t-title); margin-bottom: var(--space-5); }
+  #hero-title-link { display: inline-flex; align-items: center; min-height: var(--target); max-width: 100%; }
+}
 .issue-focus { margin-top: var(--space-6); }
 .issue-focus-note {
   max-width: 58ch; margin: 0 0 var(--space-6); padding: var(--space-5) var(--space-5);
@@ -1069,6 +1076,18 @@ body.nocovers .fallback, .fallback.show { display: flex; }
   .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-facts {
     grid-column: 2; grid-row: 3; display: grid; gap: var(--space-4); margin: 0;
   }
+  /* With the series line hidden as an echo of the heading, the credits take its place at the top. */
+  .issue-focus .hero-in:has(> .art:not([hidden])):has(#issue-focus-facts:not(:empty)):not(:has(#issue-focus-desc:not([hidden]))) .hero-body > #issue-focus-by[hidden] + * + #issue-focus-facts {
+    grid-row: 2 / span 2;
+  }
+}
+/* Reading journey #3 (owner, 2026-12-28): on a phone Mark read and Add note bunched at the left under
+   the full-width open button. They now share that row half and half, wrapping to a row each when a
+   label grows, and the rating stays on its own row. */
+@media (max-width: 700px) {
+  .issue-actions :is(#btn-issue-mark-read, #btn-issue-note) {
+    flex: 1 1 calc(50% - var(--space-5) / 2); min-width: fit-content; min-height: var(--target-touch); justify-content: center;
+  }
 }
 .byline { color: var(--dim); margin: 0 0 var(--space-6); font-size: var(--t-body); }
 .desc { color: var(--dim); font-size: var(--t-body); margin: 0 0 var(--space-6); max-width: 58ch; }
@@ -1144,6 +1163,12 @@ kbd { font: inherit; font-size: var(--t-caption); border: var(--stroke-1) solid 
 }
 .tile img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-md); border: var(--stroke-1) solid var(--line); display: block; }
 body.nocovers .tile img, .tile img[hidden] { display: none; }
+/* Reading journey #4 (owner, 2026-12-28): at 1280px every Coming up button wrapped its label beside
+   unused room. Wide screens give each tile 144px rather than 112px, inside the same cap and gap, which
+   measured 124 to 147px a tile with every label on one line. */
+@media (min-width: 1100px) {
+  #shelf { grid-template-columns: repeat(auto-fill, minmax(144px, 1fr)); }
+}
 .tile .tf {
   display: none; width: 100%; aspect-ratio: 2/3; border-radius: var(--radius-md);
   border: var(--stroke-1) solid var(--line-2); padding: var(--space-4);
@@ -1200,6 +1225,16 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
   border-color: var(--accent-text);
 }
 .fp input:focus-visible + span { outline: var(--focus-width) solid var(--blue); outline-offset: var(--focus-offset); }
+/* Reading journey #5 (owner, 2026-12-28): the open Full Reading List said its own name twice, once as
+   the heading and again as "Hide full Reading List". Open, the second is hidden from sight only, so a
+   screen reader still hears it and the chevron still turns; closed, "View all" stays. The list's
+   filter pills keep a 44px target each. */
+#full[open] #full-heading { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+#full[open] #full-action {
+  position: absolute; width: 1px; height: 1px; margin: calc(-1 * var(--space-1) / 2);
+  padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+:where(#reading-filters) .fp > span { display: inline-flex; align-items: center; justify-content: center; min-width: var(--target); min-height: var(--target); }
 .spotlight-controls { display: flex; align-items: center; gap: var(--space-5); flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
 .spotlight-controls .filters { margin: 0; min-width: 0; }
 .spotlight-filters { justify-content: flex-end; }
@@ -2300,6 +2335,28 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 #chero-bar { margin-bottom: var(--space-2); }
 .chero-next { color: var(--muted); font-size: var(--t-body); margin: var(--space-1) 0 var(--space-6); }
 .chero-next b { color: var(--text); font-weight: 600; }
+/* Reading journey #1 (owner, 2026-12-28): the next comic read like a footnote under an oversized list
+   name. In a card with a comic to continue, the list name steps down to the subtitle size and the next
+   comic rises to meet it in the page's own text color, so the comic is what the card leads with. */
+#home-continue:not(.continue-empty) #chero-h { font-size: var(--t-subtitle); line-height: 1.25; text-wrap: balance; }
+#home-continue:not(.continue-empty) #chero-next { margin-block: var(--space-5) var(--space-6); }
+#home-continue:has(#btn-chero-done:not([hidden])) #chero-next {
+  font-size: var(--t-subtitle); font-weight: 600; line-height: 1.3; color: var(--text); text-wrap: balance;
+}
+/* Once nothing is next, the card's sentence is a status rather than a comic, so it keeps the quiet body
+   style. It keeps the room one line of the comic took, because Mark read on the last comic must not move
+   the commands under the reader's finger: at 390px the sentence wrapped to two subtitle lines and
+   pushed them 26px down. */
+#home-continue:not(.continue-empty):has(#btn-chero-done[hidden]) #chero-next { min-height: calc(var(--t-subtitle) * 1.3); }
+/* On a phone the two primary buttons formed a staircase of unequal widths. They now share the row
+   half and half, or each fill a row of its own when a label needs more, and Open the list keeps its
+   quieter link look. */
+@media (max-width: 620px) {
+  #home-continue:not(.continue-empty) { padding: var(--space-6); }
+  .chero-primary-actions { gap: var(--space-5); }
+  .chero-primary-actions > .btn { flex: 1 1 calc(50% - var(--space-5) / 2); min-width: fit-content; min-height: var(--target-touch); }
+  .chero-primary-actions > #btn-chero-read { padding-block: var(--space-5); }
+}
 
 /* The fill is a width, and the count beneath it repeats the same numbers as text, so the
    bar is never the only way to read the progress. */

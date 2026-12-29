@@ -252,7 +252,7 @@ test('reading groups Read and Done together, with comic details and infrequent a
   for (const id of ['btn-chero-read', 'btn-hero-read', 'btn-issue-read']) {
     assert.match(html, new RegExp(`<button\\b[^>]*id="${id}"[^>]*>\\s*Open in Marvel app\\s*<\\/button>`), id);
   }
-  assert.match(primary, /id="btn-hero-done"[^>]*>\s*Mark read and go next\s*<\/button>/);
+  assert.match(primary, /id="btn-hero-done"[^>]*>\s*Mark read\s*<\/button>/);
   assert.match(primary, /data-tooltip="Keyboard shortcut: D"/);
   assert.match(primary, /aria-keyshortcuts="d"/);
   assert.doesNotMatch(reading, /hero-reader-temporary|Temporary reader link/i);
