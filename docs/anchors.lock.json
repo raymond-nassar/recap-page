@@ -6419,10 +6419,10 @@
     "fp": "24b19dfd5a6977eb",
     "head": "detailsBadge(el, item),"
   },
-  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:446-449|0": {
-    "anchor": "src/js/views/reading.js:446-449",
-    "fp": "828b3fbcd214b573",
-    "head": "if (stray.length) {"
+  "docs/UX_STUDY.md|keyboard|src/js/views/reading.js:450-453|0": {
+    "anchor": "src/js/views/reading.js:450-453",
+    "fp": "94990e1841fd1e69",
+    "head": "$('#reading-filters').append(...READING_FILTERS.map((option) => el('label', { class: 'fp' }, ["
   },
   "docs/UX_STUDY.md|keyboard|src/styles.css:1214|0": {
     "anchor": "src/styles.css:1214",
