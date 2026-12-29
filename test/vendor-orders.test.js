@@ -97,6 +97,9 @@ function writeFixture(rootPath) {
   // picked list the catalog lacks refuses the run by design.
   writeFileSync(path.join(rootPath, 'scripts', 'data', 'critic-picks.json'),
     JSON.stringify({ pages: {}, lists: {} }));
+  // The character pages record refuses a list the catalog lacks for the same reason.
+  writeFileSync(path.join(rootPath, 'scripts', 'data', 'character-pages.json'),
+    JSON.stringify({ lists: {} }));
   writeFileSync(path.join(rootPath, 'package.json'), '{"type":"module"}\n');
   const data = path.join(rootPath, 'src', 'data');
   const orders = path.join(data, 'orders');

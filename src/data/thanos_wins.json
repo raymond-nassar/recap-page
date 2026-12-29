@@ -1,0 +1,190 @@
+{
+  "id": "thanos-wins",
+  "name": "Thanos Wins",
+  "description": "Thanos is taken to a future where he has already won, and meets the older version of himself who did it.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:42:03.950Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61709,
+      "title": "Thanos (2016) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/61709/thanos_2016_13",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46315,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5a0c68d009e35",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Lim",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61710,
+      "title": "Thanos (2016) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/61710/thanos_2016_14",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-12-27T00:00:00+0000",
+      "mu": "2018-07-02T00:00:00+0000",
+      "digitalId": 46662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/5a31a389eb9a7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61711,
+      "title": "Thanos (2016) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/61711/thanos_2016_15",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2018-01-24T00:00:00+0000",
+      "mu": "2018-07-30T00:00:00+0000",
+      "digitalId": 47025,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/5a6111deb8b7c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61712,
+      "title": "Thanos (2016) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/61712/thanos_2016_16",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2018-02-28T00:00:00+0000",
+      "mu": "2018-09-03T00:00:00+0000",
+      "digitalId": 47281,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5a8de8a2211af",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66560,
+      "title": "Thanos (2016) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/66560/thanos_2016_17",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2018-03-21T00:00:00+0000",
+      "mu": "2018-09-24T00:00:00+0000",
+      "digitalId": 47597,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5aa9609b6ef2d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66797,
+      "title": "Thanos (2016) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/66797/thanos_2016_18",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2018-04-11T00:00:00+0000",
+      "mu": "2018-10-15T00:00:00+0000",
+      "digitalId": 47734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5ac5243e8ee80",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Geoff Shaw",
+          "role": "penciler"
+        },
+        {
+          "name": "Donny Cates",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

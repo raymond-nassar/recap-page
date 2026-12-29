@@ -11,6 +11,8 @@ import { copyUniverseListFields, universeListProblems } from './universeSchema.j
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
 import { readElsewherePart, relatedGuidePart, sectionalCatalogGroups } from './sectionalGuide.js';
+import { hostDividerPart } from './hostDividers.js';
+import { characterPagesOf } from './characterPages.js';
 import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
@@ -286,6 +288,17 @@ function normalizeEntry(raw, invalid = () => {}) {
       invalid(id, 'relatedGuides');
     }
   }
+  // Dividers are optional in the same way: a malformed record costs only the dividers.
+  let hostDividers = null;
+  if (raw.hostDividers !== undefined) {
+    try {
+      hostDividers = hostDividerPart(raw.hostDividers);
+      if (hostDividers.issueIds.length !== count) throw new Error('mismatched comics');
+    } catch {
+      hostDividers = null;
+      invalid(id, 'hostDividers');
+    }
+  }
 
   return {
     id,
@@ -323,6 +336,7 @@ function normalizeEntry(raw, invalid = () => {}) {
     ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
     ...(recommendedByEntries(raw.recommendedBy).length
       ? { recommendedBy: recommendedByEntries(raw.recommendedBy) } : {}),
+    ...(characterPagesOf(raw).length ? { characterPages: characterPagesOf(raw) } : {}),
     ...(Object.hasOwn(raw, 'sourceCredits') ? { sourceCredits: copySourceCredits(raw.sourceCredits) } : {}),
     ...(Object.hasOwn(raw, 'readingNote') ? { readingNote: raw.readingNote } : {}),
     sourceSection: str(raw.sourceSection),
@@ -353,6 +367,7 @@ function normalizeEntry(raw, invalid = () => {}) {
     timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
     ...(readElsewhere ? { readElsewherePart: readElsewhere } : {}),
     ...(relatedGuide ? { relatedGuidePart: relatedGuide } : {}),
+    ...(hostDividers ? { hostDividerPart: hostDividers } : {}),
   };
 }
 

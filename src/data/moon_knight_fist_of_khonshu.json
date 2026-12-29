@@ -5,13 +5,75 @@
   "source": "https://github.com/raymond-nassar/recap-page/issues/1703",
   "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
   "sourceLicense": null,
-  "generatedAt": "2026-12-02T20:35:01.346Z",
+  "generatedAt": "2026-12-29T17:44:53.522Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 5,
+  "count": 15,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
   "items": [
+    {
+      "issueId": 113023,
+      "title": "Vengeance of the Moon Knight (2024) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/113023/vengeance_of_the_moon_knight_2024_8",
+      "seriesId": 38821,
+      "seriesName": "Vengeance of the Moon Knight (2024 - Present)",
+      "onSale": "2024-08-14T00:00:00+0000",
+      "mu": "2024-08-07T00:00:00+0000",
+      "digitalId": 68018,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/66bb71a65e6c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 113024,
+      "title": "Vengeance of the Moon Knight (2024) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/113024/vengeance_of_the_moon_knight_2024_9",
+      "seriesId": 38821,
+      "seriesName": "Vengeance of the Moon Knight (2024 - Present)",
+      "onSale": "2024-09-11T00:00:00+0000",
+      "mu": "2024-08-29T00:00:00+0000",
+      "digitalId": 68527,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/66d081ec41763",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
     {
       "issueId": 115539,
       "title": "Moon Knight: Fist of Khonshu (2024) #1",
@@ -155,6 +217,250 @@
       "creators": [
         {
           "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115544,
+      "title": "Moon Knight: Fist of Khonshu (2024) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/115544/moon_knight_fist_of_khonshu_2024_6",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-03-05T00:00:00+0000",
+      "mu": "2025-02-20T00:00:00+0000",
+      "digitalId": 71514,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/67b74aeaaf00b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Domenico Carbone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115545,
+      "title": "Moon Knight: Fist of Khonshu (2024) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/115545/moon_knight_fist_of_khonshu_2024_7",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-04-02T00:00:00+0000",
+      "mu": "2025-03-18T00:00:00+0000",
+      "digitalId": 72713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/67d9a067c0995",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Domenico Carbone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115546,
+      "title": "Moon Knight: Fist of Khonshu (2024) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/115546/moon_knight_fist_of_khonshu_2024_8",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-05-21T00:00:00+0000",
+      "mu": "2025-05-08T00:00:00+0000",
+      "digitalId": 73126,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/6826064db7239",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115547,
+      "title": "Moon Knight: Fist of Khonshu (2024) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/115547/moon_knight_fist_of_khonshu_2024_9",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-06-18T00:00:00+0000",
+      "mu": "2025-06-18T00:00:00+0000",
+      "digitalId": 73878,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/6841d0412bdb9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 115548,
+      "title": "Moon Knight: Fist of Khonshu (2024) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/115548/moon_knight_fist_of_khonshu_2024_10",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-07-23T00:00:00+0000",
+      "mu": "2025-07-10T00:00:00+0000",
+      "digitalId": 71340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/68761fc191920",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Devmalya Pramanik",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128920,
+      "title": "Moon Knight: Fist of Khonshu (2024) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/128920/moon_knight_fist_of_khonshu_2024_11",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-08-06T00:00:00+0000",
+      "mu": "2025-08-05T00:00:00+0000",
+      "digitalId": 73127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/20/688a5e7583603",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Domenico Carbone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128921,
+      "title": "Moon Knight: Fist of Khonshu (2024) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/128921/moon_knight_fist_of_khonshu_2024_12",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-09-03T00:00:00+0000",
+      "mu": "2025-08-26T00:00:00+0000",
+      "digitalId": 73128,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/68ae03c48d677",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Domenico Carbone",
+          "role": "cover artist"
+        },
+        {
+          "name": "Davide Paratore",
+          "role": "penciler"
+        },
+        {
+          "name": "Jed Mackay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 128922,
+      "title": "Moon Knight: Fist of Khonshu (2024) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/128922/moon_knight_fist_of_khonshu_2024_13",
+      "seriesId": 39473,
+      "seriesName": "Moon Knight: Fist of Khonshu (2024 - Present)",
+      "onSale": "2025-10-22T00:00:00+0000",
+      "mu": "2025-10-08T00:00:00+0000",
+      "digitalId": 73129,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/68e670008a281",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Domenico Carbone",
           "role": "cover artist"
         },
         {

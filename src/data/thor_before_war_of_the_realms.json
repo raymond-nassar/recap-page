@@ -5,9 +5,9 @@
   "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
   "sourceOrigin": "Project-curated selection from Comic Book Herald's War of the Realms guide",
   "sourceLicense": null,
-  "generatedAt": "2026-12-13T05:44:35.054Z",
+  "generatedAt": "2026-12-29T17:44:50.510Z",
   "apiBase": "https://marvel.emreparker.com/v1",
-  "count": 51,
+  "count": 76,
   "collections": 0,
   "placeholders": 0,
   "unresolved": [],
@@ -749,6 +749,749 @@
         {
           "name": "Russell Dauterman",
           "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55793,
+      "title": "Mighty Thor (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/55793/mighty_thor_2015_6",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-04-20T00:00:00+0000",
+      "mu": "2016-10-24T00:00:00+0000",
+      "digitalId": 41896,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/00/570ea5cdcb9ab",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafa Garres",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55794,
+      "title": "Mighty Thor (2015) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/55794/mighty_thor_2015_7",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-05-25T00:00:00+0000",
+      "mu": "2016-11-28T00:00:00+0000",
+      "digitalId": 39618,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/57362f49bcfe1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55795,
+      "title": "Mighty Thor (2015) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/55795/mighty_thor_2015_8",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-06-22T00:00:00+0000",
+      "mu": "2016-12-26T00:00:00+0000",
+      "digitalId": 41800,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5757320d607fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55796,
+      "title": "Mighty Thor (2015) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/55796/mighty_thor_2015_9",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-07-27T00:00:00+0000",
+      "mu": "2017-01-30T00:00:00+0000",
+      "digitalId": 42121,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/579242154fcf2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55797,
+      "title": "Mighty Thor (2015) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/55797/mighty_thor_2015_10",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-08-17T00:00:00+0000",
+      "mu": "2017-02-20T00:00:00+0000",
+      "digitalId": 42305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/57a8baae856b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55798,
+      "title": "Mighty Thor (2015) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/55798/mighty_thor_2015_11",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-09-21T00:00:00+0000",
+      "mu": "2017-03-27T00:00:00+0000",
+      "digitalId": 42670,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/57d2c5575ee38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55799,
+      "title": "Mighty Thor (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/55799/mighty_thor_2015_12",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/57fe4f0111747",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55800,
+      "title": "Mighty Thor (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/55800/mighty_thor_2015_13",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-11-23T00:00:00+0000",
+      "mu": "2017-05-29T00:00:00+0000",
+      "digitalId": 43245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5820d430b03b8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55801,
+      "title": "Mighty Thor (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/55801/mighty_thor_2015_14",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/584b10abed69b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55802,
+      "title": "Mighty Thor (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/55802/mighty_thor_2015_15",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/586ebba55a2e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55803,
+      "title": "Mighty Thor (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/55803/mighty_thor_2015_16",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44086,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/589deab91001f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61012,
+      "title": "Mighty Thor (2015) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/61012/mighty_thor_2015_17",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44297,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/58bf2b81235fd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61013,
+      "title": "Mighty Thor (2015) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/61013/mighty_thor_2015_18",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-04-26T00:00:00+0000",
+      "digitalId": 44558,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58f7a3423ac55",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61014,
+      "title": "Mighty Thor (2015) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/61014/mighty_thor_2015_19",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-05-17T00:00:00+0000",
+      "mu": "2017-05-17T00:00:00+0000",
+      "digitalId": 44761,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/59121fd0439dd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61015,
+      "title": "Mighty Thor (2015) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/61015/mighty_thor_2015_20",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44983,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/5941aa9719d4a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61016,
+      "title": "Mighty Thor (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/61016/mighty_thor_2015_21",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45280,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5967f3becb5b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61017,
+      "title": "Mighty Thor (2015) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/61017/mighty_thor_2015_22",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45475,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/597bbc160d2d7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61018,
+      "title": "Mighty Thor (2015) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/61018/mighty_thor_2015_23",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2018-04-02T00:00:00+0000",
+      "digitalId": 45757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/59c2899d93f14",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64931,
+      "title": "Mighty Thor (2015) #700",
+      "number": "700",
+      "url": "https://www.marvel.com/comics/issue/64931/mighty_thor_2015_700",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-10-18T00:00:00+0000",
+      "mu": "2018-04-23T00:00:00+0000",
+      "digitalId": 46070,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/59dfddbb049bb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Andrew Maclean",
+          "role": "cover artist"
+        },
+        {
+          "name": "Becky Cloonan",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Harren",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Burnham",
+          "role": "penciler"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Walt Simonson",
+          "role": "penciler"
+        },
+        {
+          "name": "Das Pastoras",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jill Thompson",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65086,
+      "title": "Mighty Thor (2015) #701",
+      "number": "701",
+      "url": "https://www.marvel.com/comics/issue/65086/mighty_thor_2015_701",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-11-15T00:00:00+0000",
+      "mu": "2018-05-21T00:00:00+0000",
+      "digitalId": 46397,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/70/5a034b51253fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "James Harren",
+          "role": "cover artist"
+        },
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65293,
+      "title": "Mighty Thor (2015) #702",
+      "number": "702",
+      "url": "https://www.marvel.com/comics/issue/65293/mighty_thor_2015_702",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2017-12-20T00:00:00+0000",
+      "mu": "2018-06-25T00:00:00+0000",
+      "digitalId": 46807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5a3172aa937f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65917,
+      "title": "Mighty Thor (2015) #703",
+      "number": "703",
+      "url": "https://www.marvel.com/comics/issue/65917/mighty_thor_2015_703",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-01-17T00:00:00+0000",
+      "mu": "2018-07-23T00:00:00+0000",
+      "digitalId": 47103,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5a56681a30d9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66288,
+      "title": "Mighty Thor (2015) #704",
+      "number": "704",
+      "url": "https://www.marvel.com/comics/issue/66288/mighty_thor_2015_704",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-02-21T00:00:00+0000",
+      "mu": "2018-08-27T00:00:00+0000",
+      "digitalId": 47340,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/20/5a84848024984",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66546,
+      "title": "Mighty Thor (2015) #705",
+      "number": "705",
+      "url": "https://www.marvel.com/comics/issue/66546/mighty_thor_2015_705",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-03-21T00:00:00+0000",
+      "mu": "2018-09-24T00:43:00+0000",
+      "digitalId": 47586,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/5aa960c4c5e01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66851,
+      "title": "Mighty Thor (2015) #706",
+      "number": "706",
+      "url": "https://www.marvel.com/comics/issue/66851/mighty_thor_2015_706",
+      "seriesId": 20527,
+      "seriesName": "Mighty Thor (2015 - 2018)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5ad7b086c5043",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Russell Dauterman",
+          "role": "cover artist"
         },
         {
           "name": "Jason Aaron",

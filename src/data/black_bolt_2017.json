@@ -1,0 +1,352 @@
+{
+  "id": "black-bolt-2017",
+  "name": "Black Bolt",
+  "description": "Black Bolt, king of the Inhumans, wakes up in a cosmic prison and has to escape alongside the other prisoners.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:42:02.875Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 12,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 63431,
+      "title": "Black Bolt (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/63431/black_bolt_2017_1",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-05-03T00:00:00+0000",
+      "mu": "2017-11-06T00:00:00+0000",
+      "digitalId": 45305,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5900a91a1fd2e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63166,
+      "title": "Black Bolt (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/63166/black_bolt_2017_2",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-06-07T00:00:00+0000",
+      "mu": "2017-12-11T00:00:00+0000",
+      "digitalId": 45306,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/59306187ef2c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63662,
+      "title": "Black Bolt (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/63662/black_bolt_2017_3",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-07-05T00:00:00+0000",
+      "mu": "2018-01-08T00:00:00+0000",
+      "digitalId": 45210,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/59553805bf66a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64278,
+      "title": "Black Bolt (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/64278/black_bolt_2017_4",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-08-02T00:00:00+0000",
+      "mu": "2018-02-05T00:00:00+0000",
+      "digitalId": 45563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/596d08c1c46a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64607,
+      "title": "Black Bolt (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/64607/black_bolt_2017_5",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-09-06T00:00:00+0000",
+      "mu": "2018-03-12T00:00:00+0000",
+      "digitalId": 45821,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/599afbb71e792",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64884,
+      "title": "Black Bolt (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/64884/black_bolt_2017_6",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-10-04T00:00:00+0000",
+      "mu": "2018-04-09T00:00:00+0000",
+      "digitalId": 46044,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/59cc02ed81dbc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65058,
+      "title": "Black Bolt (2017) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/65058/black_bolt_2017_7",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-11-01T00:00:00+0000",
+      "mu": "2018-05-07T00:00:00+0000",
+      "digitalId": 46353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/59f106bacfaa0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Frazer Irving",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65267,
+      "title": "Black Bolt (2017) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/65267/black_bolt_2017_8",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2017-12-06T00:00:00+0000",
+      "mu": "2018-06-11T00:00:00+0000",
+      "digitalId": 46752,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/5a1f344430830",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Coelho",
+          "role": "cover artist"
+        },
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65436,
+      "title": "Black Bolt (2017) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/65436/black_bolt_2017_9",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2018-01-03T00:00:00+0000",
+      "mu": "2018-07-09T00:00:00+0000",
+      "digitalId": 47010,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5a382ef34c39a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66268,
+      "title": "Black Bolt (2017) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/66268/black_bolt_2017_10",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2018-02-07T00:00:00+0000",
+      "mu": "2018-08-13T00:00:00+0000",
+      "digitalId": 47320,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5a7242f30a6b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66533,
+      "title": "Black Bolt (2017) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/66533/black_bolt_2017_11",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2018-03-07T00:00:00+0000",
+      "mu": "2018-09-10T00:00:00+0000",
+      "digitalId": 47574,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5a9729cfea90f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66898,
+      "title": "Black Bolt (2017) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/66898/black_bolt_2017_12",
+      "seriesId": 23121,
+      "seriesName": "Black Bolt (2017 - 2018)",
+      "onSale": "2018-04-04T00:00:00+0000",
+      "mu": "2018-10-08T00:00:00+0000",
+      "digitalId": 47800,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5abd63966cd02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

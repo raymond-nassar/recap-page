@@ -69,7 +69,7 @@ export const youngReadersActualData = {
     t.check('Young readers is the one screen for all fifteen young readers\' lists',
       homeCard.title === 'Young readers' && homeCard.count === null
       && youngShelf.heading === 'Young readers' && isDeepStrictEqual([...youngShelf.cards].sort(), everyYoung)
-      && spotlightCards.length === 93 && !spotlightCards.some((story) => everyYoung.includes(story)),
+      && spotlightCards.length === 122 && !spotlightCards.some((story) => everyYoung.includes(story)),
       JSON.stringify({ homeCard, young: youngShelf.cards.length, spotlights: spotlightCards.length }));
 
     const stored = (catalogId) => page.evaluate((key, id) => {

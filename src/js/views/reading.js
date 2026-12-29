@@ -31,7 +31,7 @@ import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/re
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
 import { paintGlance } from '../lib/progressGlance.js';
-import { homeButton, visitButton } from './shared/catalog-presentation.js';
+import { characterPageButtons, homeButton, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import { positionProviders } from '../lib/libraryLinks.js';
@@ -45,6 +45,7 @@ import { createReadingOptions, readingChoices } from './shared/reading-options.j
 import { booksLeaveOut } from '../lib/readingOrderChoices.js';
 import { legacyReadingOrder } from '../lib/legacyReadingOrders.js';
 import { sectionalReadingRows } from '../lib/sectionalGuide.js';
+import { hostDividerRows } from '../lib/hostDividers.js';
 import { sectionalStepRows } from './shared/sectional-reading.js';
 import { eventBookRows, eventOrderControls, eventReadingLayout } from './shared/event-reading-order.js';
 
@@ -217,6 +218,10 @@ export function createReadingView({
   let aboutRequest = null;
   let aboutHasSource = false;
   let aboutSectionalPart = null;
+  let aboutHostDividers = null;
+  // The cached heading above each comic in the last full list drawn, so a finished section plays
+  // its milestone on the copy of its heading the reader can see when a host divider splits it.
+  let headingKeyOf = new Map();
   let heroOptions = null;
 
   function ownList(id) {
@@ -264,8 +269,8 @@ export function createReadingView({
     const description = $('#order-desc-text');
     const source = $('#order-source');
     const visit = $('#order-visit');
-    const showVisit = (button) => {
-      visit.replaceChildren(...(button ? [button] : []));
+    const showVisit = (button, ...pages) => {
+      visit.replaceChildren(...(button ? [button, ...pages] : []));
       visit.hidden = !button;
     };
     const changed = aboutListId !== list?.id || aboutCatalogId !== list?.catalogId;
@@ -278,6 +283,7 @@ export function createReadingView({
       aboutRequest = null;
       aboutHasSource = false;
       aboutSectionalPart = null;
+      aboutHostDividers = null;
       source.replaceChildren();
       // A catalog list waits for its entry, so a project button never flashes before an outside one.
       showVisit(list && (!list.catalogId || !loadCatalog) ? homeButton(el, createIcon) : null);
@@ -327,11 +333,13 @@ export function createReadingView({
         ...(entry.universeIds?.length ? listUniverseLines(entry) : []),
       ].filter(Boolean) : [];
       source.replaceChildren(...content);
-      showVisit(visitButton(el, entry, createIcon));
+      showVisit(visitButton(el, entry, createIcon), ...characterPageButtons(el, entry, createIcon));
       aboutHasSource = content.length > 0;
       const part = entry?.sectionalPart ?? entry?.readElsewherePart ?? entry?.relatedGuidePart ?? null;
-      if (aboutSectionalPart !== part) {
+      const hosts = entry?.hostDividerPart ?? null;
+      if (aboutSectionalPart !== part || aboutHostDividers !== hosts) {
         aboutSectionalPart = part;
+        aboutHostDividers = hosts;
         if (isCurrent()) renderRows();
       }
       disclosure.hidden = !getState().lists[list.id]?.description && !aboutHasSource
@@ -716,7 +724,7 @@ export function createReadingView({
       : deferred ? `${issue.title} marked read.${section} Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
         : `${issue.title} marked read. That is the whole order finished.`;
     announce(withSaveEducation([said, offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, section)].filter(Boolean).join(' '), transition));
-    celebrate(milestone);
+    celebrate(milestone, issue.issueId);
     if (!next) focusDoneLanding(surface);
   }
 
@@ -1082,6 +1090,15 @@ export function createReadingView({
         desired.push(...nodes);
       };
       let shownRun = -1;
+      let shownHost = -1;
+      // Host dividers judge the saved copy against the whole published vector, not the filtered
+      // rows, so a filter keeps them and a changed copy loses them.
+      const hosts = !bookMode && aboutListId === id && aboutCatalogId === list.catalogId
+        ? hostDividerRows(aboutHostDividers, all) : null;
+      const editionTag = hosts ? 'h4' : 'h3';
+      const drawnRuns = new Set();
+      let headingKey = null;
+      headingKeyOf = new Map();
       const eventRows = new Map();
       const addIssueRow = (item, node) => {
         if (bookMode) eventRows.set(item.issueId, node);
@@ -1089,28 +1106,49 @@ export function createReadingView({
       };
       for (const item of items) {
         if (sectional) addSteps(item.issueId, sectional.before.get(item.issueId));
+        const host = hosts?.get(item.issueId);
+        if (host && host.index !== shownHost) {
+          shownHost = host.index;
+          // An edition that runs across a host change shows its heading again under the new host.
+          shownRun = -1;
+          const hostKey = `host:${host.index}`;
+          if (rowCache.get(hostKey)?.key !== host.label) {
+            rowCache.set(hostKey, {
+              key: host.label,
+              node: el('li', { class: 'row-group host-divider' }, [el('h3', { class: 'host-name', text: host.label })]),
+            });
+          }
+          desired.push(rowCache.get(hostKey).node);
+        }
         const runIndex = runOf.get(item.issueId);
         if (!bookMode && hasEditions && runIndex !== shownRun) {
           shownRun = runIndex;
+          headingKey = null;
           const run = runs[runIndex];
           const heading = sectionHeading(run, runIndex);
           if (heading) {
-            const headKey = `${heading}|${run.read}|${run.total}`;
-            const cachedHead = rowCache.get(`heading:${runIndex}`);
+            const headKey = `${heading}|${run.read}|${run.total}|${editionTag}`;
+            // The first copy keeps the plain key the milestone has always used; a repeat under a
+            // later host is its own node, since one node cannot sit in two places.
+            const cacheKey = drawnRuns.has(runIndex) ? `heading:${runIndex}@${shownHost}` : `heading:${runIndex}`;
+            drawnRuns.add(runIndex);
+            headingKey = cacheKey;
+            const cachedHead = rowCache.get(cacheKey);
             if (cachedHead && cachedHead.key === headKey) desired.push(cachedHead.node);
             else {
               const head = el('li', { class: `row-group${run.read === run.total ? ' is-done' : ''}` }, [
-                el('h3', { class: 'rg-name', text: heading }),
+                el(editionTag, { class: 'rg-name', text: heading }),
                 el('span', { class: 'rg-count', text: `${run.read} of ${run.total} read` }),
                 // #874: a finished section says so in words where its full bar was, not only in colour.
                 run.read === run.total ? el('span', { class: 'badge badge-done rg-done' }, [el('span', { 'aria-hidden': 'true', text: '✓' }), 'Complete'])
                   : el('progress', { value: String(run.read), max: String(run.total), 'aria-hidden': 'true' }),
               ]);
-              rowCache.set(`heading:${runIndex}`, { key: headKey, node: head });
+              rowCache.set(cacheKey, { key: headKey, node: head });
               desired.push(head);
             }
           }
         }
+        if (headingKey) headingKeyOf.set(item.issueId, headingKey);
 
         const rating = issueRating(getState(), item.issueId);
         const rowKey = `${rowCacheKey(item, currentId, today, getSettings().covers)}|${rating}|${isStateBlocked()}`;
@@ -1444,14 +1482,15 @@ export function createReadingView({
       `${item.title} ${isRead(state, item.issueId) ? 'marked read' : 'marked unread'}.${reached}`,
       transition,
     ));
-    celebrate(milestone);
+    celebrate(milestone, item.issueId);
   }
 
   // #874: the moment plays on what shows each milestone, a finished section's badge in the full list
   // and the wrap-up's cheer, once the repaint the mark caused has drawn them. A full list that is
   // closed, or filtered past the section, has no badge on screen to play it on.
-  function celebrate({ section, list }) {
-    const head = section ? rowCache.get(`heading:${section.index}`)?.node : null;
+  function celebrate({ section, list }, issueId) {
+    const key = headingKeyOf.get(Number(issueId)) ?? `heading:${section?.index}`;
+    const head = section ? rowCache.get(key)?.node : null;
     if (head?.classList.contains('is-done')) playMilestone(head.querySelector('.rg-done'));
     if (list) playMilestone($('#list-wrap-up-cheer'));
   }

@@ -5,12 +5,12 @@
     "provider": "project-curated",
     "url": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
     "retrievedAt": "2026-12-12",
-    "boundary": "Comic Book Herald War of the Realms guide, section Comic Book Herald's Road to War of the Realms, positions 1 to 51 with each printed range expanded. Where a range prints no series year, the collection it is listed under fixes the series: Thor (2014), Avengers (2018) and Thor (2018). Position 41, Marvel FCBD 2018, is Free Comic Book Day (Avengers) (2018).",
-    "permission": "Owner approved this project-curated lead-up on 2026-12-12. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred."
+    "boundary": "Comic Book Herald War of the Realms guide, section Comic Book Herald's Road to War of the Realms, positions 1 to 51 with each printed range expanded. Where a range prints no series year, the collection it is listed under fixes the series: Thor (2014), Avengers (2018) and Thor (2018). Position 41, Marvel FCBD 2018, is Free Comic Book Day (Avengers) (2018). The 25 comics without a source-occurrence number, Mighty Thor (2015) #6 to #23 and #700 to #706, come from Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026), retrieved 2026-12-29, and are read after position 28, Mighty Thor (2015) #5. 76 exact issues are published.",
+    "permission": "Owner approved this project-curated lead-up on 2026-12-12. Factual bibliographic identities and selected sequence only, no source prose or comic image bytes; no source license grant is inferred. The owner approved the additions from Comic Book Herald's 20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026) on 2026-12-29."
   },
   "counts": {
-    "intendedPositions": 51,
-    "resolved": 51,
+    "intendedPositions": 76,
+    "resolved": 76,
     "gaps": 0,
     "repeats": 0
   },
@@ -324,6 +324,281 @@
       "resolutionStatus": "exact"
     },
     {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #6",
+      "selectedIssueId": 55793,
+      "resolvedIssueTitle": "Mighty Thor (2015) #6",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55793/mighty_thor_2015_6",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #7",
+      "selectedIssueId": 55794,
+      "resolvedIssueTitle": "Mighty Thor (2015) #7",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55794/mighty_thor_2015_7",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #8",
+      "selectedIssueId": 55795,
+      "resolvedIssueTitle": "Mighty Thor (2015) #8",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55795/mighty_thor_2015_8",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #9",
+      "selectedIssueId": 55796,
+      "resolvedIssueTitle": "Mighty Thor (2015) #9",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55796/mighty_thor_2015_9",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #10",
+      "selectedIssueId": 55797,
+      "resolvedIssueTitle": "Mighty Thor (2015) #10",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55797/mighty_thor_2015_10",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #11",
+      "selectedIssueId": 55798,
+      "resolvedIssueTitle": "Mighty Thor (2015) #11",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55798/mighty_thor_2015_11",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #12",
+      "selectedIssueId": 55799,
+      "resolvedIssueTitle": "Mighty Thor (2015) #12",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55799/mighty_thor_2015_12",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #13",
+      "selectedIssueId": 55800,
+      "resolvedIssueTitle": "Mighty Thor (2015) #13",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55800/mighty_thor_2015_13",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #14",
+      "selectedIssueId": 55801,
+      "resolvedIssueTitle": "Mighty Thor (2015) #14",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55801/mighty_thor_2015_14",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #15",
+      "selectedIssueId": 55802,
+      "resolvedIssueTitle": "Mighty Thor (2015) #15",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55802/mighty_thor_2015_15",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #16",
+      "selectedIssueId": 55803,
+      "resolvedIssueTitle": "Mighty Thor (2015) #16",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/55803/mighty_thor_2015_16",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #17",
+      "selectedIssueId": 61012,
+      "resolvedIssueTitle": "Mighty Thor (2015) #17",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61012/mighty_thor_2015_17",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #18",
+      "selectedIssueId": 61013,
+      "resolvedIssueTitle": "Mighty Thor (2015) #18",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61013/mighty_thor_2015_18",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #19",
+      "selectedIssueId": 61014,
+      "resolvedIssueTitle": "Mighty Thor (2015) #19",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61014/mighty_thor_2015_19",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #20",
+      "selectedIssueId": 61015,
+      "resolvedIssueTitle": "Mighty Thor (2015) #20",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61015/mighty_thor_2015_20",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #21",
+      "selectedIssueId": 61016,
+      "resolvedIssueTitle": "Mighty Thor (2015) #21",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61016/mighty_thor_2015_21",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #22",
+      "selectedIssueId": 61017,
+      "resolvedIssueTitle": "Mighty Thor (2015) #22",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61017/mighty_thor_2015_22",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #23",
+      "selectedIssueId": 61018,
+      "resolvedIssueTitle": "Mighty Thor (2015) #23",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/61018/mighty_thor_2015_23",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #700",
+      "selectedIssueId": 64931,
+      "resolvedIssueTitle": "Mighty Thor (2015) #700",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/64931/mighty_thor_2015_700",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #701",
+      "selectedIssueId": 65086,
+      "resolvedIssueTitle": "Mighty Thor (2015) #701",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/65086/mighty_thor_2015_701",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #702",
+      "selectedIssueId": 65293,
+      "resolvedIssueTitle": "Mighty Thor (2015) #702",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/65293/mighty_thor_2015_702",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #703",
+      "selectedIssueId": 65917,
+      "resolvedIssueTitle": "Mighty Thor (2015) #703",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/65917/mighty_thor_2015_703",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #704",
+      "selectedIssueId": 66288,
+      "resolvedIssueTitle": "Mighty Thor (2015) #704",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66288/mighty_thor_2015_704",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #705",
+      "selectedIssueId": 66546,
+      "resolvedIssueTitle": "Mighty Thor (2015) #705",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66546/mighty_thor_2015_705",
+      "resolutionStatus": "exact"
+    },
+    {
+      "sourcePosition": null,
+      "sourceUrl": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceSection": "#10) Jason Aaron's Thor / War of the Realms",
+      "sourceRangeReference": "Mighty Thor (2015) #706",
+      "selectedIssueId": 66851,
+      "resolvedIssueTitle": "Mighty Thor (2015) #706",
+      "seriesId": 20527,
+      "marvelIssueUrl": "https://www.marvel.com/comics/issue/66851/mighty_thor_2015_706",
+      "resolutionStatus": "exact"
+    },
+    {
       "sourcePosition": 29,
       "sourceUrl": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
       "sourceSection": "Comic Book Herald's Road to War of the Realms",
@@ -606,6 +881,31 @@
     55790,
     55791,
     55792,
+    55793,
+    55794,
+    55795,
+    55796,
+    55797,
+    55798,
+    55799,
+    55800,
+    55801,
+    55802,
+    55803,
+    61012,
+    61013,
+    61014,
+    61015,
+    61016,
+    61017,
+    61018,
+    64931,
+    65086,
+    65293,
+    65917,
+    66288,
+    66546,
+    66851,
     69920,
     69922,
     69925,
@@ -630,22 +930,22 @@
     69932,
     69933
   ],
-  "resolvedVectorSha256": "ce1e1198512de8c86b48fb0b33f650a7531cdfeefc3e7ec5c2f204dc7d73855e",
+  "resolvedVectorSha256": "f980671413a75252ac1757c4729167168a31cc09ce7f1e77468f76c9d56486b7",
   "sourceGaps": [],
   "repeats": [],
   "removals": [],
-  "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
+  "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
   "relationshipReview": {
     "status": "approved",
-    "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+    "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
     "authorityType": "stronger-model",
-    "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-    "reviewedAt": "2026-12-13T07:29:00Z",
+    "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+    "reviewedAt": "2026-12-29T18:02:00Z",
     "report": {
       "candidateId": "thor-before-war-of-the-realms",
-      "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-      "candidateCount": 51,
-      "comparisonCount": 486,
+      "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+      "candidateCount": 76,
+      "comparisonCount": 555,
       "comparisons": [
         {
           "orderId": "abomination-reading-order",
@@ -673,6 +973,12 @@
         },
         {
           "orderId": "agatha-harkness-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "age-of-apocalypse",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -720,6 +1026,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "all-new-wolverine",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "all-new-wolverine-after-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "amazing-spider-man-reading-order-modern-marvel-era",
           "sharedCount": 0,
           "sharedIds": [],
@@ -744,6 +1062,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "apocalypse-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "apocalypse-wars",
           "sharedCount": 0,
           "sharedIds": [],
@@ -762,7 +1086,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "avengers-before-heroes-reborn",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "avengers-before-infinity",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "avengers-by-kurt-busiek",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -840,6 +1176,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "black-bolt-2017",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "black-panther-by-ta-nehisi-coates",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "black-panther-reading-order",
           "sharedCount": 0,
           "sharedIds": [],
@@ -858,7 +1206,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "blade-and-moon-knight-before-blood-hunt",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "blade-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "blink-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -877,6 +1237,18 @@
         },
         {
           "orderId": "bloodties",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "bullseye-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cable-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -943,6 +1315,12 @@
         },
         {
           "orderId": "carnage-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "carnage-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1212,6 +1590,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "cosmic-ghost-rider-2018",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "cyclops-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daken-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "damnation",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1219,6 +1615,18 @@
         },
         {
           "orderId": "dan-slott-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-after-devils-reign",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "daredevil-before-devils-reign",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1308,6 +1716,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "deadpool-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "death-of-doctor-strange",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1326,6 +1740,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "doctor-doom-before-one-world-under-doom",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "doctor-doom-primer",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1333,6 +1753,12 @@
         },
         {
           "orderId": "doctor-octopus-otto-octavius-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "doctor-strange-before-the-death-of-doctor-strange",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1363,6 +1789,12 @@
           "relationship": "partial"
         },
         {
+          "orderId": "domino-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "donny-cates-marvel-universe-reading-order-2017",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1381,7 +1813,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "doop-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "eighth-day",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "elektra-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1453,6 +1897,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "fantastic-four-by-mark-waid",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "fantastic-four-by-ryan-north",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1495,6 +1945,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "galactus-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "gambit-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "gang-war",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1513,7 +1975,36 @@
           "relationship": "none"
         },
         {
+          "orderId": "ghost-rider-spotlight",
+          "sharedCount": 10,
+          "sharedIds": [
+            "67002",
+            "67311",
+            "67756",
+            "67760",
+            "67762",
+            "67763",
+            "71047",
+            "71048",
+            "71049",
+            "71050"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "green-goblin-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "groot-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "guardians-of-the-galaxy-before-the-last-annihilation",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1526,6 +2017,12 @@
         },
         {
           "orderId": "hawkeye-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hawkeye-by-kelly-thompson",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1544,6 +2041,12 @@
         },
         {
           "orderId": "hercules-before-chaos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "heroes-reborn-1996-cbro",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1604,6 +2107,12 @@
         },
         {
           "orderId": "hulk-best-of",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "hulk-by-peter-david",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1675,6 +2184,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "infinity-crusade",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-gauntlet",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "infinity-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "inhumans-1998",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1717,7 +2244,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "jean-grey-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "jed-mackay-reading-list",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "jim-starlins-cosmic-saga",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1729,13 +2268,55 @@
           "relationship": "none"
         },
         {
+          "orderId": "juggernaut-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "kang-best-of",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
         },
         {
+          "orderId": "kang-the-conqueror-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "king-in-black",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kingpin-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "kitty-pryde-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-fall-of-the-house-of-x",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-inferno",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "krakoa-before-x-of-swords",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -1789,6 +2370,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "legion-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "loki-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -1796,13 +2383,38 @@
         },
         {
           "orderId": "loki-reading-order",
-          "sharedCount": 22,
+          "sharedCount": 47,
           "sharedIds": [
             "55786",
             "55788",
             "55790",
             "55791",
             "55792",
+            "55793",
+            "55794",
+            "55795",
+            "55796",
+            "55797",
+            "55798",
+            "55799",
+            "55800",
+            "55801",
+            "55802",
+            "55803",
+            "61012",
+            "61013",
+            "61014",
+            "61015",
+            "61016",
+            "61017",
+            "61018",
+            "64931",
+            "65086",
+            "65293",
+            "65917",
+            "66288",
+            "66546",
+            "66851",
             "69920",
             "69922",
             "69925",
@@ -1822,6 +2434,12 @@
             "69933"
           ],
           "relationship": "partial"
+        },
+        {
+          "orderId": "magik-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
         },
         {
           "orderId": "magneto-best-of",
@@ -2430,6 +3048,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "maximum-carnage",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "maximum-security",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2682,6 +3306,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "miracleman-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mister-sinister-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "modern-x-men-fast-track",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2718,6 +3354,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "ms-marvel-after-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ms-marvel-by-g-willow-wilson",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "ms-marvel-kamala-khan-reading-order",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2743,6 +3391,12 @@
         },
         {
           "orderId": "mys-tech-wars",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "mysterio-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2850,6 +3504,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "over-the-edge",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "pete-wisdom-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "phalanx-covenant",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2892,6 +3558,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "psylocke-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "punisher-by-garth-ennis",
           "sharedCount": 0,
           "sharedIds": [],
@@ -2899,6 +3571,12 @@
         },
         {
           "orderId": "punisher-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "queen-in-black",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -2952,7 +3630,19 @@
           "relationship": "none"
         },
         {
+          "orderId": "rogue-spotlight",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "runaways-reading-order",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "sabretooth-spotlight",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3054,6 +3744,12 @@
           "relationship": "none"
         },
         {
+          "orderId": "siege-of-darkness",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "siege-tie-ins",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3138,6 +3834,18 @@
           "relationship": "none"
         },
         {
+          "orderId": "spider-man-and-madelyne-pryor-before-dark-web",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "spider-man-before-gang-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "spider-man-best-of",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3208,6 +3916,12 @@
         },
         {
           "orderId": "thanos-war",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "thanos-wins",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3291,8 +4005,14 @@
           "relationship": "none"
         },
         {
+          "orderId": "thor-after-war-of-the-realms",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "thor-best-of",
-          "sharedCount": 35,
+          "sharedCount": 54,
           "sharedIds": [
             "44198",
             "44206",
@@ -3318,12 +4038,109 @@
             "55790",
             "55791",
             "55792",
+            "55793",
+            "55794",
+            "55795",
+            "55796",
+            "55797",
+            "55798",
+            "55799",
+            "55800",
+            "55801",
+            "55802",
+            "55803",
+            "61012",
+            "61013",
+            "61014",
+            "61015",
+            "61016",
+            "61017",
+            "61018",
+            "66546",
             "69920",
             "69922",
             "69925",
             "69926",
             "69927",
             "69928",
+            "69929",
+            "69930",
+            "69931",
+            "69932",
+            "69933"
+          ],
+          "relationship": "partial"
+        },
+        {
+          "orderId": "thor-by-jason-aaron",
+          "sharedCount": 71,
+          "sharedIds": [
+            "44198",
+            "44206",
+            "45371",
+            "46502",
+            "46504",
+            "46506",
+            "46507",
+            "46508",
+            "46509",
+            "46510",
+            "46511",
+            "46512",
+            "46513",
+            "46514",
+            "46515",
+            "47766",
+            "47767",
+            "47781",
+            "50970",
+            "51061",
+            "52812",
+            "52814",
+            "52816",
+            "55786",
+            "55788",
+            "55790",
+            "55791",
+            "55792",
+            "55793",
+            "55794",
+            "55795",
+            "55796",
+            "55797",
+            "55798",
+            "55799",
+            "55800",
+            "55801",
+            "55802",
+            "55803",
+            "61012",
+            "61013",
+            "61014",
+            "61015",
+            "61016",
+            "61017",
+            "61018",
+            "64931",
+            "65086",
+            "65293",
+            "65917",
+            "66288",
+            "66546",
+            "66851",
+            "69920",
+            "69922",
+            "69925",
+            "69926",
+            "69927",
+            "69928",
+            "67002",
+            "67311",
+            "67756",
+            "67760",
+            "67762",
+            "67763",
+            "66475",
             "69929",
             "69930",
             "69931",
@@ -3387,6 +4204,24 @@
           "relationship": "none"
         },
         {
+          "orderId": "ultimates-2",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimates-2-after-secret-empire",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "ultimates-before-civil-war-ii",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
           "orderId": "uncanny-avengers-before-axis",
           "sharedCount": 0,
           "sharedIds": [],
@@ -3418,6 +4253,12 @@
         },
         {
           "orderId": "venomverse",
+          "sharedCount": 0,
+          "sharedIds": [],
+          "relationship": "none"
+        },
+        {
+          "orderId": "vision-2015",
           "sharedCount": 0,
           "sharedIds": [],
           "relationship": "none"
@@ -3653,7 +4494,7 @@
           "relationship": "none"
         }
       ],
-      "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+      "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
     },
     "decisions": [
       {
@@ -3672,21 +4513,72 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Doctor Strange is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Doctor Strange is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Doctor Strange is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 6 of this stop's 76 comics are also among the 734 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
+      },
+      {
+        "orderId": "ghost-rider-spotlight",
+        "sharedCount": 10,
+        "sharedIds": [
+          "67002",
+          "67311",
+          "67756",
+          "67760",
+          "67762",
+          "67763",
+          "71047",
+          "71048",
+          "71049",
+          "71050"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Ghost Rider is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Ghost Rider is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 10 of this stop's 76 comics are also among the 298 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "loki-reading-order",
-        "sharedCount": 22,
+        "sharedCount": 47,
         "sharedIds": [
           "55786",
           "55788",
           "55790",
           "55791",
           "55792",
+          "55793",
+          "55794",
+          "55795",
+          "55796",
+          "55797",
+          "55798",
+          "55799",
+          "55800",
+          "55801",
+          "55802",
+          "55803",
+          "61012",
+          "61013",
+          "61014",
+          "61015",
+          "61016",
+          "61017",
+          "61018",
+          "64931",
+          "65086",
+          "65293",
+          "65917",
+          "66288",
+          "66546",
+          "66851",
           "69920",
           "69922",
           "69925",
@@ -3708,13 +4600,13 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Loki is a separate list that also reads 22 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Loki is a separate list that also reads 47 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Loki is a separate list that also reads 22 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Loki is a separate list that also reads 47 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 47 of this stop's 76 comics are also among the 656 in the other list, 25 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -3737,11 +4629,11 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Marvel Fresh Start Avengers is a separate list that also reads 11 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Marvel Fresh Start Avengers is a separate list that also reads 11 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Marvel Fresh Start Avengers is a separate list that also reads 11 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 11 of this stop's 76 comics are also among the 59 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "mephisto-reading-order",
@@ -3758,11 +4650,11 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Mephisto is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Mephisto is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Mephisto is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 5 of this stop's 76 comics are also among the 556 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "thanos-reading-order",
@@ -3776,15 +4668,15 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thanos is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thanos is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thanos is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 2 of this stop's 76 comics are also among the 272 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "thor-best-of",
-        "sharedCount": 35,
+        "sharedCount": 54,
         "sharedIds": [
           "44198",
           "44206",
@@ -3810,6 +4702,25 @@
           "55790",
           "55791",
           "55792",
+          "55793",
+          "55794",
+          "55795",
+          "55796",
+          "55797",
+          "55798",
+          "55799",
+          "55800",
+          "55801",
+          "55802",
+          "55803",
+          "61012",
+          "61013",
+          "61014",
+          "61015",
+          "61016",
+          "61017",
+          "61018",
+          "66546",
           "69920",
           "69922",
           "69925",
@@ -3825,13 +4736,100 @@
         "relationship": "partial",
         "proposedDecision": "retain-both",
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
-        "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. The Best of Thor is a separate list that also reads 35 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. The Best of Thor is a separate list that also reads 54 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. The Best of Thor is a separate list that also reads 35 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. The Best of Thor is a separate list that also reads 54 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 54 of this stop's 76 comics are also among the 144 in the other list, 19 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
+      },
+      {
+        "orderId": "thor-by-jason-aaron",
+        "sharedCount": 71,
+        "sharedIds": [
+          "44198",
+          "44206",
+          "45371",
+          "46502",
+          "46504",
+          "46506",
+          "46507",
+          "46508",
+          "46509",
+          "46510",
+          "46511",
+          "46512",
+          "46513",
+          "46514",
+          "46515",
+          "47766",
+          "47767",
+          "47781",
+          "50970",
+          "51061",
+          "52812",
+          "52814",
+          "52816",
+          "55786",
+          "55788",
+          "55790",
+          "55791",
+          "55792",
+          "55793",
+          "55794",
+          "55795",
+          "55796",
+          "55797",
+          "55798",
+          "55799",
+          "55800",
+          "55801",
+          "55802",
+          "55803",
+          "61012",
+          "61013",
+          "61014",
+          "61015",
+          "61016",
+          "61017",
+          "61018",
+          "64931",
+          "65086",
+          "65293",
+          "65917",
+          "66288",
+          "66546",
+          "66851",
+          "69920",
+          "69922",
+          "69925",
+          "69926",
+          "69927",
+          "69928",
+          "67002",
+          "67311",
+          "67756",
+          "67760",
+          "67762",
+          "67763",
+          "66475",
+          "69929",
+          "69930",
+          "69931",
+          "69932",
+          "69933"
+        ],
+        "relationship": "partial",
+        "proposedDecision": "retain-both",
+        "proposedReason": "Keep both: the lists share some comics but serve different readers.",
+        "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thor by Jason Aaron is a separate list that also reads 71 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
+        "decision": "approved",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "authorityType": "stronger-model",
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thor by Jason Aaron is a separate list that also reads 71 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 71 of this stop's 76 comics are also among the 123 in the other list, 25 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       },
       {
         "orderId": "winter-soldier-bucky-barnes-reading-order",
@@ -3844,11 +4842,11 @@
         "proposedReason": "Keep both: the lists share some comics but serve different readers.",
         "proposedRationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Bucky Barnes / Winter Soldier is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
         "decision": "approved",
-        "reviewer": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
+        "reviewer": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
         "authorityType": "stronger-model",
-        "authorityIdentity": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Bucky Barnes / Winter Soldier is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "reviewedAt": "2026-12-13T07:29:00Z"
+        "authorityIdentity": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Bucky Barnes / Winter Soldier is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 76 comics is also among the 484 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "reviewedAt": "2026-12-29T18:02:00Z"
       }
     ],
     "dispositions": [
@@ -3867,22 +4865,72 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Doctor Strange is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Doctor Strange is a separate list that also reads 6 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 6 of this stop's 76 comics are also among the 734 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
+      },
+      {
+        "orderId": "ghost-rider-spotlight",
+        "relationship": "partial",
+        "sharedCount": 10,
+        "sharedIds": [
+          "67002",
+          "67311",
+          "67756",
+          "67760",
+          "67762",
+          "67763",
+          "71047",
+          "71048",
+          "71049",
+          "71050"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Ghost Rider is a separate list that also reads 10 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 10 of this stop's 76 comics are also among the 298 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       },
       {
         "orderId": "loki-reading-order",
         "relationship": "partial",
-        "sharedCount": 22,
+        "sharedCount": 47,
         "sharedIds": [
           "55786",
           "55788",
           "55790",
           "55791",
           "55792",
+          "55793",
+          "55794",
+          "55795",
+          "55796",
+          "55797",
+          "55798",
+          "55799",
+          "55800",
+          "55801",
+          "55802",
+          "55803",
+          "61012",
+          "61013",
+          "61014",
+          "61015",
+          "61016",
+          "61017",
+          "61018",
+          "64931",
+          "65086",
+          "65293",
+          "65917",
+          "66288",
+          "66546",
+          "66851",
           "69920",
           "69922",
           "69925",
@@ -3904,11 +4952,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Loki is a separate list that also reads 22 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Loki is a separate list that also reads 47 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 47 of this stop's 76 comics are also among the 656 in the other list, 25 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       },
       {
         "orderId": "marvel-fresh-start-avengers",
@@ -3930,11 +4978,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Marvel Fresh Start Avengers is a separate list that also reads 11 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Marvel Fresh Start Avengers is a separate list that also reads 11 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 11 of this stop's 76 comics are also among the 59 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       },
       {
         "orderId": "mephisto-reading-order",
@@ -3950,11 +4998,11 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Mephisto is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Mephisto is a separate list that also reads 5 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 5 of this stop's 76 comics are also among the 556 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       },
       {
         "orderId": "thanos-reading-order",
@@ -3967,16 +5015,16 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thanos is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thanos is a separate list that also reads 2 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 2 of this stop's 76 comics are also among the 272 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       },
       {
         "orderId": "thor-best-of",
         "relationship": "partial",
-        "sharedCount": 35,
+        "sharedCount": 54,
         "sharedIds": [
           "44198",
           "44206",
@@ -4002,6 +5050,25 @@
           "55790",
           "55791",
           "55792",
+          "55793",
+          "55794",
+          "55795",
+          "55796",
+          "55797",
+          "55798",
+          "55799",
+          "55800",
+          "55801",
+          "55802",
+          "55803",
+          "61012",
+          "61013",
+          "61014",
+          "61015",
+          "61016",
+          "61017",
+          "61018",
+          "66546",
           "69920",
           "69922",
           "69925",
@@ -4017,11 +5084,97 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. The Best of Thor is a separate list that also reads 35 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. The Best of Thor is a separate list that also reads 54 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 54 of this stop's 76 comics are also among the 144 in the other list, 19 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
+      },
+      {
+        "orderId": "thor-by-jason-aaron",
+        "relationship": "partial",
+        "sharedCount": 71,
+        "sharedIds": [
+          "44198",
+          "44206",
+          "45371",
+          "46502",
+          "46504",
+          "46506",
+          "46507",
+          "46508",
+          "46509",
+          "46510",
+          "46511",
+          "46512",
+          "46513",
+          "46514",
+          "46515",
+          "47766",
+          "47767",
+          "47781",
+          "50970",
+          "51061",
+          "52812",
+          "52814",
+          "52816",
+          "55786",
+          "55788",
+          "55790",
+          "55791",
+          "55792",
+          "55793",
+          "55794",
+          "55795",
+          "55796",
+          "55797",
+          "55798",
+          "55799",
+          "55800",
+          "55801",
+          "55802",
+          "55803",
+          "61012",
+          "61013",
+          "61014",
+          "61015",
+          "61016",
+          "61017",
+          "61018",
+          "64931",
+          "65086",
+          "65293",
+          "65917",
+          "66288",
+          "66546",
+          "66851",
+          "69920",
+          "69922",
+          "69925",
+          "69926",
+          "69927",
+          "69928",
+          "67002",
+          "67311",
+          "67756",
+          "67760",
+          "67762",
+          "67763",
+          "66475",
+          "69929",
+          "69930",
+          "69931",
+          "69932",
+          "69933"
+        ],
+        "decision": "approved",
+        "disposition": "retain-both",
+        "authorityType": "stronger-model",
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Thor by Jason Aaron is a separate list that also reads 71 of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 71 of this stop's 76 comics are also among the 123 in the other list, 25 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       },
       {
         "orderId": "winter-soldier-bucky-barnes-reading-order",
@@ -4033,13 +5186,13 @@
         "decision": "approved",
         "disposition": "retain-both",
         "authorityType": "stronger-model",
-        "authority": "Recap Page 5.4.0 coordinator, independent review subagent 9d1e2fc3",
-        "reviewedAt": "2026-12-13T07:29:00Z",
-        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Bucky Barnes / Winter Soldier is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other.",
-        "ledgerDigest": "43280b7403fcc639be556f1578eba6ce4bf9391a895f5b8f022623c7984a93dd",
-        "reportDigest": "43377b0294c73d073a230a9e9035bdd9852b1328a90aa0617a8234b010b7d9b6"
+        "authority": "claude-opus-5.5 (independent review session 5543e401-dc72-4fef-bc80-06e60edf7216)",
+        "reviewedAt": "2026-12-29T18:02:00Z",
+        "rationale": "Thor before War of the Realms is a focused Modern Timeline stop leading into War of the Realms. Bucky Barnes / Winter Soldier is a separate list that also reads one of its comics. Neither replaces the other, and progress is saved per comic, so a reader who finishes one finds the shared comics already marked in the other. This independent review recomputed the comparison against the current library: 1 of this stop's 76 comics is also among the 484 in the other list, 0 of them from the added 20-essentials lead-in, and neither list contains the other, so keeping both loses nothing and repeats no comic on another timeline stop.",
+        "ledgerDigest": "cedeb7477e49ce61dff255887a70fe4bd8c566a3f42f27d1d788e563bb50e4c4",
+        "reportDigest": "a55da0c8b6cd7f90a99695284a2b567d5e2de55129149e5b8c1c7582eb661f15"
       }
     ],
-    "approvalDigest": "7b601df5d0b683de84e4531ddd1475b5e0eac8159b2e86eb7e8c8136edf98943"
+    "approvalDigest": "e68bcf0c6f89fee5bacac5db5cafb7c5b83805ce23a267f01077c8b430283c27"
   }
 }

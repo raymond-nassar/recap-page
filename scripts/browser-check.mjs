@@ -4595,10 +4595,11 @@ const SCENARIOS = [
         complete: await readSubset('complete-guide'),
         bestOf: await readSubset('best-of'),
       };
-      // Young readers stays separate; the thirteen essential Spotlights add only Best of guides.
+      // Young readers stays separate; the thirteen essential Spotlights add only Best of guides, and
+      // the 28 Comic Book Reading Orders spotlights and Miracleman (#1887) add to All alone (#1892).
       t.check('desktop All, Complete, and Best of counts classify Adam exactly once',
-        desktop.all.readings === 93 && desktop.all.stories === 93
-        && desktop.all.cards === 93 && desktop.all.adamCards === 1
+        desktop.all.readings === 122 && desktop.all.stories === 122
+        && desktop.all.cards === 122 && desktop.all.adamCards === 1
         && desktop.complete.readings === 38 && desktop.complete.stories === 38
         && desktop.complete.cards === 38 && desktop.complete.adamCards === 1
         && desktop.bestOf.readings === 23 && desktop.bestOf.stories === 23
@@ -4613,8 +4614,8 @@ const SCENARIOS = [
         overflow: await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),
       };
       t.check('narrow All, Complete, and Best of counts preserve Adam without horizontal overflow',
-        narrow.all.readings === 93 && narrow.all.stories === 93
-        && narrow.all.cards === 93 && narrow.all.adamCards === 1
+        narrow.all.readings === 122 && narrow.all.stories === 122
+        && narrow.all.cards === 122 && narrow.all.adamCards === 1
         && narrow.complete.readings === 38 && narrow.complete.stories === 38
         && narrow.complete.cards === 38 && narrow.complete.adamCards === 1
         && narrow.bestOf.readings === 23 && narrow.bestOf.stories === 23
@@ -5820,7 +5821,7 @@ const SCENARIOS = [
         'Hawkeye (Clint Barton and Kate Bishop)', 'Hulk', 'Kang the Conqueror', 'Loki', 'Magneto',
         'Moon Knight', 'Sinister Six', 'Venom', 'Wolverine'];
       t.check('essential guides reuse one canonical subject per character, without guide titles in the question',
-        subjects.length === 74 && new Set(subjects).size === 74
+        subjects.length === 97 && new Set(subjects).size === 97
           && essentialSubjects.every((subject) => subjects.filter((name) => name === subject).length === 1)
           && subjects.every((subject) => !/\bBest\b/.test(subject)), JSON.stringify(subjects));
       await page.select('#guide-start-favorite', 'blade-best-of');
@@ -6416,6 +6417,7 @@ const SCENARIOS = [
           'list:captain-america-2025-our-secret-wars', 'list:doctor-doom-before-one-world-under-doom',
           'list:one-world-under-doom',
           'list:x-manhunt', 'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
+          'list:queen-in-black',
         ])
         && !timeline.hellsAngel,
         JSON.stringify(timeline.latestEra));
@@ -25778,6 +25780,8 @@ SCENARIOS.push((await import('./browser-preview-scroll-452.mjs')).previewScroll4
 SCENARIOS.push((await import('./browser-preview-rows.mjs')).previewRows);
 SCENARIOS.push((await import('./browser-source-credits.mjs')).sourceCredits);
 SCENARIOS.push((await import('./browser-related-guide.mjs')).relatedGuide);
+SCENARIOS.push((await import('./browser-host-dividers.mjs')).hostDividers);
+SCENARIOS.push((await import('./browser-character-pages.mjs')).characterPages);
 const timelineNext = await import('./browser-timeline-next.mjs');
 SCENARIOS.push(timelineNext.timelineNextStop, timelineNext.sourceLinkReach, timelineNext.homeFrontDoor);
 MUTATIONS.push(...timelineNext.timelineNextMutations);
@@ -26489,8 +26493,11 @@ async function runLongCollectionNavigation(page, t) {
     // Imperfect and Wolverine #88 to 100 (5.3.0) add three to the early modern era. The 5.4.0 event
     // lead-ups add four to Fresh Start (Thor, both Venom lists and Skrulls) and Eternals to the current era.
     // The eleven 2020s lead-ups (5.4.0) add The Road to X of Swords to Fresh Start and ten to the current era.
+    // Queen in Black (#1887) adds one to the current era after Avengers: Armageddon (#1892), and the
+    // 20 essentials stops add Cosmic Ghost Rider and Thor after War of the Realms to Fresh Start and
+    // Daredevil after Devil's Reign to the current era.
     for (const [key, count, last] of [
-      ['fresh-start', 24, 'king-in-black'], ['current', 61, 'avengers-armageddon'],
+      ['fresh-start', 26, 'king-in-black'], ['current', 63, 'queen-in-black'],
       ['early-modern', 29, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);

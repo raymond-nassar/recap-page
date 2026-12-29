@@ -1,0 +1,921 @@
+{
+  "id": "ms-marvel-after-civil-war-ii",
+  "name": "Ms. Marvel after Civil War II",
+  "description": "After Civil War II, Kamala Khan rebuilds her friendships and keeps watch over Jersey City.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:41:57.447Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 27,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 56127,
+      "title": "Ms. Marvel (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/56127/ms_marvel_2015_12",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2016-10-26T00:00:00+0000",
+      "mu": "2017-05-01T00:00:00+0000",
+      "digitalId": 42810,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/580a328d42d7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Cameron Stewart",
+          "role": "penciler"
+        },
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56128,
+      "title": "Ms. Marvel (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/56128/ms_marvel_2015_13",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2016-11-30T00:00:00+0000",
+      "mu": "2017-06-05T00:00:00+0000",
+      "digitalId": 43199,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/50/582cbdc8afb26",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joelle Jones",
+          "role": "penciler"
+        },
+        {
+          "name": "Mirka Andolfo",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56129,
+      "title": "Ms. Marvel (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/56129/ms_marvel_2015_14",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/586ebbdce5cfb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nelson Blake II",
+          "role": "penciler"
+        },
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56130,
+      "title": "Ms. Marvel (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/56130/ms_marvel_2015_15",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-02-08T00:00:00+0000",
+      "mu": "2017-08-14T00:00:00+0000",
+      "digitalId": 44066,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/588fb8c8248c4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nelson Blake II",
+          "role": "penciler"
+        },
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56131,
+      "title": "Ms. Marvel (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/56131/ms_marvel_2015_16",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44301,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/58c178e28cebb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Blake II",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61025,
+      "title": "Ms. Marvel (2015) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/61025/ms_marvel_2015_17",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44528,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/58ee70ecb5fa4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Blake II",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61026,
+      "title": "Ms. Marvel (2015) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/61026/ms_marvel_2015_18",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-05-10T00:00:00+0000",
+      "mu": "2017-11-13T00:00:00+0000",
+      "digitalId": 44764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5908c1381f08a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Gaston",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Blake II",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61027,
+      "title": "Ms. Marvel (2015) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/61027/ms_marvel_2015_19",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-12-18T00:00:00+0000",
+      "digitalId": 44985,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/40/593993437a617",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Failla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Blake II",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61028,
+      "title": "Ms. Marvel (2015) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/61028/ms_marvel_2015_20",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45254,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5967f4a261cdc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Failla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61029,
+      "title": "Ms. Marvel (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/61029/ms_marvel_2015_21",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-08-09T00:00:00+0000",
+      "mu": "2018-02-12T00:00:00+0000",
+      "digitalId": 45456,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/597794ec9be1c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Failla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61030,
+      "title": "Ms. Marvel (2015) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/61030/ms_marvel_2015_22",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-09-13T00:00:00+0000",
+      "mu": "2018-03-19T00:00:00+0000",
+      "digitalId": 45734,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/59b04c70f0056",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marco Failla",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61031,
+      "title": "Ms. Marvel (2015) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/61031/ms_marvel_2015_23",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-10-11T00:00:00+0000",
+      "mu": "2018-04-16T00:00:00+0000",
+      "digitalId": 45991,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/59d53e4449fed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Diego Olortegui",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61032,
+      "title": "Ms. Marvel (2015) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/61032/ms_marvel_2015_24",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-11-08T00:00:00+0000",
+      "mu": "2018-05-14T00:00:00+0000",
+      "digitalId": 46321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/59fa11ccaa4b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Diego Olortegui",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61033,
+      "title": "Ms. Marvel (2015) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/61033/ms_marvel_2015_25",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2017-12-20T00:00:00+0000",
+      "mu": "2018-06-25T00:00:00+0000",
+      "digitalId": 46665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5a31718abf851",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Diego Olortegui",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61034,
+      "title": "Ms. Marvel (2015) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/61034/ms_marvel_2015_26",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-01-10T00:00:00+0000",
+      "mu": "2018-07-16T00:00:00+0000",
+      "digitalId": 47046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/5a4fbd8e79364",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66211,
+      "title": "Ms. Marvel (2015) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/66211/ms_marvel_2015_27",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-02-14T00:00:00+0000",
+      "mu": "2018-08-20T00:00:00+0000",
+      "digitalId": 47245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5a7b3e2f68e65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66549,
+      "title": "Ms. Marvel (2015) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/66549/ms_marvel_2015_28",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-03-21T00:00:00+0000",
+      "mu": "2018-09-24T00:00:00+0000",
+      "digitalId": 47589,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5aa95ffdc84f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66855,
+      "title": "Ms. Marvel (2015) #29",
+      "number": "29",
+      "url": "https://www.marvel.com/comics/issue/66855/ms_marvel_2015_29",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-04-18T00:00:00+0000",
+      "mu": "2018-10-22T00:00:00+0000",
+      "digitalId": 47754,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5ace6950bd662",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67532,
+      "title": "Ms. Marvel (2015) #30",
+      "number": "30",
+      "url": "https://www.marvel.com/comics/issue/67532/ms_marvel_2015_30",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-05-30T00:00:00+0000",
+      "mu": "2018-12-03T00:00:00+0000",
+      "digitalId": 48008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/e0/5b05c2432d56d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69113,
+      "title": "Ms. Marvel (2015) #31",
+      "number": "31",
+      "url": "https://www.marvel.com/comics/issue/69113/ms_marvel_2015_31",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-06-27T00:00:00+0000",
+      "mu": "2018-12-31T00:00:00+0000",
+      "digitalId": 48323,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5b2c13ba99719",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Elmo Bondoc",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gustavo Duarte",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        },
+        {
+          "name": "Hasan Minhaj",
+          "role": "writer"
+        },
+        {
+          "name": "Rainbow Rowell",
+          "role": "writer"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69114,
+      "title": "Ms. Marvel (2015) #32",
+      "number": "32",
+      "url": "https://www.marvel.com/comics/issue/69114/ms_marvel_2015_32",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-07-11T00:00:00+0000",
+      "mu": "2019-01-14T00:00:00+0000",
+      "digitalId": 48567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/30/5b3fea8e0a8ea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69115,
+      "title": "Ms. Marvel (2015) #33",
+      "number": "33",
+      "url": "https://www.marvel.com/comics/issue/69115/ms_marvel_2015_33",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-08-29T00:00:00+0000",
+      "mu": "2019-03-04T00:00:00+0000",
+      "digitalId": 48920,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5b7ed51c06c97",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 69116,
+      "title": "Ms. Marvel (2015) #34",
+      "number": "34",
+      "url": "https://www.marvel.com/comics/issue/69116/ms_marvel_2015_34",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-09-12T00:00:00+0000",
+      "mu": "2019-03-18T00:00:00+0000",
+      "digitalId": 49146,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5b9014a0a9939",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70776,
+      "title": "Ms. Marvel (2015) #35",
+      "number": "35",
+      "url": "https://www.marvel.com/comics/issue/70776/ms_marvel_2015_35",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-10-10T00:00:00+0000",
+      "mu": "2019-04-15T00:00:00+0000",
+      "digitalId": 49488,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/d0/5bb530ffd1bd4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70777,
+      "title": "Ms. Marvel (2015) #36",
+      "number": "36",
+      "url": "https://www.marvel.com/comics/issue/70777/ms_marvel_2015_36",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2019-05-20T00:00:00+0000",
+      "digitalId": 49759,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5be371a0f2dae",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70778,
+      "title": "Ms. Marvel (2015) #37",
+      "number": "37",
+      "url": "https://www.marvel.com/comics/issue/70778/ms_marvel_2015_37",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2019-01-30T00:00:00+0000",
+      "mu": "2019-08-05T00:00:00+0000",
+      "digitalId": 50046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5c48f7dc04871",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Valerio Schiti",
+          "role": "penciler"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70779,
+      "title": "Ms. Marvel (2015) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/70779/ms_marvel_2015_38",
+      "seriesId": 20615,
+      "seriesName": "Ms. Marvel (2015 - 2019)",
+      "onSale": "2019-02-13T00:00:00+0000",
+      "mu": "2019-08-19T00:00:00+0000",
+      "digitalId": 50378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/5c5c54d80de3a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joey Vazquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Juan Vlasco",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Libranda",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nico Leon",
+          "role": "cover artist"
+        },
+        {
+          "name": "Takeshi Miyazawa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Minkyu Jung",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Devin Grayson",
+          "role": "writer"
+        },
+        {
+          "name": "Eve Ewing",
+          "role": "writer"
+        },
+        {
+          "name": "G. Willow Wilson",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Zub",
+          "role": "writer"
+        },
+        {
+          "name": "Saladin Ahmed",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
