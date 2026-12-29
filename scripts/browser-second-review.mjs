@@ -102,6 +102,23 @@ export const secondReviewSearch = {
             thumbs: [...document.querySelectorAll('#search-lists-results .search-thumb')].map((node) => node.getClientRects().length > 0),
             row: rect(row), main: rect(row.querySelector('.result-main')), action: rect(row.querySelector(':scope > .btn')),
             title: rect(row.querySelector('.catalog-card-preview')), source: rect(document.querySelector('#search-lists-results .result-source a')),
+            // iOS retargets a tap within 15 points of a control onto it, so each count and badge
+            // under a title is measured from the center of its text, where the iOS check taps.
+            passive: [...document.querySelectorAll('#search-lists-results .catalog-row')].flatMap((card) => {
+              const controls = [...card.querySelectorAll('.catalog-card-preview, .result-source a, :scope > .btn')]
+                .filter((node) => node.getClientRects().length).map((node) => node.getBoundingClientRect());
+              return [...card.querySelectorAll('.result-main > .result-meta, .catalog-card-badges .badge')]
+                .filter((node) => node.getClientRects().length).map((node) => {
+                  const range = document.createRange();
+                  range.selectNodeContents(node);
+                  const text = range.getClientRects()[0];
+                  const x = text.x + text.width / 2;
+                  const y = text.y + text.height / 2;
+                  const clearance = Math.min(...controls.map((box) => Math.hypot(
+                    Math.max(box.left - x, 0, x - box.right), Math.max(box.top - y, 0, y - box.bottom))));
+                  return { text: node.textContent.trim(), badge: node.classList.contains('badge'), clearance: Math.round(clearance * 100) / 100 };
+                });
+            }),
             padding: parseFloat(getComputedStyle(row).paddingLeft) + parseFloat(getComputedStyle(row).paddingRight)
               + parseFloat(getComputedStyle(row).borderLeftWidth) * 2,
             overflow: document.documentElement.scrollWidth - innerWidth,
@@ -115,6 +132,9 @@ export const secondReviewSearch = {
             Math.abs(m.main.width - (m.row.width - m.padding)) <= 1 && m.action.top >= m.main.bottom, JSON.stringify(m));
           t.check(`${label}: the title and the source link are each at least 44px tall`,
             m.title.height >= 44 && m.source?.height >= 44, JSON.stringify({ title: m.title, source: m.source }));
+          t.check(`${label}: every comic count and badge keeps its center more than 15px from the row's controls`,
+            m.passive.some((line) => line.badge) && m.passive.filter((line) => !line.badge).length >= 2
+              && m.passive.every((line) => line.clearance > 15), JSON.stringify({ passive: m.passive, row: m.row.height }));
           if (!covers) t.check(`${label}: the first result is no taller than 200px`, m.row.height <= 200, String(m.row.height));
         } else {
           t.check(`${label}: the desktop keeps the action on the words' line`,

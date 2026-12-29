@@ -1712,6 +1712,10 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 @media (max-width: 700px) {
   #search-lists-results .result-main { display: grid; gap: var(--space-2); flex-basis: 100%; }
   #search-lists-results .result-main :is(h3, p) { margin: 0; }
+  /* iOS treats a tap within 15 points of a button as a tap on that button. With 4px under the title
+     the comic count's center sat 13px from Preview, so tapping the count opened it (iOS run
+     52506280489); 8px puts the count 17px away and a Critic's pick badge 20px away. */
+  #search-lists-results .result-main > .result-title { margin-bottom: var(--space-2); }
   #search-lists-results .result-source a { display: inline-flex; align-items: center; min-height: var(--target); padding-block: 0; }
 }
 .search-quiet-links { display: flex; flex-wrap: wrap; gap: var(--space-6); margin: var(--space-6) 0 0; }
