@@ -2,7 +2,6 @@
 // the exact original JSON, never an issue map that needs the network to become complete.
 import { KEY, READER_RESTORE_KEYS, SALVAGE_KEY, narrowJson } from '../storage.js';
 import { SCHEMA_VERSION } from './model.js';
-import { isIosApp } from './platform.js';
 
 const DATABASE = 'mrt-saved-details-v1';
 const VERSIONS = 'versions';
@@ -163,7 +162,7 @@ export function createReadingStorage(raw, {
     return logical;
   }
 
-  function setItem(key, text) {
+  function setItem(key, text, options) {
     if (!READER_KEYS.includes(key) && !key.startsWith(SALVAGE_KEY)) return raw.setItem(key, text);
     let local = prepared.get(text);
     if (key === KEY && local && !local.writeToken) local = null;
@@ -178,14 +177,16 @@ export function createReadingStorage(raw, {
       const previous = cached.logical;
       const oldStart = previous.indexOf(prefix) + prefix.length;
       const length = previous.indexOf(',"read":', oldStart) - oldStart;
-      if (!isIosApp() && record?.issues && start > prefix.length && length > 0
+      // Only the reader's own serializer guarantees canonical bytes, including the iOS
+      // spelling. Journal replay may need to preserve a different spelling verbatim.
+      if (options?.fromReader && record?.issues && start > prefix.length && length > 0
         && text.startsWith(',"read":', start + length)
         && text.slice(start, start + length) === previous.slice(oldStart, oldStart + length)) {
         const progress = text.slice(0, start) + '{}' + text.slice(start + length);
         const reader = parseReader(progress);
-        if (fullReader(reader) && reader.schemaVersion === SCHEMA_VERSION && JSON.stringify(reader) === progress) {
+        if (fullReader(reader) && reader.schemaVersion === SCHEMA_VERSION) {
           local = envelope(reader, current.detailId, current.issues, current.removed);
-          const physical = JSON.stringify(local);
+          const physical = narrowJson(JSON.stringify(local));
           raw.setItem(key, physical);
           cache.set(key, { physical, logical: text, local });
           return;

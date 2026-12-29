@@ -5,7 +5,8 @@ import { Store, KEY, PRERESTORE_KEY } from '../src/js/storage.js';
 import { addIssuesToList, createEmptyState, createList, exportBackup, markRead, migrate, upsertIssue } from '../src/js/lib/model.js';
 import { captureCompleteBackup } from '../src/js/lib/completeBackup.js';
 import { createReadingStorage } from '../src/js/lib/savedDetails.js';
-import { reconcileAtStart } from '../src/js/lib/completeRestore.js';
+import { CompleteRestore, reconcileAtStart } from '../src/js/lib/completeRestore.js';
+import { observeSavedWrites } from '../src/js/lib/cloudCoordinator.js';
 import { saveListRevision } from '../src/js/lib/listRevisionSave.js';
 
 function fixture() {
@@ -63,6 +64,37 @@ test('a large library reopens offline with exact comic details and portable choi
   assert.deepEqual(captured.backup.components.reader.overrides, state.overrides);
   assert.deepEqual(captured.backup.components.reader.read, { 1: 123, 4: 456 });
   assert.equal(captured.text.includes('detailId'), false);
+});
+
+test('an iOS read mark reuses unchanged details without parsing the whole library, including narrowed notes', async (t) => {
+  const document = globalThis.document;
+  globalThis.document = { documentElement: { dataset: { platform: 'ios' } } };
+  t.after(() => {
+    if (document === undefined) delete globalThis.document;
+    else globalThis.document = document;
+  });
+  const { open, state } = fixture();
+  state.notes[1] = 'Reader\u2019s \u4e00';
+  state.issues[1].title = 'One\u2019s own';
+  const guarded = new CompleteRestore({ storage: (await open()).storage, locks: null, events: null });
+  await guarded.start();
+  const store = new Store({ storage: observeSavedWrites(guarded.storage, () => {}) });
+  store.load();
+  assert.ok((await store.updatePrepared(() => state)).ok);
+  store.update((s) => upsertIssue(s, { issueId: 10, title: 'Changed \u4e8c', hydrated: true }));
+  const parses = t.mock.method(JSON, 'parse');
+  const writes = t.mock.method(JSON, 'stringify');
+  store.update((s) => markRead(s, 4, true, 456));
+  const whole = parses.mock.calls.some(({ arguments: [text] }) => text.includes('Exact comic 2199'));
+  const encoded = writes.mock.calls.filter(({ result }) => result?.includes('Exact comic 2199'));
+  parses.mock.restore();
+  writes.mock.restore();
+  assert.ok(store.lastUpdateOk);
+  const reopened = await open();
+  assert.deepEqual(reopened.state, store.state);
+  assert.ok(reopened.storage.getItem(KEY) === store.storage.getItem(KEY));
+  assert.equal(whole, false, 'a mark should parse progress only');
+  assert.equal(encoded.length, 1, 'only the original save should serialize the comics');
 });
 
 test('an interrupted or unverifiable switch cannot replace the original or a later writer', async () => {

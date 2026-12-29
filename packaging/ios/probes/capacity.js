@@ -166,6 +166,7 @@ window.recapCapacityProbe = async function recapCapacityProbe({
   store.load();
   const initialSave = await store.updatePrepared(() => stateA);
   const savedRaw = localStorage.getItem(storage.KEY) ?? '';
+  const savedReader = reading.getItem(storage.KEY);
   const save = { ok: initialSave.ok, error: initialSave.error ?? null, usageAfter: usage() };
   let completeBackupBytes = null;
   let completeBackupError = null;
@@ -294,8 +295,10 @@ window.recapCapacityProbe = async function recapCapacityProbe({
       return measured;
     };
     const ownerReadingBackupBytes = readingBytes(stateA);
+    // With details stored separately, even six times the original file still fit all five
+    // operations (4,322,920 bytes for a save in WebKit). Grow the notes past the actual quota.
     const inputs = [
-      1, 1.1, 1.2, 1.3, 1.5, 1.75, 2, 2.25, 2.5, 3, 3.5, 4, 4.5, 5, 6,
+      1, 1.1, 1.2, 1.3, 1.5, 1.75, 2, 2.25, 2.5, 3, 3.5, 4, 4.5, 5, 6, 8,
     ].map((factor) => Math.round(ownerReadingBackupBytes * factor));
     const attempts = [];
     const largestPassingBytes = {
@@ -406,9 +409,8 @@ window.recapCapacityProbe = async function recapCapacityProbe({
       completeBackupError,
       reached: completeBackupBytes !== null && completeBackupBytes >= targetBytes,
       readerChars: savedRaw.length,
-      // The kind of text the data holds. Since 4.5.1 the stored form can escape it to ASCII (#960),
-      // so the stored form is reported separately.
-      readerWide: savedRaw ? wide(JSON.stringify(JSON.parse(savedRaw))) : false,
+      // The only wide character may be in a separately stored title, or escaped on iOS.
+      readerWide: savedReader ? wide(JSON.stringify(JSON.parse(savedReader))) : false,
       readerStoredWide: wide(savedRaw),
       readerStoredBytes,
       readerChargedBytes,

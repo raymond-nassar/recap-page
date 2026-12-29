@@ -2321,8 +2321,8 @@
   },
   "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-state-v2|src/js/storage.js:1022|0": {
     "anchor": "src/js/storage.js:1022",
-    "fp": "dd61e37679ab5ddd",
-    "head": "this.storage.setItem(KEY, serialized);"
+    "fp": "b11f60fa82a81436",
+    "head": "this.storage.setItem(KEY, serialized, { fromReader: true });"
   },
   "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#sidebar-collapsed|src/js/main.js:1148-1154|0": {
     "anchor": "src/js/main.js:1148-1154",

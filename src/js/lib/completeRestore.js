@@ -486,9 +486,9 @@ export class CompleteRestore {
       get length() { return raw.length; },
       key: (index) => raw.key(index),
       getItem: (key) => raw.getItem(key),
-      setItem(key, value) {
+      setItem(key, value, options) {
         if (guarded.has(key)) self.assertWritable();
-        raw.setItem(key, value);
+        raw.setItem(key, value, options);
       },
       removeItem(key) {
         if (guarded.has(key)) self.assertWritable();

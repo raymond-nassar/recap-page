@@ -1019,7 +1019,7 @@ export class Store {
     let failure;
     try {
       serialized ??= serializeReader(state);
-      this.storage.setItem(KEY, serialized);
+      this.storage.setItem(KEY, serialized, { fromReader: true });
     } catch (err) {
       failure = err;
     }
