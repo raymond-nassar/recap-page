@@ -3,11 +3,24 @@
 // 1280px desktop layout it was told to leave alone is unchanged. Runs on the ephemeral port.
 import { createEmptyState, createList, addIssuesToList, markRead, exportBackup } from '../src/js/lib/model.js';
 import { SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE } from '../src/js/lib/saveEducation.js';
+import { catalogCoverUrl } from '../src/js/lib/catalog.js';
+import { readFileSync } from 'node:fs';
 import { ratio } from './check-palette.mjs';
 
 const KEY = 'mrt.state.v2';
 const THEMES = ['light', 'dark', 'forced'];
 const rgb = (value) => (value.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+const actualCatalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+// Both House of M lists carry a cover address, and one list with none is renamed to match the same
+// query, so a covers-on search is a mixed group.
+const uncovered = actualCatalog.lists.find((list) => !catalogCoverUrl(list));
+const searchCatalog = {
+  lists: [
+    ...actualCatalog.lists.filter((list) => list.id.startsWith('house-of-m')),
+    { ...uncovered, name: 'House of M without a cover' },
+  ],
+  paths: [],
+};
 
 function progressState() {
   let state = createList(createEmptyState(), { id: 'tally', name: 'Tally fixture' });
@@ -31,7 +44,7 @@ function progressState() {
 }
 
 // Starts from blank, seeds saved data and settings, and blocks every request that leaves the origin.
-export async function prepare(page, { width = 393, theme = 'light', route = 'home', state = createEmptyState(), covers = false } = {}) {
+export async function prepare(page, { width = 393, theme = 'light', route = 'home', state = createEmptyState(), covers = false, catalog = null } = {}) {
   await page.goto('about:blank');
   await page.setViewport({ width, height: width <= 700 ? 852 : 900, hasTouch: width <= 700 });
   page.__cdp ??= await page.createCDPSession();
@@ -40,7 +53,7 @@ export async function prepare(page, { width = 393, theme = 'light', route = 'hom
     { name: 'prefers-color-scheme', value: theme === 'dark' ? 'dark' : 'light' },
     { name: 'forced-colors', value: theme === 'forced' ? 'active' : 'none' },
   ] });
-  const { identifier } = await page.evaluateOnNewDocument((initial, key, educationKey, education, settings) => {
+  const { identifier } = await page.evaluateOnNewDocument((initial, key, educationKey, education, settings, fixtureCatalog) => {
     if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(initial));
     localStorage.setItem(educationKey, education);
     localStorage.setItem('mrt.settings', JSON.stringify(settings));
@@ -48,11 +61,12 @@ export async function prepare(page, { width = 393, theme = 'light', route = 'hom
     const real = window.fetch.bind(window);
     window.fetch = (input, init) => {
       const url = new URL(typeof input === 'string' ? input : input.url, location.href);
+      if (fixtureCatalog && url.pathname.endsWith('/catalog.json')) return Promise.resolve(new Response(JSON.stringify(fixtureCatalog)));
       return url.origin === location.origin ? real(input, init)
         : Promise.reject(new TypeError('The second review blocks external requests'));
     };
   }, exportBackup(state), KEY, SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE.COMPLETE,
-  { covers, filter: 'all', theme: theme === 'dark' ? 'dark' : 'light' });
+  { covers, filter: 'all', theme: theme === 'dark' ? 'dark' : 'light' }, catalog);
   await page.goto(`${page.__origin}/#/${route}`, { waitUntil: 'load' });
   return async () => {
     await page.evaluate(() => localStorage.clear());
@@ -64,6 +78,56 @@ async function restore(page) {
   if (page.__cdp) await page.__cdp.send('Emulation.setEmulatedMedia', { features: [] }).catch(() => {});
   await page.setViewport({ width: 1280, height: 900 });
 }
+
+// Item 3. A Reading List group with no supplied cover drops the repeated app icon, a group with covers
+// keeps its column whether or not the images load, and on a phone each result's words take a full row
+// above its action, with a title and source link at least 44px tall.
+export const secondReviewSearch = {
+  id: 'second-review-search',
+  title: 'Search drops the repeated icon column only when no list has a cover, and gives a phone result its own row',
+  async run(page, t) {
+    try {
+      for (const [width, theme, covers] of [[393, 'light', false], [393, 'dark', false], [393, 'forced', false], [393, 'light', true], [1280, 'light', false], [1280, 'dark', true]]) {
+        const done = await prepare(page, { width, theme, route: 'add-search', covers, catalog: searchCatalog });
+        await page.waitForSelector('#view-add-search:not([hidden])');
+        await page.evaluate(() => document.fonts.ready);
+        await page.$eval('#search-q', (input) => { input.value = 'house of m'; input.dispatchEvent(new Event('input', { bubbles: true })); });
+        await page.waitForFunction(() => document.querySelectorAll('#search-lists-results .catalog-row').length >= 2, { timeout: 8000 })
+          .catch(async (error) => { console.log('DEBUG', await page.evaluate(() => JSON.stringify({ hash: location.hash, q: document.querySelector('#search-q')?.value, parent: document.querySelector('#search-q')?.closest('.view')?.id, panes: document.querySelector('#search-panes')?.hidden, rows: document.querySelectorAll('#search-lists-results .catalog-row').length, lists: document.querySelector('#search-lists')?.hidden, count: document.querySelector('#search-count')?.textContent }))); throw error; });
+        await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        const m = await page.evaluate(() => {
+          const rect = (node) => { if (!node) return null; const r = node.getBoundingClientRect(); return { top: r.top, bottom: r.bottom, left: r.left, right: r.right, width: r.width, height: r.height }; };
+          const row = document.querySelector('#search-lists-results .catalog-row');
+          return {
+            thumbs: [...document.querySelectorAll('#search-lists-results .search-thumb')].map((node) => node.getClientRects().length > 0),
+            row: rect(row), main: rect(row.querySelector('.result-main')), action: rect(row.querySelector(':scope > .btn')),
+            title: rect(row.querySelector('.catalog-card-preview')), source: rect(document.querySelector('#search-lists-results .result-source a')),
+            padding: parseFloat(getComputedStyle(row).paddingLeft) + parseFloat(getComputedStyle(row).paddingRight)
+              + parseFloat(getComputedStyle(row).borderLeftWidth) * 2,
+            overflow: document.documentElement.scrollWidth - innerWidth,
+          };
+        });
+        const label = `${width}px ${theme} covers ${covers ? 'on' : 'off'}`;
+        t.check(covers ? `${label}: every result keeps its cover column, loaded or not` : `${label}: no result draws the repeated icon column`,
+          m.thumbs.length >= 2 && m.thumbs.every((shown) => shown === covers), JSON.stringify(m.thumbs));
+        if (width === 393) {
+          t.check(`${label}: the words take the full row and the action sits below them`,
+            Math.abs(m.main.width - (m.row.width - m.padding)) <= 1 && m.action.top >= m.main.bottom, JSON.stringify(m));
+          t.check(`${label}: the title and the source link are each at least 44px tall`,
+            m.title.height >= 44 && m.source?.height >= 44, JSON.stringify({ title: m.title, source: m.source }));
+          if (!covers) t.check(`${label}: the first result is no taller than 200px`, m.row.height <= 200, String(m.row.height));
+        } else {
+          t.check(`${label}: the desktop keeps the action on the words' line`,
+            m.action.top < m.main.bottom && m.action.left >= m.main.right, JSON.stringify(m));
+        }
+        t.check(`${label}: nothing scrolls sideways`, m.overflow <= 0, String(m.overflow));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
 
 // Items 5 and 6. A phone's three Progress counts are one card, label first and figure last on each
 // row, every series bar starts at the same x, and the unstarted rows draw no badge but still say so.

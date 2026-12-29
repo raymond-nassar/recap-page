@@ -53,7 +53,7 @@ const EMPTY_HINTS = {
 // A row cover: the provider's cover where there is one, and the app icon where there is not, so
 // a series or creator row, which has no cover of its own, still lines up with the comics.
 export function searchThumb(el, url) {
-  const box = el('span', { class: 'search-thumb', 'aria-hidden': 'true' }, [
+  const box = el('span', { class: 'search-thumb', 'aria-hidden': 'true', dataset: { cover: url ? 'supplied' : 'none' } }, [
     el('img', { class: 'search-thumb-icon', src: APP_ICON, alt: '' }),
   ]);
   if (url) {
@@ -227,11 +227,21 @@ export function createSearchListsView({
     if (group.section.hidden || !rebuild) return;
     const all = kind === 'lists' || kind === 'universes' ? found[kind] : found[kind]?.items ?? [];
     const rows = scope === 'top' ? all.slice(0, TOP_PER_GROUP) : all;
+    // A column of identical app icons read as missing art, so a Reading List group with no cover
+    // address anywhere drops the column. It is decided from the addresses supplied, not from which
+    // images later fail to load, so rows never shift sideways as covers arrive.
+    let covered = false;
+    const cover = (url) => {
+      const node = thumb(url);
+      if (node?.dataset?.cover === 'supplied') covered = true;
+      return node;
+    };
     group.grid.replaceChildren(...rows.map((item) => {
-      if (kind === 'lists') return presentation.catalogRow(item, { report: '#search-lists-report', level: 'h3', cover: thumb });
+      if (kind === 'lists') return presentation.catalogRow(item, { report: '#search-lists-report', level: 'h3', cover });
       if (kind === 'universes') return universeRow(item);
       return nameRow(kind, item);
     }));
+    if (kind === 'lists') group.grid.classList.toggle('search-uncovered', !covered);
     const count = total(kind);
     if (scope === 'top') {
       group.more.hidden = count <= TOP_PER_GROUP;

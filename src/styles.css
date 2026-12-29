@@ -1632,6 +1632,15 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 }
 .search-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .search-thumb .search-thumb-icon { inset: 25%; width: 50%; height: 50%; object-fit: contain; }
+#search-lists-results.search-uncovered .search-thumb { display: none; }
+/* On a phone a Reading List result gives its words the whole row and its action the next, so a
+   House of M title fits one line instead of two (owner-approved second review). The title and the
+   source link each keep a 44px target. */
+@media (max-width: 700px) {
+  #search-lists-results .result-main { display: grid; gap: var(--space-2); flex-basis: 100%; }
+  #search-lists-results .result-main :is(h3, p) { margin: 0; }
+  #search-lists-results .result-source a { display: inline-flex; align-items: center; min-height: var(--target); padding-block: 0; }
+}
 .search-quiet-links { display: flex; flex-wrap: wrap; gap: var(--space-6); margin: var(--space-6) 0 0; }
 .search-quiet-links a { display: inline-flex; align-items: center; min-height: var(--target); }
 /* Top shows the first three comics. The rest, the filter and Select all stay built and only hide,
@@ -1982,6 +1991,12 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
    `overflow-wrap: anywhere`, which would let a long title split beside the art again at 200 per
    cent text. */
 .catalog-card-preview { min-height: var(--target-min); }
+/* Where a phone sets a title beside its cover or across a search result's full row, the title is the
+   row's main target and keeps 44px. The selector weighs the same as the rule above, so the Android
+   overlay's 48px still replaces it (owner-approved second review). */
+@media (max-width: 700px) {
+  :where(#search-lists-results) .catalog-card-preview { min-height: var(--target); }
+}
 .catalog-card-title .catalog-card-preview {
   display: inline-block; max-width: 100%; padding: var(--space-1) 0; border: 0; background: none;
   color: inherit; font: inherit; text-align: inherit; overflow-wrap: inherit; cursor: pointer;
