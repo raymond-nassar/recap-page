@@ -30367,14 +30367,6 @@ async function checkWebsiteDemo(page, t) {
   t.check('retry can reach the ready sample again', true);
 }
 
-// Without this an unexpected throw leaves an unhandled rejection, which Node reports as a bare
-// stack and exits 1 on. Exit 1 is this check's word for "an assertion failed", so an internal
-// fault would be read as a finding about the app.
-main().catch((err) => {
-  console.error(`\nThe check itself failed: stage=runner code=${failureCode(err)}`);
-  process.exitCode = 1;
-});
-
 // Owner decision, 2026-12-29 (d3=with_on): Genres keeps Genre and Tone in view and puts Library
 // links behind More filters, which says On while a library-links choice narrows the page.
 SCENARIOS.push({
@@ -30438,4 +30430,12 @@ SCENARIOS.push({
       await client.detach().catch(() => {});
     }
   },
+});
+
+// Without this an unexpected throw leaves an unhandled rejection, which Node reports as a bare
+// stack and exits 1 on. Exit 1 is this check's word for "an assertion failed", so an internal
+// fault would be read as a finding about the app.
+main().catch((err) => {
+  console.error(`\nThe check itself failed: stage=runner code=${failureCode(err)}`);
+  process.exitCode = 1;
 });
