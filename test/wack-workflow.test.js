@@ -427,7 +427,7 @@ test('native producer outputs and job deadlines bind every package consumer', ()
   assert.match(browserDiagnostic, /npm ci --prefix \$root --ignore-scripts/);
   assert.match(browserDiagnostic, /"MRT_PUPPETEER=\$root" >> \$env:GITHUB_ENV/);
   const execute = browserDiagnostic.match(/ {6}- name: Run the ordinary browser suite without qualification\r?\n([\s\S]*?)(?=\r?\n {6}-)/)?.[1] ?? '';
-  assert.match(execute, /timeout-minutes: 40/);
+  assert.match(execute, /timeout-minutes: 75/);
   assert.match(execute, /DIAGNOSTIC_TARGET: \$\{\{ inputs\.diagnostic_target \}\}/);
   assert.match(execute, /if \(\$env:DIAGNOSTIC_TARGET -eq 'ordinary-browser-context-isolation'\)/);
   assert.match(execute, /npm run browser -- --diagnostic=context-export-isolation/);
@@ -848,6 +848,20 @@ test('app startup prerequisites preserve native-only and all five installed jour
 const browserDiagnostic = workflow.slice(workflow.indexOf('\n  browser-diagnostic:'), workflow.indexOf('\n  pwa-probe:'));
 const preparation = workflow.slice(workflow.indexOf('\n  preparation:'), workflow.indexOf('\n  browser-diagnostic:'));
 
+test('full browser suite deadlines leave room for a slow runner and stay inside their jobs', () => {
+  // A step deadline ends as failure while a job deadline ends as cancelled, which reads like a
+  // supersede, so each job must outlast the sum of its own step deadlines.
+  for (const [job, step] of [
+    [preparation, 'Run the full ordinary browser suite once'],
+    [browserDiagnostic, 'Run the ordinary browser suite without qualification'],
+  ]) {
+    const suite = job.match(new RegExp(` {6}- name: ${step}\\r?\\n(?: {8}#.*\\r?\\n)*\\s+timeout-minutes: (\\d+)`))?.[1];
+    assert.ok(Number(suite) >= 75, `${step} deadline ${suite}`);
+    const jobLimit = Number(job.match(/\n {4}timeout-minutes: (\d+)/)?.[1]);
+    const steps = [...job.matchAll(/\n {8}timeout-minutes: (\d+)/g)].reduce((sum, m) => sum + Number(m[1]), 0);
+    assert.ok(jobLimit > steps, `job ${jobLimit} must exceed steps ${steps}`);
+  }
+});
 test('browser diagnostic includes release history for the ordinary Pages scenario', () => {
   const checkout = browserDiagnostic.slice(
     browserDiagnostic.indexOf('      - name: Check out the exact diagnostic source'),

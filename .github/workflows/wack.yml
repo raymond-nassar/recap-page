@@ -767,7 +767,7 @@ jobs:
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.release_preparation == true && inputs.native_only != true && inputs.diagnostic_only != true && inputs.diagnostic_target != 'ordinary-browser' && inputs.diagnostic_target != 'ordinary-browser-context-isolation' && inputs.diagnostic_target != 'ordinary-browser-download-completion' && inputs.diagnostic_target != 'ordinary-browser-export-acceptance' && inputs.diagnostic_target != 'ordinary-browser-recovery-completion' && inputs.diagnostic_target != 'ordinary-browser-ratings-acceptance' && inputs.diagnostic_target != 'ordinary-browser-interaction-acceptance' }}
     environment: microsoft-store-production
     runs-on: windows-2022
-    timeout-minutes: 124
+    timeout-minutes: 159
     steps:
       - name: Check out the exact candidate and upgrade history
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -837,7 +837,10 @@ jobs:
         timeout-minutes: 5
         run: npm run contract
       - name: Run the full ordinary browser suite once
-        timeout-minutes: 40
+        # Measured on 2026-12-30: this suite took 27 minutes at 17:03 and timed out at 40 two hours
+        # later with 269 of 309 scenarios done. Every scenario ran slower, median 1.72 times, so the
+        # runner varied rather than the code, and 40 minutes was too thin a margin to release on.
+        timeout-minutes: 75
         run: npm run browser
       - name: Prove the historical upgrade once
         timeout-minutes: 5
@@ -1082,7 +1085,7 @@ jobs:
     name: Ordinary browser diagnostic (not release qualification)
     if: ${{ github.event_name == 'workflow_dispatch' && (inputs.diagnostic_target == 'ordinary-browser' || inputs.diagnostic_target == 'ordinary-browser-context-isolation' || inputs.diagnostic_target == 'ordinary-browser-download-completion' || inputs.diagnostic_target == 'ordinary-browser-export-acceptance' || inputs.diagnostic_target == 'ordinary-browser-recovery-completion' || inputs.diagnostic_target == 'ordinary-browser-ratings-acceptance' || inputs.diagnostic_target == 'ordinary-browser-interaction-acceptance') }}
     runs-on: windows-2022
-    timeout-minutes: 60
+    timeout-minutes: 95
     steps:
       - name: Reject invalid browser diagnostic modes before setup
         timeout-minutes: 2
@@ -1151,7 +1154,7 @@ jobs:
           '@ | node --input-type=module
           if ($LASTEXITCODE -ne 0) { throw 'Diagnostic identity could not be established.' }
       - name: Run the ordinary browser suite without qualification
-        timeout-minutes: 40
+        timeout-minutes: 75
         shell: pwsh
         env:
           DIAGNOSTIC_TARGET: ${{ inputs.diagnostic_target }}
