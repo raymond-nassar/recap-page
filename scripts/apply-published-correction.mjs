@@ -32,7 +32,7 @@ export async function main(argv = process.argv.slice(2)) {
   assertApprovedForApply(plan);
   const [payloadBytes, writtenChecklist, serviceMappingBytes] = await Promise.all([
     readFile(plan.payloadFile), readFile(plan.checklistFile),
-    route.serviceViewers ? readFile(path.join('scripts', 'data', 'cbh-mappings', `${plan.id}.json`)) : null,
+    (route.serviceViewers || route.heldLifts) ? readFile(path.join('scripts', 'data', 'cbh-mappings', `${plan.id}.json`)) : null,
   ]);
   const { checklistBytes, authored } = publishedChecklistInput(plan, writtenChecklist);
   const result = await preparePublishedCorrection({

@@ -9,6 +9,7 @@
 import { compareIssues } from './sort.js';
 import { allowedCoverUrl, coverNamesItsImage } from './coverHost.js';
 import { taggedViewer } from './marvelComicsAppUrl.js';
+import { heldLifts as bundledHeldLifts } from '../../data/identityCorrections.js';
 
 // Older schemas rebuild named fields and would silently discard ratings on their next save.
 export const SCHEMA_VERSION = 4;
@@ -390,8 +391,55 @@ function asFindOnly(issue) {
   return issue.findOnly === true && issue.url === null ? issue : { ...issue, findOnly: true, url: null };
 }
 
-export function mergeIssueMetadata(previous, issue) {
-  if (!previous) return issue;
+const LIFT_STATES = new Set(['lifted', 'held']);
+const NO_LIFTS = new Map();
+let bundledLiftTable = null;
+
+// The approved hold decisions in src/data/identityCorrections.js, by issue id. Validated whole, and
+// any fault yields no entries at all, so a damaged table can never lift a hold it did not decide.
+// Merges and reconciliation both read this one result, so they cannot disagree about an entry.
+export function heldLiftTable(entries = bundledHeldLifts) {
+  if (entries === bundledHeldLifts && bundledLiftTable) return bundledLiftTable;
+  const table = validHeldLifts(entries);
+  if (entries === bundledHeldLifts) bundledLiftTable = table;
+  return table;
+}
+
+function validHeldLifts(entries) {
+  if (!Array.isArray(entries)) return NO_LIFTS;
+  const table = new Map();
+  for (const entry of entries) {
+    if (!entry || typeof entry !== 'object') return NO_LIFTS;
+    const { catalogId, issueId, url, title, planDigest, state } = entry;
+    if (typeof catalogId !== 'string' || !catalogId) return NO_LIFTS;
+    if (!Number.isSafeInteger(issueId) || issueId <= 0 || table.has(issueId)) return NO_LIFTS;
+    if (url !== `https://www.marvel.com/comics/issue/${issueId}/`) return NO_LIFTS;
+    if (typeof title !== 'string' || !title.trim()) return NO_LIFTS;
+    if (typeof planDigest !== 'string' || !/^[0-9a-f]{64}$/.test(planDigest)) return NO_LIFTS;
+    if (!LIFT_STATES.has(state)) return NO_LIFTS;
+    table.set(issueId, Object.freeze({ ...entry }));
+  }
+  return table;
+}
+
+// A held comic whose current decision is 'lifted' gains only that decision's address and loses the
+// hold. Every other field, the title included, stays as it was saved.
+export function liftedIssue(issue, entry) {
+  if (issue.findOnly !== true && issue.url === entry.url) return issue;
+  const lifted = { ...issue, url: entry.url };
+  delete lifted.findOnly;
+  return lifted;
+}
+
+// Today's sticky rule, except for a comic the table currently lifts. Within one build a held record
+// of such a comic can only predate the lift, from an older backup, export or device, so the lift wins.
+function heldOrLifted(issue, lifts) {
+  const entry = lifts.get(issue.issueId);
+  return entry?.state === 'lifted' ? liftedIssue(issue, entry) : asFindOnly(issue);
+}
+
+export function mergeIssueMetadata(previous, issue, lifts = heldLiftTable()) {
+  if (!previous) return issue.findOnly === true ? heldOrLifted(issue, lifts) : issue;
   // Details from the provider replace the Grand Comics Database ones, together with the kind that
   // credits that source, so a comic the provider later details never shows its details under the
   // wrong source and licence. Whichever record arrives second, the provider's details win.
@@ -402,7 +450,7 @@ export function mergeIssueMetadata(previous, issue) {
   }
   const merged = { ...previous, ...stripNulls(issue), hydrated: issue.hydrated || previous.hydrated };
   // An ordinary metadata refresh can carry an address synthesized from the same provider key.
-  return previous.findOnly === true || issue.findOnly === true ? asFindOnly(merged) : merged;
+  return previous.findOnly === true || issue.findOnly === true ? heldOrLifted(merged, lifts) : merged;
 }
 
 function providerDetailed(issue) {
@@ -696,7 +744,7 @@ export function listForCatalogId(state, catalogId) {
 
 // ---------------------------------------------------------------- items
 
-export function addIssuesToList(state, listId, inputs, { at = null, sort = false, preserveExisting = false } = {}) {
+export function addIssuesToList(state, listId, inputs, { at = null, sort = false, preserveExisting = false, lifts = heldLiftTable() } = {}) {
   const list = state.lists[listId];
   if (!list) return { state, added: 0, skipped: 0 };
 
@@ -725,8 +773,8 @@ export function addIssuesToList(state, listId, inputs, { at = null, sort = false
     }
     const held = preserveExisting && state.issues[issue.issueId];
     issues[issue.issueId] = held
-      ? (prev.findOnly === true || issue.findOnly === true ? asFindOnly(held) : held)
-      : mergeIssueMetadata(prev, issue);
+      ? (prev.findOnly === true || issue.findOnly === true ? heldOrLifted(held, lifts) : held)
+      : mergeIssueMetadata(prev, issue, lifts);
     incoming.push(issue.issueId);
     if (typeof input?.collectedIn === 'string' && input.collectedIn.trim()) {
       editions.set(issue.issueId, input.collectedIn.trim().slice(0, MAX_COLLECTION));

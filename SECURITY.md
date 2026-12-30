@@ -102,8 +102,9 @@ Consider these safeguards when preparing a report:
   never merges backups.
   On startup, the app asks the comics database whether it is reachable. Issue searches send the
   words you type; browsing a selected series or creator requests the comics it lists. Details
-  requests name the comic, and covers load from Marvel's own image servers or, for a few newer
-  comics, from Penguin Random House. Those services see which
+  requests name the comic, and covers load from Marvel's own image servers, from Penguin Random
+  House for a few newer comics, or from Comic Vine for some comics Marvel has no cover for. Those
+  services see which
   issues you request; the reachability check names none. Background detail filling requests missing
   comics, with current unread issues first. The request order can hint at your reading progress.
   **Open in Marvel app** opens a comic's Marvel Comics app link when one is known. Otherwise **Find on Marvel Comics** opens the general
@@ -115,13 +116,16 @@ Consider these safeguards when preparing a report:
   when you press the lookup button, with no cookie, referrer, or library data.
   Saved progress and notes are never sent by these service requests.
   The app has no software update check or download; Microsoft Store delivers Store package updates.
-- Covers are requested only from Marvel's image host, or from Penguin Random House's cover host for
-  an address that names nothing but a product code. A metadata service could return a hostile
-  URL, so other hosts and shapes are rejected before any request. `src/js/lib/coverHost.js`
-  supplies the allowed hosts to both normalization and the server's `img-src` policy.
+- Covers are requested only from Marvel's image host, Penguin Random House's cover host, or Comic
+  Vine's image host, and only for addresses vendored with the app. A metadata service could return
+  a hostile URL, so other hosts and shapes are rejected before any request, and no saved, imported
+  or metadata address may name Comic Vine. `src/js/lib/coverHost.js` supplies the allowed hosts to
+  both normalization and the server's `img-src` policy, and the Comic Vine uploads path to that
+  policy alone; only the bundled cover table, read by `src/js/lib/comicVineCover.js`, can fill that
+  path.
 - The development server sends its content security policy on every application-generated
-  response, built at `server.mjs:64-75`, alongside the three companion headers assembled at
-  `server.mjs:79-84`. The server contract checks all seven application statuses at
+  response, built at `server.mjs:70-81`, alongside the three companion headers assembled at
+  `server.mjs:85-90`. The server contract checks all seven application statuses at
   `test/server-contract.test.js:504-545`. Responses rejected by Node's HTTP parser before the
   request handler runs are outside that guarantee.
 - Keep secrets out of the repository. The default metadata API needs no key.

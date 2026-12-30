@@ -155,7 +155,12 @@ test('Android privacy preparation preserves the shared policy link, behavior and
   const details = (html) => yourData(html).match(/<details\b[\s\S]*?<\/details>/)?.[0]
     ?.replace(/<span data-cloud-copy="on" hidden>[\s\S]*?<\/span>/, '');
   assert.ok(details(desktop));
-  assert.equal(details(generated), details(desktop), 'Keep the request-by-request enumeration outside the approved cloud wording');
+  // The owner removed this clause from the apps only ("cookie_text=remove_in_apps", #1862), so it is
+  // the one other difference allowed, and it must be gone from the generated copy rather than reworded.
+  const appOnly = /, and Comic Vine may recognize\s+your browser from\s+one cover to the next/;
+  assert.match(details(desktop), appOnly);
+  assert.doesNotMatch(details(generated), /Comic Vine may recognize/);
+  assert.equal(details(generated), details(desktop).replace(appOnly, ''), 'Keep the request-by-request enumeration outside the approved cloud and Comic Vine wording');
   for (const path of ['js/main.js', 'js/storage.js', 'js/reader.js', 'js/lib/model.js', 'js/lib/download.js', 'js/views/completion.js']) {
     assert.deepEqual(await readFile(join(scratch, 'assets', path)), await readFile(join('src', path)), path);
   }

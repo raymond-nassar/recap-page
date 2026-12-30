@@ -205,9 +205,9 @@ test('serializing the address changes no cover that ships', () => {
 // https: source, which would readmit every host the policy has just refused.
 test('the image directive names the pinned hosts and no longer admits every https origin', () => {
   const src = read('server.mjs');
-  assert.ok(src.includes("`img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} data:`,"),
+  assert.ok(src.includes("`img-src 'self' ${COVER_IMAGE_HOSTS.map((host) => `https://${host}`).join(' ')} ${COMIC_VINE_IMAGE_SOURCE} data:`,"),
     'server.mjs must build its img-src directive from the module');
-  assert.match(src, /import \{ COVER_IMAGE_HOSTS \} from '\.\/src\/js\/lib\/coverHost\.js'/,
+  assert.match(src, /import \{ COMIC_VINE_IMAGE_SOURCE, COVER_IMAGE_HOSTS \} from '\.\/src\/js\/lib\/coverHost\.js'/,
     'the directive must be built from the module rather than repeating the host');
   assert.deepEqual([...COVER_IMAGE_HOSTS], [COVER_IMAGE_HOST, PUBLISHER_COVER_HOST]);
   assert.ok(Object.isFrozen(COVER_IMAGE_HOSTS), 'a caller must not be able to widen the directive at run time');
@@ -244,17 +244,23 @@ test('nothing paints a cover except from a vetted builder', () => {
     'url ? `url("${url}")` : \'none\'',
   ], 'an image source is assigned somewhere new; it must come from coverUrl or catalogCoverUrl');
   assert.match(main,
-    /function paintHeroBackground\(target, issue\) \{\s+const url = settings\.covers \? coverUrl\(issue, 'detail'\) : null;/,
-    'the shared hero background must receive its URL from the vetted issue-cover builder');
+    /function paintHeroBackground\(target, issue\) \{\s+const own = settings\.covers \? coverUrl\(issue, 'detail'\) : null;\s+const url = settings\.covers \? own \?\? comicVineCover\(issue, own\)\?\.imageUrl\('detail'\) \?\? null : null;/,
+    'the shared hero background must receive its URL from the vetted issue-cover builder or the bundled Comic Vine table');
+  // The one painter that may pass a built address on, and only the comic's own or the bundled table's.
+  assert.match(main,
+    /function paintCreditedCover\([^)]*\) \{\s+const own = coverUrl\(issue, variant\);\s+const borrowed = comicVineCover\(issue, own\);\s+const url = own \?\? borrowed\?\.imageUrl\(variant\) \?\? null;/,
+    'the credited painter must take its URL from the vetted builder or the bundled Comic Vine table');
 
   // The same assignment reached through the DOM API rather than the property.
   assert.ok(!/setAttribute\(\s*['"`]src['"`]/.test(main), 'a src set through setAttribute would bypass the assignment check above');
 
   // `url` above is paintCoverUrl's parameter, so the pin only holds if its callers are vetted too.
-  // The declaration is excluded, since its parameter list names that same parameter.
+  // The declaration is excluded, since its parameter list names that same parameter, and so is the
+  // credited painter's `url`, which the match above pins.
   const passed = [...main.matchAll(/(?<!function )paintCoverUrl\([^,]+,[^,]+,\s*([^,]+),/g)].map((m) => m[1].trim());
   assert.ok(passed.length >= 2, 'the view must still paint covers for this to measure anything');
-  for (const arg of passed) {
+  assert.equal(passed.filter((arg) => arg === 'url').length, 1, 'only the credited painter may pass a built address on');
+  for (const arg of passed.filter((value) => value !== 'url')) {
     assert.match(arg, /^(?:null|coverUrl\(|catalogCoverUrl\()/, `a cover URL reaches the painter as ${arg}, which does not go through normalizeCover`);
   }
 });

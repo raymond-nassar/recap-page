@@ -46,6 +46,7 @@ import {
 import { createNavigationPosition } from './lib/navigationPosition.js';
 import { uiIcon } from './lib/uiIcon.js';
 import { labelledName } from './lib/accname.js';
+import { COMIC_VINE_CREDIT, comicVineCover } from './lib/comicVineCover.js';
 import { askConfirm, askConfirmChoice, askSyncChoice, askText, askNote, wireAsk, withdrawSyncChoice } from './ask.js';
 import {
   SAVE_EDUCATION_KEY, SAVE_EDUCATION_STATE, createSaveEducation,
@@ -881,14 +882,48 @@ function paintCover(img, fb, issue, variant, fallbackName = issue?.seriesName ||
   paintCoverUrl(img, fb, coverUrl(issue, variant), fallbackHue(issue, fallbackName), fallbackName);
 }
 
+// The owner approved Comic Vine covers on 2026-12-29 only where a link back to Comic Vine can sit
+// beside the picture (#1862), so only the screens given this painter can show one: a comic's
+// details, the Reading page's next comic, and a list's preview, not Coming up. The comic's own cover
+// still wins, the link shows only while the borrowed cover is requested, and it goes with the cover
+// if that fails to load, so a reader never sees a credit for a picture that is not there.
+function paintCreditedCover(img, fb, credit, issue, variant, fallbackName = issue?.seriesName || issue?.title || '') {
+  const own = coverUrl(issue, variant);
+  const borrowed = comicVineCover(issue, own);
+  const url = own ?? borrowed?.imageUrl(variant) ?? null;
+  const credited = Boolean(borrowed && settings.covers);
+  paintCoverCredit(credit, credited ? borrowed.pageUrl : null, issue);
+  paintCoverUrl(img, fb, url, fallbackHue(issue, fallbackName), fallbackName,
+    credited && credit ? () => hideCoverImage(credit, true) : null);
+  return url;
+}
+
+function paintCoverCredit(link, href, issue) {
+  if (!link) return;
+  hideCoverImage(link, false);
+  link.hidden = !href;
+  link.textContent = COMIC_VINE_CREDIT;
+  if (href) {
+    link.href = href;
+    link.setAttribute('aria-label', labelledName(COMIC_VINE_CREDIT, issue?.title));
+  } else {
+    link.removeAttribute('href');
+    link.removeAttribute('aria-label');
+  }
+}
+
+// Only the Reading page's next comic and a comic's details draw this backdrop, and both carry the
+// Comic Vine link, so a borrowed cover may fill it. It is the same address as the cover beside it,
+// so the browser asks for it once.
 function paintHeroBackground(target, issue) {
-  const url = settings.covers ? coverUrl(issue, 'detail') : null;
+  const own = settings.covers ? coverUrl(issue, 'detail') : null;
+  const url = settings.covers ? own ?? comicVineCover(issue, own)?.imageUrl('detail') ?? null : null;
   target.style.backgroundImage = url ? `url("${url}")` : 'none';
 }
 
 // The hue is passed in rather than derived, because a catalog card's cover belongs to a
 // reading order, not to a single issue.
-function paintCoverUrl(img, fb, url, hue, fallbackName = '') {
+function paintCoverUrl(img, fb, url, hue, fallbackName = '', onFail = null) {
   // Set the hue as a custom property rather than writing a style attribute. Assigning a
   // style attribute is what `style-src-attr` blocks under the server's Content-Security-
   // Policy, and it fired on every cover paint; setting a property through the CSSOM is
@@ -912,7 +947,7 @@ function paintCoverUrl(img, fb, url, hue, fallbackName = '') {
   }
   hideCoverImage(img, false);
   fb.classList.remove('show');
-  img.onerror = () => { hideCoverImage(img, true); fb.classList.add('show'); };
+  img.onerror = () => { hideCoverImage(img, true); fb.classList.add('show'); onFail?.(); };
   img.src = url;
 }
 
@@ -4167,6 +4202,7 @@ const readingView = createReadingView({
   onMarkAllRead: () => bulkReadView.markAllRead(),
   openIssueFocus,
   paintCover,
+  paintCreditedCover,
   paintHeroBackground,
   preservingFocus,
   rateIssue: (item, options) => issueRatingView.rate(item, options),
@@ -4252,6 +4288,7 @@ const issueView = createIssueView({
     description: $('#issue-focus-desc'),
     facts: $('#issue-focus-facts'),
     fallback: $('#issue-focus-fb'),
+    coverCredit: $('#issue-focus-credit'),
     heading: $('#issue-focus-h'),
     image: $('#issue-focus-img'),
     info: $('#btn-issue-info'),
@@ -4295,6 +4332,7 @@ const issueView = createIssueView({
   },
   paintBackground: paintHeroBackground,
   paintCover,
+  paintCreditedCover,
   renderBreadcrumbs,
   readerPresentation,
   seriesOnly,
@@ -4823,6 +4861,7 @@ const previewView = createPreviewView({
   loadOrder: loadBundledOrder,
   offlineContent,
   paintCover,
+  paintCreditedCover,
   onAbandonCopy: (list) => {
     const key = `import-copy:${list.id}`;
     if (notices.has(key)) clearNotice(key);
