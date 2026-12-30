@@ -662,7 +662,7 @@ final class LaunchUITests: XCTestCase {
         let result = try probeResult(of: app)
         try record("invalid-reading-backup-restore", result)
         XCTAssertEqual(result["before"] as? String, result["after"] as? String)
-        XCTAssertTrue((result["report"] as? String ?? "").contains("Reading data is unchanged"))
+        XCTAssertTrue((result["report"] as? String ?? "").contains("Your reading data hasn't changed."))
         XCTAssertEqual(result["dialogOpen"] as? Bool, false)
     }
 
