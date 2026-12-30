@@ -3,7 +3,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import {
-  applyVendorPayloadRevisions, cleanText, loadCachedMetadata, loadDateCorrections, vendorIssueItem,
+  applyVendorPayloadRevisions, cleanText, loadCachedMetadata, loadDateCorrections, restoreFindOnlyEntries,
+  vendorIssueItem,
 } from '../vendor-orders.mjs';
 import { parseChecklist } from '../../src/js/lib/markdown.js';
 import { appViewerUrl, viewerKey } from '../../src/js/lib/marvelComicsAppUrl.js';
@@ -66,6 +67,21 @@ export const PUBLISHED_CORRECTION_ROUTES = Object.freeze({
     checklistSha256: 'a3d1d95e4e35ecfe193191eff039a46b7507c5fc751859b3f6ab85f09a95f0bd',
     serviceViewers: Object.freeze(['36975']),
   }),
+  // The 25 Secret Wars (2015) comics this guide held as Find-only have exact provider ids but no
+  // recorded issue address. The owner supplied each Marvel.com issue page in their table of
+  // 2026-12-29 14:23:45 -08:00 and chose a correction over re-authoring the reviewed mapping, so the
+  // mapping and packet keep the holds and this route lifts exactly these rows to exactly these pages.
+  'secret-wars-2015-event-tie-ins': Object.freeze({
+    plan: planPath('secret-wars-2015-event-tie-ins'),
+    planDigest: '734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde',
+    count: 226,
+    vectorDigest: '63f2284ebe7ec962fd8d337958e56a50628b6e48295978544149bc5bd00ab244',
+    checklistSha256: '304b377f14f2f3328b428a20924af36b0e97476a0fef3fb52a0c9817c5e90b24',
+    heldLifts: Object.freeze(Object.fromEntries([
+      56003, 56306, 56326, 52466, 52467, 51403, 51405, 51406, 51407, 51408, 52964, 52965, 52966,
+      52967, 52977, 52978, 52979, 52980, 51855, 51856, 51857, 51858, 53633, 53634, 53635,
+    ].map((id) => [id, `https://www.marvel.com/comics/issue/${id}/`]))),
+  }),
 });
 
 const OWNER_CONFIRMED = 'owner-confirmed-identity';
@@ -111,6 +127,16 @@ function checkboxLine({ title, url, identityEvidence, appViewer }, sourceKey) {
   const occurrence = sourceKey == null ? '' : ` <!-- mrt:source-occurrence=${sourceKey} -->`;
   const evidence = identityEvidence === OWNER_CONFIRMED ? ` <!-- mrt:identity-evidence=${OWNER_CONFIRMED} -->` : '';
   return `- [ ] [${title}${occurrence}${evidence}](${url})`;
+}
+
+// A lifted hold keeps its title and source occurrence and gains only the owner's address, written
+// the way authoring writes any linked row so the shared parser reads back the same exact identity.
+function liftedLine({ title, url, issueId }, sourceKey) {
+  assert.ok(typeof title === 'string' && title === cleanText(title) && !/[[\]\\<>]/u.test(title),
+    `Correction title cannot be written as a checklist link: ${title}`);
+  assert.equal(url, `https://www.marvel.com/comics/issue/${issueId}/`,
+    `Lifted address is not the comic's own Marvel.com issue page: ${url}`);
+  return `- [ ] [${title} <!-- mrt:source-occurrence=${sourceKey} -->](${url})`;
 }
 
 // An app-only comic has no provider record, so nothing stands in for a lookup. The row is believed
@@ -203,6 +229,18 @@ export function publishedChecklistInput(plan, checklistBytes) {
   return { checklistBytes: Buffer.from(preimage), authored: true };
 }
 
+// The holds an approved correction lifts, as issue id to address, for vendoring to accept. A guide
+// whose route lifts nothing, or whose plan is still awaiting review, gets null, so its held rows
+// must stay plain lines exactly as before.
+export function approvedHeldLifts(orderId, root = '.') {
+  const route = PUBLISHED_CORRECTION_ROUTES[orderId];
+  if (!route?.heldLifts) return null;
+  const plan = JSON.parse(readFileSync(path.join(root, route.plan), 'utf8'));
+  assertRoutePlan(plan, route);
+  if (plan.approved.decision !== 'approved') return null;
+  return new Map(Object.entries(route.heldLifts).map(([id, url]) => [Number(id), url]));
+}
+
 // True only when this guide's pinned plan validates and the published payload already holds that
 // plan's approved vector. A signed correction rewrites the payload but never the packet it was
 // authored from, so callers use this to explain a refusal rather than to decide one.
@@ -211,6 +249,11 @@ export function hasAppliedPublishedCorrection(payload, root) {
   if (!route || !Array.isArray(payload.items)) return false;
   const plan = JSON.parse(readFileSync(path.join(root, route.plan), 'utf8'));
   assertRoutePlan(plan, route);
+  if (route.heldLifts) {
+    const lifted = payload.items.filter((item) => Object.hasOwn(route.heldLifts, item.issueId));
+    if (lifted.length !== Object.keys(route.heldLifts).length
+      || lifted.some((item) => item.findOnly === true || item.url !== route.heldLifts[item.issueId])) return false;
+  }
   return payload.count === plan.approved.count && vectorDigest(payload.items) === plan.approved.vectorDigest;
 }
 
@@ -235,15 +278,39 @@ export async function preparePublishedCorrection({
   assert.equal(published.id, plan.id, 'Published payload names a different guide');
   assert.equal(published.count, plan.before.count, 'Stale published count');
   assert.equal(vectorDigest(published.items), plan.before.vectorDigest, 'Stale published issue vector');
-  const before = parse(plan.id, checklist);
+  // A held comic is authored as a plain line, so only its reviewed mapping names its identity, and
+  // the published state is read back through the same restoration vendoring uses.
+  const lifts = routeEntry.heldLifts ?? null;
+  if (lifts) assert.ok(serviceMappingBytes, `${plan.id} lifts need the reviewed mapping that holds them`);
+  const before = lifts
+    ? restoreFindOnlyEntries(plan.id, parse(plan.id, checklist), JSON.parse(lf(serviceMappingBytes)))
+    : parse(plan.id, checklist);
   const beforeRows = ordered(before);
   assertMaintainedBaseline(published, before, beforeRows);
 
   const replace = new Map();
   const omit = new Map();
   const insert = new Map();
+  const lift = new Map();
   const touched = new Set();
   for (const op of plan.operations) {
+    if (op.kind === 'lift-hold') {
+      assert.ok(lifts, `${plan.id} has no owner table of held comics to lift`);
+      const { index } = op;
+      const previous = beforeRows[index];
+      const item = published.items[index];
+      assert.ok(Number.isInteger(index) && previous && !touched.has(index), `Slot ${index} is not a reviewed published row`);
+      touched.add(index);
+      assert.ok(Object.hasOwn(lifts, op.issueId), `Issue ${op.issueId} is not in the owner's table of held comics`);
+      assert.equal(op.url, lifts[op.issueId], `Issue ${op.issueId} address differs from the owner's table`);
+      assert.ok(previous.findOnly === true && previous.url === null && previous.issueId === op.issueId
+        && item.findOnly === true && item.url === null && item.issueId === op.issueId,
+      `Slot ${index} is not the held comic ${op.issueId}`);
+      assert.equal(previous.title, op.title, `Slot ${index} prints a different title`);
+      assert.equal(previous.sourceKey, String(op.sourcePosition), `Slot ${index} is a different source position`);
+      lift.set(index, op);
+      continue;
+    }
     if (op.kind === 'insert') {
       assert.ok(Number.isInteger(op.afterIndex) && op.afterIndex >= 0 && op.afterIndex < beforeRows.length
         && !insert.has(op.afterIndex), `Insertion point ${op.afterIndex} is not a reviewed published row`);
@@ -275,7 +342,13 @@ export async function preparePublishedCorrection({
       omit.set(index, op);
     }
   }
-  assert.ok(replace.size + omit.size + insert.size > 0, 'Correction plan changes nothing');
+  assert.ok(replace.size + omit.size + insert.size + lift.size > 0, 'Correction plan changes nothing');
+  if (lifts) {
+    assert.equal(lift.size, Object.keys(lifts).length, 'Correction must lift every comic in the owner\'s table');
+    // The reviewed mapping still lists every hold, so a hold left in place could no longer be restored.
+    assert.equal(beforeRows.filter((row) => row.findOnly === true).length, lift.size,
+      'Correction must lift every held comic in the guide');
+  }
 
   // An omitted position leaves the reading list but never the record: each one keeps its source
   // position, printed title and reason in the plan, and one record may not stand for two slots.
@@ -307,6 +380,7 @@ export async function preparePublishedCorrection({
     }
     const previous = beforeRows[index];
     if (replace.has(index)) out.push(checkboxLine(replace.get(index), previous.sourceKey));
+    else if (lift.has(index)) out.push(liftedLine(lift.get(index), previous.sourceKey));
     else if (!omit.has(index)) out.push(line);
     if (insert.has(index)) {
       const op = insert.get(index);
@@ -328,6 +402,7 @@ export async function preparePublishedCorrection({
   const plannedRows = [];
   for (const [at, row] of beforeRows.entries()) {
     if (replace.has(at)) plannedRows.push({ at, op: replace.get(at), section: row.section });
+    else if (lift.has(at)) plannedRows.push({ at, lifted: lift.get(at), row });
     else if (!omit.has(at)) plannedRows.push({ at, row });
     if (insert.has(at)) {
       const op = insert.get(at);
@@ -339,10 +414,23 @@ export async function preparePublishedCorrection({
   assert.equal(afterRows.length, plannedRows.length, 'Correction changed the checklist length unexpectedly');
   assert.equal(afterRows.length, plan.approved.count, 'Correction does not produce the approved count');
   const oldToNew = new Map();
+  const liftedItems = new Map();
   const items = [];
   const receipts = [];
   for (const [at, planned] of plannedRows.entries()) {
     const row = afterRows[at];
+    if (planned.lifted) {
+      // Only the address changes: the comic keeps its identity, title, section, occurrence and checkmark.
+      const { findOnly, ...held } = planned.row;
+      assert.equal(findOnly, true, `Lifted row at ${planned.at} was not held`);
+      assert.deepEqual(row, Object.fromEntries(Object.entries({ ...held, url: planned.lifted.url, index: at })
+        .filter(([, value]) => value !== undefined)), `Correction did not write the lifted row at ${planned.at}`);
+      const { findOnly: wasHeld, ...item } = published.items[planned.at];
+      assert.equal(wasHeld, true, `Lifted item at ${planned.at} was not held`);
+      liftedItems.set(at, { ...item, url: planned.lifted.url });
+      items.push(liftedItems.get(at));
+      continue;
+    }
     if (planned.row) {
       assert.deepEqual(row, { ...planned.row, index: at }, `Correction changed an unreviewed checklist row at ${planned.at}`);
       oldToNew.set(planned.at, at);
@@ -398,6 +486,9 @@ export async function preparePublishedCorrection({
   'Correction changed unresolved rows outside its reviewed slots');
   for (const [oldIndex, newIndex] of oldToNew) {
     assert.deepEqual(payload.items[newIndex], published.items[oldIndex], `Correction changed a published item at index ${oldIndex}`);
+  }
+  for (const [at, item] of liftedItems) {
+    assert.deepEqual(payload.items[at], item, `Correction changed more than the address of the lifted item at ${at}`);
   }
   assert.equal(new Set(payload.items.map((item) => item.issueId)).size, payload.items.length,
     'Correction would duplicate an issue id');

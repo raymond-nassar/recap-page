@@ -14,7 +14,7 @@
 //      accepts copied lists and orphaned progress, but only with the exact reviewed source record.
 //   2. A viewer-only comic joins the one catalog number the bundled table names for it.
 import { identityCorrections as bundledCorrections } from '../../data/identityCorrections.js';
-import { normalizeIssue } from './model.js';
+import { heldLiftTable, liftedIssue, normalizeIssue } from './model.js';
 import { appViewerFor, catalogIdsForViewer } from './marvelComicsApp.js';
 import { taggedViewer, viewerKey, viewerNumber } from './marvelComicsAppUrl.js';
 import { copyForRekey, joinViewerRecords, joinable, rekey } from './viewerJoin.js';
@@ -214,10 +214,10 @@ function eligible(state, { from, to, appViewer, catalogs }) {
   return joinable(state, from, to);
 }
 
-export function reconcileIdentities(state, { corrections = bundledCorrections, catalogIdsFor = catalogIdsForViewer, viewerFor = appViewerFor } = {}) {
+export function reconcileIdentities(state, { corrections = bundledCorrections, catalogIdsFor = catalogIdsForViewer, viewerFor = appViewerFor, lifts = heldLiftTable() } = {}) {
   if (!state?.issues) return state;
   const table = validateIdentityCorrections(corrections, { viewerFor });
-  if (!table.ok) return joinViewerRecords(state, { catalogIdsFor, viewerFor });
+  if (!table.ok) return applyHeldLifts(joinViewerRecords(state, { catalogIdsFor, viewerFor }), lifts);
   const blockedGroups = blockedSameEditionGroups(state, table.byFrom, catalogIdsFor);
   const blockedTargets = new Set([...table.byFrom.values()]
     .filter(({ sameEditionGroup }) => sameEditionGroup && blockedGroups.has(sameEditionGroup))
@@ -226,7 +226,26 @@ export function reconcileIdentities(state, { corrections = bundledCorrections, c
     ? (viewer) => catalogIdsFor(viewer).filter((id) => !blockedTargets.has(id))
     : catalogIdsFor;
   const corrected = applyIdentityCorrections(state, corrections, { viewerFor, catalogIdsFor });
-  return joinViewerRecords(corrected, { catalogIdsFor: allowedCatalogIdsFor, viewerFor });
+  return applyHeldLifts(joinViewerRecords(corrected, { catalogIdsFor: allowedCatalogIdsFor, viewerFor }), lifts);
+}
+
+// Moves each saved comic the hold table names to that entry's current decision. Only the address and
+// the hold change; read marks, notes, ratings, list membership and order are other records and stay
+// as they are. A comic already in its decision is the same object, so a second run writes nothing.
+export function applyHeldLifts(state, lifts = heldLiftTable()) {
+  if (!state?.issues || !lifts.size) return state;
+  let issues = null;
+  for (const [issueId, entry] of lifts) {
+    const saved = state.issues[issueId];
+    if (!saved) continue;
+    const next = entry.state === 'lifted'
+      ? (saved.findOnly === true ? liftedIssue(saved, entry) : saved)
+      : (saved.findOnly === true && saved.url === null ? saved : { ...saved, findOnly: true, url: null });
+    if (next === saved) continue;
+    issues ??= { ...state.issues };
+    issues[issueId] = next;
+  }
+  return issues ? { ...state, issues } : state;
 }
 
 // Every pair of saved records that are known to be the same comic and are both held by a list, so

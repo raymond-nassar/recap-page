@@ -104,8 +104,8 @@ export async function loadReviewedVendorFields(options, {
       || row.sourcePosition !== mapped.sourcePosition || entry.sourceKey !== String(mapped.sourcePosition)
       || row.issueId !== issueId || mappedTrackingId(mapped) !== issueId || seen.has(issueId)
       || row.appViewer !== entry.appViewer || entry.appViewer !== service?.appViewer
-      || entry.url !== (service ? service.url : mapped.marvelIssueUrl)
-      || entry.title !== (entry.findOnly ? findOnlyChecklistTitle(mapped) : checklistTitleForRow(mapped))) {
+      || entry.url !== (service ? service.url : (entry.heldLift === true ? entry.url : mapped.marvelIssueUrl))
+      || entry.title !== (entry.findOnly || entry.heldLift ? findOnlyChecklistTitle(mapped) : checklistTitleForRow(mapped))) {
       fail(`reviewed fields do not match checklist identity at source position ${mapped.sourcePosition}`);
     }
     seen.add(issueId);

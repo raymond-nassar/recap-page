@@ -202,8 +202,8 @@ Some features make direct requests:
   comics from the database. Selecting comics and choosing where to save them stays on your device.
 - Background detail filling requests missing comics, with current unread issues first. The request
   order can hint at your reading progress.
-- Cover images load from Marvel's own image servers, or for a few newer comics from Penguin Random
-  House, unless cover art is switched off in **Backup & settings**.
+- Cover images load from Marvel's own image servers, from Penguin Random House for a few newer
+  comics, or from Comic Vine for some comics Marvel has no cover for. You can turn covers off.
 - When a comic has a Marvel Comics app link, **Open in Marvel app** opens that link in the Marvel Comics app or in
   your browser. For a comic without one, **Find on Marvel Comics** opens the general Marvel Comics website, without
   looking up a reader link.

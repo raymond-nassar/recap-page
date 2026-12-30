@@ -646,6 +646,8 @@ test('Android preparation copies shared feature modules with exact manifest dige
       ['js', 'views', 'shared', 'collected-editions.js'],
       ['data', 'marvelComicsAppLinks.js'],
       ['data', 'marvelComicsAppMuIssues.js'],
+      ['data', 'comicVineCovers.js'],
+      ['js', 'lib', 'comicVineCover.js'],
       ['js', 'lib', 'marvelComicsApp.js'],
       ['js', 'lib', 'marvelComicsAppUrl.js'],
     ]) {
@@ -718,6 +720,11 @@ test('Android assets preserve every catalog payload and the shared feature modul
     assert.doesNotMatch(await readFile(join('src', 'index.html'), 'utf8'), /android\/(?:mobile\.css|app\.js)/);
     assert.ok(generated.includes('Comic links can open in the Marvel Comics app or your browser. Find on Marvel Comics opens the website.'));
     assert.doesNotMatch(generated, /no longer contacts Bifrost/);
+    // #1862: the owner removed the Comic Vine browser-recognition clause from the apps on 2026-12-29.
+    const flat = generated.replace(/\s+/g, ' ');
+    assert.doesNotMatch(flat, /may recognize/);
+    assert.ok(flat.includes('address and which cover was requested. Recap Page stores only the address'));
+    assert.ok(flat.includes('so those servers see which comics are on screen; switching cover art off'));
     const launcher = await readFile(join(output, 'open.html'), 'utf8');
     assert.match(launcher, /src="\.\/android\/launcher\.js"/);
     assert.doesNotMatch(launcher, /src="\.\/open\.js"/);

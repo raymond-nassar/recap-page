@@ -26,10 +26,10 @@ them by hand. You can also point the app at your own self-hosted metadata mirror
 
 ## Covers
 
-Covers load straight from Marvel's image servers when the app shows them, or for a few newer
-comics from Penguin Random House, Marvel's book distributor. Recap Page saves cover
-links only, never the images, though your browser may keep copies of covers it shows. You can turn
-covers off.
+Covers load straight from Marvel's image servers when the app shows them, from Penguin Random House
+for a few newer comics, or from Comic Vine for some comics Marvel has no cover for, with a link to
+Comic Vine beside each of its covers. Recap Page saves cover links only, never the images, though
+your browser may keep copies of covers it shows. You can turn covers off.
 
 ## Reading lists
 

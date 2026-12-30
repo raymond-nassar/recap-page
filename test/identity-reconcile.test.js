@@ -6,15 +6,15 @@ import {
   addsIdentityConflict, guardIdentityImport, identityConflicts, reconcileIdentities, validateIdentityCorrections,
 } from '../src/js/lib/identityReconcile.js';
 import {
-  addIssuesToList, createEmptyState, createList, deleteList, duplicateList, exportBackup, markRead, normalizeIssue,
+  addIssuesToList, createEmptyState, createList, deleteList, duplicateList, exportBackup, heldLiftTable, markRead, mergeIssueMetadata, normalizeIssue,
   setIssueNote, setIssueRating, setOverride, validateBackup, restoreList,
 } from '../src/js/lib/model.js';
 import { appViewerFor } from '../src/js/lib/marvelComicsApp.js';
 import { taggedViewer, viewerKey } from '../src/js/lib/marvelComicsAppUrl.js';
 import { launchUrl } from '../src/js/reader.js';
-import { KEY, Store } from '../src/js/storage.js';
+import { KEY, PRERESTORE_KEY, Store } from '../src/js/storage.js';
 import { createCompleteBackup, parseCompleteBackup, prepareCompleteRestore } from '../src/js/lib/completeBackup.js';
-import { identityCorrections } from '../src/data/identityCorrections.js';
+import { heldLifts, identityCorrections } from '../src/data/identityCorrections.js';
 import { readPublishedWolverineSuccessor } from './helpers/wolverine-correction-history.mjs';
 
 // Disposable data only. The Wolverine numbers are the adjudicated Cable & Deadpool #44 match from
@@ -992,4 +992,160 @@ test('a complete backup made from an old library still verifies unchanged, and t
   assert.equal(parsed.components.reader.notes[OLD], 'Disposable note from the old Wolverine guide');
   const tampered = text.replace('Disposable note from the old Wolverine guide', 'Changed note');
   await assert.rejects(parseCompleteBackup(tampered, { cryptoProvider: webcrypto }));
+});
+
+// Find-only hold decisions. 52466 is Secret Wars Journal (2015) #4, one of the 25 comics the
+// approved Secret Wars correction lifted; 990001 is a disposable held comic no table names.
+const SW = 'secret-wars-2015-event-tie-ins';
+const LIFTED = 52466;
+const LIFTED_URL = 'https://www.marvel.com/comics/issue/52466/';
+const OTHER = 990001;
+const liftEntry = (state) => ({
+  catalogId: SW, issueId: LIFTED, url: LIFTED_URL, title: 'Secret Wars Journal (2015) #4', planDigest: 'a'.repeat(64), state,
+});
+const tableOf = (entries) => heldLiftTable(entries);
+
+// A reader who saved the guide before the lift: both comics held, with progress on them and a saved
+// title that differs from the table's, so a lift that rewrote the title would show.
+function heldLibrary() {
+  let state = createList(createEmptyState(), { id: 'sw', name: 'Secret Wars', catalogId: SW });
+  state = createList(state, { id: 'mine', name: 'Mine' });
+  const items = [
+    { issueId: LIFTED, title: 'Saved title #4', series: 'Secret Wars Journal', findOnly: true },
+    { issueId: OTHER, title: 'Disposable held #1', series: 'Disposable', findOnly: true },
+  ];
+  state = addIssuesToList(state, 'sw', items, { lifts: new Map() }).state;
+  state = addIssuesToList(state, 'mine', [items[0]], { lifts: new Map() }).state;
+  state = markRead(state, LIFTED, true, 1700000000000);
+  state = setIssueNote(state, LIFTED, 'Disposable note');
+  state = setIssueRating(state, LIFTED, 4);
+  return state;
+}
+
+test('the bundled hold table is the approved Secret Wars lift, and no shipped guide disagrees with it', () => {
+  const plan = JSON.parse(readFileSync(new URL('../scripts/data/cbh-source-ledgers/secret-wars-2015-event-tie-ins-published-correction-v1/correction-plan.json', import.meta.url), 'utf8'));
+  assert.equal(plan.approved?.decision, 'approved');
+  const table = heldLiftTable();
+  assert.equal(table.size, heldLifts.length);
+  assert.deepEqual([...table.values()].map(({ issueId, url, title, state }) => [issueId, url, title, state]),
+    plan.operations.filter(({ kind }) => kind === 'lift-hold').sort((a, b) => a.issueId - b.issueId)
+      .map(({ issueId, url, title }) => [issueId, url, title, 'lifted']));
+  const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
+  let seen = 0;
+  for (const { file } of catalog.lists) {
+    const items = JSON.parse(readFileSync(new URL(`../src/data/${file}`, import.meta.url), 'utf8')).items ?? [];
+    for (const item of items) {
+      const entry = table.get(item.issueId);
+      if (!entry) continue;
+      seen += 1;
+      if (entry.state === 'lifted') assert.ok(item.findOnly !== true && item.url === entry.url, `${file} ${item.issueId}`);
+      else assert.equal(item.findOnly, true, `${file} ${item.issueId}`);
+    }
+  }
+  assert.equal(seen, 25);
+});
+
+test('a faulty hold table applies none of its entries', () => {
+  const good = liftEntry('lifted');
+  for (const bad of [
+    null, {}, [good, good], [good, { ...good, issueId: OTHER }], [good, { ...good, issueId: -5, url: 'https://www.marvel.com/comics/issue/-5/' }],
+    [good, { ...liftEntry('lifted'), issueId: OTHER, url: 'https://www.marvel.com/comics/issue/990001/', state: 'maybe' }],
+    [{ ...good, planDigest: 'short' }], [{ ...good, title: ' ' }], [{ ...good, catalogId: '' }],
+  ]) {
+    assert.equal(tableOf(bad).size, 0, JSON.stringify(bad));
+    const state = heldLibrary();
+    assert.equal(reconcileIdentities(state, { lifts: tableOf(bad) }), state);
+  }
+});
+
+test('reconcile lifts a held table comic in every list, keeps everything else, and repeats without change', () => {
+  const before = heldLibrary();
+  const after = reconcileIdentities(before, { lifts: tableOf([liftEntry('lifted')]) });
+  const expected = { ...before.issues[LIFTED], url: LIFTED_URL };
+  delete expected.findOnly;
+  assert.deepEqual(after.issues[LIFTED], expected);
+  assert.equal(after.issues[LIFTED].title, 'Saved title #4');
+  assert.equal(after.issues[OTHER], before.issues[OTHER]);
+  for (const section of ['lists', 'read', 'notes', 'ratings', 'overrides']) assert.deepEqual(after[section], before[section], section);
+  assert.equal(reconcileIdentities(after, { lifts: tableOf([liftEntry('lifted')]) }), after);
+  // The bundled table carries the same decision for this comic.
+  assert.deepEqual(reconcileIdentities(before).issues[LIFTED], after.issues[LIFTED]);
+});
+
+test('a held comic outside the table stays held through reconcile and through a refresh carrying an address', () => {
+  const before = heldLibrary();
+  const after = reconcileIdentities(before);
+  assert.equal(after.issues[OTHER].findOnly, true);
+  assert.equal(after.issues[OTHER].url, null);
+  const refresh = normalizeIssue({ issueId: OTHER, title: 'Disposable held #1', series: 'Disposable' });
+  assert.equal(typeof refresh.url, 'string');
+  const merged = addIssuesToList(after, 'mine', [refresh]).state.issues[OTHER];
+  assert.equal(merged.findOnly, true);
+  assert.equal(merged.url, null);
+});
+
+test('merges keep a lifted comic lifted, change only its address and hold, and never its title', () => {
+  const lifts = tableOf([liftEntry('lifted')]);
+  const held = normalizeIssue({ issueId: LIFTED, title: 'Old backup title #4', series: 'Secret Wars Journal', findOnly: true });
+  const linked = normalizeIssue({ issueId: LIFTED, title: 'Saved title #4', series: 'Secret Wars Journal', url: LIFTED_URL });
+  for (const [previous, incoming] of [[held, linked], [linked, held], [held, held]]) {
+    const merged = mergeIssueMetadata(previous, incoming, lifts);
+    assert.equal(merged.findOnly, undefined);
+    assert.equal(merged.url, LIFTED_URL);
+    assert.equal(merged.title, incoming.title);
+  }
+  const fresh = mergeIssueMetadata(undefined, held, lifts);
+  assert.equal(fresh.url, LIFTED_URL);
+  assert.equal(fresh.title, 'Old backup title #4');
+  // An older backup or guide copy arriving over a lifted saved comic, kept as saved.
+  const saved = reconcileIdentities(heldLibrary(), { lifts });
+  const kept = addIssuesToList(saved, 'mine', [held], { preserveExisting: true, lifts }).state.issues[LIFTED];
+  assert.equal(kept.findOnly, undefined);
+  assert.equal(kept.url, LIFTED_URL);
+  assert.equal(kept.title, 'Saved title #4');
+});
+
+test('a hold put back later reaches lifted copies, and nothing that arrives lifts it again', () => {
+  const lifted = reconcileIdentities(heldLibrary(), { lifts: tableOf([liftEntry('lifted')]) });
+  const held = tableOf([liftEntry('held')]);
+  const again = reconcileIdentities(lifted, { lifts: held });
+  assert.equal(again.issues[LIFTED].findOnly, true);
+  assert.equal(again.issues[LIFTED].url, null);
+  assert.equal(again.issues[LIFTED].title, 'Saved title #4');
+  for (const section of ['lists', 'read', 'notes', 'ratings']) assert.deepEqual(again[section], lifted[section], section);
+  assert.equal(reconcileIdentities(again, { lifts: held }), again);
+  const old = normalizeIssue({ issueId: LIFTED, title: 'Saved title #4', series: 'Secret Wars Journal', url: LIFTED_URL });
+  for (const preserveExisting of [true, false]) {
+    const merged = addIssuesToList(again, 'mine', [old], { preserveExisting, lifts: held }).state.issues[LIFTED];
+    assert.equal(merged.findOnly, true);
+    assert.equal(merged.url, null);
+  }
+});
+
+test('restoring a backup saved before the lift writes the lifted comic once and keeps the old bytes aside', () => {
+  const backup = JSON.stringify(exportBackup(heldLibrary()));
+  const prior = JSON.stringify({ ...exportBackup(createEmptyState()), writeToken: 'empty' });
+  const storage = memoryStorage({ [KEY]: prior });
+  const store = new Store({ storage });
+  store.load();
+  assert.equal(store.restore(backup).ok, true);
+  const saved = JSON.parse(storage.getItem(KEY));
+  assert.equal(saved.issues[LIFTED].url, LIFTED_URL);
+  assert.equal(saved.issues[LIFTED].findOnly, undefined);
+  assert.equal(saved.issues[OTHER].findOnly, true);
+  assert.equal(saved.read[LIFTED], 1700000000000);
+  assert.equal(storage.getItem(PRERESTORE_KEY), prior);
+  // A start over saved data that is still held lifts it in one write, and a refused write changes nothing.
+  const raw = JSON.stringify({ ...exportBackup(heldLibrary()), writeToken: 'held' });
+  const failing = memoryStorage({ [KEY]: raw }, { failWrites: true });
+  const refused = new Store({ storage: failing });
+  refused.load();
+  assert.equal(refused.reconcileIdentities().ok, false);
+  assert.equal(failing.getItem(KEY), raw);
+  const working = memoryStorage({ [KEY]: raw });
+  const started = new Store({ storage: working });
+  started.load();
+  assert.deepEqual(started.reconcileIdentities(), { ok: true, changed: true });
+  assert.equal(JSON.parse(working.getItem(KEY)).issues[LIFTED].url, LIFTED_URL);
+  assert.deepEqual(started.reconcileIdentities(), { ok: true, changed: false });
 });

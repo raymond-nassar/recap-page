@@ -2167,11 +2167,11 @@ current-library relationship reviews remain mandatory; an index record is not an
 
 ## Reapply a published correction
 
-Six published guides carry a reviewed correction plan in
+Seven published guides carry a reviewed correction plan in
 `scripts/data/cbh-source-ledgers/<guide id>-published-correction-v1/`:
 `the-complete-marvel-reading-order-guide-age-of-apocalypse-reading-order`,
-`wolverine-reading-order`, `wolverine-best-of`, `xmen-claremont-era`, `moon-knight-reading-order`
-and `the-55-best-marvel-comics-of-the-1980s`. Running
+`wolverine-reading-order`, `wolverine-best-of`, `xmen-claremont-era`, `moon-knight-reading-order`,
+`the-55-best-marvel-comics-of-the-1980s` and `secret-wars-2015-event-tie-ins`. Running
 `node scripts/apply-published-correction.mjs --only=<guide id>` applies one plan to its guide. It
 rewrites only that guide's payload and checklist, uses the provider records retained beside the
 plan, so it needs no network, and refuses a pre-image, position or target the review did not name.
@@ -2184,7 +2184,32 @@ checklist that authoring the reviewed mapping writes: the route must write exact
 authoring has already written it, the route lifts the insertion back out, checks the remainder is
 the pre-image and projects only the payload.
 
-Re-vendoring any of these guides rebuilds its payload from the source packet and reverts the
+The Secret Wars plan lifts the Find-only hold on the 25 comics whose Marvel.com issue pages the
+owner supplied on December 29, 2026. Its route pins that table, so a lift is refused for a comic
+the table does not name, a comic that is not held, or an address other than the one in the table,
+and the plan must lift every held comic in the guide. Each lifted row keeps its identity, title,
+section and source occurrence and gains only its address; the reviewed mapping still lists the
+holds, so the route reads the published guide through the same restoration vendoring uses. After
+applying it, run `node scripts/marvel-comics-app-links.mjs --import <private-export.csv> --new-catalog`,
+then `node scripts/marvel-comics-app-links.mjs` and `--check`, so the comics receive their exact
+viewer links from the approved export.
+
+Vendoring reads that lift from the approved plan's route table, the one source of truth for it, so
+a vendor run of the Secret Wars guide reproduces the corrected guide rather than the holds. It
+refuses a checklist that lifts only some of the 25, or lifts one to a different address, so a
+half revert stops the run instead of shipping.
+
+Readers who saved the guide before the lift keep a held copy of each comic. The lift therefore
+also ships one entry per comic in `heldLifts` in `src/data/identityCorrections.js`, with state
+`lifted` and the plan's digest. At start, restore and cloud Load, those saved comics gain the
+address and lose the hold, and merges keep them lifted; nothing else they hold changes. A comic
+written back held by a tab still running an older build stays held until the next start, restore
+or cloud Load lifts it again, and nothing the reader saved is lost in between. To put a
+hold back later, change the entry's state to `held` and ship the guide held. Never delete the
+entry, because a deleted entry leaves readers' lifted copies linked. The identity reconciliation
+tests refuse a table that disagrees with the approved plan or with any shipped guide.
+
+Re-vendoring any of the other guides rebuilds its payload from the source packet and reverts the
 correction without warning. After a re-vendor, reapply the route to the reviewed pre-image.
 `test/published-corrections.test.js` compares each shipped guide with the route's output, so it
 fails on a revert.

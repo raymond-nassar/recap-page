@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "id": "secret-wars-2015-event-tie-ins",
+  "payloadFile": "src/data/secret_wars_2015_event_tie_ins.json",
+  "checklistFile": "src/data/orders/secret-wars-2015-event-tie-ins.md",
+  "scope": "Published payload and checklist projection that lifts the Find-only hold on the 25 Secret Wars (2015) comics the owner supplied Marvel.com issue pages for. Each lifted row keeps its identity, title, section and source occurrence and gains only that address; the reviewed mapping, packet, authoring records and relationship reports are not changed by this plan.",
+  "ownerAuthority": {
+    "addresses": "Owner table of Marvel.com issue pages, 2026-12-29 14:23:45 -08:00",
+    "route": "Owner answer 2026-12-29 14:56:52 -08:00: b_separate_correction"
+  },
+  "before": {
+    "count": 226,
+    "placeholders": 0,
+    "payloadSha256": "6e88842aebef922b9cbf0f143cc92c667155aa8ba79a637b0bc125d12161f858",
+    "checklistSha256": "74c2aa292e649f12d1916f115201caedf1fd50368352928b0a88d41127367c83",
+    "vectorDigest": "63f2284ebe7ec962fd8d337958e56a50628b6e48295978544149bc5bd00ab244"
+  },
+  "approved": {
+    "count": 226,
+    "vectorDigest": "63f2284ebe7ec962fd8d337958e56a50628b6e48295978544149bc5bd00ab244",
+    "checklistSha256": "304b377f14f2f3328b428a20924af36b0e97476a0fef3fb52a0c9817c5e90b24",
+    "decision": "approved",
+    "scope": "published payload correction",
+    "preImageCommit": "0e598752a86c6343cea0886d3d172dbfba5c795c",
+    "authorityType": "stronger-model",
+    "authorityIdentity": "claude-opus-5.5",
+    "reviewHead": "a0d23595856bec635d9699a0a960782c46983264",
+    "reviewedDiffSha256": "7d82935effb93a11047936f4df02c1d7c9fea21f182fb877a78138a0c4199d78",
+    "reviewRecordSha256": "b54e11dff35d02afd36296206b19e4316221ec1c141e18c2a71fd3754118c0c6",
+    "reviewedAt": "2026-12-29T15:26:18-08:00",
+    "reapproval": "secret-wars-hold-lift"
+  },
+  "operations": [
+    {
+      "kind": "lift-hold",
+      "index": 44,
+      "sourcePosition": 45,
+      "issueId": 56003,
+      "title": "Secret Wars Journal (2015) #1",
+      "url": "https://www.marvel.com/comics/issue/56003/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 49,
+      "sourcePosition": 52,
+      "issueId": 52964,
+      "title": "X-Tinction Agenda (2015) #1",
+      "url": "https://www.marvel.com/comics/issue/52964/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 50,
+      "sourcePosition": 53,
+      "issueId": 52977,
+      "title": "Giant-Size Little Marvel: AVX (2015) #1",
+      "url": "https://www.marvel.com/comics/issue/52977/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 53,
+      "sourcePosition": 57,
+      "issueId": 51403,
+      "title": "Armor Wars (2015) #1",
+      "url": "https://www.marvel.com/comics/issue/51403/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 56,
+      "sourcePosition": 60,
+      "issueId": 56306,
+      "title": "Secret Wars Journal (2015) #2",
+      "url": "https://www.marvel.com/comics/issue/56306/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 58,
+      "sourcePosition": 62,
+      "issueId": 51855,
+      "title": "Ghost Racers (2015) #1",
+      "url": "https://www.marvel.com/comics/issue/51855/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 76,
+      "sourcePosition": 81,
+      "issueId": 51405,
+      "title": "Armor Wars (2015) #2",
+      "url": "https://www.marvel.com/comics/issue/51405/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 85,
+      "sourcePosition": 91,
+      "issueId": 56326,
+      "title": "Secret Wars Journal (2015) #3",
+      "url": "https://www.marvel.com/comics/issue/56326/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 89,
+      "sourcePosition": 95,
+      "issueId": 52965,
+      "title": "X-Tinction Agenda (2015) #2",
+      "url": "https://www.marvel.com/comics/issue/52965/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 92,
+      "sourcePosition": 98,
+      "issueId": 52978,
+      "title": "Giant-Size Little Marvel: AVX (2015) #2",
+      "url": "https://www.marvel.com/comics/issue/52978/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 93,
+      "sourcePosition": 99,
+      "issueId": 51856,
+      "title": "Ghost Racers (2015) #2",
+      "url": "https://www.marvel.com/comics/issue/51856/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 108,
+      "sourcePosition": 115,
+      "issueId": 53633,
+      "title": "Korvac Saga (2015) #2",
+      "url": "https://www.marvel.com/comics/issue/53633/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 109,
+      "sourcePosition": 116,
+      "issueId": 51406,
+      "title": "Armor Wars (2015) #3",
+      "url": "https://www.marvel.com/comics/issue/51406/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 133,
+      "sourcePosition": 142,
+      "issueId": 52979,
+      "title": "Giant-Size Little Marvel: AVX (2015) #3",
+      "url": "https://www.marvel.com/comics/issue/52979/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 140,
+      "sourcePosition": 150,
+      "issueId": 51857,
+      "title": "Ghost Racers (2015) #3",
+      "url": "https://www.marvel.com/comics/issue/51857/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 143,
+      "sourcePosition": 153,
+      "issueId": 53634,
+      "title": "Korvac Saga (2015) #3",
+      "url": "https://www.marvel.com/comics/issue/53634/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 150,
+      "sourcePosition": 160,
+      "issueId": 52466,
+      "title": "Secret Wars Journal (2015) #4",
+      "url": "https://www.marvel.com/comics/issue/52466/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 152,
+      "sourcePosition": 162,
+      "issueId": 52966,
+      "title": "X-Tinction Agenda (2015) #3",
+      "url": "https://www.marvel.com/comics/issue/52966/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 158,
+      "sourcePosition": 168,
+      "issueId": 51407,
+      "title": "Armor Wars (2015) #4",
+      "url": "https://www.marvel.com/comics/issue/51407/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 179,
+      "sourcePosition": 193,
+      "issueId": 53635,
+      "title": "Korvac Saga (2015) #4",
+      "url": "https://www.marvel.com/comics/issue/53635/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 182,
+      "sourcePosition": 196,
+      "issueId": 52980,
+      "title": "Giant-Size Little Marvel: AVX (2015) #4",
+      "url": "https://www.marvel.com/comics/issue/52980/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 186,
+      "sourcePosition": 200,
+      "issueId": 52467,
+      "title": "Secret Wars Journal (2015) #5",
+      "url": "https://www.marvel.com/comics/issue/52467/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 190,
+      "sourcePosition": 204,
+      "issueId": 51408,
+      "title": "Armor Wars (2015) #5",
+      "url": "https://www.marvel.com/comics/issue/51408/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 196,
+      "sourcePosition": 211,
+      "issueId": 52967,
+      "title": "X-Tinction Agenda (2015) #4",
+      "url": "https://www.marvel.com/comics/issue/52967/"
+    },
+    {
+      "kind": "lift-hold",
+      "index": 199,
+      "sourcePosition": 214,
+      "issueId": 51858,
+      "title": "Ghost Racers (2015) #4",
+      "url": "https://www.marvel.com/comics/issue/51858/"
+    }
+  ]
+}

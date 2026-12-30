@@ -419,6 +419,9 @@
                         <span class="fn" id="hero-fn"></span>
                       </div>
                     </a>
+                    <!-- Outside the cover link, which is hidden from assistive technology, so the
+                         credit Comic Vine asks for stays a link of its own that anyone can reach. -->
+                    <a class="cover-credit" id="hero-cover-credit" target="_blank" rel="noopener noreferrer" hidden>Cover from Comic Vine</a>
                   </div>
                   <div class="hero-body">
                     <!-- Carries real text before the first render. An empty heading is a
@@ -627,6 +630,7 @@
                     <span class="fs" id="issue-focus-fs"></span>
                     <span class="fn" id="issue-focus-fn"></span>
                   </div>
+                  <a class="cover-credit" id="issue-focus-credit" target="_blank" rel="noopener noreferrer" hidden>Cover from Comic Vine</a>
                 </div>
                 <div class="hero-body">
                   <p class="byline" id="issue-focus-by"></p>
@@ -1350,10 +1354,11 @@
                 <details class="setting-more">
                   <summary>How covers are requested</summary>
                   <p class="rail-hint">
-                    Covers load straight from Marvel's image servers, or for a few newer comics from
-                    Penguin Random House, Marvel's book distributor. An address naming any other host is
-                    never requested. Recap Page stores only the address, never the image. Switch covers
-                    off and no cover is requested at all.
+                    Covers load from Marvel's image servers, from Penguin Random House, or for some comics
+                    Marvel has no cover for, from Comic Vine. The site that sends a cover sees your network
+                    address and which cover was requested, and Comic Vine may recognize your browser from
+                    one cover to the next. Recap Page stores only the address, never the image. Switch
+                    covers off and no cover is requested at all.
                   </p>
                 </details>
               </div>
@@ -1485,9 +1490,8 @@
                 have read and links out to Marvel's own services. Open in Marvel app opens a comic directly in the
                 Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
                 Access is determined by Marvel, not this tracker.
-                Cover images load directly from Marvel's own servers, or for a
-                few newer comics from Penguin Random House, and an address on any other host is
-                refused rather than requested.
+                Cover images load directly from Marvel's own servers, from Penguin Random House, or
+                from Comic Vine, and an address on any other host is refused rather than requested.
                 Switching cover art off stops them being requested.
               </p>
 
@@ -1558,9 +1562,10 @@
                   Selecting comics and choosing a list stays on this device. Filling in details sends
                   every comic number still missing them, across every list you keep, starting with
                   the one you are about to read. Cover art is
-                  requested from Marvel's image servers as it appears, or for a few newer comics from
-                  Penguin Random House, so those servers see which comics are on screen; switching
-                  cover art off stops them being requested at all.
+                  requested from Marvel's image servers, Penguin Random House or Comic Vine as it
+                  appears, so those servers see which comics are on screen, and Comic Vine may recognize
+                  your browser from one cover to the next; switching cover art off stops them being
+                  requested at all.
                   Those are the only servers a cover is ever asked of: cover addresses from comic search
                   that point anywhere else are refused before anything is fetched.
                   Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.
