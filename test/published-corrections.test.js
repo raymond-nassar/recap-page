@@ -2,7 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
-import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import {
+  cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync,
+} from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 import { resolvedPlaceholderDescriptionLayer } from '../scripts/lib/description-revisions.mjs';
@@ -329,6 +333,52 @@ test('vendoring reads the applied Secret Wars guide back as its 25 lifted comics
     assert.equal(item.url, shipped.items[entry.index].url);
   }
   assert.ok(parsedOrder.entries.every((entry) => entry.findOnly !== true));
+});
+
+test('a full vendor run of the Secret Wars guide succeeds offline and keeps the 25 lifted', async () => {
+  const route = PUBLISHED_CORRECTION_ROUTES[SECRET_WARS];
+  const payloadFile = 'src/data/secret_wars_2015_event_tie_ins.json';
+  const checklistFile = `src/data/orders/${SECRET_WARS}.md`;
+  const shipped = JSON.parse(await readFile(payloadFile, 'utf8'));
+  // The vendor script writes beside itself, so it runs in a copy of the tree, and every provider
+  // answer comes from a cache built here, so no request leaves the machine.
+  const root = mkdtempSync(path.join(tmpdir(), 'mrt-vendor-lift-'));
+  try {
+    for (const dir of ['src', 'scripts']) cpSync(dir, path.join(root, dir), { recursive: true });
+    cpSync('package.json', path.join(root, 'package.json'));
+    const cache = path.join(root, 'metadata-cache');
+    mkdirSync(cache);
+    const sha = (text) => createHash('sha256').update(text, 'utf8').digest('hex');
+    for (const item of shipped.items) {
+      const url = `https://marvel.emreparker.com/v1/issues/${item.issueId}`;
+      const body = {
+        id: item.issueId, title: item.title, issueNumber: item.number,
+        // A lifted comic's provider record names a different page, so only the approved lift can
+        // put the owner's address back.
+        detailUrl: route.heldLifts[item.issueId] ? `https://www.marvel.com/comics/issue/${item.issueId}/provider_page` : item.url,
+        seriesId: item.seriesId, seriesName: item.seriesName, onSaleDate: item.onSale, unlimitedDate: item.mu,
+        digitalId: item.digitalId, cover: item.cover ? { path: item.cover.path, extension: item.cover.ext } : null,
+        pageCount: item.pageCount, creators: item.creators,
+      };
+      writeFileSync(path.join(cache, `${sha(url)}.json`), JSON.stringify({
+        url, urlSha256: sha(url), status: 200, body, bodySha256: sha(JSON.stringify(body)), fetchedAt: GENERATED_AT,
+      }));
+    }
+    execFileSync(process.execPath, ['scripts/vendor-orders.mjs', `--only=${SECRET_WARS}`, `--metadata-cache=${cache}`], {
+      cwd: root, stdio: 'pipe',
+    });
+    const vendored = JSON.parse(readFileSync(path.join(root, payloadFile), 'utf8'));
+    assert.deepEqual({ ...vendored, generatedAt: null }, { ...shipped, generatedAt: null });
+    const lifted = vendored.items.filter((item) => route.heldLifts[item.issueId]);
+    assert.equal(lifted.length, 25);
+    for (const item of lifted) {
+      assert.equal(item.url, route.heldLifts[item.issueId]);
+      assert.equal(Object.hasOwn(item, 'findOnly'), false);
+    }
+    assert.equal(readFileSync(path.join(root, checklistFile), 'utf8'), readFileSync(checklistFile, 'utf8'));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
 
 test('the restorer refuses a lifted line the approved table does not name, or a partial revert', async () => {
