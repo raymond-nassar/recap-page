@@ -3461,6 +3461,15 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* Skip's result offers Undo and See skipped comics side by side. */
 #done-result button + button { margin-inline-start: var(--space-5); }
 .empty-state #done-result { margin: 0 auto var(--space-5); text-align: start; }
+/* C5 (fourth review): on a phone the read confirmation's last word hung under the mark beside Undo.
+   The sentence is now its own block inset past the mark, and Undo starts the next line at the
+   notice's edge. Only the read confirmation in the Reading List, the one ok result there with a
+   single button, changes; Home's Continue reading keeps its bar, which must stay under half a phone
+   screen at the largest text size. */
+@media (max-width: 700px) {
+  #view-read #done-result.notice-ok:has(> button:only-of-type) .grow { display: block; margin-inline-end: 0; padding-inline-start: var(--space-10); }
+  #view-read #done-result.notice-ok:has(> button:only-of-type) > button { margin-block-start: var(--space-3); }
+}
 
 .completion-wrapup { margin-block: var(--space-6); overflow-wrap: anywhere; }
 .completion-mark { min-height: var(--target); color: var(--accent-text); font-weight: 600; }

@@ -4,6 +4,7 @@
 import { prepare, restore } from './browser-second-review.mjs';
 import { libraryState } from './browser-third-review.mjs';
 import { readFileSync } from 'node:fs';
+import { addIssuesToList, createEmptyState, createList, setActive } from '../src/js/lib/model.js';
 
 // The harness serves a small fixture catalog by default, so the real one is handed over explicitly.
 const actualCatalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
@@ -89,6 +90,65 @@ export const fourthReviewControls = {
         }, `${prefix}-results`);
         t.check(`${route} 393px: the information button stays beside the result count`,
           row.info[0] >= row.textRight && row.info[1] < row.textBottom && row.info[2] >= 44 && row.info[3] >= 44, JSON.stringify(row));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
+// C5. After Mark read on a phone, the confirmation is one block inset past its mark and Undo starts
+// the next line at the notice's edge. On a desktop the sentence and Undo still share a line, and
+// Undo still hands focus back to Mark read.
+function readState() {
+  let state = createList(createEmptyState(), { id: 'fourth-c5', name: 'Fourth review reading list' });
+  state = addIssuesToList(state, 'fourth-c5', Array.from({ length: 3 }, (_, index) => ({
+    issueId: 940100 + index, number: String(index + 1), seriesName: 'Secret Wars: Battleworld Chronicles', seriesId: 9401, source: 'manual',
+    title: `Secret Wars: Battleworld Chronicles of the Last Incursion (2015) #${index + 1}`,
+  }))).state;
+  return setActive(state, 'fourth-c5');
+}
+
+export const fourthReviewUndo = {
+  id: 'fourth-review-undo',
+  title: 'The read confirmation is one inset block with Undo below it on a phone, unchanged on a desktop',
+  async run(page, t) {
+    try {
+      for (const [width, theme] of [[393, 'light'], [393, 'forced'], [1280, 'light']]) {
+        const done = await prepare(page, { width, theme, route: 'read/fourth-c5', state: readState() });
+        await page.waitForSelector('#view-read:not([hidden]) #btn-hero-done', { visible: true, timeout: 15000 });
+        await page.evaluate(() => document.getElementById('btn-hero-done').click());
+        await page.waitForSelector('#done-result button', { visible: true, timeout: 15000 });
+        const m = await page.evaluate(() => {
+          const note = document.getElementById('done-result');
+          const grow = note.querySelector('.grow');
+          const button = note.querySelector('button');
+          const mark = getComputedStyle(note, '::before');
+          const lines = [...grow.getClientRects()].map((r) => Math.round(r.left));
+          const box = note.getBoundingClientRect(), text = grow.getBoundingClientRect(), undo = button.getBoundingClientRect();
+          const range = document.createRange(); range.selectNodeContents(grow);
+          const textLines = [...range.getClientRects()].map((r) => Math.round(r.left));
+          return {
+            display: getComputedStyle(grow).display, lines, textLines,
+            markRight: Math.round(box.left + parseFloat(mark.left) + parseFloat(mark.width)),
+            contentLeft: Math.round(box.left + note.clientLeft + parseFloat(getComputedStyle(note).paddingLeft)),
+            undo: [Math.round(undo.left), Math.round(undo.top), undo.height], textBottom: Math.round(text.bottom),
+            textRight: Math.round(text.right),
+          };
+        });
+        if (width === 393) {
+          t.check(`393px ${theme}: every line of the read confirmation starts past its mark`,
+            m.display === 'block' && m.textLines.length > 1 && m.textLines.every((left) => left >= m.markRight), JSON.stringify(m));
+          t.check(`393px ${theme}: Undo starts its own line at the notice's edge and keeps the 44px target`,
+            Math.abs(m.undo[0] - m.contentLeft) <= 1 && m.undo[1] >= m.textBottom && m.undo[2] >= 44, JSON.stringify(m));
+        } else {
+          t.check('1280px: Undo still follows the sentence on its last line', m.display === 'inline' && m.undo[1] < m.textBottom, JSON.stringify(m));
+        }
+        await page.evaluate(() => document.querySelector('#done-result button').click());
+        await page.waitForFunction(() => document.activeElement?.id === 'btn-hero-done', { timeout: 15000 }).catch(() => {});
+        t.check(`${width}px ${theme}: Undo still returns focus to Mark read`,
+          await page.evaluate(() => document.activeElement?.id === 'btn-hero-done'));
         await done();
       }
     } finally {
