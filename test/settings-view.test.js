@@ -507,3 +507,10 @@ test('cover art is changed only in Settings, not in the Home or reading headers'
 test('each notice kind keeps its own mark in the stylesheet', () => {
   assert.equal(new Set(NOTICE_KINDS.map(noticeMark)).size, NOTICE_KINDS.length);
 });
+
+// The reading view's button is named Mark read, so the shortcut help names it the same way (owner,
+// 2026-12-29).
+test('the reading shortcut help names the Mark read button', () => {
+  const help = HTML.match(/<p[^>]*id="reading-shortcut-storage-help"[^>]*>([^<]*)<\/p>/)[1];
+  assert.equal(help, 'You can still select Mark read. Only a complete backup includes this choice.');
+});
