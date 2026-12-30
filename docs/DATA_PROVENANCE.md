@@ -5268,10 +5268,18 @@ to that comic's Comic Vine page beside it.
   "comic_vine=proceed_with_credit". The decisions of December 29, 2026:
   "permission=ask_first, deadline=December 30, default_setting=on_by_default, match_rule=standard,
   credit_placement=start_three, credit_text=approve" and "permission_date=option_c_dec30,
-  wording=approve". The owner asks Comic Vine for written permission first. If Comic Vine has not
-  replied by December 30, 2026, the covers ship under its published API terms
-  (https://comicvine.gamespot.com/api/, read December 28, 2026): non-commercial use, a link back
-  to Comic Vine wherever its data is used, and access that Comic Vine may withdraw at any time.
+  wording=approve". The owner asked Comic Vine for written permission first, and the plan was to
+  ship under its published terms only if no reply had come by December 30, 2026. On the evening of
+  December 29, 2026, before any reply, the owner chose to ship under the published terms that
+  night: "If we're following all of the Comic Vine terms of service, I feel confident in merging
+  the PR for the missing covers and proceeding with version 6.0 tonight", then "merge_tonight".
+  Before choosing, the owner was shown that term 5 is a judgment call, which this record reads
+  against vendoring (the Comic Vine row in the table above, kept as written). The six terms
+  (https://comicvine.gamespot.com/api/, read December 29, 2026): non-commercial use only; 200
+  requests per resource per hour, with velocity detection, and cached replies; no competing
+  product; a link back to Comic Vine on any page that uses its data; no redistribution in another
+  form, editing, manipulation or reproduction on any other medium, and no use of its name to
+  promote a work; and access that Comic Vine may refuse at any time.
 - **What is kept.** Two addresses per comic and nothing else: the tail of the cover image address
   and the tail of the comic's Comic Vine page. They live in `src/data/comicVineCovers.js`, one row
   per Marvel issue number. No title, date, credit, description, image or Comic Vine number beyond
