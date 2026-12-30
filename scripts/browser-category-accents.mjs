@@ -276,15 +276,25 @@ export const categoryPageHeaders = {
       JSON.stringify(forced.map(({ key, edge, wash }) => ({ key, edge, wash }))));
     // Forced colors repaint every background with the system color before it can be read, so the
     // tint would look absent whether or not the stylesheet removes it. Opting the headers out of that
-    // repaint exposes the author's forced-colors rule, which must leave no tint at all.
-    await page.evaluate(() => {
-      const style = document.createElement('style');
-      style.textContent = '[id^="view-"] > .head { forced-color-adjust: none !important; }';
-      document.head.append(style);
-    });
+    // repaint exposes the author's forced-colors rule, which must leave no tint at all. The opt-out is
+    // set on each header's own style, because the app's content security policy blocks an injected
+    // style element: that one never applied, and the check read the system Canvas color at alpha 0,
+    // which matched the expected string only where the default color scheme was dark. CI read
+    // rgba(255, 255, 255, 0) on 2026-12-30 (WACK 52798114216) and failed a stylesheet that was right.
+    const optedOut = await page.$$eval('[id^="view-"] > .head', (heads) => heads.map((head) => {
+      head.style.setProperty('forced-color-adjust', 'none', 'important');
+      return getComputedStyle(head).forcedColorAdjust;
+    }));
+    t.check('forced colors: every category header can be opted out of the system repaint for reading',
+      optedOut.length >= 8 && optedOut.every((value) => value === 'none'), JSON.stringify(optedOut));
     const authored = await pageHeaders(page);
+    const alpha = (color) => {
+      if (color === 'transparent') return 0;
+      const parts = /^rgba?\(([^)]*)\)$/.exec(color)?.[1].split(/[\s,/]+/).filter(Boolean);
+      return parts?.length === 4 ? Number(parts[3]) : parts?.length === 3 ? 1 : NaN;
+    };
     t.check('forced colors: the stylesheet itself removes each category header\'s tint',
-      authored.length === 8 && authored.every(({ tint }) => tint === 'rgba(0, 0, 0, 0)'),
+      authored.length === 8 && authored.every(({ tint }) => alpha(tint) === 0),
       JSON.stringify(authored.map(({ key, tint }) => [key, tint])));
     await open(page, { width: 1280 });
   },
