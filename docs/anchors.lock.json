@@ -6699,8 +6699,8 @@
     "fp": "f9313994893928f8",
     "head": "function notify(sel, msg, kind = 'ok', key = sel, action = null, dismiss = null, { passive = false }"
   },
-  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/data.js:405-433|0": {
-    "anchor": "src/js/views/data.js:405-433",
+  "docs/UX_STUDY.md|ux-h-003-deleting-a-list-cannot-be-undone-while-|src/js/views/data.js:431-459|0": {
+    "anchor": "src/js/views/data.js:431-459",
     "fp": "06c78cd096a333e4",
     "head": "nodes.undoRestore.addEventListener('click', async () => {"
   },

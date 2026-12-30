@@ -544,7 +544,7 @@ const MUTATIONS = [
     breaks: 'backup-transfer-guidance',
     why: 'parser-led refusals and closed incident tools remove actionable backup recovery guidance',
     rewriteData: (source) => source.replaceAll(
-      'Reading data is unchanged. Choose a reading-data JSON backup from this app and try again.',
+      "Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again.",
       'Technical backup refusal.',
     ),
     rewriteCompletion: (source) => source.replace(
@@ -9910,7 +9910,9 @@ const SCENARIOS = [
       });
       await page.waitForFunction(() => !document.querySelector('#restore-file').disabled && document.querySelector('#restore-report').textContent.length > 0);
       t.check('malformed backup names unchanged reading data and useful next action before technical detail',
-        await page.$eval('#restore-report', (node) => node.textContent.includes('Reading data is unchanged. Choose a reading-data JSON backup'))
+        await page.$eval('#restore-report', (node) => node.querySelector('.notice').textContent === "Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again."
+          && !node.querySelector('details').open && /^Show details/.test(node.querySelector('details').textContent)
+          && node.querySelector('details').textContent.includes('Not valid JSON'))
           && await page.evaluate((raw) => localStorage.getItem('mrt.state.v2') === raw && !document.querySelector('#ask').open, before));
       t.check('malformed backup focuses its enabled field with associated invalid status',
         await page.evaluate(() => document.activeElement.id === 'restore-file'
