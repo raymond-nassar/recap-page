@@ -3,6 +3,7 @@
 // Each scenario reuses the second review's blank, offline page set-up and runs on the ephemeral port.
 import { prepare, restore } from './browser-second-review.mjs';
 import { libraryState } from './browser-third-review.mjs';
+import { LIST_HISTORY_FORMAT, LIST_HISTORY_KEY } from '../src/js/lib/listHistory.js';
 import { readFileSync } from 'node:fs';
 import { addIssuesToList, createEmptyState, createList, setActive } from '../src/js/lib/model.js';
 
@@ -199,6 +200,110 @@ export const fourthReviewRows = {
           open.panel >= Math.min(open.inner, 36 * 16) - 1 && open.overflow <= 0, JSON.stringify(open));
         await done();
       }
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
+// C2. A saved list is a horizontal spine on Home, in Library and on Completed: covers at the left,
+// title and bar beside them and the count and state on one line below the bar. A desktop shelf holds
+// three to a row where three 18rem cards fit, as on Home, and two in Library's narrower column, with
+// every card in a row the same height. A long title wraps rather than being cut, Completed keeps its
+// dated line, and doubled text takes fewer columns and never runs out of its card.
+function shelf(page, section) {
+  return page.evaluate((id) => {
+    const cards = [...document.querySelectorAll(`#${id} .yours a`)].filter((a) => a.getClientRects().length);
+    const r = (node) => node && node.getBoundingClientRect();
+    return {
+      overflow: document.documentElement.scrollWidth - innerWidth,
+      cards: cards.map((a) => {
+        const box = r(a), covers = r(a.querySelector('.mosaic')), name = r(a.querySelector('.yours-name')), bar = r(a.querySelector('.pbar'));
+        const count = r(a.querySelector('.yours-count')), badge = r(a.querySelector('.badge')), detail = r(a.querySelector('.yours-detail'));
+        const parts = [name, bar, count, badge, detail].filter(Boolean);
+        return {
+          left: Math.round(box.left), top: Math.round(box.top), height: Math.round(box.height),
+          beside: parts.every((part) => part.left >= covers.right),
+          barUnderName: Math.abs(bar.left - name.left) < 1 && bar.top >= name.bottom - 1,
+          countLine: count.top >= bar.bottom - 1 && (!badge || Math.abs(badge.top - count.top) < 4),
+          detailBelow: !detail || detail.top >= count.bottom - 1,
+          inside: parts.concat(covers).every((part) => part.right <= box.right + .5 && part.bottom <= box.bottom + .5),
+          clipped: a.querySelector('.yours-name').scrollWidth > a.querySelector('.yours-name').clientWidth + 1,
+        };
+      }),
+    };
+  }, section);
+}
+
+function shelfState() {
+  const state = libraryState({ lists: 7 });
+  state.lists['third-3'].name = 'Secret Wars (2015): Event and tie-ins, with every crossover issue in reading order';
+  return state;
+}
+
+export const fourthReviewShelf = {
+  id: 'fourth-review-shelf',
+  title: 'Saved lists read as a horizontal spine, three to a desktop row at most, with Completed keeping its date',
+  async run(page, t) {
+    const verdict = (label, m, { columns, equalRows = false }) => {
+      const lefts = new Set(m.cards.map((c) => c.left));
+      t.check(`${label}: covers lead and the title, bar, count and state sit beside them`,
+        m.cards.length > 0 && m.cards.every((c) => c.beside && c.barUnderName && c.countLine && c.detailBelow), JSON.stringify(m));
+      t.check(`${label}: ${columns} to a row, nothing cut or outside its card, no sideways scroll`,
+        lefts.size === columns && m.cards.every((c) => c.inside && !c.clipped) && m.overflow <= 0, JSON.stringify(m));
+      if (equalRows) {
+        const tops = [...new Set(m.cards.map((c) => c.top))];
+        t.check(`${label}: every card in a row is the same height`,
+          tops.every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.height)).size === 1), JSON.stringify(m));
+      }
+    };
+    try {
+      for (const [width, theme, route, section, columns] of [
+        [1280, 'light', 'home', 'home-yours', 3], [1280, 'dark', 'library', 'library-yours', 2],
+        [393, 'light', 'home', 'home-yours', 1], [393, 'forced', 'library', 'library-yours', 1],
+      ]) {
+        const done = await prepare(page, { width, theme, route, state: shelfState() });
+        await page.waitForSelector(`#${section} .yours a`, { visible: true, timeout: 15000 });
+        await frames(page);
+        verdict(`${route} ${width}px ${theme}`, await shelf(page, section), { columns, equalRows: width > 700 });
+        if (route === 'home' && width === 1280) {
+          // Larger text alone, not the root size, so the cards' floor grows while the page width holds.
+          await page.evaluate(() => { document.body.style.fontSize = '200%'; });
+          await frames(page);
+          const large = await shelf(page, section);
+          t.check('home 1280px doubled text: the shelf takes fewer, wider columns with nothing cut',
+            new Set(large.cards.map((c) => c.left)).size < 3 && large.cards.every((c) => c.inside && !c.clipped) && large.overflow <= 0,
+            JSON.stringify(large));
+        }
+        if (width === 393) {
+          await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+          await frames(page);
+          const large = await shelf(page, section);
+          t.check(`${route} 393px ${theme} doubled text: every piece stays inside its card without sideways scroll`,
+            large.cards.every((c) => c.inside && !c.clipped) && large.overflow <= 0, JSON.stringify(large));
+        }
+        await done();
+      }
+      // Completed keeps its dated line beneath the count.
+      const state = shelfState();
+      const history = { format: `${LIST_HISTORY_FORMAT}`, version: 1, records: ['third-1', 'third-2'].map((listId, index) => ({
+        listId, created: state.lists[listId].created, catalogId: null, completedAt: Date.UTC(2026, 11, 28 + index), rating: index ? null : 'up',
+      })) };
+      const seeded = await page.evaluateOnNewDocument((key, value) => {
+        if (!localStorage.getItem(key)) localStorage.setItem(key, value);
+      }, LIST_HISTORY_KEY, JSON.stringify(history));
+      for (const width of [1280, 393]) {
+        const done = await prepare(page, { width, route: 'completed', state });
+        await page.waitForSelector('#completed-list a', { visible: true, timeout: 15000 });
+        await frames(page);
+        const m = await shelf(page, 'view-completed');
+        t.check(`completed ${width}px: each card keeps its dated line below the count, beside the covers`,
+          m.cards.length === 2 && m.cards.every((c) => c.beside && c.detailBelow && c.inside) && m.overflow <= 0
+          && await page.evaluate(() => [...document.querySelectorAll('#completed-list .yours-detail')].every((n) => /Completed /.test(n.textContent))),
+          JSON.stringify(m));
+        await done();
+      }
+      await page.removeScriptToEvaluateOnNewDocument(seeded.identifier);
     } finally {
       await restore(page);
     }
