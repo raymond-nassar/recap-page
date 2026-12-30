@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { issuePresentation, resolveIssueFocus } from '../src/js/lib/issueFocus.js';
+import { echoesTitle, issuePresentation, resolveIssueFocus } from '../src/js/lib/issueFocus.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (path) => readFileSync(join(ROOT, path), 'utf8');
@@ -27,6 +27,15 @@ function state(overrides = {}) {
     ...overrides,
   };
 }
+
+test('a byline is an echo only when it is exactly the series the heading already leads with', () => {
+  assert.equal(echoesTitle('House of M (2005)', 'House of M (2005) #2'), true);
+  assert.equal(echoesTitle('House of M (2005) · Brian Michael Bendis', 'House of M (2005) #2'), false, 'credits are not an echo');
+  assert.equal(echoesTitle('Excalibur (2005)', 'House of M (2005) #2'), false, 'another series is not an echo');
+  assert.equal(echoesTitle('House of M', 'House of M (2005) #2'), false, 'a series without its year is not the heading\'s line');
+  assert.equal(echoesTitle('', 'House of M (2005) #2'), false);
+  assert.equal(echoesTitle('House of M (2005)', undefined), false);
+});
 
 test('saved issues resolve without a request or state write', async () => {
   let requests = 0;
@@ -330,7 +339,8 @@ test('every issue-bearing surface uses the shared focus route while retaining re
   assert.match(search, /if \(checkbox\.checked\) selectComics\(\[item\]\)/);
   assert.match(add, /selected\.set\(item\.issueId, mergeIssueMetadata\(selected\.get\(item\.issueId\), item\)\)/);
   assert.doesNotMatch(search, /saveSelection\(/);
-  assert.match(add, /result = saveSelection\(\[\.\.\.selected\.values\(\)\]/);
+  assert.match(add, /const submitted = \[\.\.\.selected\.values\(\)\]/);
+  assert.match(add, /result = await saveSelection\(submitted, destination\)/);
 
   const library = read('src/js/views/library.js');
   assert.match(library, /view\.value === 'library-read'/);
@@ -356,7 +366,7 @@ test('same-tab focus navigation stores an ephemeral opener and pushes exactly on
   assert.match(restore, /target\.focus\(\)/);
   assert.match(restore, /focusViewHeading\(view\)/);
   const sync = main.slice(main.indexOf('function syncHash'), main.indexOf('function applyRoute'));
-  assert.match(sync, /const stale = \['issueFocusOpener', 'universeOpener', 'seriesOpener'\]/);
+  assert.match(sync, /const stale = \['issueFocusOpener', 'universeOpener', 'seriesOpener', 'issueGuideOpener'\]/);
   assert.match(sync, /key !== keptOpener && Object\.hasOwn\(current, key\)/);
   assert.match(sync, /stale\.forEach\(\(key\) => delete current\[key\]\)/);
   assert.match(sync, /history\.replaceState\(Object\.keys\(current\)\.length \? current : null/);

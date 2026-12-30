@@ -153,7 +153,9 @@ test('Hickman Avengers lead-ups sit just before Infinity, Original Sin and Secre
 
 // Each lead-up keeps the source positions it publishes, so a dropped, moved or renumbered comic
 // fails here rather than reading as a shorter list. Positions and gaps were derived from the
-// Comic Book Herald sections each checklist names, retrieved on 2026-12-12.
+// Comic Book Herald sections each checklist names, retrieved on 2026-12-12. The 20 essentials since
+// Secret Wars article extended three of them with rows that carry no source position; the fourth
+// number counts those rows so the extension cannot grow or shrink unseen.
 test('event lead-ups sit just before their events, keep their source positions and repeat no timeline comic', () => {
   const selected = modernTimelineLists(catalog.lists);
   const at = (id) => selected.findIndex((item) => item.id === id);
@@ -161,7 +163,7 @@ test('event lead-ups sit just before their events, keep their source positions a
     catalog.lists.find((item) => item.id === id).file), 'utf8')).items;
   const span = (first, last) => Array.from({ length: last - first + 1 }, (_, i) => first + i);
   const leadUps = [
-    ['thor-before-war-of-the-realms', 'venom-before-absolute-carnage', span(1, 51)],
+    ['thor-before-war-of-the-realms', 'venom-before-absolute-carnage', span(1, 51), 25],
     ['venom-before-absolute-carnage', 'war-of-the-realms', span(1, 18)],
     ['eternals-before-judgment-day', 'judgment-day', [...span(7, 17), 21]],
     ['venom-before-king-in-black', 'king-in-black', [1, 2, ...span(4, 26)]],
@@ -181,13 +183,13 @@ test('event lead-ups sit just before their events, keep their source positions a
     ['spider-man-before-gang-war', 'gang-war', span(11, 20)],
     ['krakoa-before-fall-of-the-house-of-x', 'fall-house-x-rise-powers-x',
       [1, 2, 6, ...span(13, 23), 26, 29, 34, 36, 37, 42, 100, 101, 113, 114, 116, 131, 141, 144, 146]],
-    ['blade-and-moon-knight-before-blood-hunt', 'blood-hunt', [...span(8, 34), ...span(36, 39), 45]],
-    ['doctor-doom-before-one-world-under-doom', 'one-world-under-doom', [1, 2, 3, 5]],
+    ['blade-and-moon-knight-before-blood-hunt', 'blood-hunt', [...span(8, 34), ...span(36, 39), 45], 23],
+    ['doctor-doom-before-one-world-under-doom', 'one-world-under-doom', [1, 2, 3, 5], 16],
   ];
-  for (const [id, next, sourcePositions] of leadUps) {
+  for (const [id, next, sourcePositions, articleRows = 0] of leadUps) {
     assert.ok(at(id) >= 0, `${id} is on the timeline`);
     assert.equal(at(next), at(id) + 1, `${id} leads straight into ${next}`);
-    assert.equal(items(id).length, sourcePositions.length, id);
+    assert.equal(items(id).length, sourcePositions.length + articleRows, id);
     const checklist = readFileSync(join(ROOT, 'src', 'data', 'orders', `${id}.md`), 'utf8');
     assert.deepEqual([...checklist.matchAll(/mrt:source-occurrence=(\d+)/g)].map((match) => Number(match[1])),
       sourcePositions, `${id} keeps its source positions`);
@@ -538,15 +540,15 @@ test('the shipped Modern Timeline carries all chapters into the Avengers era', (
   assert.deepEqual(timelineIds.slice(timelineIds.indexOf('empyre') + 1, timelineIds.indexOf('empyre') + 3),
     ['krakoa-before-x-of-swords', 'x-of-swords'], 'Empyre keeps its source place before X of Swords and its lead-up');
   assert.deepEqual(selectedLists.slice(-6).map(({ id, timeline }) => [id, timeline]), [
-    ['doctor-doom-before-one-world-under-doom', 2025],
     ['one-world-under-doom', 2025],
     ['x-manhunt', 2025],
     ['imperial', 2025],
     ['x-men-age-of-revelation', 2025],
     ['avengers-armageddon', 2026],
+    ['queen-in-black', 2026],
   ]);
   const doomStory = selectedStories.find(({ key }) => key === 'list:one-world-under-doom');
-  assert.equal(selectedStories.at(-1).key, 'list:avengers-armageddon');
+  assert.equal(selectedStories.at(-1).key, 'list:queen-in-black');
   assert.equal(doomStory.lists.length, 1);
   assert.equal(doomStory.lists[0].description.includes(
     'Doctor Strange of Asgard (2025) #1-5 is an optional tie-in.',

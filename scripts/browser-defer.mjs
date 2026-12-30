@@ -5,7 +5,14 @@ import {
 const KEY = 'mrt.state.v2';
 const ids = [510001, 510002, 510003];
 const row = (id, act) => `#rows [data-key="${id}"][data-act="${act}"]`;
-const click = (page, selector) => page.$eval(selector, (element) => element.click());
+const click = async (page, selector) => {
+  if (selector.endsWith('[data-act="defer"]') || selector.endsWith('[data-act="remove"]')) {
+    await page.$eval(selector.replace(/\[data-act="[^"]+"\]$/, '[data-act="more"]'), (button) => {
+      if (button.getAttribute('aria-expanded') !== 'true') button.click();
+    });
+  }
+  await page.$eval(selector, (element) => element.click());
+};
 const raw = (page) => page.evaluate((key) => localStorage.getItem(key), KEY);
 const saved = async (page) => JSON.parse(await raw(page));
 
@@ -289,65 +296,43 @@ export const deferUndoMutations = [
 
 const FIRST_RUN = 'Comics open in the Marvel Comics app. When you finish one, press Mark read.';
 
+// Owner decision, 2026-12-29: the list's own commands say what to do, so the first-run help under
+// them is gone and the progress line follows the commands directly.
 function firstRunHelp(page) {
-  return page.evaluate(() => {
-    const help = document.querySelector('#hero-first-run');
-    const box = help.getBoundingClientRect();
+  return page.evaluate((text) => {
+    const progress = document.querySelector('#hero-progress');
     return {
-      text: help.textContent, visible: help.checkVisibility(),
-      after: help.previousElementSibling && help.previousElementSibling.id,
-      left: box.left, right: box.right, width: document.documentElement.clientWidth,
+      help: document.querySelector('#hero-first-run') !== null,
+      text: document.querySelector('#view-read').textContent.includes(text),
+      after: progress?.previousElementSibling?.id ?? null,
+      overview: progress?.parentElement?.id === 'reading-overview',
+      visible: progress?.checkVisibility() ?? false,
       overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
     };
-  });
+  }, FIRST_RUN);
 }
 
 export const firstRunHelpScenario = {
   id: 'first-run-help',
-  title: 'The first-run help shows under the hero commands until a comic in the list is marked read',
+  title: 'A list with nothing read shows no first-run help, and its progress follows the hero commands',
   async run(page, t) {
     await setup(page);
-    const wide = await firstRunHelp(page);
-    t.check('1280px: a list with nothing read shows the exact help under the hero commands, without overflow',
-      wide.text === FIRST_RUN && wide.visible && wide.after === 'hero-primary-actions'
-      && wide.left >= 0 && wide.right <= wide.width && !wide.overflow, JSON.stringify(wide));
-
-    await page.setViewport({ width: 390, height: 900 });
-    const phone = await firstRunHelp(page);
-    t.check('390px: the help stays visible inside the page, which does not overflow',
-      phone.visible && phone.left >= 0 && phone.right <= phone.width && !phone.overflow,
-      JSON.stringify(phone));
-
-    await page.evaluate(() => { location.hash = '#/home'; });
-    await page.waitForSelector('#view-home:not([hidden])');
-    const home = await page.evaluate((text) => ({
-      inHome: document.querySelector('#view-home').textContent.includes(text),
-      continueShown: document.querySelector('#chero-h').checkVisibility(),
-    }), FIRST_RUN);
-    t.check('Home\'s Continue card does not carry the help', !home.inHome && home.continueShown,
-      JSON.stringify(home));
-
-    await page.evaluate(() => { location.hash = '#/read/defer'; });
-    await page.waitForSelector('#view-read:not([hidden])');
-    await page.setViewport({ width: 1280, height: 900 });
-    await click(page, '#btn-hero-done');
-    await page.waitForFunction((issueId, key) => JSON.parse(localStorage.getItem(key)).read[issueId] !== undefined,
-      {}, ids[0], KEY);
-    const read = await firstRunHelp(page);
-    t.check('Marking the first comic read hides the help', !read.visible, JSON.stringify(read));
+    // At 700px and below the list moves its progress into the overview panel on a media query
+    // listener, so each case waits for the layout its width selects rather than reading the page
+    // before the move lands. The full suite once caught the phone case mid-move.
+    for (const [width, height, phone] of [[1280, 900, false], [390, 900, true]]) {
+      await page.setViewport({ width, height });
+      await page.waitForFunction((wanted) => (document.querySelector('#hero-progress')?.parentElement?.id
+        === 'reading-overview') === wanted, {}, phone);
+      const shown = await firstRunHelp(page);
+      const placed = phone ? shown.overview : shown.after === 'hero-primary-actions';
+      t.check(`${width}px: no first-run help, progress ${phone ? 'in the list overview' : 'directly under the commands'}, no overflow`,
+        !shown.help && !shown.text && placed && shown.visible && !shown.overflow, JSON.stringify(shown));
+    }
   },
 };
 
-export const firstRunHelpMutations = [
-  {
-    id: 'first-run-help-kept', breaks: 'first-run-help',
-    why: 'the help stays after the reader has marked a comic read, so it tells them what they already know',
-    rewriteReading: (source) => source.replace(
-      "$('#hero-first-run').hidden = read > 0;",
-      "$('#hero-first-run').hidden = false;",
-    ),
-  },
-];
+export const firstRunHelpMutations = [];
 
 export const deferLifecycle = {
   id: 'defer-lifecycle',
@@ -510,6 +495,7 @@ export const deferPersistence = {
       // replaced while that change was in flight instead of the one just opened (#1329).
       await page.goto('about:blank');
       await page.goto(`${page.__origin}/#/read/defer?full=1`, { waitUntil: 'load' });
+      await click(page, row(ids[0], 'more'));
       t.check('Reload paints retained intent on read rows with an explicit Clear action',
         await page.$eval(row(ids[0], 'defer'), (e) => e.textContent === 'Clear skip')
         && (await saved(page)).read[ids[0]] === 510);

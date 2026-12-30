@@ -284,7 +284,9 @@ test('the child overlap matrix is current, disjoint and aggregates to the parent
       pinned.internalChildOverlapCount,
       pinned.matrixSha256,
     ],
-    [120, 56, 33, 644, 0, 'e5facc1dc0c0c127d2feaf184200dfeb8dd1eaddc3b1727ea611fc1df4f803c2'],
+    // The 6.0.0 Blink, Bullseye, Cyclops, Green Goblin, Jean Grey, Kingpin, Mysterio and Psylocke
+    // spotlights share chapter comics, so eight more lists and 31 more pairs.
+    [151, 63, 41, 790, 0, '946604e5abb0f6b25553a22ebe2434a83d846655597b10c1dcd1298af65494b5'],
   );
 });
 

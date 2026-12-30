@@ -89,6 +89,8 @@ test('the 2025 to 2026 section carries the approved lists in order', () => {
     'list:captain-america-2025-our-secret-wars', 'list:doctor-doom-before-one-world-under-doom',
     'list:one-world-under-doom', 'list:x-manhunt',
     'list:imperial', 'list:x-men-age-of-revelation', 'list:avengers-armageddon',
+    // The owner placed Queen in Black after Armageddon on the Modern Timeline (#1543).
+    'list:queen-in-black',
   ]);
 });
 

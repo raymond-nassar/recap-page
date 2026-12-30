@@ -160,7 +160,9 @@ test('Genres renders both choices independently and names no path start', () => 
     .some(({ class: name }) => name === 'rail-hint shelf-orientation'), false);
 });
 
-test('Modern Timeline names both choices that start the path they share', async () => {
+// Owner decision, 2026-12-29: the timeline itself shows where each period starts, so the sentence
+// naming the first stops is gone from Modern Timeline as well.
+test('Modern Timeline no longer names the stops that start each path', async () => {
   const event = (list) => ({ ...list, type: 'event' });
   const after = entry('after', { type: 'event', timeline: 2015 });
   const fixture = viewFixture([event(fast), event(full), after], {
@@ -168,7 +170,7 @@ test('Modern Timeline names both choices that start the path they share', async 
   });
   await fixture.view.render('catalog');
   const orientation = fixture.nodes.results.children.find(({ class: name }) => name === 'rail-hint shelf-orientation');
-  assert.equal(orientation?.text, `Start Route with ${fast.name} or ${full.name}.`);
+  assert.equal(orientation, undefined);
 });
 
 // Character spotlights shows three groups of controls, so its category group names itself on the

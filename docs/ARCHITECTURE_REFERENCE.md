@@ -9,7 +9,7 @@ source can be reviewed alongside the prose.
 ## The three entry points
 
 The desktop source has three pages at one origin, each loading one module: the tracker at
-`src/index.html:1834`, the reader launch tab at `src/open.html:24`, and the development-only fault
+`src/index.html:1852`, the reader launch tab at `src/open.html:24`, and the development-only fault
 harness at `src/dev-faults.html:137`.
 
 The tracker entry calls `boot()`, then wires optional installation and the Store app's question
@@ -27,7 +27,7 @@ No account, storage migration or native wrapper is introduced.
 ## The module graph, drawn as ownership
 
 Most modules expose stateless functions and contracts. The controller constructs the core services
-at `src/js/main.js:132-184` and keeps application-wide bookkeeping at module scope. Constructed views
+at `src/js/main.js:137-189` and keeps application-wide bookkeeping at module scope. Constructed views
 own their screen-local state. That block shows service wiring, not every value held in memory.
 
 ```mermaid
@@ -96,7 +96,7 @@ its queue and two rolling windows at `src/js/lib/limiter.js:11-20`, so separate 
 independent budgets. Save education state is instance-owned too.
 
 **Changing the API base replaces the client and cache.** The replacement goes to the Hydrator at
-`src/js/main.js:2779-2781`. The Store stays in place, as does the rate limiter: its budget belongs to the reader's
+`src/js/main.js:2814-2816`. The Store stays in place, as does the rate limiter: its budget belongs to the reader's
 connection, not the configured service.
 
 **The app supplies one limiter and cache.** `MarvelApi` can construct its own at `src/js/api.js:70-71`,
@@ -109,7 +109,7 @@ durable storage remain: normalization drops it at `src/js/lib/model.js:246-248`,
 strip it at `src/js/api.js:121`, and the request uses `no-store`.
 
 **Curated authoring is Node-only.** `src/js/lib/curated.js` parses the manifest for
-`scripts/vendor-orders.mjs:34` and `scripts/author-cbh-packet.mjs:9`. These never run in the browser.
+`scripts/vendor-orders.mjs:35` and `scripts/author-cbh-packet.mjs:9`. These never run in the browser.
 The Node-only `scripts/lib/chapter-orders.mjs` turns a noncatalog source order into ordinary child
 payloads, catalog entries, a reading path, and overlap evidence. The browser needs no partition
 model. Every other module under `src/js/lib/` is browser-reachable.
@@ -191,8 +191,8 @@ flowchart TD
 
 Targeted vendoring reuses pinned payloads for skipped orders, derives the full catalog, then writes
 the complete output batch atomically, including `catalog.json` and generated overlap artifacts,
-at `scripts/vendor-orders.mjs:1105-1227`. Runtime shares the same-origin catalog load and permits
-an explicit retry at `src/js/main.js:2405-2427`, independently of the metadata service.
+at `scripts/vendor-orders.mjs:1123-1248`. Runtime shares the same-origin catalog load and permits
+an explicit retry at `src/js/main.js:2442-2464`, independently of the metadata service.
 
 Series and creator names are searched in vendored indexes. Browsing a matching name pages its comics
 from the API into a read-only preview. Issue, series, and creator results share an in-memory selection;
@@ -253,69 +253,73 @@ sequenceDiagram
     alt the transform returned the same object
         Store-->>View: nothing is written, nothing repaints
     else a new state object
-        Store->>LS: write the whole state under one key
-        alt the write succeeded
+        Store->>LS: write the local commit and read it back
+        alt the exact result was confirmed
             Store->>View: change callback, carrying the new state
             View->>View: repaint every surface
             View-->>Reader: announce the change
-        else the write failed
+        else the previous value is unchanged
             Store->>Store: put the previous state back
             Store->>View: change callback, carrying the previous state and a reason
             View->>View: repaint every surface
             View-->>Reader: report why it was not saved, and claim no success
+        else a different or unreadable value
+            Store->>View: adopt a verified newer save or pause saving
         end
     end
 ```
 
-**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1423-1441` passes
+**The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1467-1485` passes
 a function to the Store. That transform returns new state without side effects at
-`src/js/lib/model.js:874-876`. The write, result, and notification are handled together at
-`src/js/storage.js:816-843`.
+`src/js/lib/model.js:871-873`. The write, result, and notification are handled together at
+`src/js/storage.js:864-958`.
 
 **The repaint is synchronous.** Before `update` returns, its callback has repainted the result.
-Announcements at `src/js/main.js:378-379` depend on save success, so a screen reader does not hear
+Announcements at `src/js/main.js:386-387` depend on save success, so a screen reader does not hear
 "marked read" after a rollback.
 
-**Failed writes repaint too.** The callback receives the previous state and failure reason.
-The UI restores the row and shows a notice rather than making an unsaved change look saved.
+**Failed writes repaint too.** Even after a thrown write the Store checks the exact bytes,
+including the token. An unchanged value restores the previous row. An intervening save is
+read again rather than overwritten. An unknown outcome pauses saving and ordinary export.
+This checks the browser's current value, not whether it has reached disk.
 
-**Undo after Mark read and go next reverses one saved mark, and only while nothing it depends on has changed.** It is
-offered only after the mark is saved. The next **Mark read and go next**, a change of view, and ten seconds
+**Undo after Mark read reverses one saved mark, and only while nothing it depends on has changed.** It is
+offered only after the mark is saved. The next **Mark read**, a change of view, and ten seconds
 (`DONE_RESULT_MS`) without the pointer on the message or keyboard focus in it each retire it. The
 offer records the view it was made in, the list's membership and deferral arrays by reference, the
-comic's read timestamp and the list's queue, at `src/js/views/reading.js:1785-1799`. The first
+comic's read timestamp and the list's queue, at `src/js/views/reading.js:1830-1844`. The first
 repaint that changes any of them withdraws it, as does a switch of list, completion, blocked storage
 or another tab's save, while a rename or a note keeps it. Undo checks the same record inside its own
 transaction, so a change that arrives without a repaint is refused rather than written over. Nothing
-about the offer is saved. Home's Continue reading has **Mark read and go next** for the list its card shows,
+about the offer is saved. Home's Continue reading has **Mark read** for the list its card shows,
 and it shares the same single offer: the result goes under the card's commands, and that offer
-stands only while Home is the view, so leaving Home or using **Mark read and go next** in the reading view ends it.
+stands only while Home is the view, so leaving Home or using **Mark read** in the reading view ends it.
 
 **Refreshing shared state does not mean rebuilding every view.** The callback runs the shared
-refresh fan-out at `src/js/main.js:3628-3657`, including the rail, reading view, Home, Library hub
+refresh fan-out at `src/js/main.js:3674-3709`, including the rail, reading view, Home, Library hub
 and detail, Progress, API queue, Add destination, blocked state, breadcrumbs and route
 synchronization. Catalog and generated publishing panels render when their routes need them. Inside
 the reading view, each row is compared against a cache key built from the whole item and its node is
 reused when nothing changed, while the full order is skipped entirely when its container is closed.
 Focus is captured before a rebuild and restored by identity afterwards, at
-`src/js/views/reading.js:948`, which is what keeps the keyboard where the reader left it. The row list is
+`src/js/views/reading.js:956`, which is what keeps the keyboard where the reader left it. The row list is
 committed by moving nodes rather than replacing the container, at
-`src/js/views/reading.js:55-63`.
+`src/js/views/reading.js:56-64`.
 
 **Background updates use the same path.** Hydration calls `update` at `src/js/hydrate.js:59`.
 Not every state replacement goes through that method, though: boot loads state through `Store.load`
-at `src/js/storage.js:508-543`, while restore is a separate replacement path. Restore writes the
-validated state at `src/js/storage.js:1035-1093`, bypassing the failed-read latch because it is a
-chosen overwrite, as explained at `src/js/storage.js:1196-1204`. A guard inside `update` does not
+at `src/js/storage.js:525-564`, while restore is a separate replacement path. Restore writes the
+validated state at `src/js/storage.js:1188-1324`, bypassing the failed-read latch because it is a
+chosen overwrite, as explained at `src/js/storage.js:1430-1440`. A guard inside `update` does not
 cover these replacement paths.
 
 **Comic searches preview first and save once.** The API delivers each normalized page before it
-requests the next one, at `src/js/api.js:231-282`. Each search owns a read-only run that accumulates
+requests the next one, at `src/js/api.js:235-286`. Each search owns a read-only run that accumulates
 comics in memory, rejects invalid issue identities, and reports incomplete loads against the API's
 total, at `src/js/views/add.js:100-192`. Cancellation retires the run before aborting its request;
 late responses cannot replace a newer preview. Received partial results remain selectable, with
 an explicit stopped or failed notice. When a focused Cancel action disappears, its search field
-receives focus, at `src/js/views/add.js:725-754`. Search announces comic progress only while the
+receives focus, at `src/js/views/add.js:731-760`. Search announces comic progress only while the
 query still matches its box and Top or Comics is pressed; Enter in a local scope stays local.
 
 The shared selection survives searches and issue-detail navigation, but not a document reload.
@@ -323,8 +327,8 @@ A named new list is the default destination. The explicit save composes creation
 and activation in one Store update, at `src/js/views/add.js:36-73` and `src/js/views/add.js:75-98`.
 An existing destination keeps its prior order, skips duplicate membership, and retains shared progress.
 A refused write leaves the selection and intended destination intact; only a successful addition
-starts hydration, at `src/js/views/add.js:399-442`. The browser warns before leaving with an unsaved
-selection, at `src/js/views/add.js:1620-1624`. Manual entry keeps its existing path.
+starts hydration, at `src/js/views/add.js:399-448`. The browser warns before leaving with an unsaved
+selection, at `src/js/views/add.js:1628-1632`. Manual entry keeps its existing path.
 
 **Pasted imports have a separate durable source journal.** The storage-owned import draft keeps
 verbatim source (including original full-paste line endings), recognized physical positions,
@@ -358,16 +362,40 @@ the page's announcer sits behind the modal; interior dialog padding is not a bac
 
 ## Where a reader's data lives
 
-Storage declares five key names at `src/js/storage.js:19-23`, and at `src/js/storage.js:1331-1340`
+Storage declares five key names at `src/js/storage.js:19-23`, and at `src/js/storage.js:1568-1577`
 the settings and sidebar names and the complete restore's own names, so a complete backup can use
 them without importing the controller. The controller still owns settings and the sidebar
-preference, and declares the cache-cleanup key at `src/js/main.js:115`; save education owns another key
+preference, and declares the cache-cleanup key at `src/js/main.js:118`; save education owns another key
 at `src/js/lib/saveEducation.js:1`. The library-link browsing choice is device-local, under its own
-key at `src/js/storage.js:1352`, which no backup, restore or cloud copy names. The companion history
+key at `src/js/storage.js:1589`, which no backup, restore or cloud copy names. The companion history
 store owns completion and enjoyment at
 `src/js/lib/listHistory.js:8`. Home highlights viewing belongs to `src/js/lib/homeUpdatesSeen.js`.
-Metadata uses IndexedDB, a complete restore's journal uses a second IndexedDB database and cloud
-backup's record a third, offline app files use the Cache API.
+Saved comic details, cached responses, the complete restore journal and cloud backup's record
+use separate IndexedDB databases. Offline app files use the Cache API.
+
+**Large libraries.** `src/js/lib/savedDetails.js` gives the Store, journal and backup readers
+one complete schema 4 value. Preparation keeps up to 512 KiB of comic details (compact UTF-8
+JSON) inline. Above that, a local schema 5 commit keeps the write token first, the reading data
+and a checked reference to `mrt-saved-details-v1`. It can carry changes and removals since that version,
+so a read mark needs no database transaction. Adding a list prepares a new base. The same
+storage can hold exact prior, staging and recovery copies. Neither a response-cache clear nor
+an updated catalog replaces a reader's saved details.
+
+At startup the restore check runs before the move. A held restore, draft, unreadable data or
+an intervening edit prevents it. Preparation takes a Web Lock, commits the version and original
+inline bytes with strict durability, reads them back and checks exact reconstruction before
+publishing. A temporary recovery copy protects the switch. Unused versions get a day's grace
+from first observed disuse because localStorage can reach disk later than IndexedDB. Erase
+collects unused versions immediately; a retained recovery copy still owns its version.
+Missing or altered details pause saving rather than creating a writable empty library. A database
+that does not answer keeps the reopen advice. One that answers without the exact version cannot be
+fixed by reopening, so the recovery banner names Start fresh and a confirmed reading-data restore.
+Both first keep the stored bytes aside as a failed-read copy and leave the saved copy alone, and
+neither offers Undo. A complete backup refuses until Start fresh has run.
+
+An older app such as 5.4.0 refuses the newer local format. Do not start fresh in it or treat
+the local key as a backup. Reopen the current app to keep later edits. A pre-change backup
+can only restore what it held, within the older app's limits.
 
 Backup staging and undo are separate from failed-read salvage. They serve different recovery paths:
 
@@ -375,6 +403,7 @@ Backup staging and undo are separate from failed-read salvage. They serve differ
 flowchart TD
   subgraph ordinary["Ordinary saving"]
     change["reading-data edits"] --> live["mrt.state.v2"]
+    live -->|"large library"| details["IndexedDB mrt-saved-details-v1, store versions"]
     completion["intentional completion and optional enjoyment"] --> historyKey["mrt.list-history.v1"]
     prefs["cover art, theme, D shortcut, API base, chosen filter"] --> settings["mrt.settings"]
     purge["completed cache cleanup generation"] --> marker["mrt.cache-purge.v1"]
@@ -392,7 +421,10 @@ flowchart TD
   subgraph bootpath["Boot, and the one path where something has gone wrong"]
     boot["read mrt.state.v2"] --> readable{"readable?"}
     readable -->|"yes"| running["app runs, saving allowed"]
-    readable -->|"no"| aside["the unreadable bytes must be kept safe"]
+    readable -->|"saved details did not answer"| unavailable["pause saving and ordinary export"]
+    readable -->|"saved details gone for good"| gone["pause saving; the banner offers a download and a fresh start and names a backup restore"]
+    gone -->|"either replacement keeps the stored bytes first"| kept["a failed-read copy under mrt.state.salvage, read back before mrt.state.v2 is replaced"]
+    readable -->|"unreadable inline data"| aside["the unreadable bytes must be kept safe"]
     aside --> slot{"does a salvage copy already hold these exact bytes?"}
     slot -->|"yes"| adopt["adopt the copy already on disk; write nothing"]
     slot -->|"no, and the plain slot is free"| s1["mrt.state.salvage"]
@@ -417,34 +449,42 @@ Every `localStorage` name the tracker writes, and why it exists:
 
 | Key | Written by | Cleared by | Why it exists |
 |---|---|---|---|
-| `mrt.state.v2` | every saved change, at `src/js/storage.js:931`, and a complete restore | erasing everything, which writes an empty state rather than removing the key | The lists, reading progress, notes, issue ratings and availability overrides. This is the reader's data. Since 4.5.1 the iOS app stores each character above U+00FF, and each C1 control, as a JSON `\uXXXX` escape so WebKit can hold it at one byte per character, but only when that uses less storage than the plain text; text heavy in other scripts is stored as before. Other platforms keep ordinary serialization: Chromium and Firefox count UTF-16 code units regardless of string width, so escaping would use more quota there. Every reader parses either form to the same content (#960). |
+| `mrt.state.v2` | every saved change, at `src/js/storage.js:1055`, and a complete restore | erasing everything, which writes an empty state rather than removing the key | The lists, reading progress, notes, issue ratings and availability overrides. This is the reader's data. Since 4.5.1 the iOS app stores each character above U+00FF, and each C1 control, as a JSON `\uXXXX` escape so WebKit can hold it at one byte per character, but only when that uses less storage than the plain text; text heavy in other scripts is stored as before. Other platforms keep ordinary serialization: Chromium and Firefox count UTF-16 code units regardless of string width, so escaping would use more quota there. Every reader parses either form to the same content (#960). |
 | `mrt.list-history.v1` | the companion history store, with read-back verified writes at `src/js/lib/listHistory.js:374-405`, and a complete restore | verified reader erase followed by checked history cleanup | Exact saved-list identities, completion dates, and optional enjoyment. It has a separate backup and no automatic expiry or orphan pruning. |
 | `mrt.import.draft.v1` | checked source, choices and checkpoints through ImportDraftStore, and a complete restore of a file holding a draft | confirmed draft discard, verified reader erase plus unchanged captured draft/reader cleanup, or a complete restore of a file holding no draft, which its question names | Exact pasted source and positions, explicit matches, pending outcome evidence and retained previous source snapshots. Separate versioned backup; no automatic expiry. Start fresh/cache cleanup preserve it. Reading restore/Undo pause rather than replay it. |
-| `mrt.state.restore.tmp` | a non-iOS reading-data file restore before the swap, at `src/js/storage.js:1078-1094`. Complete restore and iOS file restore remove any leftover stage instead of writing a third copy | the same restore, after the swap and on failure; any later restore and the reader's erase | Legacy staging, never read or offered as recovery. The main swap is reconciled by reading back the main key. A refused cleanup can leave a whole tracker here until the next restore or erase clears it. Erasing discards it because that dialog says this browser has nothing left. |
-| `mrt.state.prerestore` | the same restore, verified before reader replacement; a complete restore writes it too | the reader's erase, and `rewindSnapshot()` at `src/js/storage.js:1225-1242`, in two of its four routes | Prior reader bytes, including legacy raw copies, from a reading-data file restore. On iOS both ordinary and complete restore keep the prior data in the narrower stored form `mrt.state.v2` describes, which can differ from its exact bytes but parses to the same content. Other platforms keep the exact prior bytes. The copy outlives reload and Start fresh. A tab identifies one Undo by the exact snapshot it wrote; Undo consumes that identity without deleting recovery bytes. After Undo, reload or snapshot replacement, restoration is neutrally labeled as a saved-copy replacement. Both actions confirm replacement and reject changed captured reader/snapshot values. The replaced data becomes the next raw copy, not an automatic Redo. Download preserves the held bytes even if validation refuses them. `undoRestore()` at `src/js/storage.js:1244-1261` validates promotion and refuses an identical live copy, including equivalent narrow spellings on iOS. Failed swaps rewind the earlier snapshot when possible; existing rewind withdrawal applies when no earlier copy exists or repair fails, while an unreadable earlier slot is not guessed. Erasing is the deliberate removal route. No persistent direction metadata, combined backup envelope or new reader schema is introduced. |
-| `mrt.state.salvage` | a failed read, and only when the slot is empty or already holds the same bytes | the reader, from Backup and settings | A copy of data that could not be read, kept because saving is paused and the original must not be overwritten. |
-| `mrt.state.salvage.TIMESTAMP` | a failed read when the slot already holds a different incident, at `src/js/storage.js:598-604` | the reader, from Backup and settings | So a second corruption months later cannot clobber the copy taken for the first one. A `.N` is appended when that name is taken too, which one boot can reach on its own, because starting fresh salvages before it clears. |
-| `mrt.settings` | the settings form, cover art, theme, D shortcut and reading filter controls, at `src/js/main.js:550-562`, and a complete restore, which replaces the portable settings and keeps every other stored field | nothing | Preferences, not data, and excluded from reading-progress backups and restores. A complete backup carries cover art, theme, reading filter, D shortcut and description hiding, never the API base, and its restore keeps the saved API base. The current interface ignores description hiding; settings saves and new backups write it as false so older versions restore the same visible summaries. Deliberately outside the state so a settings write can never fail a progress write. The D shortcut defaults on; failed saves apply to this tab with a visible reload warning. An older `cachePurge` field is read once as migration input but is no longer authoritative or written by current code. |
-| `mrt.cache-purge.v1` | successful cache cleanup, at `src/js/main.js:505-524` | nothing | A monotonic cleanup generation held apart from settings so an older tab cannot lower it by serializing the settings shape it knows. Current tabs serialize its read-max-write step through one origin-wide browser lock. |
-| `sidebar.collapsed` | deliberate desktop sidebar toggles, inside the persist guard at `src/js/main.js:1139-1145`, and a complete restore of a file that set it | a complete restore of a file made while it was unset | Whether the desktop rail is compact. Narrow open and closed state is ephemeral and never writes this key. Wrapped in its own try, because losing it is not worth an error. |
+| `mrt.state.restore.tmp` | a non-iOS reading-data file restore before the swap, at `src/js/storage.js:1309-1325`. Complete restore and iOS file restore remove any leftover stage instead of writing a third copy | the same restore, after the swap and on failure; any later restore and the reader's erase | Legacy staging, never read or offered as recovery. The main swap is reconciled by reading back the main key. A refused cleanup can leave a whole tracker here until the next restore or erase clears it. Erasing discards it because that dialog says this browser has nothing left. |
+| `mrt.state.prerestore` | the same restore, verified before reader replacement; a complete restore writes it too | the reader's erase, and `rewindSnapshot()` at `src/js/storage.js:1461-1479` when the attempted copy is still in place | Prior reader data, including legacy raw copies. On iOS ordinary and complete restore can keep the narrower spelling described above. Other platforms keep the exact prior bytes. The copy outlives reload and Start fresh. A tab identifies one Undo by the exact snapshot it wrote; Undo consumes that identity without deleting recovery bytes. After Undo, reload or snapshot replacement, restoration is labeled as a saved-copy replacement. Both actions confirm replacement and reject changed captured reader/snapshot values. The replaced data becomes the next copy, not an automatic Redo. Download preserves the held bytes even if validation refuses them. The prepared path and `undoRestore()` at `src/js/storage.js:1481-1498` refuse an identical live copy, including equivalent narrow spellings on iOS. Failed swaps rewind the earlier snapshot when possible without overwriting another writer's replacement. |
+| `mrt.state.salvage` | a failed read or a temporary guard in a free slot | the reader for retained copies; the writer for its own temporary guard | Keeps unreadable data, or protects an earlier value until its replacement is verified. |
+| `mrt.state.salvage.TIMESTAMP` | a failed read or temporary guard when the plain slot is occupied, at `src/js/storage.js:645-651` | the same rules as the plain slot | A second incident must not overwrite an earlier copy. A `.N` is appended when the timestamped name is taken too. |
+| `mrt.settings` | the settings form, cover art, theme, D shortcut and reading filter controls, at `src/js/main.js:558-570`, and a complete restore, which replaces the portable settings and keeps every other stored field | nothing | Preferences, not data, and excluded from reading-progress backups and restores. A complete backup carries cover art, theme, reading filter, D shortcut and description hiding, never the API base, and its restore keeps the saved API base. The current interface ignores description hiding; settings saves and new backups write it as false so older versions restore the same visible summaries. Deliberately outside the state so a settings write can never fail a progress write. The D shortcut defaults on; failed saves apply to this tab with a visible reload warning. An older `cachePurge` field is read once as migration input but is no longer authoritative or written by current code. |
+| `mrt.cache-purge.v1` | successful cache cleanup, at `src/js/main.js:513-532` | nothing | A monotonic cleanup generation held apart from settings so an older tab cannot lower it by serializing the settings shape it knows. Current tabs serialize its read-max-write step through one origin-wide browser lock. |
+| `sidebar.collapsed` | deliberate desktop sidebar toggles, inside the persist guard at `src/js/main.js:1150-1156`, and a complete restore of a file that set it | a complete restore of a file made while it was unset | Whether the desktop rail is compact. Narrow open and closed state is ephemeral and never writes this key. Wrapped in its own try, because losing it is not worth an error. |
 | `mrt.saveEducation.v1` | the first nonempty saved list and first confirmed progress change, through `src/js/lib/saveEducation.js:25-74` | nothing | A one-way preference recording whether the reading screen still needs to explain where progress is saved. It is separate from reader data, reconciles across tabs, and a failed preference write never turns a successful progress write into a failure. |
 | `mrt.homeUpdates.seen.v1` | explicit opening of Home highlights or a quiet first-install acknowledgment, through `src/js/lib/homeUpdatesSeen.js` | actual browser app-storage or owned-key deletion | The highest acknowledged release batch on this device, held outside reading data and backups. First install requires no viewing record, no reading data and no earlier cache-cleanup launch mark, including the legacy settings mark. Browsing without saving therefore still counts as an update. Key-specific locking merges the durable maximum and verifies readback. Failed viewing writes clear New for this visit with a local warning, not a reading-save error. Reading erase, Start fresh, restore and undo keep this preference. Actual absence retires queued viewing requests; an explicit opening or a genuine first install can recreate it. |
-| `mrt.readerClosure.dismissed.v1` | dismissal of Home's Marvel Comics app notice, by its close button or by the first **Open in Marvel app** or **Find on Marvel Comics** that opens a comic, through `src/js/lib/noticeDismissal.js` | actual browser app-storage or owned-key deletion | The approved notice has one stable, date-independent identity (`src/js/lib/noticeDismissal.js:5-12`), so a dismissal remains in effect across dates. Like Home highlights, excluded from reading, complete and cloud backups. Reading erase, Start fresh, salvage, pre-restore, complete restore and undo leave it unchanged. Missing, malformed, different or unreadable values show the notice. Failed saves hide it for this page only without a reading-save warning. A materially new notice uses a new identity. |
 | `mrt.appWindowInvitation.dismissed.v1` | Not now on the app-window invitation, canceling the browser's install dialog on an installable Windows browser, or dismissing the unsupported-browser notice, through `src/js/lib/install.js:62-70` | actual browser app-storage or owned-key deletion; no in-app removal route | Remembers the answer in this browser without moving reading data. Ignoring the invitation does not write it. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. A failed write hides the invitation or notice only for this page and logs the failure. |
 | `mrt.startupConsent.declined.v1` | Not now on the automatic-startup question, through `src/js/lib/startupConsent.js:114-126` | Reconnect asks for consent again through `src/js/lib/startupConsent.js:132-141`, or actual browser app-storage or owned-key deletion | Remembers that this Windows account was not given automatic-startup consent, so the question waits for Reconnect. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. A failed write keeps the answer for this page only; failed writes and removals are logged. |
 | `mrt.reconnect.storeEngine.v1` | a ready health answer identifying a packaged engine, through `src/js/lib/reconnect.js:27-41` | a ready health answer with a development or missing generation, through the same observer, or actual browser app-storage or owned-key deletion | Remembers whether the last ready engine was the Store package, so an offline app window offers its Reconnect protocol only for that route. Failed or foreign health answers leave it unchanged. Reading erase and complete restore leave it unchanged; reading, complete and cloud backups exclude it. Failed preference access never changes the health answer. |
-| `mrt.complete-restore.v1` | a complete restore, once its journal is saved and read back, at `src/js/lib/completeRestore.js:1029` | the cleanup a later start runs a day after the restore finished, the next complete restore, keeping the current data during recovery, and erase | Tells the next start whether a complete restore was running, finished or being cleaned up, and names the journal it relies on in IndexedDB database `mrt-complete-restore-v1`. Read synchronously at startup, so a start with nothing pending never waits for the journal. See Complete backups below. |
+| `mrt.complete-restore.v1` | a complete restore, once its journal is saved and read back, at `src/js/lib/completeRestore.js:1039` | the cleanup a later start runs a day after the restore finished, the next complete restore, keeping the current data during recovery, and erase | Tells the next start whether a complete restore was running, finished or being cleaned up, and names the journal it relies on in IndexedDB database `mrt-complete-restore-v1`. Read synchronously at startup, so a start with nothing pending never waits for the journal. See Complete backups below. |
 | `mrt.cloud-backup.sync-pending.v1` | the elected OneDrive check before arming its database hold | a confirmed check or choice, a later successful check, or a successful erase | A device-local election token that blocks other tabs' uploads while a cloud check is unresolved. It contains no reading data and is not included in portable backups or restores. Older builds ignore it. |
 
-Eighteen rows in all: seventeen fixed names, and one family whose suffix is the moment it was written.
+Seventeen rows in all: sixteen fixed names, and one family whose suffix is the moment it was written.
 The storage module declares nine of the fixed names: its own five, the settings, sidebar and
 complete-restore marker names it holds for the complete backup, and the cloud-check marker. The
-other eight are declared by their owners, which is why an enumeration taken from the storage module
+other seven are declared by their owners, which is why an enumeration taken from the storage module
 alone misses them. One route
 crosses every row a complete restore writes: Restore prior data, offered when a complete restore is
 interrupted, puts each key back exactly as it was, so it removes a key that did not exist before.
 
-Only the reader removes salvage copies, one at a time in Backup and settings. The app cannot decide
+Versions up to 5.4.0 also saved `mrt.readerClosure.dismissed.v1` when Home's reading link notice was
+closed. 6.0.0 removed that notice from Home, and every start deletes the setting
+(`src/js/main.js:3914`) through `src/js/lib/retiredKeys.js:14-27`, so one that 5.4.0 saves again
+after a rollback goes at the next start. No backup carries it. A reader who goes back to 5.4.0 sees
+that notice once more.
+
+Preparation also uses a free salvage slot to protect an inline migration or an earlier Undo
+copy during replacement. The writer releases its own unchanged temporary guard after success
+or a confirmed safe refusal. A failed repair leaves a downloadable copy. Only the reader
+removes retained copies, one at a time in Backup and settings. The app cannot decide
 that unreadable data is no longer wanted. A copy protecting an active saving block remains listed
 but cannot be removed: downloading or starting fresh still needs it. Removal becomes available after
 the block is resolved.
@@ -461,12 +501,12 @@ filed as `BL-113` rather than settled here, because the copies are listed on the
 erase button, each with its own remove control, and so survive in plain sight, which is a different
 thing from the undo snapshot that survived behind a button claiming it had gone.
 
-Protection compares the copy with the main storage slot at `src/js/storage.js:742-765`, not with
+Protection compares the copy with the main storage slot at `src/js/storage.js:790-813`, not with
 one tab's blocked flags. Another tab may have opened before the corruption and still consider
 itself writable; it must not be allowed to remove the copy protecting the unreadable data.
 
-**Metadata has separate storage.** IndexedDB database `mrt-cache-v2`, at `src/js/cache.js:9-12`,
-keeps its quota separate from reading progress. Older code writes only to legacy `mrt-cache`.
+**Response caching is independent.** IndexedDB database `mrt-cache-v2`, at `src/js/cache.js:9-12`,
+holds disposable responses, not the durable detail versions. Older code writes only to legacy `mrt-cache`.
 Startup and manual clearing request that database's deletion and report partial cleanup while an
 older tab blocks it. IndexedDB restrictions and the separate `file://`, `localhost`, and
 `127.0.0.1` storage buckets are documented at `src/js/cache.js:3-5`. The server fixes the origin at
@@ -506,14 +546,14 @@ only two keys survive, since all three land in one millisecond and collide on th
 three distinct copies is what the browser leaves, where the boots are milliseconds apart.
 
 It cost nothing on a first incident. There is a test for a second, unrelated incident, at
-`test/storage.test.js:444-470`, so the dated key itself was covered; what no test did was load twice
+`test/storage.test.js:487-513`, so the dated key itself was covered; what no test did was load twice
 inside one incident, which is why the repeat was untested rather than tolerated. It cost a copy of
 the reader's whole state per reload on a second one, in exactly the near-quota situation the
 salvage code was written to survive.
 
 It was filed as BL-076 and fixed there rather than here, because this document changes no code. A
 salvage slot already holding these exact bytes is now adopted rather than written again, at
-`src/js/storage.js:567-577`, so the drawing above shows a branch that did not exist when it was first
+`src/js/storage.js:614-624`, so the drawing above shows a branch that did not exist when it was first
 drawn. Implementing it found two things this section had understated. The repeat was not only per
 reload, because `startFresh()` salvages before it clears, so the button the banner points at wrote
 one more inside a single boot. And the cost was not only space: near the quota the duplicates
@@ -530,12 +570,16 @@ it.
 ## Complete backups
 
 A complete backup is one file holding everything a person would move to a new device: reading data,
-completion history, the five portable settings at `src/js/lib/completeBackup.js:39` with the
+completion history, the five portable settings at `src/js/lib/completeBackup.js:38` with the
 sidebar choice, and the import draft or an explicit null. The metadata service address is never in
 it, so a file from anyone cannot redirect the app's metadata requests. The file is canonical JSON with
 no timestamp and a SHA-256 digest of its contents, so the same data always makes the same bytes, and
 it is refused above 32 MiB before it is read. Each component still passes its own single-kind
-validator. Every single-kind restore refuses the complete file with nothing written, which is also all
+validator. Reading data includes the exact comic details and has a 24 MiB file limit. Drafts
+and completion history retain their 8 MiB limits. Reading-data downloads use compact JSON
+when indentation alone would exceed the limit. Journal replay still compares logical bytes,
+including both the older staged restore and the later narrow iOS spelling.
+Every single-kind restore refuses the complete file with nothing written, which is also all
 an earlier version of the app can do with one.
 
 Import drafts saved before reader-link intake was withdrawn retain their original source positions,
@@ -548,7 +592,7 @@ can save, prepares every owner's exact bytes first, generated tokens included, a
 order:
 
 1. Save a journal holding the backup, every prior value and every prepared value in IndexedDB, and
-   read it back whole, at `src/js/lib/completeRestore.js:1018-1025`.
+   read it back whole, at `src/js/lib/completeRestore.js:1028-1035`.
 2. Set the marker to `active:` and the restore's id.
 3. Write each component, recording progress in the journal after every write.
 4. Check that every component holds its prepared bytes, record the journal as finished, set the
@@ -559,7 +603,7 @@ The restore reports that nothing was replaced and asks for a restart to check th
 
 Cleanup runs the other way round, and every path that ends a restore's record takes it: the marker
 says `cleaning:`, the journal is removed and checked gone, then the marker is cleared, at
-`src/js/lib/completeRestore.js:756-760`. Over a journal that cannot be read, keeping the current data
+`src/js/lib/completeRestore.js:759-763`. Over a journal that cannot be read, keeping the current data
 and erase leave the journal for a later start to offer again, and clear only an `active:` or
 unrecognized marker, directly rather than through `cleaning:`, which would tell a later start to remove
 that journal. A `done:` or `cleaning:` marker stays, so a later start that can read the journal
@@ -691,7 +735,7 @@ that puts backup in front of the person is described under The page below.
 
 **When.** Every owner of saved data writes through the guarded storage object main.js makes, and an
 observer around it reports each accepted write of a key a complete backup holds, at
-`src/js/main.js:125`. The coordinator in `src/js/lib/cloudCoordinator.js` decides whether a backup is
+`src/js/main.js:130`. The coordinator in `src/js/lib/cloudCoordinator.js` decides whether a backup is
 due by content alone: the SHA-256 of the complete backup with the active list left out, compared with
 the newest backup this browser verified. Changes made offline, in another tab or by a complete restore
 are covered that way without special cases. It waits ten quiet seconds, normally runs no more than
@@ -871,7 +915,7 @@ change.
 
 **The transport.** Below the protocol is one transport per page, the only way the engine reaches a
 provider, and no token ever crosses it. It is installed through one registration point in the page's
-wiring, at `src/js/main.js:2932`: the Windows host's fetch transport, or the bridge the Android app or
+wiring, at `src/js/main.js:2965`: the Windows host's fetch transport, or the bridge the Android app or
 the iOS app (#949) supplies. Its four operations act on the app's own area of one account, and each
 names the connection the page's consent was for:
 
@@ -1037,12 +1081,12 @@ architecture and must rewrite the relevant section rather than merely re-aim its
 Reading Paths add no second content or persistence model. Build-time authoring emits path
 descriptions and ordered Reading List ids into `catalog.json`; the browser treats the paths in that
 parsed generated catalog as the complete authority. `resolveReadingPaths()` resolves every path
-independently against the same catalog stories at `src/js/lib/catalog.js:2071-2124`, including paths
+independently against the same catalog stories at `src/js/lib/catalog.js:2063-2116`, including paths
 emitted from a partition ledger rather than declared in the ordinary curated manifest, at
 `scripts/lib/chapter-orders.mjs:406-416`.
 
 That aggregate model is deliberately separate from shelf orientation. Shelf badges keep the first
-path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:905-923`.
+path that reaches a story so one row has one stable position, at `src/js/lib/catalog.js:922-940`.
 The aggregate resolver keeps each path's own ordinal and neighbors, so a story shared by future
 paths remains a separate stop in each sequence.
 
@@ -1050,35 +1094,35 @@ Modern Timeline follows a path rather than a page of its own, since #897 retired
 page. Since #1603 the whole Timeline offers no path chooser: a path is followed by its address or by
 a return from one of its stops, and following one narrows the Timeline to that path's stops in the
 path's own order, each led by the reading the path names, at
-`src/js/views/catalog.js:128-140`. The controller gives the catalog view the control's elements and
-its history effects rather than those concrete owners, at `src/js/main.js:4678-4687` and
-`src/js/main.js:4716-4717`. The followed id lives only in the validated `path` query of the
+`src/js/views/catalog.js:126-138`. The controller gives the catalog view the control's elements and
+its history effects rather than those concrete owners, at `src/js/main.js:4748-4757` and
+`src/js/main.js:4787-4788`. The followed id lives only in the validated `path` query of the
 Timeline's hash route, not in saved reader state, at `src/js/lib/route.js:339-341`. The retired
 page's addresses parse to the Timeline following the path they name, with the first path as the
 page's own fallback, at `src/js/lib/route.js:395-401`.
 
 The catalog view owns the followed path with the rest of its narrowing, under the async generation
-that rejects stale or hidden continuations at `src/js/views/catalog.js:576-579`. It lets a path that
+that rejects stale or hidden continuations at `src/js/views/catalog.js:585-588`. It lets a path that
 no longer resolves go, follows the first path for a retired address naming none, and asks the
-controller to canonically replace that route at `src/js/views/catalog.js:626-640`. Choosing **Show
+controller to canonically replace that route at `src/js/views/catalog.js:636-650`. Choosing **Show
 the whole timeline** instead lets the path and its narrowing go and asks the controller to push
-history, at `src/js/views/catalog.js:901-920`.
+history, at `src/js/views/catalog.js:891-910`.
 
 Progress is a projection of reader state and completion onto each stop, by the Timeline's own rule:
 a stop is finished when the saved copy it is counted by is marked completed or read in full, so
 unread or deferred comics never finish one. Each stop is counted and drawn by the imported list
 whose catalog id exactly matches the stop, then the first imported sibling in catalog order, then
-the reading the path names, at `src/js/views/catalog.js:51-67` and `src/js/views/catalog.js:104-126`. The
+the reading the path names, at `src/js/views/catalog.js:49-65` and `src/js/views/catalog.js:102-124`. The
 place and the path's own progress are repainted in place by the Timeline's position-only refresh,
-which every Store-driven render calls at `src/js/main.js:3639`, preserving the way back, the stops
+which every Store-driven render calls at `src/js/main.js:3685`, preserving the way back, the stops
 and their DOM identities.
 
 Each stop is the Timeline's own card, with its Preview and its Add or Open. A followed path keeps the
 retired page's jump, to any stop by name or to **Next unfinished stop**, which is the stop marked
-**You are here**, at `src/js/views/catalog.js:537-561`; a jump opens, saves and marks nothing.
+**You are here**, at `src/js/views/catalog.js:546-570`; a jump opens, saves and marks nothing.
 Opening or previewing a stop records the path and that control in the current history entry, after
-any selection has settled, while its source address is retained, at `src/js/main.js:4416-4435`. After Back renders that path,
-focus returns to the control and brings it into view at `src/js/views/catalog.js:563-574`; there is
+any selection has settled, while its source address is retained, at `src/js/main.js:4486-4505`. After Back renders that path,
+focus returns to the control and brings it into view at `src/js/views/catalog.js:572-583`; there is
 no scroll position in saved reading data. Shared history-entry positions yield to this explicit
 opener so the focused control remains in view.
 
@@ -1086,7 +1130,7 @@ Catalog shelves, Preview and generated publishing pages share one constructed pr
 contract for individually titled cards, exact-list inspection and source attribution.
 That internal module imports neither the controller nor another concrete view; the controller injects
 navigation, imports, Store effects and publishing-page orchestration at
-`src/js/main.js:4437-4814`.
+`src/js/main.js:4507-4893`.
 
 Closing an unchanged Preview leaves its source cards and focus intact. A changed library refreshes
 the source, including an Add that finishes after dismissal. Each refresh belongs to its specific
@@ -1097,7 +1141,7 @@ rendering and focus work.
 
 Modern Timeline stores no cursor. Its catalog view builds one first-match index from the saved
 Reading Lists' catalog identities, walks the canonical unfiltered story order and stops at the first
-representative list that is absent or neither explicitly completed nor wholly read, at `src/js/views/catalog.js:40-101`. Grouped
+representative list that is absent or neither explicitly completed nor wholly read, at `src/js/views/catalog.js:38-99`. Grouped
 stories retain their shallowest-owned representative for logical stop completion, but each
 alternative has its own card and the marker belongs to that specific list. A catalog with a
 dropped entry reports the position as unavailable because the parser no longer has enough identity
@@ -1105,16 +1149,16 @@ or order information to place that gap.
 
 Filtering changes only the visible list keys. The view retains canonical stories and visible keys
 from the current successful render, derives position from live Store state, and rejects marker
-refresh while a newer catalog render is pending, at `src/js/views/catalog.js:247-310`. A hidden
+refresh while a newer catalog render is pending, at `src/js/views/catalog.js:245-309`. A hidden
 current story is named rather than replaced, full completion sits after the unfiltered spine, and
 filtered completion is stated before the narrowed results.
 
 The shared presentation contract removes the previous positional state and paints exactly one
 current label, hidden message, completion state or unavailable message at
-`src/js/views/shared/catalog-presentation.js:391-456`. Only the visible current list receives
+`src/js/views/shared/catalog-presentation.js:392-455`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
-`src/js/main.js:4664-4718`, while the existing Store-driven render path calls the position-only
-refresh at `src/js/main.js:3628-3657`. That refresh leaves cards, controls, focus and scroll
+`src/js/main.js:4734-4789`, while the existing Store-driven render path calls the position-only
+refresh at `src/js/main.js:3674-3709`. That refresh leaves cards, controls, focus and scroll
 intact across same-tab and cross-tab state changes.
 
 ## Universes are a reviewed catalog projection
@@ -1348,9 +1392,9 @@ The control uses the existing hash-history position and scroll restoration. Andr
 iPhone and iPad rely on that Back control, with no edge-swipe gesture. Neither changes the storage origin or
 saved data.
 
-At 620px and below, Home's Continue card puts its cover above **Open in Marvel app** and **Mark read and go next**, with the remaining actions
+At 620px and below, Home's Continue card puts its cover above **Open in Marvel app** and **Mark read**, with the remaining actions
 as wrapping links. Wider screens, phones in landscape included, keep the cover beside the buttons.
-Action notices give their message a complete row above wrapping actions. The phone **Mark read and go next** notice bounds
+Action notices give their message a complete row above wrapping actions. The phone **Mark read** notice bounds
 its scrollable message to 30% of the content height above the bottom bar, keeping Undo visible; an
 overflowing message becomes keyboard-focusable without changing its announcement.
 

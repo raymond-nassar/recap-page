@@ -103,7 +103,7 @@ Connect nonredundant descriptions to their controls for screen readers. Keep req
 meaningful status, errors, save confirmation and safety warnings visible; tooltips do not replace
 essential information or system feedback. Nor do they cover it: mark such feedback that appears
 near a control with a tooltip `data-keep-uncovered`, and a tooltip whose place would overlap it
-is not shown. Commands whose tooltips could land on each other, such as **Open in Marvel app** and **Mark read and go next** stacked on a
+is not shown. Commands whose tooltips could land on each other, such as **Open in Marvel app** and **Mark read** stacked on a
 narrow screen, share a `data-tooltip-group`: a tooltip whose place would cover another command in
 its group moves to the first other side where it fits as wide and covers neither, and otherwise is
 not shown.
@@ -166,6 +166,8 @@ cannot be taken back, with no Undo and no kept copy, the danger appearance throu
 
 ### Layout, tokens and preferences
 
+- Give a page header its title and at most one short sentence. Add the small colored line above a
+  title only when it names something the title does not; the owner set this rule on 2026-12-29.
 - Put optional detail and advanced controls behind the existing native disclosure pattern.
   Use a meaningful `summary`, preserve draft state on expansion/collapse, and keep the task's
   required controls and essential feedback reachable without guessing where they went.

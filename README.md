@@ -26,7 +26,7 @@ An example with made-up progress:
 3. Choose **Open in Marvel app**. When a comic has a Marvel Comics app link, it opens that link in the Marvel Comics
    app or in your browser.
    For other comics, Find on Marvel Comics opens the general Marvel Comics website, not a link to a single comic.
-4. Return and choose **Mark read and go next**. **New Avengers (2004) #21** is next.
+4. Return and choose **Mark read**. **New Avengers (2004) #21** is next.
    Reading isn't detected automatically.
 5. Reopen the list in the same browser profile to resume.
 
@@ -59,6 +59,9 @@ with cover art off](docs/screenshots/avengers-disassembled-reading-960.png)
 - **Find comics.** Open **Critic's Picks** under **New to comics?** on Home for stories from Comic Book Herald's
   "Best of" lists and guides to essential comics. Open a list's preview to find the article that recommended it.
   Browse lists by category, or find issues, series, and creators in Search with spelling suggestions.
+- **Find and compare reading guides.** Open **Other guides with this comic** in Comic details to
+  find guides you haven't saved. In a guide's preview, open **Compare with another guide** to see
+  what they share and which extra comics you haven't marked read.
 - **Back up your progress.** Move reading data, completion history and preferences with a complete
   backup, or use the separate backups for each kind of data. Optional OneDrive backup saves a copy
   to your own account; restoring replaces data rather than merging it.

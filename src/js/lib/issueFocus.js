@@ -45,6 +45,13 @@ function credits(issue) {
 
 // #1061: no fact gives the comic's place in its list, here or on the card. The owner chose on
 // 2026-11-02 to drop it, as the list's progress already says how far the reader has come.
+// Reading journey #2 (owner, 2026-12-28): a byline that is only the series and year already leading
+// the heading, as "House of M (2005)" above "House of M (2005) #2", says nothing new. A byline with
+// credits, or one naming a different series, is not an echo and stays.
+export function echoesTitle(line, title) {
+  return !!line && String(title ?? '').startsWith(`${line} #`);
+}
+
 export function issuePresentation(issue, { description = '' } = {}) {
   if (!issue) return null;
   const { byRole, unroled } = credits(issue);

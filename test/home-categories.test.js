@@ -157,7 +157,9 @@ test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep am
   // Avengers lead-ups to Infinity and Secret Wars, and the stretch between them, add three more, the
   // seven lead-ups to later events add seven, and the eleven lead-ups to 2020s events add eleven.
   // The eight Comic Book Reading Orders events of 5.4.0 are dated; Busiek's creator run is not.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 312 + installmentStorylineIds.length);
+  // In 6.0.0 Queen in Black adds one dated event; the 28 spotlights are undated. The fifteen stops
+  // from the 20 essentials since Secret Wars article add fifteen dated events.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 312 + 1 + 15 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });
@@ -274,7 +276,7 @@ test('Home is a category gateway rather than another copy of the catalog', () =>
 });
 
 test('Home recommends its existing Timeline destination without an introduction or Search shortcut', () => {
-  assert.match(homeSource, /category\.key === 'timeline' \? 'Recommended start here' : category\.label/);
+  assert.match(homeSource, /category\.key === 'timeline' \? 'Recommended journey' : category\.label/);
   assert.doesNotMatch(homeSource, /home-first-run|btn-home-add|Where do you want to start/);
 });
 
@@ -296,7 +298,7 @@ test('Home leaves Setup recommendations and Preview actions to the browse pages'
 
 test('Home uses concise action headings for both discovery tiers', () => {
   assert.match(markup, /id="home-cat-h"[^>]*>Explore<\/h2>/);
-  assert.match(markup, /id="home-more-h">Discover More<\/h3>/);
+  assert.match(markup, /id="home-more-h">Discover more<\/h3>/);
   assert.doesNotMatch(markup, /id="browse-(?:cat|more)-h"/, 'Browse returned with a second copy of the headings');
   assert.doesNotMatch(markup, />Ways to read<|>More ways to read</);
 });
@@ -343,7 +345,9 @@ test('Young readers takes the retired path entry\'s place and counts its Reading
   assert.equal('singular' in entry || 'plural' in entry, false);
   assert.equal(HOME_CATEGORIES.some(({ key, route }) => key === 'reading-paths' || route === 'reading-paths'), false);
   assert.match(mainSource, /availableHomeCategories\(catalogEntries\(catalog\.lists\), HOME_CATEGORIES\)/);
+  // Owner, 2026-12-28: Home cards show no count; the Marvel Ages era tiles keep theirs.
   assert.match(homeSource, /category\.singular \?\? 'Reading List'/);
+  assert.match(homeSource, /const homeTile = \(category\) => categoryTile\(category, \{ home: true \}\);/);
   assert.equal([...markup.matchAll(/data-category-gateway/g)].length, 1);
 });
 

@@ -266,7 +266,7 @@ test('each report pane hears only about the control it sits with', () => {
   assert.equal(noticeTarget('The local app connection is ready.'), '#local-connection-report');
   assert.equal(noticeTarget('Saved comic details cleared. Your lists and progress are unchanged.'), '#cache-report');
   assert.match(DATA_VIEW, /if \(res\.ok\) notify\('#restore-report', success, 'ok'\)/);
-  assert.match(DATA_VIEW, /reportRestore\(res, 'Reading data restored/);
+  assert.match(DATA_VIEW, /reportRestore\(res, [^;]*'Reading data restored/);
   assert.match(DATA_VIEW, /Restore undone\. The replaced reading data/);
 });
 

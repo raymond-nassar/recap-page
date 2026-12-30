@@ -18,7 +18,7 @@ import {
   readingTimeLabel, MINUTES_PER_ISSUE, SHORT_ORDER_MAX, collectionsLabel, isTradeOrder, sortCatalog,
   countStories, shelfKey, shelfSections, CATALOG_SHELVES, pathPlacements,
   filterBySpotlightKind, spotlightKindLabel, resetCatalogNarrowing, SPOTLIGHT_KINDS,
-  visibleFirstStopGuides, catalogGapLabels, STORY_TYPES, STORY_TONES, ROUTED_CATEGORIES,
+  catalogGapLabels, STORY_TYPES, STORY_TONES, ROUTED_CATEGORIES,
 } from '../src/js/lib/catalog.js';
 import { countOrderGaps } from '../src/js/lib/model.js';
 
@@ -544,7 +544,7 @@ test('the Marvels catalog card preserves its first credit and links the 80-year 
   ]);
 });
 
-test('the shipped catalog labels exactly the forty-seven lists the owner approved', async () => {
+test('the shipped catalog labels exactly the eighty-six lists the owner approved', async () => {
   const raw = JSON.parse(await readFile(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
   const { lists } = parseCatalogRaw(raw);
   const picked = lists.filter((list) => list.recommendedBy).map((list) => list.id).sort();
@@ -561,6 +561,21 @@ test('the shipped catalog labels exactly the forty-seven lists the owner approve
     'blade-best-of', 'carnage-best-of', 'daredevil-best-of', 'deadpool-best-of', 'ghost-rider-best-of', 'hawkeye-best-of',
     'hulk-best-of', 'kang-best-of', 'loki-best-of', 'magneto-best-of', 'moon-knight-best-of',
     'sinister-six-best-of', 'venom-best-of', 'wolverine-best-of',
+    // The 20 essentials since Secret Wars article, approved by the owner for its new and existing lists.
+    'vision-2015', 'all-new-wolverine', 'ms-marvel-by-g-willow-wilson', 'secret-empire-event',
+    'ultimates-2-after-secret-empire', 'black-bolt-2017', 'thanos-wins',
+    'donny-cates-marvel-universe-reading-order-2017', 'cosmic-ghost-rider-2018',
+    'thor-before-war-of-the-realms', 'war-of-the-realms', 'krakoa-dawn-of-x', 'krakoa-reign-of-x',
+    'krakoa-destiny-of-x', 'krakoa-fall-of-x', 'thor-after-war-of-the-realms',
+    'daredevil-before-devils-reign', 'devils-reign', 'new-ultimate-universe',
+    'new-ultimate-universe-trades', 'eternals-before-judgment-day', 'judgment-day',
+    'daredevil-after-devils-reign', 'blade-and-moon-knight-before-blood-hunt', 'blood-hunt',
+    'moon-knight-fist-of-khonshu', 'captain-america-2025-our-secret-wars',
+    'doctor-doom-before-one-world-under-doom', 'captain-america-2025-dooms-shadow',
+    'captain-america-2025-hells-angel', 'avengers-armageddon', 'venom-before-king-in-black',
+    'king-in-black', 'ultimates-before-civil-war-ii', 'all-new-wolverine-after-civil-war-ii',
+    'ms-marvel-after-civil-war-ii', 'black-panther-by-ta-nehisi-coates', 'hawkeye-by-kelly-thompson',
+    'ultimates-2',
   ].sort());
   // A story picked by more than one page carries every credit, in the order the record lists them.
   assert.deepEqual(lists.find((list) => list.id === 'planet-hulk').recommendedBy.map((page) => page.title), [
@@ -1386,61 +1401,6 @@ test('narrowing can leave a screen populated with the first stop gone', async ()
 
   const searched = groupCatalog(searchCatalog(catalog.lists, 'spider'));
   assert.ok(searched.length && !first(searched), 'and so does a search');
-});
-
-test('visibleFirstStopGuides returns a present first stop and omits absent or empty results', () => {
-  const first = {
-    key: 'first',
-    lists: [{ id: 'first-short', name: 'First short guide' }],
-  };
-  const other = { key: 'other', lists: [{ id: 'other-guide', name: 'Other guide' }] };
-  const placement = { pathName: 'First path', previous: null };
-  const placements = new Map([['first', placement]]);
-  assert.deepEqual(
-    visibleFirstStopGuides([other, first], placements),
-    [{ guide: first.lists[0], placement }],
-  );
-  assert.deepEqual(visibleFirstStopGuides([other], placements), []);
-  assert.deepEqual(visibleFirstStopGuides([], placements), []);
-  assert.deepEqual(visibleFirstStopGuides(null, placements), []);
-});
-
-test('visibleFirstStopGuides keeps every visible start and follows a moved placement', () => {
-  const first = { key: 'first', lists: [{ id: 'first-guide', name: 'First guide' }] };
-  const moved = { key: 'moved', lists: [{ id: 'moved-guide', name: 'Moved guide' }] };
-  const placements = new Map([
-    ['first', { pathName: 'First path', previous: null }],
-    ['moved', { pathName: 'Moved path', previous: null }],
-  ]);
-  assert.deepEqual(
-    visibleFirstStopGuides([first, moved], placements),
-    [
-      { guide: first.lists[0], placement: placements.get('first') },
-      { guide: moved.lists[0], placement: placements.get('moved') },
-    ],
-  );
-
-  placements.set('first', { pathName: 'First path', previous: { key: 'moved' } });
-  assert.deepEqual(
-    visibleFirstStopGuides([first, moved], placements),
-    [{ guide: moved.lists[0], placement: placements.get('moved') }],
-  );
-  assert.deepEqual(visibleFirstStopGuides([first], placements), []);
-});
-
-test('visibleFirstStopGuides uses the currently selected guide', () => {
-  const first = {
-    key: 'first',
-    lists: [
-      { id: 'first-short', name: 'First short guide' },
-      { id: 'first-long', name: 'First complete guide' },
-    ],
-  };
-  const placement = { pathName: 'First path', previous: null };
-  assert.deepEqual(
-    visibleFirstStopGuides([first], new Map([['first', placement]]), (story) => story.lists[1]),
-    [{ guide: first.lists[1], placement }],
-  );
 });
 
 // This replaces an assertion that the reading path stayed wholly inside one section, which was the

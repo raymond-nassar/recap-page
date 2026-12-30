@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:47:56.474Z",
+  "generatedAt": "2026-12-29T17:44:53.522Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -982,6 +982,160 @@
       "updatedAt": "2026-11-26T01:43:05.131Z"
     },
     {
+      "id": "vision-2015",
+      "file": "vision_2015.json",
+      "name": "Vision (2015)",
+      "description": "The Vision builds himself a family and moves to the suburbs, and the secrets they keep slowly turn a quiet life into a tragedy.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "everyday-life"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Tom King"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Vision"
+      ],
+      "keywords": [
+        "Tom King",
+        "Vision"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 57306,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5637ada325f34",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:52.073Z"
+    },
+    {
+      "id": "all-new-wolverine",
+      "file": "all_new_wolverine.json",
+      "name": "All-New Wolverine",
+      "description": "Laura Kinney takes up the name Wolverine after Logan's death and goes after the people who made clones of her.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Tom Taylor"
+      ],
+      "count": 7,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Wolverine",
+        "Laura Kinney"
+      ],
+      "keywords": [
+        "Tom Taylor",
+        "All-New Wolverine",
+        "Laura Kinney"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 56424,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/563ba988a0890",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:53.164Z"
+    },
+    {
+      "id": "ms-marvel-by-g-willow-wilson",
+      "file": "ms_marvel_by_g_willow_wilson.json",
+      "name": "Ms. Marvel by G. Willow Wilson",
+      "description": "Kamala Khan juggles school, family and a spot on the Avengers as Ms. Marvel.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "G. Willow Wilson"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "keywords": [
+        "G. Willow Wilson",
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2015,
+      "coverIssueId": 56116,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5644e13dbfdc1",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:54.273Z"
+    },
+    {
       "id": "monsters-unleashed",
       "file": "monsters_unleashed.json",
       "name": "Monsters Unleashed",
@@ -1185,6 +1339,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5900ab4a19359",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/secret-empire/",
       "sourceSection": "Issue by Issue Secret Empire Reading Order",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -1285,6 +1446,158 @@
       "updatedAt": "2026-08-22T09:16:32.671Z"
     },
     {
+      "id": "ultimates-2-after-secret-empire",
+      "file": "ultimates_2_after_secret_empire.json",
+      "name": "Ultimates 2 after Secret Empire",
+      "description": "The last Ultimates issues pick up after Secret Empire and close out the team's story.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 3,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates 2"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 63204,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/5941a986d855b",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:01.809Z"
+    },
+    {
+      "id": "black-bolt-2017",
+      "file": "black_bolt_2017.json",
+      "name": "Black Bolt",
+      "description": "Black Bolt, king of the Inhumans, wakes up in a cosmic prison and has to escape alongside the other prisoners.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Saladin Ahmed"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Bolt",
+        "Inhumans"
+      ],
+      "keywords": [
+        "Saladin Ahmed",
+        "Black Bolt",
+        "Inhumans"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 63431,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5900a91a1fd2e",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:02.875Z"
+    },
+    {
+      "id": "thanos-wins",
+      "file": "thanos_wins.json",
+      "name": "Thanos Wins",
+      "description": "Thanos is taken to a future where he has already won, and meets the older version of himself who did it.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Donny Cates"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thanos"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Thanos",
+        "Thanos Wins"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 61709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5a0c68d009e35",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:03.950Z"
+    },
+    {
       "id": "infinity-countdown-wars",
       "file": "infinity_countdown_wars.json",
       "name": "Infinity Countdown and Infinity Wars",
@@ -1351,6 +1664,10 @@
       "writers": [
         "Donny Cates"
       ],
+      "contains": [
+        "thanos-wins",
+        "cosmic-ghost-rider-2018"
+      ],
       "count": 88,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -1384,6 +1701,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/5a0348d6c4bad",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/donny-cates-marvel-universe-reading-order-2017/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -1635,6 +1959,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Marvel Comics of 2020!",
           "url": "https://www.comicbookherald.com/best-marvel-comics-of-2020/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1687",
@@ -1688,6 +2017,58 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:16:28.583Z"
+    },
+    {
+      "id": "cosmic-ghost-rider-2018",
+      "file": "cosmic_ghost_rider_2018.json",
+      "name": "Cosmic Ghost Rider",
+      "description": "Frank Castle, now a Ghost Rider from the future, travels back in time with a risky plan for a baby Thanos.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Donny Cates"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cosmic Ghost Rider",
+        "Thanos"
+      ],
+      "keywords": [
+        "Donny Cates",
+        "Cosmic Ghost Rider",
+        "Frank Castle"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2018,
+      "coverIssueId": 67319,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5b340884f147b",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:05.026Z"
     },
     {
       "id": "age-of-x-man",
@@ -1750,7 +2131,7 @@
       "writers": [
         "Jason Aaron"
       ],
-      "count": 51,
+      "count": 76,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -1780,10 +2161,18 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/51646f6c2a712",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's War of the Realms guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T05:44:35.054Z"
+      "updatedAt": "2026-12-29T17:44:50.510Z"
     },
     {
       "id": "venom-before-absolute-carnage",
@@ -1879,6 +2268,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5c9bfb02a9cb4",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/war-of-the-realms-reading-order/",
       "sourceSection": "The War of the Realms Comics Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -1952,6 +2348,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Marvel Comics of 2020!",
           "url": "https://www.comicbookherald.com/best-marvel-comics-of-2020/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/jonathan-hickman-x-men-reading-order/",
@@ -2005,6 +2406,11 @@
           "site": "Comic Book Herald",
           "title": "The 10 Best Marvel Comics of the Decade (2010's)",
           "url": "https://www.comicbookherald.com/the-best-marvel-comics-of-the-decade-by-year/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
@@ -2048,6 +2454,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/5d4b3306e6152",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2092,6 +2505,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5fcfb8a75b665",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2133,6 +2553,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/62432e4f27fcc",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2181,6 +2608,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/64511118923ee",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
       "sourceLicense": null,
@@ -2279,6 +2713,56 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:16:28.583Z"
+    },
+    {
+      "id": "thor-after-war-of-the-realms",
+      "file": "thor_after_war_of_the_realms.json",
+      "name": "Thor after War of the Realms",
+      "description": "Thor takes the throne of Asgard after War of the Realms, and the far future King Thor tells his last story.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thor"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Thor",
+        "King Thor"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2019,
+      "coverIssueId": 70794,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/5d5d4c3e97cd0",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:06.093Z"
     },
     {
       "id": "iron-man-2020",
@@ -2808,6 +3292,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/6124f59e91d1d",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/",
       "sourceSection": "The Road to Devil's Reign",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Devil's Reign guide",
@@ -2859,6 +3350,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/61ae1edb8ab89",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/devils-reign-2022/",
       "sourceSection": "Devil's Reign Comic Book Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -2918,6 +3416,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/648735ebac505",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Compiled for this project",
       "sourceLicense": null,
@@ -2976,6 +3481,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/648735ebac505",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Compiled for this project",
       "sourceLicense": null,
@@ -3185,6 +3697,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5ff32d1410ec8",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/marvels-eternals-reading-order/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Eternals guide",
       "sourceLicense": null,
@@ -3231,6 +3750,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/62d04560838d7",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-fresh-start-reading-order/judgment-day-reading-order/",
       "sourceSection": "Judgment Day Issue by Issue Comics Checklist",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -3429,6 +3955,59 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-02T20:25:35.179Z"
+    },
+    {
+      "id": "daredevil-after-devils-reign",
+      "file": "daredevil_after_devils_reign.json",
+      "name": "Daredevil after Devil's Reign",
+      "description": "Matt Murdock and Elektra, now a second Daredevil, take over the Hand to turn it toward good.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "martial-arts"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "count": 14,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daredevil",
+        "Elektra"
+      ],
+      "keywords": [
+        "Chip Zdarsky",
+        "Daredevil",
+        "Elektra"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2022,
+      "coverIssueId": 101077,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/62d0459c7a815",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:07.169Z"
     },
     {
       "id": "the-death-of-ms-marvel",
@@ -4221,7 +4800,8 @@
       ],
       "contains": [
         "kree-skrull-war",
-        "silver-surfer-thanos-quest"
+        "silver-surfer-thanos-quest",
+        "ultimates-before-civil-war-ii"
       ],
       "count": 74,
       "placeholderCount": 0,
@@ -4319,6 +4899,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
@@ -4375,6 +4960,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
@@ -4428,6 +5018,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1760",
@@ -4550,10 +5145,9 @@
         "dark"
       ],
       "writers": [
-        "Jed Mackay",
-        "Bryan Edward Hill"
+        "Jed Mackay"
       ],
-      "count": 32,
+      "count": 55,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -4581,11 +5175,19 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/637255d1e10b1",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceSection": "The Road to Blood Hunt",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's Blood Hunt guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T11:58:56.415Z"
+      "updatedAt": "2026-12-29T17:44:51.506Z"
     },
     {
       "id": "blood-hunt",
@@ -4617,6 +5219,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/65d73a5d4c9b7",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-blood-hunt/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -4819,7 +5428,7 @@
       "writers": [
         "Jed Mackay"
       ],
-      "count": 5,
+      "count": 15,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -4843,10 +5452,18 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/67068368bcae9",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1703",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
-      "updatedAt": "2026-12-02T20:35:01.346Z"
+      "updatedAt": "2026-12-29T17:44:53.522Z"
     },
     {
       "id": "storm-earths-mightiest",
@@ -4982,6 +5599,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/685c54025d1eb",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1146",
       "sourceSection": "Vol. 1: Our Secret Wars (collects #1-5)",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -4992,7 +5616,7 @@
       "id": "doctor-doom-before-one-world-under-doom",
       "file": "doctor_doom_before_one_world_under_doom.json",
       "name": "The Road to One World Under Doom",
-      "description": "Read four Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
+      "description": "Read Fantastic Four and Avengers issues that set up Doctor Doom's plans for One World Under Doom.",
       "type": "event",
       "depth": "essential",
       "storyTypes": [
@@ -5003,10 +5627,9 @@
         "epic"
       ],
       "writers": [
-        "Ryan North",
-        "Jed Mackay"
+        "Ryan North"
       ],
-      "count": 4,
+      "count": 20,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
       "collections": 0,
@@ -5031,11 +5654,19 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/c0/64511073ac6e1",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
+      "picksSource": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
       "sourceSection": "The Road to One World Under Doom",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's One World Under Doom guide",
       "sourceLicense": null,
-      "updatedAt": "2026-12-13T11:58:56.415Z"
+      "updatedAt": "2026-12-29T17:44:52.515Z"
     },
     {
       "id": "one-world-under-doom",
@@ -5082,6 +5713,11 @@
           "site": "Comic Book Herald",
           "title": "The Best Comics of 2025!",
           "url": "https://www.comicbookherald.com/the-best-comics-of-2025/"
+        },
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
         }
       ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/one-world-under-doom/",
@@ -5275,6 +5911,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/6957e7a70cf64",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1146",
       "sourceSection": "Vol. 2: Doom's Shadow (collects #6-11)",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -5323,6 +5966,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/01a1456b9761",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/1146",
       "sourceSection": "Vol. 3: Hell's Angel (collects #12-16)",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
@@ -5380,10 +6030,60 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/693323d118283",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/armageddon-reading-order/",
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-11-17T08:25:16.216Z"
+    },
+    {
+      "id": "queen-in-black",
+      "file": "queen_in_black.json",
+      "name": "Queen in Black",
+      "description": "Start with Knull's own series, then read the Queen in Black event with its Hela, Thor, Venom Unchained and Defenders of Light and Dark tie-ins, in reading order.",
+      "type": "event",
+      "depth": "partial",
+      "storyTypes": [
+        "horror",
+        "space-opera"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "count": 18,
+      "placeholderCount": 0,
+      "emptyRecordCount": 18,
+      "collections": 0,
+      "characters": [
+        "Venom",
+        "Knull",
+        "Thor",
+        "Hela"
+      ],
+      "keywords": [
+        "Queen in Black",
+        "Knull",
+        "Al Ewing",
+        "Modern Timeline"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2026,
+      "coverIssueId": null,
+      "cover": null,
+      "source": "https://github.com/raymond-nassar/recap-page/issues/1543",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:51.179Z"
     },
     {
       "id": "marvel-zombies-reading-order",
@@ -6303,6 +7003,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/5f59433fcf26d",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/king-in-black/",
       "sourceOrigin": "Project-curated selection from Comic Book Herald's King in Black and Venom guides",
       "sourceLicense": null,
@@ -6362,6 +7069,13 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/601afd588b59d",
         "ext": "jpg"
       },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Assembled from Marvel series metadata (publication order)",
       "sourceLicense": null,
@@ -6379,6 +7093,7 @@
         "science-fiction"
       ],
       "contains": [
+        "vision-2015",
         "civil-war-essential",
         "marvel-knights-to-planet-x-50",
         "avengers-ultron-unlimited",
@@ -6415,6 +7130,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4e96fe30c0e1c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Vision",
+          "url": "https://www.marvel.com/characters/vision/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-vision-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6470,6 +7191,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/519b7f491722f",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Emma Frost",
+          "url": "https://www.marvel.com/characters/emma-frost"
+        }
+      ],
       "source": "https://www.comicbookherald.com/emma-frost-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6523,6 +7250,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5192af86dd120",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Doctor Octopus",
+          "url": "https://www.marvel.com/characters/doctor-octopus-otto-octavius/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/doctor-octopus-otto-octavius-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6574,6 +7307,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5ab3f7d4375c7",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Shang-Chi",
+          "url": "https://www.marvel.com/characters/shang-chi/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/shang-chi-master-of-kung-fu-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6628,6 +7367,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/b0/5c1283fd8139e",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Thunderbolts",
+          "url": "https://www.marvel.com/teams-and-groups/thunderbolts"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-thunderbolts-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6683,6 +7428,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/c0/4bc470235c0e5",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Namor",
+          "url": "https://www.marvel.com/characters/namor/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/namor-sub-mariner-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6731,6 +7482,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/55d4af7768b16",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Nebula",
+          "url": "https://www.marvel.com/characters/nebula/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/nebula-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -6760,6 +7517,7 @@
         "kree-skrull-war",
         "avengers-defenders-war",
         "avengers-disassembled",
+        "hawkeye-by-kelly-thompson",
         "hawkeye-by-matt-fraction"
       ],
       "count": 663,
@@ -6794,6 +7552,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/51a515296fe75",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Hawkeye",
+          "url": "https://www.marvel.com/characters/hawkeye-clint-barton/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/hawkeye-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8415,6 +9179,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/56b216e07bc79",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Agents of Atlas",
+          "url": "https://www.marvel.com/teams-and-groups/agents-of-atlas"
+        }
+      ],
       "source": "https://www.comicbookherald.com/agents-of-atlas-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8513,6 +9283,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/58d27e71339e7",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "White Tiger",
+          "url": "https://www.marvel.com/characters/white-tiger-ava-ayala/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/ava-ayala-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8569,6 +9345,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/4bb583caa940d",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Nova",
+          "url": "https://www.marvel.com/characters/nova-richard-rider"
+        }
+      ],
       "source": "https://www.comicbookherald.com/nova-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8673,6 +9455,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5d0902bef2efe",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Jean Grey",
+          "url": "https://www.marvel.com/characters/phoenix-jean-grey"
+        }
+      ],
       "source": "https://www.comicbookherald.com/marvels-best-phoenix-comics/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8716,6 +9504,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/6728e6c1d021f",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Agatha Harkness",
+          "url": "https://www.marvel.com/characters/agatha-harkness/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/agatha-harkness-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8769,6 +9563,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/57b7694649690",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Punisher",
+          "url": "https://www.marvel.com/characters/punisher-frank-castle/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/punisher-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8822,6 +9622,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/536bc58247fee",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Rocket Raccoon",
+          "url": "https://www.marvel.com/characters/rocket/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/rocket-raccoon-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8875,6 +9681,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/4e96f9eba545a",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Ultron",
+          "url": "https://www.marvel.com/characters/ultron/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-ultron-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8929,6 +9741,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/51b6392403f2c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Mephisto",
+          "url": "https://www.marvel.com/characters/mephisto"
+        }
+      ],
       "source": "https://www.comicbookherald.com/mephisto-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -8984,6 +9802,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5bc8dcc780c86",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man 2099",
+          "url": "https://www.marvel.com/characters/spider-man-2099-miguel-o-hara"
+        }
+      ],
       "source": "https://www.comicbookherald.com/spider-man-2099-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9037,6 +9861,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/51b63958a75e4",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Silver Surfer",
+          "url": "https://www.marvel.com/characters/silver-surfer"
+        }
+      ],
       "source": "https://www.comicbookherald.com/silver-surfer-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9083,6 +9913,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/536d4ab702ac1",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Abomination",
+          "url": "https://www.marvel.com/characters/abomination"
+        }
+      ],
       "source": "https://www.comicbookherald.com/abomination-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9130,6 +9966,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/f0/4bb5a02c63cf9",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "The Defenders",
+          "url": "https://www.marvel.com/teams-and-groups/defenders/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-defenders-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9177,6 +10019,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/57910e324df34",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Runaways",
+          "url": "https://www.marvel.com/teams-and-groups/runaways/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/runaways-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9230,6 +10078,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/60/5c9bd66a7d2ac",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Adam Warlock",
+          "url": "https://www.marvel.com/characters/magus-adam-warlock/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/adam-warlock-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9248,6 +10102,9 @@
       ],
       "tones": [
         "epic"
+      ],
+      "contains": [
+        "ultimates-2"
       ],
       "count": 364,
       "placeholderCount": 0,
@@ -9272,6 +10129,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5372d7b815a17",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Black Panther",
+          "url": "https://www.marvel.com/characters/black-panther-t-challa/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/black-panther-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9323,6 +10186,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/536bc58247fee",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Groot",
+          "url": "https://www.marvel.com/characters/groot/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/groot-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9373,6 +10242,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/f0/5cfaa9ca8a2bd",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Silk",
+          "url": "https://www.marvel.com/characters/silk-cindy-moon"
+        }
+      ],
       "source": "https://www.comicbookherald.com/silk-cindy-moon-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9430,6 +10305,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/54109754c5bd4",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Gwen",
+          "url": "https://www.marvel.com/characters/ghost-spider-gwen-stacy/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/spider-gwen-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9481,6 +10362,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/57f54e958058a",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Star-Lord",
+          "url": "https://www.marvel.com/characters/star-lord-peter-quill/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/star-lord-reading-order-complete-peter-quill-comics-timeline/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9532,6 +10419,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/58dd080719806",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Iron Man",
+          "url": "https://www.marvel.com/characters/iron-man-tony-stark/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/iron-man-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9593,6 +10486,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5140cda8ce9af",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "X-Men",
+          "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/question-of-the-week-ok-what-the-heck-is-the-right-order-for-x-men-events/",
       "sourceSection": "X-Men Events & Major Stories (2001 to 2015)",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -9616,6 +10515,7 @@
         "dark"
       ],
       "contains": [
+        "cosmic-ghost-rider-2018",
         "thanos-war",
         "silver-surfer-thanos-quest",
         "infinity-war",
@@ -9648,6 +10548,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/4bb5eafea7ab3",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Thanos",
+          "url": "https://www.marvel.com/characters/thanos/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-thanos-reading-order-guide/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9697,6 +10603,16 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/536d6fa682524",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Hank Pym",
+          "url": "https://www.marvel.com/characters/hank-pym/in-comics"
+        },
+        {
+          "name": "Scott Lang",
+          "url": "https://www.marvel.com/characters/ant-man-scott-lang/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/ant-man-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9755,6 +10671,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5728d2ec8b6dc",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Winter Soldier",
+          "url": "https://www.marvel.com/characters/winter-soldier-bucky-barnes/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/winter-soldier-bucky-barnes-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9817,6 +10739,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5b314996e924c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Wolverine",
+          "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/wolverine-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9875,6 +10803,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/513a8972c747e",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Hope Summers",
+          "url": "https://www.marvel.com/characters/hope-summers"
+        }
+      ],
       "source": "https://www.comicbookherald.com/hope-summers-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9937,6 +10871,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/59933ea5b5c2e",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Hulk",
+          "url": "https://www.marvel.com/characters/hulk-bruce-banner/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/question-of-the-week-do-you-have-a-hulk-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -9988,6 +10928,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/536d5bd4362ea",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Black Widow",
+          "url": "https://www.marvel.com/characters/black-widow-natasha-romanova/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/black-widow-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10010,6 +10956,7 @@
       ],
       "contains": [
         "daredevil-before-devils-reign",
+        "daredevil-after-devils-reign",
         "dead-mans-hand",
         "marvel-knights-to-planet-x-13",
         "marvel-knights-to-planet-x-19",
@@ -10051,6 +10998,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/51894efb25f92",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Daredevil",
+          "url": "https://www.marvel.com/characters/daredevil-matthew-murdock/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/daredevil-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10105,6 +11058,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/4bc473d7dd562",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Iron Fist",
+          "url": "https://www.marvel.com/characters/iron-fist-danny-rand/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/iron-fist-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10129,6 +11088,10 @@
       },
       "writers": [
         "Al Ewing"
+      ],
+      "contains": [
+        "ultimates-2-after-secret-empire",
+        "ultimates-2"
       ],
       "count": 112,
       "placeholderCount": 0,
@@ -10162,6 +11125,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5a1337407cd83",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "The Maker",
+          "url": "https://www.marvel.com/characters/mister-fantastic-ultimate"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-maker-reading-order/",
       "picksSource": "https://comicbookreadingorders.com/marvel/characters/the-maker-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -10220,6 +11189,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/519b7e7eb534a",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Ultimate Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-ultimate"
+        }
+      ],
       "source": "https://www.comicbookherald.com/ultimate-spider-man-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide, with the owner's Earth-6160 exclusions",
       "sourceLicense": null,
@@ -10243,6 +11218,7 @@
       "contains": [
         "minimum-carnage",
         "venom-before-absolute-carnage",
+        "queen-in-black",
         "venom-best-of",
         "maximum-carnage",
         "marvel-knights-to-planet-x-64"
@@ -10275,10 +11251,770 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/5757174e3255d",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Venom",
+          "url": "https://www.marvel.com/characters/venom-eddie-brock/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/venom-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
-      "updatedAt": "2026-09-05T06:57:41.606Z"
+      "updatedAt": "2026-09-05T06:57:41.606Z",
+      "hostDividers": {
+        "issueIds": [
+          10590,
+          6652,
+          6653,
+          6654,
+          6655,
+          6656,
+          6657,
+          6658,
+          6659,
+          6702,
+          6703,
+          6706,
+          6722,
+          6723,
+          6724,
+          13088,
+          11973,
+          6741,
+          6742,
+          6756,
+          6757,
+          6802,
+          80648,
+          80649,
+          16900,
+          16901,
+          54823,
+          53455,
+          53453,
+          21746,
+          21979,
+          22305,
+          22510,
+          22917,
+          6739,
+          6740,
+          6754,
+          6755,
+          23477,
+          23478,
+          23479,
+          23480,
+          23481,
+          23482,
+          65017,
+          65018,
+          65019,
+          8322,
+          9553,
+          75308,
+          80652,
+          80653,
+          65020,
+          65021,
+          65022,
+          62607,
+          62608,
+          62609,
+          65016,
+          62598,
+          62599,
+          62600,
+          83672,
+          83673,
+          62581,
+          62582,
+          62583,
+          62584,
+          82715,
+          11994,
+          11995,
+          10814,
+          10815,
+          62594,
+          62595,
+          62596,
+          62597,
+          60909,
+          60910,
+          60911,
+          60912,
+          6773,
+          6774,
+          6775,
+          62680,
+          12097,
+          12098,
+          62404,
+          62405,
+          10030,
+          10031,
+          10032,
+          10034,
+          10035,
+          10036,
+          6786,
+          6788,
+          6787,
+          6791,
+          6792,
+          6794,
+          14656,
+          14657,
+          14658,
+          10795,
+          10796,
+          10797,
+          38033,
+          395,
+          11976,
+          11977,
+          11978,
+          65959,
+          80151,
+          65955,
+          65956,
+          65957,
+          65958,
+          62319,
+          62320,
+          62321,
+          62322,
+          71997,
+          71998,
+          71999,
+          71993,
+          71994,
+          71995,
+          71996,
+          73608,
+          73609,
+          73610,
+          73597,
+          73601,
+          73602,
+          73598,
+          73599,
+          73600,
+          73540,
+          73603,
+          73604,
+          73605,
+          73606,
+          73607,
+          73539,
+          10573,
+          10518,
+          10524,
+          10525,
+          73256,
+          48434,
+          18832,
+          18843,
+          18852,
+          18853,
+          197,
+          30530,
+          41920,
+          10520,
+          6027,
+          6219,
+          14512,
+          14522,
+          14523,
+          14524,
+          217,
+          216,
+          232,
+          215,
+          265,
+          248,
+          264,
+          436,
+          505,
+          641,
+          673,
+          732,
+          575,
+          777,
+          576,
+          778,
+          841,
+          929,
+          889,
+          30,
+          1622,
+          15817,
+          15936,
+          15866,
+          521,
+          805,
+          1427,
+          1523,
+          1715,
+          5812,
+          5965,
+          6121,
+          6262,
+          13439,
+          15820,
+          16123,
+          16472,
+          16473,
+          17597,
+          20839,
+          21335,
+          21514,
+          21717,
+          21944,
+          22272,
+          21704,
+          21705,
+          21932,
+          21931,
+          21930,
+          22261,
+          22480,
+          22881,
+          23175,
+          23655,
+          23821,
+          24013,
+          24216,
+          24810,
+          24812,
+          24813,
+          24814,
+          24806,
+          24807,
+          24808,
+          29594,
+          29595,
+          29596,
+          29933,
+          27871,
+          27557,
+          27558,
+          27559,
+          24821,
+          24822,
+          24823,
+          23180,
+          32935,
+          38594,
+          38596,
+          38597,
+          38595,
+          38593,
+          38590,
+          38592,
+          38587,
+          38589,
+          38588,
+          38591,
+          38598,
+          40639,
+          40644,
+          40653,
+          40643,
+          42171,
+          42170,
+          42662,
+          42663,
+          35521,
+          39291,
+          35513,
+          35528,
+          35532,
+          35529,
+          35522,
+          35527,
+          35523,
+          35509,
+          39018,
+          35505,
+          35534,
+          35501,
+          35515,
+          35503,
+          40641,
+          40650,
+          40640,
+          40651,
+          40652,
+          40637,
+          40634,
+          40633,
+          40631,
+          40629,
+          40627,
+          45564,
+          46681,
+          46682,
+          46683,
+          46684,
+          46685,
+          46686,
+          46687,
+          47060,
+          43321,
+          41167,
+          41168,
+          43320,
+          42518,
+          35133,
+          37342,
+          35167,
+          40708,
+          40706,
+          40705,
+          40709,
+          40704,
+          40710,
+          40703,
+          40712,
+          46688,
+          46689,
+          46690,
+          46691,
+          46692,
+          46693,
+          48180,
+          41173,
+          40711,
+          40707,
+          40702,
+          40701,
+          40700,
+          45389,
+          45393,
+          46519,
+          46522,
+          46524,
+          46526,
+          57288,
+          57291,
+          57292,
+          57293,
+          57294,
+          57295,
+          57296,
+          57297,
+          57298,
+          57299,
+          57300,
+          57301,
+          57302,
+          47386,
+          47387,
+          47388,
+          48033,
+          48034,
+          47389,
+          46527,
+          46528,
+          46529,
+          46530,
+          46531,
+          46532,
+          46533,
+          46534,
+          46535,
+          46536,
+          46537,
+          46538,
+          48860,
+          48861,
+          48862,
+          48863,
+          48864,
+          48865,
+          48866,
+          48867,
+          48868,
+          48869,
+          48870,
+          48871,
+          48872,
+          51096,
+          49348,
+          48633,
+          48634,
+          48635,
+          48636,
+          42671,
+          51896,
+          51899,
+          51902,
+          51903,
+          50579,
+          55462,
+          55464,
+          55466,
+          55467,
+          55468,
+          55469,
+          55470,
+          55471,
+          55472,
+          55473,
+          70054,
+          70055,
+          70056,
+          70057,
+          70058,
+          61739,
+          61740,
+          61741,
+          61742,
+          61743,
+          61744,
+          63617,
+          62996,
+          63791,
+          64156,
+          63237,
+          63697,
+          63866,
+          64140,
+          64250,
+          64450,
+          64545,
+          64569,
+          64568,
+          64757,
+          64570,
+          64750,
+          64954,
+          65110,
+          65111,
+          65261,
+          65259,
+          65260,
+          65313,
+          65822,
+          65895,
+          66221,
+          66297,
+          65934,
+          66296,
+          66462,
+          66706,
+          66805,
+          66869,
+          66924,
+          67049,
+          66126,
+          66705,
+          66867,
+          67577,
+          70036,
+          70045,
+          70051,
+          67293,
+          71028,
+          73500,
+          71372,
+          67295,
+          67296,
+          67297,
+          67298,
+          67299,
+          67300,
+          67294,
+          71029,
+          71030,
+          71031,
+          74065,
+          74066,
+          74067,
+          74068,
+          75918,
+          75889,
+          74069,
+          74070,
+          77172,
+          77173,
+          76950,
+          77218,
+          77174,
+          77175,
+          77176,
+          77177,
+          77178,
+          77179,
+          77180,
+          77181,
+          80615,
+          80616,
+          95879,
+          95880,
+          95881,
+          95882,
+          95883,
+          95884,
+          95885,
+          95886,
+          95887,
+          95888,
+          103639,
+          103640,
+          103642,
+          103643,
+          103644,
+          103645,
+          103646,
+          103647,
+          103648,
+          103649,
+          103650,
+          103651,
+          103652,
+          103653,
+          103654,
+          107206,
+          109747,
+          109748,
+          109749,
+          109750,
+          109751,
+          109752,
+          109753,
+          109754,
+          109755,
+          110317,
+          110318,
+          93344,
+          93345,
+          93346,
+          93347,
+          93348,
+          106185,
+          106187,
+          106188,
+          106189,
+          106190,
+          107182,
+          107184,
+          107185,
+          107186,
+          107187,
+          106466,
+          106467,
+          106468,
+          106469,
+          106470,
+          114560,
+          114562,
+          114563,
+          114564,
+          115160,
+          109756,
+          109757,
+          109758,
+          120223,
+          120224,
+          116178,
+          116179,
+          116180,
+          116181,
+          118734,
+          118735,
+          118736,
+          118738,
+          118739,
+          118740,
+          118741,
+          118742,
+          118731,
+          118732,
+          118733,
+          119989,
+          120177,
+          120178,
+          118743,
+          118744,
+          118745,
+          118728,
+          118729,
+          118730,
+          115501,
+          118737,
+          120382,
+          120383,
+          120384,
+          120385,
+          120386,
+          125305,
+          125306,
+          121332,
+          121333,
+          121334,
+          121335,
+          121336,
+          121123,
+          121124,
+          121125,
+          121126,
+          121127,
+          121128,
+          121129,
+          121130,
+          121131,
+          121132,
+          121337,
+          121338,
+          121339,
+          121340,
+          121341,
+          130716,
+          130717,
+          130718,
+          130719,
+          130720,
+          128932,
+          128933,
+          128934,
+          128935,
+          128936,
+          133540,
+          127576,
+          127577,
+          127578,
+          127579,
+          127580,
+          128937,
+          128938,
+          128939,
+          136126,
+          125782,
+          133101,
+          133102,
+          133103,
+          133104,
+          133105,
+          135829,
+          135245,
+          135246,
+          135247,
+          135242,
+          135243,
+          135244,
+          135830
+        ],
+        "dividers": [
+          {
+            "beforePosition": 1,
+            "beforeIssueId": 10590,
+            "label": "Peter Parker"
+          },
+          {
+            "beforePosition": 10,
+            "beforeIssueId": 6702,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 162,
+            "beforeIssueId": 14512,
+            "label": "Cloned symbiote (later named Mania)"
+          },
+          {
+            "beforePosition": 180,
+            "beforeIssueId": 576,
+            "label": "Eddie Brock, then Angelo Fortunato, then Mac Gargan"
+          },
+          {
+            "beforePosition": 195,
+            "beforeIssueId": 5812,
+            "label": "Mac Gargan"
+          },
+          {
+            "beforePosition": 244,
+            "beforeIssueId": 38594,
+            "label": "Flash Thompson"
+          },
+          {
+            "beforePosition": 401,
+            "beforeIssueId": 70054,
+            "label": "Eddie Brock; Tel-Kar (Kree \"first host\")"
+          },
+          {
+            "beforePosition": 406,
+            "beforeIssueId": 61739,
+            "label": "Lee Price"
+          },
+          {
+            "beforePosition": 411,
+            "beforeIssueId": 61744,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 490,
+            "beforeIssueId": 95879,
+            "label": "Dylan Brock (Eddie Brock as King in Black / Meridius)"
+          },
+          {
+            "beforePosition": 527,
+            "beforeIssueId": 93344,
+            "label": "Eddie Brock"
+          },
+          {
+            "beforePosition": 537,
+            "beforeIssueId": 107182,
+            "label": "Alternate-universe hosts"
+          },
+          {
+            "beforePosition": 547,
+            "beforeIssueId": 114560,
+            "label": "Eddie Brock vs. Dylan Brock"
+          },
+          {
+            "beforePosition": 583,
+            "beforeIssueId": 120382,
+            "label": "Alternate-universe hosts"
+          },
+          {
+            "beforePosition": 590,
+            "beforeIssueId": 121332,
+            "label": "Eddie Brock (Carnage symbiote)"
+          },
+          {
+            "beforePosition": 599,
+            "beforeIssueId": 121127,
+            "label": "Mary Jane Watson"
+          },
+          {
+            "beforePosition": 605,
+            "beforeIssueId": 121337,
+            "label": "Eddie Brock (Carnage symbiote)"
+          },
+          {
+            "beforePosition": 610,
+            "beforeIssueId": 130716,
+            "label": "Knull (no Venom host)"
+          },
+          {
+            "beforePosition": 615,
+            "beforeIssueId": 128932,
+            "label": "Mary Jane Watson"
+          },
+          {
+            "beforePosition": 637,
+            "beforeIssueId": 135245,
+            "label": "Eddie Brock (no symbiote)"
+          },
+          {
+            "beforePosition": 643,
+            "beforeIssueId": 135830,
+            "label": "Mary Jane Watson"
+          }
+        ]
+      }
     },
     {
       "id": "loki-reading-order",
@@ -10319,10 +12055,66 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/80/5a83133fa0008",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Loki",
+          "url": "https://www.marvel.com/characters/loki/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/loki-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-09-04T19:09:53.466Z"
+    },
+    {
+      "id": "miracleman-reading-order",
+      "file": "miracleman_reading_order.json",
+      "name": "Miracleman",
+      "description": "Michael Moran remembers a forgotten magic word and becomes Miracleman again, and the hero he becomes remakes the world. The original saga comes first, then the Golden Age and the Silver Age, with Marvel's first glimpses of the character to close. Marvel's new Miracleman, David Colton, gains his powers in the 2026 event Avengers: Armageddon, which has its own list.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "writers": [
+        "Neil Gaiman"
+      ],
+      "count": 15,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 7,
+      "characters": [
+        "Miracleman",
+        "Michael Moran",
+        "Kid Miracleman",
+        "Young Miracleman",
+        "Miraclewoman"
+      ],
+      "keywords": [
+        "Miracleman",
+        "Marvelman",
+        "Golden Age",
+        "Silver Age",
+        "Comic Book Herald"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 49601,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/542b1b227578a",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Miracleman",
+          "url": "https://www.marvel.com/characters/miracleman-michael-moran"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T15:26:46.372Z"
     },
     {
       "id": "moon-knight-reading-order",
@@ -10368,6 +12160,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58127df9d72ac",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Moon Knight",
+          "url": "https://www.marvel.com/characters/moon-knight-marc-spector/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/moon-knight-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10422,6 +12220,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/50b43bbceeb39",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Guardians of the Galaxy",
+          "url": "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/guardians-of-the-galaxy-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10473,6 +12277,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/c0/4bc480360bd1f",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Doctor Strange",
+          "url": "https://www.marvel.com/characters/doctor-strange-stephen-strange/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/doctor-strange-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10491,6 +12301,7 @@
         "science-fiction"
       ],
       "contains": [
+        "black-bolt-2017",
         "inhumans-1998",
         "silent-war"
       ],
@@ -10521,6 +12332,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/5aabdb973e9d9",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Inhumans",
+          "url": "https://www.marvel.com/teams-and-groups/inhumans/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/inhumans-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10536,6 +12353,9 @@
       "spotlightKind": "complete-guide",
       "storyTypes": [
         "coming-of-age"
+      ],
+      "contains": [
+        "hawkeye-by-kelly-thompson"
       ],
       "count": 169,
       "placeholderCount": 1,
@@ -10562,6 +12382,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5718ee6a84c6b",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Young Avengers",
+          "url": "https://www.marvel.com/teams-and-groups/young-avengers"
+        }
+      ],
       "source": "https://www.comicbookherald.com/young-avengers-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10625,6 +12451,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/590899aae5de3",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Magneto",
+          "url": "https://www.marvel.com/characters/magneto-max-eisenhardt/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/magneto-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10697,6 +12529,12 @@
           "url": "https://www.comicbookherald.com/the-25-essential-trades-to-marvel-comics-from-1961-to-2000/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Apocalypse",
+          "url": "https://www.marvel.com/characters/apocalypse-en-sabah-nur"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/age-of-apocalypse-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10746,6 +12584,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/589ddfc222e9c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "X-Men",
+          "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/60s-x-men-comics-reading-order/",
       "sourceOrigin": "Based on a reader's outline and Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10816,6 +12660,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5b314996e924c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "X-Men",
+          "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/chris-claremont-era-x-men-reading-order-guide/",
       "sourceOrigin": "Based on a reader's outline and Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10872,6 +12722,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5372ae70d2317",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Shadow King",
+          "url": "https://www.marvel.com/characters/shadow-king/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/shadow-king-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10921,6 +12777,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/4d49e226c7d51",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Professor X",
+          "url": "https://www.marvel.com/characters/professor-x/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/professor-x-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10975,6 +12837,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4bc469f984514",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Captain Marvel",
+          "url": "https://www.marvel.com/characters/captain-marvel-carol-danvers/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/captain-marvel-ms-marvel-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -10996,6 +12864,10 @@
       ],
       "writers": [
         "G. Willow Wilson"
+      ],
+      "contains": [
+        "ms-marvel-by-g-willow-wilson",
+        "ms-marvel-after-civil-war-ii"
       ],
       "count": 192,
       "placeholderCount": 5,
@@ -11027,6 +12899,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/52e6c3c8df654",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Ms. Marvel",
+          "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/ms-marvel-kamala-khan-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11091,6 +12969,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5728d2ec8b6dc",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Captain America",
+          "url": "https://www.marvel.com/characters/captain-america-steve-rogers/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-of-captain-america-comics-in-marvel-unlimited/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11146,6 +13030,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/55b9488ef2727",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Captain America",
+          "url": "https://www.marvel.com/characters/captain-america-steve-rogers/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/captain-america-reading-order-modern-marvel-era/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11204,6 +13094,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5aa8298921154",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Doctor Doom",
+          "url": "https://www.marvel.com/characters/doctor-doom-victor-von-doom/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-of-doctor-doom-comics/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11263,6 +13159,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/598363848588e",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-spider-man-peter-parker-comics-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11284,6 +13186,9 @@
       ],
       "writers": [
         "Jason Aaron"
+      ],
+      "contains": [
+        "thor-after-war-of-the-realms"
       ],
       "count": 144,
       "placeholderCount": 0,
@@ -11323,6 +13228,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/00/5a7c6dc559fc6",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Thor",
+          "url": "https://www.marvel.com/characters/thor-thor-odinson/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-10-thor-comics-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11378,6 +13289,12 @@
           "url": "https://www.comicbookherald.com/deadpool-reading-order/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Deadpool",
+          "url": "https://www.marvel.com/characters/deadpool-wade-wilson/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/deadpool-reading-order/",
       "readingNote": "We added seven comics to Comic Book Herald's picks to finish three stories.",
       "sourceSection": "The Best Deadpool Comics To Start With!",
@@ -11423,6 +13340,12 @@
           "site": "Comic Book Herald",
           "title": "The Best 5 Modern Blade Comics!",
           "url": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Blade",
+          "url": "https://www.marvel.com/characters/blade-eric-brooks/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/the-best-5-modern-blade-comics/",
@@ -11473,6 +13396,12 @@
           "url": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Carnage",
+          "url": "https://www.marvel.com/characters/carnage-cletus-kasady"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-carnage-comics-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11518,6 +13447,12 @@
           "url": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Daredevil",
+          "url": "https://www.marvel.com/characters/daredevil-matthew-murdock/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-greatest-daredevil-stories-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11558,6 +13493,20 @@
           "site": "Comic Book Herald",
           "title": "The Best Ghost Rider Comics!",
           "url": "https://www.comicbookherald.com/the-best-ghost-rider-comics/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Johnny Blaze",
+          "url": "https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics"
+        },
+        {
+          "name": "Danny Ketch",
+          "url": "https://www.marvel.com/characters/ghost-rider-daniel-ketch"
+        },
+        {
+          "name": "Robbie Reyes",
+          "url": "https://www.marvel.com/characters/ghost-rider-robbie-reyes/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/the-best-ghost-rider-comics/",
@@ -11606,6 +13555,12 @@
           "site": "Comic Book Herald",
           "title": "Best 5 Hawkeye (Marvel) Comics & Graphic Novels!",
           "url": "https://www.comicbookherald.com/best-5-hawkeye-marvel-comics-graphic-novels/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Hawkeye",
+          "url": "https://www.marvel.com/characters/hawkeye-clint-barton/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/best-5-hawkeye-marvel-comics-graphic-novels/",
@@ -11658,6 +13613,12 @@
           "url": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Hulk",
+          "url": "https://www.marvel.com/characters/hulk-bruce-banner/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/all-smash-no-pass-the-best-hulk-comics-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11701,6 +13662,12 @@
           "site": "Comic Book Herald",
           "title": "The Best Kang the Conqueror Comics of All Time!",
           "url": "https://www.comicbookherald.com/the-best-kang-the-conqueror-comics-of-all-time/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Kang the Conqueror",
+          "url": "https://www.marvel.com/characters/kang/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/the-best-kang-the-conqueror-comics-of-all-time/",
@@ -11747,6 +13714,12 @@
           "site": "Comic Book Herald",
           "title": "The Best Loki Comics!",
           "url": "https://www.comicbookherald.com/the-best-loki-comics/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Loki",
+          "url": "https://www.marvel.com/characters/loki/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/the-best-loki-comics/",
@@ -11797,6 +13770,12 @@
           "url": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Magneto",
+          "url": "https://www.marvel.com/characters/magneto-max-eisenhardt/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-magneto-stories-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11842,6 +13821,12 @@
           "url": "https://www.comicbookherald.com/the-best-moon-knight-comics-of-all-time/"
         }
       ],
+      "characterPages": [
+        {
+          "name": "Moon Knight",
+          "url": "https://www.marvel.com/characters/moon-knight-marc-spector/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-moon-knight-comics-of-all-time/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -11882,6 +13867,12 @@
           "site": "Comic Book Herald",
           "title": "Spider-Man History: 6 Significant Sinister Six Squads!",
           "url": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Sinister Six",
+          "url": "https://www.marvel.com/teams-and-groups/sinister-six"
         }
       ],
       "source": "https://www.comicbookherald.com/spider-man-history-6-significant-sinister-six-squads/",
@@ -11927,6 +13918,12 @@
           "site": "Comic Book Herald",
           "title": "The Best Venom Comics!",
           "url": "https://www.comicbookherald.com/the-best-venom-comics/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Venom",
+          "url": "https://www.marvel.com/characters/venom-eddie-brock/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/the-best-venom-comics/",
@@ -11976,6 +13973,12 @@
           "site": "Comic Book Herald",
           "title": "The 10 Best Wolverine Comics!",
           "url": "https://www.comicbookherald.com/best-wolverine-comics/"
+        }
+      ],
+      "characterPages": [
+        {
+          "name": "Wolverine",
+          "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
         }
       ],
       "source": "https://www.comicbookherald.com/best-wolverine-comics/",
@@ -12029,6 +14032,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5a1ef5b49a4f6",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Scarlet Witch",
+          "url": "https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-best-of-the-scarlet-witch/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -12087,6 +14096,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/519b819d54e34",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Avengers",
+          "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/where-do-i-start-with-avengers-trade-collections/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -12139,6 +14154,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4c7d506d22f2b",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "X-Force",
+          "url": "https://www.marvel.com/teams-and-groups/x-force"
+        }
+      ],
       "source": "https://www.comicbookherald.com/x-force-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -12160,7 +14181,9 @@
         "dark"
       ],
       "contains": [
-        "messiah-war"
+        "all-new-wolverine",
+        "messiah-war",
+        "all-new-wolverine-after-civil-war-ii"
       ],
       "count": 291,
       "placeholderCount": 0,
@@ -12192,6 +14215,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bc468ba18fc2",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Laura Kinney",
+          "url": "https://www.marvel.com/characters/wolverine-laura-kinney/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/x-23-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -13107,6 +15136,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/5854497f12e1f",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Wolverine",
+          "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-55-best-marvel-comics-of-the-1980s/",
       "sourceSection": "21) Wolverine",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -13699,6 +15734,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/c0/5c92865415542",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Thanos",
+          "url": "https://www.marvel.com/characters/thanos/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
       "sourceSection": "1990:",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -13932,6 +15973,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bb87f7a4cc30",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Hulk",
+          "url": "https://www.marvel.com/characters/hulk-bruce-banner/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
       "sourceSection": "1992:",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -14337,6 +16384,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/59c529ec74e47",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Wolverine",
+          "url": "https://www.marvel.com/characters/wolverine-logan/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/the-80-best-marvel-comics-in-80-years/",
       "sourceSection": "1996:",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -17964,6 +20017,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/53766fb162cda",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Inhumans",
+          "url": "https://www.marvel.com/teams-and-groups/inhumans/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-100-marvel-comics-from-1998-to-2015/",
       "sourceSection": "Inhumans",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -18351,6 +20410,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/62e1a83bbca09",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Sam Wilson",
+          "url": "https://www.marvel.com/characters/sam-wilson/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/falcon-sam-wilson-captain-america-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -18407,6 +20472,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/519b7424af23c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Fantastic Four",
+          "url": "https://www.marvel.com/teams-and-groups/fantastic-four/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/fantastic-four-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -18453,6 +20524,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/59933e964e5fc",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Nick Fury",
+          "url": "https://www.marvel.com/characters/nick-fury-sr"
+        }
+      ],
       "source": "https://www.comicbookherald.com/omnibussin-nick-fury-from-war-world-ii-to-s-h-i-e-l-d/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -18617,6 +20694,9 @@
       ],
       "writers": [
         "Tom King"
+      ],
+      "contains": [
+        "vision-2015"
       ],
       "count": 44,
       "placeholderCount": 0,
@@ -19860,6 +21940,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/4e67d6122b965",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-miles-morales/in-comics"
+        }
+      ],
       "source": null,
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -19917,6 +22003,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5b314996e924c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Nightcrawler",
+          "url": "https://www.marvel.com/characters/nightcrawler"
+        }
+      ],
       "source": "https://www.reddit.com/r/marvelcomics/s/hHJ4rVgM9v",
       "sourceOrigin": "Selected by Proxy616 on r/marvelcomics; expanded into original issues for this project",
       "sourceLicense": null,
@@ -19973,6 +22065,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/4e67d6122b965",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-miles-morales/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/miles-morales-spider-man-reading-order/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
@@ -20038,6 +22136,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/598363848588e",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/amazing-spider-man-reading-order-modern-marvel-era/",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide, with owner-selected additions",
       "sourceLicense": null,
@@ -22005,6 +24109,59 @@
       "updatedAt": "2026-08-21T09:58:39.875Z"
     },
     {
+      "id": "ultimates-before-civil-war-ii",
+      "file": "ultimates_before_civil_war_ii.json",
+      "name": "The Road to Civil War II",
+      "description": "Black Panther, Captain Marvel, Blue Marvel, Ms. America and Spectrum form the Ultimates to stop the biggest threats before they happen. Their work sets up the fight that splits the heroes in Civil War II.",
+      "type": "event",
+      "depth": "essential",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates",
+        "Black Panther",
+        "Captain Marvel"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates",
+        "Civil War II"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57251,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5640d596c5967",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:55.314Z"
+    },
+    {
       "id": "civil-war-ii",
       "file": "civil_war_ii.json",
       "name": "Civil War II",
@@ -22136,6 +24293,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/b0/4bc335a0d069b",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Franklin Richards",
+          "url": "https://www.marvel.com/characters/franklin-richards/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Franklin Richards",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22194,6 +24357,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/4f62512656cdb",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Avengers",
+          "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Marvel Adventures: Avengers",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22244,6 +24413,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5655d3a0e63d5",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Spidey",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22294,6 +24469,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/564b95175b385",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Moon Girl",
+          "url": "https://www.marvel.com/characters/moon-girl-lunella-lafayette/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Moon Girl and Devil Dinosaur",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22343,6 +24524,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/5835bb4357978",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Thor",
+          "url": "https://www.marvel.com/characters/thor-thor-odinson/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Thor: The Mighty Avenger",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22393,6 +24580,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5a8db0b877cb6",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Squirrel Girl",
+          "url": "https://www.marvel.com/characters/squirrel-girl-doreen-green/in-comics"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Unbeatable Squirrel Girl",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22451,6 +24644,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/5c6c745e5c59c",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Power Pack",
+          "url": "https://www.marvel.com/teams-and-groups/power-pack"
+        }
+      ],
       "source": "https://www.comicbookherald.com/best-marvel-comics-for-kids/",
       "sourceSection": "Power Pack",
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
@@ -22848,10 +25047,13 @@
         "Al Ewing"
       ],
       "contains": [
+        "ultimates-2-after-secret-empire",
         "immortal-hulk",
         "guardians-of-the-galaxy-before-the-last-annihilation",
         "x-men-red-2022",
-        "immortal-thor-all-weather"
+        "immortal-thor-all-weather",
+        "ultimates-before-civil-war-ii",
+        "ultimates-2"
       ],
       "count": 222,
       "placeholderCount": 0,
@@ -22903,6 +25105,7 @@
       ],
       "contains": [
         "daredevil-before-devils-reign",
+        "daredevil-after-devils-reign",
         "captain-america-2025-our-secret-wars",
         "captain-america-2025-dooms-shadow",
         "captain-america-2025-hells-angel"
@@ -23088,6 +25291,16 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/a0/5c93f4209ad6e",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Ms. Marvel",
+          "url": "https://www.marvel.com/characters/ms-marvel-kamala-khan/in-comics"
+        },
+        {
+          "name": "Squirrel Girl",
+          "url": "https://www.marvel.com/characters/squirrel-girl-doreen-green/in-comics"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23139,6 +25352,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/5dee7f7e6fa1b",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Avengers",
+          "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23187,6 +25406,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5dee7ff2179b2",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Spider-Man",
+          "url": "https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23235,6 +25460,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/04/5dee7fcd6d593",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Black Panther",
+          "url": "https://www.marvel.com/characters/black-panther-t-challa/in-comics"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23283,6 +25514,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5dee7fbdb27fe",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Captain Marvel",
+          "url": "https://www.marvel.com/characters/captain-marvel-carol-danvers/in-comics"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23386,6 +25623,12 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5750646381faf",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Guardians of the Galaxy",
+          "url": "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/in-comics"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23435,6 +25678,16 @@
         "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5ade429ecf356",
         "ext": "jpg"
       },
+      "characterPages": [
+        {
+          "name": "Fantastic Four",
+          "url": "https://www.marvel.com/teams-and-groups/fantastic-four/in-comics"
+        },
+        {
+          "name": "Power Pack",
+          "url": "https://www.marvel.com/teams-and-groups/power-pack"
+        }
+      ],
       "source": "https://github.com/raymond-nassar/recap-page/issues/898#issuecomment-6422672109",
       "sourceOrigin": "Selected by the project owner",
       "sourceLicense": null,
@@ -23489,6 +25742,264 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-08-21T12:53:39.465Z"
+    },
+    {
+      "id": "all-new-wolverine-after-civil-war-ii",
+      "file": "all_new_wolverine_after_civil_war_ii.json",
+      "name": "All-New Wolverine after Civil War II",
+      "description": "Laura Kinney keeps going as Wolverine, looking after her young clone sister Gabby while old enemies come for them both.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Tom Taylor"
+      ],
+      "count": 23,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Wolverine",
+        "Laura Kinney"
+      ],
+      "keywords": [
+        "Tom Taylor",
+        "All-New Wolverine",
+        "Laura Kinney"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56444,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/57e595efd630a",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:56.389Z"
+    },
+    {
+      "id": "ms-marvel-after-civil-war-ii",
+      "file": "ms_marvel_after_civil_war_ii.json",
+      "name": "Ms. Marvel after Civil War II",
+      "description": "After Civil War II, Kamala Khan rebuilds her friendships and keeps watch over Jersey City.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age",
+        "everyday-life"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "G. Willow Wilson"
+      ],
+      "count": 27,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "keywords": [
+        "G. Willow Wilson",
+        "Ms. Marvel",
+        "Kamala Khan"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/580a328d42d7a",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:57.447Z"
+    },
+    {
+      "id": "black-panther-by-ta-nehisi-coates",
+      "file": "black_panther_by_ta_nehisi_coates.json",
+      "name": "Black Panther by Ta-Nehisi Coates",
+      "description": "T'Challa faces an uprising at home in Wakanda, then a war among the stars.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Ta-Nehisi Coates"
+      ],
+      "count": 50,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Panther"
+      ],
+      "keywords": [
+        "Ta-Nehisi Coates",
+        "Black Panther",
+        "Wakanda"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57382,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/567065cfebad5",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:58.530Z"
+    },
+    {
+      "id": "hawkeye-by-kelly-thompson",
+      "file": "hawkeye_by_kelly_thompson.json",
+      "name": "Hawkeye by Kelly Thompson",
+      "description": "Kate Bishop moves to Los Angeles and opens her own detective agency.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted",
+        "street-level"
+      ],
+      "writers": [
+        "Kelly Thompson"
+      ],
+      "count": 16,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hawkeye",
+        "Kate Bishop"
+      ],
+      "keywords": [
+        "Kelly Thompson",
+        "Hawkeye",
+        "Kate Bishop"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61276,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/583da12fd43aa",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:41:59.606Z"
+    },
+    {
+      "id": "ultimates-2",
+      "file": "ultimates_2.json",
+      "name": "Ultimates 2",
+      "description": "The Ultimates travel past the edge of the universe to face a threat to all of reality.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "The Ultimates"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Ultimates 2"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/582f7d798eee1",
+        "ext": "jpg"
+      },
+      "recommendedBy": [
+        {
+          "site": "Comic Book Herald",
+          "title": "20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)",
+          "url": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/"
+        }
+      ],
+      "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T17:42:00.698Z"
     },
     {
       "id": "daredevil-by-frank-miller",
@@ -24318,6 +26829,9 @@
       "writers": [
         "Jason Aaron"
       ],
+      "contains": [
+        "thor-after-war-of-the-realms"
+      ],
       "count": 123,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -24343,6 +26857,1651 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-12-15T03:47:56.474Z"
+    },
+    {
+      "id": "kingpin-spotlight",
+      "file": "kingpin_spotlight.json",
+      "name": "Kingpin",
+      "description": "Wilson Fisk rises from a Spider-Man villain to the crime lord of Daredevil's New York, and later its mayor. Amazing Spider-Man opens the journey, then Daredevil from the early eighties on, with Devil's Reign and Punisher: Red Band to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "political"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "contains": [
+        "devils-reign",
+        "marvel-knights-to-planet-x-20",
+        "marvel-knights-to-planet-x-53"
+      ],
+      "count": 186,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Kingpin",
+        "Wilson Fisk",
+        "Daredevil",
+        "Spider-Man",
+        "Punisher"
+      ],
+      "keywords": [
+        "Kingpin",
+        "Wilson Fisk",
+        "Daredevil",
+        "Spider-Man",
+        "Punisher",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6869,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/57aa2d678be0d",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Kingpin",
+          "url": "https://www.marvel.com/characters/kingpin/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/kingpin-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:52.039Z"
+    },
+    {
+      "id": "elektra-spotlight",
+      "file": "elektra_spotlight.json",
+      "name": "Elektra",
+      "description": "Elektra goes from Daredevil's lost love to a feared assassin, and keeps finding her way back to Matt Murdock. Daredevil comes first, then Elektra: Assassin, Thunderbolts and her own series, with the recent Daredevil runs to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "martial-arts",
+        "crime-noir"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "contains": [
+        "daredevil-after-devils-reign"
+      ],
+      "count": 168,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Elektra",
+        "Daredevil",
+        "The Hand",
+        "Thunderbolts"
+      ],
+      "keywords": [
+        "Elektra",
+        "Daredevil",
+        "The Hand",
+        "Thunderbolts",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5b4cded1df562",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Elektra",
+          "url": "https://www.marvel.com/characters/elektra/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/elektra-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:52.845Z"
+    },
+    {
+      "id": "bullseye-spotlight",
+      "file": "bullseye_spotlight.json",
+      "name": "Bullseye",
+      "description": "Bullseye can kill with anything he throws, and his feud with Daredevil runs through every era. Daredevil comes first, then Punisher, Thunderbolts and Dark Avengers, with Shadowland in the middle and the latest Daredevil to close.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "contains": [
+        "marvel-knights-to-planet-x-19",
+        "marvel-knights-to-planet-x-35",
+        "shadowland"
+      ],
+      "count": 138,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Bullseye",
+        "Daredevil",
+        "Thunderbolts",
+        "Dark Avengers"
+      ],
+      "keywords": [
+        "Bullseye",
+        "Daredevil",
+        "Thunderbolts",
+        "Dark Avengers",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8125,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5b47b56456a3e",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Bullseye",
+          "url": "https://www.marvel.com/characters/bullseye"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/bullseye-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:53.663Z"
+    },
+    {
+      "id": "ghost-rider-spotlight",
+      "file": "ghost_rider_spotlight.json",
+      "name": "Ghost Rider",
+      "description": "Johnny Blaze, Danny Ketch and Robbie Reyes each carry the Spirit of Vengeance, and their paths cross in one shared story. Marvel Spotlight opens the journey, then the classic Ghost Rider series, Rise of the Midnight Sons, All-New Ghost Rider, War of the Realms and Spirits of Violence.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "horror",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "damnation",
+        "midnight-massacre",
+        "rise-of-the-midnight-sons"
+      ],
+      "count": 298,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ghost Rider",
+        "Johnny Blaze",
+        "Danny Ketch",
+        "Robbie Reyes",
+        "Midnight Sons"
+      ],
+      "keywords": [
+        "Ghost Rider",
+        "Johnny Blaze",
+        "Danny Ketch",
+        "Robbie Reyes",
+        "Midnight Sons",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10262,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/4bc35ee8cc081",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Johnny Blaze",
+          "url": "https://www.marvel.com/characters/ghost-rider-johnny-blaze/in-comics"
+        },
+        {
+          "name": "Danny Ketch",
+          "url": "https://www.marvel.com/characters/ghost-rider-daniel-ketch"
+        },
+        {
+          "name": "Robbie Reyes",
+          "url": "https://www.marvel.com/characters/ghost-rider-robbie-reyes/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/ghost-rider-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:54.521Z"
+    },
+    {
+      "id": "deadpool-spotlight",
+      "file": "deadpool_spotlight.json",
+      "name": "Deadpool",
+      "description": "Wade Wilson talks too much, heals from anything and keeps landing in the middle of other heroes' stories. New Mutants opens the journey, then his own series, Cable and Deadpool, Uncanny X-Force and Spider-Man/Deadpool, with a team-up with Batman to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "comedy",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "contains": [
+        "deadpool-blood-bond"
+      ],
+      "count": 540,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Cable",
+        "Spider-Man",
+        "X-Force"
+      ],
+      "keywords": [
+        "Deadpool",
+        "Cable",
+        "Spider-Man",
+        "X-Force",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4c7d506d22f2b",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Deadpool",
+          "url": "https://www.marvel.com/characters/deadpool-wade-wilson/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/deadpool-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:55.379Z"
+    },
+    {
+      "id": "jean-grey-spotlight",
+      "file": "jean_grey_spotlight.json",
+      "name": "Jean Grey",
+      "description": "Jean Grey starts as Marvel Girl and becomes the Phoenix, with death and rebirth never far behind. Uncanny X-Men opens the journey, then New X-Men, All-New X-Men with her younger self, and her own Jean Grey and Phoenix series.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "coming-of-age"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "age-of-x-man",
+        "phoenix-saga",
+        "dark-phoenix-saga",
+        "marvel-knights-to-planet-x-05",
+        "marvel-knights-to-planet-x-15",
+        "marvel-knights-to-planet-x-29",
+        "marvel-knights-to-planet-x-32",
+        "marvel-knights-to-planet-x-42",
+        "marvel-knights-to-planet-x-73",
+        "inhumans-vs-x-men"
+      ],
+      "count": 415,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Jean Grey",
+        "Phoenix",
+        "Marvel Girl",
+        "Cyclops",
+        "X-Men"
+      ],
+      "keywords": [
+        "Jean Grey",
+        "Phoenix",
+        "Marvel Girl",
+        "Cyclops",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/589ddfc222e9c",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Jean Grey",
+          "url": "https://www.marvel.com/characters/phoenix-jean-grey"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/jean-grey-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:56.112Z"
+    },
+    {
+      "id": "kang-the-conqueror-spotlight",
+      "file": "kang_the_conqueror_spotlight.json",
+      "name": "Kang the Conqueror",
+      "description": "Kang the Conqueror fights the Avengers across time, meeting other versions of himself along the way. Fantastic Four and Avengers come first, then Avengers Forever, Universe X and Uncanny Avengers, with the latest Avengers to close.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "count": 215,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Kang the Conqueror",
+        "Avengers",
+        "Fantastic Four",
+        "Immortus"
+      ],
+      "keywords": [
+        "Kang the Conqueror",
+        "Avengers",
+        "Fantastic Four",
+        "Immortus",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12994,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5aa98a19436ca",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Kang the Conqueror",
+          "url": "https://www.marvel.com/characters/kang/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/kang-the-conqueror-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:56.846Z"
+    },
+    {
+      "id": "galactus-spotlight",
+      "file": "galactus_spotlight.json",
+      "name": "Galactus",
+      "description": "Galactus must devour worlds to live, and every arrival puts a planet and its heroes to the test. Fantastic Four opens the journey, then Silver Surfer, Thor, Secret Wars and Annihilation, with the Ultimates and Ghost Rider vs. Galactus near the end.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "space-opera",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "ultimates-2-after-secret-empire",
+        "annihilation",
+        "ultimates-before-civil-war-ii",
+        "ultimates-2"
+      ],
+      "count": 245,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Galactus",
+        "Silver Surfer",
+        "Fantastic Four",
+        "Ultimates"
+      ],
+      "keywords": [
+        "Galactus",
+        "Silver Surfer",
+        "Fantastic Four",
+        "Ultimates",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/51b63a4ad8ba9",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Galactus",
+          "url": "https://www.marvel.com/characters/galactus/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/galactus-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:57.712Z"
+    },
+    {
+      "id": "carnage-spotlight",
+      "file": "carnage_spotlight.json",
+      "name": "Carnage",
+      "description": "Cletus Kasady bonds with a symbiote and becomes Carnage, a killer even other villains fear. Amazing Spider-Man opens the journey, then Maximum Carnage, his own series, Absolute Carnage and Eddie Brock: Carnage.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "horror",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "minimum-carnage",
+        "maximum-carnage",
+        "axis"
+      ],
+      "count": 258,
+      "placeholderCount": 0,
+      "emptyRecordCount": 2,
+      "collections": 0,
+      "characters": [
+        "Carnage",
+        "Cletus Kasady",
+        "Spider-Man",
+        "Venom"
+      ],
+      "keywords": [
+        "Carnage",
+        "Cletus Kasady",
+        "Spider-Man",
+        "Venom",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6773,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/03/57d04279039c9",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Carnage",
+          "url": "https://www.marvel.com/characters/carnage-cletus-kasady"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/carnage-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:58.595Z"
+    },
+    {
+      "id": "green-goblin-spotlight",
+      "file": "green_goblin_spotlight.json",
+      "name": "Green Goblin",
+      "description": "Norman Osborn becomes the Green Goblin, and his war with Spider-Man shapes Peter Parker's whole life. Amazing Spider-Man opens the journey, then Spectacular Spider-Man, Green Goblin, Goblin Nation and the latest Amazing Spider-Man.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "street-level",
+        "dark"
+      ],
+      "contains": [
+        "the-night-gwen-stacy-died",
+        "marvel-knights-to-planet-x-28"
+      ],
+      "count": 81,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Green Goblin",
+        "Norman Osborn",
+        "Spider-Man",
+        "Harry Osborn"
+      ],
+      "keywords": [
+        "Green Goblin",
+        "Norman Osborn",
+        "Spider-Man",
+        "Harry Osborn",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6527,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/80/5192b1494fda7",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Green Goblin",
+          "url": "https://www.marvel.com/characters/green-goblin-norman-osborn/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/green-goblin-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:48:59.398Z"
+    },
+    {
+      "id": "mysterio-spotlight",
+      "file": "mysterio_spotlight.json",
+      "name": "Mysterio",
+      "description": "Quentin Beck builds illusions and stunts to fool Spider-Man, and he never stays gone for long. Amazing Spider-Man opens the journey, then Daredevil, The Clone Conspiracy, Spider-Man/Deadpool and Symbiote Spider-Man, with All-New Spider-Gwen to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "thriller",
+        "adventure"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "contains": [
+        "clone-conspiracy"
+      ],
+      "count": 122,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Mysterio",
+        "Quentin Beck",
+        "Spider-Man",
+        "Sinister Six"
+      ],
+      "keywords": [
+        "Mysterio",
+        "Quentin Beck",
+        "Spider-Man",
+        "Sinister Six",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6516,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/5192b15622814",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Mysterio",
+          "url": "https://www.marvel.com/characters/mysterio-quentin-beck"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/mysterio-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:00.221Z"
+    },
+    {
+      "id": "apocalypse-spotlight",
+      "file": "apocalypse_spotlight.json",
+      "name": "Apocalypse",
+      "description": "Apocalypse believes only the strong should survive, and he tests the X-Men across ages and futures. X-Factor opens the journey, then X-Cutioner's Song, Age of Apocalypse and The Twelve, Uncanny X-Force, X of Swords and X-Men: Heir of Apocalypse.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic",
+        "dark"
+      ],
+      "contains": [
+        "age-of-x-man",
+        "x-cutioners-song",
+        "age-of-apocalypse",
+        "apocalypse-wars"
+      ],
+      "count": 275,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Apocalypse",
+        "En Sabah Nur",
+        "X-Men",
+        "X-Factor",
+        "Horsemen of Apocalypse"
+      ],
+      "keywords": [
+        "Apocalypse",
+        "En Sabah Nur",
+        "X-Men",
+        "X-Factor",
+        "Horsemen of Apocalypse",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12174,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/4bb7d0b459680",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Apocalypse",
+          "url": "https://www.marvel.com/characters/apocalypse-en-sabah-nur"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/apocalypse-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:01.039Z"
+    },
+    {
+      "id": "gambit-spotlight",
+      "file": "gambit_spotlight.json",
+      "name": "Gambit",
+      "description": "Remy LeBeau charms, steals and charges cards with energy, while his secrets follow him through the X-Men. Uncanny X-Men opens the journey, then his own series, All-New X-Factor, Excalibur and the latest Uncanny X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "adventure",
+        "thriller"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "count": 225,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Gambit",
+        "Remy LeBeau",
+        "Rogue",
+        "X-Men"
+      ],
+      "keywords": [
+        "Gambit",
+        "Remy LeBeau",
+        "Rogue",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/590cad0a92714",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Gambit",
+          "url": "https://www.marvel.com/characters/gambit"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/gambit-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:01.899Z"
+    },
+    {
+      "id": "blink-spotlight",
+      "file": "blink_spotlight.json",
+      "name": "Blink",
+      "description": "Blink can open portals anywhere, and she leads a team that jumps between broken realities. Age of Apocalypse and Exiles come first, then New Mutants, Cable and the newer Exiles series.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "phalanx-covenant",
+        "age-of-apocalypse",
+        "marvel-knights-to-planet-x-09",
+        "marvel-knights-to-planet-x-18",
+        "marvel-knights-to-planet-x-27",
+        "marvel-knights-to-planet-x-41",
+        "marvel-knights-to-planet-x-59",
+        "marvel-knights-to-planet-x-67"
+      ],
+      "count": 207,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Blink",
+        "Clarice Ferguson",
+        "Exiles",
+        "X-Men"
+      ],
+      "keywords": [
+        "Blink",
+        "Clarice Ferguson",
+        "Exiles",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13857,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/591227cf80337",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Blink",
+          "url": "https://www.marvel.com/characters/blink-clarice-ferguson/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/blink-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:02.730Z"
+    },
+    {
+      "id": "rogue-spotlight",
+      "file": "rogue_spotlight.json",
+      "name": "Rogue",
+      "description": "Rogue takes powers and memories with a touch, and learns to live with what that costs her. Avengers Annual opens the journey, then Uncanny X-Men, her own series, Uncanny Avengers, Mr. and Mrs. X and the latest Uncanny X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "coming-of-age",
+        "adventure"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "age-of-apocalypse",
+        "uncanny-avengers-before-axis"
+      ],
+      "count": 273,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Rogue",
+        "Gambit",
+        "X-Men",
+        "Uncanny Avengers"
+      ],
+      "keywords": [
+        "Rogue",
+        "Gambit",
+        "X-Men",
+        "Uncanny Avengers",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 6924,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/4bc3814c471d5",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Rogue",
+          "url": "https://www.marvel.com/characters/rogue/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/rogue-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:03.584Z"
+    },
+    {
+      "id": "magik-spotlight",
+      "file": "magik_spotlight.json",
+      "name": "Magik",
+      "description": "Illyana Rasputin grows up in Limbo and comes back a sorceress with a soulsword and a dark streak. Uncanny X-Men and Magik open the journey, then New Mutants and Inferno, Cyclops's Uncanny X-Men and the latest X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "magic-supernatural",
+        "coming-of-age"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "inferno",
+        "inhumans-vs-x-men"
+      ],
+      "count": 494,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Magik",
+        "Illyana Rasputin",
+        "New Mutants",
+        "Colossus",
+        "X-Men"
+      ],
+      "keywords": [
+        "Magik",
+        "Illyana Rasputin",
+        "New Mutants",
+        "Colossus",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 13701,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/575aef0a96496",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Magik",
+          "url": "https://www.marvel.com/characters/magik-illyana-rasputin/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/magik-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:04.476Z"
+    },
+    {
+      "id": "psylocke-spotlight",
+      "file": "psylocke_spotlight.json",
+      "name": "Psylocke",
+      "description": "Betsy Braddock goes from Captain Britain's sister to a telepathic X-Man and a deadly fighter. Captain Britain opens the journey, then Uncanny X-Men and X-Men, New Exiles, Uncanny X-Force and Hellions.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "martial-arts",
+        "adventure"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "marvel-knights-to-planet-x-04"
+      ],
+      "count": 297,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Psylocke",
+        "Betsy Braddock",
+        "Kwannon",
+        "X-Force",
+        "X-Men"
+      ],
+      "keywords": [
+        "Psylocke",
+        "Betsy Braddock",
+        "Kwannon",
+        "X-Force",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 75291,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5e065a19a3cf0",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Psylocke",
+          "url": "https://www.marvel.com/characters/psylocke"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/psylocke-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:05.324Z"
+    },
+    {
+      "id": "cable-spotlight",
+      "file": "cable_spotlight.json",
+      "name": "Cable",
+      "description": "Nathan Summers is Cyclops's son, raised in a ruined future and sent back to change what is coming. Cable opens the journey, then Cable and Deadpool, Messiah War and Second Coming, X-Force and Uncanny Avengers, with Phoenix to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "war"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "count": 467,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cable",
+        "Nathan Summers",
+        "Hope Summers",
+        "X-Force",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Cable",
+        "Nathan Summers",
+        "Hope Summers",
+        "X-Force",
+        "Deadpool",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 7388,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/594c3c4445c10",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Cable",
+          "url": "https://www.marvel.com/characters/cable-nathan-summers/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/cable-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:06.143Z"
+    },
+    {
+      "id": "cyclops-spotlight",
+      "file": "cyclops_spotlight.json",
+      "name": "Cyclops",
+      "description": "Scott Summers leads the X-Men from the first class to a mutant revolution, and pays for every choice. Uncanny X-Men opens the journey, then New X-Men and Astonishing X-Men, Avengers vs. X-Men, his own Uncanny X-Men and X-Men: Blue, and the latest X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "monsters-unleashed",
+        "krakoa-house-of-x-powers-of-x",
+        "marvel-knights-to-planet-x-05",
+        "marvel-knights-to-planet-x-15",
+        "marvel-knights-to-planet-x-29",
+        "marvel-knights-to-planet-x-32",
+        "marvel-knights-to-planet-x-42",
+        "inhumans-vs-x-men"
+      ],
+      "count": 525,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Cyclops",
+        "Scott Summers",
+        "Jean Grey",
+        "Emma Frost",
+        "X-Men"
+      ],
+      "keywords": [
+        "Cyclops",
+        "Scott Summers",
+        "Jean Grey",
+        "Emma Frost",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12413,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/589ddfc222e9c",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Cyclops",
+          "url": "https://www.marvel.com/characters/cyclops-scott-summers"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/cyclops-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:06.979Z"
+    },
+    {
+      "id": "kitty-pryde-spotlight",
+      "file": "kitty_pryde_spotlight.json",
+      "name": "Kitty Pryde",
+      "description": "Kitty Pryde joins the X-Men as a teenager and grows into a teacher, a leader and a ship's captain. Uncanny X-Men opens the journey, then Excalibur, Wolverine and the X-Men, X-Men: Gold, Marauders and Exceptional X-Men.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "coming-of-age",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "contains": [
+        "x-men-battle-of-the-atom",
+        "x-men-trial-of-jean-grey",
+        "x-men-inferno",
+        "days-of-future-past",
+        "age-of-apocalypse"
+      ],
+      "count": 481,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Kitty Pryde",
+        "Shadowcat",
+        "Kate Pryde",
+        "Lockheed",
+        "X-Men"
+      ],
+      "keywords": [
+        "Kitty Pryde",
+        "Shadowcat",
+        "Kate Pryde",
+        "Lockheed",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 12446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/519b7f491722f",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Kitty Pryde",
+          "url": "https://www.marvel.com/characters/kitty-pryde"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/kitty-pryde-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:07.831Z"
+    },
+    {
+      "id": "mister-sinister-spotlight",
+      "file": "mister_sinister_spotlight.json",
+      "name": "Mister Sinister",
+      "description": "Nathaniel Essex experiments on mutants across centuries, chasing a perfect genetic line. Inferno and X-Cutioner's Song come first, then Messiah Complex, Hellions, Immortal X-Men, Sins of Sinister and X-Men: Heir of Apocalypse.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "x-men-inferno",
+        "sins-of-sinister",
+        "inferno",
+        "x-cutioners-song",
+        "age-of-apocalypse",
+        "messiah-complex"
+      ],
+      "count": 410,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Mister Sinister",
+        "Nathaniel Essex",
+        "Marauders",
+        "X-Men"
+      ],
+      "keywords": [
+        "Mister Sinister",
+        "Nathaniel Essex",
+        "Marauders",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 60185,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5941bacd1d6d8",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Mister Sinister",
+          "url": "https://www.marvel.com/characters/mister-sinister"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/mister-sinister-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:08.614Z"
+    },
+    {
+      "id": "domino-spotlight",
+      "file": "domino_spotlight.json",
+      "name": "Domino",
+      "description": "Domino makes her own luck, and uses it as a mercenary, an X-Force agent and a hero for hire. X-Force opens the journey, then Cable and X-Force, Weapon X, her own series and the later X-Force.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "espionage",
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "count": 337,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Domino",
+        "Cable",
+        "X-Force",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Domino",
+        "Cable",
+        "X-Force",
+        "Deadpool",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10441,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/4c7d506d22f2b",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Domino",
+          "url": "https://www.marvel.com/characters/domino-neena-thurman/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/domino-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:09.363Z"
+    },
+    {
+      "id": "juggernaut-spotlight",
+      "file": "juggernaut_spotlight.json",
+      "name": "Juggernaut",
+      "description": "Cain Marko cannot be stopped once he starts moving, and he slowly turns from Xavier's enemy into an ally. Uncanny X-Men opens the journey, then Amazing Spider-Man, Fear Itself, Thunderbolts, Legion of X and the latest X-Men.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "adventure",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "contains": [
+        "x-manhunt"
+      ],
+      "count": 228,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Juggernaut",
+        "Cain Marko",
+        "Professor X",
+        "X-Men"
+      ],
+      "keywords": [
+        "Juggernaut",
+        "Cain Marko",
+        "Professor X",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 23252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/4bb53aad3b08f",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Juggernaut",
+          "url": "https://www.marvel.com/characters/juggernaut-cain-marko"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/juggernaut-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:56.764Z"
+    },
+    {
+      "id": "daken-spotlight",
+      "file": "daken_spotlight.json",
+      "name": "Daken",
+      "description": "Daken is Wolverine's son, a manipulator raised to hate his father and trusted by no one. Wolverine: Origins opens the journey, then Dark Avengers and Dark Wolverine, Wolverines, Marauders and Hellverine.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "count": 221,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daken",
+        "Wolverine",
+        "Dark Avengers",
+        "Marauders"
+      ],
+      "keywords": [
+        "Daken",
+        "Wolverine",
+        "Dark Avengers",
+        "Marauders",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 4814,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/03/584044c9b9445",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Daken",
+          "url": "https://www.marvel.com/characters/daken"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/daken-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:10.896Z"
+    },
+    {
+      "id": "doop-spotlight",
+      "file": "doop_spotlight.json",
+      "name": "Doop",
+      "description": "Doop is a floating green blob who speaks in squiggles and quietly knows everyone's secrets. X-Force opens the journey, then X-Statix, All-New Doop and both X-Cellent series.",
+      "type": "character-run",
+      "depth": "complete",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Peter Milligan"
+      ],
+      "count": 67,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doop",
+        "X-Statix",
+        "X-Force"
+      ],
+      "keywords": [
+        "Doop",
+        "X-Statix",
+        "X-Force",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 17961,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/595fb4288a853",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Doop",
+          "url": "https://www.marvel.com/characters/doop"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/doop-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:11.766Z"
+    },
+    {
+      "id": "legion-spotlight",
+      "file": "legion_spotlight.json",
+      "name": "Legion",
+      "description": "David Haller is Charles Xavier's son, and the many minds inside him are as dangerous as his power. New Mutants opens the journey, then the Muir Island Saga and Age of Apocalypse, X-Men: Legacy, Legion and Legion of X.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "science-fiction",
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "x-men-age-of-x",
+        "muir-island-saga",
+        "age-of-apocalypse"
+      ],
+      "count": 148,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Legion",
+        "David Haller",
+        "Professor X",
+        "X-Men"
+      ],
+      "keywords": [
+        "Legion",
+        "David Haller",
+        "Professor X",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 10362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/4bb4f73b171d2",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Legion",
+          "url": "https://www.marvel.com/characters/legion-david-haller/in-comics"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/legion-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:12.537Z"
+    },
+    {
+      "id": "sabretooth-spotlight",
+      "file": "sabretooth_spotlight.json",
+      "name": "Sabretooth",
+      "description": "Victor Creed is a feral killer who has hunted Wolverine for longer than either of them remembers. Iron Fist opens the journey, then X-Factor, Weapon X, Uncanny X-Men and Wolverines, with Sabretooth: The Dead Don't Talk to close.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "crime-noir",
+        "thriller"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "contains": [
+        "sabretooth-war",
+        "axis"
+      ],
+      "count": 272,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Sabretooth",
+        "Victor Creed",
+        "Wolverine",
+        "X-Men"
+      ],
+      "keywords": [
+        "Sabretooth",
+        "Victor Creed",
+        "Wolverine",
+        "X-Men",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 23592,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/573245a5c4507",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Sabretooth",
+          "url": "https://www.marvel.com/characters/sabretooth"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/sabretooth-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:13.318Z"
+    },
+    {
+      "id": "pete-wisdom-spotlight",
+      "file": "pete_wisdom_spotlight.json",
+      "name": "Pete Wisdom",
+      "description": "Pete Wisdom is a sharp-tongued British spy who throws hot knives and trusts almost nobody. Excalibur opens the journey, then X-Force, Wisdom, Captain Britain and MI13, the later Excalibur and Betsy Braddock: Captain Britain.",
+      "type": "character-run",
+      "depth": "partial",
+      "spotlightKind": "other",
+      "storyTypes": [
+        "espionage",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Tini Howard",
+        "Paul Cornell"
+      ],
+      "count": 57,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Pete Wisdom",
+        "Captain Britain",
+        "Excalibur",
+        "MI13",
+        "Kitty Pryde"
+      ],
+      "keywords": [
+        "Pete Wisdom",
+        "Captain Britain",
+        "Excalibur",
+        "MI13",
+        "Kitty Pryde",
+        "Comic Book Reading Orders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": null,
+      "coverIssueId": 8672,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5d124e7198968",
+        "ext": "jpg"
+      },
+      "characterPages": [
+        {
+          "name": "Pete Wisdom",
+          "url": "https://www.marvel.com/characters/peter-wisdom"
+        }
+      ],
+      "source": "https://comicbookreadingorders.com/marvel/characters/pete-wisdom-reading-order/",
+      "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-29T07:49:14.255Z"
     }
   ],
   "sectionalGuides": [

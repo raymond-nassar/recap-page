@@ -1,0 +1,178 @@
+{
+  "id": "ultimates-before-civil-war-ii",
+  "name": "The Road to Civil War II",
+  "description": "Black Panther, Captain Marvel, Blue Marvel, Ms. America and Spectrum form the Ultimates to stop the biggest threats before they happen. Their work sets up the fight that splits the heroes in Civil War II.",
+  "source": "https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T17:41:55.314Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 57251,
+      "title": "Ultimates (2015) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/57251/ultimates_2015_1",
+      "seriesId": 20890,
+      "seriesName": "Ultimates (2015 - 2016)",
+      "onSale": "2015-11-11T00:00:00+0000",
+      "mu": "2016-05-16T00:00:00+0000",
+      "digitalId": 40473,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/60/5640d596c5967",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kenneth Rocafort",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57255,
+      "title": "Ultimates (2015) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/57255/ultimates_2015_2",
+      "seriesId": 20890,
+      "seriesName": "Ultimates (2015 - 2016)",
+      "onSale": "2015-12-09T00:00:00+0000",
+      "mu": "2016-06-13T00:00:00+0000",
+      "digitalId": 40665,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5665d4f25441a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kenneth Rocafort",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57257,
+      "title": "Ultimates (2015) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/57257/ultimates_2015_3",
+      "seriesId": 20890,
+      "seriesName": "Ultimates (2015 - 2016)",
+      "onSale": "2016-01-13T00:00:00+0000",
+      "mu": "2016-07-18T00:00:00+0000",
+      "digitalId": 40865,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/567ac421b37b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kenneth Rocafort",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57258,
+      "title": "Ultimates (2015) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/57258/ultimates_2015_4",
+      "seriesId": 20890,
+      "seriesName": "Ultimates (2015 - 2016)",
+      "onSale": "2016-02-10T00:00:00+0000",
+      "mu": "2016-08-08T00:00:00+0000",
+      "digitalId": 41132,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/56ab890238a7a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kenneth Rocafort",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57259,
+      "title": "Ultimates (2015) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/57259/ultimates_2015_5",
+      "seriesId": 20890,
+      "seriesName": "Ultimates (2015 - 2016)",
+      "onSale": "2016-03-23T00:00:00+0000",
+      "mu": "2016-09-26T00:00:00+0000",
+      "digitalId": 41428,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/56e71cfe4ce05",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kenneth Rocafort",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57260,
+      "title": "Ultimates (2015) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/57260/ultimates_2015_6",
+      "seriesId": 20890,
+      "seriesName": "Ultimates (2015 - 2016)",
+      "onSale": "2016-04-27T00:00:00+0000",
+      "mu": "2016-10-31T00:00:00+0000",
+      "digitalId": 41961,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/571a8fbab5287",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Christian Ward",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

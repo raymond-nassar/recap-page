@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseChecklist } from '../src/js/lib/markdown.js';
+import { laterReviewedComparison, laterReviewedIds } from './helpers/current-reading-library.mjs';
 import {
   addIssuesToList,
   createEmptyState,
@@ -62,6 +63,10 @@ const currentOverlaps = [
   ['the-vision-reading-order', 12],
   ['venom-reading-order', 5],
   ['young-avengers-reading-order', 6],
+  // The spotlight batch and Queen in Black share what their batch review approved.
+  ...laterReviewedIds.map((id) => [id, laterReviewedComparison(id, guideId)])
+    .filter(([, row]) => row.relationship !== 'none')
+    .map(([id, row]) => [id, row.sharedCount]),
 ].sort(([left], [right]) => left.localeCompare(right));
 
 async function readJson(relativePath) {

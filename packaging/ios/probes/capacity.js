@@ -20,12 +20,14 @@ window.recapCapacityProbe = async function recapCapacityProbe({
   const started = Date.now();
   const base = new URL('./', location.href);
   const load = (path) => import(new URL(path, base).href);
-  const [storage, model, complete, restoreEngine] = await Promise.all([
+  const [storage, model, complete, restoreEngine, details] = await Promise.all([
     load('js/storage.js'),
     load('js/lib/model.js'),
     load('js/lib/completeBackup.js'),
     load('js/lib/completeRestore.js'),
+    load('js/lib/savedDetails.js'),
   ]);
+  const reading = details.createReadingStorage(localStorage);
   // An estimate from the characters alone: one byte per character when every character fits in
   // Latin-1, otherwise two. The engine can charge more, which the width measurement below finds.
   const wide = (text) => /[\u0100-\uffff]/.test(text);
@@ -153,22 +155,23 @@ window.recapCapacityProbe = async function recapCapacityProbe({
 
   // A restore into an installation that holds no reading data yet.
   localStorage.clear();
-  let store = new storage.Store({ storage: localStorage });
+  let store = new storage.Store({ storage: reading });
   store.load();
-  const restoreIntoEmpty = outcome(store.restore(fileB, { expected: store.captureRestore() }));
+  const restoreIntoEmpty = outcome(await store.restorePrepared(fileB, store.captureRestore()));
 
   // An ordinary save at the owner's size, then the owner's route between devices: a restore of a
   // same-size file into the populated installation, and a second one once a copy for Undo exists.
   localStorage.clear();
-  store = new storage.Store({ storage: localStorage });
+  store = new storage.Store({ storage: reading });
   store.load();
-  store.update(() => stateA);
+  const initialSave = await store.updatePrepared(() => stateA);
   const savedRaw = localStorage.getItem(storage.KEY) ?? '';
-  const save = { ok: store.lastUpdateOk === true, error: store.lastError ?? null, usageAfter: usage() };
+  const savedReader = reading.getItem(storage.KEY);
+  const save = { ok: initialSave.ok, error: initialSave.error ?? null, usageAfter: usage() };
   let completeBackupBytes = null;
   let completeBackupError = null;
   try {
-    const captured = await complete.captureCompleteBackup({ storage: localStorage });
+    const captured = await complete.captureCompleteBackup({ storage: reading });
     completeBackupBytes = new TextEncoder().encode(captured.text).length;
   } catch (error) {
     completeBackupError = String(error?.message ?? error);
@@ -176,12 +179,12 @@ window.recapCapacityProbe = async function recapCapacityProbe({
   const usageBeforePopulated = usage();
   const restoreIntoPopulated = {
     usageBefore: usageBeforePopulated,
-    ...outcome(store.restore(fileB, { expected: store.captureRestore() })),
+    ...outcome(await store.restorePrepared(fileB, store.captureRestore())),
   };
   const usageBeforeRepeat = usage();
   const repeatRestore = {
     usageBefore: usageBeforeRepeat,
-    ...outcome(store.restore(fileA, { expected: store.captureRestore() })),
+    ...outcome(await store.restorePrepared(fileA, store.captureRestore())),
   };
   localStorage.clear();
 
@@ -218,15 +221,15 @@ window.recapCapacityProbe = async function recapCapacityProbe({
       });
       return captured.text;
     };
-    const measureSave = (candidate) => {
+    const measureSave = async (candidate) => {
       localStorage.clear();
-      const target = new storage.Store({ storage: localStorage });
+      const target = new storage.Store({ storage: reading });
       target.load();
-      target.update(() => candidate);
+      const committed = await target.updatePrepared(() => candidate);
       const saved = localStorage.getItem(storage.KEY);
       const result = {
-        ok: target.lastUpdateOk === true,
-        error: target.lastError ?? null,
+        ok: committed.ok,
+        error: committed.error ?? null,
         usageAfter: usage(),
         bytes: readingBytes(candidate),
         storedBytes: saved === null ? null : encoder.encode(saved).length,
@@ -235,27 +238,33 @@ window.recapCapacityProbe = async function recapCapacityProbe({
       localStorage.clear();
       return result;
     };
-    const measureSingleRestore = (text, populated) => {
+    const measureSingleRestore = async (text, populated) => {
       localStorage.clear();
-      const target = new storage.Store({ storage: localStorage });
+      const target = new storage.Store({ storage: reading });
       target.load();
-      if (populated) target.update(() => stateA);
-      const result = outcome(target.restore(text, { expected: target.captureRestore() }));
+      if (populated) {
+        const prior = await target.updatePrepared(() => stateA);
+        if (!prior.ok) throw new Error(prior.error);
+      }
+      const result = outcome(await target.restorePrepared(text, target.captureRestore()));
       localStorage.clear();
       return { ...result, bytes: encoder.encode(text).length };
     };
     const measureCompleteRestore = async (text, populated) => {
       localStorage.clear();
-      const target = new storage.Store({ storage: localStorage });
+      const target = new storage.Store({ storage: reading });
       target.load();
-      if (populated) target.update(() => stateA);
+      if (populated) {
+        const prior = await target.updatePrepared(() => stateA);
+        if (!prior.ok) throw new Error(prior.error);
+      }
       const databaseName = `mrt-complete-restore-capacity-${crypto.randomUUID()}`;
       const journal = restoreEngine.createRestoreJournal({
         open: (_name, version) => indexedDB.open(databaseName, version),
       });
       const locks = { request: async (_name, _options, callback) => callback({}) };
       const engine = new restoreEngine.CompleteRestore({
-        storage: localStorage,
+        storage: reading,
         locks,
         journal,
         events: null,
@@ -286,8 +295,10 @@ window.recapCapacityProbe = async function recapCapacityProbe({
       return measured;
     };
     const ownerReadingBackupBytes = readingBytes(stateA);
+    // With details stored separately, even six times the original file still fit all five
+    // operations (4,322,920 bytes for a save in WebKit). Grow the notes past the actual quota.
     const inputs = [
-      1, 1.1, 1.2, 1.3, 1.5, 1.75, 2, 2.25, 2.5, 3, 3.5, 4, 4.5, 5, 6,
+      1, 1.1, 1.2, 1.3, 1.5, 1.75, 2, 2.25, 2.5, 3, 3.5, 4, 4.5, 5, 6, 8,
     ].map((factor) => Math.round(ownerReadingBackupBytes * factor));
     const attempts = [];
     const largestPassingBytes = {
@@ -318,9 +329,9 @@ window.recapCapacityProbe = async function recapCapacityProbe({
         completeBackupBytes: encoder.encode(completeText).length,
         wide: /[\u0100-\uffff]/.test(singleText),
         chargedStorageBytes: storedBytes(singleText),
-        save: measureSave(candidate),
-        singleEmpty: measureSingleRestore(singleText, false),
-        singlePopulated: measureSingleRestore(singleText, true),
+        save: await measureSave(candidate),
+        singleEmpty: await measureSingleRestore(singleText, false),
+        singlePopulated: await measureSingleRestore(singleText, true),
         completeEmpty: await measureCompleteRestore(completeText, false),
         completePopulated: await measureCompleteRestore(completeText, true),
       };
@@ -398,9 +409,8 @@ window.recapCapacityProbe = async function recapCapacityProbe({
       completeBackupError,
       reached: completeBackupBytes !== null && completeBackupBytes >= targetBytes,
       readerChars: savedRaw.length,
-      // The kind of text the data holds. Since 4.5.1 the stored form can escape it to ASCII (#960),
-      // so the stored form is reported separately.
-      readerWide: savedRaw ? wide(JSON.stringify(JSON.parse(savedRaw))) : false,
+      // The only wide character may be in a separately stored title, or escaped on iOS.
+      readerWide: savedReader ? wide(JSON.stringify(JSON.parse(savedReader))) : false,
       readerStoredWide: wide(savedRaw),
       readerStoredBytes,
       readerChargedBytes,

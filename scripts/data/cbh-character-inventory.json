@@ -5342,5 +5342,39 @@
     "sourceBoundaryStatus": "exact-page-snapshot",
     "metadataHorizonStatus": "approved",
     "relationshipStatus": "reviewed"
+  },
+  {
+    "position": 147,
+    "id": "miracleman-marvelman-comics-reading-order",
+    "title": "Miracleman (Marvelman) Comics Reading Order",
+    "url": "https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/",
+    "guideType": "character-run",
+    "window": null,
+    "disposition": "new-order",
+    "reason": "Owner-requested page (guide Issue #1875), read as Comic Book Herald post 70452 on 2026-12-29. Preserves 36 source positions: 15 exact comics and 21 metadata gaps tracked in issues #1885 and #1886. The owner left out the Omnibus, the Kimota! companion and Avengers: Armageddon and chose Marvel's Golden Age reprint over the Eclipse originals on 2026-12-29. sourceContentSha256 hashes the full HTML response.",
+    "sourceRetrievedAt": "2026-12-29",
+    "overlapIds": [
+      "al-ewing-reading-list",
+      "emma-frost-reading-order",
+      "hickman-x-men",
+      "jed-mackay-reading-list",
+      "white-tiger-ava-ayala"
+    ],
+    "catalogIds": [
+      "miracleman-reading-order"
+    ],
+    "deliveryStatus": "shipped",
+    "centralDisposition": "pilot-approved",
+    "labels": [
+      "Miracleman (Marvelman) Comics Reading Order"
+    ],
+    "sourcePositions": [
+      1
+    ],
+    "duplicateFlags": [],
+    "sourceContentSha256": "2ed2ea20534e3dc628573cf1fe896b489d636b37b8cbab3e3cab33fc66e96e80",
+    "sourceBoundaryStatus": "exact-page-snapshot",
+    "metadataHorizonStatus": "approved",
+    "relationshipStatus": "reviewed"
   }
 ]

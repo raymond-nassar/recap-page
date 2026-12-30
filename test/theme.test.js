@@ -1011,9 +1011,9 @@ function declaredPixelMinHeight(selector) {
 
 test('pills are kept for chips: Visit takes the button shape and a list card states its progress in words', () => {
   const radius = (selector) => css.match(new RegExp(`\\n${selector} \\{[^}]*border-radius: (var\\(--[\\w-]+\\))`))?.[1];
-  assert.equal(radius('\\.btn:is\\(\\.list-source-link, \\.list-home-link\\)'), radius('\\.btn'));
-  assert.match(css, /\.btn:is\(\.list-source-link, \.list-home-link\) \{[^}]*color: var\(--blue\); border-color: var\(--blue\)/,
-    'Visit keeps the blue the owner asked for');
+  assert.equal(radius('\\.btn:is\\(\\.list-source-link, \\.list-character-link\\)'), radius('\\.btn'));
+  assert.match(css, /\.btn:is\(\.list-source-link, \.list-character-link\) \{[^}]*color: var\(--blue\); border-color: var\(--blue\)/,
+    'Visit and the Marvel.com links keep the blue the owner asked for');
   assert.match(css, /\.yours \.badge \{ justify-self: start; border: 0; border-radius: 0; padding: 0;/);
   const home = read('src/index.html');
   assert.match(home, /<a href="#\/new-to-comics" class="btn primary" id="home-find-start" data-view="new-to-comics">/,
@@ -1047,7 +1047,7 @@ test('the reading row note and rating controls meet the minimum target by themse
   for (const selector of ['.rnote', '.rrate']) {
     const body = new RegExp(`\\n\\${selector} \\{([^}]*)\\}`).exec(css)?.[1];
     assert.ok(body, `${selector} has its own rule`);
-    assert.match(body, /min-height: var\(--target-min\);/, `${selector} is at least the minimum target`);
+    assert.match(body, /min-height: var\(--target\);/, `${selector} uses the full touch target`);
   }
 });
 

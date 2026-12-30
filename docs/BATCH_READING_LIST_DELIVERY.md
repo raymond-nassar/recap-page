@@ -87,7 +87,7 @@ For an ordinary addition, require genuine `event` classification and an integer 
 year of at least 2004. Every variant in a story group must qualify. Hell's Angel is excluded from
 Modern Timeline by owner decision, and so are the shorter readings of House of M, Civil War and
 Secret Invasion and Doom's Shadow (#1627), which leave their stories rather than taking the stories
-with them. These inclusion rules are in `src/js/lib/catalog.js:1114-1171`,
+with them. These inclusion rules are in `src/js/lib/catalog.js:1131-1188`,
 not a classification to assign just to make a list appear.
 The fixed `marvel-knights-to-planet-x-01` through `-78` opening chapters have their own earlier
 boundary; do not reuse their IDs or the featured setup entry as exemptions.
@@ -97,7 +97,7 @@ a named 2017 selector exception, not a general admission rule for eras. Its ordi
 card uses the same preview and add actions, before the separate Secret Empire event.
 
 Review chronology from source evidence, not merely the earliest publication date. Equal years
-retain manifest order (`src/js/lib/catalog.js:371-377`), so approve an intentional insertion anchor
+retain manifest order (`src/js/lib/catalog.js:386-392`), so approve an intentional insertion anchor
 and review the order among same-year stories.
 
 | Hypothetical input | Placement decision |
@@ -105,7 +105,7 @@ and review the order among same-year stories.
 | Genuine event with reviewed 2005 chronology | Eligible to continue through the remaining gates |
 | Ordinary event starting in 2000 | Incompatible with ordinary Modern Timeline inclusion |
 | Event without a supported year | Needs chronology evidence before proceeding |
-| Modern character or creator run | Incompatible as supplied; a recent date does not make it an event |
+| Owner-selected character or creator run from 2004 on, in Marvel's main continuity | Eligible as its own stop, typed as an event like the owner-selected additions of 2026-12-02. It sits at the end of the year its first selected issue belongs to, unless the owner approves an earlier anchor. Its selection repeats no comic already on Modern Timeline. Where a run passes through an event, the issues before and after the event become separate stops on either side of it. Alternate-universe lines stay off the timeline |
 | Owner-approved lead-up to one named event, selected from a source's road or prologue section | Eligible directly before that event, in its year, only for the selection the owner approved; credit the source section and the owner's choice, and repeat no Modern Timeline comic. The wider run stays incompatible |
 | Story group with an ineligible member | Needs a disposition for the group, not a silently hidden variant |
 
@@ -140,7 +140,7 @@ a named release means that known complete set, not a new list assembled from arb
 ## Gate non-MCU regression compatibility early
 
 Before writing data, name the current roster, census and reciprocal relationship check owners in
-the actual delivery plan. `test/helpers/current-reading-library.mjs:25-164` retains the immutable
+the actual delivery plan. `test/helpers/current-reading-library.mjs:25-210` retains the immutable
 baseline, keeps owner deliveries distinct from local curated additions, and counts explicitly
 registered Modern Timeline events separately from MCU additions. Later owner-peer checks in
 `test/helpers/owner-delivery-contract.mjs:342-371` require registered contracts, current approval
@@ -315,7 +315,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Selected-list vendoring failed; stop shared in
 
 The cache must contain genuine request-bound responses, not hand-built metadata projections;
 follow [the cache contract](MAINTAINING.md#add-a-curated-reading-order). Cache-only vending accepts
-exactly one source order (`scripts/vendor-orders.mjs:842-863`). Live `--only=id1,id2` can select
+exactly one source order (`scripts/vendor-orders.mjs:860-881`). Live `--only=id1,id2` can select
 multiple orders and share metadata requests, but is not a multi-ID offline mode. Do not refresh
 approved metadata silently. Prefer the serial path for varying providers and overlapping lists.
 

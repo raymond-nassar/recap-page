@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { openIssueActions } from './browser-owner-guide.mjs';
 import { parseChecklist } from '../src/js/lib/markdown.js';
 import { placeholderId } from './lib/placeholder-id.mjs';
 import { buildMarkdown } from './author-cbh-packet.mjs';
@@ -186,6 +187,7 @@ export async function checkAgeOfApocalypseActualData(page, t) {
   checkVector(t, `Reading List renders all ${expected.length} originals in order`, reading.rows);
   t.check('Reading List retains neutral history and later-AoA heading',
     reading.headings.some((heading) => heading.includes('Apocalypse history and later Age of Apocalypse stories')));
+  await openIssueActions(page, gaps.map((row) => row.issueId));
   const gapActions = await page.$$eval('#rows .row .rt', (nodes, ids) =>
     nodes.filter((node) => ids.includes(Number(node.dataset.issueId))).map((node) => ({
       issueId: Number(node.dataset.issueId),

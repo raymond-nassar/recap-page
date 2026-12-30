@@ -1,7 +1,7 @@
 import { labelledName } from '../lib/accname.js';
 import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
-import { issuePresentation, resolveIssueFocus } from '../lib/issueFocus.js';
+import { echoesTitle, issuePresentation, resolveIssueFocus } from '../lib/issueFocus.js';
 import { isDeferred, isRead } from '../lib/model.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { createReadingOptions, readingChoices } from './shared/reading-options.js';
@@ -19,6 +19,7 @@ export function createIssueView({
   fact,
   getApi,
   getState,
+  otherGuides,
   loadCatalog,
   loadOrder,
   onRead,
@@ -56,6 +57,7 @@ export function createIssueView({
     }
     currentResult = result;
     onReaderContext(result?.issue ? result : null);
+    otherGuides?.show(issue, editionCatalogId(result?.context));
     const retryable = !issue && activeRoute?.issueId > 0 && result?.failure === 'transient';
     const restoreFocus = !retryable && nodes.retry.ownerDocument?.activeElement === nodes.retry;
     nodes.retry.hidden = !retryable;
@@ -104,6 +106,7 @@ export function createIssueView({
     nodes.number.textContent = presentation.number;
     paintBackground(nodes.background, issue);
     nodes.byline.textContent = presentation.byline;
+    nodes.byline.hidden = echoesTitle(presentation.byline, presentation.title);
     nodes.description.textContent = presentation.description;
     nodes.description.hidden = !presentation.description;
     nodes.facts.replaceChildren(...presentation.facts.map((item) => (
@@ -137,6 +140,7 @@ export function createIssueView({
     currentResult = null;
     savedReference = null;
     onReaderContext(null);
+    otherGuides?.show(null);
     const nodes = elements();
     nodes.savedActions.hidden = true;
     nodes.card.hidden = true;
@@ -193,6 +197,7 @@ export function createIssueView({
     currentResult = null;
     savedReference = null;
     onReaderContext(null);
+    otherGuides?.show(null);
     elements().retry.hidden = true;
     const nodes = elements();
     nodes.description.textContent = '';

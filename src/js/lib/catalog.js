@@ -11,6 +11,8 @@ import { copyUniverseListFields, universeListProblems } from './universeSchema.j
 import { universeDefinitions } from '../../data/universeCatalog.js';
 import { filterStoriesByLinks } from './libraryLinks.js';
 import { readElsewherePart, relatedGuidePart, sectionalCatalogGroups } from './sectionalGuide.js';
+import { hostDividerPart } from './hostDividers.js';
+import { characterPagesOf } from './characterPages.js';
 import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 export const LIST_TYPES = ['event', 'character-run', 'creator-run', 'era', 'screen-companion'];
@@ -286,6 +288,17 @@ function normalizeEntry(raw, invalid = () => {}) {
       invalid(id, 'relatedGuides');
     }
   }
+  // Dividers are optional in the same way: a malformed record costs only the dividers.
+  let hostDividers = null;
+  if (raw.hostDividers !== undefined) {
+    try {
+      hostDividers = hostDividerPart(raw.hostDividers);
+      if (hostDividers.issueIds.length !== count) throw new Error('mismatched comics');
+    } catch {
+      hostDividers = null;
+      invalid(id, 'hostDividers');
+    }
+  }
 
   return {
     id,
@@ -323,6 +336,7 @@ function normalizeEntry(raw, invalid = () => {}) {
     ...(httpsLink(raw.picksSource) ? { picksSource: httpsLink(raw.picksSource) } : {}),
     ...(recommendedByEntries(raw.recommendedBy).length
       ? { recommendedBy: recommendedByEntries(raw.recommendedBy) } : {}),
+    ...(characterPagesOf(raw).length ? { characterPages: characterPagesOf(raw) } : {}),
     ...(Object.hasOwn(raw, 'sourceCredits') ? { sourceCredits: copySourceCredits(raw.sourceCredits) } : {}),
     ...(Object.hasOwn(raw, 'readingNote') ? { readingNote: raw.readingNote } : {}),
     sourceSection: str(raw.sourceSection),
@@ -353,6 +367,7 @@ function normalizeEntry(raw, invalid = () => {}) {
     timeline: Number.isInteger(raw.timeline) && raw.timeline >= 1939 ? raw.timeline : null,
     ...(readElsewhere ? { readElsewherePart: readElsewhere } : {}),
     ...(relatedGuide ? { relatedGuidePart: relatedGuide } : {}),
+    ...(hostDividers ? { hostDividerPart: hostDividers } : {}),
   };
 }
 
@@ -584,7 +599,9 @@ export const SPOTLIGHT_POPULARITY_RANKS = [
   spotlightRank(4, 'Captain America', ['The Best of Captain America']),
   spotlightRank(5, 'Hulk', ['The Best of the Hulk']),
   spotlightRank(6, 'Thor', ['The Best of Thor']),
-  spotlightRank(7, 'Deadpool'),
+  // Without this alias the 6.0.0 Deadpool spotlight alone took rank 7, and the starting point sent
+  // Deadpool readers to it instead of the starter list. The owner chose to rank both on 2026-12-29.
+  spotlightRank(7, 'Deadpool', ['The Best Deadpool Comics To Start With!']),
   spotlightRank(8, 'Black Panther'),
   spotlightRank(9, 'Doctor Strange'),
   spotlightRank(10, 'Daredevil', ['The Best of Daredevil']),
@@ -1798,31 +1815,6 @@ export function availableHomeCategories(stories, definitions = HOME_CATEGORIES) 
 }
 
 // ------------------------------------------------------------------ shelf sections
-
-// The sentence that names each visible first stop is held apart from every blurb because it is a
-// claim about what is on the screen rather than about what the screen is for. Narrowing can leave a
-// section full of rows with every first stop gone: measured against the shipped catalog on the
-// landing page, four of the seven facet chips do that, as do the searches "x-men", "civil war" and
-// "spider". A blurb that always said where to start would point at nothing on screen in exactly the
-// states a lost reader is most likely to have reached.
-//
-// One sentence rather than a property on a shelf, which is where it used to live and where the
-// split stranded it. Which screen holds the first stop is a fact about the data and it has already
-// moved once: retyping one order took the badge from the events shelf to the character spotlights.
-// A sentence attached to a named screen was silently wrong the moment that happened, so the caller
-// asks the placements it is drawing from instead.
-export function visibleFirstStopGuides(stories, placements, select = defaultPath) {
-  const visible = Array.isArray(stories) ? stories : [];
-  if (!placements || typeof placements.get !== 'function' || typeof select !== 'function') return [];
-  const starts = [];
-  for (const story of visible) {
-    const placement = placements.get(story?.groupKey ?? story?.key);
-    if (placement?.previous !== null) continue;
-    const guide = select(story);
-    if (guide) starts.push({ guide, placement });
-  }
-  return starts;
-}
 
 export function shelfSections(stories) {
   const all = Array.isArray(stories) ? stories : [];

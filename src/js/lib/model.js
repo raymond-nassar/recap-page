@@ -515,18 +515,15 @@ export const MAX_LISTS = 250000;
 // coercing an oversized file is a transient allocation the origin write then refuses with the quota
 // message it already had. So these three are held above what the origin can hold, which leaves them
 // guarding against a corrupted snapshot rather than against a file, the file being bounded by
-// MAX_BACKUP_BYTES first. Exempting undoRestore from the check instead was the other way out, and
+// the reading file limit first. Exempting undoRestore from the check instead was the other way out, and
 // was not taken: a recovery path that skips the validation every other path runs is the shape of
 // defect this app has already been bitten by twice.
 export const MAX_MARKERS = 1500000;
 
-// Checked against the file's declared size before a byte of it is read, so a file picked by mistake
-// costs nothing to refuse. The heaviest backup this app can write is 1,560,536 characters as
-// downloaded, measured with all twelve orders imported, every issue read and every issue annotated
-// to the note cap. Written entirely in four-byte characters that same backup would be 6,242,144
-// bytes, a little under six mebibytes, so eight leaves room above anything honest while still
-// refusing a file picked in error before it is loaded into memory.
+// History and drafts keep their original ceiling. A reading file includes offline comic details:
+// the full catalog alone measured over 20 MiB formatted. The complete file remains capped at 32 MiB.
 export const MAX_BACKUP_BYTES = 8 * 1024 * 1024;
+export const MAX_READER_BYTES = 24 * 1024 * 1024;
 
 // A collected edition's name is a book title, so it needs far less room than a list name, and
 // capping it keeps a corrupted or hostile order file from writing an unbounded string into
@@ -1303,7 +1300,7 @@ export function validateBackup(raw) {
   for (const [label, value, cap] of [
     ['comics', raw.issues, MAX_ISSUES],
     ['read markers', raw.read, MAX_MARKERS],
-    ['availability overrides', raw.overrides, MAX_MARKERS],
+    ['choices saved in older versions', raw.overrides, MAX_MARKERS],
     ['notes', raw.notes, MAX_MARKERS],
     ['ratings', raw.ratings, MAX_MARKERS],
     ['lists', raw.lists, MAX_LISTS],

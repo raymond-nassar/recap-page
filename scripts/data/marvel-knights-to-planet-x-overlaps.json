@@ -1,16 +1,28 @@
 {
   "parentId": "marvel-knights-to-planet-x",
-  "generatedAt": "2026-12-15T03:47:56.474Z",
-  "pairCount": 120,
-  "chapterCountWithOverlap": 56,
-  "existingListCount": 33,
-  "sharedOccurrenceCount": 644,
+  "generatedAt": "2026-12-29T07:49:06.979Z",
+  "pairCount": 151,
+  "chapterCountWithOverlap": 63,
+  "existingListCount": 41,
+  "sharedOccurrenceCount": 790,
   "internalChildOverlapCount": 0,
-  "matrixSha256": "e5facc1dc0c0c127d2feaf184200dfeb8dd1eaddc3b1727ea611fc1df4f803c2",
+  "matrixSha256": "946604e5abb0f6b25553a22ebe2434a83d846655597b10c1dcd1298af65494b5",
   "existingLists": [
     {
       "id": "amazing-spider-man-reading-order-modern-marvel-era",
       "sharedCount": 53
+    },
+    {
+      "id": "blink-spotlight",
+      "sharedCount": 37
+    },
+    {
+      "id": "bullseye-spotlight",
+      "sharedCount": 12
+    },
+    {
+      "id": "cyclops-spotlight",
+      "sharedCount": 28
     },
     {
       "id": "daredevil-best-of",
@@ -45,12 +57,24 @@
       "sharedCount": 23
     },
     {
+      "id": "green-goblin-spotlight",
+      "sharedCount": 5
+    },
+    {
       "id": "iron-fist-reading-order",
       "sharedCount": 3
     },
     {
       "id": "iron-man-reading-order",
       "sharedCount": 6
+    },
+    {
+      "id": "jean-grey-spotlight",
+      "sharedCount": 41
+    },
+    {
+      "id": "kingpin-spotlight",
+      "sharedCount": 11
     },
     {
       "id": "loki-reading-order",
@@ -85,6 +109,10 @@
       "sharedCount": 42
     },
     {
+      "id": "mysterio-spotlight",
+      "sharedCount": 8
+    },
+    {
       "id": "new-x-men-by-grant-morrison",
       "sharedCount": 43
     },
@@ -94,6 +122,10 @@
     },
     {
       "id": "professor-x-reading-order",
+      "sharedCount": 4
+    },
+    {
+      "id": "psylocke-spotlight",
       "sharedCount": 4
     },
     {
@@ -180,6 +212,21 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-01",
+      "existingListId": "mysterio-spotlight",
+      "sharedCount": 8,
+      "sharedIssueIds": [
+        15609,
+        15620,
+        15631,
+        15642,
+        15653,
+        15664,
+        15675,
+        15686
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-02",
       "existingListId": "punisher-by-garth-ennis",
       "sharedCount": 12,
@@ -239,10 +286,41 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-04",
+      "existingListId": "psylocke-spotlight",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        15011,
+        15022,
+        15033,
+        15044
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-05",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 3,
+      "sharedIssueIds": [
+        14933,
+        14934,
+        14935
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-05",
       "existingListId": "emma-frost-reading-order",
       "sharedCount": 2,
       "sharedIssueIds": [
+        14934,
+        14935
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-05",
+      "existingListId": "jean-grey-spotlight",
+      "sharedCount": 3,
+      "sharedIssueIds": [
+        14933,
         14934,
         14935
       ]
@@ -356,6 +434,14 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-07",
+      "existingListId": "green-goblin-spotlight",
+      "sharedCount": 1,
+      "sharedIssueIds": [
+        10534
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-07",
       "existingListId": "mcu-prep-spider-man-brand-new-day",
       "sharedCount": 6,
       "sharedIssueIds": [
@@ -392,11 +478,48 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-09",
+      "existingListId": "blink-spotlight",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        4673,
+        16260,
+        16271,
+        16282
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-12",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 6,
+      "sharedIssueIds": [
+        14936,
+        14937,
+        14938,
+        14939,
+        14940,
+        14941
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-12",
       "existingListId": "emma-frost-reading-order",
       "sharedCount": 7,
       "sharedIssueIds": [
         18997,
+        14936,
+        14937,
+        14938,
+        14939,
+        14940,
+        14941
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-12",
+      "existingListId": "jean-grey-spotlight",
+      "sharedCount": 6,
+      "sharedIssueIds": [
         14936,
         14937,
         14938,
@@ -455,6 +578,14 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-13",
+      "existingListId": "bullseye-spotlight",
+      "sharedCount": 1,
+      "sharedIssueIds": [
+        18962
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-13",
       "existingListId": "daredevil-reading-order",
       "sharedCount": 5,
       "sharedIssueIds": [
@@ -491,7 +622,29 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-15",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        14942,
+        14943,
+        14944,
+        14945
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-15",
       "existingListId": "emma-frost-reading-order",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        14942,
+        14943,
+        14944,
+        14945
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-15",
+      "existingListId": "jean-grey-spotlight",
       "sharedCount": 4,
       "sharedIssueIds": [
         14942,
@@ -569,6 +722,29 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-18",
+      "existingListId": "blink-spotlight",
+      "sharedCount": 7,
+      "sharedIssueIds": [
+        4876,
+        16304,
+        16315,
+        16326,
+        16327,
+        16250,
+        16251
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-19",
+      "existingListId": "bullseye-spotlight",
+      "sharedCount": 2,
+      "sharedIssueIds": [
+        18963,
+        18964
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-19",
       "existingListId": "daredevil-reading-order",
       "sharedCount": 2,
@@ -611,6 +787,19 @@
     {
       "chapterId": "marvel-knights-to-planet-x-20",
       "existingListId": "daredevil-reading-order",
+      "sharedCount": 6,
+      "sharedIssueIds": [
+        15627,
+        15628,
+        15629,
+        15630,
+        15632,
+        15633
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-20",
+      "existingListId": "kingpin-spotlight",
       "sharedCount": 6,
       "sharedIssueIds": [
         15627,
@@ -751,6 +940,21 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-27",
+      "existingListId": "blink-spotlight",
+      "sharedCount": 8,
+      "sharedIssueIds": [
+        4877,
+        16253,
+        16254,
+        16255,
+        16256,
+        16257,
+        16258,
+        16259
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-28",
       "existingListId": "amazing-spider-man-reading-order-modern-marvel-era",
       "sharedCount": 4,
@@ -762,10 +966,39 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-28",
+      "existingListId": "green-goblin-spotlight",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        10555,
+        10556,
+        10557,
+        10558
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-29",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 2,
+      "sharedIssueIds": [
+        14946,
+        14947
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-29",
       "existingListId": "emma-frost-reading-order",
       "sharedCount": 1,
       "sharedIssueIds": [
+        14947
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-29",
+      "existingListId": "jean-grey-spotlight",
+      "sharedCount": 2,
+      "sharedIssueIds": [
+        14946,
         14947
       ]
     },
@@ -820,10 +1053,34 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-32",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        14948,
+        14949,
+        14950,
+        14951,
+        14952
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-32",
       "existingListId": "emma-frost-reading-order",
       "sharedCount": 1,
       "sharedIssueIds": [
         14950
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-32",
+      "existingListId": "jean-grey-spotlight",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        14948,
+        14949,
+        14950,
+        14951,
+        14952
       ]
     },
     {
@@ -914,6 +1171,18 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-35",
+      "existingListId": "bullseye-spotlight",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        18970,
+        18971,
+        18972,
+        18973,
+        18974
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-35",
       "existingListId": "punisher-by-garth-ennis",
       "sharedCount": 5,
       "sharedIssueIds": [
@@ -960,8 +1229,45 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-41",
+      "existingListId": "blink-spotlight",
+      "sharedCount": 6,
+      "sharedIssueIds": [
+        4878,
+        16262,
+        16263,
+        16264,
+        16265,
+        16266
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-42",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        14953,
+        14954,
+        14955,
+        14956,
+        14957
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-42",
       "existingListId": "emma-frost-reading-order",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        14953,
+        14954,
+        14955,
+        14956,
+        14957
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-42",
+      "existingListId": "jean-grey-spotlight",
       "sharedCount": 5,
       "sharedIssueIds": [
         14953,
@@ -1017,6 +1323,17 @@
         14452,
         14453,
         14454
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-44",
+      "existingListId": "bullseye-spotlight",
+      "sharedCount": 4,
+      "sharedIssueIds": [
+        18975,
+        18976,
+        17174,
+        17175
       ]
     },
     {
@@ -1207,6 +1524,18 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-53",
+      "existingListId": "kingpin-spotlight",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        15649,
+        15650,
+        15651,
+        15652,
+        15654
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-54",
       "existingListId": "question-of-the-week-do-you-have-a-hulk-reading-order",
       "sharedCount": 5,
@@ -1279,6 +1608,18 @@
         20064,
         20065,
         20066
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-59",
+      "existingListId": "blink-spotlight",
+      "sharedCount": 5,
+      "sharedIssueIds": [
+        4879,
+        16268,
+        16269,
+        16270,
+        16272
       ]
     },
     {
@@ -1386,6 +1727,20 @@
       ]
     },
     {
+      "chapterId": "marvel-knights-to-planet-x-67",
+      "existingListId": "blink-spotlight",
+      "sharedCount": 7,
+      "sharedIssueIds": [
+        4881,
+        16274,
+        16275,
+        16276,
+        354,
+        313,
+        345
+      ]
+    },
+    {
       "chapterId": "marvel-knights-to-planet-x-68",
       "existingListId": "iron-man-reading-order",
       "sharedCount": 6,
@@ -1433,12 +1788,36 @@
     },
     {
       "chapterId": "marvel-knights-to-planet-x-73",
+      "existingListId": "cyclops-spotlight",
+      "sharedCount": 3,
+      "sharedIssueIds": [
+        14958,
+        14959,
+        14960
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-73",
       "existingListId": "emma-frost-reading-order",
       "sharedCount": 3,
       "sharedIssueIds": [
         14958,
         14959,
         14960
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-73",
+      "existingListId": "jean-grey-spotlight",
+      "sharedCount": 7,
+      "sharedIssueIds": [
+        14958,
+        14959,
+        14960,
+        14961,
+        14962,
+        14963,
+        14964
       ]
     },
     {
@@ -1537,6 +1916,22 @@
         14965,
         125,
         123,
+        420
+      ]
+    },
+    {
+      "chapterId": "marvel-knights-to-planet-x-78",
+      "existingListId": "jean-grey-spotlight",
+      "sharedCount": 9,
+      "sharedIssueIds": [
+        14965,
+        125,
+        136,
+        124,
+        123,
+        122,
+        121,
+        120,
         420
       ]
     },

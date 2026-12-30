@@ -177,6 +177,23 @@ function pagedApi(responses) {
   return api;
 }
 
+test('a missing first comic cannot evict later credits before the table reads them', async () => {
+  const cached = new Map([['/issues/2', { id: 2, creators: [W('Saved')] }]]);
+  const calls = [];
+  const api = new MarvelApi({
+    cache: { get: (path) => cached.get(path), set: () => cached.clear() },
+    fetch: async (url) => {
+      calls.push(new URL(url).pathname);
+      return Response.json({ id: 1, creators: [W('Fresh')] });
+    },
+  });
+  api.seriesIssuesWithStatus = async () => ({ issues: listed([1, 2]), complete: true });
+  const result = await loadSeriesCredits({ api, seriesId: 1 });
+  assert.equal(result.outcome, 'complete');
+  assert.equal(calls.length, 1);
+  assert.deepEqual(result.rows.map((r) => [r.issueId, r.writers]), [[1, ['Fresh']], [2, ['Saved']]]);
+});
+
 test('series paging reports whether the list is whole', async () => {
   const whole = await pagedApi([{ items: [{ id: 1 }, { id: 2 }], total: 2, has_next: false }]).seriesIssuesWithStatus(5);
   assert.equal(whole.complete, true);

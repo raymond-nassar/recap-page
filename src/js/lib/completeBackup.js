@@ -19,7 +19,7 @@ import {
   prepareReaderRestore, prepareImportDraftRestore, narrowJson, narrowCopy,
 } from '../storage.js';
 import {
-  createEmptyState, exportBackup, validateBackup, normalizeIssue, SCHEMA_VERSION, MAX_BACKUP_BYTES,
+  createEmptyState, exportBackup, validateBackup, normalizeIssue, SCHEMA_VERSION, MAX_BACKUP_BYTES, MAX_READER_BYTES,
 } from './model.js';
 import { LIST_HISTORY_KEY, LIST_HISTORY_FORMAT, parseListHistory, prepareListHistoryRestore } from './listHistory.js';
 import { DRAFT_FORMAT, DRAFT_VERSION, publishedDestinationSignature, sourceOccurrencesForValidation, validateImportDraft } from './importDraft.js';
@@ -30,8 +30,7 @@ import { isIosApp } from './platform.js';
 export const COMPLETE_BACKUP_FORMAT = 'recap-page-complete-backup';
 export const COMPLETE_BACKUP_VERSION = 1;
 export const COMPLETE_BACKUP_FILENAME = 'recap-page-complete-backup.json';
-// The ceiling of the complete file alone. Each component inside it is still held to the 8 MiB limit
-// its own single-kind backup has, so this is a guard on what is read before parsing, not a raised limit.
+// Each component must also fit its own file limit.
 export const MAX_COMPLETE_BACKUP_BYTES = 32 * 1024 * 1024;
 // hideDescriptions stays in the format although #1061 ignores it when showing summaries: earlier backups
 // carry the field, and dropping it would make this version refuse them and older ones refuse ours.
@@ -110,7 +109,7 @@ function portableReader(input) {
   if (!checked.ok) refuse(`The reading data in this file cannot be restored: ${checked.errors.join(' ')}`);
   const result = readerContent(checked.state);
   if (canonical(input) !== canonical(result)) refuse('The reading data in this file was changed or is incomplete.');
-  bounded(canonical(result), 'The reading data');
+  bounded(canonical(result), 'The reading data', MAX_READER_BYTES);
   return result;
 }
 
@@ -407,7 +406,13 @@ export function prepareCompleteRestore({ backup, storage, isExclusive, draftReco
       ? 'Close other copies of Recap Page, then try again. Nothing was replaced.'
       : 'Close other Recap Page tabs, then try again. Nothing was replaced.', 'blocked');
     try { return readImage(storage, RESTORE_KEYS); }
-    catch { refuse('Saved data could not be read, so it could not be kept for recovery. Nothing was replaced.', 'storage'); }
+    catch {
+      // The journaled restore is unchanged for a library whose comic details are gone. Start fresh keeps
+      // its stored bytes aside first, and then this restore has a readable library to replace.
+      refuse(typeof storage.lost?.(READER_RESTORE_KEYS.main) === 'string'
+        ? "Your library's comic details are missing. Start fresh first, then restore this backup. Nothing was replaced."
+        : 'Saved data could not be read, so it could not be kept for recovery. Nothing was replaced.', 'storage');
+    }
   };
   const before = read();
   let owners;

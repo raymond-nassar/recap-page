@@ -20,6 +20,15 @@ const click = async (page, selector) => {
   await page.$eval(selector, (element) => element.click());
 };
 
+export async function openIssueActions(page, ids) {
+  await page.$$eval('#rows .row-actions-toggle', (toggles, keys) => {
+    for (const button of toggles) {
+      const id = Number(button.dataset.key);
+      if (keys.includes(id) && button.getAttribute('aria-expanded') !== 'true') button.click();
+    }
+  }, ids);
+}
+
 // The app adapts to a new width in its resize handler, which runs at the next rendering update, so a
 // layout is measured two frames after the viewport changes. Measured on 2026-10-26 for #862: straight
 // after the switch from 1280 to 360px, before that handler ran, the sidebar's link panel was still
@@ -153,8 +162,9 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
   const offTimeline = ['captain-america-2025-hells-angel', 'captain-america-2025-dooms-shadow'];
   // The 5.4.0 lead-ups joined these years after the owner approved each year order, each directly
   // before its own event, which the Modern Timeline unit tests pin. They are left out here so the
-  // approved order of everything else is still compared exactly.
-  const laterLeadUps = ['spider-man-before-gang-war', 'doctor-doom-before-one-world-under-doom'];
+  // approved order of everything else is still compared exactly. Queen in Black (#1887) joined 2026
+  // after Avengers: Armageddon was approved, and the Modern Timeline browser check pins it there.
+  const laterLeadUps = ['spider-man-before-gang-war', 'doctor-doom-before-one-world-under-doom', 'queen-in-black'];
   const inMarvelAges = offTimeline.includes(contract.id);
   const event = contract.surface === 'modern-timeline' && !inMarvelAges;
   // Young readers' lists are found on Young readers, the one screen #897 gave them, by name among
@@ -203,9 +213,12 @@ export function ownerGuideScenario(contract, { savedCopyOnly = false } = {}) {
       completedAt: 123457, rating: 'up' }],
   });
   const presentation = ownerPresentation(expected);
-  const readSaved = (page) => page.evaluate((stateKey, historyKey, id) => {
+  const readSaved = (page) => page.evaluate(async (stateKey, historyKey, id) => {
+    const { createReadingStorage } = await import('./js/lib/savedDetails.js');
+    const storage = createReadingStorage(localStorage);
+    await storage.open();
     const raw = localStorage.getItem(stateKey);
-    const state = JSON.parse(raw);
+    const state = JSON.parse(storage.getItem(stateKey));
     const matches = Object.values(state.lists).filter((entry) => entry.catalogId === id);
     const list = matches[0];
     return {

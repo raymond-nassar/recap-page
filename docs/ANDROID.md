@@ -38,12 +38,12 @@ It is an image rather than text drawn in Android's system font, with an accessib
 for assistive technology and forced colors.
 
 Home's **New to comics?** card comes before **Explore** and opens a short starting-point guide.
-**Explore** marks **Modern Timeline** with **Recommended start here**, beside **Genres**, **Character
-spotlights** and **MCU Prep**, followed by a **Discover More** group for Marvel Ages and Young readers.
+**Explore** marks **Modern Timeline** with **Recommended journey**, beside **Genres**, **Character
+spotlights** and **MCU Prep**, followed by a **Discover more** group for Marvel Ages and Young readers.
 Search is in the navigation
 bar. The existing Setup guide remains on Modern Timeline and the other browse pages.
-Its short introduction keeps the guide optional; **About this starting point** opens the full
-historical explanation.
+On Modern Timeline it waits behind **Earlier stories (optional)**; on the other browse pages a
+short introduction keeps it optional and **About this starting point** opens the full explanation.
 
 The link above a page title opens its immediate parent, such as **Home** or **Library**.
 It replaces the full breadcrumb trail and current title. Android Back follows your history;
@@ -55,7 +55,7 @@ apart and first while comics are queued and **Remove from library** apart and la
 tap. Choosing an action closes the sheet before opening its editor or confirmation. **Close**,
 Android Back, Escape or a tap outside dismisses the sheet without taking action.
 
-**Open in Marvel app** and **Mark read and go next** stay together. **About this comic** opens the comic's own page, which leads with
+**Open in Marvel app** and **Mark read** stay together. **About this comic** opens the comic's own page, which leads with
 its cover: centered above the title on an upright screen, and in a column beside the title and
 everything under it on a screen turned on its side or a wide one. **Open in Marvel app** follows the title, then
 useful comic information, creators credited by role where the metadata records it, and any story
@@ -104,7 +104,7 @@ destination never try the app.
 
 Recap Page does not sign in to Marvel, embed comic pages or verify what the external site displays.
 Opening the browser or issue page does not prove the comic loaded. Record progress manually with
-**Mark read and go next**. Desktop uses the same validated issue-page fallback without a redundant metadata
+**Mark read**. Desktop uses the same validated issue-page fallback without a redundant metadata
 lookup.
 
 Recap Page does not send lists, notes or progress to external reading services.
@@ -565,9 +565,9 @@ every watched box within 1px (exactly, on About) and Home's group centered. CI's
 that baseline from the same tree, so its gate checks fit rather than movement; on pull requests, a
 record that never fails lists each element that moved against the base.
 
-`npm run android:browser -- --only=done-hint` checks that no visual hint covers the **Mark read and go next** result
+`npm run android:browser -- --only=done-hint` checks that no visual hint covers the **Mark read** result
 in the reading view at 412x915 and 360x800 with 200% text tokens, and at 360x800, 412x915 and
-800x360. It taps **Mark read and go next** and Undo as a finger would, refuses one save to reach Try again, and raises
+800x360. It taps **Mark read** and Undo as a finger would, refuses one save to reach Try again, and raises
 the button's hint by keyboard focus with the button near the top of the screen, where the only room left for
 it is over the result. A first case without a result requires the hint to still show below the button.
 In the four portrait profiles it then raises each one's hint by
@@ -629,17 +629,17 @@ one-time note that saving is automatic still shows, at 360x800 in light, 412x915
 art on, 800x360, 360x800 with 200% text tokens, and the shared desktop entry at 1280x900. The note
 must follow the reading card, so **Open in Marvel app** is fully above the bottom bar in the two portrait sizes, where
 the note used to put it under the bar. Tab must reach the note's Backup & settings link clear of the
-bar, and the first **Mark read and go next** must retire the note without moving the card. These are Edge web checks, not
+bar, and the first **Mark read** must retire the note without moving the card. These are Edge web checks, not
 a real keyboard, native fontScale or TalkBack acceptance.
 
 `npm run android:browser -- --only=home-continue` opens Home from the bottom bar with a Reading List
 under way, as a reader leaving it does, at 360x800, 412x915 in dark with cover art on, 320x740,
 800x600, 800x360, 732x412 in dark with cover art on, 640x360, 800x360 with a list name on two lines,
 800x360 and 360x800 with 200% text tokens, and the shared desktop entry at 1280x900. Wherever the
-card fits, Continue reading's **Open in Marvel app** must be fully above the bottom bar and **Mark read and go next** must start above it,
-each taking a tap there. The **Mark read and go next** result must then show in full just above the bottom bar, clear of
-both buttons, moving nothing except at 320x740, where the page scrolls just enough to keep **Mark read and go next** 8px
-clear of it. Tab on from **Mark read and go next** must land clear of the result, which gives way while More is open, and
+card fits, Continue reading's **Open in Marvel app** must be fully above the bottom bar and **Mark read** must start above it,
+each taking a tap there. The **Mark read** result must then show in full just above the bottom bar, clear of
+both buttons, moving nothing except at 320x740, where the page scrolls just enough to keep **Mark read** 8px
+clear of it. Tab on from **Mark read** must land clear of the result, which gives way while More is open, and
 a tap on Undo where it shows must put the comic back. The desktop entry keeps the result inline. On a
 short landscape screen What's new must share the centered wordmark's row and open in place, its
 panel inside the screen and above the bar, with Close and Android Back returning focus to it; a

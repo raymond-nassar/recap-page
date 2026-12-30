@@ -162,7 +162,8 @@ test('#1060: with no choice the view shows the starting lists, gives way to a fi
   };
   view.render(catalog);
   assert.deepEqual(shown(), { heading: 'Popular places to start', cards: [STORY_TYPE_STARTERS[0], starter] });
-  assert.equal(results.children[0].children[1].props.text, 'Or choose a genre or tone above.');
+  // The Genre and Tone choices sit directly above, so no line points back up at them (owner, 2026-12-29).
+  assert.equal(results.children[0].children.length, 2, 'the starters hold only their heading and cards');
   assert.equal(count.textContent, '3 Reading Lists');
   const [type] = view.controls().children.map((group) => group.children[1]);
   type.props.onchange({ currentTarget: { value: 'espionage' } });

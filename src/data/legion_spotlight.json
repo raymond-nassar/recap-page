@@ -1,0 +1,5208 @@
+{
+  "id": "legion-spotlight",
+  "name": "Legion",
+  "description": "David Haller is Charles Xavier's son, and the many minds inside him are as dangerous as his power. New Mutants opens the journey, then the Muir Island Saga and Age of Apocalypse, X-Men: Legacy, Legion and Legion of X.",
+  "source": "https://comicbookreadingorders.com/marvel/characters/legion-reading-order/",
+  "sourceOrigin": "Compiled for this project from Comic Book Reading Orders",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-29T07:49:12.537Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 148,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 10362,
+      "title": "New Mutants (1983) #26",
+      "number": "26",
+      "url": "https://www.marvel.com/comics/issue/10362/new_mutants_1983_26",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1985-04-01T00:00:00+0000",
+      "mu": "1985-04-01T00:00:00+0000",
+      "digitalId": 12170,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/4bb4f73b171d2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10363,
+      "title": "New Mutants (1983) #27",
+      "number": "27",
+      "url": "https://www.marvel.com/comics/issue/10363/new_mutants_1983_27",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1985-05-01T00:00:00+0000",
+      "mu": "1985-05-01T00:00:00+0000",
+      "digitalId": 13259,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/57d86b4217a30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 10364,
+      "title": "New Mutants (1983) #28",
+      "number": "28",
+      "url": "https://www.marvel.com/comics/issue/10364/new_mutants_1983_28",
+      "seriesId": 2055,
+      "seriesName": "New Mutants (1983 - 1991)",
+      "onSale": "1985-06-01T00:00:00+0000",
+      "mu": "1985-06-01T00:00:00+0000",
+      "digitalId": 13264,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/57d86a7834aa8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bill Sienkiewicz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13819,
+      "title": "Uncanny X-Men (1963) #278",
+      "number": "278",
+      "url": "https://www.marvel.com/comics/issue/13819/uncanny_x-men_1963_278",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1991-07-01T00:00:00+0000",
+      "mu": "2013-08-05T11:57:29+0000",
+      "digitalId": 30363,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/d0/51141fcd94042",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Smith",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13820,
+      "title": "Uncanny X-Men (1963) #279",
+      "number": "279",
+      "url": "https://www.marvel.com/comics/issue/13820/uncanny_x-men_1963_279",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "2013-08-05T11:58:40+0000",
+      "digitalId": 30364,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/90/5114203bc591d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Claremont",
+          "role": "writer"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Lee",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12289,
+      "title": "X-Factor (1986) #69",
+      "number": "69",
+      "url": "https://www.marvel.com/comics/issue/12289/x-factor_1986_69",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1991-08-01T00:00:00+0000",
+      "mu": "1991-08-01T00:00:00+0000",
+      "digitalId": 32884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/30/5864312833869",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Whilce Portacio",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13821,
+      "title": "Uncanny X-Men (1963) #280",
+      "number": "280",
+      "url": "https://www.marvel.com/comics/issue/13821/uncanny_x-men_1963_280",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "2013-08-05T11:59:36+0000",
+      "digitalId": 30365,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/511420b27bc44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Bair",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Williams",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Butler",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12291,
+      "title": "X-Factor (1986) #70",
+      "number": "70",
+      "url": "https://www.marvel.com/comics/issue/12291/x-factor_1986_70",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1991-09-01T00:00:00+0000",
+      "mu": "1991-09-01T00:00:00+0000",
+      "digitalId": 32885,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/5864318ba3d96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kirk Jarvinen",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14326,
+      "title": "X-Men (1991) #38",
+      "number": "38",
+      "url": "https://www.marvel.com/comics/issue/14326/x-men_1991_38",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "1994-11-01T00:00:00+0000",
+      "digitalId": 33245,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/50/5b1056e7c6b73",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12184,
+      "title": "X-Factor (1986) #108",
+      "number": "108",
+      "url": "https://www.marvel.com/comics/issue/12184/x-factor_1986_108",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1994-11-01T00:00:00+0000",
+      "mu": "1994-11-01T00:00:00+0000",
+      "digitalId": 33243,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/586515ddd3d44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Todd Dezago",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13860,
+      "title": "Uncanny X-Men (1963) #319",
+      "number": "319",
+      "url": "https://www.marvel.com/comics/issue/13860/uncanny_x-men_1963_319",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "2013-08-12T10:48:18+0000",
+      "digitalId": 30446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/50/59132c67b2c90",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14327,
+      "title": "X-Men (1991) #39",
+      "number": "39",
+      "url": "https://www.marvel.com/comics/issue/14327/x-men_1991_39",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "1994-12-01T00:00:00+0000",
+      "digitalId": 33246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5b105994e2d97",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91781,
+      "title": "X-Men Legends (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/91781/x-men_legends_2021_1",
+      "seriesId": 31393,
+      "seriesName": "X-Men Legends (2021 - 2022)",
+      "onSale": "2021-02-17T00:00:00+0000",
+      "mu": "2021-05-24T00:00:00+0000",
+      "digitalId": 56191,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/6026d16e53203",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adelso Corona",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91782,
+      "title": "X-Men Legends (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/91782/x-men_legends_2021_2",
+      "seriesId": 31393,
+      "seriesName": "X-Men Legends (2021 - 2022)",
+      "onSale": "2021-03-31T00:00:00+0000",
+      "mu": "2021-07-05T00:00:00+0000",
+      "digitalId": 56469,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/605cee2638f9b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adelso Corona",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brett Booth",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12185,
+      "title": "X-Factor (1986) #109",
+      "number": "109",
+      "url": "https://www.marvel.com/comics/issue/12185/x-factor_1986_109",
+      "seriesId": 2098,
+      "seriesName": "X-Factor (1986 - 1998)",
+      "onSale": "1994-12-01T00:00:00+0000",
+      "mu": "1994-12-01T00:00:00+0000",
+      "digitalId": 33244,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/586516b732193",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jan Duursema",
+          "role": "penciler"
+        },
+        {
+          "name": "Todd Dezago",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13861,
+      "title": "Uncanny X-Men (1963) #320",
+      "number": "320",
+      "url": "https://www.marvel.com/comics/issue/13861/uncanny_x-men_1963_320",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "2013-08-12T10:50:00+0000",
+      "digitalId": 30448,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/59133580df95e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14329,
+      "title": "X-Men (1991) #40",
+      "number": "40",
+      "url": "https://www.marvel.com/comics/issue/14329/x-men_1991_40",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-01-01T00:00:00+0000",
+      "mu": "1995-01-01T00:00:00+0000",
+      "digitalId": 33247,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/5b105db3e19c5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 13862,
+      "title": "Uncanny X-Men (1963) #321",
+      "number": "321",
+      "url": "https://www.marvel.com/comics/issue/13862/uncanny_x-men_1963_321",
+      "seriesId": 2258,
+      "seriesName": "Uncanny X-Men (1963 - 2011)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2013-08-12T10:51:59+0000",
+      "digitalId": 30449,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/5111512c03575",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Rubinstein",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 14330,
+      "title": "X-Men (1991) #41",
+      "number": "41",
+      "url": "https://www.marvel.com/comics/issue/14330/x-men_1991_41",
+      "seriesId": 2265,
+      "seriesName": "X-Men (1991 - 2001)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5b1140bfb2c7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 7394,
+      "title": "Cable (1993) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/7394/cable_1993_20",
+      "seriesId": 1995,
+      "seriesName": "Cable (1993 - 2002)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "1995-02-01T00:00:00+0000",
+      "digitalId": 33230,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/56e2e79e4da63",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Hilary Barta",
+          "role": "cover artist"
+        },
+        {
+          "name": "W.C. Carani",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18172,
+      "title": "X-Men Chronicles (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18172/x-men_chronicles_1995_1",
+      "seriesId": 3640,
+      "seriesName": "X-Men Chronicles (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7795,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/595fdbbb12d86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Klaus Janson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18797,
+      "title": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18797/tales_from_the_age_of_apocalypse_sinster_bloodlines_1997_1",
+      "seriesId": 3676,
+      "seriesName": "Tales from the Age of Apocalypse: Sinster Bloodlines (1997)",
+      "onSale": "1997-12-01T00:00:00+0000",
+      "mu": "1997-12-01T00:00:00+0000",
+      "digitalId": 7090,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/63d06b155b61a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nick Napolitano",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian K. Vaughan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18796,
+      "title": "Tales from the Age of Apocalyspse: By the Light (1996) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18796/tales_from_the_age_of_apocalyspse_by_the_light_1996_1",
+      "seriesId": 3675,
+      "seriesName": "Tales from the Age of Apocalyspse: By the Light (1996)",
+      "onSale": "1996-12-10T00:00:00+0000",
+      "mu": "2010-06-30T00:00:00+0000",
+      "digitalId": 7089,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/5b772a256069c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Joe Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "Ralph Macchio",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18173,
+      "title": "X-Men Chronicles (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18173/x-men_chronicles_1995_2",
+      "seriesId": 3640,
+      "seriesName": "X-Men Chronicles (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7796,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/51e708e26075e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Vey",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Moncuse",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17870,
+      "title": "Blink (2001) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17870/blink_2001_1",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-01-10T00:00:00+0000",
+      "mu": "2001-01-10T00:00:00+0000",
+      "digitalId": 5330,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/4bb6e21104163",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tyson Mcadoo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17871,
+      "title": "Blink (2001) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17871/blink_2001_2",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-02-14T00:00:00+0000",
+      "mu": "2001-02-14T00:00:00+0000",
+      "digitalId": 5331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/4bb6e20b7f63c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tyson Mcadoo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17872,
+      "title": "Blink (2001) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17872/blink_2001_3",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-03-07T00:00:00+0000",
+      "mu": "2001-03-07T00:00:00+0000",
+      "digitalId": 5332,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/4bb6e20628316",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Norm Rapmund",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17873,
+      "title": "Blink (2001) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17873/blink_2001_4",
+      "seriesId": 3628,
+      "seriesName": "Blink (2001)",
+      "onSale": "2001-04-11T00:00:00+0000",
+      "mu": "2001-04-11T00:00:00+0000",
+      "digitalId": 5333,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bb6e041eeb88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Rick Ketcham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Rodney Ramos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tyson Mcadoo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Trevor Mccarthy",
+          "role": "penciler"
+        },
+        {
+          "name": "Judd Winick",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12386,
+      "title": "X-Men: Alpha (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12386/x-men_alpha_1995_1",
+      "seriesId": 2104,
+      "seriesName": "X-Men: Alpha (1995)",
+      "onSale": "1995-02-01T00:00:00+0000",
+      "mu": "2007-11-13T00:00:00+0000",
+      "digitalId": 3112,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/599b1cf83439a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17735,
+      "title": "Astonishing X-Men (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17735/astonishing_x-men_1995_1",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5097,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/58f60d98d95f0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18253,
+      "title": "X-Calibre (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18253/x-calibre_1995_1",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/5adde7028774e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16077,
+      "title": "Gambit and the X-Ternals (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/16077/gambit_and_the_x-ternals_1995_1",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 3909,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/90/5adde1a0603a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20038,
+      "title": "Generation Next (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20038/generation_next_1995_1",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 6002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/5d38bc819ff4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18099,
+      "title": "Weapon X (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18099/weapon_x_1995_1",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 7509,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/59440c555b02c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Chris Warner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17731,
+      "title": "Amazing X-Men (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17731/amazing_x-men_1995_1",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5056,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb7f1c4a261e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20044,
+      "title": "Factor X (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/20044/factor_x_1995_1",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 5850,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/f0/5adddc16a6b8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18177,
+      "title": "X-Man (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18177/x-man_1995_1",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-03-01T00:00:00+0000",
+      "mu": "1995-03-01T00:00:00+0000",
+      "digitalId": 9962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/59663c1bb6136",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17732,
+      "title": "Amazing X-Men (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17732/amazing_x-men_1995_2",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5057,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/d0/4bb7ea5f133c2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20045,
+      "title": "Factor X (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20045/factor_x_1995_2",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5851,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/90/5addde2004be4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18100,
+      "title": "Weapon X (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18100/weapon_x_1995_2",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7521,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/59440e3f0da1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16078,
+      "title": "Gambit and the X-Ternals (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/16078/gambit_and_the_x-ternals_1995_2",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5999,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/5adde23ce1432",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Christian",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tony Daniel",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18254,
+      "title": "X-Calibre (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18254/x-calibre_1995_2",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7713,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/4bb7995446d81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Edde Wagner",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Renato Arlem",
+          "role": "penciler"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20039,
+      "title": "Generation Next (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/20039/generation_next_1995_2",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 6003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5d39a82a562b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17736,
+      "title": "Astonishing X-Men (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/17736/astonishing_x-men_1995_2",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 5105,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/58f6144d1efa9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18188,
+      "title": "X-Man (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18188/x-man_1995_2",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "1995-04-01T00:00:00+0000",
+      "digitalId": 7756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/59663f12bd361",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kevin Conrad",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17701,
+      "title": "Age of Apocalypse: The Chosen (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/17701/age_of_apocalypse_the_chosen_1995_1",
+      "seriesId": 3614,
+      "seriesName": "Age of Apocalypse: The Chosen (1995)",
+      "onSale": "1995-04-01T00:00:00+0000",
+      "mu": "2007-04-28T00:00:00+0000",
+      "digitalId": 4912,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/56af9db525ad0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bob Wiacek",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "cover artist"
+        },
+        {
+          "name": "James Pascoe",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sergio Melia-Borras",
+          "role": "cover artist"
+        },
+        {
+          "name": "Terry Kevin Austin",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Sale",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ian Churchill",
+          "role": "penciler"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Tom Lyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Val Semeiks",
+          "role": "penciler"
+        },
+        {
+          "name": "Howard Mackie",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20046,
+      "title": "Factor X (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20046/factor_x_1995_3",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5852,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/b0/5adddfa73ed68",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 17737,
+      "title": "Astonishing X-Men (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17737/astonishing_x-men_1995_3",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/60/58f6167e528a9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17733,
+      "title": "Amazing X-Men (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/17733/amazing_x-men_1995_3",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/e0/4bb7ea521c5ec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18255,
+      "title": "X-Calibre (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18255/x-calibre_1995_3",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7714,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5adde8e89cffa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Phil Moy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16079,
+      "title": "Gambit and the X-Ternals (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/16079/gambit_and_the_x-ternals_1995_3",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 6000,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/5adde5e2c80fa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20040,
+      "title": "Generation Next (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/20040/generation_next_1995_3",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 6004,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5d39ad3cf042d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18199,
+      "title": "X-Man (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18199/x-man_1995_3",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7757,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5966408423a2f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18101,
+      "title": "Weapon X (1995) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/18101/weapon_x_1995_3",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/594422a72f8e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Sellers",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18165,
+      "title": "X-Universe (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/18165/x-universe_1995_1",
+      "seriesId": 3638,
+      "seriesName": "X-Universe (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 7883,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5adde9d022e83",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18256,
+      "title": "X-Calibre (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18256/x-calibre_1995_4",
+      "seriesId": 3644,
+      "seriesName": "X-Calibre (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7715,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/5adde94ee2a4d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Joe Rosas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Wegrzyn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ken Lashley",
+          "role": "penciler"
+        },
+        {
+          "name": "Warren Ellis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20041,
+      "title": "Generation Next (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20041/generation_next_1995_4",
+      "seriesId": 3734,
+      "seriesName": "Generation Next (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 6005,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5d39b6c865d53",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Mark Buckingham",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17738,
+      "title": "Astonishing X-Men (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17738/astonishing_x-men_1995_4",
+      "seriesId": 3619,
+      "seriesName": "Astonishing X-Men (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 5109,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/58f618ea1ef3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Madureira",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18210,
+      "title": "X-Man (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18210/x-man_1995_4",
+      "seriesId": 3643,
+      "seriesName": "X-Man (1995 - 2000)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7758,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/596642bec04fb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Skroce",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeph Loeb",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 20047,
+      "title": "Factor X (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/20047/factor_x_1995_4",
+      "seriesId": 3737,
+      "seriesName": "Factor X (1995)",
+      "onSale": "1995-05-01T00:00:00+0000",
+      "mu": "1995-05-01T00:00:00+0000",
+      "digitalId": 5853,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/5adde085048cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Steve Epting",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 18102,
+      "title": "Weapon X (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/18102/weapon_x_1995_4",
+      "seriesId": 3635,
+      "seriesName": "Weapon X (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/594424ce19e9d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Dan Green",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Larry Hama",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 18166,
+      "title": "X-Universe (1995) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/18166/x-universe_1995_2",
+      "seriesId": 3638,
+      "seriesName": "X-Universe (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 7884,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/d0/5addea2e48696",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Robin Riggs",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlos Pacheco",
+          "role": "penciler"
+        },
+        {
+          "name": "Terry Dodson",
+          "role": "penciler"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        },
+        {
+          "name": "Terry Kavanagh",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 16080,
+      "title": "Gambit and the X-Ternals (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/16080/gambit_and_the_x-ternals_1995_4",
+      "seriesId": 2578,
+      "seriesName": "Gambit and the X-Ternals (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 6001,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/5adde69032d3b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Salvador Larroca",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 17734,
+      "title": "Amazing X-Men (1995) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/17734/amazing_x-men_1995_4",
+      "seriesId": 3618,
+      "seriesName": "Amazing X-Men (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 5059,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/4bb7ea45b846b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Matt Ryan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Andy Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Fabian Nicieza",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 12370,
+      "title": "X-MEN OMEGA 1 (1995) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/12370/x-men_omega_1_1995_1",
+      "seriesId": 2101,
+      "seriesName": "X-MEN OMEGA 1 (1995)",
+      "onSale": "1995-06-01T00:00:00+0000",
+      "mu": "1995-06-01T00:00:00+0000",
+      "digitalId": 3113,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/51e6fca118f42",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Al Milgrom",
+          "role": "cover artist"
+        },
+        {
+          "name": "Bud Larosa",
+          "role": "cover artist"
+        },
+        {
+          "name": "Harry Candelario",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Kesel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roger Cruz",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Waid",
+          "role": "writer"
+        },
+        {
+          "name": "Scott Lobdell",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 1741,
+      "title": "X-Men: Age of Apocalypse (2005) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/1741/x-men_age_of_apocalypse_2005_1",
+      "seriesId": 798,
+      "seriesName": "X-Men: Age of Apocalypse (2005)",
+      "onSale": "2005-03-02T00:00:00+0000",
+      "mu": "2005-03-02T00:00:00+0000",
+      "digitalId": 2849,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/70/595e9e7351af9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Akira Yoshida",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 24262,
+      "title": "New Mutants (2009) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/24262/new_mutants_2009_1",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-05-06T00:00:00+0000",
+      "mu": "2010-06-09T00:00:00+0000",
+      "digitalId": 14015,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5a5e79453da7e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26051,
+      "title": "New Mutants (2009) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/26051/new_mutants_2009_2",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-06-03T00:00:00+0000",
+      "mu": "2009-06-03T00:00:00+0000",
+      "digitalId": 12537,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/5a06003175979",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ed Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26052,
+      "title": "New Mutants (2009) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/26052/new_mutants_2009_3",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-07-15T00:00:00+0000",
+      "mu": "2009-07-15T00:00:00+0000",
+      "digitalId": 12951,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/5a0603f33b6c6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26053,
+      "title": "New Mutants (2009) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/26053/new_mutants_2009_4",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-08-26T00:00:00+0000",
+      "mu": "2010-11-03T00:00:00+0000",
+      "digitalId": 16651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/5a0605467cfc8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Cam Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Edgar Tadeo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dio Neves",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 26054,
+      "title": "New Mutants (2009) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/26054/new_mutants_2009_5",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2009-09-30T00:00:00+0000",
+      "mu": "2010-11-10T00:00:00+0000",
+      "digitalId": 13468,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/90/5a0607065e1ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "cover artist"
+        },
+        {
+          "name": "Zachary Baldus",
+          "role": "penciler"
+        },
+        {
+          "name": "Zeb Wells",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 37996,
+      "title": "Age of X: Alpha (2010) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/37996/age_of_x_alpha_2010_1",
+      "seriesId": 13603,
+      "seriesName": "Age of X: Alpha (2010)",
+      "onSale": "2011-01-26T00:00:00+0000",
+      "mu": "2011-12-05T00:00:00+0000",
+      "digitalId": 18981,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/10/59762093434e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Gabriel Hernandez Walta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paco Diaz",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Davidson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tim Townsend",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Carlo Barberi",
+          "role": "penciler"
+        },
+        {
+          "name": "Chris Bachalo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mirco Pierfederici",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36431,
+      "title": "X-Men Legacy (2008) #245",
+      "number": "245",
+      "url": "https://www.marvel.com/comics/issue/36431/x-men_legacy_2008_245",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-02-23T00:00:00+0000",
+      "mu": "2012-12-12T00:00:00+0000",
+      "digitalId": 19717,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/51a4e406deab7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36495,
+      "title": "New Mutants (2009) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/36495/new_mutants_2009_22",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-02-23T00:00:00+0000",
+      "mu": "2011-02-23T00:00:00+0000",
+      "digitalId": 19731,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/10/5155cdd048cb4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki with Studio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Kurth",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36437,
+      "title": "X-Men Legacy (2008) #246",
+      "number": "246",
+      "url": "https://www.marvel.com/comics/issue/36437/x-men_legacy_2008_246",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-03-09T00:00:00+0000",
+      "mu": "2011-03-09T00:00:00+0000",
+      "digitalId": 19930,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/58b88352af764",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36502,
+      "title": "New Mutants (2009) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/36502/new_mutants_2009_23",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-03-23T00:00:00+0000",
+      "mu": "2011-03-23T00:00:00+0000",
+      "digitalId": 20173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/5155cdda836be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danny Miki with Studio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Kurth",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36426,
+      "title": "X-Men Legacy (2008) #247",
+      "number": "247",
+      "url": "https://www.marvel.com/comics/issue/36426/x-men_legacy_2008_247",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-04-13T00:00:00+0000",
+      "mu": "2012-12-18T00:00:00+0000",
+      "digitalId": 20474,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/58b88cde61f5f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Clay Mann",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36497,
+      "title": "New Mutants (2009) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/36497/new_mutants_2009_24",
+      "seriesId": 7455,
+      "seriesName": "New Mutants (2009 - 2012)",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "mu": "2012-02-08T00:00:00+0000",
+      "digitalId": 20709,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/5155cdee4ae99",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Allen Martinez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Kurth",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38524,
+      "title": "Age of X: Universe (2011) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/38524/age_of_x_universe_2011_1",
+      "seriesId": 13896,
+      "seriesName": "Age of X: Universe (2011)",
+      "onSale": "2011-03-30T00:00:00+0000",
+      "mu": "2012-02-01T00:00:00+0000",
+      "digitalId": 20260,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/d0/5976552f09303",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Jim Mccann",
+          "role": "writer"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 38523,
+      "title": "Age of X: Universe (2011) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/38523/age_of_x_universe_2011_2",
+      "seriesId": 13896,
+      "seriesName": "Age of X: Universe (2011)",
+      "onSale": "2011-04-27T00:00:00+0000",
+      "mu": "2011-04-27T00:00:00+0000",
+      "digitalId": 20772,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/60/59773cf861be7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gabriel Hernandez Walta",
+          "role": "penciler"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Simone Bianchi",
+          "role": "penciler"
+        },
+        {
+          "name": "Chuck Kim",
+          "role": "writer"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36433,
+      "title": "X-Men Legacy (2008) #248",
+      "number": "248",
+      "url": "https://www.marvel.com/comics/issue/36433/x-men_legacy_2008_248",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-05-11T00:00:00+0000",
+      "mu": "2012-12-19T00:00:00+0000",
+      "digitalId": 20945,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/e0/58bec951c8be5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Pat Davidson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36434,
+      "title": "X-Men Legacy (2008) #249",
+      "number": "249",
+      "url": "https://www.marvel.com/comics/issue/36434/x-men_legacy_2008_249",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-05-25T00:00:00+0000",
+      "mu": "2012-12-20T00:00:00+0000",
+      "digitalId": 21246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/58bed32b73c65",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafa Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36424,
+      "title": "X-Men Legacy (2008) #250",
+      "number": "250",
+      "url": "https://www.marvel.com/comics/issue/36424/x-men_legacy_2008_250",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-06-08T00:00:00+0000",
+      "mu": "2012-12-29T00:00:00+0000",
+      "digitalId": 21458,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/10/51a4e4df338ac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 64,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Kurth",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36432,
+      "title": "X-Men Legacy (2008) #251",
+      "number": "251",
+      "url": "https://www.marvel.com/comics/issue/36432/x-men_legacy_2008_251",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-06-22T00:00:00+0000",
+      "mu": "2012-12-24T00:00:00+0000",
+      "digitalId": 21842,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/51a4e62272979",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nelson Decastro",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36425,
+      "title": "X-Men Legacy (2008) #252",
+      "number": "252",
+      "url": "https://www.marvel.com/comics/issue/36425/x-men_legacy_2008_252",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-07-27T00:00:00+0000",
+      "mu": "2012-12-25T00:00:00+0000",
+      "digitalId": 23002,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/30/58bef6e2c07a0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Steve Kurth",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 36428,
+      "title": "X-Men Legacy (2008) #253",
+      "number": "253",
+      "url": "https://www.marvel.com/comics/issue/36428/x-men_legacy_2008_253",
+      "seriesId": 3754,
+      "seriesName": "X-Men Legacy (2008 - 2012)",
+      "onSale": "2011-08-10T00:00:00+0000",
+      "mu": "2012-12-26T00:00:00+0000",
+      "digitalId": 23339,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/90/58befcd1527e3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tom Palmer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mico Suayan",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Carey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 44451,
+      "title": "X-Men Legacy (2012) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/44451/x-men_legacy_2012_1",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2012-11-14T00:00:00+0000",
+      "mu": "2013-05-20T00:00:00+0000",
+      "digitalId": 27989,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/58c6e7bdafcec",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 44455,
+      "title": "X-Men Legacy (2012) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/44455/x-men_legacy_2012_2",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2012-11-28T00:00:00+0000",
+      "mu": "2013-06-03T00:00:00+0000",
+      "digitalId": 28073,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/f0/58c6eaf777f89",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 45686,
+      "title": "X-Men Legacy (2012) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/45686/x-men_legacy_2012_3",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2012-12-19T00:00:00+0000",
+      "mu": "2013-08-01T11:23:12+0000",
+      "digitalId": 28075,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/58c6edce50034",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46799,
+      "title": "X-Men Legacy (2012) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/46799/x-men_legacy_2012_4",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-01-09T00:00:00+0000",
+      "mu": "2013-01-09T00:00:00+0000",
+      "digitalId": 28076,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/40/58c6f49cbc8e5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Molina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46801,
+      "title": "X-Men Legacy (2012) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/46801/x-men_legacy_2012_5",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-01-30T00:00:00+0000",
+      "mu": "2013-07-29T00:00:00+0000",
+      "digitalId": 28077,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/d0/58c6f892cf89c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Carlos Molina Manzanero",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46803,
+      "title": "X-Men Legacy (2012) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/46803/x-men_legacy_2012_6",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-02-27T00:00:00+0000",
+      "mu": "2013-08-26T00:00:00+0000",
+      "digitalId": 28411,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/58c6f9e483d52",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Norman Lee",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jorge Molina",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46804,
+      "title": "X-Men Legacy (2012) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/46804/x-men_legacy_2012_7",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-03-13T00:00:00+0000",
+      "mu": "2013-06-16T00:00:00+0000",
+      "digitalId": 28764,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/c0/58c6fb18609bc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46805,
+      "title": "X-Men Legacy (2012) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/46805/x-men_legacy_2012_8",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-03-27T00:00:00+0000",
+      "mu": "2013-09-30T00:00:00+0000",
+      "digitalId": 28765,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/58c6fc4274d32",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46806,
+      "title": "X-Men Legacy (2012) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/46806/x-men_legacy_2012_9",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-04-17T00:00:00+0000",
+      "mu": "2013-10-21T00:00:00+0000",
+      "digitalId": 29378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/58c6fd3f39bc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46807,
+      "title": "X-Men Legacy (2012) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/46807/x-men_legacy_2012_10",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-05-01T00:00:00+0000",
+      "mu": "2013-11-04T00:00:00+0000",
+      "digitalId": 29416,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/58c6fe2c2b90d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46808,
+      "title": "X-Men Legacy (2012) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/46808/x-men_legacy_2012_11",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-05-22T00:00:00+0000",
+      "mu": "2013-11-25T00:00:00+0000",
+      "digitalId": 29417,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/58c70055e6f98",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Davidson",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46809,
+      "title": "X-Men Legacy (2012) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/46809/x-men_legacy_2012_12",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-06-19T00:00:00+0000",
+      "mu": "2013-12-23T00:00:00+0000",
+      "digitalId": 29418,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/58c704b868538",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paul Davidson",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46810,
+      "title": "X-Men Legacy (2012) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/46810/x-men_legacy_2012_13",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-07-03T00:00:00+0000",
+      "mu": "2014-01-06T00:00:00+0000",
+      "digitalId": 30378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/58c705b1ae379",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46811,
+      "title": "X-Men Legacy (2012) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/46811/x-men_legacy_2012_14",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-07-31T00:00:00+0000",
+      "mu": "2014-01-27T00:00:00+0000",
+      "digitalId": 30882,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58c95c8c16c1f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46812,
+      "title": "X-Men Legacy (2012) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/46812/x-men_legacy_2012_15",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-08-21T00:00:00+0000",
+      "mu": "2014-02-17T00:00:00+0000",
+      "digitalId": 31076,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/58c965e147e20",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46813,
+      "title": "X-Men Legacy (2012) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/46813/x-men_legacy_2012_16",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-09-04T00:00:00+0000",
+      "mu": "2014-03-03T00:00:00+0000",
+      "digitalId": 31386,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/58c96d848592a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 46814,
+      "title": "X-Men Legacy (2012) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/46814/x-men_legacy_2012_17",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-09-18T00:00:00+0000",
+      "mu": "2014-03-17T00:00:00+0000",
+      "digitalId": 31522,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/00/58c9735913622",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48925,
+      "title": "X-Men Legacy (2012) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/48925/x-men_legacy_2012_18",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-10-16T00:00:00+0000",
+      "mu": "2014-04-21T00:00:00+0000",
+      "digitalId": 31736,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/58c984177ea2a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48926,
+      "title": "X-Men Legacy (2012) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/48926/x-men_legacy_2012_19",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-11-06T00:00:00+0000",
+      "mu": "2014-05-07T00:00:00+0000",
+      "digitalId": 31990,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/d0/58c9897d856ca",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 48927,
+      "title": "X-Men Legacy (2012) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/48927/x-men_legacy_2012_20",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-11-20T00:00:00+0000",
+      "mu": "2014-05-19T00:00:00+0000",
+      "digitalId": 32296,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/58c98e3691365",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49280,
+      "title": "X-Men Legacy (2012) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/49280/x-men_legacy_2012_21",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2013-12-04T00:00:00+0000",
+      "mu": "2014-06-09T00:00:00+0000",
+      "digitalId": 32297,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/00/58c99634318a3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jay Leisten",
+          "role": "cover artist"
+        },
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49281,
+      "title": "X-Men Legacy (2012) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/49281/x-men_legacy_2012_22",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2014-01-15T00:00:00+0000",
+      "mu": "2014-07-14T00:00:00+0000",
+      "digitalId": 32887,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/d0/58c99bf38d86e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Khoi Pham",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49282,
+      "title": "X-Men Legacy (2012) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/49282/x-men_legacy_2012_23",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2014-01-29T00:00:00+0000",
+      "mu": "2014-07-28T00:00:00+0000",
+      "digitalId": 32923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/70/58c9a33817cc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Simon Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 49283,
+      "title": "X-Men Legacy (2012) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/49283/x-men_legacy_2012_24",
+      "seriesId": 16791,
+      "seriesName": "X-Men Legacy (2012 - 2014)",
+      "onSale": "2014-02-12T00:00:00+0000",
+      "mu": "2014-02-12T00:00:00+0000",
+      "digitalId": 33253,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/58c9ab38575be",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Craig Yeung",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Tan Eng Huat",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65913,
+      "title": "Legion (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/65913/legion_2018_1",
+      "seriesId": 23908,
+      "seriesName": "Legion (2018)",
+      "onSale": "2018-01-24T00:00:00+0000",
+      "mu": "2018-07-30T00:00:00+0000",
+      "digitalId": 47119,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5a6110e349dc8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66285,
+      "title": "Legion (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/66285/legion_2018_2",
+      "seriesId": 23908,
+      "seriesName": "Legion (2018)",
+      "onSale": "2018-02-28T00:00:00+0000",
+      "mu": "2018-09-03T00:00:00+0000",
+      "digitalId": 47337,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/90/5a8de798087d6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66544,
+      "title": "Legion (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/66544/legion_2018_3",
+      "seriesId": 23908,
+      "seriesName": "Legion (2018)",
+      "onSale": "2018-03-28T00:00:00+0000",
+      "mu": "2018-10-01T00:00:00+0000",
+      "digitalId": 47584,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/40/5ab2ad091a21f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66914,
+      "title": "Legion (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/66914/legion_2018_4",
+      "seriesId": 23908,
+      "seriesName": "Legion (2018)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47808,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/5ad7afc3ca284",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Lee Ferguson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67352,
+      "title": "Legion (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/67352/legion_2018_5",
+      "seriesId": 23908,
+      "seriesName": "Legion (2018)",
+      "onSale": "2018-05-23T00:00:00+0000",
+      "mu": "2018-11-26T00:00:00+0000",
+      "digitalId": 47993,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5afc7ff25a11f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Belardino Brabo",
+          "role": "cover artist"
+        },
+        {
+          "name": "Lee Ferguson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Marc Deering",
+          "role": "cover artist"
+        },
+        {
+          "name": "Wilfredo Torres",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter Milligan",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71457,
+      "title": "Uncanny X-Men (2018) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/71457/uncanny_x-men_2018_1",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-11-14T00:00:00+0000",
+      "mu": "2019-05-20T00:00:00+0000",
+      "digitalId": 49769,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/5be370edc8ae1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 72,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mahmud Asrar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Whilce Portacio",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ibraim Roberson",
+          "role": "penciler"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Mirko Colak",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71459,
+      "title": "Uncanny X-Men (2018) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/71459/uncanny_x-men_2018_2",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-11-21T00:00:00+0000",
+      "mu": "2019-05-27T00:00:00+0000",
+      "digitalId": 49770,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/5beca89e612e2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71460,
+      "title": "Uncanny X-Men (2018) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/71460/uncanny_x-men_2018_3",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-11-28T00:00:00+0000",
+      "mu": "2019-06-03T00:00:00+0000",
+      "digitalId": 49771,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/5bf478f72d269",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Leinil Francis Yu",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71461,
+      "title": "Uncanny X-Men (2018) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/71461/uncanny_x-men_2018_4",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-12-05T00:00:00+0000",
+      "mu": "2019-06-10T00:00:00+0000",
+      "digitalId": 50014,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5bff098c1a838",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71462,
+      "title": "Uncanny X-Men (2018) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/71462/uncanny_x-men_2018_5",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-12-12T00:00:00+0000",
+      "mu": "2019-06-17T12:00:00+0000",
+      "digitalId": 50015,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/30/5c081dfe7bde0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71463,
+      "title": "Uncanny X-Men (2018) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/71463/uncanny_x-men_2018_6",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-12-19T00:00:00+0000",
+      "mu": "2019-06-24T00:00:00+0000",
+      "digitalId": 50016,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/50/5c12b5567faa8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71464,
+      "title": "Uncanny X-Men (2018) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/71464/uncanny_x-men_2018_7",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2018-12-26T00:00:00+0000",
+      "mu": "2019-07-01T00:00:00+0000",
+      "digitalId": 50017,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/5c1aa32901483",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Elizabeth Torque",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71465,
+      "title": "Uncanny X-Men (2018) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/71465/uncanny_x-men_2018_8",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2019-01-02T00:00:00+0000",
+      "mu": "2019-07-08T00:00:00+0000",
+      "digitalId": 50353,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/30/5c23ec5430827",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adriano DI Benedetto",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71466,
+      "title": "Uncanny X-Men (2018) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/71466/uncanny_x-men_2018_9",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2019-01-09T00:00:00+0000",
+      "mu": "2019-07-15T00:00:00+0000",
+      "digitalId": 50354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/5c2f6adfa925a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Yildiray Cinar",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 71620,
+      "title": "Uncanny X-Men (2018) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/71620/uncanny_x-men_2018_10",
+      "seriesId": 26038,
+      "seriesName": "Uncanny X-Men (2018 - 2019)",
+      "onSale": "2019-01-16T00:00:00+0000",
+      "mu": "2019-07-22T00:00:00+0000",
+      "digitalId": 50355,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/a0/5c3795fe87d38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        },
+        {
+          "name": "Kelly Thompson",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72954,
+      "title": "Age of X-Man: Prisoner X (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/72954/age_of_x-man_prisoner_x_2019_1",
+      "seriesId": 26334,
+      "seriesName": "Age of X-Man: Prisoner X (2019)",
+      "onSale": "2019-03-06T00:00:00+0000",
+      "mu": "2019-09-09T00:00:00+0000",
+      "digitalId": 50866,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/90/5c76f833ee9e7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72955,
+      "title": "Age of X-Man: Prisoner X (2019) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/72955/age_of_x-man_prisoner_x_2019_2",
+      "seriesId": 26334,
+      "seriesName": "Age of X-Man: Prisoner X (2019)",
+      "onSale": "2019-04-03T00:00:00+0000",
+      "mu": "2019-10-07T00:00:00+0000",
+      "digitalId": 51071,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/5c9bfa359539a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72956,
+      "title": "Age of X-Man: Prisoner X (2019) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/72956/age_of_x-man_prisoner_x_2019_3",
+      "seriesId": 26334,
+      "seriesName": "Age of X-Man: Prisoner X (2019)",
+      "onSale": "2019-05-01T00:00:00+0000",
+      "mu": "2019-11-04T00:00:00+0000",
+      "digitalId": 51351,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/a0/5cc0cb8cea413",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72957,
+      "title": "Age of X-Man: Prisoner X (2019) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/72957/age_of_x-man_prisoner_x_2019_4",
+      "seriesId": 26334,
+      "seriesName": "Age of X-Man: Prisoner X (2019)",
+      "onSale": "2019-06-05T00:00:00+0000",
+      "mu": "2019-12-09T00:00:00+0000",
+      "digitalId": 51664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/5ced5c9c7090d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72958,
+      "title": "Age of X-Man: Prisoner X (2019) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/72958/age_of_x-man_prisoner_x_2019_5",
+      "seriesId": 26334,
+      "seriesName": "Age of X-Man: Prisoner X (2019)",
+      "onSale": "2019-07-03T00:00:00+0000",
+      "mu": "2020-01-06T00:00:00+0000",
+      "digitalId": 51881,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/70/5d126d76652c3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Matt Horak",
+          "role": "penciler"
+        },
+        {
+          "name": "Patch Zircher",
+          "role": "penciler"
+        },
+        {
+          "name": "Vita Ayala",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 72933,
+      "title": "Age Of X-Man Omega (2019) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/72933/age_of_x-man_omega_2019_1",
+      "seriesId": 26329,
+      "seriesName": "Age Of X-Man Omega (2019)",
+      "onSale": "2019-07-17T00:00:00+0000",
+      "mu": "2020-01-20T00:00:00+0000",
+      "digitalId": 51950,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/d0/5d25ef1a2c235",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Simone Buonfantino",
+          "role": "cover artist"
+        },
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Lonnie Nadler",
+          "role": "writer"
+        },
+        {
+          "name": "Zac Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91776,
+      "title": "Way of X (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/91776/way_of_x_2021_1",
+      "seriesId": 31392,
+      "seriesName": "Way of X (2021)",
+      "onSale": "2021-04-21T00:00:00+0000",
+      "mu": "2021-07-26T00:00:00+0000",
+      "digitalId": 56530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/03/607717d63170b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 48,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91777,
+      "title": "Way of X (2021) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/91777/way_of_x_2021_2",
+      "seriesId": 31392,
+      "seriesName": "Way of X (2021)",
+      "onSale": "2021-05-19T00:00:00+0000",
+      "mu": "2021-08-23T00:00:00+0000",
+      "digitalId": 56833,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/d0/60afe312505f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91778,
+      "title": "Way of X (2021) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/91778/way_of_x_2021_3",
+      "seriesId": 31392,
+      "seriesName": "Way of X (2021)",
+      "onSale": "2021-06-23T00:00:00+0000",
+      "mu": "2021-09-27T00:00:00+0000",
+      "digitalId": 56920,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/60d5eb3828b04",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91779,
+      "title": "Way of X (2021) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/91779/way_of_x_2021_4",
+      "seriesId": 31392,
+      "seriesName": "Way of X (2021)",
+      "onSale": "2021-07-14T00:00:00+0000",
+      "mu": "2021-10-18T00:00:00+0000",
+      "digitalId": 57079,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/00/60e72a3d2e156",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 91780,
+      "title": "Way of X (2021) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/91780/way_of_x_2021_5",
+      "seriesId": 31392,
+      "seriesName": "Way of X (2021)",
+      "onSale": "2021-08-18T00:00:00+0000",
+      "mu": "2021-11-22T00:00:00+0000",
+      "digitalId": 57212,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/60e5e229d1c8e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 97163,
+      "title": "X-Men: The Onslaught Revelation (2021) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/97163/x-men_the_onslaught_revelation_2021_1",
+      "seriesId": 33287,
+      "seriesName": "X-Men: The Onslaught Revelation (2021)",
+      "onSale": "2021-09-22T00:00:00+0000",
+      "mu": "2021-12-27T00:00:00+0000",
+      "digitalId": 57703,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/a0/6142602b9a02f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Robert Quinn",
+          "role": "cover artist"
+        },
+        {
+          "name": "Giuseppe Camuncoli",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98426,
+      "title": "Legion of X (2022) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/98426/legion_of_x_2022_1",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-05-25T00:00:00+0000",
+      "mu": "2022-08-29T00:00:00+0000",
+      "digitalId": 59148,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/80/62b9e1ede4efa",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dike Ruan",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98427,
+      "title": "Legion of X (2022) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/98427/legion_of_x_2022_2",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-06-08T00:00:00+0000",
+      "mu": "2022-09-12T00:00:00+0000",
+      "digitalId": 59354,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/e0/62b9e182a9673",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dike Ruan",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98428,
+      "title": "Legion of X (2022) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/98428/legion_of_x_2022_3",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-07-06T00:00:00+0000",
+      "mu": "2022-10-10T00:00:00+0000",
+      "digitalId": 59613,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/62b9e06d229ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dike Ruan",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98429,
+      "title": "Legion of X (2022) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/98429/legion_of_x_2022_4",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-08-03T00:00:00+0000",
+      "mu": "2022-11-07T00:00:00+0000",
+      "digitalId": 60004,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/62dab25dc08a4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dike Ruan",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 98430,
+      "title": "Legion of X (2022) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/98430/legion_of_x_2022_5",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-09-21T00:00:00+0000",
+      "mu": "2022-12-26T00:00:00+0000",
+      "digitalId": 60194,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/631b359576fe7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dike Ruan",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102523,
+      "title": "Legion of X (2022) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/102523/legion_of_x_2022_6",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-10-12T00:00:00+0000",
+      "mu": "2023-01-16T00:00:00+0000",
+      "digitalId": 60569,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/634f663b7623f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Rafael Pimentel",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dike Ruan",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102524,
+      "title": "Legion of X (2022) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/102524/legion_of_x_2022_7",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-11-09T00:00:00+0000",
+      "mu": "2023-02-13T00:00:00+0000",
+      "digitalId": 60749,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/63658b3f73c46",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ben Harvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102525,
+      "title": "Legion of X (2022) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/102525/legion_of_x_2022_8",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2022-12-14T00:00:00+0000",
+      "mu": "2023-03-13T00:00:00+0000",
+      "digitalId": 61052,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/639a7afeedbd0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ben Harvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102526,
+      "title": "Legion of X (2022) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/102526/legion_of_x_2022_9",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2023-01-11T00:00:00+0000",
+      "mu": "2023-01-11T00:00:00+0000",
+      "digitalId": 61222,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/70/63b476f385e96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ben Harvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 102527,
+      "title": "Legion of X (2022) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/102527/legion_of_x_2022_10",
+      "seriesId": 33959,
+      "seriesName": "Legion of X (2022 - 2023)",
+      "onSale": "2023-02-01T00:00:00+0000",
+      "mu": "2023-01-19T00:00:00+0000",
+      "digitalId": 61851,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/63d28f4b75a03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sean Parsons",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ben Harvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Netho Diaz",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 106445,
+      "title": "X-Men: Before The Fall - Sons Of X (2023) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/106445/x-men_before_the_fall_-_sons_of_x_2023_1",
+      "seriesId": 36737,
+      "seriesName": "X-Men: Before The Fall - Sons Of X (2023)",
+      "onSale": "2023-05-03T00:00:00+0000",
+      "mu": "2023-04-13T10:13:00+0000",
+      "digitalId": 62560,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/f0/64511119c364b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Phil Noto",
+          "role": "penciler"
+        },
+        {
+          "name": "Si Spurrier",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

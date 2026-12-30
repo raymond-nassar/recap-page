@@ -26,12 +26,12 @@ import { appLinkFor, paintSummaryLink } from '../lib/marvelComicsApp.js';
 import { savedReaderIssue } from '../lib/temporaryReaderLink.js';
 import { labelledName, shownName } from '../lib/accname.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
-import { issuePresentation } from '../lib/issueFocus.js';
+import { echoesTitle, issuePresentation } from '../lib/issueFocus.js';
 import { DEFAULT_FILTER, READING_FILTERS, matchesReadingFilter } from '../lib/readingFilters.js';
 import { shortcutAllowed } from '../lib/shortcuts.js';
 import { playMilestone, readMilestones, sectionHeading, sectionSentence } from '../lib/milestones.js';
 import { paintGlance } from '../lib/progressGlance.js';
-import { homeButton, visitButton } from './shared/catalog-presentation.js';
+import { characterPageButtons, visitButton } from './shared/catalog-presentation.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { editionRelations } from '../lib/collectedEditions.js';
 import { positionProviders } from '../lib/libraryLinks.js';
@@ -45,6 +45,7 @@ import { createReadingOptions, readingChoices } from './shared/reading-options.j
 import { booksLeaveOut } from '../lib/readingOrderChoices.js';
 import { legacyReadingOrder } from '../lib/legacyReadingOrders.js';
 import { sectionalReadingRows } from '../lib/sectionalGuide.js';
+import { hostDividerRows } from '../lib/hostDividers.js';
 import { sectionalStepRows } from './shared/sectional-reading.js';
 import { eventBookRows, eventOrderControls, eventReadingLayout } from './shared/event-reading-order.js';
 
@@ -217,6 +218,10 @@ export function createReadingView({
   let aboutRequest = null;
   let aboutHasSource = false;
   let aboutSectionalPart = null;
+  let aboutHostDividers = null;
+  // The cached heading above each comic in the last full list drawn, so a finished section plays
+  // its milestone on the copy of its heading the reader can see when a host divider splits it.
+  let headingKeyOf = new Map();
   let heroOptions = null;
 
   function ownList(id) {
@@ -264,9 +269,12 @@ export function createReadingView({
     const description = $('#order-desc-text');
     const source = $('#order-source');
     const visit = $('#order-visit');
-    const showVisit = (button) => {
-      visit.replaceChildren(...(button ? [button] : []));
-      visit.hidden = !button;
+    // A list without a source has no Visit button since the website link moved to About this app,
+    // so its character pages must show on their own rather than only beside Visit.
+    const showVisit = (button, ...pages) => {
+      const buttons = [...(button ? [button] : []), ...pages];
+      visit.replaceChildren(...buttons);
+      visit.hidden = !buttons.length;
     };
     const changed = aboutListId !== list?.id || aboutCatalogId !== list?.catalogId;
     description.textContent = list?.description || '';
@@ -278,9 +286,9 @@ export function createReadingView({
       aboutRequest = null;
       aboutHasSource = false;
       aboutSectionalPart = null;
+      aboutHostDividers = null;
       source.replaceChildren();
-      // A catalog list waits for its entry, so a project button never flashes before an outside one.
-      showVisit(list && (!list.catalogId || !loadCatalog) ? homeButton(el, createIcon) : null);
+      showVisit(null);
     }
     if (typeof open === 'boolean') disclosure.open = open;
     else if (changed || arrival) disclosure.open = true;
@@ -327,11 +335,13 @@ export function createReadingView({
         ...(entry.universeIds?.length ? listUniverseLines(entry) : []),
       ].filter(Boolean) : [];
       source.replaceChildren(...content);
-      showVisit(visitButton(el, entry, createIcon));
+      showVisit(visitButton(el, entry, createIcon), ...characterPageButtons(el, entry, createIcon));
       aboutHasSource = content.length > 0;
       const part = entry?.sectionalPart ?? entry?.readElsewherePart ?? entry?.relatedGuidePart ?? null;
-      if (aboutSectionalPart !== part) {
+      const hosts = entry?.hostDividerPart ?? null;
+      if (aboutSectionalPart !== part || aboutHostDividers !== hosts) {
         aboutSectionalPart = part;
+        aboutHostDividers = hosts;
         if (isCurrent()) renderRows();
       }
       disclosure.hidden = !getState().lists[list.id]?.description && !aboutHasSource
@@ -387,7 +397,7 @@ export function createReadingView({
     } else {
       $('#view-read > .head > .head-left').append(sub, visit, $('#reading-order'), description);
       $('#view-read > .head > .headright').append(ring);
-      $('#hero-first-run').after(progress);
+      $('#hero-primary-actions').after(progress);
       $('#reading-body > .list-work').after(note);
       note.after(similarHint);
     }
@@ -545,7 +555,7 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) return;
       const note = await askNote({
-        title: `Note on "${list.name}"`,
+        title: `Note on \u201c${list.name}\u201d`,
         body: 'Only you see this. It is saved on this device and travels in your backup file.',
         label: 'Your note about this Reading List',
         value: list.note || '',
@@ -560,7 +570,7 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) return;
       const yes = await askConfirm({
-        title: `Remove "${list.name}" from your library?`,
+        title: `Remove \u201c${list.name}\u201d from your library?`,
         body: 'This removes your library copy, its personal note and custom order. Comic read progress is kept. Bundled Reading Lists are unchanged. You can undo this removal during this session.',
         confirmLabel: 'Remove from library',
       });
@@ -716,7 +726,7 @@ export function createReadingView({
       : deferred ? `${issue.title} marked read.${section} Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
         : `${issue.title} marked read. That is the whole order finished.`;
     announce(withSaveEducation([said, offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, section)].filter(Boolean).join(' '), transition));
-    celebrate(milestone);
+    celebrate(milestone, issue.issueId);
     if (!next) focusDoneLanding(surface);
   }
 
@@ -775,12 +785,9 @@ export function createReadingView({
     const completed = isCompleted(getState(), id);
     const issue = completed ? null : upNext(getState(), id);
     const empty = getState().lists[id]?.itemIds.length === 0;
-    const { deferred, read } = listReadingProgress(getState(), id);
+    const { deferred } = listReadingProgress(getState(), id);
 
     $('#hero').hidden = !issue;
-    // Derived on every render rather than stored, so marking the first comic read hides it and an
-    // unmark that leaves the list with nothing read brings it back.
-    $('#hero-first-run').hidden = read > 0;
     placeListOptions();
     syncReadingProgress();
     $('#reading-empty').hidden = !empty;
@@ -814,6 +821,7 @@ export function createReadingView({
     refreshHeroReader(issue);
 
     $('#hero-by').textContent = presentation.byline;
+    $('#hero-by').hidden = echoesTitle(presentation.byline, issue.title);
     $('#hero-desc').hidden = !presentation.description;
     $('#hero-desc').textContent = presentation.description;
     const cardFacts = presentation.facts.filter((item) => !item.detailsOnly);
@@ -1059,7 +1067,7 @@ export function createReadingView({
       const hasEditions = runs.some((run) => run.name);
 
       if (!items.length) {
-        desired.push(el('li', { class: 'rail-hint', text: 'Nothing matches this filter.' }));
+        desired.push(el('li', { class: 'rail-hint', text: 'No comics match this filter.' }));
         commitRows(rows, desired);
         return;
       }
@@ -1081,6 +1089,15 @@ export function createReadingView({
         desired.push(...nodes);
       };
       let shownRun = -1;
+      let shownHost = -1;
+      // Host dividers judge the saved copy against the whole published vector, not the filtered
+      // rows, so a filter keeps them and a changed copy loses them.
+      const hosts = !bookMode && aboutListId === id && aboutCatalogId === list.catalogId
+        ? hostDividerRows(aboutHostDividers, all) : null;
+      const editionTag = hosts ? 'h4' : 'h3';
+      const drawnRuns = new Set();
+      let headingKey = null;
+      headingKeyOf = new Map();
       const eventRows = new Map();
       const addIssueRow = (item, node) => {
         if (bookMode) eventRows.set(item.issueId, node);
@@ -1088,28 +1105,49 @@ export function createReadingView({
       };
       for (const item of items) {
         if (sectional) addSteps(item.issueId, sectional.before.get(item.issueId));
+        const host = hosts?.get(item.issueId);
+        if (host && host.index !== shownHost) {
+          shownHost = host.index;
+          // An edition that runs across a host change shows its heading again under the new host.
+          shownRun = -1;
+          const hostKey = `host:${host.index}`;
+          if (rowCache.get(hostKey)?.key !== host.label) {
+            rowCache.set(hostKey, {
+              key: host.label,
+              node: el('li', { class: 'row-group host-divider' }, [el('h3', { class: 'host-name', text: host.label })]),
+            });
+          }
+          desired.push(rowCache.get(hostKey).node);
+        }
         const runIndex = runOf.get(item.issueId);
         if (!bookMode && hasEditions && runIndex !== shownRun) {
           shownRun = runIndex;
+          headingKey = null;
           const run = runs[runIndex];
           const heading = sectionHeading(run, runIndex);
           if (heading) {
-            const headKey = `${heading}|${run.read}|${run.total}`;
-            const cachedHead = rowCache.get(`heading:${runIndex}`);
+            const headKey = `${heading}|${run.read}|${run.total}|${editionTag}`;
+            // The first copy keeps the plain key the milestone has always used; a repeat under a
+            // later host is its own node, since one node cannot sit in two places.
+            const cacheKey = drawnRuns.has(runIndex) ? `heading:${runIndex}@${shownHost}` : `heading:${runIndex}`;
+            drawnRuns.add(runIndex);
+            headingKey = cacheKey;
+            const cachedHead = rowCache.get(cacheKey);
             if (cachedHead && cachedHead.key === headKey) desired.push(cachedHead.node);
             else {
               const head = el('li', { class: `row-group${run.read === run.total ? ' is-done' : ''}` }, [
-                el('h3', { class: 'rg-name', text: heading }),
+                el(editionTag, { class: 'rg-name', text: heading }),
                 el('span', { class: 'rg-count', text: `${run.read} of ${run.total} read` }),
                 // #874: a finished section says so in words where its full bar was, not only in colour.
                 run.read === run.total ? el('span', { class: 'badge badge-done rg-done' }, [el('span', { 'aria-hidden': 'true', text: '✓' }), 'Complete'])
                   : el('progress', { value: String(run.read), max: String(run.total), 'aria-hidden': 'true' }),
               ]);
-              rowCache.set(`heading:${runIndex}`, { key: headKey, node: head });
+              rowCache.set(cacheKey, { key: headKey, node: head });
               desired.push(head);
             }
           }
         }
+        if (headingKey) headingKeyOf.set(item.issueId, headingKey);
 
         const rating = issueRating(getState(), item.issueId);
         const rowKey = `${rowCacheKey(item, currentId, today, getSettings().covers)}|${rating}|${isStateBlocked()}`;
@@ -1273,6 +1311,32 @@ export function createReadingView({
       'aria-controls': panelId, 'aria-label': `More actions for ${item.title}`,
       text: 'More actions', dataset: { key: item.issueId, act: 'more' },
     });
+    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } });
+    const root = el('div', { class: 'row-actions' }, [toggle, panel]);
+    let options = null;
+    const setOpen = (open) => {
+      if (open && !panel.childNodes.length) {
+        options = fillRowActions(panel, toggle, item, listId, optionsExpanded);
+      }
+      root.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      if (!open) options?.setOpen(false);
+    };
+    if (expanded) setOpen(true);
+    toggle.addEventListener('click', () => setOpen(!root.classList.contains('is-open')));
+    root.addEventListener('focusout', (event) => {
+      if (!root.contains(event.relatedTarget)) setOpen(false);
+    });
+    root.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !root.classList.contains('is-open')) return;
+      event.preventDefault();
+      setOpen(false);
+      focusRemovalTarget(toggle, { avoidFilters: true });
+    });
+    return root;
+  }
+
+  function fillRowActions(panel, toggle, item, listId, optionsExpanded) {
     const reader = readerPresentation(item, 'saved');
     const app = Boolean(appLinkFor(item));
     const rating = issueRating(getState(), item.issueId);
@@ -1302,16 +1366,12 @@ export function createReadingView({
       });
       options.wire();
       options.paint(item, choices);
-      options.setOpen(expanded && optionsExpanded);
+      options.setOpen(optionsExpanded);
     }
-    // UX-13 (#830): the commands come in groups set apart by a rule: opening the comic, its place in
-    // the order and its availability, each a group named for assistive technology, then deferral,
-    // then removal last and alone. As nine equal buttons in one grid, Remove carried the weight of
-    // Move up and no availability choice showed which one was in force.
     const group = (name, children, props = {}) => el('div', {
       class: 'ract-group', role: name ? 'group' : null, 'aria-label': name, ...props,
     }, children);
-    const panel = el('div', { class: 'ract', id: panelId, dataset: { tooltipGroup: 'pass-through' } }, [
+    const groups = [
       group('Open', [
         el('button', {
           type: 'button', class: 'mini',
@@ -1399,25 +1459,9 @@ export function createReadingView({
         el('span', { class: 'mini-icon', 'aria-hidden': 'true', text: '✕' }),
         el('span', { class: 'mini-label', text: 'Remove from list' }),
       ])]),
-    ]);
-    const root = el('div', { class: 'row-actions' }, [toggle, panel]);
-    const setOpen = (open) => {
-      root.classList.toggle('is-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      if (!open) options?.setOpen(false);
-    };
-    setOpen(expanded);
-    toggle.addEventListener('click', () => setOpen(!root.classList.contains('is-open')));
-    root.addEventListener('focusout', (event) => {
-      if (!root.contains(event.relatedTarget)) setOpen(false);
-    });
-    root.addEventListener('keydown', (event) => {
-      if (event.key !== 'Escape' || !root.classList.contains('is-open')) return;
-      event.preventDefault();
-      setOpen(false);
-      focusRemovalTarget(toggle, { avoidFilters: true });
-    });
-    return root;
+    ];
+    panel.append(...groups.filter(Boolean));
+    return options;
   }
 
   function toggleSavedRead(item, isCurrent = () => true) {
@@ -1437,14 +1481,15 @@ export function createReadingView({
       `${item.title} ${isRead(state, item.issueId) ? 'marked read' : 'marked unread'}.${reached}`,
       transition,
     ));
-    celebrate(milestone);
+    celebrate(milestone, item.issueId);
   }
 
   // #874: the moment plays on what shows each milestone, a finished section's badge in the full list
   // and the wrap-up's cheer, once the repaint the mark caused has drawn them. A full list that is
   // closed, or filtered past the section, has no badge on screen to play it on.
-  function celebrate({ section, list }) {
-    const head = section ? rowCache.get(`heading:${section.index}`)?.node : null;
+  function celebrate({ section, list }, issueId) {
+    const key = headingKeyOf.get(Number(issueId)) ?? `heading:${section?.index}`;
+    const head = section ? rowCache.get(key)?.node : null;
     if (head?.classList.contains('is-done')) playMilestone(head.querySelector('.rg-done'));
     if (list) playMilestone($('#list-wrap-up-cheer'));
   }
@@ -1483,7 +1528,7 @@ export function createReadingView({
       return;
     }
     const note = await askNote({
-      title: `Note on "${held.title}"`,
+      title: `Note on \u201c${held.title}\u201d`,
       body: 'Only you see this. It is saved on this device and travels in your backup file.',
       label: 'Your note about this comic',
       value: getState().notes[held.issueId] || '',

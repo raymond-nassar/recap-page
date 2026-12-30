@@ -1,6 +1,6 @@
 import { identityCorrections } from '../../data/identityCorrections.js';
 import { addsIdentityConflict, validateIdentityCorrections } from './identityReconcile.js';
-import { addIssuesToList, exportBackup, MAX_BACKUP_BYTES, MAX_ISSUES, validateBackup } from './model.js';
+import { addIssuesToList, exportBackup, MAX_READER_BYTES, MAX_ISSUES, validateBackup } from './model.js';
 import { READING_ORDER_REVISIONS } from './readingOrderRevisions.js';
 import { bookNamesOf, currentReadingOrder, orderIdsFor, readingOrderChoiceFor } from './readingOrderChoices.js';
 
@@ -128,8 +128,8 @@ function checkedCandidate(candidate) {
   const backup = exportBackup(candidate);
   const checked = validateBackup(backup);
   if (!checked.ok) throw new Error(`The updated list cannot be backed up: ${checked.errors.join(' ')}`);
-  const text = JSON.stringify(backup, null, 2);
-  if (text.length > MAX_BACKUP_BYTES || new TextEncoder().encode(text).length > MAX_BACKUP_BYTES) {
+  const text = JSON.stringify(backup);
+  if (text.length > MAX_READER_BYTES || new TextEncoder().encode(text).length > MAX_READER_BYTES) {
     throw Object.assign(new Error('The updated reading data exceeds the backup limit. Nothing was changed.'), { reason: 'too-large' });
   }
   return candidate;

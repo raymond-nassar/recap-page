@@ -425,18 +425,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 515 pinned reading-order payloads under
-[`src/data/`](../src/data): 509 active visible catalog files, two active internal parents,
+There are 530 pinned reading-order payloads under
+[`src/data/`](../src/data): 524 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 511 active files hold
-42,174 issue records covering 22,012 distinct tracked identities. The visible files hold 40,784 of those records;
+discovery but stay readable for saved lists and offline copies. The 556 active files hold
+50,128 issue records covering 23,589 distinct tracked identities. The visible files hold 48,738 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 511 active payloads, 34,861
-records carry a cover URL and 32,648 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 556 active payloads, 42,795
+records carry a cover URL and 40,315 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -701,6 +701,7 @@ above is listed separately because it is third-party material outside the usual 
 | `sourceSection` | A visible heading that distinguishes several guides on one exact page. Absent for an ordinary whole-page source |
 | `picksSource` | Optional. The https page of a second site that supplied some of the comics, credited and linked on the card after the main source. Must differ from the main source page. Absent on every list built from one source |
 | `recommendedBy` | Optional. The best-of pages that picked this list's story, each as `site`, `title` and https `url` only; none of a page's write-up is stored. Written by the vendor run from `scripts/data/critic-picks.json`, which also records the day each page was read and fails the run on an unknown list, a page no list names, or a page without an https address. Shown as a Critic's pick label on the card, a Critic's picks filter in the catalog, and a linked credit line on the list page. Absent on every list no page picked |
+| `characterPages` | Optional. One to three Marvel.com pages that introduce the list's characters, each as a `name` and a `url` under `https://www.marvel.com/characters/` or `https://www.marvel.com/teams-and-groups/` only. Written by the vendor run from `scripts/data/character-pages.json`, which fails the run on an unknown list or any other address. The addresses come from web search results and are never fetched (constraint 2). Shown after the Visit button as one "About (name) on Marvel.com" link per page. Left out of every library digest, because it moves no comic. Absent on every list without a page |
 | `spotlightKind` | An editorial classification required only for character runs. `best-of` and `complete-guide` make distinct, reviewable claims about a guide's scope; `other` records that neither claim is accurate. It is authored here and is never copied or inferred from an upstream field |
 | `audience` | Optional and closed. `young-readers` marks a list its sources recommend for younger readers, so a Home category can gather those lists across shelves. Authored here, never inferred, and absent on every other list |
 | `storyTypes` | Optional and closed, at most three. The kinds of story a list tells, such as espionage or space opera, so a reader can find lists by the kind of story they want. A judgment this project makes, informed by the guide the list already credits and by general references; no text is copied from any of them, and no tag is inferred from a field |
@@ -1086,8 +1087,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:801` and the issue-details view at
-`src/js/views/issue.js:92`. The function behind both is at `src/js/views/reading.js:121-131`,
+interface in the reading hero at `src/js/views/reading.js:808` and the issue-details view at
+`src/js/views/issue.js:94`. The function behind both is at `src/js/views/reading.js:122-132`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
@@ -1214,10 +1215,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:15606-15657`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:17480-17531`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:25447-25584`.
+`src/data/catalog.json:29606-29743`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -3158,10 +3159,10 @@ Hell's Angel remains in Marvel Ages, not Modern Timeline; its visible source cre
 The owner-guide contract requires a positive ID, exact matching owner-supplied Marvel URL, named
 confirming actor, confirmation date and linked repository comment (`scripts/lib/owner-guide.mjs:901-923`).
 The vendor excludes these entries from metadata lookup and passes an empty detail object to the
-item mapper (`scripts/vendor-orders.mjs:465-474`, `scripts/vendor-orders.mjs:983-993`).
+item mapper (`scripts/vendor-orders.mjs:467-476`, `scripts/vendor-orders.mjs:1001-1011`).
 Unless a row carries the external supplement described below, the published rows carry only their
 confirmed identity, issue ID, URL and refusal state; optional provider details and covers remain
-empty (`scripts/vendor-orders.mjs:493-538`). The ten One World Under Doom rows are of that kind.
+empty (`scripts/vendor-orders.mjs:495-540`). The ten One World Under Doom rows are of that kind.
 No comic image bytes are stored and no Unlimited availability is inferred.
 
 ### Owner-approved external supplement for owner-confirmed comics
@@ -3194,7 +3195,7 @@ other mapping row (`scripts/lib/cbh-inventory.mjs:1379-1385`). A curated list ha
 since 2026-12-13 its reviewed source ledger row may carry the supplement instead, under the same
 validator. Vendoring reads it only from that list's own ledger with an intact digest, and only for
 the one owner-confirmed checklist line at the row's position and address, so it can neither reach a
-provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1241-1279`).
+provider-backed comic nor sit unused (`scripts/vendor-orders.mjs:1262-1300`).
 
 The first curated use is position 21 of Before the Fall, X-Men: Hellfire Gala
 Last Rites Infinity Comic (2023) #1. The provider has no record of it: three searches for its title
@@ -3221,12 +3222,12 @@ owner-confirmed evidence kind, so the app still treats the comic as having no pr
 its availability stays unknown (constraints 6 and 7). The delivery contract holds every supplemented
 item to exactly what its mapping row records and every other owner-confirmed item to the old empty
 shape (`test/helpers/owner-delivery-contract.mjs:146-174`). The Modern Timeline lead-up contract
-holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:265-273`).
+holds a supplemented curated ledger row's item to the same rule (`test/modern-timeline.test.js:267-275`).
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
 provider record after import and reload (`src/js/lib/model.js:273-275`,
-`src/js/views/reading.js:73-76`, `src/js/views/reading.js:87-98`). It keeps `metadataSourceKind` the
+`src/js/views/reading.js:74-77`, `src/js/views/reading.js:88-99`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
@@ -4697,7 +4698,8 @@ Immortal Hulk leaves one source position unpublished (position 1, Immortal Hulk 
 
 Punisher MAX: In the Beginning [#1681](https://github.com/raymond-nassar/recap-page/issues/1681), Infernal Hulk [#1682](https://github.com/raymond-nassar/recap-page/issues/1682), Death Spiral [#1683](https://github.com/raymond-nassar/recap-page/issues/1683) and
 Queen in Black [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) are held: the metadata provider matched none of their comics, so none of
-them is published until the owner has researched them. The owner's own description of Spider-Gwen:
+them is published until the owner has researched them. Queen in Black was later published, as
+[described below](#queen-in-black). The owner's own description of Spider-Gwen:
 The Ghost-Spider was too short for a card, so its description was written under the owner's
 delegation. Welcome Back, Frank, Sins of Sinister and
 Avengers: Armageddon were already in the catalog and are unchanged, Hulk War: Infernal Rage waits for
@@ -4707,6 +4709,82 @@ Each list is compared with the whole existing library, and the owner decides how
 relate. Comic image bytes and narrative prose are excluded, availability stays unknown, and existing
 saved data is unchanged.
 
+### Queen in Black
+
+The owner's Queen in Black list ([#1684](https://github.com/raymond-nassar/recap-page/issues/1684))
+is published under [#1543](https://github.com/raymond-nassar/recap-page/issues/1543) as a 2026
+Modern Timeline event after Avengers: Armageddon. The owner added Knull (2026) #1 to #5 as a
+lead-in, so the checklist keeps 23 source positions and publishes 18 exact comics. The owner
+approved its name and description on 2026-12-28. Every published comic uses the owner-confirmed
+identity already shipped in the Venom guide, so a reader marks each one read once for both lists.
+
+Five source positions stay unpublished because the metadata provider has no record of them:
+position 6, Amazing Spider-Man 1000/Queen In Black #1 (prelude); position 13, Venom (2025) #260;
+position 17, Venom (2025) #261; position 18, Black Cat (2025) #14; and position 23, Venom (2025)
+#262. [#1684](https://github.com/raymond-nassar/recap-page/issues/1684) and
+[#1548](https://github.com/raymond-nassar/recap-page/issues/1548) record them and their lookups.
+
+Position 12, listed by the owner as Thor (2026) #1, is published as QUEEN IN BLACK: THOR (2026) #1,
+issue 135830, the comic the Marvel Comics app lists under this event in the same month. The owner
+confirmed that identity on 2026-12-29 and supplied its Marvel Comics app link, viewer 36355, which
+is recorded on [#1543](https://github.com/raymond-nassar/recap-page/issues/1543#issuecomment-8189620640).
+The independent stronger-model review of 2026-12-28 approved every comparison with the existing
+library, recorded in the [batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and
+left position 12 to the owner.
+
+### Additions from the 20 essentials since Secret Wars article
+
+On 2026-12-29 the repository owner checked the Modern Timeline against Comic Book Herald's
+[20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)](https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/),
+retrieved on 2026-12-29, leaving out only The Unbeatable Squirrel Girl and The Unbelievable
+Gwenpool. The owner approved a new placement rule for owner-selected character and creator runs,
+recorded in [the batch delivery guide](BATCH_READING_LIST_DELIVERY.md), and approved every name and
+description below. Each list follows the curated reading-order route, credits "Selected by
+raymond-nassar for Modern Timeline", and links the article as its source, so no guide Issue was
+opened. Each is typed as an event at the end of its year, and none repeats a comic already on the
+timeline. The 15 new lists publish 197 exact comics, with no gaps.
+
+| List | Year | Published |
+|---|---|---|
+| [Vision (2015)](../src/data/orders/vision-2015.md) | 2015 | 12 |
+| [All-New Wolverine](../src/data/orders/all-new-wolverine.md) | 2015 | 7 |
+| [Ms. Marvel by G. Willow Wilson](../src/data/orders/ms-marvel-by-g-willow-wilson.md) | 2015 | 6 |
+| [The Road to Civil War II](../src/data/orders/ultimates-before-civil-war-ii.md) | 2016 | 6 |
+| [All-New Wolverine after Civil War II](../src/data/orders/all-new-wolverine-after-civil-war-ii.md) | 2016 | 23 |
+| [Ms. Marvel after Civil War II](../src/data/orders/ms-marvel-after-civil-war-ii.md) | 2016 | 27 |
+| [Black Panther by Ta-Nehisi Coates](../src/data/orders/black-panther-by-ta-nehisi-coates.md) | 2016 | 50 |
+| [Hawkeye by Kelly Thompson](../src/data/orders/hawkeye-by-kelly-thompson.md) | 2016 | 16 |
+| [Ultimates 2](../src/data/orders/ultimates-2.md) | 2016 | 6 |
+| [Ultimates 2 after Secret Empire](../src/data/orders/ultimates-2-after-secret-empire.md) | 2017 | 3 |
+| [Black Bolt](../src/data/orders/black-bolt-2017.md) | 2017 | 12 |
+| [Thanos Wins](../src/data/orders/thanos-wins.md) | 2017 | 6 |
+| [Cosmic Ghost Rider](../src/data/orders/cosmic-ghost-rider-2018.md) | 2018 | 5 |
+| [Thor after War of the Realms](../src/data/orders/thor-after-war-of-the-realms.md) | 2019 | 4 |
+| [Daredevil after Devil's Reign](../src/data/orders/daredevil-after-devils-reign.md) | 2022 | 14 |
+
+Four existing stops were extended with the article's picks, each in reading order and with the
+article named as its second source. Thor before War of the Realms adds Mighty Thor (2015) #6 to #23
+and #700 to #706 after its position 28, from 51 to 76 comics. The Road to Blood Hunt adds Moon
+Knight (2021) #1 to #7 and #9 to #12 after its position 8 and #19 to #30 after its position 15, from
+32 to 55; Moon Knight (2021) #8 is not repeated because Devil's Reign already reads it. The Road to
+One World Under Doom adds Fantastic Four (2022) #8 to #12, #15 to #20 and #23 to #27 before its
+position 5, from 4 to 20, and its description now names the run. The added rows carry no source
+position, and each ledger in [the curated source ledger folder](../scripts/data/curated-source-ledgers/)
+records them with the article's section. Moon Knight: Fist of Khonshu
+([#1703](https://github.com/raymond-nassar/recap-page/issues/1703)) adds Vengeance of the Moon
+Knight (2024) #8 and #9 before its #1 and Fist of Khonshu #6 to #15 after its #5, so its checklist
+keeps 17 source positions and publishes 15. Fist of Khonshu #14 and #15 stay unpublished because the
+metadata provider has no record of them; the checklist lists both under its unresolved source
+positions, and [#1889](https://github.com/raymond-nassar/recap-page/issues/1889) records the failed
+lookups.
+
+Comic identities and details come from [the metadata provider](https://marvel.emreparker.com/v1),
+retrieved in owner-approved windows on 2026-12-29, including Black Panther (2016) #172. No marvel.com
+or read.marvel.com page was read, and no Grand Comics Database record was used. An independent
+stronger-model review approved the comparisons of the three extended lead-ups with the whole library,
+recorded in their ledgers, and the comparisons of the 15 new lists, recorded in
+[their relationship record](../scripts/data/cbh-20-essentials-relationships.json). Every list that
+shares comics with another is kept in both. Existing saved data is unchanged.
 ## Modern Timeline lead-ups to Infinity and Secret Wars
 
 The owner asked on 2026-12-12 for reading that builds up to the Modern Timeline's major events,
@@ -4932,7 +5010,7 @@ artist credits from [Marvel's comic catalog](https://www.marvel.com/comics/serie
 Issue records them. They are pinned in `scripts/data/owner-transcribed-marvel-details.json`, which
 names the two lists it applies to. The vendor uses a record only in those lists and only for a
 comic the provider refused, and fails if a record goes unused or the provider later answers for it
-(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:959-964`). These rows
+(`scripts/lib/owner-transcribed-details.mjs:83-103`, `scripts/vendor-orders.mjs:977-982`). These rows
 keep `detailsRefused` true, and their digital id, Unlimited date and description stay empty, so
 availability stays unknown. The owner also supplied a cover address for each. Six are
 [Penguin Random House](https://www.penguinrandomhouse.com/) product-code addresses, admitted only
@@ -4950,6 +5028,17 @@ to no reader link; they are filed under the same source Issue. With the 95
 already linked, all 104 comics in the six lists have an app link. Comic image bytes and page prose are
 excluded, and existing saved data is unchanged.
 
+### The 20 essentials since Secret Wars article
+
+On 2026-12-29 the owner credited Comic Book Herald's
+[20 Essential Marvel Comics Since Secret Wars Fast Track (2016 - 2026)](https://www.comicbookherald.com/20-essential-marvel-comics-since-secret-wars-fast-track-2016-2026/),
+retrieved on 2026-12-29, as a Critic's Picks page. It credits 46 lists: the 15 Modern Timeline stops
+it added, the four stops it extended, and the 27 lists already in the app that it recommends,
+including Secret Empire, Immortal Hulk, House of X and Powers of X, the Krakoa phases, Judgment Day,
+King in Black, the Ultimate Universe lists and Zdarsky's Captain America. As on 2026-12-04, each
+credit names the page only, never a range. With it, 26 pages credit 86 lists. In the Critic's Picks
+character choice, Marc Spector is offered as Moon Knight, Matt Murdock as Daredevil, and Symbiotes
+is set aside as a kind of creature rather than a name.
 ## The Maker source boundary
 
 The Maker (Ultimate Reed Richards) follows
@@ -5158,3 +5247,116 @@ Database credit.
   Annual (1976) #17 remains a recorded gap in every list.
 - The payloads of all three lists are now named outside the MIT grant in LICENSE. The binding,
   `scripts/data/owner-gcd/provider-rows.json`, holds no database data of its own.
+
+## Comic Book Reading Orders character spotlights
+
+The owner asked for character spotlights from Comic Book Reading Orders in Kingpin
+[#1456](https://github.com/raymond-nassar/recap-page/issues/1456), Elektra [#1457](https://github.com/raymond-nassar/recap-page/issues/1457), Bullseye [#1459](https://github.com/raymond-nassar/recap-page/issues/1459), Ghost Rider [#1471](https://github.com/raymond-nassar/recap-page/issues/1471), the X-Men spotlights
+[#1490](https://github.com/raymond-nassar/recap-page/issues/1490) and a reader's request [#1860](https://github.com/raymond-nassar/recap-page/issues/1860). Each of the 28 lists below follows the curated
+reading-order route: its checklist is authored in this repository under `src/data/orders`, its card
+credits "Compiled for this project from Comic Book Reading Orders" under the existing permission,
+and its source link opens the guide page. Each guide page was read once in December 2026, and its
+bytes, hash and the exact source positions are kept in the list's
+[ledger](../scripts/data/curated-source-ledgers/). Only factual selections and reading order are
+kept; no guide prose or artwork is copied. The descriptions are the project's own, approved by the
+owner on 2026-12-28.
+
+The owner chose one Ghost Rider list, because its page has no separate sections for each rider.
+Venom and the Fantastic Four stay excluded because they already have spotlights. Thing, Human Torch,
+Sue Storm, Reed Richards, Eddie Brock, Flash Thompson, Colossus, Sentinels and Hobgoblin have no
+Comic Book Reading Orders page and wait for the owner to name another source.
+
+The 28 lists publish 7650 exact comics from 7793 source positions. 139 positions are
+gaps, and 4 positions repeat an earlier comic in the Cyclops list, which is kept once at its
+first position. Every gap keeps its source reference and the provider lookups that failed in its
+ledger, without an invented identity. 122 of them are tracked by the linked Issues. The other
+17 are recent comics that the source page links to the Marvel Comics app but the metadata
+provider does not list yet.
+
+| List | Source | Guide Issue | Source positions | Published | Gaps |
+|---|---|---|---|---|---|
+| [Kingpin](../src/data/orders/kingpin-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/kingpin-reading-order/) | [#1456](https://github.com/raymond-nassar/recap-page/issues/1456) | 195 | 186 | 9, [#1462](https://github.com/raymond-nassar/recap-page/issues/1462) [#1467](https://github.com/raymond-nassar/recap-page/issues/1467) |
+| [Elektra](../src/data/orders/elektra-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/elektra-reading-order/) | [#1457](https://github.com/raymond-nassar/recap-page/issues/1457) | 177 | 168 | 9, [#1463](https://github.com/raymond-nassar/recap-page/issues/1463) |
+| [Bullseye](../src/data/orders/bullseye-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/bullseye-reading-order/) | [#1459](https://github.com/raymond-nassar/recap-page/issues/1459) | 138 | 138 | 0 |
+| [Ghost Rider](../src/data/orders/ghost-rider-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/ghost-rider-reading-order/) | [#1471](https://github.com/raymond-nassar/recap-page/issues/1471) | 308 | 298 | 10, [#1479](https://github.com/raymond-nassar/recap-page/issues/1479) [#1481](https://github.com/raymond-nassar/recap-page/issues/1481) [#1873](https://github.com/raymond-nassar/recap-page/issues/1873) |
+| [Deadpool](../src/data/orders/deadpool-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/deadpool-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 542 | 540 | 2, [#1871](https://github.com/raymond-nassar/recap-page/issues/1871) [#1872](https://github.com/raymond-nassar/recap-page/issues/1872) |
+| [Jean Grey](../src/data/orders/jean-grey-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/jean-grey-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 415 | 415 | 0 |
+| [Kang the Conqueror](../src/data/orders/kang-the-conqueror-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/kang-the-conqueror-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 215 | 215 | 0 |
+| [Galactus](../src/data/orders/galactus-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/galactus-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 249 | 245 | 4, [#1868](https://github.com/raymond-nassar/recap-page/issues/1868) [#1869](https://github.com/raymond-nassar/recap-page/issues/1869) [#1870](https://github.com/raymond-nassar/recap-page/issues/1870) |
+| [Carnage](../src/data/orders/carnage-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/carnage-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 260 | 258 | 2, [#1757](https://github.com/raymond-nassar/recap-page/issues/1757) |
+| [Green Goblin](../src/data/orders/green-goblin-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/green-goblin-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 83 | 81 | 2 |
+| [Mysterio](../src/data/orders/mysterio-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/mysterio-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 126 | 122 | 4 |
+| [Apocalypse](../src/data/orders/apocalypse-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/apocalypse-reading-order/) | [#1860](https://github.com/raymond-nassar/recap-page/issues/1860) | 283 | 275 | 8, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) [#1865](https://github.com/raymond-nassar/recap-page/issues/1865) [#1866](https://github.com/raymond-nassar/recap-page/issues/1866) [#1867](https://github.com/raymond-nassar/recap-page/issues/1867) |
+| [Gambit](../src/data/orders/gambit-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/gambit-reading-order/) | [#1491](https://github.com/raymond-nassar/recap-page/issues/1491) | 232 | 225 | 7, [#1512](https://github.com/raymond-nassar/recap-page/issues/1512) |
+| [Blink](../src/data/orders/blink-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/blink-reading-order/) | [#1492](https://github.com/raymond-nassar/recap-page/issues/1492) | 210 | 207 | 3, [#1508](https://github.com/raymond-nassar/recap-page/issues/1508) [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) |
+| [Rogue](../src/data/orders/rogue-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/rogue-reading-order/) | [#1493](https://github.com/raymond-nassar/recap-page/issues/1493) | 282 | 273 | 9, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) [#1532](https://github.com/raymond-nassar/recap-page/issues/1532) [#1533](https://github.com/raymond-nassar/recap-page/issues/1533) |
+| [Magik](../src/data/orders/magik-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/magik-reading-order/) | [#1494](https://github.com/raymond-nassar/recap-page/issues/1494) | 495 | 494 | 1 |
+| [Psylocke](../src/data/orders/psylocke-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/psylocke-reading-order/) | [#1495](https://github.com/raymond-nassar/recap-page/issues/1495) | 301 | 297 | 4, [#1513](https://github.com/raymond-nassar/recap-page/issues/1513) |
+| [Cable](../src/data/orders/cable-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/cable-reading-order/) | [#1496](https://github.com/raymond-nassar/recap-page/issues/1496) | 482 | 467 | 15, [#1524](https://github.com/raymond-nassar/recap-page/issues/1524) [#1525](https://github.com/raymond-nassar/recap-page/issues/1525) [#1530](https://github.com/raymond-nassar/recap-page/issues/1530) [#1643](https://github.com/raymond-nassar/recap-page/issues/1643) |
+| [Cyclops](../src/data/orders/cyclops-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/cyclops-reading-order/) | [#1497](https://github.com/raymond-nassar/recap-page/issues/1497) | 530 | 525 | 1 |
+| [Kitty Pryde](../src/data/orders/kitty-pryde-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/kitty-pryde-reading-order/) | [#1498](https://github.com/raymond-nassar/recap-page/issues/1498) | 484 | 481 | 3, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) [#1529](https://github.com/raymond-nassar/recap-page/issues/1529) |
+| [Mister Sinister](../src/data/orders/mister-sinister-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/mister-sinister-reading-order/) | [#1499](https://github.com/raymond-nassar/recap-page/issues/1499) | 411 | 410 | 1, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) |
+| [Domino](../src/data/orders/domino-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/domino-reading-order/) | [#1500](https://github.com/raymond-nassar/recap-page/issues/1500) | 344 | 337 | 7, [#1509](https://github.com/raymond-nassar/recap-page/issues/1509) [#1531](https://github.com/raymond-nassar/recap-page/issues/1531) |
+| [Juggernaut](../src/data/orders/juggernaut-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/juggernaut-reading-order/) | [#1501](https://github.com/raymond-nassar/recap-page/issues/1501) | 228 | 228 | 0 |
+| [Daken](../src/data/orders/daken-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/daken-reading-order/) | [#1502](https://github.com/raymond-nassar/recap-page/issues/1502) | 221 | 221 | 0 |
+| [Doop](../src/data/orders/doop-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/doop-reading-order/) | [#1503](https://github.com/raymond-nassar/recap-page/issues/1503) | 67 | 67 | 0 |
+| [Legion](../src/data/orders/legion-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/legion-reading-order/) | [#1504](https://github.com/raymond-nassar/recap-page/issues/1504) | 149 | 148 | 1, [#1526](https://github.com/raymond-nassar/recap-page/issues/1526) |
+| [Sabretooth](../src/data/orders/sabretooth-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/sabretooth-reading-order/) | [#1505](https://github.com/raymond-nassar/recap-page/issues/1505) | 303 | 272 | 31, [#1510](https://github.com/raymond-nassar/recap-page/issues/1510) [#1511](https://github.com/raymond-nassar/recap-page/issues/1511) [#1528](https://github.com/raymond-nassar/recap-page/issues/1528) |
+| [Pete Wisdom](../src/data/orders/pete-wisdom-spotlight.md) | [page](https://comicbookreadingorders.com/marvel/characters/pete-wisdom-reading-order/) | [#1506](https://github.com/raymond-nassar/recap-page/issues/1506) | 63 | 57 | 6, [#1534](https://github.com/raymond-nassar/recap-page/issues/1534) |
+
+Every comic was resolved to a single marvel.com issue identity in
+[the metadata provider](https://marvel.emreparker.com/v1), or through a comic already shipped in
+another list, and no marvel.com or read.marvel.com page was read. Details come from 5,318 individual comic records: 5,297 read on 2026-12-29
+within the app's request budget, one reused, and 20 recorded refusals (HTTP 404). The refusals are Queen in
+Black's 18 comics and two in Carnage, which keep their identity with no inferred details. The
+offline reading-link refresh added 1,462 exact Marvel Comics app links; 265 new comics keep no app
+link rather than borrowing another comic's. Eight of those 265 are comics that Blood Hunt, Civil
+War II, Secret Empire and Wolverine already show by their app viewer alone, so the viewer stays with
+those lists and the two copies keep separate progress until
+[#1880](https://github.com/raymond-nassar/recap-page/issues/1880) settles one identity. Ten published rows
+follow the volume the guide names: Cable at source positions 388 to 390 and Domino at 289 to 291
+are X-Force (2018) #2 to #4, and Rogue at 129 and 130 and Sabretooth at 194 and 195 are Uncanny
+Avengers (2015) #2 and #3 from the earlier of the two 2015 series. The link table had sent the same-numbered
+comics of the other volume to these rows' app issues;
+[#1864](https://github.com/raymond-nassar/recap-page/issues/1864) corrects those five links in this
+delivery. The ten rows themselves have no app link yet.
+
+The independent stronger-model review of 2026-12-28 approved the source records, every
+resolution and gap record, and all 1,452 overlaps between the new lists and the existing library:
+75 where a new list contains an existing list in full, one where the Venom list contains all of
+Queen in Black, and 1,376 partial overlaps. The review is kept byte for byte in the
+[batch approval](../scripts/data/cbro-spotlights-batch-approval.json), and each ledger carries its
+own report and decisions. Comic image bytes are excluded, availability stays unknown, and existing
+saved data is unchanged.
+
+## Miracleman
+
+The owner asked for a Miracleman list from Comic Book Herald's
+[Miracleman (Marvelman) reading order](https://www.comicbookherald.com/miracleman-marvelman-comics-reading-order/)
+in [#1875](https://github.com/raymond-nassar/recap-page/issues/1875). The page was read once on
+2026-12-29, and its [frozen packet](../scripts/data/cbh-packets/miracleman-reading-order.json)
+keeps the hash of the full response, the exact source positions and the independent source review.
+Only factual selections and reading order are kept; no article prose or artwork is copied. The
+name, description and the closing sentence pointing to the Avengers: Armageddon list were approved
+by the owner on 2026-12-29. No Universe association is recorded, by the owner's choice.
+
+The page lists collected books, and their Collects lines name 36 comics. The owner left out four
+things on 2026-12-29: the Omnibus, which repeats volumes one to three; the Kimota! companion, which
+holds interviews and scripts rather than a comic; the original Eclipse edition of The Golden Age,
+because the page also names Marvel's reprint and the owner chose it; and Avengers: Armageddon, whose
+paragraph names no issues. All four stay recorded in the packet as exclusions.
+
+The list publishes 15 exact comics. The other 21 positions are gaps the metadata provider does not
+list, each kept with its source reference and the listing that was checked, without an invented
+identity: 18 Marvel editions are tracked by
+[#1885](https://github.com/raymond-nassar/recap-page/issues/1885) and Miracleman: Apocrypha #1 to #3
+by [#1886](https://github.com/raymond-nassar/recap-page/issues/1886). Metadata comes from 15
+authorized, serial, unretried HTTP 200 reads of individual comics. The offline reading-link refresh
+gives three of the 15 a Marvel Comics app link; the other twelve keep none.
+
+The independent stronger-model review of 2026-12-29 approved the source boundary in one round and
+all 429 overlaps with the library in a second: 424 share nothing, and five partial overlaps share
+one comic each, Marvel Comics #1000 with the Al Ewing, Emma Frost, Hickman X-Men and White Tiger
+lists and Timeless #1 with the Jed MacKay list. The relationship review is kept byte for byte in the
+[mapping](../scripts/data/cbh-mappings/miracleman-reading-order.json). Comic image bytes are
+excluded, availability stays unknown, and existing saved data is unchanged.

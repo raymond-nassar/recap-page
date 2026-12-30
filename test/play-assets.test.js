@@ -144,17 +144,12 @@ test('only the desktop and Play Home captures dismiss the December 7 notice befo
   const calls = [];
   const page = {
     async waitForSelector(selector, options) { calls.push([selector, options]); },
-    async $eval(selector, action) {
-      assert.equal(selector, '#reader-closure-dismiss');
-      action({ click() { calls.push('click'); } });
-    },
+    async $eval() { calls.push('click'); },
   };
   await dismissListingNotice(page, false);
   assert.deepEqual(calls, []);
   await dismissListingNotice(page, true);
   assert.deepEqual(calls, [
-    ['#reader-closure-dismiss', { visible: true, timeout: 15000 }],
-    'click',
     ['#reader-closure-notice', { hidden: true, timeout: 15000 }],
   ]);
   await assert.rejects(dismissListingNotice({

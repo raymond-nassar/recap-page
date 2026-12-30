@@ -29,6 +29,7 @@ import {
 } from './catalog.js';
 import { copyUniverseListFields, universeListProblems } from './universeSchema.js';
 import { READ_ELSEWHERE_COPY, RELATED_GUIDE_COPY } from './sectionalGuide.js';
+import { HOST_DIVIDER_LABEL_MAX } from './hostDividers.js';
 import { copySourceCredits, readingNoteProblem, sourceCreditsProblem } from './sourceCredits.js';
 
 const RELATED_GUIDE_KEYS = new Set(['catalogId', 'beforePosition', 'beforeIssueId', 'destinationVectorDigest']);
@@ -275,6 +276,25 @@ function checkEntry(raw, index, seen, sectionalIds) {
       at('relatedGuides must pin approved lists to reviewed comics on an ordinary local list');
     }
   }
+  // Host dividers, pinned to the approved comics. The vendor script checks the digest and each
+  // starting comic against the payload; here only the shape, the order and the labels are.
+  if (Object.hasOwn(raw, 'hostDividers')) {
+    const record = raw.hostDividers;
+    const dividers = record?.dividers;
+    const keys = new Set(['beforePosition', 'beforeIssueId', 'label']);
+    const shapeOk = record && typeof record === 'object' && !Array.isArray(record)
+      && Object.keys(record).every((key) => key === 'sourceVectorDigest' || key === 'dividers')
+      && typeof record.sourceVectorDigest === 'string' && /^[0-9a-f]{64}$/.test(record.sourceVectorDigest)
+      && Array.isArray(dividers) && dividers.length > 0
+      && dividers.every((divider, index) => divider && typeof divider === 'object'
+        && Object.keys(divider).every((key) => keys.has(key))
+        && Number.isInteger(divider.beforePosition)
+        && (index === 0 ? divider.beforePosition === 1 : divider.beforePosition > dividers[index - 1].beforePosition)
+        && Number.isSafeInteger(divider.beforeIssueId) && divider.beforeIssueId !== 0
+        && typeof divider.label === 'string' && divider.label.trim() !== '' && divider.label === divider.label.trim()
+        && divider.label.length <= HOST_DIVIDER_LABEL_MAX);
+    if (parent || !shapeOk) at('hostDividers must start at the first comic and name each comic a label starts at');
+  }
   if (errors.length) return { entry: null, errors };
 
   return {
@@ -341,6 +361,12 @@ function checkEntry(raw, index, seen, sectionalIds) {
         relatedGuides: {
           sourceVectorDigest: raw.relatedGuides.sourceVectorDigest,
           links: raw.relatedGuides.links.map((link) => ({ ...link })),
+        },
+      } : {}),
+      ...(Object.hasOwn(raw, 'hostDividers') ? {
+        hostDividers: {
+          sourceVectorDigest: raw.hostDividers.sourceVectorDigest,
+          dividers: raw.hostDividers.dividers.map(({ beforePosition, beforeIssueId, label }) => ({ beforePosition, beforeIssueId, label })),
         },
       } : {}),
     },

@@ -469,7 +469,7 @@
       "insertionAnchor": {
         "beforeId": "captain-america-2025-our-secret-wars"
       },
-      "rowCount": 5,
+      "rowCount": 15,
       "surface": "modern-timeline"
     },
     {
@@ -905,7 +905,7 @@
       "insertionAnchor": {
         "beforeId": "venom-before-absolute-carnage"
       },
-      "rowCount": 51,
+      "rowCount": 76,
       "surface": "modern-timeline"
     },
     {
@@ -985,7 +985,7 @@
       "insertionAnchor": {
         "beforeId": "blood-hunt"
       },
-      "rowCount": 32,
+      "rowCount": 55,
       "surface": "modern-timeline"
     },
     {
@@ -993,7 +993,7 @@
       "insertionAnchor": {
         "beforeId": "one-world-under-doom"
       },
-      "rowCount": 4,
+      "rowCount": 20,
       "surface": "modern-timeline"
     },
     {
@@ -1134,6 +1134,339 @@
       },
       "rowCount": 123,
       "surface": "creators"
+    },
+    {
+      "id": "queen-in-black",
+      "insertionAnchor": {
+        "beforeId": "marvel-zombies-reading-order"
+      },
+      "rowCount": 18,
+      "emptyRecordCount": 18,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "kingpin-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 186
+    },
+    {
+      "id": "elektra-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 168
+    },
+    {
+      "id": "bullseye-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 138
+    },
+    {
+      "id": "ghost-rider-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 298
+    },
+    {
+      "id": "deadpool-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 540
+    },
+    {
+      "id": "jean-grey-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 415
+    },
+    {
+      "id": "kang-the-conqueror-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 215
+    },
+    {
+      "id": "galactus-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 245
+    },
+    {
+      "id": "carnage-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 258,
+      "emptyRecordCount": 2
+    },
+    {
+      "id": "green-goblin-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 81
+    },
+    {
+      "id": "mysterio-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 122
+    },
+    {
+      "id": "apocalypse-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 275
+    },
+    {
+      "id": "gambit-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 225
+    },
+    {
+      "id": "blink-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 207
+    },
+    {
+      "id": "rogue-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 273
+    },
+    {
+      "id": "magik-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 494
+    },
+    {
+      "id": "psylocke-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 297
+    },
+    {
+      "id": "cable-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 467
+    },
+    {
+      "id": "cyclops-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 525
+    },
+    {
+      "id": "kitty-pryde-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 481
+    },
+    {
+      "id": "mister-sinister-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 410
+    },
+    {
+      "id": "domino-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 337
+    },
+    {
+      "id": "juggernaut-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 228
+    },
+    {
+      "id": "daken-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 221
+    },
+    {
+      "id": "doop-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 67
+    },
+    {
+      "id": "legion-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 148
+    },
+    {
+      "id": "sabretooth-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 272
+    },
+    {
+      "id": "pete-wisdom-spotlight",
+      "insertionAnchor": {
+        "append": true
+      },
+      "rowCount": 57
+    },
+    {
+      "id": "miracleman-reading-order",
+      "insertionAnchor": {
+        "beforeId": "moon-knight-reading-order"
+      },
+      "rowCount": 15
+    },
+    {
+      "id": "vision-2015",
+      "insertionAnchor": {
+        "beforeId": "monsters-unleashed"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "all-new-wolverine",
+      "insertionAnchor": {
+        "beforeId": "monsters-unleashed"
+      },
+      "rowCount": 7,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ms-marvel-by-g-willow-wilson",
+      "insertionAnchor": {
+        "beforeId": "monsters-unleashed"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ultimates-2-after-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 3,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "black-bolt-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "thanos-wins",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "cosmic-ghost-rider-2018",
+      "insertionAnchor": {
+        "beforeId": "age-of-x-man"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "thor-after-war-of-the-realms",
+      "insertionAnchor": {
+        "beforeId": "iron-man-2020"
+      },
+      "rowCount": 4,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "daredevil-after-devils-reign",
+      "insertionAnchor": {
+        "beforeId": "the-death-of-ms-marvel"
+      },
+      "rowCount": 14,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ultimates-before-civil-war-ii",
+      "insertionAnchor": {
+        "beforeId": "civil-war-ii"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "all-new-wolverine-after-civil-war-ii",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 23,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ms-marvel-after-civil-war-ii",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 27,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "black-panther-by-ta-nehisi-coates",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 50,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "hawkeye-by-kelly-thompson",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 16,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ultimates-2",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
     }
   ]
 }

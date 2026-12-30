@@ -446,10 +446,18 @@ export function createCompletionView({
     nodes.collectionCount.textContent = counts
       ? `${counts.completed} completed${counts.enjoyed ? `. ${counts.enjoyed} enjoyed` : ''}.`
       : 'Completion history is unavailable, not an empty collection.';
+    // With nothing completed the page shows the shared empty state. Backup & settings is offered
+    // only when the history cannot be read, the one case where that page can help (owner, 2026-12-28).
+    const none = Boolean(counts) && !ids.length;
     nodes.collectionStatus.textContent = !counts
       ? `${history.lastError || 'Completion history could not be read.'} Open Backup & settings to retry or copy its saved value.`
-      : !ids.length ? enjoyed ? 'No completed lists are marked enjoyed yet.' : 'No Reading Lists have been marked as completed yet.'
-        : 'Most recently completed first. Read and skipped counts remain actual comic progress.';
+      : none ? '' : 'Most recently completed first. Read and skipped counts remain actual comic progress.';
+    nodes.collectionStatus.hidden = none;
+    nodes.collectionEmpty.hidden = !none;
+    nodes.collectionEmptyText.textContent = none
+      ? enjoyed ? 'Lists you mark as enjoyed will show here.' : 'Reading Lists you finish will show here.'
+      : '';
+    nodes.collectionData.hidden = Boolean(counts);
     renderSavedLists(nodes.collectionSection, nodes.collectionResults, {
       ids,
       status: () => ({ text: 'Completed', className: 'badge-done' }),
@@ -560,7 +568,7 @@ export function createCompletionView({
     const generation = ++importGeneration;
     const refusal = backupFileRefusal(file);
     if (refusal) {
-      historyValidation.fail(`Completion history is unchanged. Choose a completion-history JSON backup from this app and try again. ${refusal}`);
+      historyValidation.fail(refusal);
       input.value = '';
       return;
     }

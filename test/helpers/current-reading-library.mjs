@@ -59,14 +59,60 @@ export const registeredCuratedGuides = curatedGuideRegistry.guides.map((entry) =
   assert.ok(!Object.hasOwn(entry, 'placeholderRowCount')
     || (Number.isInteger(entry.placeholderRowCount) && entry.placeholderRowCount > 0
       && entry.placeholderRowCount < entry.rowCount));
+  // Every comic of a list can be an owner-confirmed identity the provider refuses, as Queen in
+  // Black's eighteen are, so empty records may account for the whole list.
   assert.ok(!Object.hasOwn(entry, 'emptyRecordCount')
     || (Number.isInteger(entry.emptyRecordCount) && entry.emptyRecordCount > 0
-      && entry.emptyRecordCount + (entry.placeholderRowCount ?? 0) < entry.rowCount));
+      && entry.emptyRecordCount + (entry.placeholderRowCount ?? 0) <= entry.rowCount));
   return entry;
 });
 assert.equal(new Set([...registeredOwnerContracts, ...registeredCuratedGuides]
   .map(({ id }) => id)).size, registeredOwnerContracts.length + registeredCuratedGuides.length);
 export const registeredOwnerIds = registrations.map(({ id }) => id);
+// The 28 Comic Book Reading Orders spotlights and Queen in Black, reviewed together as one batch
+// after every earlier review that pins the library it saw.
+const cbroSpotlightBatch = JSON.parse(readFileSync(
+  new URL('../../scripts/data/cbro-spotlights-batch-approval.json', import.meta.url), 'utf8',
+));
+export const cbroSpotlightBatchIds = Object.freeze(cbroSpotlightBatch.candidates.map(({ candidateId }) => candidateId));
+// A spotlight carries its whole reviewed report in its ledger. Queen in Black has no ledger, so the
+// batch approval holds its reviewed relationships, and any peer it does not name shares nothing.
+export function cbroSpotlightBatchComparison(laterId, orderId) {
+  const candidate = cbroSpotlightBatch.candidates.find(({ candidateId }) => candidateId === laterId);
+  assert.ok(candidate, `${laterId} is not in the reviewed spotlight batch`);
+  if (candidate.ledgerDigest === null) {
+    const row = candidate.dispositions.find((entry) => entry.orderId === orderId);
+    return row ? { orderId, relationship: row.relationship, sharedCount: row.sharedCount, sharedIds: row.sharedIds }
+      : { orderId, relationship: 'none', sharedCount: 0, sharedIds: [] };
+  }
+  const ledger = JSON.parse(readFileSync(
+    new URL(`../../scripts/data/curated-source-ledgers/${laterId}.json`, import.meta.url), 'utf8',
+  ));
+  return ledger.relationshipReview.report.comparisons.find((entry) => entry.orderId === orderId);
+}
+// Miracleman was reviewed after the spotlight batch, against the whole library including it, so its
+// own overlap report holds every relationship it has with an earlier guide.
+const laterCbhIds = Object.freeze(['miracleman-reading-order']);
+// The fifteen Modern Timeline stops from the 20 essentials since Secret Wars article came later still.
+// They have no ledger, so one record holds each stop's report against the whole library, and a
+// comparison counts only once that record is approved.
+const cbh20Relationships = JSON.parse(readFileSync(
+  new URL('../../scripts/data/cbh-20-essentials-relationships.json', import.meta.url), 'utf8',
+));
+const cbh20StopIds = Object.freeze(cbh20Relationships.candidates.map(({ candidateId }) => candidateId));
+export const laterReviewedIds = Object.freeze([...cbroSpotlightBatchIds, ...laterCbhIds, ...cbh20StopIds]);
+export function laterReviewedComparison(laterId, orderId) {
+  if (cbh20StopIds.includes(laterId)) {
+    assert.equal(cbh20Relationships.status, 'approved', 'the 20 essentials stops await their relationship review');
+    return cbh20Relationships.candidates.find(({ candidateId }) => candidateId === laterId)
+      .report.comparisons.find((entry) => entry.orderId === orderId);
+  }
+  if (!laterCbhIds.includes(laterId)) return cbroSpotlightBatchComparison(laterId, orderId);
+  const report = JSON.parse(readFileSync(
+    new URL(`../../scripts/data/cbh-overlaps/${laterId}.json`, import.meta.url), 'utf8',
+  ));
+  return report.comparisons.find((entry) => entry.orderId === orderId);
+}
 const baselineRegistrations = registrations.filter((entry) => Object.hasOwn(entry, 'baselineRowCount'));
 const baselineOwnerIds = new Set(baselineRegistrations.map(({ id }) => id));
 for (const registration of baselineRegistrations) {
