@@ -214,7 +214,11 @@
       "productVersion": "6.0.0",
       "sourceRevision": "3a4da9d77da0865ae6830607590237c093e8076a",
       "sourceTree": "b73bfc5a59a27bc11ce0831fd5d44ce5dbb100de",
-      "artifact": null
+      "artifact": {
+        "name": "RecapPage.ipa",
+        "bytes": 6649509,
+        "sha256": "d77aa9a6974000ae5de36107fe30871847cb261f82a14708b1d83156158e33a6"
+      }
     }
   ]
 }
