@@ -19,6 +19,15 @@ Relayed by the release coordinator from the owner's answers, quoted exactly:
   diagnosis needs the owner signed in to Play Console, so it has not started.
 - Reader reply (#1857): "Post the reply as written". The coordinator posted it on #1857.
 
+## Owner decisions, December 29, 2026
+
+Relayed by the release coordinator from the owner's answers to the 6.0.0 wording packet, quoted
+exactly: "summary=option_b, comic_vine_name=keep, saved_data=approve, store_notes=approve,
+ms_cert=approve, app_review=approve, upgrade_evidence=update_in_testing, release_pr=approve". The
+Microsoft Store certification notes and the App Store review notes in section 1 are therefore
+approved. A later answer, "swap", makes the review notes' opening sentence name Open in Marvel app
+instead of Read. The approved texts are the 6.0.0 files in this folder.
+
 ## 1. Replace out-of-date store copy ([#1839](https://github.com/raymond-nassar/recap-page/issues/1839))
 
 **Recommendation:** Include this correction in the next store update. The older descriptions
