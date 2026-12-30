@@ -2202,7 +2202,9 @@ half revert stops the run instead of shipping.
 Readers who saved the guide before the lift keep a held copy of each comic. The lift therefore
 also ships one entry per comic in `heldLifts` in `src/data/identityCorrections.js`, with state
 `lifted` and the plan's digest. At start, restore and cloud Load, those saved comics gain the
-address and lose the hold, and merges keep them lifted; nothing else they hold changes. To put a
+address and lose the hold, and merges keep them lifted; nothing else they hold changes. A comic
+written back held by a tab still running an older build stays held until the next start, restore
+or cloud Load lifts it again, and nothing the reader saved is lost in between. To put a
 hold back later, change the entry's state to `held` and ship the guide held. Never delete the
 entry, because a deleted entry leaves readers' lifted copies linked. The identity reconciliation
 tests refuse a table that disagrees with the approved plan or with any shipped guide.
