@@ -159,7 +159,7 @@ Recap Page
 
 ### Short description
 
-Keep your place in Marvel stories with credited reading orders and optional backup to your own OneDrive. Comics are not included. Marvel Unlimited reading ends December 7, 2026.
+Keep your place in Marvel stories with credited reading orders and optional backup to your own OneDrive. Comics are not included.
 
 ### Long description
 
@@ -169,7 +169,7 @@ Mark comics read as you go, or mark a whole list read at once. Save everything t
 
 No Recap Page account, ads, analytics or telemetry. Covers and comic details load from Marvel and a community comics information service.
 
-Comics are not included. Reading in Marvel Unlimited ends December 7, 2026. Until then, Read opens its web reader when a link is known. After that, Read opens the Marvel Comics website.
+When a comic has a direct link, choose Open in Marvel app to open it in the Marvel Comics app or your browser. Otherwise, choose Find on Marvel Comics to open the general Marvel Comics website, not a page for that comic. Comics are not included. Marvel decides what you can read and whether you need an account or payment.
 
 Reading orders credit Comic Book Herald and Comic Book Reading Orders where their guides supply the issues and order.
 
@@ -299,7 +299,7 @@ Core test path:
 
 The app contains no comic pages. Requests go to a community comics information service, Marvel's image and reading sites, the optional Marvel Fandom lookup, and Microsoft sign-in and OneDrive only when chosen. Backups are compressed but not encrypted by the app, are readable by Microsoft, and never sent to the developer.
 
-Before December 7, 2026, Read opens the Marvel Unlimited web reader when a link is known, or a comic details page. From December 7 on the device's clock, it opens the Marvel Comics website. Comics and access credentials are not provided.
+Open in Marvel app opens a comic's direct link outside Recap Page. Find on Marvel Comics opens the general Marvel Comics website, not a page for that comic. Comics and sign-in details are not provided.
 
 The app has no updater, release check, download link or in-app purchases. It updates only through Microsoft Store. Its only restricted capability is runFullTrust.
 
