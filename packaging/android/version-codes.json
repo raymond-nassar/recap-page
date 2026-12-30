@@ -299,7 +299,11 @@
       "productVersion": "6.0.0",
       "sourceRevision": "3a4da9d77da0865ae6830607590237c093e8076a",
       "sourceTree": "b73bfc5a59a27bc11ce0831fd5d44ce5dbb100de",
-      "artifact": null
+      "artifact": {
+        "name": "recap-page-android.aab",
+        "bytes": 8062198,
+        "sha256": "6c091e558dc9b4af9491ea814fca07156ec5f0cdbc066b10d1fc83e7ce5dac6d"
+      }
     }
   ]
 }
