@@ -226,6 +226,13 @@
       "sourceRevision": "d2e4a98b1741a35a885cc70158a4522ceee905cc",
       "sourceTree": "a5eacfcb8969505371e91f07253025623c53c475",
       "artifact": null
+    },
+    {
+      "buildNumber": 25,
+      "productVersion": "6.0.0",
+      "sourceRevision": "196bfe2fa6bf64f1ae81bfc9dfa066ad644defa1",
+      "sourceTree": "82c2dac1631f1a6a1a30cd3983d6bb31298cb072",
+      "artifact": null
     }
   ]
 }
