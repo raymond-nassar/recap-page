@@ -857,7 +857,7 @@ async function checkOnlineSearches(browser, origin = ORIGIN) {
     await external.$eval('#form-search', (form) => form.requestSubmit());
     await external.waitForFunction(
       () => document.querySelector('#search-results')?.textContent
-        .includes("Can't reach comic search"),
+        .includes('Check your connection and search again.'),
     );
   } finally {
     await context.close();

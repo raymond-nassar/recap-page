@@ -886,25 +886,32 @@ test('a failed comic search says what it kept before the reason, speaks that muc
     seriesUniverseLines: () => [], noticeEl: () => node(), getState: () => ({ lists: {}, listOrder: [], issues: {} }),
     search: { issues: (_name, { onPage }) => fail(onPage) },
   });
-  const run = async (query, pages, total = 5) => {
+  const run = async (query, pages, total = 5, error = new TypeError('Failed to fetch')) => {
     said.length = 0;
     fail = async (onPage) => {
       for (const page of pages) await onPage(page, { loaded: page.length, total });
-      throw new TypeError('Failed to fetch');
+      throw error;
     };
     view.lookupComics(query);
     await new Promise((resolve) => setImmediate(resolve));
     const details = box.children.find((child) => child.tag === 'details');
     return {
-      text: texts(box).find((text) => /^Couldn't load/.test(text ?? '')),
+      text: texts(box).find((text) => /^(Couldn't load|Check your connection)/.test(text ?? '')),
       details: details && texts(details).filter(Boolean),
-      said: said.filter((text) => /^Couldn't load/.test(text)),
+      said: said.filter((text) => /^(Couldn't load|Check your connection)/.test(text)),
+      hint: texts(box).includes('No comics to show. Try a different search.'),
     };
   };
   const none = await run('Nothing', []);
-  assert.equal(none.text, "Couldn't load the comics. You are offline. Search again to try once more.");
-  assert.deepEqual(none.said, ["Couldn't load the comics. You are offline."]);
+  // D4 (fourth review): no connection and nothing loaded gives one next step, shown and spoken alike.
+  assert.equal(none.text, 'Check your connection and search again. Your saved lists still work.');
+  assert.deepEqual(none.said, ['Check your connection and search again. Your saved lists still work.']);
   assert.deepEqual(none.details, ['Show details', 'TypeError: Failed to fetch']);
+  assert.equal(none.hint, false);
+  const broken = await run('Broken', [], 5, new Error('Server error'));
+  assert.equal(broken.text, "Couldn't load the comics. You are offline. Search again to try once more.");
+  assert.deepEqual(broken.said, ["Couldn't load the comics. You are offline."]);
+  assert.equal(broken.hint, true);
   const one = [{ issueId: 1, title: 'Some #1', seriesName: 'Some (2020)', number: '1' }];
   const some = await run('Some', [one]);
   assert.equal(some.text, "Couldn't load all the comics. Showing 1 of 5. You are offline. Search again to load the rest, or choose from the comics below.");

@@ -2009,8 +2009,8 @@
     "fp": "b2df7c6a7a91153d",
     "head": "export class ComicSearchRunner {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1628-1632|0": {
-    "anchor": "src/js/views/add.js:1628-1632",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:1634-1638|0": {
+    "anchor": "src/js/views/add.js:1634-1638",
     "fp": "05a600aed3203ac7",
     "head": "globalThis.addEventListener('beforeunload', (event) => {"
   },
@@ -2024,8 +2024,8 @@
     "fp": "554ed8349a222bd3",
     "head": "async function saveSelected(config) {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:731-760|0": {
-    "anchor": "src/js/views/add.js:731-760",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/add.js:737-766|0": {
+    "anchor": "src/js/views/add.js:737-766",
     "fp": "955625acdb46c742",
     "head": "for (const config of searches) {"
   },
