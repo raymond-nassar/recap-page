@@ -460,12 +460,15 @@ export function createCompletionView({
     nodes.collectionData.hidden = Boolean(counts);
     renderSavedLists(nodes.collectionSection, nodes.collectionResults, {
       ids,
-      status: () => ({ text: 'Completed', className: 'badge-done' }),
+      // Every card here says "Completed" with its date, so a separate badge only repeated it, and the
+      // section count repeated the page's own total unless it differs (fourth review, D2, owner 2026-12-29).
+      status: () => false,
       detail: (state, id) => {
         const record = history.getRecord(state, id);
         return `${record.rating === 'up' ? 'Enjoyed. ' : record.rating === 'down' ? 'Did not enjoy. ' : ''}Completed ${completionDate(record.completedAt)}`;
       },
-      summary: () => `${ids.length} ${ids.length === 1 ? 'list' : 'lists'}${enjoyed ? ' enjoyed' : ' completed'}`,
+      summary: () => (counts && ids.length === (enjoyed ? counts.enjoyed : counts.completed) ? ''
+        : `${ids.length} ${ids.length === 1 ? 'list' : 'lists'}${enjoyed ? ' enjoyed' : ' completed'}`),
     });
   }
 

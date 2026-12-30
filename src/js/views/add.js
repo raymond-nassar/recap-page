@@ -534,6 +534,11 @@ export function createAddView({
   }
 
   const reportable = (config, status) => config.kind !== 'issue' || canReportComicStatus(status);
+  // A search that could not connect and found nothing gets one next step, said and shown alike; the
+  // raw error stays under Show details. Partial, canceled and empty searches keep their own words
+  // (fourth review, D4, owner 2026-12-29). A TypeError is how fetch reports no connection.
+  const couldNotConnect = (status, loaded) => !loaded && status.phase === 'failed' && status.error instanceof TypeError;
+  const NO_CONNECTION = 'Check your connection and search again. Your saved lists still work.';
   // What was kept comes before the reason, and the spoken form keeps that much.
   function partialNotice(status, loaded) {
     if (status.phase === 'cancelled') {
@@ -541,6 +546,7 @@ export function createAddView({
       const text = `Stopped loading. ${partial} loaded. Nothing was added to your lists.`;
       return { text, spoken: text };
     }
+    if (couldNotConnect(status, loaded)) return { text: NO_CONNECTION, spoken: NO_CONNECTION };
     const reason = friendly(status.error);
     if (!loaded) {
       const lead = `Couldn't load the comics. ${reason}`;
@@ -591,7 +597,7 @@ export function createAddView({
           label: 'Add a comic by hand',
           onClick: () => showView('add-manual', { push: true }),
         });
-      } else {
+      } else if (!couldNotConnect(status, 0)) {
         box.append(el('p', { class: 'rail-hint', text: 'No comics to show. Try a different search.' }));
       }
       refreshBuilders();

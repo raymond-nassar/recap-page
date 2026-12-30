@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 
 import { ERA_TILES } from './check-palette.mjs';
-import { HOME_TILE_PARTS, TILE_PARTS, tileContrast } from './lib/painted-contrast.mjs';
+import { HOME_TILE_PARTS, PERIOD_TILE_PARTS, tileContrast } from './lib/painted-contrast.mjs';
 import { PUBLISHING_CATEGORIES, isPublishingCategoryLeaf } from '../src/js/lib/catalog.js';
 import { formatRoute } from '../src/js/lib/route.js';
 
@@ -73,7 +73,8 @@ async function point(page, selector) {
 }
 
 // What each era tile paints, beside what its own era's channel resolves to in the current theme. The
-// tiles wear their edge, tint and icon, and hover deepens the tint without lifting the tile.
+// tiles wear their edge and tint, and hover deepens the tint without lifting the tile. They carry no
+// emblem since the owner's decision of 2026-12-29, so a tile's icon reads as null.
 function painted(page, selector, hover = false) {
   return page.$$eval(selector, (tiles, eras, pointed) => tiles.map((tile) => {
     const token = eras.find(([key]) => key === tile.dataset.category)?.[2];
@@ -83,7 +84,7 @@ function painted(page, selector, hover = false) {
     return {
       key: tile.dataset.category,
       edge: getComputedStyle(tile, '::before').backgroundColor,
-      icon: getComputedStyle(tile.querySelector('.home-path-icon')).color,
+      icon: tile.querySelector('.home-path-icon') ? getComputedStyle(tile.querySelector('.home-path-icon')).color : null,
       tint: style.backgroundImage.match(/rgba?\([^)]*\)/)?.[0] ?? style.backgroundImage,
       border: style.borderTopColor,
       moved: style.transform !== 'none',
@@ -98,7 +99,7 @@ function painted(page, selector, hover = false) {
 
 export const eraAccents = {
   id: 'era-accents',
-  title: 'every Marvel era tile wears its own accent as edge, tint and icon, in every theme',
+  title: 'every Marvel era tile wears its own accent as edge and tint, with no emblem, in every theme',
   async run(page, t) {
     for (const width of [1280, 390]) {
       await open(page, { width });
@@ -119,9 +120,9 @@ export const eraAccents = {
       for (const name of ['dark', 'light']) {
         await theme(page, name);
         const rest = await painted(page, ERA_SELECTOR);
-        t.check(`${width}px ${name}: each era tile draws its edge, tint and icon from its own era's channel`,
+        t.check(`${width}px ${name}: each era tile draws its edge and tint from its own era's channel and shows no emblem`,
           rest.length === ERAS.length && rest.every(({ edge, icon, tint, expected }) => expected
-            && edge === expected.edge && icon === expected.edge && tint === expected.tint),
+            && edge === expected.edge && icon === null && tint === expected.tint),
           JSON.stringify(rest));
         t.check(`${width}px ${name}: the eleven era tiles show eleven different accents`,
           new Set(rest.map(({ edge }) => edge)).size === ERAS.length, JSON.stringify(rest.map(({ key, edge }) => [key, edge])));
@@ -136,11 +137,11 @@ export const eraAccents = {
           pointed.every(({ tint, border, moved, expected, pointed: hovered }) => hovered && expected
             && tint === expected.tint && border === expected.border && !moved),
           JSON.stringify(pointed));
-        const icons = await tileContrast(page, ERA_SELECTOR, { hover: true, parts: TILE_PARTS.filter(([part]) => part === 'icon') });
-        const low = icons.filter((row) => row.ratio < row.floor || !row.pointed);
-        t.check(`${width}px ${name}: every era icon clears 3:1 against the painted wash it sits on, pointed at`,
-          icons.length === ERAS.length && low.length === 0,
-          JSON.stringify(icons.map(({ key, ratio, background, pointed: hovered }) => [key, Number(ratio.toFixed(2)), background, hovered])));
+        const dates = await tileContrast(page, ERA_SELECTOR, { hover: true, parts: PERIOD_TILE_PARTS });
+        const low = dates.filter((row) => row.ratio < row.floor || !row.pointed);
+        t.check(`${width}px ${name}: every era's dates clear 4.5:1 against the painted wash they sit on, pointed at`,
+          dates.length === ERAS.length && low.length === 0,
+          JSON.stringify(dates.map(({ key, ratio, background, pointed: hovered }) => [key, Number(ratio.toFixed(2)), background, hovered])));
       }
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
       t.check(`${width}px: Marvel Ages does not scroll sideways`, !overflow);
@@ -153,16 +154,16 @@ export const eraAccents = {
       const modern = await painted(page, '#age-modern-category-list .home-path');
       t.check(`${name}: Modern Age draws each period in the accent it wears on Marvel Ages`,
         modern.length === ERAS.filter(({ parent }) => parent === 'modern').length
-        && modern.every(({ edge, icon, tint, expected }) => expected && edge === expected.edge && icon === expected.edge
+        && modern.every(({ edge, icon, tint, expected }) => expected && edge === expected.edge && icon === null
           && tint === expected.tint), JSON.stringify(modern));
     }
 
     await open(page, { width: 1280, forced: true });
     await show(page, 'marvel-ages', ERA_SELECTOR);
     const forced = await painted(page, ERA_SELECTOR);
-    t.check('forced colors give every era tile one system color for its edge and one for its icon, with no tint',
+    t.check('forced colors give every era tile one system color for its edge, with no emblem and no tint',
       forced.length === ERAS.length && new Set(forced.map(({ edge }) => edge)).size === 1
-      && new Set(forced.map(({ icon }) => icon)).size === 1
+      && forced.every(({ icon }) => icon === null)
       && forced.every(({ tint }) => tint.split(',').every((layer) => layer.trim() === 'none')),
       JSON.stringify(forced.map(({ key, edge, icon, tint }) => ({ key, edge, icon, tint }))));
     await open(page, { width: 1280 });
@@ -184,7 +185,7 @@ export const categoryWashContrast = {
         await show(page, view, selector);
         for (const name of ['dark', 'light']) {
           await theme(page, name);
-          const tiles = selector === '#view-home .home-path' ? HOME_TILE_PARTS : TILE_PARTS;
+          const tiles = selector === '#view-home .home-path' ? HOME_TILE_PARTS : PERIOD_TILE_PARTS;
           const rows = await tileContrast(page, selector, {
             hover: true, parts: compactDesktop ? [...tiles, ['title', '.home-path-title', 4.5]] : tiles.filter(([part]) => part !== 'icon'),
           });
@@ -249,10 +250,15 @@ export const categoryPageHeaders = {
           || edge !== `rgb(${channel})` || edgeHeight !== '4px' || wash !== 'none' || tint !== `rgba(${channel}, 0.06)`);
         t.check(`${width}px ${name}: each category page draws its top bar and wash from its own card's color`,
           wrong.length === 0, JSON.stringify(wrong));
-        // Three category pages are wide views. Their headers stop at the same width as the rest, so
-        // the bar does not change length from one category to the next.
-        t.check(`${width}px ${name}: every category page header is the same width`,
-          new Set(rows.map(({ width: w }) => w)).size === 1, JSON.stringify(rows.map(({ key, width: w }) => [key, w])));
+        // Five category pages are browsing grids that stop at Home's 72rem, and their headers fill that
+        // span (owner, 2026-12-29); the other three keep the reading column. Within each group the bar
+        // keeps one length, and on a phone every header is the same width.
+        const browsing = new Set(['view-genres', 'view-marvel-ages', 'view-marvel-on-screen', 'view-creators', 'view-universes']);
+        const groups = [rows.filter(({ view: id }) => browsing.has(id)), rows.filter(({ view: id }) => !browsing.has(id))];
+        t.check(`${width}px ${name}: the category page headers share one width within each group`,
+          groups[0].length === 5 && groups.every((group) => new Set(group.map(({ width: w }) => w)).size === 1)
+          && (width > 1200 ? groups[0][0].width > groups[1][0].width : groups[0][0].width === groups[1][0].width),
+          JSON.stringify(rows.map(({ key, width: w }) => [key, w])));
         t.check(`${width}px ${name}: the eight category pages show eight different top bars`,
           new Set(rows.map(({ edge }) => edge)).size === rows.length, JSON.stringify(rows.map(({ key, edge }) => [key, edge])));
         t.check(`${width}px ${name}: every category page title keeps the text color`,

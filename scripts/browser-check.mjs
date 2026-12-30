@@ -544,7 +544,7 @@ const MUTATIONS = [
     breaks: 'backup-transfer-guidance',
     why: 'parser-led refusals and closed incident tools remove actionable backup recovery guidance',
     rewriteData: (source) => source.replaceAll(
-      'Reading data is unchanged. Choose a reading-data JSON backup from this app and try again.',
+      "Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again.",
       'Technical backup refusal.',
     ),
     rewriteCompletion: (source) => source.replace(
@@ -7993,6 +7993,32 @@ const SCENARIOS = [
         && ages.aggregateName === 'Browse all Modern Age Reading Lists: 1991 to present, 16 Reading Lists'
         && ages.cards === 0,
         JSON.stringify(ages));
+      // One period card on both groups: the title leads, its dates follow, with no emblem or count,
+      // the name reads in the same order, the groups share column lines, and a row's dates share a line.
+      const periodCards = await page.evaluate(() => {
+        const read = (list) => [...document.querySelectorAll(`#${list} .home-path`)].map((path) => {
+          const box = (selector) => path.querySelector(selector).getBoundingClientRect();
+          const card = path.getBoundingClientRect();
+          return {
+            left: Math.round(card.left), top: Math.round(card.top), width: Math.round(card.width),
+            title: Math.round(box('.home-path-title').top), dates: Math.round(box('.home-path-label').top),
+            extras: path.querySelectorAll('.home-path-count, .home-path-icon').length, arrows: path.querySelectorAll('.home-path-arrow').length,
+            nameLeads: path.getAttribute('aria-label')
+              .startsWith(path.querySelector('.home-path-title').textContent.trim()),
+          };
+        });
+        return { earlier: read('marvel-ages-earlier-list'), modern: read('marvel-ages-modern-list') };
+      });
+      const allPeriods = [...periodCards.earlier, ...periodCards.modern];
+      const rowsAligned = [periodCards.earlier, periodCards.modern].every((group) => group.every((card) =>
+        group.filter(({ top }) => top === card.top).every(({ dates }) => dates === card.dates)));
+      t.check('Marvel Ages period cards lead with the title and share column lines and date lines',
+        allPeriods.every((card) => card.title < card.dates && card.extras === 0
+          && card.arrows === 1 && card.nameLeads && card.width === allPeriods[0].width)
+        && periodCards.earlier.slice(0, periodCards.modern.length)
+          .every(({ left }, index) => left === periodCards.modern[index].left)
+        && rowsAligned,
+        JSON.stringify(periodCards));
 
       await click(page, '#marvel-ages-earlier-list [data-category="silver"]');
       await page.waitForFunction(() => location.hash === '#/age-silver'
@@ -8047,7 +8073,7 @@ const SCENARIOS = [
         home: document.querySelector('.brand')?.getAttribute('aria-current') ?? null,
         periods: [...document.querySelectorAll('#age-modern-category-list .home-path')].map((path) => ({
           key: path.dataset.category,
-          count: path.querySelector('.home-path-count')?.textContent.trim() ?? '',
+          count: path.querySelector('.home-path-count') !== null,
         })),
         timeline: Boolean(document.querySelector('#age-modern-results .timeline-flow')),
       }));
@@ -8066,12 +8092,10 @@ const SCENARIOS = [
         Boolean(panel.compareDocumentPosition(document.querySelector('.app-footer'))
           & Node.DOCUMENT_POSITION_FOLLOWING));
       t.check('the persistent footer follows the generated age page', panelBeforeFooter);
-      t.check('Modern Age shows only populated fixture periods with derived counts',
+      // Owner, 2026-12-29: a period card names its period and dates only; the period's own page counts it.
+      t.check('Modern Age shows only populated fixture periods, without a count on each card',
         JSON.stringify(modernGateway.periods) === JSON.stringify(
-          FIXTURE_MODERN_PERIODS.map(({ key, count }) => ({
-            key,
-            count: `${count} ${count === 1 ? 'Reading List' : 'Reading Lists'}`,
-          })),
+          FIXTURE_MODERN_PERIODS.map(({ key }) => ({ key, count: false })),
         ), JSON.stringify(modernGateway.periods));
       t.check('Modern Age remains a gateway without an aggregate chronology',
         modernGateway.timeline === false, JSON.stringify(modernGateway));
@@ -10033,7 +10057,9 @@ const SCENARIOS = [
       });
       await page.waitForFunction(() => !document.querySelector('#restore-file').disabled && document.querySelector('#restore-report').textContent.length > 0);
       t.check('malformed backup names unchanged reading data and useful next action before technical detail',
-        await page.$eval('#restore-report', (node) => node.textContent.includes('Reading data is unchanged. Choose a reading-data JSON backup'))
+        await page.$eval('#restore-report', (node) => node.querySelector('.notice').textContent === "Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again."
+          && !node.querySelector('details').open && /^Show details/.test(node.querySelector('details').textContent)
+          && node.querySelector('details').textContent.includes('Not valid JSON'))
           && await page.evaluate((raw) => localStorage.getItem('mrt.state.v2') === raw && !document.querySelector('#ask').open, before));
       t.check('malformed backup focuses its enabled field with associated invalid status',
         await page.evaluate(() => document.activeElement.id === 'restore-file'
@@ -18415,7 +18441,10 @@ SCENARIOS.push({
         const info = row.querySelector('.row-info').getBoundingClientRect();
         const style = getComputedStyle(row);
         const available = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
-        if (innerWidth <= 700 && info.width < available - .5) errors.push(`narrow text width ${index}: ${info.width}/${available}`);
+        // From 380px the text sits beside the cover and runs to the row's edge (fourth review, C1).
+        const edge = row.getBoundingClientRect().left + row.clientLeft + row.clientWidth - parseFloat(style.paddingRight);
+        if (innerWidth < 380 && info.width < available - .5) errors.push(`narrow text width ${index}: ${info.width}/${available}`);
+        if (innerWidth >= 380 && innerWidth <= 700 && Math.abs(info.right - edge) > .5) errors.push(`narrow text edge ${index}: ${info.right}/${edge}`);
         for (const el of row.querySelectorAll('.rt, .rm > span, .rnote')) {
           const r = el.getBoundingClientRect();
           // S1: at 620px and below an empty note prompt is not drawn in the row at all.
@@ -23226,7 +23255,7 @@ SCENARIOS.push({
     await pickFile(page, '#restore-file', file);
     await page.waitForFunction(() => document.querySelector('#restore-file').getAttribute('aria-invalid') === 'true');
     t.check('the reading-data restore refuses the complete file with nothing changed',
-      await page.$eval('#restore-report', (node) => node.textContent.includes('Reading data is unchanged'))
+      await page.$eval('#restore-report', (node) => node.textContent.includes("Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again."))
         && JSON.stringify(await savedComplete(page)) === JSON.stringify(settled));
   },
 });
@@ -26038,6 +26067,10 @@ SCENARIOS.push(progressGlance.progressGlance);
 MUTATIONS.push(...progressGlance.progressGlanceMutations);
 const secondReview = await import('./browser-second-review.mjs');
 SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview, secondReview.secondReviewGuides, secondReview.secondReviewCredits, secondReview.readingJourney);
+const thirdReview = await import('./browser-third-review.mjs');
+SCENARIOS.push(thirdReview.thirdReviewCovers, thirdReview.thirdReviewTimeline, thirdReview.thirdReviewWidths, thirdReview.thirdReviewLibrary, thirdReview.thirdReviewControls, thirdReview.thirdReviewCriticBadge);
+const fourthReview = await import('./browser-fourth-review.mjs');
+SCENARIOS.push(fourthReview.fourthReviewControls, fourthReview.fourthReviewUndo, fourthReview.fourthReviewRows, fourthReview.fourthReviewShelf, fourthReview.fourthReviewFixes);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);

@@ -79,7 +79,9 @@ test('Library owns empty, grouped, paged, focused issue presentation', () => {
 
   library.render();
   assert.equal(heading.textContent, 'Everything read');
-  assert.deepEqual(results.children[0].children[2], {
+  // The empty message needs no decorative box beside it: it looked like an unchecked control.
+  assert.equal(results.children[0].children.some((child) => child.props?.class === 'empty-glyph'), false);
+  assert.deepEqual(results.children[0].children[1], {
     kind: 'empty-action',
     action: view.emptyAction,
   });
@@ -208,7 +210,7 @@ test('missing details renders an empty state and pages grouped results', () => {
   });
   library.render();
   assert.equal(heading.textContent, 'Missing details');
-  assert.equal(results.children[0].children[1].props.text, 'All your comics have their details.');
+  assert.equal(results.children[0].children[0].props.text, 'All your comics have their details.');
 
   for (let id = 1; id <= 13; id += 1) {
     state.lists.saved.itemIds.push(id);

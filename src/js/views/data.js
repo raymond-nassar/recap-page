@@ -238,9 +238,34 @@ export function createDataView({
     }
   }
 
+  // A file that is not a backup is refused before anything is written, so reading data is exactly as
+  // it was. Only then does the message say so plainly and give the next step, with the parser's words
+  // under Show details rather than read aloud (fourth review, D1, owner 2026-12-29). Any outcome that
+  // is uncertain or partly saved keeps its own message.
+  const NOT_A_BACKUP = "Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again.";
+  function showRestoreDetails(lines) {
+    const report = elements().restoreFile?.ownerDocument?.getElementById('restore-report');
+    if (!report || !lines.length) return;
+    const doc = report.ownerDocument;
+    const details = doc.createElement('details');
+    details.className = 'field-disclosure';
+    const summary = doc.createElement('summary');
+    summary.textContent = 'Show details';
+    details.append(summary, ...lines.map((line) => {
+      const hint = doc.createElement('p');
+      hint.className = 'rail-hint';
+      hint.textContent = line;
+      return hint;
+    }));
+    report.append(details);
+  }
+
   function reportRestore(res, success) {
     if (res.ok) notify('#restore-report', success, 'ok');
-    else {
+    else if (res.changed === false && res.invalid) {
+      notify('#restore-report', NOT_A_BACKUP, 'error');
+      showRestoreDetails(res.errors);
+    } else {
       const lead = res.changed === null
         ? isIos
           ? 'Restore didn\'t finish, and we can\'t tell what was saved. Keep this app open, download any saved copy, then close and reopen it to check your library.'
@@ -375,7 +400,8 @@ export function createDataView({
         const text = await file.text();
         const checked = inspectBackup?.(text);
         if (checked && !checked.ok) {
-          restoreValidation.fail(`Reading data is unchanged. Choose a reading-data JSON backup from this app and try again. ${checked.errors.join(' ')}`);
+          restoreValidation.fail(NOT_A_BACKUP);
+          showRestoreDetails(checked.errors);
           return;
         }
         const yes = await askConfirm({

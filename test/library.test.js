@@ -514,3 +514,26 @@ test('Library groups personal reading separately and exposes add and missing-det
   assert.match(hub, />Your top-rated comics</);
   assert.equal(formatRoute({ view: 'library-missing' }), '#/library-missing');
 });
+
+// One comic read is "1 comic read", not "1 comics read" (owner, 2026-12-29); other counts keep the
+// plural.
+test('Everything read counts one comic in the singular', () => {
+  const view = libraryView('library-read');
+  const label = (state) => view.summarise(readIssues(state))[0];
+  assert.deepEqual(label(markRead(seeded(), 10)), { figure: 1, label: 'comic read' });
+  assert.deepEqual(label(markRead(markRead(seeded(), 10), 20)), { figure: 2, label: 'comics read' });
+});
+
+// The empty Completed and Library pages keep their message without the decorative square beside it,
+// which looked like an unchecked control. The completion check elsewhere keeps its meaning.
+test('the empty Completed page has no decorative square', () => {
+  const html = read('src/index.html');
+  const empty = html.match(/<div id="completed-empty"[\s\S]*?<\/div>/)[0];
+  assert.doesNotMatch(empty, /empty-glyph/);
+});
+
+// Your ratings' Clear filters is the quiet action beside Apply, not a second filled button (third
+// review).
+test('Your ratings clears its filters with the quiet button style', () => {
+  assert.match(read('src/index.html'), /<button type="button" class="btn btn-g" id="rated-clear">/);
+});

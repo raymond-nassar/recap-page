@@ -132,7 +132,7 @@ test('the Home category cards draw different symbols', () => {
       return { name };
     },
   });
-  for (const category of HOME_CATEGORIES) view.categoryTile({ ...category, count: 1 });
+  for (const category of HOME_CATEGORIES) view.categoryTile({ ...category, count: 1 }, { home: true });
   assert.equal(names.length, HOME_CATEGORIES.length);
   assert.equal(new Set(names).size, HOME_CATEGORIES.length, JSON.stringify(names));
 });
@@ -168,7 +168,7 @@ test('each glyph names one meaning wherever it is drawn, as the icons README rec
   });
   for (const category of [...HOME_CATEGORIES, ...PUBLISHING_CATEGORIES]) {
     route = category.route;
-    view.categoryTile({ ...category, count: 1 });
+    view.categoryTile({ ...category, count: 1 }, { home: HOME_CATEGORIES.includes(category) });
   }
 
   const bySymbol = new Map();

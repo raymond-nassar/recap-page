@@ -367,3 +367,24 @@ test('with nothing rated yet, Browse Reading Lists opens Home at its reading-lis
   const action = find(h.els.results, (n) => n.kind === 'empty-action');
   assert.deepEqual(action?.action, { label: 'Browse Reading Lists', view: 'home', at: 'categories' });
 });
+
+// The rating line under "Luke Cage: Gang War (2023) #1" read "5/5 · Luke Cage: Gang War". An exact
+// repeat of the series is dropped on the shelf and in Your ratings (owner, 2026-12-29); a title that
+// only starts with the same word keeps its series.
+test('a rating line drops a series name the title already repeats exactly, and keeps any other', () => {
+  const h = harness({
+    ratings: { 1: 5, 2: 5 },
+    issues: {
+      1: issue(1, 'Luke Cage: Gang War (2023) #1', { seriesName: 'Luke Cage: Gang War' }),
+      2: issue(2, 'Avengers Annual #1', { seriesName: 'Avengers' }),
+    },
+  });
+  for (const render of ['renderShelf', 'renderBrowser']) {
+    h.view[render]();
+    const root = render === 'renderShelf' ? h.els.shelfList : h.els.results;
+    const meta = (id) => texts(find(root, (n) => n.kind === 'focus' && n.issue.issueId === id).children[1].children[1]);
+    assert.doesNotMatch(meta(1), /Luke Cage: Gang War/, render);
+    assert.match(meta(1), /5\/5/, render);
+    assert.match(meta(2), /Avengers/, render);
+  }
+});

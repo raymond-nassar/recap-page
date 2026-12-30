@@ -14,6 +14,14 @@ const GUIDES_INLINE = 3;
 const plural = (n, one, many) => `${n.toLocaleString()} ${n === 1 ? one : many}`;
 const filterKey = ({ min, q, character, sort }) => JSON.stringify([min, foldName(q), foldName(character), sort]);
 
+// "Luke Cage: Gang War (2023) #1" already names its series, so the line under it shows the rating
+// alone (owner, 2026-12-29). Only an exact repeat is dropped: a title that merely starts with the
+// same word, such as an annual or a subtitle, keeps its series.
+export function repeatsSeries(title, series) {
+  const name = String(title ?? '');
+  return name === series || name.startsWith(`${series} (`) || name.startsWith(`${series} #`);
+}
+
 // The Library's view of individual ratings: a short Top-rated shelf on the hub and a full browser
 // at #/library-rated. Both read saved state on every paint, so a rating changed anywhere, restored
 // from a backup or rolled back after a failed save shows here without a reload. Nothing in this
@@ -72,8 +80,9 @@ export function createRatedComicsView({
     const img = el('img', { class: 'rcov-i', alt: '', loading: 'lazy', decoding: 'async' });
     const fallback = el('div', { class: 'rcov-f cover-fallback', 'aria-hidden': true });
     paintCover(img, fallback, issue, 'portrait_incredible');
+    const series = data.seriesName ? seriesOnly(data.seriesName) : null;
     const meta = [
-      data.seriesName ? seriesOnly(data.seriesName) : null,
+      series && !repeatsSeries(data.title, series) ? series : null,
       data.known ? null : 'Details not saved',
     ].filter(Boolean).join(' \u00b7 ');
     const anchor = issueFocusAnchor(issue, {
