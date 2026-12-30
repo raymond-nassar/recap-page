@@ -27,28 +27,28 @@ Do not turn these routes into one universal command sequence:
 
 | Platform or channel | Authoritative route |
 |---|---|
-| Android build allocation or candidate | [Android release contract](../../../docs/RELEASING.md#android-allocation-and-exact-artifact-contract) and [Android candidate procedure](../../../docs/ANDROID.md#protected-app-bundle-candidates). `docs/RELEASING.md:35-60`; `docs/ANDROID.md:236-243` |
-| Google Play testing or promotion | [Protected Google Play publication](../../../docs/GOOGLE_PLAY_PUBLISHING.md). `docs/RELEASING.md:206-216`; `docs/GOOGLE_PLAY_PUBLISHING.md:1-20` `docs/GOOGLE_PLAY_PUBLISHING.md:244-342` |
-| iOS build allocation, TestFlight export, or upload | [iOS release contract](../../../docs/RELEASING.md#ios-allocation-and-exact-artifact-contract) and [TestFlight procedure](../../../docs/IOS.md#signing-and-internal-testflight). `docs/RELEASING.md:274-303`; `docs/IOS.md:494-503` `docs/IOS.md:535-577` |
+| Android build allocation or candidate | [Android release contract](../../../docs/RELEASING.md#android-allocation-and-exact-artifact-contract) and [Android candidate procedure](../../../docs/ANDROID.md#protected-app-bundle-candidates). `docs/RELEASING.md:35-61`; `docs/ANDROID.md:236-243` |
+| Google Play testing or promotion | [Protected Google Play publication](../../../docs/GOOGLE_PLAY_PUBLISHING.md). `docs/RELEASING.md:207-217`; `docs/GOOGLE_PLAY_PUBLISHING.md:1-20` `docs/GOOGLE_PLAY_PUBLISHING.md:244-342` |
+| iOS build allocation, TestFlight export, or upload | [iOS release contract](../../../docs/RELEASING.md#ios-allocation-and-exact-artifact-contract) and [TestFlight procedure](../../../docs/IOS.md#signing-and-internal-testflight). `docs/RELEASING.md:275-304`; `docs/IOS.md:494-503` `docs/IOS.md:535-577` |
 | Windows portable or MSIX proof | [Windows package proof](../../../docs/MICROSOFT_STORE.md#build-controlled-proof-packages). `docs/MICROSOFT_STORE.md:281-340` |
-| Microsoft Store handoff, submission, or live review | [Store submission handoff](../../../docs/MICROSOFT_STORE_SUBMISSION.md#final-upload-handoff) and [live-review stop points](../../../docs/MICROSOFT_STORE_SUBMISSION.md#live-review-stop-points). `docs/MICROSOFT_STORE_SUBMISSION.md:470-506` `docs/MICROSOFT_STORE_SUBMISSION.md:508-530`; `docs/RELEASING.md:191-199` |
+| Microsoft Store handoff, submission, or live review | [Store submission handoff](../../../docs/MICROSOFT_STORE_SUBMISSION.md#final-upload-handoff) and [live-review stop points](../../../docs/MICROSOFT_STORE_SUBMISSION.md#live-review-stop-points). `docs/MICROSOFT_STORE_SUBMISSION.md:470-506` `docs/MICROSOFT_STORE_SUBMISSION.md:508-530`; `docs/RELEASING.md:192-200` |
 
 Preserve each platform's independent version or artifact ledger, exact-artifact checks, channel,
 and protected approval boundary. A successful build, artifact, upload, or request does not prove
-publication or user availability. `docs/RELEASING.md:242-255`
+publication or user availability. `docs/RELEASING.md:243-256`
 
 ## Preparation boundary
 
 Preparation may identify prerequisites, assemble records, and route the work. It must not handle
 secrets or independently dispatch workflows, approve protected environments, upload, submit,
 publish, merge, or make another externally visible or owner-gated change. Stop and obtain explicit,
-action-specific authorization before any such action. `docs/RELEASING.md:99-102`
-`docs/RELEASING.md:193-199` `docs/RELEASING.md:206-216`;
+action-specific authorization before any such action. `docs/RELEASING.md:100-103`
+`docs/RELEASING.md:194-200` `docs/RELEASING.md:207-217`;
 `docs/IOS.md:535-577`
 
 After an uncertain release, upload, submission, or other mutation, inspect the authoritative
 external state before taking another action. Never retry by guess.
-`docs/RELEASING.md:99-102` `docs/RELEASING.md:327-334`
+`docs/RELEASING.md:100-103` `docs/RELEASING.md:328-335`
 `docs/IOS.md:555-559` `docs/GOOGLE_PLAY_PUBLISHING.md:238`
 `docs/MICROSOFT_STORE_SUBMISSION.md:577-579`
 
