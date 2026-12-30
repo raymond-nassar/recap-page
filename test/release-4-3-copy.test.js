@@ -22,16 +22,19 @@ function field(document, heading) {
 // Windows app window, approved on #1412:
 // https://github.com/raymond-nassar/recap-page/issues/1412#issuecomment-6931922442
 // The What's new field uses the owner's approved 4.7.0 v3 release text from 18 November 2026.
+// The short description, the long description's availability paragraph and the certification notes
+// were replaced for 6.0.0 (#1839), approved as recorded in docs/releases/next-store-and-android-proposal.md
+// under "Owner decisions" for December 28 and 29, 2026.
 const STORE_FIELDS = [
   ['Product name', '9788b641c5da1860151ba10cca83bb529559e65b4a8c92e5ac92d0ccf7bd23c5'],
-  ['Short description', 'c471d668394be0890c520c96053d33b070520e7a96f698130f5f8534b5c84093'],
-  ['Long description', '6a103f50043a41a41f1b946a1e8765fa6a0bcdad9afa1329ec6c70437c2be548'],
+  ['Short description', 'eae72a19acbdc06219ef942a46fbcdecb6de08d58a2fbda5e7015a07d26b06bb'],
+  ['Long description', 'a57f136f2478c7f91b575f511cf5ad2554ce734c12ce414bd8189c57d95c43da'],
   ['Feature fields', '475aa25b03dadf5d3833619a7e3d3aaf6eb8981bdb5e6f359d8d29893696d079'],
   ['Keywords', 'f5f8a40484472e0265ab86eabfae5d76841462dc3d9d80c1561f9728de009aad'],
   ['Customer-facing requirements', '85f33317a5a89642b72f3d046dbb02c284da640a41bb857e5cc6fd6eceee9fc8'],
   ['Personal-information answer and package-data declaration', 'c83391c909b2a0787fe20ef028858d25d9c2fbc3513d377a18ccba7e828be268'],
   ['Restricted-capability explanation', 'cef30f63c959c5298c1cb44dc957279697aef1d6544b09ae9975edbe6c3dbe63'],
-  ['Notes for certification: fixed text', '2a2a85b85490fac9b46c8345d20fc19c9b28ae913a60f433a8f7e78471fe5ed2'],
+  ['Notes for certification: fixed text', 'e79d497a44c75d0776cdea579616ac3882486094a03653c48ca992a6186a0231'],
   ["What's new in this version: proposed exact field", '0d32271f8bb57542b50b7ae52be3a3e20276accf686cf2a5ff696e6a412d1098'],
 ];
 

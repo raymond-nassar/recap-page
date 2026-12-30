@@ -116,8 +116,9 @@ test('the shorter approved Store listing explains the benefit and reading limits
   assert.match(copy, /Follow any Marvel story across series and pick up at your next unread comic/);
   assert.match(copy, /OneDrive is optional and off until you choose it/);
   assert.match(copy, /Comics are not included/);
-  assert.match(copy, /Reading in Marvel Unlimited ends December 7, 2026/);
-  assert.match(copy, /Read opens the Marvel Comics website/);
+  assert.doesNotMatch(copy, /Marvel Unlimited/);
+  assert.match(copy, /choose Open in Marvel app to open it in the Marvel Comics app or your browser/);
+  assert.match(copy, /choose Find on Marvel Comics to open the general Marvel Comics website/);
   assert.match(copy, /Comic Book Herald and Comic Book Reading Orders/);
   assert.match(copy, /unofficial fan companion/);
 });
