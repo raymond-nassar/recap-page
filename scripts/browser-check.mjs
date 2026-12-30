@@ -13103,9 +13103,11 @@ const SCENARIOS = [
       t.check('issue focus stays usable at 320 pixels without horizontal clipping',
         narrow.overflow <= 1 && narrow.targets, JSON.stringify(narrow));
 
-      const fixture = { issueId: 56003, title: 'Find-only fixture #1', findOnly: true, url: null, source: 'curated' };
+      const fixture = { issueId: 990003, title: 'Find-only fixture #1', findOnly: true, url: null, source: 'curated' };
+      // Secret Wars Journal (2015) #4 as a reader saved it before the approved lift: still held.
+      const lifted = { issueId: 52466, title: 'Secret Wars Journal (2015) #4', findOnly: true, url: null, source: 'curated' };
       const blank = createList(createEmptyState(), { name: 'Find-only fixture' });
-      const disposable = addIssuesToList(blank, blank.active, [fixture]).state;
+      const disposable = addIssuesToList(blank, blank.active, [fixture, lifted], { lifts: new Map() }).state;
       await page.evaluate((saved) => localStorage.setItem('mrt.state.v2', JSON.stringify(saved)), disposable);
       await openFresh(page, `/#/issue/${fixture.issueId}?list=${disposable.active}`);
       await page.waitForFunction((title) => document.querySelector('#issue-focus-h')?.textContent.trim() === title,
@@ -13118,6 +13120,18 @@ const SCENARIOS = [
       t.check('a reopened Find-only provider comic offers Find, not an invented issue page',
         actions.find === 'Find on Marvel Comics' && actions.infoHidden && actions.infoHref === null,
         JSON.stringify(actions));
+      await openFresh(page, `/#/issue/${lifted.issueId}?list=${disposable.active}`);
+      await page.waitForFunction((title) => document.querySelector('#issue-focus-h')?.textContent.trim() === title,
+        {}, lifted.title);
+      const liftedActions = await page.evaluate((id) => ({
+        infoHidden: document.querySelector('#btn-issue-info')?.hidden,
+        infoHref: document.querySelector('#btn-issue-info')?.getAttribute('href'),
+        saved: JSON.parse(localStorage.getItem('mrt.state.v2')).issues[id],
+      }), lifted.issueId);
+      t.check('a comic saved held before its approved lift offers its Marvel.com page after start',
+        liftedActions.infoHidden === false && liftedActions.infoHref === 'https://www.marvel.com/comics/issue/52466/'
+          && liftedActions.saved.findOnly === undefined && liftedActions.saved.url === liftedActions.infoHref,
+        JSON.stringify(liftedActions));
       t.check('the issue-focus journeys produce no console or page errors',
         browserErrors.length === 0, browserErrors.join(' / '));
     },

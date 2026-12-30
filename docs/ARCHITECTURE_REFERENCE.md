@@ -105,7 +105,7 @@ but that fallback is for tests and other callers. The app supplies them to keep 
 **Story summaries are not loaded (#1789).** The app once fetched synopsis prose into tab memory on
 request; that loading is removed. A Story summary link opens the comic's page in the Marvel Comics
 app instead, built from the same verified viewer id as **Open in Marvel app**. The refusals that kept prose out of
-durable storage remain: normalization drops it at `src/js/lib/model.js:246-248`, API cache writes
+durable storage remain: normalization drops it at `src/js/lib/model.js:247-249`, API cache writes
 strip it at `src/js/api.js:121`, and the request uses `no-store`.
 
 **Curated authoring is Node-only.** `src/js/lib/curated.js` parses the manifest for
@@ -271,7 +271,7 @@ sequenceDiagram
 
 **The transform is pure; the Store writes.** The shared read action at `src/js/views/reading.js:1473-1491` passes
 a function to the Store. That transform returns new state without side effects at
-`src/js/lib/model.js:871-873`. The write, result, and notification are handled together at
+`src/js/lib/model.js:919-921`. The write, result, and notification are handled together at
 `src/js/storage.js:864-958`.
 
 **The repaint is synchronous.** Before `update` returns, its callback has repainted the result.

@@ -1969,8 +1969,8 @@
     "fp": "2e19500d63dda59d",
     "head": "this.store.update((s) => upsertIssue(s, { ...full, hydrated: true }));"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/lib/model.js:871-873|0": {
-    "anchor": "src/js/lib/model.js:871-873",
+  "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/lib/model.js:919-921|0": {
+    "anchor": "src/js/lib/model.js:919-921",
     "fp": "d3c89ab1f16d81ee",
     "head": "export function toggleRead(state, issueId) {"
   },
@@ -2214,8 +2214,8 @@
     "fp": "ba2f2ef80f02d08a",
     "head": "export class RateLimiter {"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/lib/model.js:246-248|0": {
-    "anchor": "src/js/lib/model.js:246-248",
+  "docs/ARCHITECTURE_REFERENCE.md|the-module-graph-drawn-as-ownership|src/js/lib/model.js:247-249|0": {
+    "anchor": "src/js/lib/model.js:247-249",
     "fp": "bf11f7c2beeb6707",
     "head": "// No `description`. Synopsis prose is the metadata service's, not this project's, and BL-130"
   },
@@ -5984,13 +5984,13 @@
     "fp": "299b58da37a23cf6",
     "head": "export function curatedLedgerSupplements(orderId, ledger, entries) {"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/lib/model.js:273-275|0": {
-    "anchor": "src/js/lib/model.js:273-275",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/lib/model.js:274-276|0": {
+    "anchor": "src/js/lib/model.js:274-276",
     "fp": "9e30991e28d2bcea",
     "head": "...(input.identityEvidenceKind === 'owner-confirmed-identity'"
   },
-  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/lib/model.js:277-281|0": {
-    "anchor": "src/js/lib/model.js:277-281",
+  "docs/DATA_PROVENANCE.md|owner-approved-external-supplement-for-owner-con|src/js/lib/model.js:278-282|0": {
+    "anchor": "src/js/lib/model.js:278-282",
     "fp": "f60bbd514f8b17a7",
     "head": "// as the closed value, so a hand-edited backup cannot make the app credit an unknown source."
   },
@@ -6399,8 +6399,8 @@
     "fp": "2318f8472fc086b9",
     "head": "<fieldset class=\"filters\" id=\"progress-scope\" aria-describedby=\"progress-subject\">"
   },
-  "docs/UX_STUDY.md|job-stories|src/js/lib/model.js:1270-1301|0": {
-    "anchor": "src/js/lib/model.js:1270-1301",
+  "docs/UX_STUDY.md|job-stories|src/js/lib/model.js:1318-1349|0": {
+    "anchor": "src/js/lib/model.js:1318-1349",
     "fp": "ec402d5548694459",
     "head": "export function validateBackup(raw) {"
   },
@@ -6459,8 +6459,8 @@
     "fp": "e4a8a4c444dd83ef",
     "head": "<!-- Shown only when saved data could not be read. Saving stays paused until the"
   },
-  "docs/UX_STUDY.md|step-1-heuristic-evaluation#5|src/js/lib/model.js:1094-1173|0": {
-    "anchor": "src/js/lib/model.js:1094-1173",
+  "docs/UX_STUDY.md|step-1-heuristic-evaluation#5|src/js/lib/model.js:1142-1221|0": {
+    "anchor": "src/js/lib/model.js:1142-1221",
     "fp": "7462a630913f868e",
     "head": "const version = Number(raw.schemaVersion ?? 1);"
   },

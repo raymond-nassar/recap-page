@@ -188,7 +188,7 @@ test('the marvel.com detail page is the fallback when only an issueId is known',
   );
 });
 
-const findOnlyRow = { issueId: 56003, title: 'Find-only fixture #1', findOnly: true, url: null, source: 'curated' };
+const findOnlyRow = { issueId: 990003, title: 'Find-only fixture #1', findOnly: true, url: null, source: 'curated' };
 
 test('a Find-only provider row keeps its key and checkmark without gaining a guessed URL', () => {
   const legacy = { issueId: 52447, title: 'Existing fixture #1', url: null };
@@ -199,7 +199,7 @@ test('a Find-only provider row keeps its key and checkmark without gaining a gue
   for (const saved of [state, migrate(JSON.parse(JSON.stringify(state))), validateBackup(exportBackup(state)).state]) {
     const items = listItems(saved, listId);
     const [row, ordinary] = items;
-    assert.equal(row.issueId, 56003);
+    assert.equal(row.issueId, 990003);
     assert.equal(row.findOnly, true);
     assert.equal(row.url, null);
     assert.equal(row.read, true);
@@ -222,7 +222,7 @@ test('Find-only records refuse guessed links during metadata merges, even if an 
   const listId = state.active;
   state = addIssuesToList(state, listId, [old]).state;
   const oldIssue = state.issues[old.issueId];
-  assert.equal(oldIssue.url, 'https://www.marvel.com/comics/issue/56003/');
+  assert.equal(oldIssue.url, 'https://www.marvel.com/comics/issue/990003/');
   for (const preserveExisting of [false, true]) {
     const revised = addIssuesToList(state, listId, [findOnlyRow], { preserveExisting }).state;
     const issue = revised.issues[old.issueId];

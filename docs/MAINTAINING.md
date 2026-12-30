@@ -2199,6 +2199,14 @@ a vendor run of the Secret Wars guide reproduces the corrected guide rather than
 refuses a checklist that lifts only some of the 25, or lifts one to a different address, so a
 half revert stops the run instead of shipping.
 
+Readers who saved the guide before the lift keep a held copy of each comic. The lift therefore
+also ships one entry per comic in `heldLifts` in `src/data/identityCorrections.js`, with state
+`lifted` and the plan's digest. At start, restore and cloud Load, those saved comics gain the
+address and lose the hold, and merges keep them lifted; nothing else they hold changes. To put a
+hold back later, change the entry's state to `held` and ship the guide held. Never delete the
+entry, because a deleted entry leaves readers' lifted copies linked. The identity reconciliation
+tests refuse a table that disagrees with the approved plan or with any shipped guide.
+
 Re-vendoring any of the other guides rebuilds its payload from the source packet and reverts the
 correction without warning. After a re-vendor, reapply the route to the reviewed pre-image.
 `test/published-corrections.test.js` compares each shipped guide with the route's output, so it

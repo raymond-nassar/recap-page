@@ -3231,12 +3231,12 @@ holds a supplemented curated ledger row's item to the same rule (`test/modern-ti
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
-provider record after import and reload (`src/js/lib/model.js:273-275`,
+provider record after import and reload (`src/js/lib/model.js:274-276`,
 `src/js/views/reading.js:74-77`, `src/js/views/reading.js:88-99`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
-comment stay in the repository evidence (`src/js/lib/model.js:277-281`). These additive markers do
+comment stay in the repository evidence (`src/js/lib/model.js:278-282`). These additive markers do
 not change saved-data version 4;
 existing saves need no migration, and older builds may discard the markers without changing reading
 progress or issue identity.
@@ -4446,7 +4446,9 @@ published correction bound to the owner's table of their Marvel.com issue addres
 comic keeps its identity, title, position and saved progress and gains only that address, and then
 its exact viewer from the same credited offline export. The SHA-256 of their sorted
 `[issueId, viewer]` pairs is `52b311eb74647d77f8f501f2af82e652e395fa7c66f689beaa435103d4a9aa5b`.
-No Marvel page or provider was contacted. Eight explicitly identified reader records are separate
+No Marvel page or provider was contacted. A reader who saved the guide before the lift gets the
+same addresses on the next start, restore or cloud Load, with read marks, notes and order
+unchanged. Eight explicitly identified reader records are separate
 from the 189 ordinary matches.
 
 The Secret Wars book view includes a non-counting reference under Future Imperfect to Secret Wars:
