@@ -1524,6 +1524,9 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
   padding: var(--space-2) var(--space-3); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-md); }
 .cloud-copy > span { flex: 1 1 14rem; }
 #cloud-discovery-list > .btn { margin-top: var(--space-4); }
+/* Open, the list of backups ended directly against the buttons below it; closed, nothing changes
+   (fourth review). */
+#cloud-discovery[open] + #cloud-backup-actions { margin-block-start: var(--space-5); }
 #cloud-sync-review { overflow-wrap: anywhere; }
 /* A settings row. The header and its one line description sit in the text column, and the control
    that changes the setting is pinned to the right of the card rather than stacked underneath it,
@@ -1559,6 +1562,9 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .setting-more[open] > summary::before { transform: rotate(90deg); }
 .setting-more > summary:hover { color: var(--text); }
 .setting-more > p { margin: var(--space-3) 0 0; max-width: 62ch; }
+/* About this list, in Reading List and Preview, and How counts work were 26px rows beside 44px
+   actions. Their summary is now a 48px box with the same type (fourth review). */
+:is(#order-desc, #preview-about, #progress-method) > summary { min-height: var(--target-touch); }
 
 @media (max-width: 720px) {
   .setting { padding-right: var(--space-6); }
@@ -1569,7 +1575,8 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
    Fluent switch is: the track, then its label beside it, with no outline around the pair. The pill
    outline this replaced left "Show cover art" touching its border and wrapped longer labels inside
    it (UX-23). The label still wraps the input, so the whole line remains the target. */
-.setting-ctl.checkbox { padding: var(--space-2) 0; gap: var(--space-4); min-height: var(--target-min); }
+/* The label, not the track, is what grows to the 44px its neighbors' buttons have (fourth review). */
+.setting-ctl.checkbox { padding: var(--space-2) 0; gap: var(--space-4); min-height: var(--target); }
 .setting-ctl.checkbox:hover { color: var(--text); }
 .setting-ctl.checkbox > input[type="checkbox"] {
   appearance: none; margin: 0; flex: none; cursor: pointer;
@@ -1659,6 +1666,9 @@ input[type="file"]::file-selector-button:hover { background: rgb(var(--tint-base
    `0 1.1rem`, where the old scoped selector out-ranked that at 0,2,0. None exists, and
    the guard is deliberately not written speculatively. */
 .field-row { display: flex; gap: var(--space-4); align-items: center; flex-wrap: wrap; }
+/* A series or creator result count kept wrapping its information button onto a line of its own;
+   in these two headers the count wraps instead and the button stays beside it (fourth review). */
+:is(#series-results, #creator-results) > .field-row:first-child { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
 /* One kept copy. Its own rule rather than `.result` because the two describe different things and
    the wrapping differs: a copy carries a date and a size that must stay together when the actions
    drop below them on a narrow window, which `.result`'s single flex line does not do. Colours are
@@ -1770,7 +1780,9 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
    shortening the line box instead moved the ordinary painted glyph by about 0.6 pixels. */
 .action-disclosure > summary::after { --disclosure-chevron-bearing: max(0px, calc(1lh - var(--space-9))); content: "›"; content: "›" / ""; margin-left: auto; font-size: var(--t-body-lg); margin-right: var(--disclosure-chevron-bearing); }
 .action-disclosure[open] > summary::after { transform: rotate(90deg); }
-.progress-method { margin: 0 0 var(--space-6); }
+.progress-method { margin: 0 0 var(--space-5); }
+/* The two reading-history troubleshooting actions were 32px tall; they keep the full target. */
+#btn-copy-history, #btn-retry-history { min-height: var(--target); }
 .library-sort {
   margin: 0 0 var(--space-5); color: var(--muted); font-size: var(--t-caption); font-weight: 600;
 }
@@ -3814,6 +3826,14 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* Character spotlights' Sort, Show and Category captions each sit on the same row as their
    dropdown, as the floated legends of the old pill rows did (UX-14, #830). */
 .spotlight-controls .filter-select, #spotlights-filters .filter-select { grid-template-columns: auto minmax(0, 20rem); align-items: center; }
+/* On a phone their own caption widths staggered the three dropdowns at x=45, 52 and 72. Each now
+   spans its row over a shared 4rem caption column, so they start and end together; a caption that
+   grows with the reader's text widens its own row rather than being squeezed (fourth review). */
+@media (max-width: 620px) {
+  .spotlight-controls .filter-select, #spotlights-filters .filter-select {
+    width: 100%; grid-template-columns: minmax(4rem, max-content) minmax(0, 1fr);
+  }
+}
 /* The clear button sits inside the field's right edge. The field reserves room for it so typed
    text never runs underneath, and the button keeps the full pointer target even though its mark
    is small. */

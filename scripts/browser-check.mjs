@@ -25783,6 +25783,8 @@ const secondReview = await import('./browser-second-review.mjs');
 SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearch, secondReview.secondReviewPreview, secondReview.secondReviewGuides, secondReview.secondReviewCredits, secondReview.readingJourney);
 const thirdReview = await import('./browser-third-review.mjs');
 SCENARIOS.push(thirdReview.thirdReviewCovers, thirdReview.thirdReviewTimeline, thirdReview.thirdReviewWidths, thirdReview.thirdReviewLibrary, thirdReview.thirdReviewControls, thirdReview.thirdReviewCriticBadge);
+const fourthReview = await import('./browser-fourth-review.mjs');
+SCENARIOS.push(fourthReview.fourthReviewControls);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);

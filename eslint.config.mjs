@@ -208,6 +208,7 @@ export default [
       'scripts/browser-progress-glance.mjs',
       'scripts/browser-second-review.mjs',
       'scripts/browser-third-review.mjs',
+      'scripts/browser-fourth-review.mjs',
       'scripts/browser-axe.mjs',
       'scripts/lib/painted-contrast.mjs',
       'scripts/lib/dialog-shell.mjs',
