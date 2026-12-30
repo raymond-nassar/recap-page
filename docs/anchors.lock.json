@@ -2126,7 +2126,7 @@
   },
   "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4507-4893|0": {
     "anchor": "src/js/main.js:4507-4893",
-    "fp": "805a4ae104d8c43f",
+    "fp": "8d29f0ddc684095e",
     "head": "const catalogPresentation = createCatalogPresentation({"
   },
   "docs/ARCHITECTURE_REFERENCE.md|reading-paths-are-a-catalog-projection|src/js/main.js:4748-4757|0": {

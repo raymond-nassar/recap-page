@@ -1,16 +1,27 @@
 import { isExactGuideComic, otherGuidesForComic } from '../lib/guideDiscovery.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 
-export function createOtherGuides({ el, root, loadIndex, loadCatalog, isSaved, openPreview, browseHref }) {
-  const summary = root.querySelector('summary');
-  const status = root.querySelector('[role="status"]');
-  const results = root.querySelector('.other-guide-results');
+export function createOtherGuides({ el, getRoot, loadIndex, loadCatalog, isSaved, openPreview, browseHref }) {
+  let root;
+  let summary;
+  let status;
+  let results;
   let session = null;
   let request = null;
 
   function show(comic, currentGuideId) {
+    const exact = isExactGuideComic(comic);
+    if (!root) {
+      if (!exact) return;
+      root = getRoot();
+      if (!root) return;
+      summary = root.querySelector('summary');
+      status = root.querySelector('[role="status"]');
+      results = root.querySelector('.other-guide-results');
+      root.addEventListener('toggle', onToggle);
+    }
     request = null;
-    session = isExactGuideComic(comic) ? { comic, currentGuideId } : null;
+    session = exact ? { comic, currentGuideId } : null;
     root.open = false;
     root.hidden = !session;
     status.textContent = '';
@@ -68,13 +79,13 @@ export function createOtherGuides({ el, root, loadIndex, loadCatalog, isSaved, o
     }
   }
 
-  root.addEventListener('toggle', () => {
+  function onToggle() {
     if (!root.open) {
       request = null;
       return;
     }
     void load();
-  });
+  }
 
   return {
     show,

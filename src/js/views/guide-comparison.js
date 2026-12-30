@@ -8,18 +8,37 @@ function comicCount(count) {
   return count === 1 ? '1 comic' : `${count} comics`;
 }
 
-export function createGuideComparison({ el, root, dialog, loadCatalog, loadOrder, getState }) {
-  const intro = root.querySelector('.guide-compare-intro');
-  const search = root.querySelector('input');
-  const choices = root.querySelector('.guide-compare-choices');
-  const searchStatus = root.querySelector('.guide-compare-search-status');
-  const status = root.querySelector('[role="status"]:not(.guide-compare-search-status)');
-  const actions = root.querySelector('.guide-compare-actions');
-  const result = root.querySelector('.guide-compare-result');
+export function createGuideComparison({ el, getRoot, getDialog, loadCatalog, loadOrder, getState }) {
+  let root;
+  let dialog;
+  let intro;
+  let search;
+  let choices;
+  let searchStatus;
+  let status;
+  let actions;
+  let result;
   let session = null;
   let pending = null;
 
   function set(list, getOrder) {
+    if (!root) {
+      if (!list) return;
+      const host = getRoot();
+      const modal = getDialog();
+      if (!host || !modal) return;
+      root = host;
+      dialog = modal;
+      intro = root.querySelector('.guide-compare-intro');
+      search = root.querySelector('input');
+      choices = root.querySelector('.guide-compare-choices');
+      searchStatus = root.querySelector('.guide-compare-search-status');
+      status = root.querySelector('[role="status"]:not(.guide-compare-search-status)');
+      actions = root.querySelector('.guide-compare-actions');
+      result = root.querySelector('.guide-compare-result');
+      search.addEventListener('input', renderChoices);
+      root.addEventListener('toggle', onToggle);
+    }
     pending?.abort();
     pending = null;
     session = list ? { list, getOrder, catalog: null, result: null } : null;
@@ -224,8 +243,7 @@ export function createGuideComparison({ el, root, dialog, loadCatalog, loadOrder
     }
   }
 
-  search.addEventListener('input', renderChoices);
-  root.addEventListener('toggle', () => {
+  function onToggle() {
     if (root.open) {
       void show();
     } else if (pending) {
@@ -233,6 +251,6 @@ export function createGuideComparison({ el, root, dialog, loadCatalog, loadOrder
       pending = null;
       status.textContent = '';
     }
-  });
+  }
   return { set };
 }

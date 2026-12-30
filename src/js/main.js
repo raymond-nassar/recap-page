@@ -4227,7 +4227,7 @@ const issueRatingView = createIssueRatingView({
 const ratedGuideIndex = createRatedGuideIndexLoader();
 const otherGuides = createOtherGuides({
   el,
-  root: $('#issue-other-guides'),
+  getRoot: () => globalThis.document?.querySelector('#issue-other-guides'),
   loadIndex: ratedGuideIndex.load,
   loadCatalog,
   isSaved: (guide) => Boolean(listForCatalogId(store.state, guide.id)),
@@ -4794,8 +4794,8 @@ const previewView = createPreviewView({
   captureFocus,
   comparison: createGuideComparison({
     el,
-    root: $('#preview-compare'),
-    dialog: $('#preview'),
+    getRoot: () => globalThis.document?.querySelector('#preview-compare'),
+    getDialog: () => globalThis.document?.querySelector('#preview'),
     loadCatalog,
     loadOrder: loadBundledOrder,
     getState: () => store.state,
