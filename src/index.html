@@ -634,6 +634,11 @@
                   <dl class="facts" id="issue-focus-facts"></dl>
                   <div id="issue-focus-universes" hidden></div>
                   <p class="issue-focus-note" id="issue-focus-note" hidden></p>
+                  <details class="setting-more guide-discovery" id="issue-other-guides" hidden>
+                    <summary>Other guides with this comic</summary>
+                    <p role="status"></p>
+                    <div class="other-guide-results"></div>
+                  </details>
                   <div class="cta">
                     <a class="btn btn-link" id="btn-issue-info" target="_blank" rel="noopener noreferrer">
                       View on marvel.com <svg class="gi list-visit-glyph" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#external"/></svg>
@@ -1711,6 +1716,19 @@
            wraps to two lines in a card column. This dialog is full width, and it is the surface a
            reader opens once they have already decided they are interested in the story. -->
       <div id="preview-paths"></div>
+      <details class="setting-more guide-discovery" id="preview-compare" hidden>
+        <summary>Compare with another guide</summary>
+        <div class="guide-compare-intro" hidden>
+          <p>Compare the comics in these guides before you choose one.</p>
+          <label for="preview-guide-search">Find a guide by name</label>
+          <input type="search" id="preview-guide-search" autocomplete="off">
+        </div>
+        <div class="guide-compare-choices"></div>
+        <p class="guide-compare-search-status" role="status"></p>
+        <p role="status"></p>
+        <div class="guide-compare-actions"></div>
+        <div class="guide-compare-result"></div>
+      </details>
       <div id="preview-body"></div>
       <!-- Adding an order can fail while this dialog is still open. A modal puts the rest
            of the page in another layer, inert and behind the backdrop, so the pane the
