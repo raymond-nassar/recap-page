@@ -18184,7 +18184,10 @@ SCENARIOS.push({
         const info = row.querySelector('.row-info').getBoundingClientRect();
         const style = getComputedStyle(row);
         const available = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
-        if (innerWidth <= 700 && info.width < available - .5) errors.push(`narrow text width ${index}: ${info.width}/${available}`);
+        // From 380px the text sits beside the cover and runs to the row's edge (fourth review, C1).
+        const edge = row.getBoundingClientRect().left + row.clientLeft + row.clientWidth - parseFloat(style.paddingRight);
+        if (innerWidth < 380 && info.width < available - .5) errors.push(`narrow text width ${index}: ${info.width}/${available}`);
+        if (innerWidth >= 380 && innerWidth <= 700 && Math.abs(info.right - edge) > .5) errors.push(`narrow text edge ${index}: ${info.right}/${edge}`);
         for (const el of row.querySelectorAll('.rt, .rm > span, .rnote')) {
           const r = el.getBoundingClientRect();
           // S1: at 620px and below an empty note prompt is not drawn in the row at all.
@@ -25786,7 +25789,7 @@ SCENARIOS.push(secondReview.secondReviewProgress, secondReview.secondReviewSearc
 const thirdReview = await import('./browser-third-review.mjs');
 SCENARIOS.push(thirdReview.thirdReviewCovers, thirdReview.thirdReviewTimeline, thirdReview.thirdReviewWidths, thirdReview.thirdReviewLibrary, thirdReview.thirdReviewControls, thirdReview.thirdReviewCriticBadge);
 const fourthReview = await import('./browser-fourth-review.mjs');
-SCENARIOS.push(fourthReview.fourthReviewControls, fourthReview.fourthReviewUndo);
+SCENARIOS.push(fourthReview.fourthReviewControls, fourthReview.fourthReviewUndo, fourthReview.fourthReviewRows);
 SCENARIOS.push((await import('./browser-app-window-invitation.mjs')).appWindowInvitation);
 MUTATIONS.push(...(await import('./browser-app-window-invitation.mjs')).appWindowInvitationMutations);
 SCENARIOS.push((await import('./browser-startup-consent.mjs')).startupConsent);

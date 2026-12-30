@@ -3431,6 +3431,12 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
     top: calc(50% - 4px - var(--stroke-2)); left: calc(var(--timeline-axis) + 1px - 4px - var(--stroke-2));
   }
 }
+/* C1 (fourth review): from 380px a phone row has room for its title beside the checkbox and cover,
+   which saves about a quarter of a long list's length. Actions still take the full width below, so
+   the open menu is never squeezed, and narrower phones keep the stacked rows above. */
+@media (min-width: 380px) and (max-width: 700px) {
+  .row-info { grid-column: 3 / -1; }
+}
 /* On a phone a guide card spent a full row on its cover and left the space beside it empty, so its
    title started 150px below the cover's top. The title and credit now sit beside the cover whenever
    12rem, and 12em at the reader's text size, remain for them; otherwise the stack above stays

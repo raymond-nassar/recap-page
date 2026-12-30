@@ -156,3 +156,51 @@ export const fourthReviewUndo = {
     }
   },
 };
+
+// C1. From 380px a phone reading-list row puts its title beside the checkbox and cover, with the
+// actions across the full width below so the open menu keeps its room; narrower phones stay stacked.
+export const fourthReviewRows = {
+  id: 'fourth-review-rows',
+  title: 'Phone reading-list rows put the title beside the cover from 380px and keep the full-width actions',
+  async run(page, t) {
+    try {
+      for (const [width, theme] of [[393, 'light'], [393, 'dark'], [393, 'forced'], [380, 'light'], [379, 'light'], [700, 'light']]) {
+        const done = await prepare(page, { width, theme, route: 'read/fourth-c5', state: readState() });
+        await page.waitForSelector('#view-read:not([hidden]) #btn-hero-done', { visible: true, timeout: 15000 });
+        await page.evaluate(() => document.querySelector('#full > summary').click());
+        await page.waitForSelector('#rows .row', { visible: true, timeout: 15000 });
+        await frames(page);
+        const measure = () => page.evaluate(() => {
+          const row = document.querySelector('#rows .row');
+          const box = row.getBoundingClientRect();
+          const cover = row.querySelector('.thumb').getBoundingClientRect();
+          const info = row.querySelector('.row-info').getBoundingClientRect();
+          const actions = row.querySelector('.row-actions').getBoundingClientRect();
+          const panel = row.querySelector('.row-actions > .ract')?.getBoundingClientRect();
+          const inner = box.width - row.clientLeft * 2 - parseFloat(getComputedStyle(row).paddingLeft) * 2;
+          return {
+            coverRight: cover.right, coverTop: cover.top, coverBottom: cover.bottom, info: [info.left, info.top, info.bottom],
+            actions: [actions.width, actions.top], inner, panel: panel && panel.width, overflow: document.documentElement.scrollWidth - innerWidth,
+          };
+        });
+        const m = await measure();
+        const beside = m.info[0] >= m.coverRight && m.info[1] < m.coverBottom;
+        if (width >= 380) {
+          t.check(`${width}px ${theme}: the title sits beside the cover`, beside, JSON.stringify(m));
+        } else {
+          t.check(`${width}px: narrower phones keep the title below the cover`, !beside && m.info[1] >= m.coverBottom, JSON.stringify(m));
+        }
+        t.check(`${width}px ${theme}: the actions take the row's full width below the title`,
+          Math.abs(m.actions[0] - m.inner) <= 1 && m.actions[1] >= m.info[2] - 1 && m.overflow <= 0, JSON.stringify(m));
+        await page.evaluate(() => document.querySelector('#rows .row .row-actions-toggle').click());
+        await frames(page);
+        const open = await measure();
+        t.check(`${width}px ${theme}: the open menu keeps the row's full width`,
+          open.panel >= Math.min(open.inner, 36 * 16) - 1 && open.overflow <= 0, JSON.stringify(open));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
