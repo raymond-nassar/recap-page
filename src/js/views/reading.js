@@ -169,6 +169,10 @@ export function createReadingView({
   onMarkAllRead = () => {},
   openIssueFocus,
   paintCover,
+  paintCreditedCover = (img, fb, credit, issue, variant) => {
+    paintCover(img, fb, issue, variant);
+    return coverUrl(issue, variant);
+  },
   paintHeroBackground,
   preservingFocus,
   rateIssue = () => false,
@@ -798,6 +802,8 @@ export function createReadingView({
     // renderShelf's call, or an empty "0 comics" heading returns under the last comic (#1243).
     if (!issue) $('#shelf-sec').hidden = true;
     if (!issue) {
+      const heroCredit = $('#hero-cover-credit');
+      if (heroCredit) heroCredit.hidden = true;
       paintHeroLinks(null, id);
       refreshHeroReader(null);
       resetHeroDetails();
@@ -810,8 +816,8 @@ export function createReadingView({
 
     // #1061: the cover now shows up to 320px wide, past the 300px portrait_uncanny image, so it asks for
     // the 500px detail image the blurred backdrop below already loads, one request instead of two.
-    paintCover($('#hero-img'), $('#hero-fb'), issue, 'detail');
-    $('#hero-img').alt = coverUrl(issue, 'detail') ? `Cover of ${issue.title}` : '';
+    const heroCover = paintCreditedCover($('#hero-img'), $('#hero-fb'), $('#hero-cover-credit'), issue, 'detail');
+    $('#hero-img').alt = heroCover ? `Cover of ${issue.title}` : '';
     $('#hero-fs').textContent = seriesOnly(issue.seriesName);
     $('#hero-fn').textContent = issue.number ? `#${issue.number}` : '';
 

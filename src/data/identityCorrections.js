@@ -72,3 +72,42 @@ export const identityCorrections = Object.freeze([
   // position 369, so the placeholder there becomes that viewer-only comic under the reviewed gap delta.
   {"catalogId":"namor-sub-mariner-reading-order","from":-1704765415,"to":-8000000000036975,"appViewer":"36975","title":"Marvel Graphic Novel (1982) #27","legacyTitle":"Marvel Graphic Novel (1982) #27","evidence":{"sourcePosition":369,"payloadIndex":365,"serviceEvidenceSha256":"52f10b65ee93d840c72e1a0193bb8b1a898864e40783b293a097d78ca4d22813","gapDeltaPlanDigest":"b75c4ee12ce5fe567c45f6f19674fc3e913405fbdc069adeec249649f200b666"}},
 ]);
+
+// Find-only holds that an approved published correction decided, one entry per comic, so a reader
+// who saved a guide before the decision sees the same comic the guide now ships. 'lifted' gives the
+// saved comic the entry's address and drops the hold; 'held' puts a hold back. Only these entries
+// change a saved hold: an ordinary metadata refresh carries an address synthesized from the same
+// key, so it can never lift one. src/js/lib/model.js validates the whole table, and any fault
+// applies none of it. A decision is replaced in place, never removed, so a later 'held' reaches
+// copies that were already lifted.
+//
+// Entry shape: { catalogId, issueId, url, title, planDigest, state }. The 25 Secret Wars (2015)
+// entries are the lift-hold operations of the approved plan in
+// scripts/data/cbh-source-ledgers/secret-wars-2015-event-tie-ins-published-correction-v1/.
+export const heldLifts = Object.freeze([
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51403,"url":"https://www.marvel.com/comics/issue/51403/","title":"Armor Wars (2015) #1","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51405,"url":"https://www.marvel.com/comics/issue/51405/","title":"Armor Wars (2015) #2","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51406,"url":"https://www.marvel.com/comics/issue/51406/","title":"Armor Wars (2015) #3","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51407,"url":"https://www.marvel.com/comics/issue/51407/","title":"Armor Wars (2015) #4","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51408,"url":"https://www.marvel.com/comics/issue/51408/","title":"Armor Wars (2015) #5","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51855,"url":"https://www.marvel.com/comics/issue/51855/","title":"Ghost Racers (2015) #1","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51856,"url":"https://www.marvel.com/comics/issue/51856/","title":"Ghost Racers (2015) #2","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51857,"url":"https://www.marvel.com/comics/issue/51857/","title":"Ghost Racers (2015) #3","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":51858,"url":"https://www.marvel.com/comics/issue/51858/","title":"Ghost Racers (2015) #4","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52466,"url":"https://www.marvel.com/comics/issue/52466/","title":"Secret Wars Journal (2015) #4","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52467,"url":"https://www.marvel.com/comics/issue/52467/","title":"Secret Wars Journal (2015) #5","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52964,"url":"https://www.marvel.com/comics/issue/52964/","title":"X-Tinction Agenda (2015) #1","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52965,"url":"https://www.marvel.com/comics/issue/52965/","title":"X-Tinction Agenda (2015) #2","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52966,"url":"https://www.marvel.com/comics/issue/52966/","title":"X-Tinction Agenda (2015) #3","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52967,"url":"https://www.marvel.com/comics/issue/52967/","title":"X-Tinction Agenda (2015) #4","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52977,"url":"https://www.marvel.com/comics/issue/52977/","title":"Giant-Size Little Marvel: AVX (2015) #1","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52978,"url":"https://www.marvel.com/comics/issue/52978/","title":"Giant-Size Little Marvel: AVX (2015) #2","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52979,"url":"https://www.marvel.com/comics/issue/52979/","title":"Giant-Size Little Marvel: AVX (2015) #3","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":52980,"url":"https://www.marvel.com/comics/issue/52980/","title":"Giant-Size Little Marvel: AVX (2015) #4","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":53633,"url":"https://www.marvel.com/comics/issue/53633/","title":"Korvac Saga (2015) #2","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":53634,"url":"https://www.marvel.com/comics/issue/53634/","title":"Korvac Saga (2015) #3","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":53635,"url":"https://www.marvel.com/comics/issue/53635/","title":"Korvac Saga (2015) #4","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":56003,"url":"https://www.marvel.com/comics/issue/56003/","title":"Secret Wars Journal (2015) #1","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":56306,"url":"https://www.marvel.com/comics/issue/56306/","title":"Secret Wars Journal (2015) #2","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+  {"catalogId":"secret-wars-2015-event-tie-ins","issueId":56326,"url":"https://www.marvel.com/comics/issue/56326/","title":"Secret Wars Journal (2015) #3","planDigest":"734a3c3f4103b5fd22c99965167a7f0072c169a416aa9d3f2683838db2735dde","state":"lifted"},
+]);

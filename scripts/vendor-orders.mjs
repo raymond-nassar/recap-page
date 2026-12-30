@@ -163,7 +163,13 @@ async function loadAllOwnerMappings() {
 // identity, it must be this order's approved mapping with an intact digest and a relationship
 // approval bound to that same digest and packet, and every listed row must match exactly one
 // URL-less line whose parsed title equals the authored one at its source occurrence.
-export function restoreFindOnlyEntries(orderId, parsedOrder, mapping) {
+//
+// An approved published correction can lift a hold (`lifts`, issue id to address, from the route
+// table only an approved plan unlocks). The reviewed mapping still lists that position, so the
+// restorer accepts it as the exact linked line the correction wrote, and only then: every comic the
+// table names must be lifted to precisely its address, so a vendor run reproduces the corrected
+// guide rather than refusing it, and a half-reverted checklist is refused rather than mixed.
+export function restoreFindOnlyEntries(orderId, parsedOrder, mapping, lifts = null) {
   const findOnly = mapping ? assertFindOnlySourcePositions(mapping) : [];
   if (findOnly.length === 0) return parsedOrder;
   assertApprovedFindOnlyMapping(orderId, mapping);
@@ -171,6 +177,27 @@ export function restoreFindOnlyEntries(orderId, parsedOrder, mapping) {
   const restored = [];
   const remaining = [];
   const listed = new Set(findOnly.map(String));
+  let entries = parsedOrder.entries;
+  if (lifts) {
+    const liftedKeys = new Set();
+    entries = parsedOrder.entries.map((entry) => {
+      if (!listed.has(entry.sourceKey)) return entry;
+      const row = rows.get(Number(entry.sourceKey));
+      if (!lifts.has(row.selectedIssueId) || entry.issueId !== row.selectedIssueId
+        || entry.url !== lifts.get(row.selectedIssueId) || entry.title !== findOnlyChecklistTitle(row)
+        || liftedKeys.has(entry.sourceKey)) {
+        throw new Error(`${orderId}: lifted source occurrence ${entry.sourceKey} differs from its approved correction`);
+      }
+      liftedKeys.add(entry.sourceKey);
+      return { ...entry, heldLift: true };
+    });
+    const unlifted = findOnly.filter((position) => lifts.has(rows.get(position).selectedIssueId)
+      && !liftedKeys.has(String(position)));
+    if (unlifted.length || liftedKeys.size !== lifts.size) {
+      throw new Error(`${orderId}: source occurrences ${unlifted.join(', ')} are not lifted as its approved correction requires`);
+    }
+    for (const key of liftedKeys) listed.delete(key);
+  }
   for (const entry of parsedOrder.unresolved) {
     if (!listed.has(entry.sourceKey)) {
       remaining.push(entry);
@@ -186,13 +213,14 @@ export function restoreFindOnlyEntries(orderId, parsedOrder, mapping) {
       index: entry.index, section: entry.section, sourceKey: entry.sourceKey,
     });
   }
-  const missing = findOnly.filter((position) => !restored.some((item) => item.sourceKey === String(position)));
+  const missing = findOnly.filter((position) => listed.has(String(position))
+    && !restored.some((item) => item.sourceKey === String(position)));
   if (missing.length) {
     throw new Error(`${orderId}: Find-only source occurrences ${missing.join(', ')} are not plain checklist lines`);
   }
   return {
     ...parsedOrder,
-    entries: [...parsedOrder.entries, ...restored].sort((a, b) => a.index - b.index),
+    entries: [...entries, ...restored].sort((a, b) => a.index - b.index),
     unresolved: remaining,
   };
 }
@@ -504,7 +532,9 @@ export function vendorIssueItem(entry, detail, {
     issueId: entry.issueId,
     title: reconcileIssueTitleNumber(metadataTitle, metadataNumber, number),
     number,
-    url: entry.findOnly === true ? null : (detail.detailUrl ?? entry.url),
+    // A lifted hold keeps the address the owner supplied and the approved correction pinned, so a
+    // vendor run reproduces the corrected guide instead of swapping in the provider's page address.
+    url: entry.findOnly === true ? null : (entry.heldLift === true ? entry.url : (detail.detailUrl ?? entry.url)),
     ...(entry.findOnly === true ? { findOnly: true } : {}),
     seriesId: detail.seriesId ?? null,
     seriesName: detail.seriesName == null ? null : cleanText(detail.seriesName),
@@ -626,13 +656,16 @@ export function hostDividersEntry(order, payload) {
   return record;
 }
 
-async function parseSourceOrder(order) {
+export async function parseSourceOrder(order) {
   const md = await loadOrderText(order);
   const mapping = await loadCbhMapping(order);
+  // Loaded here rather than at the top: the correction route imports this module.
+  const { approvedHeldLifts } = await import('./lib/published-corrections.mjs');
   const parsedOrder = restoreFindOnlyEntries(
     order.id,
     legacyIdentityChecked(order.id, parseChecklist(md, { legacyIdentityKeys: true })),
     mapping,
+    approvedHeldLifts(order.id, ROOT),
   );
   return { parsedOrder, mapping };
 }

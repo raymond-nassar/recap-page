@@ -105,10 +105,11 @@ function writeFixture(rootPath) {
   const orders = path.join(data, 'orders');
   mkdirSync(orders, { recursive: true });
   cpSync(path.join(root, 'src', 'data', 'universeCatalog.js'), path.join(data, 'universeCatalog.js'));
-  // The catalog's Library links category reads the build-time link coverage (#1333).
+  // The catalog's Library links category reads the build-time link coverage (#1333), and the
+  // model reads the approved hold lifts.
   for (const name of [
     'collectedEditionCatalog.js', 'collectedEditionEvidence.js', 'eventReadingOrders.js',
-    'marvelComicsAppLinks.js', 'marvelComicsAppMuIssues.js',
+    'identityCorrections.js', 'marvelComicsAppLinks.js', 'marvelComicsAppMuIssues.js',
   ]) {
     cpSync(path.join(root, 'src', 'data', name), path.join(data, name));
   }

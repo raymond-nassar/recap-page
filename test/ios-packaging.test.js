@@ -523,7 +523,8 @@ test('the iOS manifest lists every bundled file once with its exact digest', asy
   for (const name of ['data/collectedEditionCatalog.js', 'data/collectedEditionEvidence.js',
     'js/lib/collectedEditions.js', 'js/views/shared/collected-editions.js',
     'data/universeCatalog.js', 'js/lib/universeSchema.js', 'js/lib/universes.js',
-    'data/marvelComicsAppLinks.js', 'data/marvelComicsAppMuIssues.js', 'js/lib/marvelComicsApp.js', 'js/lib/marvelComicsAppUrl.js']) {
+    'data/marvelComicsAppLinks.js', 'data/marvelComicsAppMuIssues.js', 'js/lib/marvelComicsApp.js', 'js/lib/marvelComicsAppUrl.js',
+    'data/comicVineCovers.js', 'js/lib/comicVineCover.js']) {
     assert.ok(listed.includes(name), name);
     assert.deepEqual(await readFile(join(output, name)), await readFile(new URL(`../src/${name}`, import.meta.url)), name);
   }
@@ -814,6 +815,11 @@ test('iOS About states private app storage, device backups and what the requests
   const readSentence = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
   assert.equal(requestText.split(readSentence).length - 1, 1, 'the approved Read sentence appears exactly once');
   assert.doesNotMatch(requestText.replace(readSentence, ''), /Android|OneDrive|Microsoft|browser|cloud backup/i);
+  // #1862: the owner removed the Comic Vine browser-recognition clause from the apps on 2026-12-29.
+  const flatPage = page.replace(/\s+/g, ' ');
+  assert.doesNotMatch(flatPage, /may recognize/);
+  assert.ok(flatPage.includes('address and which cover was requested. Recap Page stores only the address'));
+  assert.ok(requestText.replace(/\s+/g, ' ').includes('so those servers see which comics are on screen; switching cover art off'));
   const hasSplitWordComment = (html) => {
     let cursor = 0;
     while (true) {
