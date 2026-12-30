@@ -12997,6 +12997,102 @@ const SCENARIOS = [
       t.check('a reopened Find-only provider comic offers Find, not an invented issue page',
         actions.find === 'Find on Marvel Comics' && actions.infoHidden && actions.infoHref === null,
         JSON.stringify(actions));
+
+      const guides = CATALOG.lists.map(({ id, name }) => [id, name, []]);
+      const members = ['browser-check', 'browser-check-two', 'browser-check-three-main', 'essential-avengers'];
+      const index = {
+        version: 1, guides, issueGuides: [[900002, members.map((id) => guides.findIndex(([key]) => key === id)).sort((a, b) => a - b)]],
+      };
+      await page.evaluateOnNewDocument((goodIndex) => {
+        const fetchData = window.fetch.bind(window);
+        window.__discoveryIndexRequests = 0;
+        window.fetch = (input, init) => {
+          if (!String(input?.url ?? input).endsWith('data/rated-guide-index.json')) return fetchData(input, init);
+          const attempt = ++window.__discoveryIndexRequests;
+          if (attempt === 1) return Promise.resolve(new Response(null, { status: 503 }));
+          if (attempt === 2) return Promise.resolve(Response.json({ version: 1, guides: [], issueGuides: [] }));
+          return Promise.resolve(Response.json(goodIndex));
+        };
+      }, index);
+      const withSavedGuide = createList(disposable, { name: 'My second guide', catalogId: 'browser-check-two' });
+      await page.evaluate((state) => localStorage.setItem('mrt.state.v2', JSON.stringify(state)), withSavedGuide);
+      await openFresh(page, '/#/issue/900002?order=browser-check');
+      const disclosure = '#issue-other-guides';
+      await page.waitForSelector(`${disclosure} > summary`, { visible: true });
+      const unopened = await page.$eval(disclosure, (node) => ({
+        state: localStorage.getItem('mrt.state.v2'), hash: location.hash,
+        open: node.open, names: node.querySelectorAll('a').length,
+        index: window.__discoveryIndexRequests, orders: window.__mrtOrderRequests,
+      }));
+      t.check('other guide names and index requests wait for the reader',
+        !unopened.open && unopened.names === 0 && unopened.index === 0, JSON.stringify(unopened));
+      await click(page, `${disclosure} > summary`);
+      const retryGuideLookup = `${disclosure} button`;
+      await page.waitForSelector(retryGuideLookup, { visible: true });
+      await click(page, retryGuideLookup);
+      await page.waitForFunction(() => window.__discoveryIndexRequests === 2
+        && document.querySelector('#issue-other-guides button'));
+      const failures = await page.$eval(disclosure, (node) => ({
+        status: node.querySelector('[role="status"]').textContent,
+        links: node.querySelectorAll('a').length,
+      }));
+      t.check('an unavailable index and a mismatched index offer retry, never an empty result',
+        failures.status === "Couldn't find other guides right now." && failures.links === 0, JSON.stringify(failures));
+      await click(page, retryGuideLookup);
+      const openGuide = `${disclosure} a[aria-label="Preview Essential Avengers"]`;
+      await page.waitForSelector(openGuide, { visible: true });
+      const found = await page.$eval(disclosure, (node) => ({
+        names: [...node.querySelectorAll('li a')].map((link) => link.textContent),
+        status: node.querySelector('[role="status"]').textContent,
+        index: window.__discoveryIndexRequests, orders: window.__mrtOrderRequests,
+      }));
+      t.check('retry lists only unsaved guides other than the exact current guide, in name order',
+        JSON.stringify(found.names) === JSON.stringify(['Essential Avengers', 'Third Stop: The Long Way'])
+        && found.status === '2 other guides found.' && found.index === 3 && found.orders === unopened.orders,
+        JSON.stringify(found));
+
+      async function waitForGuideReturn() {
+        await page.waitForFunction((selector, hash) => location.hash === hash
+          && !document.querySelector('#preview')?.open && document.activeElement?.matches(selector),
+        { timeout: 5000 }, openGuide, unopened.hash);
+      }
+      for (const dismiss of ['Close', 'Escape', 'Back']) {
+        await click(page, openGuide);
+        try {
+          await page.waitForSelector('#preview[open]', { timeout: 5000 });
+          t.check(`${dismiss}: the guide link opens the requested catalog Preview`,
+            await page.$eval('#preview-h', (heading) => heading.textContent === 'Essential Avengers'));
+          if (dismiss === 'Close') await click(page, '#preview-close');
+          else if (dismiss === 'Escape') await page.keyboard.press('Escape');
+          else await page.goBack();
+          await waitForGuideReturn();
+        } catch (error) {
+          const detail = await page.evaluate(() => ({
+            hash: location.hash, history: history.state,
+            open: document.querySelector('#preview').open,
+            active: document.activeElement?.outerHTML.slice(0, 160),
+            lookup: document.querySelector('#issue-other-guides').open,
+          }));
+          t.check(`${dismiss} completes guide navigation`, false, JSON.stringify({ detail, browserErrors }));
+          throw error;
+        }
+        t.check(`${dismiss} returns to Comic details and its exact other-guide link`,
+          await page.evaluate((before) => localStorage.getItem('mrt.state.v2') === before, unopened.state));
+      }
+      await page.goForward();
+      await page.waitForSelector('#preview[open]');
+      await page.goBack();
+      await waitForGuideReturn();
+      t.check('Forward then Back restores the link again without refetching the index',
+        await page.evaluate(() => window.__discoveryIndexRequests === 3));
+      await page.evaluate(() => { location.hash = '#/issue/900001?order=browser-check'; });
+      await page.waitForFunction(() => document.querySelector('#issue-other-guides:not([hidden])')?.open === false
+        && location.hash.startsWith('#/issue/900001'));
+      await click(page, `${disclosure} > summary`);
+      await page.waitForSelector(`${disclosure} .other-guide-results .btn`);
+      t.check('a complete index with no exact match gives the browse option',
+        await page.$eval(`${disclosure} a`, (node) => node.textContent === 'Browse guides'));
+
       t.check('the issue-focus journeys produce no console or page errors',
         browserErrors.length === 0, browserErrors.join(' / '));
     },

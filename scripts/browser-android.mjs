@@ -1650,6 +1650,30 @@ async function storyTypesDropdowns(page, profile, label) {
   check(state.options[0].some((option) => option.endsWith('(0)'))
     && state.options[1].some((option) => option.endsWith('(0)')),
   `${label}: zero-count current choices remain available to change`);
+  if (!profile.desktop) {
+    const saved = await page.evaluate((key) => localStorage.getItem(key), KEY);
+    const source = state.hash;
+    await page.evaluate(() => { location.hash = '#/preview/secret-invasion-essential'; });
+    const compare = '#preview[open] #preview-compare';
+    await click(page, `${compare} > summary`);
+    await click(page, `${compare} button[aria-label="Compare with Secret Invasion: Main Series and Branded Tie-Ins"]`);
+    await page.waitForSelector(`${compare} .guide-compare-result h3`);
+    const displayed = await page.$eval(compare, (node) => {
+      const dialog = node.closest('dialog');
+      const scrollable = dialog.querySelector('.dialog-body') ?? dialog;
+      return {
+        counts: [...node.querySelectorAll('.guide-compare-result > div > p')].map((p) => p.textContent),
+        fits: scrollable.scrollWidth <= scrollable.clientWidth + 1 && document.documentElement.scrollWidth <= innerWidth,
+      };
+    });
+    check(displayed.fits && JSON.stringify(displayed.counts)
+      === JSON.stringify(['8 comics', '0 comics', '0 not marked read', '28 comics', '28 not marked read']),
+    `${label}: the two packaged Secret Invasion editions show 8 shared and 28 extra comics without sideways scrolling`);
+    await page.goBack();
+    await page.waitForFunction((hash) => location.hash === hash && !document.querySelector('#preview').open, {}, source);
+    check(await page.evaluate((key) => localStorage.getItem(key), KEY) === saved,
+      `${label}: Back dismisses comparison to Genres without writing saved data`);
+  }
   check(await page.evaluate((key) => localStorage.getItem(key), KEY) === before,
     `${label}: choosing, restoring and clearing filters preserve saved progress`);
   await route(page, 'catalog');
