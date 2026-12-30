@@ -345,8 +345,9 @@ test('Young readers takes the retired path entry\'s place and counts its Reading
   assert.equal('singular' in entry || 'plural' in entry, false);
   assert.equal(HOME_CATEGORIES.some(({ key, route }) => key === 'reading-paths' || route === 'reading-paths'), false);
   assert.match(mainSource, /availableHomeCategories\(catalogEntries\(catalog\.lists\), HOME_CATEGORIES\)/);
-  // Owner, 2026-12-28: Home cards show no count; the Marvel Ages era tiles keep theirs.
-  assert.match(homeSource, /category\.singular \?\? 'Reading List'/);
+  // Owner, 2026-12-28: Home cards show no count. Owner, 2026-12-29: the Marvel Ages era tiles drop
+  // theirs too, so no tile names a count.
+  assert.doesNotMatch(homeSource, /category\.singular/);
   assert.match(homeSource, /const homeTile = \(category\) => categoryTile\(category, \{ home: true \}\);/);
   assert.equal([...markup.matchAll(/data-category-gateway/g)].length, 1);
 });

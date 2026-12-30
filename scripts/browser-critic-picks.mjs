@@ -180,13 +180,15 @@ export const criticPicks = {
       }));
     for (const width of [1280, 390]) {
       await page.setViewport({ width, height: 900 });
-      const centered = await page.$$eval(cards, (nodes) => nodes.length > 0 && nodes.every((card) => {
+      // The third review dropped this page's centered cover: its cards share the other guide cards'
+      // layout, the cover at the start and the title beside it.
+      const beside = await page.$$eval(cards, (nodes) => nodes.length > 0 && nodes.every((card) => {
         const cover = [...card.querySelector('.ocard-art').children].find((node) => node.checkVisibility());
         const art = cover?.getBoundingClientRect();
-        const box = card.getBoundingClientRect();
-        return art?.width > 0 && Math.abs((art.left - box.left) - (box.right - art.right)) <= 1;
+        const title = card.querySelector('.catalog-card-title').getBoundingClientRect();
+        return art?.width > 0 && title.left >= art.right && title.top < art.bottom;
       }));
-      t.check(`${width}px: every visible cover is horizontally centered in its own picks card`, centered);
+      t.check(`${width}px: every picks card sets its title beside its cover, like the other guide cards`, beside);
     }
     await page.reload({ waitUntil: 'load' });
     await page.waitForSelector(cards, { visible: true });

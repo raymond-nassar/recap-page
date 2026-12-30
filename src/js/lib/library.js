@@ -52,7 +52,7 @@ export const LIBRARY_VIEWS = [
     summarise: (rows) => {
       const { issues, series, orphans } = readSummary(rows);
       return [
-        { figure: issues, label: 'comics read' },
+        { figure: issues, label: issues === 1 ? 'comic read' : 'comics read' },
         { figure: series, label: 'series' },
         { figure: orphans, label: 'in no list' },
       ];

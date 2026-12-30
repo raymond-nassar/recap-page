@@ -77,7 +77,6 @@ export function createLibraryView({
         results.replaceChildren();
         if (!rows.length) {
           results.append(el('div', { class: 'empty-state' }, [
-            el('div', { class: 'empty-glyph', 'aria-hidden': 'true', text: '☐' }),
             el('p', { text: view.empty }),
             ...(view.emptyAction ? [emptyAction(view.emptyAction)] : []),
           ]));

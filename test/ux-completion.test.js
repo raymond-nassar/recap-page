@@ -253,7 +253,9 @@ test('Marvel Ages uses one generated accessible gateway instead of static markup
 test('saved Reading Lists use bounded responsive tiles instead of full-width rows', () => {
   assert.match(
     styles,
-    /\.yours\s*\{[^}]*grid-template-columns:\s*repeat\(auto-fit,\s*minmax\(min\(100%,\s*18rem\),\s*24rem\)\)[^}]*align-items:\s*start;/s,
+    // Fourth review C2: auto-fill keeps empty tracks, so one list holds a third of the row rather than
+    // all of it, and the third-of-the-row floor allows three to a row at most.
+    /\.yours\s*\{[^}]*grid-template-columns:\s*repeat\(auto-fill,\s*minmax\(max\(min\(100%,\s*max\(18rem,\s*16em\)\),\s*calc\(\(100% - 2 \* var\(--space-5\)\) \/ 3\)\),\s*1fr\)\)/s,
     'saved Reading Lists still expand into full-width rows',
   );
 });

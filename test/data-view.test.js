@@ -305,13 +305,46 @@ test('invalid reading backups and failed file reads lead with non-mutation and n
       notify: (_target, message) => notices.push(message),
     }));
     view.wire();
+    // D1 (fourth review): the report pane receives the parser's words under Show details.
+    const made = (tag) => ({ tag, children: [], append(...next) { this.children.push(...next); } });
+    const report = made('div');
+    nodes.restoreFile.ownerDocument = { createElement: made, getElementById: (id) => (id === 'restore-report' ? report : null) };
+    report.ownerDocument = nodes.restoreFile.ownerDocument;
     nodes.restoreFile.files = [{ text: async () => { if (mode === 'read') throw new Error('Cannot read'); return 'bad'; } }];
     await nodes.restoreFile._fire({ target: nodes.restoreFile });
     assert.equal(applied, 0);
-    assert.match(notices[0], /^Reading data is unchanged\..*Choose/);
+    if (mode === 'invalid') {
+      assert.deepEqual(notices, ["Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again."]);
+      const [details] = report.children;
+      assert.equal(details.tag, 'details');
+      assert.deepEqual(details.children.map((child) => child.textContent), ['Show details', 'Technical parser detail']);
+    } else {
+      assert.match(notices[0], /^Reading data is unchanged\..*Choose/);
+      assert.equal(report.children.length, 0);
+    }
     assert.equal(nodes.restoreFile.getAttribute('aria-invalid'), 'true');
     assert.ok(nodes.restoreFile.getAttribute('aria-describedby').includes('restore-report'));
   }
+});
+
+test('a backup refused as invalid after confirmation gives the same plain message with details', async () => {
+  const nodes = stubElements();
+  const notices = [];
+  const made = (tag) => ({ tag, children: [], append(...next) { this.children.push(...next); } });
+  const report = made('div');
+  nodes.restoreFile.ownerDocument = { createElement: made, getElementById: () => report };
+  report.ownerDocument = nodes.restoreFile.ownerDocument;
+  const view = createDataView(stubDeps({
+    elements: () => nodes,
+    askConfirm: async () => true,
+    onRestore: () => ({ ok: false, changed: false, invalid: true, errors: ['Missing lists'] }),
+    notify: (_target, message) => notices.push(message),
+  }));
+  view.wire();
+  nodes.restoreFile.files = [{ text: async () => 'backup' }];
+  await nodes.restoreFile._fire({ target: nodes.restoreFile });
+  assert.deepEqual(notices, ["Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again."]);
+  assert.deepEqual(report.children[0].children.map((child) => child.textContent), ['Show details', 'Missing lists']);
 });
 
 test('unknown or changed restore outcomes never claim unchanged reading data', async () => {

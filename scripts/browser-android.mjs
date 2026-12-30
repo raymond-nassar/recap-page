@@ -25,7 +25,7 @@ import { universeDefinitions } from '../src/data/universeCatalog.js';
 import { catalogCardProfiles, catalogCardReadability } from './browser-android-catalog-cards.mjs';
 import { POSTER_COVER_SVG, issuePosterCheck, issuePosterFixtures, issuePosterProfiles } from './browser-android-issue-poster.mjs';
 import { ERA_TILES, ratio } from './check-palette.mjs';
-import { HOME_TILE_PARTS, TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
+import { HOME_TILE_PARTS, PERIOD_TILE_PARTS, decodePng, tileContrast } from './lib/painted-contrast.mjs';
 import { escapeShellDialog, measureShellDialog, shellVerdicts } from './lib/dialog-shell.mjs';
 import { touchFeedbackCheck } from './lib/touch-feedback.mjs';
 import { singleListCatalog } from './lib/android-catalog-fixture.mjs';
@@ -1807,8 +1807,9 @@ async function marvelAgesTouchTarget(page, label, viewport) {
   console.log(`CHECKED ${label}: Marvel Ages browse-all ${JSON.stringify(result)}`);
 }
 
-// #875: every era tile the bundled catalog shows wears its own era's accent, and its eyebrow, count and
-// icon keep their floors on the wash painted behind them, at rest and pointed at, in both themes.
+// #875: every era tile the bundled catalog shows wears its own era's accent, and its dates keep their
+// floor on the wash painted behind them, at rest and pointed at, in both themes. Since the owner's
+// decision of 2026-12-29 a period tile shows only its name and dates, with no emblem or count.
 async function eraTileAccents(page, label) {
   await route(page, 'marvel-ages');
   const selector = '.marvel-ages-group .home-path';
@@ -1824,18 +1825,18 @@ async function eraTileAccents(page, label) {
       return {
         key: tile.dataset.category, accent: channel ? `rgb(${channel.split(/\s+/).join(', ')})` : null,
         edge: getComputedStyle(tile, '::before').backgroundColor,
-        icon: getComputedStyle(tile.querySelector('.home-path-icon')).color,
+        icon: tile.querySelector('.home-path-icon') ? getComputedStyle(tile.querySelector('.home-path-icon')).color : null,
       };
     }), ERA_TILES);
     check(JSON.stringify(tiles.map(({ key }) => key)) === JSON.stringify(expected)
-      && tiles.every(({ accent, edge, icon }) => accent && edge === accent && icon === accent)
+      && tiles.every(({ accent, edge, icon }) => accent && edge === accent && icon === null)
       && new Set(tiles.map(({ edge }) => edge)).size === tiles.length,
-    `${label} ${theme}: each era tile wears its own era's accent as edge and icon ${JSON.stringify(tiles)}`);
+    `${label} ${theme}: each era tile wears its own era's accent as its edge, with no emblem ${JSON.stringify(tiles)}`);
     for (const hover of [false, true]) {
-      const rows = await tileContrast(page, selector, { hover });
+      const rows = await tileContrast(page, selector, { hover, parts: PERIOD_TILE_PARTS });
       const low = rows.filter((row) => row.ratio < row.floor || row.pointed !== hover);
-      check(rows.length === expected.length * TILE_PARTS.length && low.length === 0,
-        `${label} ${theme}${hover ? ' pointed at' : ''}: era eyebrows and counts clear 4.5:1 and icons 3:1 on the painted wash ${JSON.stringify(low)}`);
+      check(rows.length === expected.length * PERIOD_TILE_PARTS.length && low.length === 0,
+        `${label} ${theme}${hover ? ' pointed at' : ''}: era dates clear 4.5:1 on the painted wash ${JSON.stringify(low)}`);
     }
     await page.$eval('#marvel-ages-earlier', (node) => node.scrollIntoView({ block: 'start' }));
     await screenshot(page, `${label} ${theme}`, 'era-tiles');
@@ -3465,15 +3466,22 @@ async function mobileLayout(page, label, narrow) {
   });
   check(picksFit, `${label}: Critic's Picks fits beside or below the starter button with a 48px target`);
   await page.tap(shortcut);
-  await page.waitForSelector('#critics-picks-results .catalog-card .critic-badge', { visible: true });
+  await page.waitForSelector('#critics-picks-results .catalog-card .catalog-card-title', { visible: true });
+  // Every card here is a pick, so the page hides the badge each would repeat (owner, 2026-12-29).
+  check(await page.$$eval('#critics-picks-results .critic-badge', (nodes) => nodes.every((node) => !node.checkVisibility())),
+    `${label}: the picks page shows no Critic's pick badge`);
   check(await page.$eval('#critics-picks-h', (heading) => document.activeElement === heading),
     `${label}: tapping the shortcut opens the picks and focuses their heading`);
   check(await page.$eval('#critics-picks-results .catalog-card', (card) => {
     const art = card.querySelector('.ocard-art').getBoundingClientRect();
     const title = card.querySelector('.catalog-card-title').getBoundingClientRect();
     const box = card.getBoundingClientRect();
-    return art.width > 0 && Math.abs((art.left - box.left) - (box.right - art.right)) <= 1 && title.top >= art.bottom;
-  }), `${label}: the picks cover is centered above its title in the packaged card`);
+    // The third review dropped this page's centered cover, so a picks card lays out like every other
+    // packaged guide card: its cover at the start, above the title or beside it.
+    const stacked = title.top >= art.bottom;
+    return art.width > 0 && art.left - box.left <= art.right - art.left
+      && (stacked ? Math.abs(art.left - title.left) <= 1 : title.left >= art.right);
+  }), `${label}: the picks cover starts its packaged card like the other guide cards`);
   await route(page, 'home');
   if (guideUsable) {
     await click(page, '#home-new-reader a[href="#/new-to-comics"]');
@@ -3877,6 +3885,24 @@ async function mobileLayout(page, label, narrow) {
   await page.waitForFunction(() => !document.querySelector('#android-list-sheet').open);
   await click(page, '#view-read details.full > summary');
   await page.waitForSelector('#rows .row');
+  // Fourth review C1: from 380px the title sits beside the checkbox and cover, narrower phones keep
+  // it below them, and the actions keep the row's full width either way.
+  const rowLayout = await page.$eval('#rows .row', (row) => {
+    const cover = row.querySelector('.thumb').getBoundingClientRect();
+    const info = row.querySelector('.row-info').getBoundingClientRect();
+    const actions = row.querySelector('.row-actions').getBoundingClientRect();
+    const style = getComputedStyle(row);
+    const inner = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    return { width: innerWidth, coverRight: cover.right, coverBottom: cover.bottom, info: [info.left, info.top], actions: actions.width, inner };
+  });
+  // Above 700px the Android layout keeps its own stacked rows, which C1 does not change.
+  if (rowLayout.width <= 700) {
+    check(rowLayout.width < 380
+      ? rowLayout.info[1] >= rowLayout.coverBottom - 1
+      : rowLayout.info[0] >= rowLayout.coverRight && rowLayout.info[1] < rowLayout.coverBottom,
+    `${label}: reading-list title ${rowLayout.width < 380 ? 'below' : 'beside'} the cover ${JSON.stringify(rowLayout)}`);
+  }
+  check(Math.abs(rowLayout.actions - rowLayout.inner) <= 1, `${label}: reading-list row actions keep the full width`);
   await click(page, '#btn-hero-done');
   await click(page, '#reading-filters input[value="read"]');
   check(await page.$$eval('#rows .row', (rows) => rows.length === 1), `${label}: original reading filter selects the one read issue`);

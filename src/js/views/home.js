@@ -133,16 +133,14 @@ export function createHomeView({
 
   // On Home the title leads and the label follows as its subtitle, and the count is left to the
   // category page, which shows it beside the lists themselves (owner, 2026-12-28). The Marvel Ages
-  // era tiles share this tile and keep their eyebrow and count.
+  // period tiles share this tile with only the period's name and dates, and no emblem or count, so a
+  // row of periods can be compared by name (owner, 2026-12-29).
   function categoryTile(category, { home = false } = {}) {
     const label = category.key === 'timeline' ? 'Recommended journey' : category.label;
-    const count = `${category.count} ${category.count === 1
-      ? (category.singular ?? 'Reading List')
-      : (category.plural ?? 'Reading Lists')}`;
     return el('li', {}, el('a', {
       href: formatRoute({ view: category.route }),
       class: `home-path home-path-${category.tier}`,
-      'aria-label': shownName(home ? [category.heading, label] : [label, category.heading, count]),
+      'aria-label': shownName([category.heading, label]),
       dataset: { category: category.key },
       onclick: (event) => {
         if (!isPlainNavigation(event)) return;
@@ -150,20 +148,16 @@ export function createHomeView({
         onNavigateCategory(category);
       },
     }, [
-      createIcon(categoryIcon(category.icon), 'gi home-path-icon'),
+      ...(home ? [createIcon(categoryIcon(category.icon), 'gi home-path-icon')] : []),
       // Each piece but the last ends in a space, which is not drawn because it ends a line, so the
       // pieces stay separate words for anything that reads the card's text rather than its boxes.
       // The axe rules pass is one: it joins sibling text as it finds it, and read this card as
       // "Browse by yearModern Timeline152 Reading Lists", which no name can contain (#905). The space
       // is inside each piece rather than between them because on Home the wrapper is laid out with
       // `display: contents`, and axe drops text whose parent draws no box of its own.
-      el('span', { class: 'home-path-copy' }, home ? [
+      el('span', { class: 'home-path-copy' }, [
         el('span', { class: 'home-path-title' }, [category.heading, ' ']),
-        el('span', { class: 'home-path-label' }, [label]),
-      ] : [
-        el('span', { class: 'eyebrow home-path-label' }, [label, ' ']),
-        el('span', { class: 'home-path-title' }, [category.heading, ' ']),
-        el('span', { class: 'home-path-count', text: count }),
+        el('span', { class: home ? 'home-path-label' : 'eyebrow home-path-label' }, [label]),
       ]),
       createIcon('arrow-right', 'gi home-path-arrow'),
     ]));
