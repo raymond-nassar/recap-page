@@ -34,10 +34,10 @@ export function createSavedListsPresenter({
         el('i', { style: { width: `${pct.toFixed(1)}%` } })),
       el('span', { class: 'yours-count', text: count }),
       ' ',
-      el('span', {
+      ...(status === false ? [] : [el('span', {
         class: `badge${status ? ` ${status.className || ''}` : stateKey === 'done' ? ' badge-done' : stateKey === 'unstarted' ? ' badge-none' : ''}`,
         text: status?.text ?? orderWord(stateKey),
-      }),
+      })]),
       ...(detail ? [' ', el('span', { class: 'yours-detail', text: detail })] : []),
     ];
   }
@@ -50,7 +50,8 @@ export function createSavedListsPresenter({
       const count = `${read} / ${total}${deferred ? `. ${deferred} skipped` : ''}`;
       const status = options.status?.(state, id);
       const detail = options.detail?.(state, id);
-      const badge = status?.text ?? orderWord(completionState(read, total));
+      // A status of false drops the badge where the detail already says it (fourth review, D2).
+      const badge = status === false ? null : status?.text ?? orderWord(completionState(read, total));
       return el('li', {}, el('a', {
         href: formatRoute({ view: 'read', listId: id }),
         // The tile's own text first, as shown, so the bare count it prints is followed rather than
@@ -72,6 +73,7 @@ export function createSavedListsPresenter({
       ?? head.appendChild(el('span', { class: 'sec-note' }));
     if (options.summary) {
       note.textContent = options.summary(state, ids);
+      note.hidden = !note.textContent;
       return;
     }
     const summary = orderStates(ids.map((id) => listProgress(state, id)));

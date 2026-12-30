@@ -171,3 +171,21 @@ test('saved-list tiles keep native destinations while same-tab opening retains i
   assert.equal(prevented, true);
   assert.deepEqual(opened, ['first']);
 });
+
+test('a completed card can drop its badge and an empty section note is hidden', () => {
+  const state = stateFixture();
+  const presenter = createSavedListsPresenter({
+    el: element, getState: () => state, openList: () => {}, paintCover: () => {},
+  });
+  const target = sectionFixture();
+  presenter.render(target.section, target.results, {
+    ids: ['first'], status: () => false, detail: () => 'Completed today', summary: () => '',
+  });
+  const link = target.results.children[0].children[0];
+  assert.deepEqual(pieces(link).map((part) => part.props.class),
+    ['mosaic', 'yours-name', 'pbar', 'yours-count', 'yours-detail']);
+  assert.equal(link.props['aria-label'], 'First list. 1 / 2. Completed today. 1 of 2 comics read. Open this list.');
+  assert.equal(target.head.note.hidden, true);
+  presenter.render(target.section, target.results, { ids: ['first'], summary: () => '1 list enjoyed' });
+  assert.equal(target.head.note.hidden, false);
+});

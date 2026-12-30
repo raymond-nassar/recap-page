@@ -300,10 +300,14 @@ test('completed gallery selects intentional and enjoyed records with truthful st
   h.current = 'completed';
   await h.view.render();
   assert.deepEqual(h.calls.selected.at(-1).ids, ['a', 'b']);
-  assert.equal(h.calls.selected.at(-1).status().text, 'Completed');
+  // D2 (fourth review): the dated detail says Completed, so the card drops the badge, and the section
+  // note stays empty while it would only repeat the page's own total.
+  assert.equal(h.calls.selected.at(-1).status(), false);
+  assert.equal(h.calls.selected.at(-1).summary(), '');
   assert.match(h.calls.selected.at(-1).detail(h.state, 'a'), /^Enjoyed\. Completed/);
   h.nodes.collectionFilters[1].listeners.change();
   assert.deepEqual(h.calls.selected.at(-1).ids, ['a']);
+  assert.equal(h.calls.selected.at(-1).summary(), '');
   assert.match(h.nodes.collectionCount.textContent, /2 completed.*1 enjoyed/);
   h.history.known = false;
   h.history.lastError = 'Cannot read saved history';
