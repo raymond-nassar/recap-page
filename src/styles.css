@@ -2007,6 +2007,10 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 /* A critic's pick says so in words; its outline only groups it with the event label beside it. */
 .critic-badge { display: inline-block; color: var(--text); font-weight: 600; white-space: normal; border-color: var(--line-2); }
 .critic-credit { margin-top: var(--space-2); }
+/* On Critic's Picks every card is a critic's pick, so the badge says nothing there; it stays on
+   every other page (owner, 2026-12-29). A row left holding no other badge goes with it. */
+#critics-picks-results .critic-badge,
+#critics-picks-results .catalog-card-badges:not(:has(.badge:not(.critic-badge))) { display: none; }
 /* A family era is a stop in the grid with nothing to add, so it drops the card's surface and keeps
    only a dashed edge: it reads as a waypoint between readings rather than a reading itself. */
 .timeline-family-era {

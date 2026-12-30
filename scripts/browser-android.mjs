@@ -3442,15 +3442,22 @@ async function mobileLayout(page, label, narrow) {
   });
   check(picksFit, `${label}: Critic's Picks fits beside or below the starter button with a 48px target`);
   await page.tap(shortcut);
-  await page.waitForSelector('#critics-picks-results .catalog-card .critic-badge', { visible: true });
+  await page.waitForSelector('#critics-picks-results .catalog-card .catalog-card-title', { visible: true });
+  // Every card here is a pick, so the page hides the badge each would repeat (owner, 2026-12-29).
+  check(await page.$$eval('#critics-picks-results .critic-badge', (nodes) => nodes.every((node) => !node.checkVisibility())),
+    `${label}: the picks page shows no Critic's pick badge`);
   check(await page.$eval('#critics-picks-h', (heading) => document.activeElement === heading),
     `${label}: tapping the shortcut opens the picks and focuses their heading`);
   check(await page.$eval('#critics-picks-results .catalog-card', (card) => {
     const art = card.querySelector('.ocard-art').getBoundingClientRect();
     const title = card.querySelector('.catalog-card-title').getBoundingClientRect();
     const box = card.getBoundingClientRect();
-    return art.width > 0 && Math.abs((art.left - box.left) - (box.right - art.right)) <= 1 && title.top >= art.bottom;
-  }), `${label}: the picks cover is centered above its title in the packaged card`);
+    // The third review dropped this page's centered cover, so a picks card lays out like every other
+    // packaged guide card: its cover at the start, above the title or beside it.
+    const stacked = title.top >= art.bottom;
+    return art.width > 0 && art.left - box.left <= art.right - art.left
+      && (stacked ? Math.abs(art.left - title.left) <= 1 : title.left >= art.right);
+  }), `${label}: the picks cover starts its packaged card like the other guide cards`);
   await route(page, 'home');
   if (guideUsable) {
     await click(page, '#home-new-reader a[href="#/new-to-comics"]');

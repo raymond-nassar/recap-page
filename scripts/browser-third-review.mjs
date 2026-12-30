@@ -308,3 +308,34 @@ export const thirdReviewControls = {
     }
   },
 };
+
+// B2. On Critic's Picks every card is a pick, so its badge is hidden there, with no empty badge row
+// left behind; another page still names a critic's pick.
+export const thirdReviewCriticBadge = {
+  id: 'third-review-critic-badge',
+  title: 'Critic\'s Picks hides the badge every card would repeat, and other pages keep it',
+  async run(page, t) {
+    try {
+      for (const [width, theme] of [[393, 'light'], [393, 'forced'], [1280, 'dark']]) {
+        let done = await prepare(page, { width, theme, route: 'critics-picks', catalog: actualCatalog });
+        await page.waitForSelector('#view-critics-picks:not([hidden]) #critics-picks-results .catalog-card-title', { timeout: 15000 });
+        const picks = await page.evaluate(() => {
+          const cards = [...document.querySelectorAll('#critics-picks-results .catalog-card')];
+          const shown = (n) => n.getClientRects().length > 0;
+          return { cards: cards.length, badges: cards.filter((c) => [...c.querySelectorAll('.critic-badge')].some(shown)).length,
+            emptyRows: cards.filter((c) => [...c.querySelectorAll('.catalog-card-badges')].some((row) => shown(row) && ![...row.children].some(shown))).length };
+        });
+        t.check(`critics-picks ${width}px ${theme}: no card shows the Critic's pick badge or an empty badge row`,
+          picks.cards > 0 && picks.badges === 0 && picks.emptyRows === 0, JSON.stringify(picks));
+        await done();
+        done = await prepare(page, { width, theme, route: 'genres', catalog: actualCatalog });
+        await page.waitForSelector('#view-genres:not([hidden]) #genres-results .catalog-card-title', { timeout: 15000 });
+        const elsewhere = await page.evaluate(() => [...document.querySelectorAll('#genres-results .critic-badge')].filter((n) => n.getClientRects().length > 0).length);
+        t.check(`genres ${width}px ${theme}: a critic's pick still says so`, elsewhere > 0, String(elsewhere));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};
