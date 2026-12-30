@@ -222,7 +222,7 @@ function shelf(page, section) {
         const count = r(a.querySelector('.yours-count')), badge = r(a.querySelector('.badge')), detail = r(a.querySelector('.yours-detail'));
         const parts = [name, bar, count, badge, detail].filter(Boolean);
         return {
-          left: Math.round(box.left), top: Math.round(box.top), height: Math.round(box.height),
+          left: Math.round(box.left), top: Math.round(box.top), height: Math.round(box.height), barTop: Math.round(bar.top),
           beside: parts.every((part) => part.left >= covers.right),
           barUnderName: Math.abs(bar.left - name.left) < 1 && bar.top >= name.bottom - 1,
           countLine: count.top >= bar.bottom - 1 && (!badge || Math.abs(badge.top - count.top) < 4),
@@ -245,6 +245,8 @@ export const fourthReviewShelf = {
   id: 'fourth-review-shelf',
   title: 'Saved lists read as a horizontal spine, three to a desktop row at most, with Completed keeping its date',
   async run(page, t) {
+    const sameBars = (m) => [...new Set(m.cards.map((c) => c.top))]
+      .every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.barTop)).size === 1);
     const verdict = (label, m, { columns, equalRows = false }) => {
       const lefts = new Set(m.cards.map((c) => c.left));
       t.check(`${label}: covers lead and the title, bar, count and state sit beside them`,
@@ -255,6 +257,7 @@ export const fourthReviewShelf = {
         const tops = [...new Set(m.cards.map((c) => c.top))];
         t.check(`${label}: every card in a row is the same height`,
           tops.every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.height)).size === 1), JSON.stringify(m));
+        t.check(`${label}: the bars in a row line up, whatever their titles' length`, sameBars(m), JSON.stringify(m));
       }
     };
     try {
@@ -272,7 +275,7 @@ export const fourthReviewShelf = {
           await frames(page);
           const large = await shelf(page, section);
           t.check('home 1280px doubled text: the shelf takes fewer, wider columns with nothing cut',
-            new Set(large.cards.map((c) => c.left)).size < 3 && large.cards.every((c) => c.inside && !c.clipped) && large.overflow <= 0,
+            new Set(large.cards.map((c) => c.left)).size < 3 && large.cards.every((c) => c.inside && !c.clipped) && large.overflow <= 0 && sameBars(large),
             JSON.stringify(large));
         }
         if (width === 393) {
@@ -304,6 +307,127 @@ export const fourthReviewShelf = {
         await done();
       }
       await page.removeScriptToEvaluateOnNewDocument(seeded.identifier);
+    } finally {
+      await restore(page);
+    }
+  },
+};
+
+// The final consistency check of the fourth review, layout only. Text doubled through the type
+// tokens, as the reviewer measured it, at the phone widths either side of the 380px row floor.
+const doubleType = (page) => page.evaluate(() => {
+  const root = document.documentElement, style = getComputedStyle(root);
+  for (const token of ['--t-caption', '--t-body', '--t-body-lg', '--t-subtitle', '--t-title', '--t-title-lg']) {
+    root.style.setProperty(token, `${parseFloat(style.getPropertyValue(token)) * 2}px`);
+  }
+});
+const sideways = (page) => page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+
+export const fourthReviewFixes = {
+  id: 'fourth-review-fixes',
+  title: 'Doubled type stays on a phone in search and recovery, the setup guide and checkpoints follow their pages, every pill is 44 by 44',
+  async run(page, t) {
+    try {
+      // Find a series and Find a creator: the results' column holds at the phone's width.
+      for (const width of [379, 380, 393]) {
+        for (const [route, query] of [['add-series', 'Avengers'], ['add-creator', 'Stan']]) {
+          const prefix = route.slice(4);
+          const done = await prepare(page, { width, route });
+          await page.waitForSelector(`#view-${route}:not([hidden]) #${prefix}-q`, { timeout: 15000 });
+          await doubleType(page);
+          await page.type(`#${prefix}-q`, query);
+          await page.evaluate((id) => document.getElementById(id).requestSubmit(), `form-${prefix}`);
+          await page.waitForSelector(`#${prefix}-results > .field-row button`, { timeout: 15000 });
+          await frames(page);
+          const m = await page.evaluate((id) => ({
+            info: document.querySelector(`#${id} > .field-row button`).getBoundingClientRect().right,
+            buttons: [...document.querySelectorAll(`#${id} .result .btn`)].map((b) => Math.round(b.getBoundingClientRect().right)),
+            overflow: document.documentElement.scrollWidth - innerWidth,
+          }), `${prefix}-results`);
+          t.check(`${route} ${width}px doubled type: the info button and every result's button stay on screen`,
+            m.overflow <= 0 && m.info <= width && m.buttons.length > 0 && m.buttons.every((r) => r <= width), JSON.stringify(m));
+          await done();
+        }
+      }
+
+      // The optional setup guide uses its page's phone cover layout and 44px title.
+      for (const [width, route, opener] of [[393, 'catalog', '.setup-guide-disclosure > summary'], [380, 'age-marvel-knights-heroes-return', null]]) {
+        const done = await prepare(page, { width, route, catalog: actualCatalog });
+        const card = `#view-${route}:not([hidden]) .setup-guide-grid .catalog-card`;
+        if (opener) {
+          await page.waitForSelector(`#view-${route}:not([hidden]) ${opener}`, { timeout: 15000 });
+          await page.evaluate((s) => document.querySelector(s).click(), `#view-${route}:not([hidden]) ${opener}`);
+        }
+        await page.waitForSelector(`${card} .catalog-card-title`, { visible: true, timeout: 15000 });
+        await page.evaluate(() => document.fonts.ready);
+        const m = await page.evaluate((s) => {
+          const node = document.querySelector(s), r = (n) => n.getBoundingClientRect();
+          const art = r(node.querySelector('.ocard-art')), title = r(node.querySelector('.catalog-card-title'));
+          return { beside: title.left >= art.right && title.top < art.bottom, button: r(node.querySelector('.catalog-card-preview')).height };
+        }, card);
+        t.check(`${route} ${width}px: the setup guide's title sits beside its cover and is 44px tall`, m.beside && m.button >= 44, JSON.stringify(m));
+        await done();
+      }
+
+      // Each Modern Timeline checkpoint's name starts clear of the rail.
+      let done = await prepare(page, { width: 393, route: 'catalog', catalog: actualCatalog });
+      await page.waitForSelector('#catalog-results .timeline-checkpoint', { timeout: 15000 });
+      const rail = await page.evaluate(() => {
+        const flow = document.querySelector('#catalog-results .timeline-flow'), line = getComputedStyle(flow, '::before');
+        const right = flow.getBoundingClientRect().left + parseFloat(line.left) + parseFloat(line.width);
+        const starts = [...flow.querySelectorAll('.timeline-checkpoint')].map((h) => {
+          const range = document.createRange(); range.selectNodeContents(h); return Math.round(range.getClientRects()[0].left);
+        });
+        return { right, starts };
+      });
+      t.check('catalog 393px: every checkpoint name starts past the rail', rail.starts.length > 0 && rail.starts.every((x) => x > rail.right), JSON.stringify(rail));
+      await done();
+
+      // Every filter pill, wherever it is, keeps the Reading List's 44 by 44.
+      for (const route of ['progress', 'new-to-comics', 'catalog', 'age-bronze']) {
+        done = await prepare(page, { width: 393, route, state: route === 'progress' ? libraryState() : undefined, catalog: actualCatalog });
+        await page.waitForSelector(`#view-${route}:not([hidden])`, { timeout: 15000 });
+        await page.waitForFunction((r) => document.querySelectorAll(`#view-${r} .fp > span`).length > 0, { timeout: 15000 }, route);
+        const pills = await page.evaluate((r) => [...document.querySelectorAll(`#view-${r} .fp > span`)].map((n) => {
+          const style = getComputedStyle(n), box = n.getBoundingClientRect();
+          return { text: n.textContent.trim(), minW: parseFloat(style.minWidth), minH: parseFloat(style.minHeight), w: box.width, h: box.height };
+        }), route);
+        t.check(`${route} 393px: every filter pill is at least 44 by 44`,
+          pills.every((x) => x.minW >= 44 && x.minH >= 44 && (!x.h || (x.h >= 44 && x.w >= 44))), JSON.stringify(pills));
+        await done();
+      }
+
+      // Recovery and Settings at doubled type: no sideways scroll, every recovery control on screen.
+      for (const width of [379, 380, 393]) {
+        const unreadable = await page.evaluateOnNewDocument((mark) => {
+          if (sessionStorage.getItem(mark)) return;
+          sessionStorage.setItem(mark, '1');
+          localStorage.setItem('mrt.state.v2', '{unreadable');
+        }, `fourth-fixes-unreadable-${width}`);
+        done = await prepare(page, { width, route: 'data' });
+        await page.waitForSelector('#verify-salvage', { visible: true, timeout: 15000 });
+        await doubleType(page);
+        await frames(page);
+        const m = await page.evaluate(() => ({
+          overflow: document.documentElement.scrollWidth - innerWidth,
+          controls: [...document.querySelectorAll('.blocked :is(button, input, a)')].filter((n) => n.getClientRects().length)
+            .map((n) => { const r = n.getBoundingClientRect(); return [n.id || n.textContent.trim().slice(0, 20), Math.round(r.left), Math.round(r.right)]; }),
+        }));
+        t.check(`unreadable data ${width}px doubled type: every recovery control is on screen without sideways scroll`,
+          m.overflow <= 0 && m.controls.length >= 3 && m.controls.every(([, left, right]) => left >= 0 && right <= width), JSON.stringify(m));
+        await page.removeScriptToEvaluateOnNewDocument(unreadable.identifier);
+        await done();
+      }
+      for (const width of [379, 380, 393]) {
+        done = await prepare(page, { width, route: 'data' });
+        await page.waitForSelector('#view-data:not([hidden]) #advanced-settings', { timeout: 15000 });
+        await doubleType(page);
+        await page.evaluate(() => document.querySelectorAll('#view-data details').forEach((d) => { d.open = true; }));
+        await frames(page);
+        const overflow = await sideways(page);
+        t.check(`settings ${width}px doubled type, every section open: nothing scrolls sideways`, overflow <= 0, String(overflow));
+        await done();
+      }
     } finally {
       await restore(page);
     }

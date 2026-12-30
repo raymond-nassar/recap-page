@@ -219,7 +219,7 @@ Not applicable, with reason:
 * 1.4.2 Audio Control, not applicable, for the same reason.
 * 2.2.2 Pause, Stop, Hide, not applicable, because the only moving element is a progress ring
   transition that already respects reduced motion. Evidence: `src/styles.css:900`,
-  `src/styles.css:2892-2894`.
+  `src/styles.css:2908-2910`.
 * 3.3.8 Accessible Authentication (Minimum), not applicable, because there is no authentication of
   any kind. Evidence: `absent: password|login|signin|oauth|token, grep across src/`.
 * 3.3.7 Redundant Entry, not applicable, because no flow asks for the same information twice.
@@ -303,8 +303,8 @@ mark rather than through container opacity, so the state reads without dragging 
 the contrast floor
 Backlog item: BL-030
 Resolved: the container `opacity` was replaced with a dedicated `--read-fg` foreground plus a
-strikethrough, at `src/styles.css:1341-1342`. The only opacity left on a read row is on the cover
-image at `src/styles.css:1344`, which carries no text. Re-measured with six rows actually in the
+strikethrough, at `src/styles.css:1343-1344`. The only opacity left on a read row is on the cover
+image at `src/styles.css:1346`, which carries no text. Re-measured with six rows actually in the
 read state, axe 4.13.0 reported no contrast violations on the surface.
 
 #### UX-A-003: Hero text contrast is undeterminable because it sits on a blurred cover
@@ -358,7 +358,7 @@ Backlog item: BL-028
 Current responsive behavior: the read toggle and its grid column use the same target at both
 desktop and phone widths, at least 44 by 44 pixels. The measurements above remain the
 original audit baseline, not the current target size. The current rules are
-`src/styles.css:1358-1361` and `src/styles.css:1327-1330`, sizing both from `src/styles.css:82-83`.
+`src/styles.css:1360-1363` and `src/styles.css:1329-1332`, sizing both from `src/styles.css:82-83`.
 
 #### UX-A-005: Row actions are invisible until hover, so a touch user cannot see them
 
@@ -381,7 +381,7 @@ Backlog item: BL-028
 Resolved: all screen sizes now show a visible More actions control, and opening it reveals full text
 labels for every row action. Commands are built on first open, keeping all titles searchable.
 Closed actions take no layout space; hover alone does not reveal them.
-The responsive presentation is defined at `src/styles.css:1404-1452`, and the disclosure preserves
+The responsive presentation is defined at `src/styles.css:1406-1454`, and the disclosure preserves
 keyboard focus and Escape handling at `src/js/views/reading.js:1305-1337`.
 
 #### UX-A-006: Status messages are announced twice
@@ -447,7 +447,7 @@ emulated light preference the computed body background stays `rgb(15, 17, 21)` a
 taken under light and dark preference are byte-identical, so the reader's system preference has no
 effect at all. Forced colours and reduced motion are both handled, which shows the gap is a missing
 theme rather than a general disregard for user preferences. Evidence for that contrast:
-`src/styles.css:2892-2894`.
+`src/styles.css:2908-2910`.
 Recommendation: derive the palette from tokens and add a light theme behind `prefers-color-scheme`
 with a manual override, reusing the existing forced-colors work as the model
 Backlog item: BL-032
@@ -730,7 +730,7 @@ Backlog item: BL-028
 reduce, with a screenshot captured for each. The light and dark screenshots are byte-identical,
 which is the measurement behind UX-A-008. Reduced motion is genuinely honoured: the progress ring
 transition computes to `none` under the reduce preference. Evidence:
-`docs/ux-artifacts/live-inspection.json`, `src/styles.css:900`, `src/styles.css:2892-2894`.
+`docs/ux-artifacts/live-inspection.json`, `src/styles.css:900`, `src/styles.css:2908-2910`.
 
 ## Step 5: Information architecture and generative artifacts
 

@@ -1216,7 +1216,10 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
 .fp input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .fp span {
   border: var(--stroke-1) solid var(--line-2); color: var(--muted); border-radius: var(--radius-pill);
-  padding: var(--space-2) var(--space-5); font-size: var(--t-body); display: inline-block;
+  padding: var(--space-2) var(--space-5); font-size: var(--t-body);
+  /* Every filter pill keeps the 44px target the Reading List's have, so Progress, New to comics, the
+     timeline filters and a one-word "All" chip match them (fourth review, A6). */
+  display: inline-flex; align-items: center; justify-content: center; min-width: var(--target); min-height: var(--target);
 }
 .fp:hover span { color: var(--text); }
 /* The checked pill carries the brand, because choosing a filter is selection and selection is
@@ -1239,7 +1242,6 @@ details.full > :not(summary) { margin-right: var(--space-6); margin-left: var(--
   position: absolute; width: 1px; height: 1px; margin: calc(-1 * var(--space-1) / 2);
   padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
-:where(#reading-filters) .fp > span { display: inline-flex; align-items: center; justify-content: center; min-width: var(--target); min-height: var(--target); }
 .spotlight-controls { display: flex; align-items: center; gap: var(--space-5); flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
 .spotlight-controls .filters { margin: 0; min-width: 0; }
 .spotlight-filters { justify-content: flex-end; }
@@ -1499,7 +1501,9 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .setgroup-disclosure > summary {
   display: flex; align-items: center; gap: var(--space-4); min-height: var(--target-touch); cursor: pointer;
 }
-.setgroup-disclosure > summary::after { content: "›"; content: "›" / ""; margin-left: auto; font-size: var(--t-body-lg); color: var(--dim); }
+/* A square box, so the quarter turn stays inside the summary; the glyph's tall line box at doubled
+   text otherwise swung 7px past a phone's edge (fourth review). */
+.setgroup-disclosure > summary::after { content: "›"; content: "›" / ""; margin-left: auto; font-size: var(--t-body-lg); color: var(--dim); inline-size: 1em; block-size: 1em; line-height: 1; text-align: center; flex: none; }
 .setgroup-disclosure[open] > summary::after { transform: rotate(90deg); }
 #danger-zone > summary > h2 { margin: 0; }
 #danger-zone[open] > summary { margin-bottom: var(--space-4); }
@@ -1639,7 +1643,9 @@ input[type="file"]::file-selector-button {
   font: inherit; font-size: var(--t-body); font-weight: 600; margin-right: var(--space-4); cursor: pointer;
 }
 input[type="file"]::file-selector-button:hover { background: rgb(var(--tint-base) / 9.804%); }
-#view-data input[type="file"] { max-width: 100%; min-width: 0; }
+/* The unreadable-data recovery sits outside #view-data, and its file input reached 552px on a 393px
+   phone at doubled text (fourth review). */
+:is(#view-data, .blocked) input[type="file"] { max-width: 100%; min-width: 0; }
 
 .addpri { border-color: rgb(var(--tint-base) / 20%); background: rgb(var(--tint-base) / 3.922%); }
 .addpri h2, #view-data .addpri h3 { font-size: var(--t-subtitle); }
@@ -1669,6 +1675,10 @@ input[type="file"]::file-selector-button:hover { background: rgb(var(--tint-base
 /* A series or creator result count kept wrapping its information button onto a line of its own;
    in these two headers the count wraps instead and the button stays beside it (fourth review). */
 :is(#series-results, #creator-results) > .field-row:first-child { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+/* The results' one column is the container's width, and a long title wraps inside it, so doubled text
+   no longer widens the column and pushes that button and Browse comics past a phone's edge. */
+:is(#series-results, #creator-results) { grid-template-columns: minmax(0, 1fr); }
+:is(#series-results, #creator-results) .result-title { overflow-wrap: anywhere; }
 /* One kept copy. Its own rule rather than `.result` because the two describe different things and
    the wrapping differs: a copy carries a date and a size that must stay together when the actions
    drop below them on a narrow window, which `.result`'s single flex line does not do. Colours are
@@ -2107,7 +2117,7 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
    Timeline and Character spotlights joined with the shared cover layout (third review); a
    placement's options are not guide titles, so they keep their own size. */
 @media (max-width: 700px) {
-  :where(#search-lists-results, #young-readers-results, .publishing-view .results, #catalog-results, #spotlights-results)
+  :where(#search-lists-results, #young-readers-results, .publishing-view .results, #catalog-results, #spotlights-results, .setup-guide-grid)
     .catalog-card-preview:where(:not(.placement-option-title)) { min-height: var(--target); }
 }
 .catalog-card-title .catalog-card-preview {
@@ -2431,13 +2441,19 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   width: 100%; text-align: left; background: var(--card); border: var(--stroke-1) solid var(--line-2);
   border-radius: var(--radius-lg); padding: var(--space-4) var(--space-5); color: var(--text); min-height: var(--target);
   display: grid; grid-template-columns: auto minmax(0, max-content) minmax(0, max-content) minmax(0, 1fr);
-  align-content: start; align-items: baseline;
+  /* The title's row takes a card's spare height, so a short title's bar lines up with a wrapped
+     title's bar in the card beside it (fourth review, C2). */
+  grid-template-rows: 1fr auto auto auto; align-items: baseline;
 }
 .yours .mosaic { grid-column: 1; grid-row: 1 / span 4; align-self: start; margin-inline-end: var(--space-5); }
 .yours :is(.yours-name, .pbar, .yours-detail) { grid-column: 2 / -1; }
+.yours .yours-name { grid-row: 1; align-self: start; }
 .yours .pbar { margin-block: var(--space-3); align-self: center; }
 .yours .yours-count { grid-column: 2; margin-inline-end: var(--space-4); }
+/* At the iOS largest text the state word outgrew its column and widened a 375px page by 2px, so the
+   count and state wrap inside their columns instead. */
 .yours .badge { grid-column: 3; }
+.yours :is(.yours-count, .badge) { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .yours .yours-detail { margin-block-start: var(--space-2); }
 .yours a:hover { background: var(--card-2); }
 .yours .yt { display: flex; justify-content: space-between; gap: var(--space-6); align-items: baseline; }
@@ -3428,6 +3444,9 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
      the text, and the stub is gone (third review). The rail still runs through a family heading. */
   .timeline-era, .timeline-year-row { padding-left: 0; }
   .timeline-era-head, .timeline-year-marker { padding-left: var(--space-9); }
+  /* A checkpoint's name started at the rail, which ran through its first letters; it now starts where
+     the period and year text do (fourth review, A3). Its rule and the cards still meet the rail. */
+  .timeline-checkpoint { padding-left: var(--space-9); }
   .timeline-era-node { left: 0; }
   .timeline-era-node::after {
     top: calc(50% - 10px - var(--stroke-node));
@@ -3455,7 +3474,7 @@ body.nocovers :is(.fallback, .tf, .of).cover-fallback, :is(.fallback, .tf, .of).
    Modern Timeline and Character spotlights follow (third review). Placement cards, universes and
    search rows do not name the container, and the desktop and the Android layout are untouched. */
 @media (max-width: 700px) {
-  :is(#creator-run-results, #young-readers-results, .publishing-view .results, #catalog-results, #spotlights-results)
+  :is(#creator-run-results, #young-readers-results, .publishing-view .results, #catalog-results, #spotlights-results, .setup-guide-grid)
     .catalog-card:not(.placement-card) { container: guide-card / inline-size; }
 }
 @container guide-card (min-width: 20rem) and (min-width: calc(8rem + 12em)) {
@@ -3522,9 +3541,6 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .completion-more > .cta { padding-bottom: var(--space-4); }
 .yours-detail { color: var(--dim); font-size: var(--t-caption); }
 .completion-filters { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-4); margin: 0 0 var(--space-5); }
-/* Completed's and the library-link pills keep the 44px target the Reading List's pills have, and
-   Completed's no longer touch the empty message under them (third review). */
-:where(.completion-filters, .link-filter .filters) .fp > span { display: inline-flex; align-items: center; min-height: var(--target); }
 .list-feedback { overflow-wrap: anywhere; }
 .list-feedback h2 { font-size: var(--t-subtitle); }
 #completion-history-controls { overflow-wrap: anywhere; }
