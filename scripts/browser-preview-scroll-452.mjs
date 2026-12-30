@@ -210,7 +210,12 @@ export const previewScroll452 = {
           || (Math.abs(current.top - previous.top) <= 1 && current.left >= previous.right - 1));
       }));
       const focusOrder = [];
-      for (const link of creditLinks) {
+      for (const [index, link] of creditLinks.entries()) {
+        if (index === 1) {
+          await page.keyboard.press('Tab');
+          await checkFocusedControl(page, t, `${cfg.name}: Compare follows Source and precedes edition credits`,
+            '#preview-compare:not([open]) > summary');
+        }
         await page.keyboard.press('Tab');
         focusOrder.push(await page.evaluate((expected) => document.activeElement === expected, link));
       }

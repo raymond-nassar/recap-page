@@ -18,7 +18,7 @@ import { gcdDetailsCredit, hasGcdDetails } from './shared/details-credit.js';
 import { tieInRatingCredit, tieInRatingLabels } from './shared/tie-in-ratings.js';
 import { hasTieInRatings } from '../lib/tieInRatings.js';
 import { offlineActionLabel, offlineStatusText } from './shared/offline-status.js';
-import { SECTIONAL_GUIDE_COPY, sectionalReadingRows } from '../lib/sectionalGuide.js';
+import { SECTIONAL_GUIDE_COPY, previewRelatedGuideSteps, sectionalReadingRows } from '../lib/sectionalGuide.js';
 import { sectionalStepRows } from './shared/sectional-reading.js';
 import { eventBookRows, eventOrderControls, eventReadingLayout } from './shared/event-reading-order.js';
 
@@ -28,6 +28,7 @@ const OPEN_TEXT = 'Open list';
 export function createPreviewView({
   isIos = isIosApp(),
   captureFocus,
+  comparison,
   createIcon = uiIcon,
   el,
   elements,
@@ -69,6 +70,7 @@ export function createPreviewView({
     loadToken = null;
     previewList = null;
     previewSession = null;
+    comparison?.set(null);
     justAdded.clear();
   }
 
@@ -426,10 +428,11 @@ export function createPreviewView({
         ? [collectedEditionCredit(el)] : [];
       if (hasGcdDetails(order.items)) credit.push(gcdDetailsCredit(el));
       if (hasTieInRatings(list.id, order.items)) credit.push(tieInRatingCredit(el));
-      const related = list.id === 'secret-empire-event'
-        ? [el('ul', { class: 'preview-list' }, sectionalStepRows(el, [{
-          kind: 'guide-link', catalogId: 'road-to-secret-empire', title: 'Road to Secret Empire',
-        }], { className: 'preview-group', guideId: list.id, onFollow: onFollowSectional }))]
+      const relatedSteps = previewRelatedGuideSteps(list.id);
+      const related = relatedSteps.length
+        ? [el('ul', { class: 'preview-list' }, sectionalStepRows(el, relatedSteps, {
+          className: 'preview-group', guideId: list.id, onFollow: onFollowSectional,
+        }))]
         : [];
       function show(mode, at, holdMode = false) {
         if (loadToken !== token) return false;
@@ -463,6 +466,7 @@ export function createPreviewView({
         return true;
       }
       show('issue', position);
+      return order;
     } catch (error) {
       if (loadToken !== token) return;
       await onIssueLoadFailure({
@@ -470,10 +474,18 @@ export function createPreviewView({
         list,
         isCurrent: () => loadToken === token,
         retry: () => {
-          if (loadToken === token) return loadIssues(list, { position });
+          if (loadToken === token) return startIssues(previewSession, { position });
         },
       });
     }
+  }
+
+  function startIssues(session, options) {
+    session.orderPending = true;
+    session.orderReady = loadIssues(session.list, options).finally(() => {
+      session.orderPending = false;
+    });
+    return session.orderReady;
   }
 
   async function open(list, options) {
@@ -495,7 +507,12 @@ export function createPreviewView({
     paint(list);
     nodes.dialog.showModal();
     void checkOffline(list, previewSession);
-    await loadIssues(list, options);
+    const session = previewSession;
+    const ready = startIssues(session, options);
+    comparison?.set(list, (retry) => retry && !session.orderPending
+      ? startIssues(session, { position: options?.position })
+      : session.orderReady);
+    await ready;
   }
 
   function wire() {
@@ -513,6 +530,7 @@ export function createPreviewView({
       previewSession = null;
       previewList = null;
       loadToken = null;
+      comparison?.set(null);
       offlineController?.abort();
       offlineController = null;
       offlineState = null;

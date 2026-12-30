@@ -500,6 +500,29 @@ export async function issuePosterCheck({ page, profile, check, imageRequests }) 
   if (!covers && !profile.desktop) {
     await tileBands(page, '#issue-focus-fb', label, check, !profile.textScale);
   }
+  if (profile.id === 'P04') {
+    const saved = await page.evaluate((key) => localStorage.getItem(key), KEY);
+    const hash = '#/issue/21034?order=secret-invasion-essential';
+    const summary = '#issue-other-guides > summary';
+    const link = '#issue-other-guides a[href="#/preview/secret-invasion"]';
+    await page.evaluate((route) => { location.hash = route; }, hash);
+    await page.waitForSelector(summary, { visible: true });
+    check(await page.$eval(summary, (node) => !node.parentElement.open && node.getBoundingClientRect().height >= 44),
+      `${label}: the closed other-guides summary has a full touch target`);
+    await page.$eval(summary, (node) => node.click());
+    await page.waitForSelector(link, { visible: true });
+    check(await page.$eval(link, (node) => node.getBoundingClientRect().height >= 44
+      && document.documentElement.scrollWidth <= innerWidth
+      && !document.querySelector('#issue-other-guides a[href="#/preview/secret-invasion-essential"]')),
+    `${label}: the exact alternate guide fits without clipping or including the current guide`);
+    await page.$eval(link, (node) => node.click());
+    await page.waitForSelector('#preview[open]');
+    await page.goBack();
+    await page.waitForFunction((route, selector) => location.hash === route
+      && document.activeElement?.matches(selector), {}, hash, link);
+    check(await page.evaluate((key) => localStorage.getItem(key), KEY) === saved,
+      `${label}: Back returns to the exact other-guide link without writing saved data`);
+  }
   if (profile.lifecycle) await staleContent(page, check, label);
   if (profile.order) {
     await openIssue(page);

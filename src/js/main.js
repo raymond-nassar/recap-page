@@ -61,6 +61,7 @@ import { createProgressView } from './views/progress.js';
 import { createSavedListsPresenter } from './views/shared/saved-lists.js';
 import { createFeedback, watchNoticeOverflow } from './views/shared/feedback.js';
 import { createIssueView } from './views/issue.js';
+import { createOtherGuides } from './views/other-guides.js';
 import { createReadingView, detailsHint } from './views/reading.js';
 import { createListRevisions } from './views/list-revisions.js';
 import { createReadingOrderSwitch } from './views/reading-order-switch.js';
@@ -81,6 +82,7 @@ import { createMcuPrepView } from './views/mcu-prep.js';
 import { createStoryTypesView } from './views/story-types.js';
 import { createStartingPointView, isOptionalGuideList } from './views/starting-point.js';
 import { createPreviewView } from './views/preview.js';
+import { createGuideComparison } from './views/guide-comparison.js';
 import { createSearchListsView, searchThumb } from './views/search-lists.js';
 import { createUniversesView } from './views/universes.js';
 import { universeResolver } from './lib/universes.js';
@@ -1527,7 +1529,7 @@ async function restoreSeriesOpener(destination) {
   else focusViewHeading(destination);
 }
 
-function navigateToGuidePreview(previewId, { previewPosition, preparedOrder, sectionalOpener } = {}) {
+function navigateToGuidePreview(previewId, { previewPosition, preparedOrder, sectionalOpener, fromComic = false } = {}) {
   const route = { view: 'new-to-comics', previewId, previewPosition };
   const href = formatRoute(route);
   if (!href) return;
@@ -1540,9 +1542,12 @@ function navigateToGuidePreview(previewId, { previewPosition, preparedOrder, sec
     delete current.seriesOpener;
     delete current.sectionalGuideOpener;
     delete current.guidePreviewOpener;
-    const opener = sectionalOpener
-      ? { sectionalGuideOpener: { key: sectionalOpener.dataset.key, view, to: href } }
-      : { guidePreviewOpener: previewId };
+    delete current.issueGuideOpener;
+    const opener = fromComic
+      ? { issueGuideOpener: { id: previewId, to: href } }
+      : sectionalOpener
+        ? { sectionalGuideOpener: { key: sectionalOpener.dataset.key, view, to: href } }
+        : { guidePreviewOpener: previewId };
     history.replaceState({ ...current, ...opener }, '', location.href);
     navigationPosition.push(href);
     history.replaceState({ ...history.state, guidePreviewParent: previewId }, '', location.href);
@@ -1784,7 +1789,7 @@ function syncHash({ push = false } = {}) {
     const current = history.state && typeof history.state === 'object' ? { ...history.state } : {};
     // A return target belongs to the one entry it was written for. Left behind, it would replay
     // on every later Back to that entry, reopening a Preview the reader had already closed.
-    const stale = ['issueFocusOpener', 'universeOpener', 'seriesOpener']
+    const stale = ['issueFocusOpener', 'universeOpener', 'seriesOpener', 'issueGuideOpener']
       .filter((key) => key !== keptOpener && Object.hasOwn(current, key));
     if (stale.length) {
       stale.forEach((key) => delete current[key]);
@@ -1841,6 +1846,10 @@ function applyRoute(route, { focus, filterIfAbsent, aboutTraversal = false, prep
       issueRoute = route;
       showView('issue', { focus });
       if (focus) void restoreUniverseOpener('issue');
+      const guideOpener = history.state?.issueGuideOpener;
+      if (focus && guideOpener && guideOpener.to === departedPreviewHref) {
+        void restoreIssueGuideOpener(guideOpener);
+      }
       return;
     }
     issueView.cancel();
@@ -2212,6 +2221,16 @@ function focusGuidePreviewOpener(previewId) {
   const link = guidePreviewLink(previewId);
   if (link?.isConnected) link.focus();
   else focusViewHeading('new-to-comics');
+}
+
+async function restoreIssueGuideOpener(opener) {
+  const held = document.activeElement;
+  const ready = issueDetailReady;
+  await ready;
+  await new Promise((resolve) => requestAnimationFrame(resolve));
+  const current = () => view === 'issue' && issueDetailReady === ready && history.state?.issueGuideOpener?.id === opener.id;
+  if (!current() || (document.activeElement !== held && document.activeElement !== document.body)) return;
+  return otherGuides.restore(opener.id, current);
 }
 
 function leaveGuidePreview() {
@@ -3895,7 +3914,7 @@ export function boot() {
       navigationPosition.beginRestore();
       applyRoute(route, { focus: true, filterIfAbsent: DEFAULT_FILTER, aboutTraversal });
       if (history.state?.readingPosition && !history.state?.issueFocusOpener && !history.state?.pathStopOpener
-        && !history.state?.sectionalGuideOpener) navigationPosition.restore();
+        && !history.state?.sectionalGuideOpener && !history.state?.issueGuideOpener) navigationPosition.restore();
       else navigationPosition.cancel();
     } else navigationPosition.cancel();
   });
@@ -4241,6 +4260,17 @@ const issueRatingView = createIssueRatingView({
   announce,
 });
 
+const ratedGuideIndex = createRatedGuideIndexLoader();
+const otherGuides = createOtherGuides({
+  el,
+  getRoot: () => globalThis.document?.querySelector('#issue-other-guides'),
+  loadIndex: ratedGuideIndex.load,
+  loadCatalog,
+  isSaved: (guide) => Boolean(listForCatalogId(store.state, guide.id)),
+  openPreview: (id) => navigateToGuidePreview(id, { fromComic: true }),
+  browseHref: formatRoute({ view: 'home', at: HOME_CARDS }),
+});
+
 const issueView = createIssueView({
   coverUrl,
   el,
@@ -4280,6 +4310,7 @@ const issueView = createIssueView({
   fact,
   getApi: () => api,
   getState: () => store.state,
+  otherGuides,
   loadCatalog,
   loadOrder: loadBundledOrder,
   onRead: openInReader,
@@ -4484,7 +4515,7 @@ const ratedView = createRatedComicsView({
   preservingFocus,
   seriesOnly,
   announce,
-  loader: createRatedGuideIndexLoader(),
+  loader: ratedGuideIndex,
   focusViewHeading,
   matchingIssueOpener,
   onCommit: () => syncHash({ push: true }),
@@ -4799,6 +4830,14 @@ const catalogView = createCatalogView({
 const previewView = createPreviewView({
   onFollowSectional: openSectionalDestination,
   captureFocus,
+  comparison: createGuideComparison({
+    el,
+    getRoot: () => globalThis.document?.querySelector('#preview-compare'),
+    getDialog: () => globalThis.document?.querySelector('#preview'),
+    loadCatalog,
+    loadOrder: loadBundledOrder,
+    getState: () => store.state,
+  }),
   el,
   elements: () => ({
     add: $('#preview-add'),

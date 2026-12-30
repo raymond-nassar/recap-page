@@ -340,3 +340,9 @@ export async function openLinkedGuide({ link, currentGuideId, open }) {
     ? { opened: true, guideId: link.catalogId, message: null }
     : { opened: false, guideId: currentGuideId, message: SECTIONAL_GUIDE_COPY.linkFailed };
 }
+
+export function previewRelatedGuideSteps(guideId) {
+  return guideId === 'secret-empire-event' ? [
+    { kind: 'guide-link', catalogId: 'road-to-secret-empire', title: 'Road to Secret Empire' },
+  ] : [];
+}
