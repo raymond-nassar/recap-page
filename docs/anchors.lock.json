@@ -1609,15 +1609,15 @@
     "fp": "a61496c78a00502b",
     "head": "| `uncertain` | A mutating request may have reached Google without a trustworthy result. Inspect Con"
   },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/IOS.md:535-567|0": {
-    "anchor": "docs/IOS.md:535-567",
-    "fp": "825af7ba5c2f9100",
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/IOS.md:535-577|0": {
+    "anchor": "docs/IOS.md:535-577",
+    "fp": "a322b4ff173a8e81",
     "head": "### Each build: reserve, export, seal, upload"
   },
   ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/IOS.md:555-559|0": {
     "anchor": "docs/IOS.md:555-559",
-    "fp": "09cad2e2a247e2db",
-    "head": "Never rerun either mode or dispatch it twice for the same number. Even failed or uncertain"
+    "fp": "7b30144416953060",
+    "head": "Never rerun either mode. Even failed or uncertain attempts block another attempt in that mode."
   },
   ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/MICROSOFT_STORE_SUBMISSION.md:577-579|0": {
     "anchor": "docs/MICROSOFT_STORE_SUBMISSION.md:577-579",
@@ -1634,9 +1634,9 @@
     "fp": "0209fd221c84d800",
     "head": "merge; a new manual workflow cannot be dispatched until it exists on the default branch."
   },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:325-331|0": {
-    "anchor": "docs/RELEASING.md:325-331",
-    "fp": "0ac7b7fd79909700",
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:327-334|0": {
+    "anchor": "docs/RELEASING.md:327-334",
+    "fp": "7e540905343d132c",
     "head": "Upload mode downloads the packet from the selected successful export run of this workflow on"
   },
   ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:99-102|0": {
@@ -1679,14 +1679,14 @@
     "fp": "fa779b8e01b8f8c9",
     "head": "## Signing and internal TestFlight"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/IOS.md:535-567|0": {
-    "anchor": "docs/IOS.md:535-567",
-    "fp": "825af7ba5c2f9100",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/IOS.md:535-577|0": {
+    "anchor": "docs/IOS.md:535-577",
+    "fp": "a322b4ff173a8e81",
     "head": "### Each build: reserve, export, seal, upload"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/RELEASING.md:274-301|0": {
-    "anchor": "docs/RELEASING.md:274-301",
-    "fp": "db1889f906600a13",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/RELEASING.md:274-303|0": {
+    "anchor": "docs/RELEASING.md:274-303",
+    "fp": "64c3e298c8b52c3c",
     "head": "## iOS allocation and exact-artifact contract"
   },
   ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#microsoft-store-handoff-submission-or-live-revie|docs/MICROSOFT_STORE_SUBMISSION.md:470-506|0": {

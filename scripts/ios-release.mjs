@@ -208,12 +208,38 @@ export function assertProtection(value, policies) {
     && policies.branch_policies[0].type === 'branch', 'environment must allow only the main branch');
 }
 
-export function assertRunHistory(runs, env, buildNumber) {
-  requireValue(!runs.some((run) => String(run.id) !== env.GITHUB_RUN_ID
-    && run.display_title === `iOS ${env.IOS_MODE} build ${buildNumber}`),
-  'build already attempted in this mode; stop and inspect the earlier run');
+// Only the deliver job holds the Apple secrets, so a run whose deliver job GitHub never gave a
+// runner cannot have signed or uploaded anything. The exports of builds 6, 22, 24 and 26 and the
+// uploads of 23 and 25 each lost a queued deliver job to runner scarcity with exactly this record:
+// run completed at attempt 1, deliver cancelled with runner id 0, an empty runner name and no
+// steps. Every deliver job that did start, including exports that failed within a minute, recorded
+// a nonzero runner and its steps. A deliver skipped because preflight refused has the same proof.
+// Anything else, including a rerun, a job still queued or waiting for approval, or a record that
+// cannot be read in full, stays an attempt.
+export function neverStarted(run, jobs) {
+  if (run?.status !== 'completed' || run.run_attempt !== 1 || !['failure', 'cancelled'].includes(run.conclusion)
+    || !Array.isArray(jobs?.jobs) || jobs.total_count !== jobs.jobs.length) return false;
+  if (!jobs.jobs.every((job) => job.run_id === run.id && job.run_attempt === 1)
+    || jobs.jobs.map((job) => job.name).sort().join() !== 'deliver,preflight') return false;
+  const deliver = jobs.jobs.find((job) => job.name === 'deliver');
+  return deliver.status === 'completed' && ['cancelled', 'skipped'].includes(deliver.conclusion)
+    && [0, null].includes(deliver.runner_id) && ['', null].includes(deliver.runner_name)
+    && Array.isArray(deliver.steps) && deliver.steps.length === 0;
+}
+
+export function historyCandidates(runs, env, buildNumber) {
+  return runs.filter((run) => String(run.id) !== env.GITHUB_RUN_ID && (
+    run.display_title === `iOS ${env.IOS_MODE} build ${buildNumber}`
+    || (env.IOS_MODE === 'upload' && Number(/^iOS upload build ([1-9]\d*)$/.exec(run.display_title)?.[1]) > buildNumber)));
+}
+
+export function assertRunHistory(runs, env, buildNumber, jobsByRun = new Map()) {
+  const attempted = runs.filter((run) => String(run.id) !== env.GITHUB_RUN_ID
+    && !neverStarted(run, jobsByRun.get(run.id)));
+  requireValue(!attempted.some((run) => run.display_title === `iOS ${env.IOS_MODE} build ${buildNumber}`),
+    'build already attempted in this mode; stop and inspect the earlier run');
   if (env.IOS_MODE === 'upload') {
-    requireValue(!runs.some((run) => {
+    requireValue(!attempted.some((run) => {
       const match = /^iOS upload build ([1-9]\d*)$/.exec(run.display_title);
       return match && Number(match[1]) > buildNumber;
     }), 'a newer build has an upload attempt; never upload an older allocation afterward');
@@ -248,6 +274,7 @@ async function preflight() {
   requireValue(env.IOS_MODE === 'export' ? entry.artifact === null : entry.artifact !== null,
     'export requires an unsealed reservation; upload requires a merged seal');
   // An unsuccessful or uncertain run consumes its attempt too. Never silently retry a sign/upload.
+  // The one exception is a run GitHub's own job record proves never gave deliver a runner.
   const runs = [];
   for (let page = 1; ; page++) {
     const response = await github(`actions/workflows/${workflowFile}/runs?event=workflow_dispatch&branch=main&per_page=100&page=${page}`);
@@ -256,7 +283,11 @@ async function preflight() {
     if (runs.length >= response.total_count) break;
     requireValue(response.workflow_runs.length > 0, 'incomplete run history');
   }
-  assertRunHistory(runs, env, entry.buildNumber);
+  const jobsByRun = new Map();
+  for (const run of historyCandidates(runs, env, entry.buildNumber)) {
+    jobsByRun.set(run.id, await github(`actions/runs/${run.id}/jobs?filter=all&per_page=100`));
+  }
+  assertRunHistory(runs, env, entry.buildNumber, jobsByRun);
   if (env.IOS_MODE === 'upload') {
     requireValue(/^[1-9]\d*$/.test(env.IOS_EXPORT_RUN ?? ''), 'export run is required');
     assertExportRun(await github(`actions/runs/${env.IOS_EXPORT_RUN}`), entry.buildNumber);

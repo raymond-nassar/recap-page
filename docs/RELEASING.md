@@ -275,7 +275,9 @@ Retrieved 2026-09-29:
 
 The append-only `packaging/ios/build-numbers.json` ledger owns all iOS build numbers. Development
 build 1 is retired from distribution. Reserve consecutively from 2, independently of product
-version, run number and time. Abandoned and failed reservations remain consumed. The current
+version, run number and time. Abandoned and failed reservations remain consumed. A reservation
+whose protected run GitHub proves never started is not failed: the
+[iOS workflow](IOS.md#each-build-reserve-export-seal-upload) describes that proof. The current
 single-component format stops at 9999 rather than inventing a new numbering scheme.
 
 ```text
@@ -325,7 +327,8 @@ Verification checks the exact merged seal and candidate identity, not just a sel
 Upload mode downloads the packet from the selected successful export run of this workflow on
 main, rechecks the current main ledger after approval, verifies exact bytes, then calls altool once.
 It does not rebuild or re-sign. Every mode refuses workflow reruns and previously attempted numbers
-in that mode, including failed attempts. After a failed or uncertain upload, inspect Apple state;
+in that mode, including failed attempts, except a run whose deliver job GitHub records as never
+given a runner. After a failed or uncertain upload, inspect Apple state;
 do not retry blindly. Upload in allocation order and confirm Apple's current build state before
 approval. The upload receipt records source, seal, run IDs, upload date and upload-plus-90-days
 estimated expiry; confirm Apple's actual expiry after processing.

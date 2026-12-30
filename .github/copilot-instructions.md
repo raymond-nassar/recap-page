@@ -387,8 +387,10 @@ every job that did not succeed, wait for the run to finish, then rerun once with
 `gh run rerun <run> --failed`. **Never do this to a protected release or publication workflow.**
 The iOS export and upload, the Android Candidate, the Google Play and Microsoft Store releases, the
 Store diagnosis and commit-only workflows and the Windows release preparation accept only a first
-attempt or forbid reruns, so follow their own runbook and get a fresh decision. An iOS export
-canceled this way, before any runner started, still consumed its build number.
+attempt or forbid reruns, so follow their own runbook and get a fresh decision. An iOS export or
+upload whose deliver job GitHub canceled this way, with no runner and no steps in its job record,
+no longer consumes its build number: the TestFlight preflight checks that record and allows a new
+dispatch, never a rerun. A run with any other or missing record still consumes it.
 
 After merging a pull request whose head tree equals the merge commit's tree and whose iOS jobs all
 passed on that head, cancel main's duplicate iOS push run: the pull request already proved that
