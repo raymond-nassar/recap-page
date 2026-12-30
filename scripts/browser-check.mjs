@@ -2742,8 +2742,15 @@ const SCENARIOS = [
       await page.evaluate((state, prefs) => {
         localStorage.setItem('mrt.state.v2', JSON.stringify(state));
         localStorage.setItem('mrt.settings', prefs);
+        localStorage.removeItem('mrt.cache-purge.v1');
       }, saved, settings(true));
       await page.reload({ waitUntil: 'load' });
+      // The seed is an older saved shape, so starting the app migrates it and strips the comics'
+      // descriptions, and those writes wait on the restore journal rather than on load. Measured
+      // here, the journal opened 4 ms before load, and delaying it by 300 ms snapshotted the raw
+      // seed and failed the check below, as CI did on 2026-12-30 (WACK 52798114216). The cleanup
+      // marker is rewritten only after those startup writes, so the snapshot waits for it.
+      await page.waitForFunction(() => Number(localStorage.getItem('mrt.cache-purge.v1')) > 0, { timeout: 15000 });
       const before = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       const go = async (hash, selector) => {
         await page.evaluate((h) => { location.hash = h; }, hash);
@@ -2833,8 +2840,13 @@ const SCENARIOS = [
       t.check('no other screen requests a Comic Vine cover, and the comic\'s own cover is never swapped for one',
         stray.length === 0 && sizes.every((url) => [next, coming].some((item) => url.includes(`/${item.issueId}-cv.jpg`)))
         && sizes.length > 0, JSON.stringify({ stray, sizes }));
-      t.check('showing Comic Vine covers changes nothing saved',
-        await page.evaluate((b) => localStorage.getItem('mrt.state.v2') === b, before));
+      const savedChange = await page.evaluate((b) => {
+        const after = localStorage.getItem('mrt.state.v2');
+        if (after === b) return null;
+        const [was, now] = [JSON.parse(b), JSON.parse(after)];
+        return Object.keys({ ...was, ...now }).filter((key) => JSON.stringify(was[key]) !== JSON.stringify(now[key]));
+      }, before);
+      t.check('showing Comic Vine covers changes nothing saved', savedChange === null, JSON.stringify({ changed: savedChange }));
 
       page.__comicVineImage = () => ({ status: 404, contentType: 'text/html', body: 'Not found' });
       await page.reload({ waitUntil: 'load' });
