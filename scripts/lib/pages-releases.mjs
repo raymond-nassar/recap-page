@@ -19,6 +19,10 @@ export const RECENT_RELEASES = 5;
 // new release note cannot publish without someone deciding what its label should say.
 export const PLATFORM_LABELS = new Map([
   [
+    "Large libraries have room to grow, so a library of more than 14,000 comics fits and opens offline. Every change you save is checked, and the app tells you if one wasn't saved. If a large library's comic details are ever lost from your device, you can restore a backup or start fresh.",
+    'Every platform.',
+  ],
+  [
     'The Android app is a little smaller to download.',
     'Android only.',
   ],
