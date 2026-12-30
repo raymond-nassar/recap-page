@@ -22974,7 +22974,7 @@ SCENARIOS.push({
     await pickFile(page, '#restore-file', file);
     await page.waitForFunction(() => document.querySelector('#restore-file').getAttribute('aria-invalid') === 'true');
     t.check('the reading-data restore refuses the complete file with nothing changed',
-      await page.$eval('#restore-report', (node) => node.textContent.includes('Reading data is unchanged'))
+      await page.$eval('#restore-report', (node) => node.textContent.includes("Your reading data hasn't changed. Choose a reading data backup from Recap Page and try again."))
         && JSON.stringify(await savedComplete(page)) === JSON.stringify(settled));
   },
 });
