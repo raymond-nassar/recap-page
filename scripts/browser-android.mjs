@@ -3861,6 +3861,24 @@ async function mobileLayout(page, label, narrow) {
   await page.waitForFunction(() => !document.querySelector('#android-list-sheet').open);
   await click(page, '#view-read details.full > summary');
   await page.waitForSelector('#rows .row');
+  // Fourth review C1: from 380px the title sits beside the checkbox and cover, narrower phones keep
+  // it below them, and the actions keep the row's full width either way.
+  const rowLayout = await page.$eval('#rows .row', (row) => {
+    const cover = row.querySelector('.thumb').getBoundingClientRect();
+    const info = row.querySelector('.row-info').getBoundingClientRect();
+    const actions = row.querySelector('.row-actions').getBoundingClientRect();
+    const style = getComputedStyle(row);
+    const inner = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    return { width: innerWidth, coverRight: cover.right, coverBottom: cover.bottom, info: [info.left, info.top], actions: actions.width, inner };
+  });
+  // Above 700px the Android layout keeps its own stacked rows, which C1 does not change.
+  if (rowLayout.width <= 700) {
+    check(rowLayout.width < 380
+      ? rowLayout.info[1] >= rowLayout.coverBottom - 1
+      : rowLayout.info[0] >= rowLayout.coverRight && rowLayout.info[1] < rowLayout.coverBottom,
+    `${label}: reading-list title ${rowLayout.width < 380 ? 'below' : 'beside'} the cover ${JSON.stringify(rowLayout)}`);
+  }
+  check(Math.abs(rowLayout.actions - rowLayout.inner) <= 1, `${label}: reading-list row actions keep the full width`);
   await click(page, '#btn-hero-done');
   await click(page, '#reading-filters input[value="read"]');
   check(await page.$$eval('#rows .row', (rows) => rows.length === 1), `${label}: original reading filter selects the one read issue`);
