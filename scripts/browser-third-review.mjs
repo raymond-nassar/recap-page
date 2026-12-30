@@ -250,3 +250,61 @@ export const thirdReviewLibrary = {
     }
   },
 };
+
+// Items 6 and 7. Completed's pills clear the empty message by 12px, and they and the library-link
+// pills are 44px targets; MCU Prep's sort fills its row when it stacks under the search; and Search
+// comics, Find a series and Browse a creator drop the extra panel around their one form.
+export const thirdReviewControls = {
+  id: 'third-review-controls',
+  title: 'Filter pills keep 44px targets and their gap, MCU Prep sort fills its row, single searches drop the panel',
+  async run(page, t) {
+    try {
+      for (const theme of ['light', 'dark', 'forced']) {
+        let done = await prepare(page, { width: 393, theme, route: 'completed' });
+        await page.waitForSelector('#view-completed:not([hidden]) #completed-empty:not([hidden])', { timeout: 15000 });
+        const completed = await page.evaluate(() => ({
+          pills: [...document.querySelectorAll('#view-completed .completion-filters .fp > span')].map((n) => n.getBoundingClientRect().height),
+          gap: document.getElementById('completed-empty').getBoundingClientRect().top
+            - document.querySelector('#view-completed .completion-filters').getBoundingClientRect().bottom,
+        }));
+        t.check(`completed 393px ${theme}: each pill is at least 44px tall`, completed.pills.length > 0 && completed.pills.every((h) => h >= 44), JSON.stringify(completed));
+        t.check(`completed 393px ${theme}: the pills sit at least 12px above the empty message`, completed.gap >= 12, JSON.stringify(completed));
+        await done();
+
+        done = await prepare(page, { width: 393, theme, route: 'catalog', catalog: actualCatalog });
+        await page.waitForSelector('#catalog-links .fp > span', { timeout: 15000 });
+        const links = await page.$$eval('#catalog-links .fp > span', (nodes) => nodes.map((n) => n.getBoundingClientRect().height).filter((h) => h > 0));
+        t.check(`library links 393px ${theme}: each pill is at least 44px tall`, links.every((h) => h >= 44), JSON.stringify(links));
+        await done();
+      }
+
+      let done = await prepare(page, { width: 393, route: 'marvel-on-screen', catalog: actualCatalog });
+      await page.waitForSelector('#view-marvel-on-screen:not([hidden]) .mcu-prep-sort', { timeout: 15000 });
+      const mcu = await page.evaluate(() => {
+        const box = (s) => document.querySelector(s).getBoundingClientRect();
+        return { sort: box('.mcu-prep-sort').width, search: box('.mcu-prep-search').width, row: box('.mcu-prep-controls').width };
+      });
+      t.check('MCU Prep 393px: the stacked sort fills its row like the search', Math.abs(mcu.sort - mcu.row) <= 1 && Math.abs(mcu.search - mcu.row) <= 1, JSON.stringify(mcu));
+      await done();
+      done = await prepare(page, { width: 1280, route: 'marvel-on-screen', catalog: actualCatalog });
+      await page.waitForSelector('#view-marvel-on-screen:not([hidden]) .mcu-prep-sort', { timeout: 15000 });
+      const wide = await page.evaluate(() => document.querySelector('.mcu-prep-sort').getBoundingClientRect().width);
+      t.check('MCU Prep 1280px: beside the search the sort keeps its 15rem', Math.abs(wide - 240) <= 2, String(wide));
+      await done();
+
+      for (const [route, form] of [['add-search', '#view-add-search > .search-page'], ['add-series', '#sec-series'], ['add-creator', '#sec-creator']]) {
+        done = await prepare(page, { width: 393, route });
+        await page.waitForFunction((id, selector) => document.getElementById(id)?.hidden === false && document.querySelector(selector), { timeout: 15000 }, `view-${route}`, form);
+        const m = await page.evaluate((selector) => {
+          const s = getComputedStyle(document.querySelector(selector));
+          return { border: s.borderTopStyle, padding: s.paddingLeft, background: s.backgroundColor };
+        }, form);
+        t.check(`${route} 393px: the single search form sits on the page without its own panel`,
+          m.border === 'none' && m.padding === '0px' && m.background === 'rgba(0, 0, 0, 0)', JSON.stringify(m));
+        await done();
+      }
+    } finally {
+      await restore(page);
+    }
+  },
+};

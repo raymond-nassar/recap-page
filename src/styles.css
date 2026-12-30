@@ -1686,7 +1686,9 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 /* Search is a destination, not a form inside a page, so its results and Browse by cards sit on the
    page like every other list instead of in a gray panel, and the field starts at the heading's edge.
    The other add pages keep the panel. */
-#view-add > .search-page { border: 0; border-radius: 0; background: none; padding: 0; }
+/* The same form moves to Search comics, and Find a series and Browse a creator are single searches
+   too, so they drop the panel as well; import and manual entry keep theirs (third review). */
+:is(#view-add, #view-add-search) > .search-page, #sec-series, #sec-creator { border: 0; border-radius: 0; background: none; padding: 0; }
 .search-scopes { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-6) 0 var(--space-4); }
 .search-scope, .order-choice {
   min-height: var(--target); padding: var(--space-2) var(--space-6); border: var(--stroke-1) solid var(--line-2);
@@ -2614,8 +2616,10 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .publishing-periods .home-path-arrow { grid-area: arrow; align-self: center; }
 
 .mcu-prep-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-5); }
-.mcu-prep-search { flex: 1 1 22rem; min-width: 0; }
-.mcu-prep-sort { flex: 0 1 15rem; min-width: 0; }
+/* Beside the search the sort keeps its 15rem; stacked under it on a phone, it fills the row like the
+   search does instead of ending at 240px (third review). */
+.mcu-prep-search { flex: 999 1 22rem; min-width: 0; }
+.mcu-prep-sort { flex: 1 1 15rem; min-width: 0; }
 .mcu-prep-date-help { flex-basis: 100%; margin: 0; }
 .mcu-prep-phase + .mcu-prep-phase { margin-top: var(--space-6); }
 .mcu-prep-releases {
@@ -3475,7 +3479,10 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .completion-more { flex: 1 1 12rem; border: 0; }
 .completion-more > .cta { padding-bottom: var(--space-4); }
 .yours-detail { color: var(--dim); font-size: var(--t-caption); }
-.completion-filters { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.completion-filters { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-4); margin: 0 0 var(--space-5); }
+/* Completed's and the library-link pills keep the 44px target the Reading List's pills have, and
+   Completed's no longer touch the empty message under them (third review). */
+:where(.completion-filters, .link-filter .filters) .fp > span { display: inline-flex; align-items: center; min-height: var(--target); }
 .list-feedback { overflow-wrap: anywhere; }
 .list-feedback h2 { font-size: var(--t-subtitle); }
 #completion-history-controls { overflow-wrap: anywhere; }

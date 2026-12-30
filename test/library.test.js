@@ -531,3 +531,9 @@ test('the empty Completed page has no decorative square', () => {
   const empty = html.match(/<div id="completed-empty"[\s\S]*?<\/div>/)[0];
   assert.doesNotMatch(empty, /empty-glyph/);
 });
+
+// Your ratings' Clear filters is the quiet action beside Apply, not a second filled button (third
+// review).
+test('Your ratings clears its filters with the quiet button style', () => {
+  assert.match(read('src/index.html'), /<button type="button" class="btn btn-g" id="rated-clear">/);
+});
