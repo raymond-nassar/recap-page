@@ -1,0 +1,163 @@
+{
+  "id": "unworthy-thor",
+  "name": "The Unworthy Thor",
+  "description": "Odinson, no longer worthy to lift his hammer, races to claim a second Mjolnir left behind by a lost world.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T20:41:14.904Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61718,
+      "title": "The Unworthy Thor (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61718/the_unworthy_thor_2016_1",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2016-11-02T00:00:00+0000",
+      "mu": "2017-05-08T00:00:00+0000",
+      "digitalId": 43180,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5804f628f039a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61719,
+      "title": "The Unworthy Thor (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61719/the_unworthy_thor_2016_2",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2016-12-07T00:00:00+0000",
+      "mu": "2017-06-12T00:00:00+0000",
+      "digitalId": 43492,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/583defbd3a23c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61720,
+      "title": "The Unworthy Thor (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61720/the_unworthy_thor_2016_3",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2017-01-04T00:00:00+0000",
+      "mu": "2017-07-10T00:00:00+0000",
+      "digitalId": 43861,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/585c29cea40ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Ryan Sook",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61721,
+      "title": "The Unworthy Thor (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61721/the_unworthy_thor_2016_4",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2017-02-08T00:00:00+0000",
+      "mu": "2017-08-14T00:00:00+0000",
+      "digitalId": 44046,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5890ed5dbd1b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61722,
+      "title": "The Unworthy Thor (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61722/the_unworthy_thor_2016_5",
+      "seriesId": 22655,
+      "seriesName": "The Unworthy Thor (2016 - 2017)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44326,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/58cbfd08511c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kim Jacinto",
+          "role": "penciler"
+        },
+        {
+          "name": "Olivier Coipel",
+          "role": "penciler"
+        },
+        {
+          "name": "Pascal Alixe",
+          "role": "penciler"
+        },
+        {
+          "name": "Jason Aaron",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

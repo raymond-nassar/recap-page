@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:44:53.522Z",
+  "generatedAt": "2026-12-31T20:41:20.057Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -1596,6 +1596,95 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-29T17:42:03.950Z"
+    },
+    {
+      "id": "deadpool-the-duck",
+      "file": "deadpool_the_duck.json",
+      "name": "Deadpool the Duck",
+      "description": "An accident fuses Deadpool and Howard the Duck into one body.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Stuart Moore"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Howard the Duck"
+      ],
+      "keywords": [
+        "Stuart Moore",
+        "Deadpool",
+        "Howard the Duck"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/585c07fcccfd8",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:19.352Z"
+    },
+    {
+      "id": "deadpool-vs-the-punisher",
+      "file": "deadpool_vs_the_punisher.json",
+      "name": "Deadpool vs. The Punisher",
+      "description": "Deadpool and the Punisher clash over how to deal with the same gang of criminals.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Fred Van Lente"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Punisher"
+      ],
+      "keywords": [
+        "Fred Van Lente",
+        "Deadpool",
+        "Punisher"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58e7de41b8cc7",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:20.057Z"
     },
     {
       "id": "infinity-countdown-wars",
@@ -7098,6 +7187,7 @@
         "marvel-knights-to-planet-x-50",
         "avengers-ultron-unlimited",
         "avengers-disassembled",
+        "avengers-by-mark-waid",
         "avengers-by-kurt-busiek"
       ],
       "count": 497,
@@ -9312,7 +9402,8 @@
       ],
       "contains": [
         "guardians-of-the-galaxy-before-the-last-annihilation",
-        "thanos-imperative"
+        "thanos-imperative",
+        "champions-by-mark-waid"
       ],
       "count": 371,
       "placeholderCount": 2,
@@ -9531,6 +9622,7 @@
         "dark"
       ],
       "contains": [
+        "deadpool-vs-the-punisher",
         "marvel-knights-to-planet-x-02",
         "marvel-knights-to-planet-x-13",
         "marvel-knights-to-planet-x-19",
@@ -10519,7 +10611,8 @@
         "thanos-war",
         "silver-surfer-thanos-quest",
         "infinity-war",
-        "blood-and-thunder"
+        "blood-and-thunder",
+        "unworthy-thor"
       ],
       "count": 272,
       "placeholderCount": 0,
@@ -12867,7 +12960,8 @@
       ],
       "contains": [
         "ms-marvel-by-g-willow-wilson",
-        "ms-marvel-after-civil-war-ii"
+        "ms-marvel-after-civil-war-ii",
+        "champions-by-mark-waid"
       ],
       "count": 192,
       "placeholderCount": 5,
@@ -13365,7 +13459,8 @@
         "Gerry Conway"
       ],
       "contains": [
-        "maximum-carnage"
+        "maximum-carnage",
+        "carnage-2015"
       ],
       "count": 55,
       "placeholderCount": 0,
@@ -20377,7 +20472,8 @@
       "contains": [
         "house-of-m-essential",
         "civil-war-essential",
-        "captain-america-reading-order-modern-marvel-era"
+        "captain-america-reading-order-modern-marvel-era",
+        "avengers-by-mark-waid"
       ],
       "count": 494,
       "placeholderCount": 0,
@@ -21665,6 +21761,9 @@
       "writers": [
         "Mark Waid"
       ],
+      "contains": [
+        "avengers-by-mark-waid"
+      ],
       "count": 92,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -22034,6 +22133,7 @@
       "contains": [
         "miles-morales-straight-out-of-brooklyn",
         "miles-morales-best-of",
+        "champions-by-mark-waid",
         "ultimate-comics-spider-man-by-brian-michael-bendis"
       ],
       "count": 385,
@@ -22111,7 +22211,8 @@
         "marvel-knights-to-planet-x-64",
         "marvel-knights-to-planet-x-76",
         "spider-man-identity-crisis",
-        "secret-war"
+        "secret-war",
+        "spider-man-deadpool-2016"
       ],
       "count": 2144,
       "placeholderCount": 7,
@@ -26002,6 +26103,307 @@
       "updatedAt": "2026-12-29T17:42:00.698Z"
     },
     {
+      "id": "avengers-by-mark-waid",
+      "file": "avengers_by_mark_waid.json",
+      "name": "Avengers by Mark Waid",
+      "description": "After Civil War II, the Avengers face Kang the Conqueror in a war fought across time.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "Kang the Conqueror"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Avengers"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/580e547031c2f",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:14.177Z"
+    },
+    {
+      "id": "unworthy-thor",
+      "file": "unworthy_thor.json",
+      "name": "The Unworthy Thor",
+      "description": "Odinson, no longer worthy to lift his hammer, races to claim a second Mjolnir left behind by a lost world.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thor"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Odinson",
+        "Thor"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5804f628f039a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:14.904Z"
+    },
+    {
+      "id": "champions-by-mark-waid",
+      "file": "champions_by_mark_waid.json",
+      "name": "Champions by Mark Waid",
+      "description": "Ms. Marvel, Nova and Miles Morales quit the Avengers after Civil War II and start a team of young heroes of their own.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan",
+        "Miles Morales",
+        "Nova"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Champions"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61442,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/57e5844f2b80c",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:15.659Z"
+    },
+    {
+      "id": "ghost-rider-2016",
+      "file": "ghost_rider_2016.json",
+      "name": "Ghost Rider (2016)",
+      "description": "Robbie Reyes, the Ghost Rider who drives a haunted car, teams up with Amadeus Cho and Laura Kinney against a new threat.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ghost Rider"
+      ],
+      "keywords": [
+        "Felipe Smith",
+        "Robbie Reyes",
+        "Ghost Rider"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57157,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5835b106e44c1",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:16.368Z"
+    },
+    {
+      "id": "carnage-2015",
+      "file": "carnage_2015.json",
+      "name": "Carnage (2015)",
+      "description": "Cletus Kasady hunts for the Darkhold while a task force struggles to stop him.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Gerry Conway"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Carnage"
+      ],
+      "keywords": [
+        "Gerry Conway",
+        "Carnage"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/57bb65ec36faf",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:17.086Z"
+    },
+    {
+      "id": "deadpool-before-secret-empire",
+      "file": "deadpool_before_secret_empire.json",
+      "name": "Deadpool before Secret Empire",
+      "description": "Deadpool's life as a hero for hire comes apart, marriage included, on the way into Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Gerry Duggan"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool"
+      ],
+      "keywords": [
+        "Gerry Duggan",
+        "Deadpool"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/57f54bd061062",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:17.803Z"
+    },
+    {
+      "id": "spider-man-deadpool-2016",
+      "file": "spider_man_deadpool_2016.json",
+      "name": "Spider-Man/Deadpool (2016)",
+      "description": "Spider-Man and Deadpool keep teaming up, whether Spider-Man likes it or not.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Joe Kelly",
+        "Joshua Corin"
+      ],
+      "count": 11,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Joe Kelly",
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 52567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/57dc369570dcd",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:18.608Z"
+    },
+    {
       "id": "daredevil-by-frank-miller",
       "file": "daredevil_by_frank_miller.json",
       "name": "Frank Miller's Daredevil",
@@ -26830,7 +27232,8 @@
         "Jason Aaron"
       ],
       "contains": [
-        "thor-after-war-of-the-realms"
+        "thor-after-war-of-the-realms",
+        "unworthy-thor"
       ],
       "count": 123,
       "placeholderCount": 0,
@@ -27056,7 +27459,8 @@
       "contains": [
         "damnation",
         "midnight-massacre",
-        "rise-of-the-midnight-sons"
+        "rise-of-the-midnight-sons",
+        "ghost-rider-2016"
       ],
       "count": 298,
       "placeholderCount": 0,
@@ -27122,7 +27526,11 @@
         "lighthearted"
       ],
       "contains": [
-        "deadpool-blood-bond"
+        "deadpool-the-duck",
+        "deadpool-vs-the-punisher",
+        "deadpool-blood-bond",
+        "deadpool-before-secret-empire",
+        "spider-man-deadpool-2016"
       ],
       "count": 540,
       "placeholderCount": 0,
@@ -27246,6 +27654,9 @@
       "tones": [
         "epic"
       ],
+      "contains": [
+        "avengers-by-mark-waid"
+      ],
       "count": 215,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -27361,7 +27772,8 @@
       "contains": [
         "minimum-carnage",
         "maximum-carnage",
-        "axis"
+        "axis",
+        "carnage-2015"
       ],
       "count": 258,
       "placeholderCount": 0,
@@ -27949,7 +28361,8 @@
         "marvel-knights-to-planet-x-29",
         "marvel-knights-to-planet-x-32",
         "marvel-knights-to-planet-x-42",
-        "inhumans-vs-x-men"
+        "inhumans-vs-x-men",
+        "champions-by-mark-waid"
       ],
       "count": 525,
       "placeholderCount": 0,

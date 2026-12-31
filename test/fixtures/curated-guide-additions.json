@@ -1467,6 +1467,78 @@
       },
       "rowCount": 6,
       "surface": "modern-timeline"
+    },
+    {
+      "id": "avengers-by-mark-waid",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "unworthy-thor",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "champions-by-mark-waid",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ghost-rider-2016",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "carnage-2015",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spider-man-deadpool-2016",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 11,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-the-duck",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-vs-the-punisher",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
     }
   ]
 }

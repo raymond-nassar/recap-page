@@ -1113,6 +1113,75 @@
       "coverIssueId": 61709
     },
     {
+      "id": "deadpool-the-duck",
+      "name": "Deadpool the Duck",
+      "description": "An accident fuses Deadpool and Howard the Duck into one body.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "deadpool-the-duck.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "deadpool_the_duck.json",
+      "characters": [
+        "Deadpool",
+        "Howard the Duck"
+      ],
+      "keywords": [
+        "Stuart Moore",
+        "Deadpool",
+        "Howard the Duck"
+      ],
+      "expect": 5,
+      "timeline": 2017,
+      "coverIssueId": 60617
+    },
+    {
+      "id": "deadpool-vs-the-punisher",
+      "name": "Deadpool vs. The Punisher",
+      "description": "Deadpool and the Punisher clash over how to deal with the same gang of criminals.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "deadpool-vs-the-punisher.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "deadpool_vs_the_punisher.json",
+      "characters": [
+        "Deadpool",
+        "Punisher"
+      ],
+      "keywords": [
+        "Fred Van Lente",
+        "Deadpool",
+        "Punisher"
+      ],
+      "expect": 5,
+      "timeline": 2017,
+      "coverIssueId": 62707
+    },
+    {
       "id": "infinity-countdown-wars",
       "name": "Infinity Countdown and Infinity Wars",
       "description": "Adam Warlock, Gamora, Loki and the Guardians of the Galaxy are drawn into the 2018 Infinity Stones saga. All-New Guardians of the Galaxy leads into Infinity Countdown, Infinity Wars and tie-ins such as Infinity Warps, Sleepwalker and Soldier Supreme.",
@@ -15775,6 +15844,239 @@
       "expect": 6,
       "timeline": 2016,
       "coverIssueId": 57267
+    },
+    {
+      "id": "avengers-by-mark-waid",
+      "name": "Avengers by Mark Waid",
+      "description": "After Civil War II, the Avengers face Kang the Conqueror in a war fought across time.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "avengers-by-mark-waid.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "avengers_by_mark_waid.json",
+      "characters": [
+        "Avengers",
+        "Kang the Conqueror"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Avengers"
+      ],
+      "expect": 6,
+      "timeline": 2016,
+      "coverIssueId": 61373
+    },
+    {
+      "id": "unworthy-thor",
+      "name": "The Unworthy Thor",
+      "description": "Odinson, no longer worthy to lift his hammer, races to claim a second Mjolnir left behind by a lost world.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "unworthy-thor.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "unworthy_thor.json",
+      "characters": [
+        "Thor"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Odinson",
+        "Thor"
+      ],
+      "expect": 5,
+      "timeline": 2016,
+      "coverIssueId": 61718
+    },
+    {
+      "id": "champions-by-mark-waid",
+      "name": "Champions by Mark Waid",
+      "description": "Ms. Marvel, Nova and Miles Morales quit the Avengers after Civil War II and start a team of young heroes of their own.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "champions-by-mark-waid.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "champions_by_mark_waid.json",
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan",
+        "Miles Morales",
+        "Nova"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Champions"
+      ],
+      "expect": 6,
+      "timeline": 2016,
+      "coverIssueId": 61442
+    },
+    {
+      "id": "ghost-rider-2016",
+      "name": "Ghost Rider (2016)",
+      "description": "Robbie Reyes, the Ghost Rider who drives a haunted car, teams up with Amadeus Cho and Laura Kinney against a new threat.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "ghost-rider-2016.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "ghost_rider_2016.json",
+      "characters": [
+        "Ghost Rider"
+      ],
+      "keywords": [
+        "Felipe Smith",
+        "Robbie Reyes",
+        "Ghost Rider"
+      ],
+      "expect": 5,
+      "timeline": 2016,
+      "coverIssueId": 57157
+    },
+    {
+      "id": "carnage-2015",
+      "name": "Carnage (2015)",
+      "description": "Cletus Kasady hunts for the Darkhold while a task force struggles to stop him.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "carnage-2015.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "carnage_2015.json",
+      "characters": [
+        "Carnage"
+      ],
+      "keywords": [
+        "Gerry Conway",
+        "Carnage"
+      ],
+      "expect": 6,
+      "timeline": 2016,
+      "coverIssueId": 56612
+    },
+    {
+      "id": "deadpool-before-secret-empire",
+      "name": "Deadpool before Secret Empire",
+      "description": "Deadpool's life as a hero for hire comes apart, marriage included, on the way into Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "deadpool-before-secret-empire.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "deadpool_before_secret_empire.json",
+      "characters": [
+        "Deadpool"
+      ],
+      "keywords": [
+        "Gerry Duggan",
+        "Deadpool"
+      ],
+      "expect": 12,
+      "timeline": 2016,
+      "coverIssueId": 56844
+    },
+    {
+      "id": "spider-man-deadpool-2016",
+      "name": "Spider-Man/Deadpool (2016)",
+      "description": "Spider-Man and Deadpool keep teaming up, whether Spider-Man likes it or not.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "spider-man-deadpool-2016.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "spider_man_deadpool_2016.json",
+      "characters": [
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Joe Kelly",
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "expect": 11,
+      "timeline": 2016,
+      "coverIssueId": 52567
     },
     {
       "id": "daredevil-by-frank-miller",

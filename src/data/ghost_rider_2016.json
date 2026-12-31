@@ -1,0 +1,159 @@
+{
+  "id": "ghost-rider-2016",
+  "name": "Ghost Rider (2016)",
+  "description": "Robbie Reyes, the Ghost Rider who drives a haunted car, teams up with Amadeus Cho and Laura Kinney against a new threat.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T20:41:16.368Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 57157,
+      "title": "Ghost Rider (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/57157/ghost_rider_2016_1",
+      "seriesId": 20866,
+      "seriesName": "Ghost Rider (2016 - 2017)",
+      "onSale": "2016-11-30T00:00:00+0000",
+      "mu": "2017-06-05T00:00:00+0000",
+      "digitalId": 43267,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5835b106e44c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Marco Checchetto",
+          "role": "penciler"
+        },
+        {
+          "name": "Tradd Moore",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57160,
+      "title": "Ghost Rider (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/57160/ghost_rider_2016_2",
+      "seriesId": 20866,
+      "seriesName": "Ghost Rider (2016 - 2017)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43976,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/585bf5f16f266",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 57162,
+      "title": "Ghost Rider (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/57162/ghost_rider_2016_3",
+      "seriesId": 20866,
+      "seriesName": "Ghost Rider (2016 - 2017)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 44437,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/90/5878fe257980b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 57163,
+      "title": "Ghost Rider (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/57163/ghost_rider_2016_4",
+      "seriesId": 20866,
+      "seriesName": "Ghost Rider (2016 - 2017)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44114,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/58a4870ab6b02",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "penciler"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 57164,
+      "title": "Ghost Rider (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/57164/ghost_rider_2016_5",
+      "seriesId": 20866,
+      "seriesName": "Ghost Rider (2016 - 2017)",
+      "onSale": "2017-03-29T00:00:00+0000",
+      "mu": "2017-10-02T00:00:00+0000",
+      "digitalId": 44926,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/80/58d530da54727",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Danilo S. Beyruth",
+          "role": "cover artist"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "penciler"
+        }
+      ]
+    }
+  ]
+}

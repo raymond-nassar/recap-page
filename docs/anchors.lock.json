@@ -5934,9 +5934,9 @@
     "fp": "3a6bffed9d7bfbb0",
     "head": "export function sortCatalog(lists) {"
   },
-  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-210|0": {
-    "anchor": "test/helpers/current-reading-library.mjs:25-210",
-    "fp": "f0a2fb1bbbeec2a6",
+  "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/current-reading-library.mjs:25-222|0": {
+    "anchor": "test/helpers/current-reading-library.mjs:25-222",
+    "fp": "731ae9f7adfef1e6",
     "head": "const { captureSha256, ...baseline } = JSON.parse(readFileSync("
   },
   "docs/BATCH_READING_LIST_DELIVERY.md|gate-non-mcu-regression-compatibility-early|test/helpers/owner-delivery-contract.mjs:342-371|0": {
@@ -6064,13 +6064,13 @@
     "fp": "ff9ba71742d8b8c0",
     "head": "\"chapterCount\": 78,"
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:29606-29743|0": {
-    "anchor": "src/data/catalog.json:29606-29743",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/catalog.json:30019-30156|0": {
+    "anchor": "src/data/catalog.json:30019-30156",
     "fp": "83cf4c463ae12fcd",
     "head": "\"paths\": ["
   },
-  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:17480-17531|0": {
-    "anchor": "src/data/curated-lists.json:17480-17531",
+  "docs/DATA_PROVENANCE.md|reading-path-provenance|src/data/curated-lists.json:17782-17833|0": {
+    "anchor": "src/data/curated-lists.json:17782-17833",
     "fp": "e9d6db0efa235099",
     "head": "\"paths\": ["
   },

@@ -425,18 +425,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 530 pinned reading-order payloads under
-[`src/data/`](../src/data): 524 active visible catalog files, two active internal parents,
+There are 569 pinned reading-order payloads under
+[`src/data/`](../src/data): 563 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 556 active files hold
-50,128 issue records covering 23,589 distinct tracked identities. The visible files hold 48,738 of those records;
+discovery but stay readable for saved lists and offline copies. The 565 active files hold
+50,189 issue records covering 23,589 distinct tracked identities. The visible files hold 48,799 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 556 active payloads, 42,795
-records carry a cover URL and 40,315 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 565 active payloads, 42,856
+records carry a cover URL and 40,376 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1220,10 +1220,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:17480-17531`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:17782-17833`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:29606-29743`.
+`src/data/catalog.json:30019-30156`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4795,6 +4795,45 @@ stronger-model review approved the comparisons of the three extended lead-ups wi
 recorded in their ledgers, and the comparisons of the 15 new lists, recorded in
 [their relationship record](../scripts/data/cbh-20-essentials-relationships.json). Every list that
 shares comics with another is kept in both. Existing saved data is unchanged.
+
+### Marvel NOW! 2.0 runs on the Modern Timeline
+
+On 2026-12-31 the repository owner asked for the Modern Timeline to cover
+[Comic Book Herald's Marvel Now 2.0 guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/), retrieved on 2026-12-31, after noticing that
+Infamous Iron Man and other direct follow-ups to Civil War II were missing. The guide names 518 issue
+positions, numbered here in page order, and 99 of them were already on the timeline. The owner chose
+to add the guide's runs that are already in the app, each as its own owner-selected run stop under
+[the placement rule](BATCH_READING_LIST_DELIVERY.md#gate-modern-timeline-placement-before-authoring),
+and set aside Gamora (2016) #1 to #5, source positions 125 to 129, by choice. Each list follows the
+curated reading-order route, credits "Selected by raymond-nassar for Modern Timeline", links the guide
+as its source and keeps the guide's source positions in its checklist. Each is typed as an event at
+the end of its year, and none repeats a comic already on the timeline. The 9 lists publish 61 exact
+comics from 61 source positions, with no gaps.
+
+| List | Year | Source positions | Published |
+|---|---|---|---|
+| [Avengers by Mark Waid](../src/data/orders/avengers-by-mark-waid.md) | 2016 | 1 to 6 | 6 |
+| [The Unworthy Thor](../src/data/orders/unworthy-thor.md) | 2016 | 26 to 30 | 5 |
+| [Champions by Mark Waid](../src/data/orders/champions-by-mark-waid.md) | 2016 | 43 to 48 | 6 |
+| [Ghost Rider (2016)](../src/data/orders/ghost-rider-2016.md) | 2016 | 79 to 83 | 5 |
+| [Carnage (2015)](../src/data/orders/carnage-2015.md) | 2016 | 196 to 201 | 6 |
+| [Deadpool before Secret Empire](../src/data/orders/deadpool-before-secret-empire.md) | 2016 | 282 to 288, 391 to 394, 412 | 12 |
+| [Spider-Man/Deadpool (2016)](../src/data/orders/spider-man-deadpool-2016.md) | 2016 | 385 to 390, 407 to 411 | 11 |
+| [Deadpool the Duck](../src/data/orders/deadpool-the-duck.md) | 2017 | 150 to 154 | 5 |
+| [Deadpool vs. The Punisher](../src/data/orders/deadpool-vs-the-punisher.md) | 2017 | 155 to 159 | 5 |
+
+Deadpool (2015) #27, at source position 289, already opens Secret Empire, so Deadpool before Secret
+Empire does not repeat it, and position 290 prints Deadpool (2015) #21 a second time. Deadpool (2015)
+#28 to #30 and Deadpool & the Mercs for Money (2016) #9 and #10 come before Secret Empire's later
+Deadpool chapters, so they stay in the same stop.
+
+Comic identities and details come from [the metadata provider](https://marvel.emreparker.com/v1), read
+offline from responses retrieved in owner-approved windows on 2026-12-15 and 2026-12-29. No new
+request was made, no marvel.com or read.marvel.com page was read, and no Grand Comics Database record
+was used. An independent review approved the comparisons of the 9 new lists with the whole library,
+recorded in [their relationship record](../scripts/data/marvel-now-2-relationships.json). Every list
+that shares comics with another is kept in both. Existing saved data is unchanged.
+
 ## Modern Timeline lead-ups to Infinity and Secret Wars
 
 The owner asked on 2026-12-12 for reading that builds up to the Modern Timeline's major events,

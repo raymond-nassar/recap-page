@@ -158,8 +158,9 @@ test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep am
   // seven lead-ups to later events add seven, and the eleven lead-ups to 2020s events add eleven.
   // The eight Comic Book Reading Orders events of 5.4.0 are dated; Busiek's creator run is not.
   // In 6.0.0 Queen in Black adds one dated event; the 28 spotlights are undated. The fifteen stops
-  // from the 20 essentials since Secret Wars article add fifteen dated events.
-  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 312 + 1 + 15 + installmentStorylineIds.length);
+  // from the 20 essentials since Secret Wars article add fifteen dated events, and the
+  // Marvel NOW! 2.0 runs add nine.
+  assert.equal(categories.find(({ key }) => key === 'marvel-ages').count, 312 + 1 + 15 + 9 + installmentStorylineIds.length);
   assert.equal(categories.find(({ key }) => key === 'marvel-on-screen').count, currentReadingCensus.mcu);
   assert.equal(categories.find(({ key }) => key === 'young-readers').count, 15);
 });
