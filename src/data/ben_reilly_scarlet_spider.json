@@ -1,0 +1,218 @@
+{
+  "id": "ben-reilly-scarlet-spider",
+  "name": "Ben Reilly: Scarlet Spider",
+  "description": "Ben Reilly, back from the dead, tries to make a life in Las Vegas.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:47.944Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62726,
+      "title": "Ben Reilly: Scarlet Spider (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62726/ben_reilly_scarlet_spider_2017_1",
+      "seriesId": 23021,
+      "seriesName": "Ben Reilly: Scarlet Spider (2017 - 2018)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-10-30T00:00:00+0000",
+      "digitalId": 44583,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/58f798921783b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63053,
+      "title": "Ben Reilly: Scarlet Spider (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/63053/ben_reilly_scarlet_spider_2017_2",
+      "seriesId": 23021,
+      "seriesName": "Ben Reilly: Scarlet Spider (2017 - 2018)",
+      "onSale": "2017-05-24T00:00:00+0000",
+      "mu": "2017-11-27T00:00:00+0000",
+      "digitalId": 45393,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/90/591c9b5d0084f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63055,
+      "title": "Ben Reilly: Scarlet Spider (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/63055/ben_reilly_scarlet_spider_2017_3",
+      "seriesId": 23021,
+      "seriesName": "Ben Reilly: Scarlet Spider (2017 - 2018)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-12-18T00:00:00+0000",
+      "digitalId": 44963,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/593991f482d4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63225,
+      "title": "Ben Reilly: Scarlet Spider (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/63225/ben_reilly_scarlet_spider_2017_4",
+      "seriesId": 23021,
+      "seriesName": "Ben Reilly: Scarlet Spider (2017 - 2018)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 45680,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/594c29343b053",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Andrew Hennessy",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63865,
+      "title": "Ben Reilly: Scarlet Spider (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/63865/ben_reilly_scarlet_spider_2017_5",
+      "seriesId": 23021,
+      "seriesName": "Ben Reilly: Scarlet Spider (2017 - 2018)",
+      "onSale": "2017-07-26T00:00:00+0000",
+      "mu": "2018-01-29T00:00:00+0000",
+      "digitalId": 45324,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/596d08b8a7e0f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64242,
+      "title": "Ben Reilly: Scarlet Spider (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/64242/ben_reilly_scarlet_spider_2017_6",
+      "seriesId": 23021,
+      "seriesName": "Ben Reilly: Scarlet Spider (2017 - 2018)",
+      "onSale": "2017-08-23T00:00:00+0000",
+      "mu": "2018-02-26T00:00:00+0000",
+      "digitalId": 45544,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/5988dfebb1c6f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Sliney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Peter David",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

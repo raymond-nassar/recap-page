@@ -625,6 +625,15 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     [...secretWarsLifted].map(([issueId, viewer]) => ({
       issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
     })));
+  // The Marvel NOW! 2.0 delivery put Tony Stark: Iron Man on the timeline, and the offline export
+  // matched exactly one viewer for each of these twelve; #12 and #13 already read in an event.
+  const tonyStarkIronMan = new Map([[69957, 29875], [69959, 29878], [69961, 29879], [69962, 29880],
+    [69963, 29881], [69964, 29883], [69965, 29884], [69966, 29882], [69967, 29886], [69968, 29887],
+    [69969, 29885], [70798, 29889]]);
+  assert.deepEqual(links.links.filter(({ issueId }) => tonyStarkIronMan.has(issueId)),
+    [...tonyStarkIronMan].map(([issueId, viewer]) => ({
+      issueId, viewer, basis: 'exact', source: 'continuity-guide-discord-2026-11-19',
+    })));
   const release550Viewers = links.links.filter(({ issueId }) => batchOnly.has(issueId));
   const wrongVolume1864 = new Map([
     { issueId: 56214, viewer: 12286, basis: 'exact', pages: [7, 50, 91, 93, 96, 98, 119] },
@@ -652,7 +661,8 @@ test('tie-in reader links keep the exact matched viewers and preserve every earl
     && !leadUpViewers.has(issueId) && !leadUp2020sViewers.has(issueId) && issueId !== lastRites
     && issueId !== queenInBlackThor
     && !marvelAgesViewers.has(issueId) && !creatorRunViewers.has(issueId)
-    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId) && !secretWarsLifted.has(issueId))
+    && !batchOnly.has(issueId) && !deadpoolCivilWar.has(issueId) && !secretWarsLifted.has(issueId)
+    && !tonyStarkIronMan.has(issueId))
     // #1864 corrected five wrong-volume links through the maintainer route, so the frozen digest is
     // checked against their exported records while the new test in marvel-comics-app-links pins
     // the corrections.

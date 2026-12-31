@@ -1,0 +1,171 @@
+{
+  "id": "rocket-raccoon-2016",
+  "name": "Rocket Raccoon (2016)",
+  "description": "Rocket is framed for murder and has to clear his name on Earth.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:35.975Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62061,
+      "title": "Rocket Raccoon (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62061/rocket_raccoon_2016_1",
+      "seriesId": 22718,
+      "seriesName": "Rocket Raccoon (2016 - 2017)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43445,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/585aa9a9dc495",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Coelho",
+          "role": "writer"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62062,
+      "title": "Rocket Raccoon (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62062/rocket_raccoon_2016_2",
+      "seriesId": 22718,
+      "seriesName": "Rocket Raccoon (2016 - 2017)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43834,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/586ebc9474e1e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Coelho",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62063,
+      "title": "Rocket Raccoon (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62063/rocket_raccoon_2016_3",
+      "seriesId": 22718,
+      "seriesName": "Rocket Raccoon (2016 - 2017)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44122,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/58a47afade447",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Jorge Coelho",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62064,
+      "title": "Rocket Raccoon (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/62064/rocket_raccoon_2016_4",
+      "seriesId": 22718,
+      "seriesName": "Rocket Raccoon (2016 - 2017)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44312,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/10/58cbed93493ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Coelho",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62065,
+      "title": "Rocket Raccoon (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/62065/rocket_raccoon_2016_5",
+      "seriesId": 22718,
+      "seriesName": "Rocket Raccoon (2016 - 2017)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-10-30T00:00:00+0000",
+      "digitalId": 44563,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/58f79d349a80a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jorge Coelho",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Nakayama",
+          "role": "penciler"
+        },
+        {
+          "name": "Matthew Rosenberg",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

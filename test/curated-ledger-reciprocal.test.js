@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { assertRelationshipReportExtension } from '../scripts/lib/owner-guide.mjs';
+import { assertRelationshipReportExtension, curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
 import { approvalDigestFor, digestCanonicalJson } from '../scripts/lib/cbh-inventory.mjs';
 
 function fixture() {
@@ -90,4 +90,59 @@ test('a local curated reciprocal review rejects a declined disposition despite v
   value.ledger.relationshipReview.dispositions[0].decision = 'declined';
   resignReview(value.ledger);
   assert.throws(() => check(value));
+});
+
+// Modern Timeline stops chosen from an article have no ledger; their selection's approved record is
+// the reciprocal authority instead, held to the same digest, authority and relationship checks.
+function stopFixture() {
+  const report = {
+    candidateId: 'later-stop', ledgerDigest: null, candidateCount: 3, comparisonCount: 1,
+    comparisons: [{ orderId: 'earlier-owner', relationship: 'candidate-subset', sharedCount: 3, sharedIds: ['2', '3', '4'] }],
+  };
+  report.reportDigest = curatedRelationshipReportDigestFor(report);
+  const record = {
+    schemaVersion: 1, status: 'approved',
+    candidates: [{
+      candidateId: 'later-stop', ledgerDigest: null, reportDigest: report.reportDigest, report,
+      dispositions: [{
+        orderId: 'earlier-owner', relationship: 'candidate-subset', sharedCount: 3, sharedIds: ['2', '3', '4'],
+        decision: 'approved', authorityType: 'stronger-model', authority: 'Synthetic stronger-model reviewer',
+        ledgerDigest: null, reportDigest: report.reportDigest,
+      }],
+    }],
+  };
+  record.approvalDigest = approvalDigestFor(record);
+  const previous = { candidateId: 'earlier-owner', comparisons: [] };
+  const current = {
+    ...previous,
+    comparisons: [{ orderId: 'later-stop', relationship: 'existing-subset', sharedCount: 3, sharedIds: ['2', '3', '4'] }],
+  };
+  return { record, previous, current };
+}
+
+function checkStop({ record, previous, current }) {
+  assertRelationshipReportExtension(previous, current, [], [], [], new Map(), new Map(), [{ file: 'record.json', record }]);
+}
+
+test('an approved Modern Timeline stop record is reciprocal authority for a later stop', () => {
+  const value = stopFixture();
+  assert.doesNotThrow(() => checkStop(value));
+  assert.throws(() => assertRelationshipReportExtension(value.previous, value.current), /registered reciprocal review/);
+});
+
+test('a stop record reciprocal review rejects an unapproved or re-signed-only change', () => {
+  const declined = stopFixture();
+  declined.record.candidates[0].dispositions[0].decision = 'declined';
+  declined.record.approvalDigest = approvalDigestFor(declined.record);
+  assert.throws(() => checkStop(declined));
+  const stale = stopFixture();
+  stale.record.candidates[0].dispositions[0].sharedIds = ['2', '3', '5'];
+  assert.throws(() => checkStop(stale), /approval digest/i);
+  const agent = stopFixture();
+  agent.record.candidates[0].dispositions[0].authorityType = 'agent-content-review';
+  agent.record.approvalDigest = approvalDigestFor(agent.record);
+  assert.throws(() => checkStop(agent), /stronger-model/);
+  const wrong = stopFixture();
+  wrong.current.comparisons[0].relationship = 'candidate-subset';
+  assert.throws(() => checkStop(wrong));
 });

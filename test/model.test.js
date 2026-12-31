@@ -51,7 +51,7 @@ import {
 } from '../src/js/lib/model.js';
 import { catalogCoverUrl } from '../src/js/lib/catalog.js';
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
-import { currentReadingCensus, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
+import { currentReadingCensus, marvelNow2Placeholders, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
 import { installmentStorylineEmpty } from './helpers/modern-timeline-installment-history.mjs';
 import { wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { winterSoldierServiceRecords } from './helpers/winter-soldier-correction-history.mjs';
@@ -1335,9 +1335,10 @@ test('the bundled orders carry a gap the payload field never reported', () => {
   // The four reviewed published corrections replace or omit the placeholders their plans name.
   // The owner-selected standard Gala replaces one remaining placeholder in each of Emma and Hope.
   // Emperor Doom, an app-only comic with no provider details, retires Namor's placeholder for it.
+  // Marvel NOW! 2.0 publishes Magic Bullets #4 as its own source-position placeholder.
   const expectedPlaceholders = 1112 + xmenEraPlaceholderDelta - xgoldCorrections.length
     - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length
-    - publishedCorrectionDelta.placeholders - 2 - emperorDoomCensusDelta.placeholders;
+    - publishedCorrectionDelta.placeholders - 2 - emperorDoomCensusDelta.placeholders + marvelNow2Placeholders.rows;
   assert.equal(claimed, expectedPlaceholders, 'the payload placeholder total moved; re-derive the figures in the record');
   assert.equal(placeholders, expectedPlaceholders, 'the bundled unopenable-placeholder total moved; re-derive the figures in the record');
   assert.equal(empty, currentReadingCensus.emptyRecords);
@@ -1627,8 +1628,10 @@ test('the bundled orders really do contain issues no lookup can answer for', () 
   // Emma and Hope retire two distinct placeholders for that already-counted standard comic.
   // Jim Starlin's Cosmic Saga carries Warlock Chronicles #8 with the refusal its own provider
   // lookup recorded, kept beside its database details; the two earlier copies recorded none.
+  // Marvel NOW! 2.0's Magic Bullets #4 placeholder adds one more identity no lookup can answer.
   assert.equal(refused.length, 1414 + xmenEraPlaceholderDelta + 36 + 41 - xgoldCorrections.length
-    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8 + 1 - 2 + 1);
+    - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length + 1 + 8 + 1 - 2 + 1
+    + marvelNow2Placeholders.rows);
   assert.equal(s.issues[-8000000000013474].detailsRefused, true);
   const infinity = JSON.parse(readFileSync(join(dataDir,
     'marvels_infinity_saga_gauntlet_wars_crusade_reading_order.json'), 'utf8'));

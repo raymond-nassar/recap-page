@@ -1,0 +1,340 @@
+{
+  "id": "infamous-iron-man",
+  "name": "Infamous Iron Man",
+  "description": "Victor von Doom takes up the Iron Man armor and tries to do good in Tony Stark's absence.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:25.540Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 12,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61547,
+      "title": "Infamous Iron Man (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61547/infamous_iron_man_2016_1",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42921,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/57fe4e5edaea0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61548,
+      "title": "Infamous Iron Man (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61548/infamous_iron_man_2016_2",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2016-11-16T00:00:00+0000",
+      "mu": "2017-05-22T00:00:00+0000",
+      "digitalId": 43196,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/5820be76ab79f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61549,
+      "title": "Infamous Iron Man (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61549/infamous_iron_man_2016_3",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43426,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/20/585d4bf942dff",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61550,
+      "title": "Infamous Iron Man (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61550/infamous_iron_man_2016_4",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43813,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5878ff3e13d30",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61551,
+      "title": "Infamous Iron Man (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61551/infamous_iron_man_2016_5",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44117,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/58a22cf23a5b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61552,
+      "title": "Infamous Iron Man (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61552/infamous_iron_man_2016_6",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-03-29T00:00:00+0000",
+      "mu": "2017-10-02T00:00:00+0000",
+      "digitalId": 44290,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/b0/58d156f65d987",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61553,
+      "title": "Infamous Iron Man (2016) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/61553/infamous_iron_man_2016_7",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-04-26T00:00:00+0000",
+      "digitalId": 44554,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/58f79fceb2913",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61554,
+      "title": "Infamous Iron Man (2016) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/61554/infamous_iron_man_2016_8",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-05-24T00:00:00+0000",
+      "mu": "2017-11-27T00:00:00+0000",
+      "digitalId": 44754,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/591c9b8a23f9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61555,
+      "title": "Infamous Iron Man (2016) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/61555/infamous_iron_man_2016_9",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 44978,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/594c2a569d2ef",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61556,
+      "title": "Infamous Iron Man (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/61556/infamous_iron_man_2016_10",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-07-26T00:00:00+0000",
+      "mu": "2018-01-29T00:00:00+0000",
+      "digitalId": 45279,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/596d13447b471",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61557,
+      "title": "Infamous Iron Man (2016) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/61557/infamous_iron_man_2016_11",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-08-30T00:00:00+0000",
+      "mu": "2018-03-05T00:00:00+0000",
+      "digitalId": 45472,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/59935018ac823",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61558,
+      "title": "Infamous Iron Man (2016) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/61558/infamous_iron_man_2016_12",
+      "seriesId": 22596,
+      "seriesName": "Infamous Iron Man (2016 - 2017)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2018-04-02T00:00:00+0000",
+      "digitalId": 45756,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/59c288b5a8e5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "venom-2016",
+  "name": "Venom (2016)",
+  "description": "The Venom symbiote finds a new host in a down-and-out army veteran.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:26.924Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61739,
+      "title": "Venom (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61739/venom_2016_1",
+      "seriesId": 22657,
+      "seriesName": "Venom (2016 - 2018)",
+      "onSale": "2016-11-23T00:00:00+0000",
+      "mu": "2017-05-29T00:00:00+0000",
+      "digitalId": 43252,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/582cadb5dbb29",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Costa",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61740,
+      "title": "Venom (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61740/venom_2016_2",
+      "seriesId": 22657,
+      "seriesName": "Venom (2016 - 2018)",
+      "onSale": "2016-12-21T00:00:00+0000",
+      "mu": "2017-06-26T00:00:00+0000",
+      "digitalId": 43460,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/584b25ea41ed4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Costa",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61741,
+      "title": "Venom (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61741/venom_2016_3",
+      "seriesId": 22657,
+      "seriesName": "Venom (2016 - 2018)",
+      "onSale": "2017-01-18T00:00:00+0000",
+      "mu": "2017-07-24T00:00:00+0000",
+      "digitalId": 43860,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/587510a995302",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Costa",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61742,
+      "title": "Venom (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61742/venom_2016_4",
+      "seriesId": 22657,
+      "seriesName": "Venom (2016 - 2018)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44101,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/589deb47b28b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Costa",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61743,
+      "title": "Venom (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61743/venom_2016_5",
+      "seriesId": 22657,
+      "seriesName": "Venom (2016 - 2018)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44331,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/80/58c1c8fb5bee2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Iban Coello",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Costa",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61744,
+      "title": "Venom (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61744/venom_2016_6",
+      "seriesId": 22657,
+      "seriesName": "Venom (2016 - 2018)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-04-19T00:00:00+0000",
+      "digitalId": 44538,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58ee9e0fde730",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Gerardo Sandoval",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Costa",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

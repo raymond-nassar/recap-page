@@ -175,12 +175,13 @@ test('Miles Morales best-of classifies its relationships against the full curren
   assert.equal(report.candidateCount, 84);
   assert.equal(report.comparisonCount, catalog.lists.length - 1);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'candidate-subset').length, 1);
-  assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 21 + 2);
+  assert.equal(report.comparisons.filter((entry) => entry.relationship === 'partial').length, 21 + 2 + 1);
   // The 5.3.0 Ultimate Comics Spider-Man by Bendis guide shares 15 of these comics, the twentieth partial,
   // and the 5.4.0 Road To Absolute Carnage lead-up shares 6, the twenty-first. The 6.0.0 Cyclops and
-  // Mysterio spotlights share 4 and 5, as their batch review approved.
+  // Mysterio spotlights share 4 and 5, as their batch review approved. The Marvel NOW! 2.0 Spider-Man
+  // stop shares 3, approved in its relationship record.
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'none').length,
-    report.comparisonCount - 22 - 2);
+    report.comparisonCount - 22 - 2 - 1);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'exact').length, 0);
   assert.equal(report.comparisons.filter((entry) => entry.relationship === 'existing-subset').length, 0);
   assert.deepEqual(report.comparisons.map((entry) => entry.orderId),
@@ -205,6 +206,7 @@ test('Miles Morales best-of classifies its relationships against the full curren
     ['secret-wars-2015-event-tie-ins', 'partial'],
     ['spider-gwen-reading-order', 'partial'],
     ['spider-man-2099-reading-order', 'partial'],
+    ['spider-man-miles-morales-2017', 'partial'],
     ['spider-verse', 'partial'],
     ['the-maker-reading-order', 'partial'],
     ['ultimate-comics-spider-man-by-brian-michael-bendis', 'partial'],

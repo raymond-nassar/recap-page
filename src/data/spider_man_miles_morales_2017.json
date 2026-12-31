@@ -1,0 +1,248 @@
+{
+  "id": "spider-man-miles-morales-2017",
+  "name": "Spider-Man by Brian Michael Bendis",
+  "description": "Miles Morales juggles school, family and being Spider-Man.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:39.492Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 8,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 55706,
+      "title": "Spider-Man (2016) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/55706/spider-man_2016_12",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43841,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/585c248ef3e9f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55707,
+      "title": "Spider-Man (2016) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/55707/spider-man_2016_13",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44094,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/f0/589deb5c4a277",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55708,
+      "title": "Spider-Man (2016) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/55708/spider-man_2016_14",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-03-15T00:00:00+0000",
+      "digitalId": 44315,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58c17b9c3d332",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55709,
+      "title": "Spider-Man (2016) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/55709/spider-man_2016_15",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-04-05T00:00:00+0000",
+      "mu": "2017-10-09T00:00:00+0000",
+      "digitalId": 44475,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/58dec73e538ee",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Sara Pichelli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Szymon Kudranski",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55710,
+      "title": "Spider-Man (2016) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/55710/spider-man_2016_16",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-05-03T00:00:00+0000",
+      "mu": "2017-11-06T00:00:00+0000",
+      "digitalId": 44772,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5900ab7e0f5b7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61074,
+      "title": "Spider-Man (2016) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/61074/spider-man_2016_17",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-06-07T00:00:00+0000",
+      "mu": "2017-12-11T00:00:00+0000",
+      "digitalId": 44997,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/d0/593063222a71c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61075,
+      "title": "Spider-Man (2016) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/61075/spider-man_2016_18",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-07-05T00:00:00+0000",
+      "mu": "2018-01-08T00:00:00+0000",
+      "digitalId": 45227,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/5955393b1156b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Brown",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61076,
+      "title": "Spider-Man (2016) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/61076/spider-man_2016_19",
+      "seriesId": 20508,
+      "seriesName": "Spider-Man (2016 - 2018)",
+      "onSale": "2017-08-02T00:00:00+0000",
+      "mu": "2018-02-05T00:00:00+0000",
+      "digitalId": 45433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/596d1464d1db1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jan Bazaldua",
+          "role": "cover artist"
+        },
+        {
+          "name": "Patrick Brown",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

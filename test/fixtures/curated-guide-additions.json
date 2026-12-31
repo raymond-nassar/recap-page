@@ -1469,7 +1469,207 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "doctor-strange-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "road-to-secret-empire"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "us-avengers-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "road-to-secret-empire"
+      },
+      "rowCount": 4,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "amazing-spider-man-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "road-to-secret-empire"
+      },
+      "rowCount": 3,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "sam-wilson-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "road-to-secret-empire"
+      },
+      "rowCount": 3,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-the-duck",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "deadpool-vs-the-punisher",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spider-man-miles-morales-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 8,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "old-man-logan-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 2,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "moon-knight-by-jeff-lemire",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "daredevil-by-charles-soule",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 11,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "doctor-strange-sorcerers-supreme",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "defenders-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "iron-fist-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "all-new-guardians-of-the-galaxy",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "america-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "royals-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spider-men-ii",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "spectacular-spider-man-2017",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "ben-reilly-scarlet-spider",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "invincible-iron-man-search-for-tony-stark",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 8,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "black-panther-and-the-crew",
+      "insertionAnchor": {
+        "beforeId": "infinity-countdown-wars"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "tony-stark-iron-man-before-war-of-the-realms",
+      "insertionAnchor": {
+        "beforeId": "age-of-x-man"
+      },
+      "rowCount": 11,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "tony-stark-iron-man-after-war-of-the-realms",
+      "insertionAnchor": {
+        "beforeId": "iron-man-2020"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
       "id": "avengers-by-mark-waid",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "occupy-avengers",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "great-lakes-avengers-2016",
       "insertionAnchor": {
         "beforeId": "daredevil-by-frank-miller"
       },
@@ -1485,11 +1685,35 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "mighty-captain-marvel-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
       "id": "champions-by-mark-waid",
       "insertionAnchor": {
         "beforeId": "daredevil-by-frank-miller"
       },
       "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "infamous-iron-man",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "invincible-iron-man-ironheart",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 11,
       "surface": "modern-timeline"
     },
     {
@@ -1501,6 +1725,46 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "venom-2016",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "nova-2016",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "thanos-by-jeff-lemire",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 11,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "star-lord-2016",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "thunderbolts-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 3,
+      "surface": "modern-timeline"
+    },
+    {
       "id": "carnage-2015",
       "insertionAnchor": {
         "beforeId": "daredevil-by-frank-miller"
@@ -1509,7 +1773,63 @@
       "surface": "modern-timeline"
     },
     {
+      "id": "black-panther-world-of-wakanda",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "totally-awesome-hulk-after-civil-war-ii",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "black-widow-by-mark-waid",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "scarlet-witch-2015",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 4,
+      "surface": "modern-timeline"
+    },
+    {
       "id": "deadpool-before-secret-empire",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 12,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "guardians-of-the-galaxy-after-civil-war-ii",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 5,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "silver-surfer-2016",
+      "insertionAnchor": {
+        "beforeId": "daredevil-by-frank-miller"
+      },
+      "rowCount": 6,
+      "surface": "modern-timeline"
+    },
+    {
+      "id": "moon-girl-and-devil-dinosaur-2016",
       "insertionAnchor": {
         "beforeId": "daredevil-by-frank-miller"
       },
@@ -1525,17 +1845,18 @@
       "surface": "modern-timeline"
     },
     {
-      "id": "deadpool-the-duck",
+      "id": "doctor-strange-punisher-magic-bullets",
       "insertionAnchor": {
-        "beforeId": "infinity-countdown-wars"
+        "beforeId": "daredevil-by-frank-miller"
       },
-      "rowCount": 5,
+      "rowCount": 4,
+      "placeholderRowCount": 1,
       "surface": "modern-timeline"
     },
     {
-      "id": "deadpool-vs-the-punisher",
+      "id": "rocket-raccoon-2016",
       "insertionAnchor": {
-        "beforeId": "infinity-countdown-wars"
+        "beforeId": "daredevil-by-frank-miller"
       },
       "rowCount": 5,
       "surface": "modern-timeline"

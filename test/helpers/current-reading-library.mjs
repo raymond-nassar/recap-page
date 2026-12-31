@@ -125,6 +125,13 @@ export function laterReviewedComparison(laterId, orderId) {
   ));
   return report.comparisons.find((entry) => entry.orderId === orderId);
 }
+// Doctor Strange/Punisher: Magic Bullets #4 has no provider record (#1922), so it is the one
+// Marvel NOW! 2.0 row published as a source-position placeholder; derive it from the registry.
+const marvelNow2Guides = registeredCuratedGuides.filter(({ id }) => marvelNow2StopIds.includes(id));
+export const marvelNow2Placeholders = Object.freeze({
+  rows: marvelNow2Guides.reduce((total, guide) => total + (guide.placeholderRowCount ?? 0), 0),
+  entries: marvelNow2Guides.filter((guide) => Object.hasOwn(guide, 'placeholderRowCount')).length,
+});
 const baselineRegistrations = registrations.filter((entry) => Object.hasOwn(entry, 'baselineRowCount'));
 const baselineOwnerIds = new Set(baselineRegistrations.map(({ id }) => id));
 for (const registration of baselineRegistrations) {

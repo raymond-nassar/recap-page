@@ -1,0 +1,230 @@
+{
+  "id": "black-panther-world-of-wakanda",
+  "name": "Black Panther: World of Wakanda",
+  "description": "Two of the Dora Milaje fall in love while Wakanda changes around them.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:30.394Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61406,
+      "title": "Black Panther: World of Wakanda (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61406/black_panther_world_of_wakanda_2016_1",
+      "seriesId": 22549,
+      "seriesName": "Black Panther: World of Wakanda (2016 - 2017)",
+      "onSale": "2016-11-09T00:00:00+0000",
+      "mu": "2017-05-15T00:00:00+0000",
+      "digitalId": 43189,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/581767174ecf7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Afua Richardson",
+          "role": "penciler"
+        },
+        {
+          "name": "Alitha E. Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Roxane Gay",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        },
+        {
+          "name": "Yona Harvey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61407,
+      "title": "Black Panther: World of Wakanda (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61407/black_panther_world_of_wakanda_2016_2",
+      "seriesId": 22549,
+      "seriesName": "Black Panther: World of Wakanda (2016 - 2017)",
+      "onSale": "2016-12-21T00:00:00+0000",
+      "mu": "2017-06-26T00:00:00+0000",
+      "digitalId": 43488,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/c0/584b0af11db8a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Afua Richardson",
+          "role": "penciler"
+        },
+        {
+          "name": "Alitha E. Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Roxane Gay",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61408,
+      "title": "Black Panther: World of Wakanda (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61408/black_panther_world_of_wakanda_2016_3",
+      "seriesId": 22549,
+      "seriesName": "Black Panther: World of Wakanda (2016 - 2017)",
+      "onSale": "2017-01-18T00:00:00+0000",
+      "mu": "2017-07-24T00:00:00+0000",
+      "digitalId": 43743,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/5873ef248e1f3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Afua Richardson",
+          "role": "penciler"
+        },
+        {
+          "name": "Alitha E. Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Roxane Gay",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61409,
+      "title": "Black Panther: World of Wakanda (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61409/black_panther_world_of_wakanda_2016_4",
+      "seriesId": 22549,
+      "seriesName": "Black Panther: World of Wakanda (2016 - 2017)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44080,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/b0/589a3cde2e832",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Afua Richardson",
+          "role": "penciler"
+        },
+        {
+          "name": "Alitha E. Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Roxane Gay",
+          "role": "writer"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61410,
+      "title": "Black Panther: World of Wakanda (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61410/black_panther_world_of_wakanda_2016_5",
+      "seriesId": 22549,
+      "seriesName": "Black Panther: World of Wakanda (2016 - 2017)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44270,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/58c1c98eef364",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Afua Richardson",
+          "role": "penciler"
+        },
+        {
+          "name": "Alitha E. Martinez",
+          "role": "penciler"
+        },
+        {
+          "name": "Roxane Gay",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61411,
+      "title": "Black Panther: World of Wakanda (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61411/black_panther_world_of_wakanda_2016_6",
+      "seriesId": 22549,
+      "seriesName": "Black Panther: World of Wakanda (2016 - 2017)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44520,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/e0/58ee3ae067f64",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Roberto Poggi",
+          "role": "cover artist"
+        },
+        {
+          "name": "Joe Bennett",
+          "role": "penciler"
+        },
+        {
+          "name": "R Rahzzah",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Rembert Browne",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "tony-stark-iron-man-after-war-of-the-realms",
+  "name": "Tony Stark: Iron Man after War of the Realms",
+  "description": "Tony faces Ultron as the line between people and machines begins to blur.",
+  "source": "https://www.comicbookherald.com/iron-man-reading-order/",
+  "sourceSection": "Marvel Fresh Start – Iron Man Comics and Latest Additions",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T22:02:44.184Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 70798,
+      "title": "Tony Stark: Iron Man (2018) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/70798/tony_stark_iron_man_2018_14",
+      "seriesId": 24309,
+      "seriesName": "Tony Stark: Iron Man (2018 - 2019)",
+      "onSale": "2019-07-24T00:00:00+0000",
+      "mu": "2019-07-24T00:00:00+0000",
+      "digitalId": 51963,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5d2c926187c93",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "In-Hyuk Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Zub",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70799,
+      "title": "Tony Stark: Iron Man (2018) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/70799/tony_stark_iron_man_2018_15",
+      "seriesId": 24309,
+      "seriesName": "Tony Stark: Iron Man (2018 - 2019)",
+      "onSale": "2019-08-21T00:00:00+0000",
+      "mu": "2020-02-24T00:00:00+0000",
+      "digitalId": 52387,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/10/5d54221d1cb96",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Juanan Ramirez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Francesco Manna",
+          "role": "penciler"
+        },
+        {
+          "name": "Rod Reis",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Zub",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 70800,
+      "title": "Tony Stark: Iron Man (2018) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/70800/tony_stark_iron_man_2018_16",
+      "seriesId": 24309,
+      "seriesName": "Tony Stark: Iron Man (2018 - 2019)",
+      "onSale": "2019-09-18T00:00:00+0000",
+      "mu": "2019-09-18T00:00:00+0000",
+      "digitalId": 52570,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5d767203cd1b6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Valerio Schiti",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alexander Lozano",
+          "role": "penciler"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Zub",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 79897,
+      "title": "Tony Stark: Iron Man (2018) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/79897/tony_stark_iron_man_2018_17",
+      "seriesId": 24309,
+      "seriesName": "Tony Stark: Iron Man (2018 - 2019)",
+      "onSale": "2019-10-23T00:00:00+0000",
+      "mu": "2019-10-23T00:00:00+0000",
+      "digitalId": 52815,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/60/5da4ca5e31b03",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Manna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alexander Lozano",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        },
+        {
+          "name": "Jim Zub",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 79898,
+      "title": "Tony Stark: Iron Man (2018) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/79898/tony_stark_iron_man_2018_18",
+      "seriesId": 24309,
+      "seriesName": "Tony Stark: Iron Man (2018 - 2019)",
+      "onSale": "2019-11-20T00:00:00+0000",
+      "mu": "2019-11-20T00:00:00+0000",
+      "digitalId": 53033,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5dc98ab28f756",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Paco Medina",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alexander Lozano",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 79899,
+      "title": "Tony Stark: Iron Man (2018) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/79899/tony_stark_iron_man_2018_19",
+      "seriesId": 24309,
+      "seriesName": "Tony Stark: Iron Man (2018 - 2019)",
+      "onSale": "2019-12-18T00:00:00+0000",
+      "mu": "2020-06-22T00:00:00+0000",
+      "digitalId": 53303,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5defb2414456f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Francesco Manna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alexander Lozano",
+          "role": "penciler"
+        },
+        {
+          "name": "Christos Gage",
+          "role": "writer"
+        },
+        {
+          "name": "Dan Slott",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "id": "daredevil-by-charles-soule",
+  "name": "Daredevil by Charles Soule",
+  "description": "Matt Murdock, now a prosecutor in New York, takes on new cases and old enemies.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:41.597Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 11,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 56724,
+      "title": "Daredevil (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/56724/daredevil_2015_15",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43791,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/586eb49c12478",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dan Panosian",
+          "role": "penciler"
+        },
+        {
+          "name": "Goran Sudzuka",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56725,
+      "title": "Daredevil (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/56725/daredevil_2015_16",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43792,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/00/587f9a910e291",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dan Panosian",
+          "role": "penciler"
+        },
+        {
+          "name": "Goran Sudzuka",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60581,
+      "title": "Daredevil (2015) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/60581/daredevil_2015_17",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44082,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/589a44515e4d3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60582,
+      "title": "Daredevil (2015) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/60582/daredevil_2015_18",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44276,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/e0/58c1d20eba36e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60583,
+      "title": "Daredevil (2015) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/60583/daredevil_2015_19",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44522,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/58ee42ac07498",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Marc Laming",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60584,
+      "title": "Daredevil (2015) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/60584/daredevil_2015_20",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-05-17T00:00:00+0000",
+      "mu": "2017-11-20T00:00:00+0000",
+      "digitalId": 44742,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/a0/59121f09d47fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ron Garney",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60585,
+      "title": "Daredevil (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/60585/daredevil_2015_21",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-06-07T00:00:00+0000",
+      "mu": "2017-12-11T00:00:00+0000",
+      "digitalId": 44968,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/b0/59306220686f5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Goran Sudzuka",
+          "role": "cover artist"
+        },
+        {
+          "name": "Dan Panosian",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60586,
+      "title": "Daredevil (2015) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/60586/daredevil_2015_22",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44969,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/60/5941a84e0cfa6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Goran Sudzuka",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60587,
+      "title": "Daredevil (2015) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/60587/daredevil_2015_23",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-07-05T00:00:00+0000",
+      "mu": "2018-01-08T00:00:00+0000",
+      "digitalId": 45214,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/20/5955390e5b8fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60588,
+      "title": "Daredevil (2015) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/60588/daredevil_2015_24",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45215,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5967f208c476a",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Lopez",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60589,
+      "title": "Daredevil (2015) #25",
+      "number": "25",
+      "url": "https://www.marvel.com/comics/issue/60589/daredevil_2015_25",
+      "seriesId": 20780,
+      "seriesName": "Daredevil (2015 - 2018)",
+      "onSale": "2017-08-23T00:00:00+0000",
+      "mu": "2018-02-26T00:00:00+0000",
+      "digitalId": 45491,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/e0/5988e0273d1fc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alec Morgan",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ron Garney",
+          "role": "penciler"
+        },
+        {
+          "name": "Charles Soule",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,6 @@
-import { currentReadingCensus, registeredCatalogAdditionIds, registeredCuratedEmptyRecords } from './helpers/current-reading-library.mjs';
+import {
+  currentReadingCensus, marvelNow2Placeholders, registeredCatalogAdditionIds, registeredCuratedEmptyRecords,
+} from './helpers/current-reading-library.mjs';
 import { wolverineGapResolutions, wolverineIssue1257Resolutions, xgoldCorrections } from './helpers/wolverine-correction-history.mjs';
 import { xmenEraPlaceholderDelta } from './helpers/xmen-era-history.mjs';
 import { installmentStorylineEmpty } from './helpers/modern-timeline-installment-history.mjs';
@@ -343,10 +345,10 @@ test('the bundled catalog is valid and its counts match the vendored orders', as
       complete: currentReadingCensus.complete,
       placeholders: 1130 + xmenEraPlaceholderDelta - wolverineGapResolutions.length - xgoldCorrections.length
         - winterSoldierServiceRecords.length - wolverineIssue1257Resolutions.length - publishedCorrectionDelta.placeholders
-        - galaPlaceholderResolutions.length - emperorDoomCensusDelta.placeholders,
+        - galaPlaceholderResolutions.length - emperorDoomCensusDelta.placeholders + marvelNow2Placeholders.rows,
       emptyRecords: currentReadingCensus.emptyRecords,
       total: currentReadingCensus.totalItems,
-      placeholderEntries: 29 - publishedCorrectionDelta.clearedEntries,
+      placeholderEntries: 29 - publishedCorrectionDelta.clearedEntries + marvelNow2Placeholders.entries,
       // The Wolverine X-Gold correction adds one entry with both kinds of gap, and the Winter
       // Soldier viewer-only correction for Issue 504 adds another.
       emptyEntries: 26 + registeredCuratedEmptyRecords.entries + installmentStorylineEmpty.entries

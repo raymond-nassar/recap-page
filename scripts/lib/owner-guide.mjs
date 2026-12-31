@@ -1200,9 +1200,46 @@ function assertLaterCuratedReciprocal(current, entry, ledger) {
   }
 }
 
+// Modern Timeline stops chosen from an article keep no ledger of their own. One approved record per
+// selection holds each stop's report against the whole library and the reviewed disposition of every
+// pair, so that record is the reciprocal authority an earlier guide's identity update reads.
+export const LATER_STOP_RECORDS = Object.freeze([
+  'scripts/data/cbh-20-essentials-relationships.json',
+  'scripts/data/marvel-now-2-relationships.json',
+]);
+
+function assertLaterStopRecordReciprocal(current, entry, { record, file }) {
+  assert.equal(record.status, 'approved', `${file} is not approved.`);
+  validateApprovalDigest(record, file);
+  const candidates = record.candidates.filter(({ candidateId }) => candidateId === entry.orderId);
+  assert.equal(candidates.length, 1, `${file} must hold ${entry.orderId} exactly once.`);
+  const [candidate] = candidates;
+  const { report } = candidate;
+  assert.equal(report.reportDigest, curatedRelationshipReportDigestFor(report), 'Later stop report digest is stale.');
+  assert.equal(candidate.reportDigest, report.reportDigest);
+  assert.equal(report.candidateId, entry.orderId);
+  assert.equal(report.comparisonCount, report.comparisons.length);
+  const reciprocal = report.comparisons.filter(({ orderId }) => orderId === current.candidateId);
+  const authorities = candidate.dispositions.filter(({ orderId }) => orderId === current.candidateId);
+  assert.equal(reciprocal.length, 1, 'Later stop report must name this earlier guide exactly once.');
+  assert.equal(authorities.length, 1, 'Later stop review must name this earlier guide exactly once.');
+  const authority = authorities[0];
+  assert.equal(authority.decision, 'approved');
+  assert.ok(['human', 'stronger-model'].includes(authority.authorityType),
+    'Later stop reciprocal authority requires human or stronger-model approval.');
+  assert.ok(typeof authority.authority === 'string' && authority.authority.trim());
+  assert.equal(authority.reportDigest, report.reportDigest);
+  assert.equal(authority.relationship, reciprocal[0].relationship);
+  assert.equal(entry.relationship, RECIPROCAL_RELATIONSHIP[reciprocal[0].relationship]);
+  for (const comparison of [reciprocal[0], authority]) {
+    assert.equal(comparison.sharedCount, entry.sharedCount);
+    assert.deepEqual([...comparison.sharedIds].map(String).sort(), [...entry.sharedIds].map(String).sort());
+  }
+}
+
 export function assertRelationshipReportExtension(
   previous, current, laterGuides = [], laterCbhGuides = [], laterCuratedGuides = [],
-  retiredComparisons = new Map(), trimmedComparisons = new Map(),
+  retiredComparisons = new Map(), trimmedComparisons = new Map(), laterStopRecords = [],
 ) {
   for (const field of [
     'candidateId', 'packetDigest', 'mappingDigest', 'peerDigests', 'sourceCounts', 'candidateCount',
@@ -1248,8 +1285,14 @@ export function assertRelationshipReportExtension(
     const laterCurated = later || laterCbh ? null : laterCuratedGuides.find(({ registeredId, ledger }) => (
       registeredId === entry.orderId && ledger?.id === entry.orderId
     ));
-    assert.ok(later || laterCbh || laterCurated,
+    const laterStop = later || laterCbh || laterCurated ? null
+      : laterStopRecords.find(({ record }) => record.candidates.some(({ candidateId }) => candidateId === entry.orderId));
+    assert.ok(later || laterCbh || laterCurated || laterStop,
       `New library entries with shared issues require a registered reciprocal review: ${entry.orderId}`);
+    if (laterStop) {
+      assertLaterStopRecordReciprocal(current, entry, laterStop);
+      continue;
+    }
     if (laterCurated) {
       assertLaterCuratedReciprocal(current, entry, laterCurated.ledger);
       continue;
@@ -1363,6 +1406,10 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
       const ledger = path.join(root, 'scripts', 'data', 'curated-source-ledgers', `${id}.json`);
       return await exists(ledger) ? { id, ledger } : null;
     }))).filter(Boolean);
+  const laterStopRecordPaths = (await Promise.all(LATER_STOP_RECORDS.map(async (file) => {
+    const full = path.join(root, ...file.split('/'));
+    return await exists(full) ? { file, full } : null;
+  }))).filter(Boolean);
   const targetPaths = Object.values(paths).map((name) => path.join(root, name));
   const retirementFile = path.join(root, ...RETIREMENT_RECORD.split('/'));
   const retirementForPaths = await exists(retirementFile)
@@ -1383,6 +1430,7 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
       ...laterCbhStorylinePaths.map(({ packet }) => packet),
     ])],
     ...laterCuratedPaths.map(({ ledger }) => ledger),
+    ...laterStopRecordPaths.map(({ full }) => full),
     ...(retirementForPaths ? [retirementFile, ...retiredPayloadPaths] : []),
     ...(hasTrims ? [trimFile] : []),
     ...currentLibrary.descriptors.map((entry) => path.join(root, 'src', 'data', entry.file)),
@@ -1486,7 +1534,7 @@ async function buildOwnerGuideIdentityUpdate(request, { root = ROOT } = {}) {
     inputs.json(retirementFile), inputs, root, manifest, mapping.rows.map((row) => row.selectedIssueId),
   ) : new Map(), hasTrims ? trimmedOrderComparisons(
     inputs.json(trimFile), inputs, root, manifest, mapping.rows.map((row) => row.selectedIssueId),
-  ) : new Map());
+  ) : new Map(), laterStopRecordPaths.map(({ file, full }) => ({ file, record: inputs.json(full) })));
 
   const gapByPosition = new Map((packet.sourceGaps ?? []).map((gap) => [gap.sourcePosition, gap]));
   const existingIds = new Set(mapping.rows.map((row) => Number(row.selectedIssueId)));

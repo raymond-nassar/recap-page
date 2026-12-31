@@ -1,0 +1,186 @@
+{
+  "id": "great-lakes-avengers-2016",
+  "name": "Great Lakes Avengers",
+  "description": "The least famous Avengers reunite in Detroit and try to be taken seriously.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:24.138Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61497,
+      "title": "Great Lakes Avengers (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61497/great_lakes_avengers_2016_1",
+      "seriesId": 22562,
+      "seriesName": "Great Lakes Avengers (2016 - 2017)",
+      "onSale": "2016-10-12T00:00:00+0000",
+      "mu": "2017-04-17T00:00:00+0000",
+      "digitalId": 42905,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/57f54c9badb5e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Will Robson",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Gorman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61498,
+      "title": "Great Lakes Avengers (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61498/great_lakes_avengers_2016_2",
+      "seriesId": 22562,
+      "seriesName": "Great Lakes Avengers (2016 - 2017)",
+      "onSale": "2016-11-30T00:00:00+0000",
+      "mu": "2017-06-05T00:00:00+0000",
+      "digitalId": 43268,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/70/582cb9cc5b80d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Chip Zdarsky",
+          "role": "penciler"
+        },
+        {
+          "name": "Will Robson",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Gorman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61499,
+      "title": "Great Lakes Avengers (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61499/great_lakes_avengers_2016_3",
+      "seriesId": 22562,
+      "seriesName": "Great Lakes Avengers (2016 - 2017)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43421,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/40/585aa5f397e9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Will Robson",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Gorman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61500,
+      "title": "Great Lakes Avengers (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61500/great_lakes_avengers_2016_4",
+      "seriesId": 22562,
+      "seriesName": "Great Lakes Avengers (2016 - 2017)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-07-17T00:00:00+0000",
+      "digitalId": 43808,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/586eb90780210",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jacob Chabot",
+          "role": "penciler"
+        },
+        {
+          "name": "Will Robson",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Gorman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61501,
+      "title": "Great Lakes Avengers (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61501/great_lakes_avengers_2016_5",
+      "seriesId": 22562,
+      "seriesName": "Great Lakes Avengers (2016 - 2017)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44115,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/58a22257d0b54",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Will Robson",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Gorman",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61502,
+      "title": "Great Lakes Avengers (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61502/great_lakes_avengers_2016_6",
+      "seriesId": 22562,
+      "seriesName": "Great Lakes Avengers (2016 - 2017)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44285,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/10/58bf2d3eb1e1d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Will Robson",
+          "role": "penciler"
+        },
+        {
+          "name": "Zac Gorman",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

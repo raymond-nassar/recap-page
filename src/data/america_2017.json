@@ -1,0 +1,206 @@
+{
+  "id": "america-2017",
+  "name": "America (2017)",
+  "description": "America Chavez goes to college and searches for her family's past.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:45.130Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62656,
+      "title": "America (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62656/america_2017_1",
+      "seriesId": 22997,
+      "seriesName": "America (2017 - 2018)",
+      "onSale": "2017-03-01T00:00:00+0000",
+      "mu": "2017-09-04T00:00:00+0000",
+      "digitalId": 44384,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/58af131e0365f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Quinones",
+          "role": "penciler"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Gabby Rivera",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62705,
+      "title": "America (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62705/america_2017_2",
+      "seriesId": 22997,
+      "seriesName": "America (2017 - 2018)",
+      "onSale": "2017-04-05T00:00:00+0000",
+      "mu": "2017-10-09T00:00:00+0000",
+      "digitalId": 44467,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/58da68187c734",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Quinones",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabby Rivera",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62813,
+      "title": "America (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62813/america_2017_3",
+      "seriesId": 22997,
+      "seriesName": "America (2017 - 2018)",
+      "onSale": "2017-05-10T00:00:00+0000",
+      "mu": "2017-11-13T00:00:00+0000",
+      "digitalId": 44799,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5908c015a83b4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Quinones",
+          "role": "penciler"
+        },
+        {
+          "name": "Stacey Lee",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabby Rivera",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63048,
+      "title": "America (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/63048/america_2017_4",
+      "seriesId": 22997,
+      "seriesName": "America (2017 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44962,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/50/5941a87d78149",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Joe Quinones",
+          "role": "penciler"
+        },
+        {
+          "name": "Ming Doyle",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabby Rivera",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63831,
+      "title": "America (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/63831/america_2017_5",
+      "seriesId": 22997,
+      "seriesName": "America (2017 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45309,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/5967f115a0e9e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ramon Villalobos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jen Bartel",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Kevin Wada",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Gabby Rivera",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64279,
+      "title": "America (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/64279/america_2017_6",
+      "seriesId": 22997,
+      "seriesName": "America (2017 - 2018)",
+      "onSale": "2017-08-30T00:00:00+0000",
+      "mu": "2018-03-05T00:00:00+0000",
+      "digitalId": 45536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/59934c6cc448e",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ramon Villalobos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jen Bartel",
+          "role": "penciler"
+        },
+        {
+          "name": "Gabby Rivera",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
