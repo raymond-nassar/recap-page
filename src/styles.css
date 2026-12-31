@@ -2528,8 +2528,6 @@ body.nocovers .shelf-row .mosaic { display: none; }
 #view-home.has-library #home-new-reader .btn {
   color: var(--accent-text); background: transparent; border-color: transparent; text-decoration: underline; padding-inline: 0;
 }
-/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action.
-   Both are one size, so the pair reads as a choice rather than a headline and a footnote. */
 #home-new-reader .btn { min-height: var(--target-touch); }
 /* Darken only the fill: the shared brightness filter also changes the label and arrow. */
 #home-new-reader .primary:hover { background: color-mix(in srgb, var(--accent) 90%, black); filter: none; }
@@ -2576,6 +2574,8 @@ body.nocovers .shelf-row .mosaic { display: none; }
   content: ''; position: absolute; inset: 0 0 auto; height: 4px;
   background: rgb(var(--home-path-line));
 }
+/* Critic's Picks wears the gold of the Golden Age tile for its edge, tint and medal (owner, 2026-12-31). */
+.home-path[data-category="critics-picks"] { --home-path-line: var(--gold-line); }
 .home-path[data-category="timeline"] { --home-path-ink: var(--accent-text); }
 .home-path[data-category="genres"] { --home-path-line: var(--amber-line); --home-path-ink: var(--amber); }
 .home-path[data-category="character-spotlights"] { --home-path-line: var(--teal-line); --home-path-ink: var(--teal); }
@@ -2636,22 +2636,30 @@ body.nocovers .shelf-row .mosaic { display: none; }
 @container home-explore (max-width: 10em) {
   [data-category-gateway] .home-path { grid-template-rows: 1fr auto auto auto; grid-template-areas: ". icon" "title title" "label label" ". arrow"; }
 }
-/* Four across, the Modern Timeline, the recommended start, takes a full-width lead row with the
-   other three beneath it, so the one card Home recommends reads first instead of as one of four
-   equals (owner, 2026-12-28). It keeps the four-across threshold, so two-up and phone stacking are
-   unchanged. */
+/* Critic's Picks leads Explore in a full-width row of its own, with the other four as equals beneath
+   it: four across, two by two, or stacked (owner, 2026-12-31). Spanning the row at every column count
+   is what keeps a fifth card from standing alone. Four across it lays out as the lead the Modern
+   Timeline used to be, icon at its left, so two-up and phone stacking keep the gateway's own layout. */
+#home-categories .home-paths-primary > li:has(> [data-category="critics-picks"]) { grid-column: 1 / -1; }
 @container home-explore (min-width: calc(4 * 13rem + 3rem)) {
-  #home-categories .home-paths-primary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  #home-categories .home-paths-primary > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }
-  [data-category-gateway] .home-path[data-category="timeline"] {
+  [data-category-gateway] .home-path[data-category="critics-picks"] {
     min-height: 9rem; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto;
     grid-template-areas: "icon title arrow" "icon label arrow"; column-gap: var(--space-7); align-content: center;
   }
-  [data-category-gateway] .home-path[data-category="timeline"] .home-path-icon {
+  [data-category-gateway] .home-path[data-category="critics-picks"] .home-path-icon {
     justify-self: start; align-self: center; width: 4rem; height: 4rem;
   }
-  [data-category-gateway] .home-path[data-category="timeline"] .home-path-arrow { align-self: center; }
-  [data-category-gateway] .home-path[data-category="timeline"] .home-path-title { font-size: var(--t-title-lg); }
+  [data-category-gateway] .home-path[data-category="critics-picks"] .home-path-arrow { align-self: center; }
+  [data-category-gateway] .home-path[data-category="critics-picks"] .home-path-title { font-size: var(--t-title-lg); }
+}
+/* Its page header carries the same gold as a quiet wash under a gold top line, with the page's usual
+   text colors, so the page reads as the card it was opened from (owner, 2026-12-31). */
+#view-critics-picks > .head {
+  position: relative; overflow: hidden; padding: var(--space-7);
+  border-radius: var(--radius-card); background: rgb(var(--gold-line) / 6%);
+}
+#view-critics-picks > .head::before {
+  content: ''; position: absolute; inset: 0 0 auto; height: 4px; background: rgb(var(--gold-line));
 }
 
 .publishing-periods { margin-top: var(--space-6); }
@@ -2976,7 +2984,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   .breadcrumb a { color: LinkText; }
   .breadcrumb [aria-current="page"] { color: CanvasText; }
   .home-path, .yours a, .preview, .catalog-card { border: var(--stroke-1) solid CanvasText; }
-  .home-path::before { background: Highlight; }
+  .home-path::before, #view-critics-picks > .head::before { background: Highlight; }
   .home-path-icon, .home-path-arrow { color: ButtonText; }
   .pbar, .ri .bar { border: var(--stroke-1) solid CanvasText; }
   .pbar i, .ri .bar i { background: Highlight; }

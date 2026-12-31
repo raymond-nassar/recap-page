@@ -28,8 +28,10 @@ export const LARGE = 3;
 // channel its tint is made of and the ink its icon is drawn in. The Discover More cards'
 // channels are set per theme (#872), so their icons are drawn straight from them. The top row's are
 // one value for both themes and cannot clear 3:1 in both, so its icons take the hue's own per-theme
-// text color (#873). Young readers took Reading paths' place and its green channel (#897).
+// text color (#873). Young readers took Reading paths' place and its green channel (#897). Critic's
+// Picks leads in the gold the owner chose on 2026-12-31, drawn straight from the Golden Age channel.
 export const CATEGORY_CARDS = [
+  ["the Critic's Picks card", '--gold-line', '--gold-line'],
   ['the Modern Timeline card', '--accent-line', '--accent-text'],
   ['the Marvel Ages card', '--magenta-line', '--magenta-line'],
   ['the Character spotlights card', '--teal-line', '--teal'],
@@ -174,7 +176,10 @@ export const PAIRS = [
   ['--blue', 'the Visit button on the page on hover', BODY, 'the same label while the pointer rests on it'],
   ['--blue', 'the Visit button in Preview', BODY, 'the label and glyph of the Visit button in Preview'],
   ['--blue', 'the Visit button in Preview on hover', BODY, 'the same label in Preview while the pointer rests on it'],
-  ['--muted', 'the ghost button on the unreadable-data banner', LARGE, 'the border that sets the start-fresh button apart, at `src/styles.css:3023`'],
+  // The Critic's Picks page header keeps the regular text colors on its gold wash (owner, 2026-12-31).
+  ['--text', "the Critic's Picks page header", BODY, "the Critic's Picks heading on its gold wash"],
+  ['--muted', "the Critic's Picks page header", BODY, "the Critic's Picks description on its gold wash"],
+  ['--muted', 'the ghost button on the unreadable-data banner', LARGE, 'the border that sets the start-fresh button apart, at `src/styles.css:3031`'],
 
   // Each category card's icon is measured on its card's tint at rest and on hover, the two surfaces it
   // is ever drawn on (#872, #873). Its 3:1 is a request rather than a WCAG duty, since the icon is
@@ -236,7 +241,7 @@ export const SURFACES = {
     layer: '--warn',
     fraction: 0.12,
     on: '--panel',
-    css: 'color-mix(in srgb, var(--warn) 12%, var(--panel)), at `src/styles.css:2999`',
+    css: 'color-mix(in srgb, var(--warn) 12%, var(--panel)), at `src/styles.css:3007`',
   },
   // Built on a surface rather than a token, which is the case the first version of this could not
   // express. A ghost button is a tint over whatever it is dropped onto, so on the banner it is a
@@ -254,9 +259,10 @@ export const SURFACES = {
   'the Visit button on the page on hover': { layer: '--blue', fraction: 46 / 255, on: '--bg', css: '--blue at 18% over the page' },
   'the Visit button in Preview': { layer: '--blue', fraction: 31 / 255, on: '--card', css: '--blue at 12% over the card' },
   'the Visit button in Preview on hover': { layer: '--blue', fraction: 46 / 255, on: '--card', css: '--blue at 18% over the card' },
+  "the Critic's Picks page header": { layer: '--gold-line', fraction: 0.06, on: '--bg', css: '--gold-line at 6% over the page' },
   // A category card's tint is a gradient that fades from its first stop, so each card is resolved at
   // that stop, which is where the tint is strongest and the icon has the least contrast: 13% over the
-  // card at rest (`src/styles.css:2569-2571`) and 19% over the raised card on hover
+  // card at rest (`src/styles.css:2567-2569`) and 19% over the raised card on hover
   // (`src/styles.css:2589-2591`).
   ...Object.fromEntries(CATEGORY_CARDS.flatMap(([card, channel]) => [
     [card, { layer: channel, fraction: 0.13, on: '--card', css: `${channel} at 13% over the card` }],

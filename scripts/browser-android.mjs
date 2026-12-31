@@ -3457,22 +3457,31 @@ async function mobileLayout(page, label, narrow) {
     && guideEntry.width > 0 && guideEntry.height >= 44
     && guideEntry.left >= 0 && guideEntry.right <= guideEntry.viewportWidth && !guideEntry.overflow;
   check(guideUsable, `${label}: the New to comics? card sits before Explore with its button usable ${JSON.stringify(guideEntry)}`);
-  const shortcut = '#home-new-reader a[href="#/critics-picks"]';
-  const picksFit = await page.$eval(shortcut, (link) => {
-    const box = link.getBoundingClientRect();
-    const primary = link.previousElementSibling.getBoundingClientRect();
-    const card = link.closest('.card').getBoundingClientRect();
-    return box.height >= 48 && box.left >= card.left && box.right <= card.right
-      && (box.top >= primary.bottom || box.left >= primary.right);
-  });
-  check(picksFit, `${label}: Critic's Picks fits beside or below the starter button with a 48px target`);
+  // Owner, 2026-12-31: Critic's Picks left the New to comics? card to lead Explore as a full-row card.
+  const shortcut = '#home-primary-paths [data-category="critics-picks"]';
+  const picksLead = await page.evaluate((selector) => {
+    const lead = document.querySelector(selector);
+    const grid = document.querySelector('#home-primary-paths');
+    if (!lead || !grid) return null;
+    const box = lead.getBoundingClientRect();
+    const row = grid.getBoundingClientRect();
+    const others = [...grid.querySelectorAll('.home-path')].slice(1).map((card) => card.getBoundingClientRect());
+    return {
+      first: grid.querySelector('.home-path') === lead,
+      shortcut: document.querySelectorAll('#home-new-reader a[href="#/critics-picks"]').length,
+      height: box.height, fullRow: Math.abs(box.left - row.left) <= 1 && Math.abs(box.right - row.right) <= 1,
+      above: others.length === 4 && others.every((card) => card.top >= box.bottom - 1),
+    };
+  }, shortcut);
+  check(picksLead?.first && picksLead.shortcut === 0 && picksLead.height >= 48 && picksLead.fullRow && picksLead.above,
+    `${label}: Critic's Picks leads Explore across the full row above the other four, with no shortcut left in New to comics? ${JSON.stringify(picksLead)}`);
   await page.tap(shortcut);
   await page.waitForSelector('#critics-picks-results .catalog-card .catalog-card-title', { visible: true });
   // Every card here is a pick, so the page hides the badge each would repeat (owner, 2026-12-29).
   check(await page.$$eval('#critics-picks-results .critic-badge', (nodes) => nodes.every((node) => !node.checkVisibility())),
     `${label}: the picks page shows no Critic's pick badge`);
   check(await page.$eval('#critics-picks-h', (heading) => document.activeElement === heading),
-    `${label}: tapping the shortcut opens the picks and focuses their heading`);
+    `${label}: tapping the lead card opens the picks and focuses their heading`);
   check(await page.$eval('#critics-picks-results .catalog-card', (card) => {
     const art = card.querySelector('.ocard-art').getBoundingClientRect();
     const title = card.querySelector('.catalog-card-title').getBoundingClientRect();

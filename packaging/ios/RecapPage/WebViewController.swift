@@ -188,7 +188,7 @@ final class WebViewController: UIViewController, WKUIDelegate {
         + '#view-add .search-hub-card, #view-add summary, #view-data summary, #view-data .backup-restore-label, '
         + '#form-search label[for="search-q"], #search-browse .search-quiet-links a, #library-add .search-quiet-links a, '
         + '#search-lists-results .result-source a, '
-        + '.mobile-link[data-view="add"], .home-guide-link, #home-new-reader a[href="#/new-to-comics"], .home-picks-link';
+        + '.mobile-link[data-view="add"], .home-guide-link, #home-new-reader a[href="#/new-to-comics"]';
       const applyAccessibleTargets = () => {
         for (const control of document.querySelectorAll(
           '#btn-chero-read, #btn-chero-done, #btn-chero-open, #btn-chero-deferred, '

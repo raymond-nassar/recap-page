@@ -86,8 +86,9 @@ test('the rail groups Reading, Explore and App while Library and Search own thei
   assert.match(main, /ROUTED_CATEGORIES\.some\(\(\{ route \}\) => route === next\)/);
   assert.deepEqual(ROUTED_CATEGORIES.map(({ route }) => route), [
     ...HOME_CATEGORIES.map(({ route }) => route),
-    LIBRARY_LINKS_ROUTE, 'critics-picks',
+    LIBRARY_LINKS_ROUTE,
   ], 'every Home category and standalone browse page must select the Home hub');
+  assert.equal(HOME_CATEGORIES[0].route, 'critics-picks', "Critic's Picks is a Home category, so it is not routed twice");
   assert.match(main, /ADD_VIEWS\.includes\(next\)/);
   assert.match(main, /LIBRARY_VIEWS\.some\(\(\{ value \}\) => value === next\)/);
 });
