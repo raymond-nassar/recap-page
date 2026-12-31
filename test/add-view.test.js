@@ -35,7 +35,8 @@ test('CBL import text follows the approved wording', () => {
     cblSourceSentence({ name: 'Civil War', filename: null }, when),
     'Imported \u201cCivil War\u201d from a pasted reading list on November 19, 2026.',
   );
-  assert.equal(cblSummary(3, 2), '3 comics added. 2 positions still need a match. Your reading progress is unchanged.');
+  assert.equal(cblSummary(3, 2), '3 comics added. Draft saved. 2 entries need a match. Your reading progress is unchanged.');
+  assert.equal(cblSummary(0, 1), 'No comics added. Draft saved. 1 entry needs a match. Your reading progress is unchanged.');
   assert.deepEqual(cblRowText({ index: 4, title: 'X-Men #1' }, {}), { title: 'Position 5: X-Men #1.', meta: 'Not checked' });
   assert.equal(cblRowText({ index: 0, title: 'A' }, { nonMarvel: true }).meta, 'This comic could not be matched.');
   assert.equal(cblRowText({ index: 0, title: 'A' }, { lossy: true }).meta, 'This comic could not be matched.');
@@ -141,8 +142,9 @@ const catalogPresentation = read('src/js/views/shared/catalog-presentation.js');
 test('the import page and CBL flow carry every approved string', () => {
   const page = html.replace(/\s+/g, ' ');
   for (const text of [
-    'Import a Reading List', 'Choose a .cbl file', 'Or paste your reading list below.',
-    'Recap Page reads the file on this device. Complete and cloud backups include it and any unfinished import.',
+    'Import a Reading List', 'Choose a .cbl file', 'Or paste your list below.',
+    'Read on this device. Complete backups include the file and unfinished import.',
+    '<span id="import-cloud-note" hidden>Cloud backups include them too.</span>',
   ]) assert.ok(page.includes(text) || page.includes(text.replace('&#39;', "'")), `index.html lacks ${text}`);
   const code = add.replace(/\\'/g, "'");
   for (const text of [
@@ -150,18 +152,18 @@ test('the import page and CBL flow carry every approved string', () => {
     'The file picker couldn\'t open. You can paste your reading list instead.',
     'Finish any open file operation first.',
     'The details from this search could be wrong. Check them before choosing a comic.',
-    'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.',
+    'The site sees your IP address and normal connection details, not your file, filename, comic numbers or progress.',
     'The search stopped at its limit. You can still review the matches it found.',
     "Search couldn't finish and found no matches. Try again later.",
-    "Search couldn't finish. You can still review the matches it found.",
+    'Search incomplete. Review the matches below.',
     "Comic search couldn't finish. Try again later.",
     'No match found. It may be listed under another title.',
     'Adding to: new list',
-    "Yes adds exact matches from the app's reading lists for you. No lets you pick every match.",
-    'It stays until you discard it. Complete and cloud backups include it. For other backups, download it in Backup & settings.',
+    'Yes adds exact matches from Recap Page. If not or unsure, choose each match yourself.',
+    'It stays until you discard it. Download it in Backup & settings.',
     'No matches found. Your import is unchanged.',
     'Search for more comics', 'Pick the right comic', 'This one', 'Cancel search',
-    'Does this reading list contain only Marvel comics?', 'Yes, only Marvel comics', 'No, or I\'m not sure',
+    'Only Marvel comics in this list?', 'Yes, only Marvel comics', 'No, or I\'m not sure',
   ]) assert.ok(code.includes(text), `add.js lacks ${text}`);
 });
 
@@ -372,8 +374,8 @@ test('invalid selections, names and deleted destinations never create a fallback
     [[{ issueId: 0 }], { name: 'Invalid' }, /valid issue ID/],
     [[issue(1)], { name: '  ' }, /Name the new/],
     [[issue(1)], { name: 'x'.repeat(201) }, /200 characters/],
-    [[issue(1)], { listId: 'deleted', name: 'Do not create this' }, /no longer exists/],
-    [[issue(1)], { listId: '__proto__' }, /no longer exists/],
+    [[issue(1)], { listId: 'deleted', name: 'Do not create this' }, /List removed/],
+    [[issue(1)], { listId: '__proto__' }, /List removed/],
   ]) {
     const result = mergeSearchSelection(state, items, destination);
     assert.strictEqual(result.state, state);
@@ -729,7 +731,7 @@ test('the manual page keeps the 2025 boundary in one compact sentence', () => {
   assert.match(manual, /\b2025\b/i, 'the hand-entry card no longer names the 2025 boundary');
   assert.match(
     manual,
-    /missing from search[^.]*post-2025|post-2025[^.]*missing from search/i,
+    /Search ends in 2025\. Add newer or missing comics here/i,
     'the hand-entry card no longer says search misses issues beyond the snapshot',
   );
   assert.doesNotMatch(manual, /availability/i);
@@ -758,10 +760,13 @@ test('the manual lookup names Marvel Fandom and keeps its privacy detail behind 
   );
 });
 
-test('only paste and manual entry imply an active destination before an explicit save', () => {
+test('only manual entry implies an active destination; paste offers a choice at submission', () => {
   for (const [view, source] of pages) {
     assert.doesNotMatch(source, /<div class="sub add-target">/, `${view} still repeats its destination in the header`);
-    if (view === 'add-import' || view === 'add-manual') {
+    if (view === 'add-import') {
+      assert.doesNotMatch(source, /\badd-target\b/);
+      assert.match(source, /<fieldset id="import-target">[\s\S]*id="import-new-list" checked[\s\S]*id="import-existing-name"[\s\S]*<\/fieldset>\s*<button type="submit"/);
+    } else if (view === 'add-manual') {
       assert.match(
         source,
         /<section class="card card-static addpri add-page"[^>]*>\s*<p class="add-destination add-target"><\/p>/,
@@ -771,7 +776,7 @@ test('only paste and manual entry imply an active destination before an explicit
       assert.doesNotMatch(source, /\badd-target\b/, `${view} still implies an automatic destination`);
       assert.doesNotMatch(source, /comic-search-hint/);
       assert.match(source, /aria-describedby="(?:search|series|creator)-help"/);
-      assert.match(source, /class="visually-hidden">Select comics/);
+      assert.match(source, /class="visually-hidden">Choose a list or create one/);
     }
   }
   assert.match(add, /Adding to: \$\{target\.name\}/, 'the compact destination no longer names the current list');
@@ -899,7 +904,7 @@ test('a failed comic search says what it kept before the reason, speaks that muc
       text: texts(box).find((text) => /^(Couldn't load|Check your connection)/.test(text ?? '')),
       details: details && texts(details).filter(Boolean),
       said: said.filter((text) => /^(Couldn't load|Check your connection)/.test(text)),
-      hint: texts(box).includes('No comics to show. Try a different search.'),
+      hint: texts(box).some((text) => /^No comics (to show|found)/.test(text)),
     };
   };
   const none = await run('Nothing', []);
@@ -909,12 +914,12 @@ test('a failed comic search says what it kept before the reason, speaks that muc
   assert.deepEqual(none.details, ['Show details', 'TypeError: Failed to fetch']);
   assert.equal(none.hint, false);
   const broken = await run('Broken', [], 5, new Error('Server error'));
-  assert.equal(broken.text, "Couldn't load the comics. You are offline. Search again to try once more.");
+  assert.equal(broken.text, "Couldn't load the comics. You are offline. Try searching again.");
   assert.deepEqual(broken.said, ["Couldn't load the comics. You are offline."]);
-  assert.equal(broken.hint, true);
+  assert.equal(broken.hint, false);
   const one = [{ issueId: 1, title: 'Some #1', seriesName: 'Some (2020)', number: '1' }];
   const some = await run('Some', [one]);
-  assert.equal(some.text, "Couldn't load all the comics. Showing 1 of 5. You are offline. Search again to load the rest, or choose from the comics below.");
+  assert.equal(some.text, "Couldn't load all the comics. Showing 1 of 5. You are offline. Choose a result below or search again for the rest.");
   assert.deepEqual(some.said, ["Couldn't load all the comics. Showing 1 of 5."]);
   const unknown = await run('Unknown', [one], null);
   assert.match(unknown.text, /^Couldn't load all the comics\. Showing 1 comic\. You are offline\./);

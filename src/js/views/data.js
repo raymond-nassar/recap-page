@@ -69,14 +69,17 @@ const LOST_LIBRARY_RESTORED = 'Reading data restored. Your earlier library is ke
 // survived. The copy gets the same three answers as the kept-aside ones, with storage that will
 // not say treated as not knowing, and it is named before the settings sentence so that what is
 // erased and what is kept never share a sentence.
-export function eraseDialogBody(copies, { completionHistory = false, savedCopy = false, isIos = isIosApp() } = {}) {
-  const tail = ' Export a backup first if you are not sure. It cannot be undone.';
+export function eraseDialogBody(copies, {
+  completionHistory = false, savedCopy = false, isIos = isIosApp(), recovery = '', cloud = '',
+} = {}) {
+  const tail = `${cloud ? `\n\n${cloud}` : ''}\n\nBack up first. It cannot be undone.`;
   const lead = `This clears all ${READING_DATA_CONTENTS}.`;
   const history = completionHistory ? ' Completion and enjoyment history will also be erased.' : '';
   const saved = savedCopy === null
     ? ' The app could not check for a saved reading-data copy. If there is one, it will be erased too.'
     : savedCopy ? ' The saved reading-data copy will be erased too.' : '';
-  const scope = `${lead}${history}${saved} Your settings are kept.`;
+  const draft = 'The saved import draft and its earlier versions are removed after the erase is verified.';
+  const scope = `${lead}${history} ${draft}${recovery}${saved}\n\nYour settings are kept.`;
   if (copies === null) {
     const storageAccess = isIos
       ? 'This app cannot list its other saved copies, so anything '
@@ -88,7 +91,7 @@ export function eraseDialogBody(copies, { completionHistory = false, savedCopy =
   const where = `${scope} `
     + `${one ? 'One copy' : `${copies.length} copies`} of data this app could not read `
     + `${one ? 'is' : 'are'} kept aside, and this does not reach ${one ? 'it' : 'them'}. `
-    + `${one ? 'It stays' : 'They stay'} under "Copies kept after a failed read" above`;
+    + `${one ? 'It stays' : 'They stay'} under "Recovery copies" above`;
   if (copies.some((c) => c.live)) {
     return `${where}, and only you can remove ${one ? 'it' : 'them'}.${tail}`;
   }
@@ -132,9 +135,9 @@ export function eraseOutcome(snapshotKept, copies, {
   if (copies === null) {
     notes.push(`${isIos ? 'This app' : 'This browser'} will not list what else it has stored, so anything kept aside after a failed read is still here.`);
   } else if (copies.length === 1) {
-    notes.push('One copy kept after a failed read is still here, under "Copies kept after a failed read".');
+    notes.push('One copy kept after a failed read is still here, under "Recovery copies".');
   } else if (copies.length > 1) {
-    notes.push(`${copies.length} copies kept after a failed read are still here, under "Copies kept after a failed read".`);
+    notes.push(`${copies.length} copies kept after a failed read are still here, under "Recovery copies".`);
   }
   if (notes.length === 0 && readerChanged === false) return 'All local data erased.';
   const lead = readerChanged === null
@@ -200,9 +203,16 @@ export function createDataView({
 }) {
   let restoring = false;
 
+  let restoredDraft = null;
+  function renderDraftLink(nodes) {
+    const resume = nodes.restoreDraft?.ownerDocument?.getElementById('resume-restored-draft');
+    if (resume) resume.hidden = restoredDraft === null || restoredDraft !== captureDraft();
+  }
+
   function renderRestoreOffer() {
-    if (!getRestoreOffer) return;
     const nodes = elements();
+    renderDraftLink(nodes);
+    if (!getRestoreOffer) return;
     const offer = getRestoreOffer();
     nodes.undoRestore.hidden = !offer.available;
     // A copy this version cannot read is withdrawn here rather than refused after its question. The
@@ -211,13 +221,14 @@ export function createDataView({
     nodes.undoRestore.disabled = restoring || !!offer.identical || !!offer.unrestorable;
     nodes.undoRestore.textContent = offer.kind === 'undo' ? 'Undo last restore' : 'Restore saved reading-data copy';
     if (nodes.restoreCopySummary) {
+      nodes.restoreCopySummary.hidden = offer.ok && !offer.available;
       nodes.restoreCopySummary.textContent = !offer.ok ? offer.errors.join(' ')
-        : !offer.available ? 'No saved reading-data copy is available.'
+        : !offer.available ? ''
           : offer.unrestorable ? offer.summary
             : `${offer.summary} ${offer.kind === 'undo'
               ? `This is your reading data from before the last restore in ${isIos ? 'this app' : 'this tab'}.`
               : 'Direction is not recorded for this retained copy. Restoring it replaces your current reading data.'}`
-              + (offer.edited ? ' Reading data has changed since that restore; Undo would replace those edits.' : '')
+              + (offer.edited ? ' Undo replaces edits made since the restore.' : '')
               + (offer.identical ? ' This copy already matches your saved data.' : '');
     }
     if (nodes.btnExportRestoreCopy) {
@@ -301,13 +312,22 @@ export function createDataView({
     line.textContent = usage
       ? (usage.count
         ? `${usage.count} cached responses, about ${(usage.bytes / 1024 / 1024).toFixed(2)} MB of a ${(usage.budget / 1024 / 1024).toFixed(0)} MB budget.`
-        : 'Nothing cached yet.')
+        : 'No saved comic details.')
       : `Cache unavailable in ${isIos ? 'this app' : 'this browser'}. The app still works, just with more network requests.`;
   }
 
   function wire() {
     const nodes = elements();
-    revealReportedDisclosures(nodes.apiBase?.ownerDocument);
+    const doc = nodes.apiBase?.ownerDocument;
+    revealReportedDisclosures(doc);
+    // The router owns the URL fragment. Move focus within this page without leaving it.
+    for (const jump of doc?.querySelectorAll('[data-settings-jump]') ?? []) {
+      jump.addEventListener('click', () => {
+        const target = doc.getElementById(jump.dataset.settingsJump);
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: 'start' });
+      });
+    }
     const apiValidation = wireFieldValidation({
       field: nodes.apiBase,
       reportId: 'api-report',
@@ -343,13 +363,15 @@ export function createDataView({
       const file = event.target.files?.[0];
       if (!file) return;
       const expected = captureDraft();
+      restoredDraft = null;
+      renderDraftLink(nodes);
       try {
         const refusal = draftFileRefusal(file);
         if (refusal) throw new Error(refusal);
         const text = await file.text();
         const yes = await askConfirm({
-          title: 'Restore this separate import draft?',
-          body: 'Reading data and completion history stay unchanged. Any current draft source is retained inside the new draft file, within its size limit. Restored work needs explicit Resume review before applying anything.',
+          title: 'Restore this import draft?',
+          body: 'Reading data and history stay unchanged. The new draft keeps the old source within the size limit.\n\nChoose Resume saved import to review it before adding comics.',
           confirmLabel: 'Restore draft',
         });
         if (!yes) return;
@@ -358,11 +380,15 @@ export function createDataView({
           draftValidation.fail(result.error);
           return;
         }
+        if (result.ok) {
+          restoredDraft = captureDraft();
+          renderDraftLink(nodes);
+        }
         notify('#draft-transfer-report', result.ok
-          ? 'Import draft restored. Reading data was not changed. Review Resume saved import in Search.'
+          ? 'Import draft restored. No comics added.'
           : `${result.changed === null
-            ? isIos ? 'Draft storage outcome is unknown; export retained source before closing the app.'
-              : 'Draft storage outcome is unknown; export retained source before reloading.'
+            ? isIos ? 'We can’t tell if the draft saved. Download it before closing the app.'
+              : 'We can’t tell if the draft saved. Download it before reloading.'
             : 'Draft restore did not finish.'} ${result.error}`, result.ok ? 'ok' : 'error');
       } catch (error) {
         draftValidation.fail(`Import draft restore refused: ${error.message}`);
@@ -406,7 +432,7 @@ export function createDataView({
         }
         const yes = await askConfirm({
           title: 'Replace reading data with this backup?',
-          body: expected?.lost ? LOST_LIBRARY_REPLACE : `This replaces all ${READING_DATA_CONTENTS}. Your current reading data will be kept as a saved copy. Completion history and settings stay unchanged. Import draft source stays saved but needs Resume review before more comics can be applied.`,
+          body: expected?.lost ? LOST_LIBRARY_REPLACE : `This replaces all ${READING_DATA_CONTENTS}.\n\nYour previous reading data is kept as a copy. History, settings and your draft stay. Choose Resume saved import before adding more from the draft.`,
           confirmLabel: 'Restore reading data',
         });
         if (!yes) { cancelled = true; return; }
@@ -441,7 +467,7 @@ export function createDataView({
       try {
         const yes = await askConfirm({
           title: offer?.kind === 'undo' ? 'Undo the last reading-data restore?' : 'Replace reading data with the saved copy?',
-          body: offer?.lost ? `${offer.summary || ''} ${LOST_LIBRARY_REPLACE}` : `${offer?.summary || ''} This replaces all current ${READING_DATA_CONTENTS}.${offer?.edited ? ' Reading data has changed since the restore; these intervening edits will be replaced.' : ''} The data you replace stays as the next saved copy, not another Undo. Completion history and settings stay unchanged. Import draft source is retained and needs Resume review.`,
+          body: offer?.lost ? `${offer.summary || ''} ${LOST_LIBRARY_REPLACE}` : `${offer?.summary || ''}\n\nThis replaces all current ${READING_DATA_CONTENTS}.${offer?.edited ? ' This replaces edits made since the restore.' : ''} What you replace becomes the saved copy, not another Undo.\n\nHistory, settings and your draft stay. Choose Resume saved import before adding more from the draft.`,
           confirmLabel: offer?.kind === 'undo' ? 'Undo restore' : 'Restore saved copy',
         });
         if (!yes) { cancelled = true; return; }
@@ -494,12 +520,12 @@ export function createDataView({
           : recoveryCopy ? ' The recovery copy kept by a complete restore is erased too.' : '';
         // Asked at the moment of the question, like the recovery copy, so it names cloud backup only while
         // erasing changes it (#810).
-        const cloudNote = getCloudEraseNote?.();
-        const cloud = cloudNote ? ` ${cloudNote}` : '';
         const yes = await askConfirm({
-          title: eraseHistory ? 'Erase every list, reading progress and completion history?' : 'Erase every list and all reading progress?',
-          body: `${eraseDialogBody(getSalvageCopies(), { completionHistory: eraseHistory, savedCopy: savedCopyState() })} The saved import draft and its retained source snapshots will also be removed after the reading-data erase is verified.${recovery}${cloud}`,
-          confirmLabel: 'Erase everything',
+          title: 'Erase local reading data?',
+          body: eraseDialogBody(getSalvageCopies(), {
+            completionHistory: eraseHistory, savedCopy: savedCopyState(), isIos, recovery, cloud: getCloudEraseNote?.(),
+          }),
+          confirmLabel: 'Erase local reading data',
           danger: true,
         });
         if (!yes) {
@@ -545,18 +571,15 @@ export function withOutcome(lead, message, said) {
   return said.test(message) ? message : `${lead} ${message}`;
 }
 
-// The counts belong to the file, so they are attached to it: a device with ten lists restoring a file
-// with two is replacing its ten with the file's two, not "your reading data (2 lists)". A backup chosen
-// from cloud backup is named as a backup rather than a file.
+// These counts describe the incoming backup, not the library it replaces.
 export function completeRestoreQuestion({ lists, records, draft }, { source = 'file', isIos = isIosApp() } = {}) {
-  const counted = `This replaces your reading data with this ${source}'s ${plural(lists, 'list')}, your completion history with its ${plural(records, 'record')}`;
-  return `${counted}${draft
-    ? `, your display and reading preferences with the ones in this ${source}, and your import draft with the one in this ${source}. `
-    : ` and your display and reading preferences with the ones in this ${source}, and removes any import draft, because this ${source} has none. `}`
-    + 'A finished complete restore cannot be undone as a whole, so download a complete backup first if you might want the current data back. '
-    + (isIos
-      ? 'Close other copies of Recap Page before restoring, including any running an older version.'
-      : 'Close any other Recap Page tabs and windows first, including ones running an older version.');
+  return [
+    `This ${source} replaces reading data (${plural(lists, 'list')}), completion history (${plural(records, 'record')}), and display and reading preferences.`,
+    draft ? 'Replaces your import draft.' : `Deletes any current import draft: this ${source} has none.`,
+    'You can’t undo the whole restore. Back up first. ' + (isIos
+      ? 'Close other copies of Recap Page, including older versions.'
+      : 'Close all other Recap Page tabs and windows, including older versions.'),
+  ].join('\n\n');
 }
 
 // Keeping the current data deletes the recovery copy only when one can be read, so the question says
@@ -565,7 +588,7 @@ export function completeRestoreQuestion({ lists, records, draft }, { source = 'f
 // safely is left in place and offered again. The exact prior copy can be downloaded but not restored
 // by this version, so the question says so before the copy goes.
 export function keepCurrentQuestion(recovery, { isIos = isIosApp() } = {}) {
-  const lead = `Recovery ends and saving starts again with the data ${isIos ? 'this app' : 'this browser'} holds now, which may mix restored and earlier data.`;
+  const lead = `Saving resumes with the data ${isIos ? 'this app' : 'this browser'} holds now. This may keep a mix of old and restored data.\n\n`;
   const when = `at once, or at a later start if ${isIos ? 'the app' : 'this browser'} cannot remove it yet`;
   if (recovery?.download === 'prior') {
     return `${lead} The recovery copy is then deleted, ${when}, so download the exact prior copy first if you might need it. `
@@ -619,6 +642,7 @@ export function createCompleteBackupView({
     nodes.recovery.hidden = !recovery;
     nodes.status.textContent = recovery?.message ?? '';
     nodes.priorCopy.hidden = !recovery?.download;
+    nodes.priorCopy.textContent = recovery?.download === 'raw' ? 'Download unreadable recovery copy' : 'Download data from before the restore';
     nodes.finish.hidden = !recovery?.canFinish;
     nodes.restorePrior.hidden = !recovery?.canRestorePrior;
     nodes.keep.hidden = !recovery?.canKeep;
@@ -671,7 +695,7 @@ export function createCompleteBackupView({
           return;
         }
         const yes = await askConfirm({
-          title: 'Replace all saved data with this complete backup?',
+          title: 'Restore this complete backup?',
           body: completeRestoreQuestion(summarize(backup)),
           confirmLabel: 'Restore complete backup',
           danger: true,
@@ -701,15 +725,15 @@ export function createCompleteBackupView({
       let yes;
       if (finish) {
         yes = await askConfirm({
-          title: 'Finish the complete restore?',
-          body: 'This writes the rest of the restored data. A finished complete restore cannot be undone as a whole, so download the exact prior copy first if you might want the earlier data.',
+          title: 'Finish restore?',
+          body: 'You can’t undo the whole restore. Download the earlier copy first if you need it.',
           confirmLabel: 'Finish restore',
           danger: true,
         });
       } else {
         yes = await askConfirm({
-          title: 'Put the earlier data back?',
-          body: 'This writes back exactly the data from before the restore. The backup file you restored from is unchanged, so you can restore it again later.',
+          title: 'Restore earlier data?',
+          body: 'This puts back the data from before the restore. You can still use the backup file again.',
           confirmLabel: 'Restore prior data',
         });
       }
@@ -727,7 +751,7 @@ export function createCompleteBackupView({
   function keepCurrent() {
     return run(async () => {
       const yes = await askConfirm({
-        title: 'Keep the data that is here now?',
+        title: 'Keep current data and resume saving?',
         body: keepCurrentQuestion(getState().recovery),
         confirmLabel: 'Keep current data',
         danger: true,

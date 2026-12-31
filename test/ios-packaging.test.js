@@ -809,7 +809,7 @@ test('iOS About states private app storage, device backups and what the requests
   const details = (html) => yourData(html).match(/<details class="setting-more">[\s\S]*?<\/details>/)?.[0];
   assert.ok(details(desktop));
   const requestDetails = details(page);
-  assert.match(requestDetails, /What leaves this device, request by request/);
+  assert.match(requestDetails, /What this device sends/);
   assert.match(prose(requestDetails), /What leaves this device is the ordinary business/);
   const requestText = prose(requestDetails);
   const readSentence = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
@@ -2187,7 +2187,7 @@ test('iOS Search reuses the named label target and retains its visible field des
   assert.match(controller, /for \(const id of \[[^\]]*'search-hint'[^\]]*\]\)[\s\S]*?describedBy\.split\(\/\\s\+\/\)\.includes\(id\)\) hint\.setAttribute\('aria-hidden', 'true'\)/);
   assert.match(css, /:root #form-search label\[for="search-q"\]\s*\{[^}]*min-height:\s*var\(--target\)[^}]*line-height:\s*max\(var\(--target\), 1\.5em\)/s);
   assert.match(html, /id="search-q"[^>]*aria-describedby="search-hint search-help"/);
-  assert.match(html, /<p id="search-hint" class="rail-hint">Lists, universes, series and creators match as you type\. Press Enter to look up comics online\./);
+  assert.match(html, /<p id="search-hint" class="rail-hint">Type to find lists, universes, series and creators\. Press Enter to search comics online\./);
   for (const selector of ['#search-browse .search-quiet-links a', '#library-add .search-quiet-links a']) {
     assert.ok(controller.includes(selector), `${selector} is a named iOS target`);
   }

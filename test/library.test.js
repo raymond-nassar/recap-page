@@ -391,7 +391,7 @@ test('a cached row is keyed by the whole item, not by a list of fields', () => {
   );
   assert.match(
     reading,
-    /const rowKey = `\$\{rowCacheKey\(item, currentId, today, getSettings\(\)\.covers\)\}\|\$\{rating\}\|\$\{isStateBlocked\(\)\}`;/,
+    /const rowKey = `\$\{rowCacheKey\(item, currentId, today, getSettings\(\)\.covers\)\}\|\$\{rating\}\|\$\{isStateBlocked\(\)\}\|\$\{!!visible\}`;/,
     'renderRows no longer keys its rows through rowCacheKey, so the tested key may not be the used one',
   );
   assert.match(

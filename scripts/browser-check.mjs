@@ -45,7 +45,7 @@ import {
 import { DEFAULT_BASE } from '../src/js/api.js';
 import {
   availablePublishingCategories, catalogEntries, eraSections, parseCatalog, publishingAgeGroups,
-  shelfSections, firstSentence, updatedLabel, modernTimelineFeaturedCard,
+  shelfSections, modernTimelineFeaturedCard,
   publishingCategoryStories, resolveReadingPaths, storyYear,
   timelineDrawOrder,
 } from '../src/js/lib/catalog.js';
@@ -1517,10 +1517,10 @@ const MUTATIONS = [
   {
     id: 'catalog-card-preview-hidden',
     breaks: 'preview-rows',
-    why: 'the visible Preview is dropped from the card actions, leaving the title as the only way to preview',
+    why: 'the title no longer offers Preview',
     rewriteCatalogPresentation: (source) => source.replace(
-      '[primaryButton(list, reportTarget), previewAction]',
-      '[primaryButton(list, reportTarget)]',
+      "class: 'catalog-card-preview',",
+      "class: 'catalog-card-preview', hidden: true,",
     ),
   },
   {
@@ -1781,7 +1781,7 @@ async function checkOfflineHomeUpdates(browser, origin, t) {
         cards: document.querySelectorAll('#genres-results .catalog-card').length,
       }));
       t.check('offline Genres reports catalog failure without fabricating starters',
-        failed.notice.includes('Retry catalog') && failed.cards === 0, JSON.stringify(failed));
+        failed.notice.includes('Try loading list names again') && failed.cards === 0, JSON.stringify(failed));
       await workerSession.send('Network.emulateNetworkConditions', {
         offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1,
       });
@@ -1884,7 +1884,7 @@ async function checkOfflineSelectedList(browser, origin, t) {
     const copy = inventory.copies[0];
     t.check('offline action reports verified readiness and stores only the selected bundle',
       ready.action === 'Refresh offline copy' && !ready.disabled
-      && ready.status === 'Offline copy verified and ready on this device.'
+      && ready.status === 'List verified for offline use on this device.'
       && inventory.copies.length === 1 && copy?.complete === true
       && copy.payloadId === selected.id
       && copy.resources.some((resource) => resource.path === `/data/${selected.file}` && resource.kind === 'selected')
@@ -2046,10 +2046,10 @@ const SCENARIOS = [
         };
       }, selector, visit);
       const saved = await readAbout('#order-desc', '#order-visit');
-      t.check('a cold saved source-only list opens About and resolves its exact catalog credit',
-        saved.open && !saved.hidden && saved.summary === 'About this list' && !saved.inAbout && saved.shown
+      t.check('a cold saved source-only list resolves its exact credit with About closed',
+        !saved.open && !saved.hidden && saved.summary === 'About this list' && !saved.inAbout && saved.shown
         && saved.href === CATALOG.lists[0].source && saved.text.includes('Fixture section')
-        && saved.text.includes('Snapshot taken') && saved.label === 'Visit example.com'
+        && !saved.text.includes('Snapshot taken') && saved.label === 'Visit example.com'
         && saved.name.includes(CATALOG.lists[0].name) && saved.name.includes(saved.label)
         && saved.target === '_blank' && saved.rel === 'noopener noreferrer',
         JSON.stringify(saved));
@@ -2060,6 +2060,8 @@ const SCENARIOS = [
         && !saved.overflow,
         JSON.stringify(saved));
       await page.focus('#order-desc > summary');
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(() => document.querySelector('#order-desc').open);
       await page.keyboard.press('Enter');
       await page.waitForFunction(() => !document.querySelector('#order-desc').open);
       const beforeHero = await page.$eval('#hero-title', (node) => node.textContent);
@@ -2179,6 +2181,8 @@ const SCENARIOS = [
         await page.evaluate(() => { location.hash = '#/read/source-list?full=1'; });
         await page.waitForSelector('#view-read:not([hidden]) #full[open] .row');
         await new Promise((resolve) => setTimeout(resolve, 2100));
+        await page.$eval('#order-desc', (node) => { node.open = true; });
+        await page.waitForFunction(() => history.state?.aboutOpen === true);
         const deep = await page.$eval('#order-desc', (node) => ({
           open: node.open, recorded: history.state?.aboutOpen,
         }));
@@ -2210,23 +2214,24 @@ const SCENARIOS = [
           open: node.open, recorded: history.state?.aboutOpen,
         }));
         t.check(`issue breadcrumb is a forward About arrival at ${width}px`,
-          breadcrumb.open && breadcrumb.recorded === true, JSON.stringify(breadcrumb));
+          !breadcrumb.open && breadcrumb.recorded === false, JSON.stringify(breadcrumb));
       }
       await page.setViewport({ width: 1280, height: 900 });
       await click(page, '.brand[data-view="home"]');
       await page.waitForSelector('#view-home:not([hidden])');
       await click(page, '#home-yours-list a[href="#/read/source-list"]');
       await page.waitForSelector('#view-read:not([hidden]) #order-visit .list-source-link');
-      t.check('returning to the same saved list through Home resets About to expanded',
-        await page.$eval('#order-desc', (node) => node.open));
+      t.check('returning to the same saved list through Home resets About to closed',
+        await page.$eval('#order-desc', (node) => !node.open));
       await page.evaluate(() => { location.hash = '#/preview/browser-check'; });
       await page.waitForSelector('#preview[open] .preview-issue-link');
       const preview = await readAbout('#preview-about', '#preview-visit');
-      t.check('Preview has the same expanded About, exact curator destination and full credit',
-        preview.open && preview.summary === 'About this list' && preview.href === saved.href
+      t.check('Preview has the same closed About, exact curator destination and full credit',
+        !preview.open && preview.summary === 'About this list' && preview.href === saved.href
         && !preview.inAbout && preview.shown
         && preview.text.includes('Fixture section') && preview.rel === saved.rel,
         JSON.stringify(preview));
+      await click(page, '#preview-about > summary');
       for (const width of [320, 390, 1280]) {
         await page.setViewport({ width, height: 900 });
         const layout = await readAbout('#preview-about', '#preview-visit');
@@ -2242,8 +2247,8 @@ const SCENARIOS = [
         && !location.hash.startsWith('#/preview/'));
       await page.evaluate(() => { location.hash = '#/preview/browser-check'; });
       await page.waitForSelector('#preview[open] .preview-issue-link');
-      t.check('Preview reopens expanded after being collapsed and closed',
-        await page.$eval('#preview-about', (node) => node.open));
+      t.check('Preview reopens with About closed',
+        await page.$eval('#preview-about', (node) => !node.open));
       await click(page, '#preview-close');
       await page.waitForFunction(() => !document.querySelector('#preview').open
         && !location.hash.startsWith('#/preview/'));
@@ -3176,8 +3181,8 @@ const SCENARIOS = [
       const vertical = await page.evaluate(() => {
         const rows = [...document.querySelectorAll('.timeline-year-row:not(.is-empty)')];
         const varied = rows
-          .find((row) => row.querySelectorAll('.catalog-card-desc').length > 1)
-          ?.querySelectorAll('.catalog-card-desc');
+          .find((row) => row.querySelectorAll('.catalog-card-meta').length > 1)
+          ?.querySelectorAll('.catalog-card-meta');
         if (varied) {
           varied[0].textContent = 'A deliberately long summary that wraps across several lines to prove the card layout does not depend on matching description lengths. '.repeat(3);
           varied[1].textContent = 'A short summary.';
@@ -4136,8 +4141,8 @@ const SCENARIOS = [
         await guidePage.evaluate(() => window.__mrtSettleLocalRequest('catalog', 'down'));
         await guidePage.waitForSelector('#home-cat-report .notice button');
         const failed = await inspectGuide();
-        t.check('guide entry survives catalog failure beside Retry catalog',
-          valid(failed) && await guidePage.$eval('#home-cat-report button', (button) => button.textContent.trim() === 'Retry catalog'),
+        t.check('guide entry survives catalog failure beside Try loading list names again',
+          valid(failed) && await guidePage.$eval('#home-cat-report button', (button) => button.textContent.trim() === 'Try loading list names again'),
           JSON.stringify(failed));
         await guidePage.evaluate(() => { window.__mrtLocalModes.catalog = 'ready'; });
         await click(guidePage, '#home-cat-report button');
@@ -4193,10 +4198,11 @@ const SCENARIOS = [
               && document.activeElement?.id === 'new-to-comics-h'));
         }
         await open(guidePage, '/?catalog=empty#/home');
-        await guidePage.waitForFunction(() => document.querySelector('#home-paths-status')?.textContent
-          .includes('1 way to read available.'));
+        await guidePage.waitForSelector('#home-secondary-paths [data-category="universes"]', { visible: true });
         const empty = await inspectGuide();
-        t.check('guide entry remains visible when the catalog has no paths', valid(empty), JSON.stringify(empty));
+        t.check('guide entry remains visible with only Universes when the catalog has no lists',
+          valid(empty) && await guidePage.evaluate(() => document.querySelectorAll('#home-categories .home-path').length === 1
+            && document.querySelector('#home-paths-status').hidden), JSON.stringify(empty));
         await seedFixtureState(guidePage);
         await guidePage.waitForSelector('#home-primary-paths .home-path');
         const saved = await inspectGuide();
@@ -4247,7 +4253,6 @@ const SCENARIOS = [
           statuses: [...document.querySelectorAll('[data-paths-status]')].map((status) => ({
             role: status.getAttribute('role'),
             hidden: status.hidden,
-            visuallyHidden: status.classList.contains('visually-hidden'),
             text: status.textContent.trim(),
           })),
         };
@@ -4328,11 +4333,9 @@ const SCENARIOS = [
         JSON.stringify(context.paragraphs) === JSON.stringify({ 'view-home': 0 })
         && context.retired === 0 && context.moreHidden === false,
         JSON.stringify(context));
-      t.check('dynamic Home categories publish one concise polite completion status',
+      t.check('Home clears and hides its loading status once the categories appear',
         context.statuses.length === 1
-        && context.statuses.every(({ role, hidden, visuallyHidden, text }) =>
-          role === 'status' && !hidden && visuallyHidden
-          && text === '8 ways to read available.'),
+        && context.statuses.every(({ role, hidden, text }) => role === 'status' && hidden && text === ''),
         JSON.stringify(context.statuses));
 
       // #872: MCU Prep, Marvel Ages and Young readers, which took Reading paths' place and hue in #897,
@@ -6501,7 +6504,7 @@ const SCENARIOS = [
         && timeline.featureLoose === 0
         && timeline.featureIdentity === 'setup-to-modern-timeline'
         && timeline.featureStory === 'list:setup-to-modern-timeline'
-        && timeline.featureDescription === setupDescription
+        && timeline.featureDescription === ''
         && timeline.featureMeta === '21 comics'
         && JSON.stringify(timeline.featureActions) === JSON.stringify([
           {
@@ -6513,11 +6516,6 @@ const SCENARIOS = [
             text: 'Add to library',
             name: 'Add to library: Setup to Modern Timeline',
             act: 'import',
-          },
-          {
-            text: 'Preview',
-            name: 'Preview Setup to Modern Timeline',
-            act: 'preview',
           },
         ])
         && timeline.featureImageSrc === null
@@ -6531,7 +6529,7 @@ const SCENARIOS = [
         && timeline.doom.count === 1
         && timeline.doom.title === 'One World Under Doom'
         && timeline.doom.year === 2025
-        && timeline.doom.description.startsWith('Doctor Doom brings one world under his rule in 2025')
+        && timeline.doom.description === ''
         && timeline.doom.meta === '85 comics'
         && timeline.cardYears.at(-1) === 2026
         && timeline.chapterCards === 78
@@ -6561,7 +6559,7 @@ const SCENARIOS = [
         timeline.doom.count === 1
         && timeline.doom.title === 'One World Under Doom'
         && timeline.doom.year === 2025
-        && timeline.doom.description.startsWith('Doctor Doom brings one world under his rule in 2025'),
+        && timeline.doom.description === '',
         JSON.stringify(timeline.doom));
       t.check('the chapter years are derived exactly and only 1999 remains empty before 2004',
         timeline.spine[0]?.year === 1998
@@ -6952,7 +6950,7 @@ const SCENARIOS = [
         && ageFeature.context.startsWith('New to Marvel?')
         && ageFeature.context.includes('historical context on the characters and events ahead')
         && ageFeature.context.includes('Setup is optional; you can enter this age directly.')
-        && ageFeature.description === setupDescription
+        && ageFeature.description === ''
         && ageFeature.meta === '21 comics'
         && JSON.stringify(ageFeature.actions) === JSON.stringify([
           {
@@ -6964,11 +6962,6 @@ const SCENARIOS = [
             text: 'Open →',
             name: 'Open: Setup to Modern Timeline',
             act: 'open',
-          },
-          {
-            text: 'Preview',
-            name: 'Preview Setup to Modern Timeline',
-            act: 'preview',
           },
         ])
         && ageFeature.imageSrc === null
@@ -7010,15 +7003,12 @@ const SCENARIOS = [
           };
         },
       );
-      // The title is the Preview control now (UX-11, #830), so the actions row holds Open and the
-      // visible Preview (E4.9) at the full target, and the title keeps at least the 24px minimum on a
-      // desktop window.
       t.check('the age-page setup card stays one column, unclipped, and operable at 320 pixels',
         ageNarrow.documentWidth <= ageNarrow.viewport
         && ageNarrow.left >= 0
         && ageNarrow.right <= ageNarrow.viewport
         && ageNarrow.cardColumns === 1
-        && JSON.stringify(ageNarrow.actions) === '["open","preview"]'
+        && JSON.stringify(ageNarrow.actions) === '["open"]'
         && ageNarrow.actionHeight >= 44
         && ageNarrow.previewHeight >= 24,
         JSON.stringify(ageNarrow));
@@ -7428,6 +7418,11 @@ const SCENARIOS = [
       });
       t.check('the three issue marks complete the first Reading List',
         completedIssues.length === 3, JSON.stringify(completedIssues));
+      // A saved completion outlasts an unread mark. Leave only issue progress driving this stop
+      // so the sibling's single unread mark can test the in-place timeline refresh.
+      await page.waitForSelector('#btn-reopen-list:not([hidden])');
+      await click(page, '#btn-reopen-list');
+      await page.waitForSelector('#btn-complete-list:not([hidden])');
       await openBrowseCategory(page, 'timeline');
       await page.waitForSelector('#catalog-results .catalog-card[aria-current="step"]');
       await page.waitForFunction(() => document.querySelector('#announcer')?.textContent.includes('You are here: Avengers Disassembled'), { timeout: 5000 }).catch(() => {}); // #1111: 500ms debounce plus the 30ms channel; a fixed 600ms once read the previous message.
@@ -7541,7 +7536,7 @@ const SCENARIOS = [
       });
       await page.waitForSelector('#catalog-results [data-timeline-position="hidden"]');
       await page.waitForFunction(() => document.querySelector('#announcer')?.textContent
-        .includes('hidden by the current search or filter'));
+        .includes('Show full timeline to see Browser Check Order, your current stop.'));
       const hidden = await page.evaluate(() => ({
         currentCards: document.querySelectorAll(
           '#catalog-results .catalog-card[aria-current="step"]',
@@ -7730,7 +7725,7 @@ const SCENARIOS = [
         };
       });
       t.check('all complete ends the full spine without inventing a next card',
-        complete.text === 'Modern Timeline complete. All 13 timeline stops are complete.'
+        complete.text === 'Modern Timeline: all 13 stops complete.'
           && complete.currentCards === 0
           && complete.positionNodes === 1
           && complete.insideFlow
@@ -7760,7 +7755,7 @@ const SCENARIOS = [
       t.check('filtered completion is stated before the narrowed results, not at a partial spine end',
         !filteredComplete.insideFlow
           && filteredComplete.beforeFlow
-          && filteredComplete.text.includes('All 13 timeline stops are complete'),
+          && filteredComplete.text === complete.text,
         JSON.stringify(filteredComplete));
 
       await open(page, '/?catalog=position-incomplete#/catalog');
@@ -7777,7 +7772,7 @@ const SCENARIOS = [
         ).length,
       }));
       t.check('an incomplete catalog makes position unavailable instead of advancing through a gap',
-        unavailable.text.includes('1 catalog entry is incomplete')
+        unavailable.text === 'Can’t show your place: 1 entry is incomplete.'
           && unavailable.currentCards === 0
           && unavailable.complete === 0
           && !unavailable.text.includes('You are here'),
@@ -7876,8 +7871,7 @@ const SCENARIOS = [
       t.check('the timeline and setup card reflow without horizontal clipping at 320 pixels',
         narrow.documentWidth <= narrow.viewport
         && narrow.cardLeft >= 0 && narrow.cardRight <= narrow.viewport
-        // The primary action and the visible Preview (E4.9).
-        && narrow.actionCount === 2 && narrow.actionTargets && narrow.previewHeight >= 24,
+        && narrow.actionCount === 1 && narrow.actionTargets && narrow.previewHeight >= 24,
         JSON.stringify(narrow));
 
       await page.setViewport({ width: 1280, height: 900 });
@@ -8338,7 +8332,7 @@ const SCENARIOS = [
           heading: 'Browse Golden Age',
           description: 'Timely Comics and the first wave of heroes, from 1939 to 1955.',
           count: '0 Reading Lists',
-          message: 'No Reading Lists are published for this period yet.',
+          message: 'No lists for this period yet.',
           timeline: false,
         }), JSON.stringify(empty));
 
@@ -8467,9 +8461,10 @@ const SCENARIOS = [
           card: section.querySelector('.add-page > .add-destination')?.textContent.trim() ?? null,
         })));
       }
-      t.check('only paste and manual entry name an active destination before a deliberate save',
+      t.check('only manual entry assumes a destination; paste offers a new list by default',
+        await page.$eval('#import-new-list', (node) => node.checked) &&
         destinations.every((entry) => entry.header === null
-          && (['view-add-import', 'view-add-manual'].includes(entry.view)
+          && (entry.view === 'view-add-manual'
             ? entry.card?.startsWith('Adding to:') : entry.card === null)),
         JSON.stringify(destinations));
       const manual = await page.$eval('#view-add-manual', (section) => ({
@@ -8769,13 +8764,12 @@ const SCENARIOS = [
         tiles: [...section.querySelectorAll('#library-yours-list a')]
           .map((button) => button.getAttribute('aria-label')),
       }));
-      t.check('Home and Library receive the same saved-list presentation',
-        home.summary === library.summary
-          && JSON.stringify(home.tiles) === JSON.stringify(library.tiles)
-          && home.tiles.length === 2,
+      t.check('Home and Library name the same lists and progress without repeating the Home status in Library',
+        !home.summary && home.tiles.length === 2 && home.tiles[1].includes('Not started.')
+          && JSON.stringify(home.tiles.map((label) => label.replace('Not started. ', ''))) === JSON.stringify(library.tiles),
         JSON.stringify({ home, library }));
       t.check('and count them as Reading Lists, the word the rest of the app uses (UX-25)',
-        /^2 Reading Lists(?: · |$)/.test(home.summary ?? ''), JSON.stringify(home.summary));
+        /^2 Reading Lists(?: · |$)/.test(library.summary ?? ''), JSON.stringify(library.summary));
 
       await click(page, '#library-yours-list li:nth-child(2) a');
       const libraryOpen = await page.evaluate(() => ({
@@ -9075,13 +9069,13 @@ const SCENARIOS = [
       await click(page, '#catalog-results [data-story="list:browser-check"] [data-act="preview"]');
       await page.waitForSelector('#preview[open]', { timeout: 15000 });
       await page.waitForFunction(
-        () => document.querySelector('#preview-source')?.textContent.includes('Snapshot taken'),
+        () => document.querySelector('#preview-source')?.textContent.includes('Fixture section'),
         { timeout: 5000 },
       ).catch(() => {});
       const attribution = await page.$eval('#preview-source', (node) => node.textContent.replace(/\s+/g, ' ').trim());
-      t.check('Preview keeps the snapshot date and section the card leaves out',
+      t.check('Preview keeps the credited section without a snapshot date',
         attribution.startsWith('Source: ') && attribution.includes('Section: Fixture section')
-        && attribution.includes(`Snapshot taken ${updatedLabel(CATALOG.lists[0])}`), JSON.stringify(attribution));
+        && !attribution.includes('Snapshot taken'), JSON.stringify(attribution));
       await click(page, '#preview-close');
       await page.waitForFunction(() => !document.querySelector('#preview')?.open);
 
@@ -9596,9 +9590,9 @@ const SCENARIOS = [
         action: notice.querySelector('button')?.textContent.trim(),
         state: localStorage.getItem('mrt.state.v2'),
       }));
-      t.check('a refused catalog load offers Retry catalog without changing saved data',
+      t.check('a refused catalog load offers Try loading list names again without changing saved data',
         catalogFailure.text.includes('catalog could not be loaded')
-        && catalogFailure.action === 'Retry catalog',
+        && catalogFailure.action === 'Try loading list names again',
         JSON.stringify(catalogFailure));
 
       await setMode(work, 'health', 'ready');
@@ -9875,7 +9869,7 @@ const SCENARIOS = [
       await pick();
       t.check('file selection confirms replacement before changing five saved lists',
         (await readState(page)).listOrder.length === 5
-          && await page.$eval('#ask-body', (node) => node.textContent.includes('Completion history and settings stay unchanged')));
+          && await page.$eval('#ask-body', (node) => node.textContent.includes('History, settings and your draft stay.')));
       t.check('the file restore question names everything the backup card says a backup holds',
         await page.$eval('#ask-body', (node, words) => node.textContent.includes(`This replaces all ${words}.`), backupContents));
       await click(page, '#ask-cancel');
@@ -9899,7 +9893,7 @@ const SCENARIOS = [
       await click(page, '#btn-undo-restore');
       await page.waitForSelector('#ask[open]');
       t.check('Undo confirmation explicitly warns that intervening edits will be replaced',
-        await page.$eval('#ask-body', (node) => node.textContent.includes('intervening edits')));
+        await page.$eval('#ask-body', (node) => node.textContent.includes('replaces edits made since the restore')));
       t.check('the Undo question names the same contents as the backup card',
         await page.$eval('#ask-body', (node, words) => node.textContent.includes(`This replaces all current ${words}.`), backupContents));
       await click(page, '#ask-ok');
@@ -10001,7 +9995,7 @@ const SCENARIOS = [
       });
       t.check('reading data, completion history and the import draft each keep their download, restore and report together',
         groups.together && groups.distinct && groups.inGroup && groups.aboveSalvage
-          && JSON.stringify(groups.order) === JSON.stringify(['Complete backup', 'Cloud backup', 'Reading data', 'Completion history', 'Import draft', 'Copies kept after a failed read']),
+          && JSON.stringify(groups.order) === JSON.stringify(['Reading data', 'Completion history', 'Import draft', 'Recovery copies']),
         JSON.stringify(groups));
       const labels = await page.evaluate(() => ['restore-file', 'restore-history-file', 'restore-draft'].map((id) => {
         const input = document.getElementById(id);
@@ -10025,7 +10019,7 @@ const SCENARIOS = [
         // Edge 155 hides a closed disclosure's content with content-visibility, which still reports
         // client rects for every paragraph inside, so a rect test counts text nobody can see.
         const shown = (node) => !!node && node.checkVisibility({ visibilityProperty: true }) && node.getClientRects().length > 0;
-        const words = [...group.querySelectorAll('.rail-hint')]
+        const words = [...group.previousElementSibling.querySelectorAll('.rail-hint'), ...group.querySelectorAll('.rail-hint')]
           .filter((node) => shown(node) && !['history-status', 'restore-copy-summary'].includes(node.id) && !node.closest('#salvage-list'))
           .map((node) => node.textContent.trim().split(/\s+/).filter(Boolean).length).reduce((sum, n) => sum + n, 0);
         return {
@@ -10046,8 +10040,7 @@ const SCENARIOS = [
       // single-kind backups on 2026-10-28 (#810, stage 3, S3b-8), which added 4 words; #835 brought this
       // group down from about 200 and asked only that its guidance be roughly halved.
       t.check('Data safety leads with a short transfer summary and keeps its warnings on screen, explanations closed',
-        guidance.summary?.startsWith('Moving to another device:')
-          && guidance.summary.includes('The reading data, completion history and import draft backups below each hold one kind of data, without settings.')
+        guidance.summary?.startsWith('Moving devices? Download a complete backup')
           && guidance.warnings.every(Boolean) && guidance.described.every(Boolean) && guidance.closed.every(Boolean)
           && guidance.words <= 84,
         JSON.stringify(guidance));
@@ -10174,12 +10167,14 @@ const SCENARIOS = [
         notify('#save-report', 'Synthetic history save failed.', 'error', 'history-save');
       });
       await openFullOrder(page);
+      // Finishing the list would also save history and resolve the incident under test.
       await page.evaluate(() => { window.__ux01Quota = true; });
-      await click(page, 'button.cb[data-act="read"][data-key="900003"]');
+      await click(page, 'button.cb[data-act="read"][data-key="900002"]');
       await page.evaluate(() => { window.__ux01Quota = false; });
-      await click(page, 'button.cb[data-act="read"][data-key="900003"]');
+      await click(page, 'button.cb[data-act="read"][data-key="900002"]');
       t.check('reader-save success does not clear a different save incident',
-        await page.$eval('#save-report', (el) => el.textContent.includes('Synthetic history save failed')));
+        !Object.hasOwn((await readState(page)).read, '900002')
+          && await page.$eval('#save-report', (el) => el.textContent.includes('Synthetic history save failed')));
       t.check('unrelated error retains its necessary lifetime across navigation and successful writes',
         await page.$eval('#app-report', (el) => el.textContent.includes('Synthetic unrelated error')));
     },
@@ -11993,7 +11988,7 @@ const SCENARIOS = [
       }));
       t.check('a quota refusal is one atomic write, without a phantom list or lost selection',
         refused.stored === before && refused.writes === 1 && refused.selection === '4 comics selected'
-          && refused.name === 'Brubaker and friends' && refused.message.includes('Nothing was saved'),
+          && refused.name === 'Brubaker and friends' && refused.message.includes('Not saved. Your selection is still here.'),
         JSON.stringify(refused));
 
       await page.evaluate(() => { window.__mrtRejectSelection = false; });
@@ -12087,7 +12082,7 @@ const SCENARIOS = [
           paragraphs: control.closest('.add-page').querySelectorAll('.comic-search-hint').length,
         }));
         t.check(`${prefix}: focus guidance is supplementary, accessible and visually quiet`,
-          /Select comics/.test(guidance.tip) && accessible?.description === guidance.tip
+          guidance.tip === 'Choose a list or create one. Nothing changes until you save.' && accessible?.description === guidance.tip
             && guidance.description === guidance.tip && guidance.secondary && guidance.paragraphs === 0,
           JSON.stringify({ guidance, accessible }));
         await page.keyboard.press('Escape');
@@ -12096,7 +12091,7 @@ const SCENARIOS = [
         await page.hover(selector);
         const hover = await page.$eval('#action-tip', (tip) => ({ visible: !tip.hidden, text: tip.textContent }));
         t.check(`${prefix}: the same guidance is available on hover`,
-          hover.visible && hover.text === guidance.tip && /Select comics/.test(hover.text), JSON.stringify(hover));
+          hover.visible && hover.text === guidance.tip && !!hover.text, JSON.stringify(hover));
       }
 
       await page.evaluate(() => { location.hash = '#/add-search'; });
@@ -12499,7 +12494,7 @@ const SCENARIOS = [
 
       const after2 = await page.evaluate(() => document.querySelector('#manual-report')?.textContent ?? '');
       t.check('a second entry for an issue already held is refused, and says so',
-        /nothing was added and nothing was changed/.test(after2), JSON.stringify(after2));
+        /Already in My Reading List\. Nothing changed\./.test(after2), JSON.stringify(after2));
 
       const end = await readState(page);
       // The second answer carries a different date, a different page count and a different writer
@@ -12545,7 +12540,7 @@ const SCENARIOS = [
 
       const cross = await page.evaluate(() => document.querySelector('#manual-report')?.textContent ?? '');
       t.check('facts steered onto a held issue by a pasted address are refused as well',
-        /nothing was added and nothing was changed/.test(cross), JSON.stringify(cross));
+        /Already in My Reading List\. Nothing changed\./.test(cross), JSON.stringify(cross));
 
       const endCross = await readState(page);
       t.check('and that issue is byte for byte what it was, with nothing new stored',
@@ -13477,8 +13472,8 @@ const SCENARIOS = [
       await click(page, '.ri[data-view="data"]');
       const beforePreference = await page.evaluate(() => localStorage.getItem('mrt.state.v2'));
       t.check('the switch is labelled and describes its local-only boundary',
-        await page.$eval('#opt-reading-shortcut', (input) => input.labels[0].textContent.trim() === 'Enable D to mark as read and continue'
-          && input.getAttribute('aria-describedby') === 'reading-shortcut-help reading-shortcut-storage-help')
+        await page.$eval('#opt-reading-shortcut', (input) => input.labels[0].textContent.trim() === 'Press D to mark read and continue'
+          && input.getAttribute('aria-describedby') === 'reading-shortcut-storage-help')
         && await page.$eval('#reading-shortcut-storage-help', (help) => help.textContent.includes('Only a complete backup includes this choice.')));
       await click(page, '#opt-reading-shortcut');
       t.check('off removes shortcut metadata and changes the reference without touching progress',
@@ -13617,16 +13612,21 @@ const SCENARIOS = [
           && button.textContent.trim() === 'Search for comics' && !button.hasAttribute('aria-label')), JSON.stringify(initial));
 
       await click(page, '.brand[data-view="home"]');
-      const homeEmpty = await page.evaluate(() => ({
-        visible: !document.querySelector('#home-continue').hidden,
+      const emptyHomeStatus = () => page.evaluate(() => ({
+        visible: document.querySelector('#home-continue').checkVisibility(),
+        name: document.querySelector('#chero-h').textContent,
         next: document.querySelector('#chero-next').textContent,
-        count: document.querySelector('#chero-count').textContent,
+        countHidden: document.querySelector('#chero-count').hidden,
+        barHidden: document.querySelector('#chero-bar').hidden,
         readHidden: document.querySelector('#btn-chero-read').hidden,
+        doneHidden: document.querySelector('#btn-chero-done').hidden,
+        open: document.querySelector('#btn-chero-open').checkVisibility(),
       }));
+      const homeEmpty = await emptyHomeStatus();
       t.check('Home keeps the saved empty list visible without saying it is read',
-        homeEmpty.visible
-        && homeEmpty.next === 'No comics in this Reading List yet. Open it to add comics.'
-        && homeEmpty.count === '0 of 0 comics read' && homeEmpty.readHidden, JSON.stringify(homeEmpty));
+        homeEmpty.visible && homeEmpty.name === 'Empty list 441' && homeEmpty.open
+        && homeEmpty.next === 'No comics yet.' && homeEmpty.countHidden && homeEmpty.barHidden
+        && homeEmpty.readHidden && homeEmpty.doneHidden, JSON.stringify(homeEmpty));
       await click(page, '#btn-chero-open');
       await page.reload({ waitUntil: 'load' });
       const unchanged = await readState(page);
@@ -13679,20 +13679,33 @@ const SCENARIOS = [
         && await page.$eval('#btn-chero-read', (node) => !node.hidden));
       await click(page, '#btn-chero-open');
       await click(page, '#btn-hero-done');
+      await page.waitForSelector('#btn-reopen-list:not([hidden])');
       const completed = await readingStatus();
-      t.check('a nonempty completed list retains completion copy, counts and heading focus',
+      t.check('the last mark automatically completes the list with counts and heading focus',
         completed.completed && !completed.empty && !completed.hero
         && completed.ring === 'All read' && completed.ringShown
         && completed.focused === 'list-wrap-up-h'
-        && await page.$eval('#list-wrap-up-h', (node) => node.textContent === 'Wrap up this Reading List')
+        && await page.$eval('#list-wrap-up-h', (node) => node.textContent === 'List completed')
+        && await page.$eval('#list-wrap-up-cheer', (node) => node.checkVisibility() && node.textContent === '2 of 2 read')
         && await page.$eval('#list-wrap-up a[href="#/browse"]', (node) => node.checkVisibility()),
         JSON.stringify(completed));
       const completedState = await readState(page);
       await click(page, '.brand[data-view="home"]');
-      t.check('Home completion remains accurate for a nonempty list',
-        await page.$eval('#chero-count', (node) => node.textContent === '2 of 2 comics read')
-        && await page.$eval('#chero-next', (node) => node.textContent === 'You have read every comic in this Reading List.')
-        && await page.$eval('#btn-chero-read', (node) => node.hidden));
+      t.check('Home offers the earlier unfinished list instead of the completed list',
+        await page.$eval('#chero-h', (node, name) => node.checkVisibility() && node.textContent === name, ORDER.name)
+        && await page.$eval('#chero-next', (node, title) => node.textContent === `Next: ${title}`, ORDER.items[0].title)
+        && await page.$eval('#btn-chero-read', (node) => node.checkVisibility()));
+      await page.goBack();
+      await page.waitForSelector('#view-read:not([hidden])');
+      await click(page, '#btn-reopen-list');
+      await page.waitForSelector('#btn-reopen-list[hidden]');
+      await click(page, '.brand[data-view="home"]');
+      t.check('Home shows all comics read after reopening without changing progress',
+        await page.$eval('#chero-h', (node) => node.textContent === 'Empty list 441')
+        && await page.$eval('#chero-count', (node) => node.checkVisibility() && node.textContent === '2 of 2 comics read')
+        && await page.$eval('#chero-next', (node) => node.textContent === 'All comics read.')
+        && await page.$eval('#btn-chero-read', (node) => node.hidden)
+        && await page.$eval('#btn-chero-done', (node) => node.hidden));
       await click(page, '#btn-chero-open');
       await openFullOrder(page);
       for (const id of ids) {
@@ -13707,9 +13720,9 @@ const SCENARIOS = [
         && removed.ringShown && removed.ring === 'Nothing in this list',
         JSON.stringify(removed));
       await click(page, '.brand[data-view="home"]');
+      const homeRemoved = await emptyHomeStatus();
       t.check('Home also returns to empty wording after last removal',
-        await page.$eval('#chero-next', (node) => node.textContent === 'No comics in this Reading List yet. Open it to add comics.')
-        && await page.$eval('#chero-count', (node) => node.textContent === '0 of 0 comics read'));
+        JSON.stringify(homeRemoved) === JSON.stringify(homeEmpty), JSON.stringify(homeRemoved));
       const final = await readState(page);
       t.check('removal and subsequent rendering preserve saved lists and global read history',
         final.active === listId && final.listOrder.length === 2 && final.lists[listId].itemIds.length === 0
@@ -14450,8 +14463,7 @@ const SCENARIOS = [
           }),
         }));
         t.check(`${theme} narrow stop actions wrap without overflow and retain labelled 44px targets`,
-          // Twelve stops, each with its primary action and the visible Preview (E4.9).
-          layout.width === layout.viewport && layout.controls.length === 24
+          layout.width === layout.viewport && layout.controls.length === 12
           && layout.controls.every((control) => control.left >= 0 && control.right <= layout.viewport
             && control.height >= 44 && control.fits && control.name.startsWith(control.text)
             && control.color !== control.background), JSON.stringify(layout.controls));
@@ -18042,7 +18054,7 @@ SCENARIOS.push({
       console.log(`MEASURED danger-confirmations ${theme}: the danger answer reads at ${erase.ratio}:1 on the dialog`);
       const order = JSON.stringify(['ask-cancel', 'ask-ok']);
       t.check(`${theme}: Erase everything wears the danger look after Cancel, which keeps focus, and reads at 4.5:1`,
-        erase.theme === theme && erase.label === 'Erase everything' && erase.danger && erase.focus === 'ask-cancel'
+        erase.theme === theme && erase.label === 'Erase local reading data' && erase.danger && erase.focus === 'ask-cancel'
           && JSON.stringify(erase.order) === order && erase.ratio >= 4.5,
         JSON.stringify(erase));
       t.check(`${theme}: Remove from library, which has an Undo, asked next looks like any other question`,
@@ -18459,7 +18471,7 @@ SCENARIOS.push({
         if (innerWidth >= 380 && innerWidth <= 700 && Math.abs(info.right - edge) > .5) errors.push(`narrow text edge ${index}: ${info.right}/${edge}`);
         for (const el of row.querySelectorAll('.rt, .rm > span, .rnote')) {
           const r = el.getBoundingClientRect();
-          // S1: at 620px and below an empty note prompt is not drawn in the row at all.
+          // Empty prompts live in More actions at every width.
           if (!r.width && !r.height) continue;
           if (r.left < info.left - .5 || r.right > info.right + .5) errors.push(`text escape ${index}`);
         }
@@ -18483,12 +18495,9 @@ SCENARIOS.push({
           await page.$eval(toggle, (el) => el.getAttribute('aria-expanded') === 'true'));
         const panel = `${row} .ract`;
         const hasOptions = await page.$(`${panel} [data-act="reading-options"]`) !== null;
-        // S1 (owner, 2026-12-12): on a phone an unrated comic with no note carries its Add a note and
-        // Rate this comic prompts here, after the order commands.
-        const narrow = viewport.width <= 620;
         const actions = [
           'open', ...(hasOptions ? ['reading-options'] : []), 'info', 'up', 'down',
-          ...(narrow ? ['note', 'rate'] : []), 'defer', 'remove',
+          'note', 'rate', 'defer', 'remove',
         ];
         await page.$eval(panel, (el) => el.scrollIntoView({ block: 'center' }));
         const panelBounds = await page.$eval(panel, (el) => {
@@ -18564,13 +18573,11 @@ SCENARIOS.push({
         } finally {
           await page.keyboard.up('Shift');
         }
-        // Shift+Tab lands on the row's rating button, which sits after the note (owner, 19 Nov 2026).
-        // On a phone that empty prompt is in More actions instead, so focus stays in the row's text.
+        // With neither a saved note nor a rating, the title precedes More actions.
         t.check(`${size} row ${index}: leaving the disclosure closes it without moving focus back`,
-          await page.$eval(row, (el, phone) => (phone
-            ? el.querySelector('.row-info').contains(document.activeElement) && document.activeElement.getClientRects().length > 0
-            : document.activeElement === el.querySelector('.rrate'))
-            && el.querySelector('.row-actions-toggle').getAttribute('aria-expanded') === 'false', narrow));
+          await page.$eval(row, (el) => document.activeElement === el.querySelector('.row-info .row-focus-title')
+            && document.activeElement.getClientRects().length > 0
+            && el.querySelector('.row-actions-toggle').getAttribute('aria-expanded') === 'false'));
       }
     }
     await page.setViewport({ width: 320, height: 900 });
@@ -18578,10 +18585,12 @@ SCENARIOS.push({
       row.querySelector('.rt').textContent = 'AnUnbrokenIssueTitle'.repeat(8);
       row.querySelector('.rnote').textContent = 'AnUnbrokenIssueNote'.repeat(12);
       row.querySelector('.rnote').classList.add('has-note');
-      row.querySelector('.rm > span').textContent = 'AnUnbrokenSeriesName'.repeat(8);
-      const extra = row.querySelector('.badge')?.cloneNode(true) ?? Object.assign(document.createElement('span'), { className: 'badge' });
+      const series = document.createElement('span');
+      series.textContent = 'AnUnbrokenSeriesName'.repeat(8);
+      const badge = Object.assign(document.createElement('span'), { className: 'badge', textContent: 'by hand' });
+      const extra = badge.cloneNode(true);
       extra.textContent = 'details pending';
-      row.querySelector('.rm').append(extra);
+      row.querySelector('.rm').append(series, badge, extra);
     });
     const stressed = await measureLayout();
     t.check('320x900: unbroken titles, series names, notes and multiple badges wrap inside the row',
@@ -18624,9 +18633,9 @@ SCENARIOS.push({
       };
     }));
     const groups = (await layout()).filter((group) => group.shown);
-    t.check('the panel holds Open, Order, Defer and Remove in that order, each group after the first ruled apart',
+    t.check('the panel separates Open, Order, note and rating, Defer and Remove in that order',
       JSON.stringify(groups.map((group) => group.acts.filter((act) => act !== 'open' && act !== 'info')))
-        === JSON.stringify([[], ['up', 'down'], ['defer'], ['remove']])
+        === JSON.stringify([[], ['up', 'down'], ['note', 'rate'], ['defer'], ['remove']])
       && groups[0].acts.length > 0 && groups[0].acts.every((act) => act === 'open' || act === 'info')
       && groups[0].rule === 0 && groups.slice(1).every((group) => group.rule >= 1),
       JSON.stringify(groups));
@@ -18946,14 +18955,14 @@ SCENARIOS.push({
       results.push({ theme, where: 'the order strip, on a card', ...await measure('#full .order-strip .pbar') });
       results.push({ theme, where: 'the selected rail item', ...await measure('#list-nav .ri[aria-current] .bar') });
     }
-    await click(page, '.ri[data-view="library"]');
-    await page.waitForSelector('#view-library:not([hidden]) .yours a .pbar', { timeout: 15000 });
+    await click(page, '.brand[data-view="home"]');
+    await page.waitForSelector('#view-home:not([hidden]) .yours a .pbar', { timeout: 15000 });
     for (const theme of ['dark', 'light']) {
       await page.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
       await page.mouse.move(0, 0);
       results.push({ theme, where: 'the rail', ...await measure('#list-nav .ri:not([aria-current]) .bar') });
-      results.push({ theme, where: 'a saved list card', ...await measure('#view-library .yours a .pbar') });
-      results.push({ theme, where: 'a saved list card, pointed at', ...await measure('#view-library .yours a .pbar', '#view-library .yours a') });
+      results.push({ theme, where: 'a saved list card', ...await measure('#view-home .yours a .pbar') });
+      results.push({ theme, where: 'a saved list card, pointed at', ...await measure('#view-home .yours a .pbar', '#view-home .yours a') });
     }
     const low = results.filter((entry) => !entry.shown || entry.outline < 3 || entry.fill < 3 || entry.painted < 3);
     console.log(`UX27-BARS ${JSON.stringify(results.map(({ theme, where, outline, fill, painted }) => [theme, where,
@@ -19630,7 +19639,7 @@ SCENARIOS.push({
           && history.state?.issueFocusOpener == null));
       await previewPage.evaluate(() => { location.hash = '#/preview/not-a-real-list'; });
       await previewPage.waitForFunction(() => document.querySelector('#guide-preview-report')?.textContent
-        .includes('not in this catalog'));
+        .includes('Guide not found. Choose another starting point.'));
       await click(previewPage, '#guide-preview-report .notice-dismiss');
       await previewPage.waitForFunction(() => location.hash.startsWith('#/new-to-comics')
         && !document.querySelector('#guide-preview-report .notice'));
@@ -21546,7 +21555,7 @@ SCENARIOS.push(
           failure: document.querySelector('#catalog-report .notice')?.textContent.trim(),
           before: window.__mrtCatalogRequests ?? 0,
         }));
-        const available = recovery.actions.includes('Retry catalog');
+        const available = recovery.actions.includes('Try loading list names again');
         t.check(`${health} local connection leaves an explicitly actionable catalog Retry`,
           available, JSON.stringify(recovery));
         if (!available) continue;
@@ -21554,7 +21563,7 @@ SCENARIOS.push(
           window.__mrtLocalModes.health = 'ready';
           window.__mrtLocalModes.catalog = 'ready';
           [...document.querySelectorAll('#catalog-report .notice button')]
-            .find((node) => node.textContent.trim() === 'Retry catalog').click();
+            .find((node) => node.textContent.trim() === 'Try loading list names again').click();
         });
         await page.waitForFunction(() => document.querySelector('#catalog-results .catalog-card'));
         t.check(`${health} Retry actually reloads catalog data and withdraws the failure`,
@@ -21731,7 +21740,7 @@ async function responsiveCard(page) {
   const selector = '.catalog-card:has([data-key="avengers-defenders-war"])';
   await page.waitForSelector(selector);
   const title = await responsiveText(page, `${selector} .catalog-card-title`);
-  const prose = await responsiveText(page, `${selector} .catalog-card-desc`);
+  const prose = await responsiveText(page, `${selector} .catalog-card-meta`);
   const anatomy = await page.$eval(selector, (node) => {
     const main = node.querySelector('.catalog-card-main');
     const text = node.querySelector('.catalog-card-text').getBoundingClientRect();
@@ -21748,7 +21757,7 @@ async function responsiveCard(page) {
       left: outer.left, right: outer.right, viewport: innerWidth,
       chronologyInset: parseFloat(getComputedStyle(parent).paddingLeft),
       display: {
-        description: node.querySelector('.catalog-card-desc').textContent,
+        description: node.querySelector('.catalog-card-desc')?.textContent ?? null,
         credit: node.querySelector('.result-source').textContent,
         options: [...node.querySelectorAll('.catalog-card-actions button')].map((button) => button.textContent),
       },
@@ -21756,9 +21765,9 @@ async function responsiveCard(page) {
   });
   const expected = {
     title: 'Avengers/Defenders War',
-    description: firstSentence(RESPONSIVE_TITLE.description),
+    description: null,
     credit: 'Source: Comic Book Reading Orders',
-    options: ['Add to library', 'Preview'],
+    options: ['Add to library'],
   };
   const qualified = title.text === expected.title
     && anatomy.display.description === expected.description
@@ -21981,14 +21990,14 @@ SCENARIOS.push(responsiveOwner({
     await page.waitForSelector(cardSelector);
     const title = await responsiveText(page, `${cardSelector} .catalog-card-title`);
     const display = await page.$eval(cardSelector, (card) => ({
-      description: card.querySelector('.catalog-card-desc').textContent,
+      description: card.querySelector('.catalog-card-desc')?.textContent ?? null,
       credit: card.querySelector('.result-source').textContent,
       options: [...card.querySelectorAll('.catalog-card-actions button')].map((node) => node.textContent),
     }));
     const expected = {
-      description: firstSentence(RESPONSIVE_TITLE.description),
+      description: null,
       credit: 'Source: Comic Book Reading Orders',
-      options: ['Add to library', 'Preview'],
+      options: ['Add to library'],
     };
     const qualified = title.text === 'Avengers/Defenders War'
       && JSON.stringify(display) === JSON.stringify(expected);
@@ -23189,7 +23198,7 @@ SCENARIOS.push({
         const card = document.querySelector('#complete-backup');
         return summary.nextElementSibling === card
           && Boolean(card.compareDocumentPosition(document.querySelector('#btn-export-json')) & Node.DOCUMENT_POSITION_FOLLOWING)
-          && summary.textContent.includes('download a complete backup');
+          && summary.textContent.includes('Download a complete backup');
       }));
     await completePresentation(page, t, {
       label: 'the complete backup card, dark theme',
@@ -23226,9 +23235,9 @@ SCENARIOS.push({
       focus: document.activeElement?.id,
     }));
     t.check('the question names what is replaced, asks for other tabs to close, and is a danger question with Cancel first',
-      question.title === 'Replace all saved data with this complete backup?'
-        && question.body.includes("your reading data with this file's 1 list") && question.body.includes('your completion history with its 1 record')
-        && question.body.includes('your import draft with the one in this file') && question.body.includes('including ones running an older version')
+      question.title === 'Restore this complete backup?'
+        && question.body.includes('replaces reading data (1 list), completion history (1 record), and display and reading preferences')
+        && question.body.includes('Replaces your import draft.') && question.body.includes('Close all other Recap Page tabs and windows, including older versions.')
         && question.danger && question.cancelFirst && question.focus === 'ask-cancel',
       JSON.stringify(question));
     await click(page, '#ask-cancel');
@@ -23596,7 +23605,7 @@ SCENARIOS.push({
       handed, await page.evaluate(() => document.activeElement?.id || document.activeElement?.tagName));
     fixture.signedIn();
     await page.waitForFunction(() => document.querySelector('#cloud-backup-status').textContent.startsWith('Connected to OneDrive'), { timeout: 15000 });
-    await page.waitForFunction(() => document.querySelector('#cloud-discovery-list').textContent.includes('There are no Recap Page backups'), { timeout: 15000 });
+    await page.waitForFunction(() => document.querySelector('#cloud-discovery-list').textContent.includes('No Recap Page backups here yet.'), { timeout: 15000 });
     const connected = await cloudCard(page);
     t.check('connected, the account and what it holds come first, with automatic backup still off',
       connected.status === 'Connected to OneDrive as reader@example.test.' && connected.auto && !connected.checked
@@ -23707,7 +23716,7 @@ SCENARIOS.push({
     t.check('restoring asks first, with the danger answer after a Cancel that keeps focus, and Cancel changes nothing',
       restore.label === 'Restore this backup' && restore.danger && restore.focus === 'ask-cancel'
         && JSON.stringify(restore.order) === JSON.stringify(['ask-cancel', 'ask-ok']) && restore.ratio >= 4.5
-        && restore.body.includes('this backup\'s 1 list') && !restore.body.includes('file')
+        && restore.body.includes('This backup replaces reading data (1 list)') && !restore.body.includes('file')
         && await page.evaluate(() => localStorage.getItem('mrt.state.v2')) === saved,
       JSON.stringify(restore));
 
@@ -23853,7 +23862,7 @@ SCENARIOS.push({
     fixture.signedIn();
     await open(page, '/#/data');
     await page.waitForFunction(() => document.querySelector('#cloud-backup-status').textContent.startsWith('Connected to OneDrive as reader@example.test.')
-      && document.querySelector('#cloud-discovery-list').textContent.includes('There are no Recap Page backups'), { timeout: 15000 });
+      && document.querySelector('#cloud-discovery-list').textContent.includes('No Recap Page backups here yet.'), { timeout: 15000 });
     await click(page, '#opt-cloud-auto');
     await page.waitForFunction(() => document.querySelector('#cloud-backup-status').textContent.includes('Backed up'), { timeout: 20000 });
     const earlier = await keepNewestCloudCopy(page, fixture);
@@ -23921,7 +23930,7 @@ SCENARIOS.push({
     }));
     t.check('an iCloud-only transport has one clearly named action and an iCloud introduction',
       JSON.stringify(offered.buttons) === JSON.stringify(['Connect iCloud'])
-        && offered.intro === 'Keep a complete backup in your own iCloud, made automatically as you read.', JSON.stringify(offered));
+        && offered.intro === 'Turn on automatic backup to save complete backups to your iCloud.', JSON.stringify(offered));
     await page.focus('#btn-cloud-connect-icloud');
     fixture.host.connectFailure = true;
     await page.keyboard.press('Enter');
@@ -24243,9 +24252,9 @@ SCENARIOS.push({
         root: '#complete-restore-recovery',
         order: ['#btn-complete-prior-copy', '#btn-complete-finish', '#btn-complete-keep'],
         names: {
-          '#btn-complete-prior-copy': 'Download exact prior copy',
+          '#btn-complete-prior-copy': 'Download data from before the restore',
           '#btn-complete-finish': 'Finish restore',
-          '#btn-complete-keep': 'Keep the data that is here now',
+          '#btn-complete-keep': 'Keep current data',
         },
       });
       await click(tab, '#btn-complete-prior-copy');
@@ -26284,6 +26293,57 @@ SCENARIOS.push(mcuPrepOrganization);
 MUTATIONS.push(mcuPrepOrganizationMutation);
 SCENARIOS.push((await import('./browser-young-readers.mjs')).youngReadersActualData);
 SCENARIOS.push(...Object.values(await import('./browser-fresh-launch.mjs')));
+MUTATIONS.push({
+  id: 'secret-wars-missing-issue',
+  breaks: 'secret-wars-main-event',
+  why: 'the focused sequence skips Secret Wars #4',
+  rewriteModel: (source) => source.replace('52451, 52452, 52453', '52451, 52453'),
+});
+SCENARIOS.push({
+  id: 'secret-wars-main-event',
+  title: 'Secret Wars focus switches between the main series and the full event without losing progress',
+  async run(page, t) {
+    const url = '/?catalog=actual#/preview/secret-wars-2015-event-tie-ins';
+    const scope = '#preview-body .event-focus';
+    const main = '#preview-add [data-act="main"]';
+    const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('mrt.state.v2')));
+    await openFresh(page, url);
+    await page.waitForSelector(scope);
+    await page.select('#event-order-preview', 'book');
+    await page.focus(scope);
+    await page.keyboard.press('Space');
+    const titles = await page.$$eval('#preview-body .preview-issue-link', (links) => links.map((a) => a.textContent));
+    t.check('book view switches to exactly Secret Wars #1 through #9 and keeps keyboard focus',
+      titles.length === 9 && titles.every((title, i) => title === `Secret Wars (2015) #${i + 1}`)
+      && await page.$eval(scope, (node) => node === document.activeElement && node.getAttribute('aria-pressed') === 'true'
+        && !document.querySelector('#event-order-preview')), JSON.stringify(titles));
+    await click(page, main);
+    await page.waitForFunction(() => document.querySelector('#preview-add [data-act="main"]')?.textContent.includes('Open'));
+    await click(page, main);
+    await page.waitForSelector('#main-event-only[aria-pressed="true"]', { visible: true });
+    await click(page, '#btn-hero-done');
+    const focused = await saved();
+    t.check('reading the first issue preserves all 226 comics and advances to the second main issue',
+      focused.lists[focused.active].itemIds.length === 226 && !!focused.read[52447]
+      && await page.$('#hero [data-issue-id="52450"]') !== null);
+    await page.setViewport({ width: 390, height: 844 });
+    await page.reload();
+    await page.waitForSelector('#main-event-only[aria-pressed="true"]', { visible: true });
+    await click(page, '#main-event-only');
+    const full = await saved();
+    t.check('showing tie-ins after reload restores the full queue without changing any marks',
+      !full.lists[full.active].mainEventOnly && JSON.stringify(full.read) === JSON.stringify(focused.read)
+      && await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth
+        && document.activeElement.id === 'main-event-only' && document.querySelector('#hero-progress-count').textContent.includes('226')));
+    await click(page, '#main-event-only');
+    await page.goto(`${page.__origin}${url}?position=1`);
+    await page.waitForSelector('#preview[open] .preview-issue-link');
+    t.check('a direct link to a tie-in opens its full-guide position without changing the saved focus',
+      await page.evaluate(() => document.activeElement === document.querySelector('#preview-body [data-sectional-position="1"] .preview-issue-link')
+        && document.querySelectorAll('#preview-body .preview-issue-link').length === 226)
+      && (await saved()).lists[focused.active].mainEventOnly);
+  },
+});
 SCENARIOS.push({
   id: 'road-book-links',
   title: 'Road to Secret Empire pointers and book links reach the comic they name',
@@ -26825,7 +26885,7 @@ async function runLongCollectionNavigation(page, t) {
     await ageReady('golden');
     const empty = await page.$eval('#age-golden-results', (box) => ({ text: box.textContent, href: box.querySelector('a')?.getAttribute('href') }));
     receipt('LC06', 'empty Golden Age', empty, empty, {
-      truthfulEmpty: empty.text.includes('No Reading Lists are published for this period yet.'),
+      truthfulEmpty: empty.text.includes('No lists for this period yet.'),
       alternative: empty.href === '#/marvel-ages', noForm: !(await page.$('#age-golden-navigation form')),
     });
 
@@ -28402,14 +28462,14 @@ SCENARIOS.push({
         .filter((button) => !button.hidden).map((button) => button.textContent.trim()),
     }));
     t.check('an initial different snapshot shows both devices and safe Keep focus before any upload',
-      first.title === 'Your progress differs between devices' && first.body.includes('Phone')
-        && first.body.includes('1 comics read') && first.body.includes('This device: 0 comics read')
+      first.title === 'Which progress do you want to use?' && first.body.includes('Phone: 1 comic read')
+        && first.body.includes('This device: 0 comics read')
         && first.focus === 'ask-alternate' && first.actions.length === 3 && await held()
         && !fixture.host.calls.includes('create'), JSON.stringify(first));
     await completePresentation(page, t, {
       label: 'the cloud progress question', root: '#ask',
       order: ['#ask-cancel', '#ask-alternate', '#ask-ok'],
-      names: { '#ask-cancel': 'Cancel', '#ask-alternate': "Keep this device's progress", '#ask-ok': "Load the other device's progress" },
+      names: { '#ask-cancel': 'Cancel', '#ask-alternate': "Keep this device's progress", '#ask-ok': 'Load progress from Phone' },
     });
     await escapeShellDialog(page, '#ask');
     await page.waitForSelector('#cloud-sync-notice:not([hidden])');
@@ -28423,7 +28483,7 @@ SCENARIOS.push({
       launchDismissFocus.id === 'btn-cloud-sync-review', JSON.stringify(launchDismissFocus));
     await openReview();
     t.check('the quiet action reopens the divergent choice with Keep focused',
-      await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Your progress differs between devices'
+      await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Which progress do you want to use?'
         && document.activeElement?.id === 'ask-alternate'));
     await escapeShellDialog(page, '#ask');
     t.check('Escape from the reopened question returns focus to Review progress', await reviewFocused());
@@ -28541,7 +28601,7 @@ SCENARIOS.push({
     await page.waitForSelector('#ask[open][data-question="sync"]', { timeout: 20000 });
     await seedRemote(5, 1);
     await page.waitForFunction(() => document.querySelector('#ask').open
-      && document.querySelector('#ask-body').textContent.includes('1 comics read'), { timeout: 20000 });
+      && document.querySelector('#ask-body').textContent.includes('1 comic read'), { timeout: 20000 });
     t.check('a newer cloud backup replaces the open choice without releasing the upload hold', await held());
     for (const id of ['phone-1', 'phone-2', 'phone-3', 'phone-4', 'phone-5']) fixture.host.items.delete(id);
     await page.waitForFunction(async () => {
@@ -29649,7 +29709,7 @@ SCENARIOS.push({
     t.check('a mixed guide is visibly qualified as covering related realities',
       qualifier.includes('Spans related realities:') && qualifier.includes('other realities'), qualifier);
     await open(page, '/?catalog=actual&local-health=ready#/universe/squadron-supreme');
-    await page.waitForFunction(() => document.querySelector('#universe-lists-status').textContent.includes('No Reading Lists'));
+    await page.waitForFunction(() => document.querySelector('#universe-lists-status').textContent.includes('No lists for this universe yet.'));
     t.check('a universe without an associated Reading List offers a next step',
       await page.$eval('#universe-empty-action', (node) => !node.hidden && node.getAttribute('href') === '#/catalog'));
     await open(page, '/?catalog=actual&local-health=ready#/universe/no-such-universe');
@@ -29749,6 +29809,7 @@ SCENARIOS.push({
       await listPage.focus('#universe-lists .catalog-row [data-act="preview"]');
       await listPage.keyboard.press('Enter');
       await listPage.waitForSelector('#preview[open] #preview-add [data-act="main"]');
+      await click(listPage, '#preview-about > summary');
       const previewScope = await listPage.$eval('#preview-source', (node) => ({
         text: node.textContent,
         href: node.querySelector('[data-universe-id]')?.getAttribute('href'),
@@ -29779,6 +29840,7 @@ SCENARIOS.push({
       t.check('the saved Universe Reading List opens in the existing reading view',
         await listPage.evaluate(() => location.hash.startsWith('#/read/')));
       await listPage.waitForSelector('#order-source [data-universe-id="marvel-zombies"]');
+      await click(listPage, '#order-desc > summary');
       const savedScope = await listPage.$eval('#order-source', (node) => node.textContent);
       const savedBytes = await listPage.evaluate(() => localStorage.getItem('mrt.state.v2'));
       await listPage.focus('#order-source [data-universe-id="marvel-zombies"]');
@@ -29799,6 +29861,7 @@ SCENARIOS.push({
       await listPage.waitForSelector('#search-lists-results [data-key="list:marvel-zombies-reading-order"][data-act="preview"]');
       await click(listPage, '#search-lists-results [data-key="list:marvel-zombies-reading-order"][data-act="preview"]');
       await listPage.waitForSelector('#preview[open] #preview-source [data-universe-id="marvel-zombies"]');
+      await click(listPage, '#preview-about > summary');
       targetHeights.preview = await listPage.$eval('#preview-source [data-universe-id="marvel-zombies"]', height);
       await listPage.focus('#preview-source [data-universe-id="marvel-zombies"]');
       await listPage.keyboard.press('Enter');
@@ -29847,6 +29910,7 @@ SCENARIOS.push({
           await click(listPage, '#search-lists-results [data-key="list:marvel-zombies-reading-order"][data-act="preview"]');
         }
         await listPage.waitForSelector('#preview[open] #preview-source [data-universe-id="marvel-zombies"]');
+        await click(listPage, '#preview-about > summary');
         await click(listPage, '#preview-source [data-universe-id="marvel-zombies"]');
         await listPage.waitForSelector('#view-universe:not([hidden])');
         await listPage.goBack();
@@ -30173,7 +30237,7 @@ SCENARIOS.push({
     await delayed.evaluate(() => { location.hash = '#/universe/squadron-supreme'; });
     await delayed.waitForFunction(() => document.querySelector('#universe-h').textContent === 'Squadron Supreme');
     await delayed.evaluate(() => window.__mrtSettleLocalRequest('catalog'));
-    await delayed.waitForFunction(() => document.querySelector('#universe-lists-status').textContent.includes('No Reading Lists'));
+    await delayed.waitForFunction(() => document.querySelector('#universe-lists-status').textContent.includes('No lists for this universe yet.'));
     t.check('a delayed catalog response cannot paint a departed Universe detail',
       await delayed.evaluate(() => document.querySelector('#universe-h').textContent === 'Squadron Supreme'
         && document.querySelectorAll('#universe-lists .universe-list').length === 0));
@@ -30459,7 +30523,7 @@ SCENARIOS.push({
         && !document.querySelector('#home-categories').hidden
         && JSON.parse(localStorage.getItem('mrt.settings')).filter === 'unread'));
     await openFresh(page, '/?catalog=empty&local-health=ready#/home');
-    await page.waitForFunction(() => document.querySelector('#home-paths-status')?.textContent.includes('available.'));
+    await page.waitForFunction(() => !document.querySelector('#home-paths-status').textContent.includes('Loading'));
     t.check('an empty catalog hides the Creators gateway',
       !await page.$('#view-home [data-category="creators"]'));
     await page.evaluate(() => { location.hash = '#/creators'; });

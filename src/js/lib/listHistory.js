@@ -1,7 +1,7 @@
 import { KEY as READER_KEY, narrowJson } from '../storage.js';
 import {
   MAX_BACKUP_BYTES, MAX_LISTS, MAX_NAME, SCHEMA_VERSION,
-  createEmptyState, exportBackup, newId, setActive,
+  createEmptyState, exportBackup, isRead, newId, setActive,
 } from './model.js';
 import { isIosApp } from './platform.js';
 
@@ -142,6 +142,7 @@ export class ListHistoryStore {
     this.clock = clock;
     this.onChange = onChange;
     this.records = new Map();
+    this.automatic = new Map();
     this.seenRaw = undefined;
     this.known = false;
     this.blocked = false;
@@ -174,6 +175,9 @@ export class ListHistoryStore {
     this.seenRaw = raw;
     try {
       const next = parseListHistory(raw);
+      for (const key of this.automatic.keys()) {
+        if (next.get(key)?.completedAt !== this.records.get(key)?.completedAt) this.automatic.delete(key);
+      }
       this.records = next;
       this.known = true;
       this.blocked = false;
@@ -372,6 +376,7 @@ export class ListHistoryStore {
   }
 
   saveRecords(records) {
+    const prior = this.seenRaw;
     let candidate;
     try {
       candidate = JSON.stringify({ writeToken: newId('history'), ...envelope(records) });
@@ -383,7 +388,8 @@ export class ListHistoryStore {
       this.storage.setItem(LIST_HISTORY_KEY, candidate);
     } catch (error) {
       this.load();
-      return this.fail(`Completion history could not be saved (${error.message}). That change was not confirmed.`);
+      return this.fail(`Completion history could not be saved (${error.message}). That change was not confirmed.`,
+        { uncertain: !this.known || this.seenRaw !== prior });
     }
     let actual;
     try {
@@ -395,11 +401,12 @@ export class ListHistoryStore {
       return this.fail(platformText(
         `The completion-history write could not be verified (${error.message}). Reload or retry before making changes.`,
         `The completion-history write could not be verified (${error.message}). Close and reopen the app, or retry before making changes.`,
-      ));
+      ), { uncertain: true });
     }
     this.adoptRaw(actual);
     if (actual !== candidate) {
-      return this.fail('The completion-history write did not match the saved value. That change was not confirmed.');
+      return this.fail('The completion-history write did not match the saved value. That change was not confirmed.',
+        { uncertain: actual !== prior });
     }
     return { ok: true };
   }
@@ -436,6 +443,109 @@ export class ListHistoryStore {
       } else next.delete(identity);
       const saved = this.saveRecords(next);
       return { ...saved, listId: prepared.list.id, ...(saved.ok ? { identity } : {}) };
+    });
+  }
+
+  finishingLists(state, ids) {
+    const marks = new Set(ids.filter((id) => !isRead(state, id)));
+    return state.listOrder.filter((id) => {
+      const list = state.lists[id];
+      return !this.isCompleted(state, id) && list.itemIds.some((issue) => marks.has(issue))
+        && list.itemIds.every((issue) => marks.has(issue) || isRead(state, issue));
+    });
+  }
+
+  confirmedReader() {
+    const reader = this.readerStore;
+    try {
+      return !reader.blocked && canonicalReaderValue(reader.storage.getItem(READER_KEY), reader.state, reader.seenToken);
+    } catch {
+      return false;
+    }
+  }
+
+  // Only direct read commands call this. A restored snapshot, a list edit and a deliberate
+  // Reopen can all leave the very same count without ever crossing the finish line.
+  finishRead(before, state, ids) {
+    const reader = this.readerStore;
+    if (state !== reader.state || !reader.lastUpdateOk || before === state) return null;
+    const targets = this.finishingLists(before, ids.filter((id) => isRead(state, id)));
+    if (!targets.length) return null;
+    const expected = this.seenRaw;
+    const lists = targets.map((id) => before.lists[id]);
+    const receipt = {
+      includes: (id) => targets.includes(id), count: targets.length, token: Symbol(), cancelled: false,
+      keys: lists.map(listHistoryIdentity), lists, applied: false, uncertain: false,
+    };
+    const changed = () => this.fail('Reading data changed before list completion could be confirmed. Review your lists.');
+    receipt.saved = this.runLocked(() => {
+      if (receipt.cancelled) return { ok: true, cancelled: true };
+      const fresh = this.checkFresh(expected);
+      if (!fresh.ok) return fresh;
+      const next = new Map(this.records);
+      const completedAt = this.clock();
+      for (const list of lists) {
+        const key = listHistoryIdentity(list);
+        const current = reader.state.lists[list.id];
+        if (!key || listHistoryIdentity(current) !== key || next.get(key)?.completedAt != null
+          || current.itemIds !== list.itemIds || !current.itemIds.every((issue) => isRead(reader.state, issue))
+          || current.itemIds.some((issue) => !isRead(before, issue) && reader.state.read[issue] !== state.read[issue])) {
+          return changed();
+        }
+        next.set(key, { listId: list.id, created: list.created, catalogId: list.catalogId,
+          completedAt, rating: next.get(key)?.rating ?? null });
+      }
+      if (!this.confirmedReader()) return changed();
+      const result = this.saveRecords(next);
+      receipt.uncertain = Boolean(result.uncertain);
+      if (!result.ok) return this.fail(result.uncertain
+        ? 'List completion could not be confirmed. Reopen the app and check your lists before trying again.'
+        : 'Couldn’t save list completion. Try Mark as completed in Reading List options.');
+      receipt.applied = true;
+      for (const key of receipt.keys) this.automatic.set(key, receipt.token);
+      return result;
+    });
+    return receipt;
+  }
+
+  canUndoFinish(receipt) {
+    if (!receipt) return true;
+    if (receipt.cancelled || receipt.uncertain) return false;
+    if (!receipt.applied) return true;
+    try {
+      return this.canSave && this.storage.getItem(LIST_HISTORY_KEY) === this.seenRaw
+        && receipt.keys.every((key, index) => {
+          const list = this.readerStore.state.lists[receipt.lists[index].id];
+          return this.automatic.get(key) === receipt.token && listHistoryIdentity(list) === key
+            && JSON.stringify(list.itemIds) === JSON.stringify(receipt.lists[index].itemIds);
+        });
+    } catch {
+      return false;
+    }
+  }
+
+  async undoFinish(receipt) {
+    if (!receipt) return { ok: true };
+    if (!this.canUndoFinish(receipt)) return { ok: false, error: 'Completion history changed. Review your lists before trying again.' };
+    receipt.cancelled = true;
+    if (!receipt.applied) return { ok: true };
+    const expected = this.seenRaw;
+    return this.runLocked(() => {
+      const fresh = this.checkFresh(expected);
+      if (!fresh.ok) return fresh;
+      const next = new Map(this.records);
+      if (!this.confirmedReader()) return this.fail('Reading data could not be confirmed. Review your completed lists.');
+      for (const key of receipt.keys) {
+        const record = next.get(key);
+        const list = this.readerStore.state.lists[record?.listId];
+        if (this.automatic.get(key) !== receipt.token || listHistoryIdentity(list) !== key
+          || list.itemIds.every((issue) => isRead(this.readerStore.state, issue))) {
+          return this.fail('The list changed. Review your completed lists.');
+        }
+        if (record.rating) next.set(key, { ...record, completedAt: null });
+        else next.delete(key);
+      }
+      return this.saveRecords(next);
     });
   }
 
@@ -500,7 +610,10 @@ export class ListHistoryStore {
     }
     return this.runLocked(() => {
       const fresh = this.checkFresh(expectedRaw, { recovery: true });
-      return fresh.ok ? this.saveRecords(restored) : fresh;
+      if (!fresh.ok) return fresh;
+      const result = this.saveRecords(restored);
+      if (result.ok) this.automatic.clear();
+      return result;
     });
   }
 

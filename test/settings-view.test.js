@@ -12,7 +12,7 @@ const ALL_SOURCE = MAIN + DATA_VIEW + RECOVERY_VIEW;
 test('catalog load failures retain a catalog-specific actionable Retry in both connection branches', () => {
   const reporter = MAIN.slice(MAIN.indexOf('async function reportBundledLoadFailure'),
     MAIN.indexOf('async function checkHealth'));
-  assert.match(reporter, /Retry catalog/);
+  assert.match(reporter, /Try loading list names again/);
   assert.match(reporter, /key === CATALOG_LOAD/);
   const healthy = reporter.slice(reporter.indexOf('LOCAL_SERVER_STATUS.READY'), reporter.indexOf('return false;', reporter.indexOf('LOCAL_SERVER_STATUS.READY')));
   assert.match(healthy, /localRecoveryAction/);
@@ -32,8 +32,8 @@ const HISTORY = sliceElement(
   openingTags(HTML, 'section').find((tag) => getAttribute(tag.open, 'id') === 'completion-history-controls')?.start,
 );
 
-const HEADING_LEVELS = [1, 2, 3, 4, 3, 3, 3, 3, 2, 3, 3, 3, 2, 3, 3, 2, 3, 3, 2];
-const GROUP_LABELS = ['Data safety', 'Personalization', 'Connectivity', 'Advanced'];
+const HEADING_LEVELS = [1, 2, 3, 4, 3, 2, 3, 3, 3, 2, 3, 3, 3, 2, 3, 3, 2, 3, 3, 2];
+const GROUP_LABELS = ['Backups', 'Other backups', 'Preferences', 'Connection', 'Advanced'];
 const REQUIRED_IDS = [
   'transfer-summary',
   'complete-backup',
@@ -79,7 +79,6 @@ const REQUIRED_IDS = [
   'opt-covers',
   'opt-theme',
   'opt-reading-shortcut',
-  'reading-shortcut-help',
   'reading-shortcut-storage-help',
   'reading-shortcut-report',
   'api-base',
@@ -217,9 +216,9 @@ test('the settings view headings keep the shipped levels, in order, with no leve
   }
 });
 
-test('the settings view has four labelled groups, and every non-danger card sits inside one', () => {
+test('the settings view has labelled groups, and every non-danger card sits inside one', () => {
   const groups = elementsWithClass(VIEW, 'section', 'setgroup');
-  assert.equal(groups.length, 4);
+  assert.equal(groups.length, GROUP_LABELS.length);
   assert.deepEqual(groups.map((group) => headingText(group.html, 2)), GROUP_LABELS);
 
   const cards = elementsWithClass(VIEW, 'div', 'card');
@@ -230,7 +229,7 @@ test('the settings view has four labelled groups, and every non-danger card sits
   assert.deepEqual(
     nonDangerOutsideGroups.map((card) => card.open),
     [],
-    'every non-danger card should live inside one of the four settings groups',
+    'every non-danger card should live inside one of the settings groups',
   );
 });
 
@@ -283,9 +282,9 @@ test('normal reading, history and draft transfers precede exceptional recovery w
     assert.ok(idPosition(VIEW, order[i - 1]) < idPosition(VIEW, order[i]), `${order[i - 1]} precedes ${order[i]}`);
   }
   const summary = sliceElement(VIEW, 'p', openingTags(VIEW, 'p').find((entry) => getAttribute(entry.open, 'id') === 'transfer-summary').start);
-  assert.ok(summary.includes('<strong>Moving to another device:</strong>'), summary);
-  assert.ok(summary.includes('download a complete backup and restore it there.'), summary);
-  assert.ok(summary.includes('The reading data, completion history and import draft backups below each hold one kind of data, without settings.'), summary);
+  assert.ok(summary.includes('<strong>Moving devices?</strong>'), summary);
+  assert.ok(summary.includes('Download a complete backup and restore it on the new device.'), summary);
+  assert.match(VIEW, /Other backups<\/h2>\s*<p[^>]*>Each saves one part, without settings\./);
   assert.match(VIEW, /Restoring reading data keeps the draft, but you review it before adding more comics\./);
   const details = sliceElement(HTML, 'details', openingTags(HTML, 'details')
     .find((entry) => getAttribute(entry.open, 'id') === 'history-troubleshooting').start);

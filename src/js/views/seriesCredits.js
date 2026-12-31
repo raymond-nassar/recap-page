@@ -22,7 +22,7 @@ export const COPY = Object.freeze({
   tryAgain: 'Try again',
   complete: (n) => `All ${n.toLocaleString()} issues loaded.`,
   cancelled: 'Stopped. This table is incomplete.',
-  stopped: 'The comics service stopped responding. This table is incomplete.',
+  stopped: 'Search stopped responding. Some credits are missing.',
   shortList: 'The service did not list every issue in this series. This table is incomplete.',
   someFailed: (n) => `${n.toLocaleString()} issue${n === 1 ? '' : 's'} could not be checked. This table is incomplete.`,
   listFailed: 'The issues in this series could not be loaded. Try again.',

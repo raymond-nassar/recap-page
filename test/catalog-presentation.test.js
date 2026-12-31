@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { createCatalogPresentation, creditsOnlyOwnSite, sourceButton, visitButton } from '../src/js/views/shared/catalog-presentation.js';
 import {
   catalogEntries, eraSections, groupCatalog, modernTimelineEventBadge, modernTimelineLists,
-  parseCatalog, shelfKey, timelineCheckpointTargets, timelineDrawOrder, updatedLabel,
+  parseCatalog, shelfKey, timelineCheckpointTargets, timelineDrawOrder,
 } from '../src/js/lib/catalog.js';
 
 function el(tag, props = {}, children = []) {
@@ -196,6 +196,20 @@ test('the current stop leads with You are here and carries only a followed path\
   }
 });
 
+test('the current stop keeps its number without repeating the Continue count on the card', () => {
+  const cards = ['here', 'later'].map((story) => {
+    const card = el('article', { dataset: { story } });
+    card.prepend = (node) => card.children.unshift(node);
+    card.querySelector = (selector) => selector.includes('data-timeline-stop') ? card.children[0] : null;
+    return card;
+  });
+  const root = { querySelectorAll: (selector) => selector === '.catalog-card' ? cards : [] };
+  presentation.paintTimelineStops(root, cards.map(({ dataset: { story } }, index) => ({
+    key: story, numberKey: story, number: index + 1, read: 1, total: 2,
+  })), 'here');
+  assert.deepEqual(cards.map((card) => card.children[0].children.map(text)), [['Stop 1'], ['Stop 2', '1 of 2 read']]);
+});
+
 test('hidden-position recovery keeps the whole-timeline label and accepts the followed-path Clear filters label', () => {
   for (const showFullLabel of [undefined, 'Clear filters']) {
     const root = el('div');
@@ -341,9 +355,16 @@ test('Visit buttons carry the decorative external-link glyph after an unchanged 
 });
 
 // UX-11 (#830): one prominent action per card. The title opens Preview, named by the title it shows
-// and then by what it does, and Add is the card's prominent action, a compact secondary button. E4.9
-// puts a visible Preview beside it, because the title alone did not read as a control.
-test('the title opens Preview, Add is the card\'s compact action and a visible Preview follows it', () => {
+// and then by what it does.
+test('browse cards leave ordinary summaries to Preview but disclose exclusions before Add', () => {
+  const card = (description) => presentation.catalogCard({ key: list.id, lists: [{ ...list, description }] });
+  assert.ok(!text(card(list.description)).includes(list.description));
+  const notice = 'The MODOK one-shot is not included.';
+  const shown = text(card(`${notice} More about the story.`));
+  assert.ok(shown.includes(notice) && !shown.includes('More about the story.'));
+});
+
+test('the title opens Preview once and leaves Add as the only action below the credit', () => {
   const previewed = [];
   const shared = createCatalogPresentation({
     el, hueOf: () => 0, isInLibrary: () => false, paintCoverUrl: () => {},
@@ -362,33 +383,24 @@ test('the title opens Preview, Add is the card\'s compact action and a visible P
   preview.onclick();
   assert.deepEqual(previewed, ['spider-man']);
   const actions = nodes.find((node) => node.class === 'catalog-card-actions');
-  assert.equal(actions.children.length, 2, 'Add, then Preview');
-  const [add, visible] = actions.children;
+  assert.equal(actions.children.length, 1);
+  const [add] = actions.children;
   assert.equal(add.dataset.act, 'import');
   assert.equal(add.tag, 'button');
   assert.deepEqual(add.class.split(' '), ['btn', 'btn-g']);
   assert.equal(add['aria-label'], 'Add to library: Amazing Spider-Man');
-  assert.equal(visible.tag, 'button');
-  assert.equal(visible.type, 'button');
-  assert.deepEqual(visible.class.split(' '), ['btn', 'btn-g', 'catalog-card-preview-action']);
-  assert.equal(text(visible), 'Preview');
-  assert.equal(visible['aria-label'], 'Preview Amazing Spider-Man');
-  assert.deepEqual(visible.dataset, preview.dataset, 'a Back to this stop finds a Preview either way');
-  visible.onclick();
-  assert.deepEqual(previewed, ['spider-man', 'spider-man'], 'it previews what the title previews');
-
-  const guide = shared.catalogCard({ key: 'spider-man', lists: [list] }, { previewHref: '#/new-to-comics/spider-man' });
-  const [, link] = descendants(guide).find((node) => node.class === 'catalog-card-actions').children;
+  const guide = shared.catalogCard({ key: 'spider-man', lists: [{ ...list, variant: 'By trade' }] },
+    { previewHref: '#/new-to-comics/spider-man' });
+  assert.ok(text(guide).includes('By trade'));
   const title = descendants(guide).find((node) => node.class === 'catalog-card-title').children[0];
-  assert.equal(link.tag, 'a');
-  assert.equal(link.href, title.href, 'a guide card\'s Preview follows the title\'s own route');
-  assert.deepEqual(link.dataset, title.dataset);
-  assert.equal(text(link), 'Preview');
+  assert.equal(title.tag, 'a');
+  assert.equal(title.href, '#/new-to-comics/spider-man');
+  assert.equal(title.dataset.previewId, list.id);
 });
 
 // The owner's choice on #830: the card keeps the credit the sources' permissions rest on, the linked
-// site name, and the snapshot date and section move to Preview, which shows the full attribution.
-test('cards keep the linked site credit and leave the snapshot and section to Preview', () => {
+// site name, and the section moves to Preview.
+test('cards keep the linked site credit and leave the section to Preview', () => {
   const card = presentation.catalogCard({ key: 'spider-man', lists: [list] });
   const nodes = descendants(card);
   const line = nodes.find((node) => node.tag === 'p' && node.class.includes('result-source'));
@@ -490,7 +502,7 @@ test('cards, search rows and Preview credit and link a second picks site after t
     assert.equal(links[1]['aria-label'], `Picks for ${list.name}: Comic Book Reading Orders`);
   }
   assert.equal(text(presentation.attributionLine(mixed)),
-    `Source: ${list.sourceOrigin}, with picks from Comic Book Reading Orders · Section: ${list.sourceSection} · Snapshot taken ${updatedLabel(list)}`);
+    `Source: ${list.sourceOrigin}, with picks from Comic Book Reading Orders · Section: ${list.sourceSection}`);
   for (const picksSource of [list.source, 'http://comicbookreadingorders.com/x/']) {
     assert.doesNotMatch(text(presentation.attributionLine({ ...list, picksSource }, { compact: true })), /picks/);
   }
@@ -503,6 +515,9 @@ test('cards and search rows show a passive Critic\'s pick label, and Preview nam
     { site: 'Comic Book Herald', title: 'Best of 2020!', url: 'https://example.test/2020/' },
   ];
   const picked = { ...list, recommendedBy: pages };
+  const picksCard = presentation.catalogCard({ key: 'spider-man', lists: [picked] }, { surface: 'critics-picks' });
+  assert.equal(text(picksCard).includes("Critic's pick"), false);
+  assert.ok(descendants(picksCard).some((node) => node.href === list.source));
   for (const surface of [
     presentation.catalogCard({ key: 'spider-man', lists: [picked] }),
     presentation.catalogRow(picked, { report: '#catalog-report' }),
@@ -571,15 +586,15 @@ test('cards and search rows show the comic count without developer gap notes', (
     assert.equal(text(meta), '157 comics');
   }
   const card = presentation.catalogCard({ key: 'spider-man', lists: [gappy] });
-  assert.equal(text(descendants(card).find((node) => node.class === 'catalog-card-desc')), gappy.description);
+  assert.ok(!text(card).includes(gappy.description));
 });
 
-test('a card has four keyboard stops with a linked source and three without one', () => {
+test('a card has three keyboard stops with a linked source and two without one', () => {
   const linked = controls(presentation.catalogCard({ key: 'spider-man', lists: [list] }));
-  assert.deepEqual(linked.map((node) => node.dataset?.act ?? 'source'), ['preview', 'source', 'import', 'preview']);
+  assert.deepEqual(linked.map((node) => node.dataset?.act ?? 'source'), ['preview', 'source', 'import']);
   const unlinked = { ...list, source: null, sourceOrigin: 'Compiled for this project' };
   const card = presentation.catalogCard({ key: 'spider-man', lists: [unlinked] });
-  assert.deepEqual(controls(card).map((node) => node.dataset.act), ['preview', 'import', 'preview']);
+  assert.deepEqual(controls(card).map((node) => node.dataset.act), ['preview', 'import']);
   assert.equal(text(descendants(card).find((node) => node.tag === 'p' && node.class.includes('result-source'))),
     'Source: Compiled for this project');
 });
@@ -612,7 +627,7 @@ test('a card leaves out a source line that credits only Recap Page itself', () =
   assert.equal(text(presentation.attributionLine({ source: own, sourceOrigin: 'Selected by the Recap Page team' })),
     'Source: Selected by the Recap Page team');
   const card = presentation.catalogCard({ key: 'own', lists: [{ ...list, source: own }] });
-  assert.deepEqual(controls(card).map((node) => node.dataset.act), ['preview', 'import', 'preview']);
+  assert.deepEqual(controls(card).map((node) => node.dataset.act), ['preview', 'import']);
   assert.equal(descendants(card).some((node) => node.class === 'result-meta result-source'), false);
   assert.equal(descendants(card).some((node) => node.class === 'result-source'), false, 'no empty holder keeps its margin');
   assert.equal(creditsOnlyOwnSite({ source: own }), true);
@@ -646,7 +661,7 @@ test('Preview keeps full provenance and the exact section visible', () => {
   const line = presentation.attributionLine(list);
   assert.equal(line.tag, 'p');
   assert.equal(text(line),
-    `Source: ${list.sourceOrigin} · Section: ${list.sourceSection} · Snapshot taken ${updatedLabel(list)}`);
+    `Source: ${list.sourceOrigin} · Section: ${list.sourceSection}`);
   const link = descendants(line).find((node) => node.tag === 'a');
   assert.equal(link.href, list.source);
   assert.ok(link['aria-label'].includes(list.sourceSection));
@@ -662,8 +677,7 @@ test('missing or unsafe source links retain credit without becoming clickable', 
     'Source: Legacy credit');
   assert.equal(presentation.attributionLine({}), null);
   assert.equal(text(presentation.attributionLine({ sourceSection: 'Chapter one' })), 'Section: Chapter one');
-  assert.equal(text(presentation.attributionLine({ updatedAt: list.updatedAt })),
-    `Snapshot taken ${updatedLabel(list)}`);
+  assert.equal(presentation.attributionLine({ updatedAt: list.updatedAt }), null);
 });
 
 test('saved catalog Open is a native actual-list destination while Add and Preview remain commands', () => {
@@ -731,7 +745,7 @@ test('expanded MCU guides render the team credit without changing source links o
     const fullLink = descendants(full).find((node) => node.tag === 'a');
     assert.equal(fullLink.href, href, id);
     assert.equal(text(fullLink), credit, id);
-    assert.ok(text(full).includes(`Snapshot taken ${updatedLabel(card)}`), id);
+    assert.ok(!text(full).includes('Snapshot taken'), id);
     const renderedCard = presentation.catalogCard({ key: `list:${id}`, lists: [card] });
     const compact = descendants(renderedCard).find((node) => node.class === 'result-meta result-source');
     if (href !== herald) {

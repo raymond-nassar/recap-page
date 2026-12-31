@@ -84,12 +84,12 @@ async function submit(page, text = source, intoNew = false) {
     field.dispatchEvent(new ClipboardEvent('paste', { clipboardData: clipboard, bubbles: true }));
     field.value = value;
     document.querySelector('#import-text').dispatchEvent(new Event('input', { bubbles: true }));
-    document.querySelector('#import-new-list').checked = newList;
+    document.querySelector(newList ? '#import-new-list' : '#import-existing input').click();
     document.querySelector('#import-report').replaceChildren();
     document.querySelector('#form-import').requestSubmit();
   }, text, intoNew);
   await page.waitForFunction(() => document.querySelector('#import-report').textContent.length > 0);
-  await page.waitForFunction(() => document.querySelector('#import-report').textContent.includes('Import source is saved')
+  await page.waitForFunction(() => document.querySelector('#import-report').textContent.includes('Draft saved.')
     || document.querySelector('#import-report').textContent.includes('Import draft was not saved')
     || document.querySelector('#import-report').textContent.includes('Comics were saved')
     || document.querySelector('#import-report').textContent.includes('changed'));
@@ -215,7 +215,7 @@ export function importScenarios({ preparePage }) {
         const before = await read(page);
         const initial = await state();
         t.check('opening shows only the four positions needing attention, with original numbers',
-          initial.selection === 'attention' && initial.summary === 'In list: 1. Repeated: 1. Needs attention: 4.'
+          initial.selection === 'attention' && initial.summary === 'In list: 1 · Repeats: 1 · To review: 4'
           && initial.rows.length === 4 && initial.rows.every((text, i) => text.includes(`Position ${i + 3}:`) && text.includes('Not checked')));
         await page.focus(`${filter}:checked`);
         await page.keyboard.press('ArrowRight');
@@ -249,7 +249,7 @@ export function importScenarios({ preparePage }) {
         const pending = await read(page);
         t.check('a refused draft checkpoint leaves the chosen comic under Needs attention until Resume confirms it',
           pending.draft.pending && !pending.draft.occurrences[2].applied
-          && (await state()).summary === 'In list: 1. Repeated: 1. Needs attention: 4.'
+          && (await state()).summary === 'In list: 1 · Repeats: 1 · To review: 4'
           && await page.$eval('#import-report', (box) => box.textContent.includes('Comics were saved, but the draft checkpoint did not finish.')));
         await page.evaluate(() => {
           window.__importFault = null;
@@ -258,7 +258,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForFunction(() => JSON.parse(localStorage.getItem('mrt.import.draft.v1')).occurrences[2].applied);
         const after = await read(page);
         t.check('only the confirmed choice changes the summary; all six source positions survive',
-          (await state()).summary === 'In list: 2. Repeated: 1. Needs attention: 3.'
+          (await state()).summary === 'In list: 2 · Repeats: 1 · To review: 3'
           && after.draft.rawText === before.draft.rawText && after.draft.occurrences.length === 6
           && after.reader.lists[after.draft.destination.id].itemIds.join() === '7,2093',
           await page.$eval('#import-report', (box) => box.querySelector('.notice')?.textContent));
@@ -266,7 +266,7 @@ export function importScenarios({ preparePage }) {
         const reopened = await state();
         t.check('opening again forgets temporary search evidence, not the saved matches or repeat',
           reopened.selection === 'attention' && reopened.rows.length === 3 && reopened.rows.every((text) => text.includes('Not checked'))
-          && reopened.summary === 'In list: 2. Repeated: 1. Needs attention: 3.'
+          && reopened.summary === 'In list: 2 · Repeats: 1 · To review: 3'
           && await page.evaluate(() => window.__importRequests.length === 0));
       },
     },
@@ -282,8 +282,8 @@ export function importScenarios({ preparePage }) {
         await input.uploadFile(file);
         await page.waitForSelector('#ask[open]');
         t.check('the Marvel question opens with the approved answers and focuses the cautious one',
-          await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Does this reading list contain only Marvel comics?'
-            && document.querySelector('#ask-body').textContent === "Yes adds exact matches from the app's reading lists for you. No lets you pick every match."
+          await page.evaluate(() => document.querySelector('#ask-title').textContent === 'Only Marvel comics in this list?'
+            && document.querySelector('#ask-body').textContent === 'Yes adds exact matches from Recap Page. If not or unsure, choose each match yourself.'
             && document.querySelector('#ask-ok').textContent === 'Yes, only Marvel comics'
             && document.activeElement === document.querySelector('#ask-alternate')
             && document.activeElement.textContent === 'No, or I\'m not sure'));
@@ -291,7 +291,7 @@ export function importScenarios({ preparePage }) {
         await page.waitForSelector('#import-report button[data-cbl-search]');
         const report = await page.$eval('#import-report', (node) => node.textContent);
         t.check('the summary and the unmatched row use the approved wording, with no request made',
-          report.includes('0 comics added. 1 positions still need a match. Your reading progress is unchanged.')
+          report.includes('No comics added. Draft saved. 1 entry needs a match. Your reading progress is unchanged.')
           && report.includes('Position 1: Fixture (2021) #2.') && report.includes('Not checked')
           && await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));
         const description = await page.evaluate(async () => {
@@ -311,8 +311,8 @@ export function importScenarios({ preparePage }) {
           requests: window.__importRequests.filter((path) => !path.endsWith('/health')).length,
         }));
         t.check('consent names the service and the series and year it will send, before any request',
-          /^Search using .+\?$/.test(consent.title) && consent.ok === 'Search' && consent.requests === 0
-          && consent.body.startsWith('It will receive the series names and years below') && consent.body.endsWith('Fixture (2021)'));
+          /^Send these series and years to \S+\?$/.test(consent.title) && consent.ok === 'Search' && consent.requests === 0
+          && consent.body === 'The site sees your IP address and normal connection details, not your file, filename, comic numbers or progress. Fixture (2021)');
         await click(page, '#ask-cancel');
         await page.waitForFunction(() => !document.querySelector('#ask[open]'));
         t.check('declining consent sends nothing', await page.evaluate(() => window.__importRequests.filter((path) => !path.endsWith('/health')).length === 0));

@@ -206,7 +206,7 @@ export const listRevisions = {
     await openOptions(page);
     await click(page, '#list-revision-check');
     await page.waitForFunction(() => document.querySelector('#list-revision-status').textContent.includes('already includes'));
-    t.check('a repeated manual check makes no second update', await page.$eval('#list-revision-status', (node) => node.textContent.includes('unchanged')));
+    t.check('a repeated manual check makes no second update', await page.$eval('#list-revision-status', (node) => node.textContent.includes('Nothing changed.')));
     await openOptions(page);
     await click(page, '#btn-duplicate-list');
     await page.waitForFunction((key) => JSON.parse(localStorage.getItem(key)).active !== 'saved', {}, KEY);
@@ -226,7 +226,7 @@ export const listRevisions = {
     await click(page, '#list-revision-choose');
     await page.waitForFunction(() => document.querySelector('#list-revision-status').textContent.includes('already includes'));
     t.check('the selected published order is compared without changing the duplicate',
-      await page.$eval('#list-revision-status', (node) => node.textContent.includes('unchanged')));
+      await page.$eval('#list-revision-status', (node) => node.textContent.includes('Nothing changed.')));
 
     // A hash-only goto stays in the same document, so reload to reseed the pre-update list.
     await page.goto(`${page.__origin}/#/read/saved`, { waitUntil: 'load' });
@@ -453,7 +453,7 @@ export const legacyOffline = {
           pending.actionDisabled && pending.cancelVisible && pending.cancelFocused && /Fetched|Verified/.test(pending.status),
           JSON.stringify(pending));
         await page.keyboard.press('Enter');
-        await page.waitForFunction(() => document.querySelector('#list-offline-status').textContent.includes('earlier completed offline copy is unchanged'));
+        await page.waitForFunction(() => document.querySelector('#list-offline-status').textContent.includes('earlier offline copy is unchanged'));
         await page.evaluate(() => { window.__heldOfflineFile = null; });
         t.check(`${fixture.id}: cancelling refresh retains the verified copy and saved data`,
           (await bundleInventory(page)).some((item) => item.listId === fixture.id && item.payloadId === fixture.id)

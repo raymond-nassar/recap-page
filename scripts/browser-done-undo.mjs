@@ -271,6 +271,8 @@ export const doneUndo = {
       JSON.stringify({ pointed, focused, restarted }));
 
     await page.setViewport({ width: 390, height: 844 });
+    await press(page, '#btn-reopen-list');
+    await page.waitForSelector('#btn-complete-list:not([hidden])');
     await full(page);
     await click(page, row(ids[3], 'read'));
     await click(page, row(ids[2], 'read'));
@@ -480,11 +482,10 @@ export const doneHome = {
 
     await nextIs(page, `Next: ${title(4)}`);
     await press(page, '#btn-chero-done');
-    await nextIs(page, 'You have read every comic in this Reading List.');
-    await wait(100);
+    await page.waitForSelector('#home-continue[hidden] + #done-result button', { visible: true });
     const end = await observeHome(page);
-    t.check('Done on the last comic keeps the result under the card\'s commands, hides Done with Read and focuses the card heading',
-      end.done === null && end.read === null && end.focus === 'chero-h' && end.result?.previous === 'chero-actions'
+    t.check('finishing the only list hides Continue reading, leaves Undo in its place and focuses the Home heading',
+      end.done === null && end.read === null && end.focus === 'home-h' && end.result?.previous === 'home-continue'
       && end.result.text === `Marked ${title(4)} read.` && end.result.visible, JSON.stringify(end));
     await press(page, '#done-result button');
     await nextIs(page, `Next: ${title(4)}`);
@@ -492,23 +493,16 @@ export const doneHome = {
     t.check('Undo from there brings Done back with focus on it',
       back.focus === 'btn-chero-done' && !!back.done && !Object.hasOwn((await saved(page)).read, ids[3]), JSON.stringify(back));
 
-    // The app takes in a new width in its resize handler, at the next rendering update. Measured on
-    // 2026-10-26 for #862: straight after the switch to 390px, before that handler hid the sidebar's
-    // link panel, the commands measured y 1057, and 586 once it had, with nothing scrolled. The check
-    // passed when both readings fell on one side of the handler and failed when they straddled it. So
-    // the narrow layout settles first, and the commands are compared where they sit in the page, which
-    // no scroll moves.
     await page.setViewport({ width: 390, height: 844 });
     await settle(page);
     const narrowStart = await observeHome(page);
     await press(page, '#btn-chero-done');
-    await nextIs(page, 'You have read every comic in this Reading List.');
+    await page.waitForSelector('#home-continue[hidden] + #done-result button', { visible: true });
     const narrow = await observeHome(page);
-    const inPage = (observed) => (observed.actions ? observed.actions.top + observed.scrollY : null);
-    t.check('at 390px the result sits in the card under its commands, within the screen, without page overflow',
+    t.check('at 390px Undo replaces the finished card within the screen, without page overflow',
       narrow.result?.visible && narrow.result.box.left >= 0 && narrow.result.box.right <= 390
       && narrow.result.button?.box.height >= 44 && narrow.overflow <= 0
-      && inPage(narrow) !== null && inPage(narrow) === inPage(narrowStart),
+      && narrowStart.actions && narrow.actions === null && narrow.result.box.top >= 0 && narrow.result.box.bottom <= 844,
       JSON.stringify({ narrowStart: { actions: narrowStart.actions, scrollY: narrowStart.scrollY }, narrow }));
     t.check('the journey raises no page errors', errors.length === 0, errors.join(' / '));
   },
@@ -1039,7 +1033,7 @@ export const sidebarOptionsHints = {
 
     // The empty list has no rows to make the page scroll. Extra space below its content lets the
     // real options row be aligned with either fixed sidebar item without changing the row itself.
-    await page.$eval('#reading-body', (body) => { body.style.paddingBottom = '1200px'; });
+    await page.$eval('#reading-body', (body) => { body.style.paddingBlock = '1200px'; });
     for (const [width, height] of [[1280, 900], [1024, 768]]) {
       await page.setViewport({ width, height });
       for (const [list, heading] of [['undo', '#all-deferred'], ['empty', '#reading-empty']]) {

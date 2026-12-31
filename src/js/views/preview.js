@@ -5,7 +5,7 @@ import {
   readingTimeLabel,
 } from '../lib/catalog.js';
 import { labelledName } from '../lib/accname.js';
-import { isRead } from '../lib/model.js';
+import { isRead, mainEventIds } from '../lib/model.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { isIosApp } from '../lib/platform.js';
 import { addContent, characterPageButtons, visitButton } from './shared/catalog-presentation.js';
@@ -107,7 +107,7 @@ export function createPreviewView({
         onclick: (event) => {
           if (!isPlainNavigation(event)) return;
           event?.preventDefault();
-          if (isCurrent(previewSession)) return onOpen(list, inLibrary);
+          if (isCurrent(previewSession)) return onOpen(list, inLibrary, previewSession.mainEventOnly);
         },
       }, OPEN_TEXT);
     }
@@ -283,7 +283,7 @@ export function createPreviewView({
     const nodes = elements();
     const held = captureFocus(nodes.dialog);
     justAdded.add(list.id);
-    const listId = await onAdd(list, button);
+    const listId = await onAdd(list, button, session.mainEventOnly);
     if (!isCurrent(session)) return;
     if (!listId) {
       justAdded.delete(list.id);
@@ -309,7 +309,9 @@ export function createPreviewView({
     const held = captureFocus(elements().secondary);
     session.copyPending = true;
     button.disabled = true;
-    const listId = await onAddCopy(list, button, { isCurrent: () => isCurrent(session) && !session.closed });
+    const listId = await onAddCopy(list, button, {
+      isCurrent: () => isCurrent(session) && !session.closed, mainEventOnly: session.mainEventOnly,
+    });
     session.copyPending = false;
     if (!isCurrent(session)) return;
     if (session.closed) {
@@ -391,9 +393,19 @@ export function createPreviewView({
       // so its total matches the numbered list beneath it.
       const readState = getState();
       const readHere = (item) => Boolean(readState?.read) && isRead(readState, item.issueId);
-      const readCount = order.items.filter(readHere).length;
-      const readSummary = readCount
-        ? [el('p', { class: 'preview-read-summary', text: `${readCount} of ${order.items.length} read` })] : [];
+      const core = mainEventIds(list.id, order.items.map((item) => item.issueId));
+      const session = previewSession;
+      const toggle = core && el('button', {
+        type: 'button', class: 'btn btn-g event-focus', text: 'Main event only',
+        onclick: () => {
+          if (loadToken !== token) return;
+          session.mainEventOnly = !session.mainEventOnly;
+          show('issue');
+          toggle.focus();
+        },
+      });
+      // A book link points into the full guide, including positions hidden by focus.
+      if (toggle) session.mainEventOnly ??= position === undefined && saved?.mainEventOnly === true;
       const cover = (item, credit) => {
         if (!paintCover) return [];
         const img = el('img', { class: 'preview-cov-i', alt: '', loading: 'lazy', decoding: 'async' });
@@ -436,6 +448,17 @@ export function createPreviewView({
         : [];
       function show(mode, at, holdMode = false) {
         if (loadToken !== token) return false;
+        const visible = core && session.mainEventOnly
+          ? order.items.filter((item) => core.includes(item.issueId)) : order.items;
+        if (toggle) {
+          toggle.setAttribute('aria-pressed', String(session.mainEventOnly));
+          nodes.heading.textContent = session.mainEventOnly ? list.groupName || list.name.replace(/: Event and tie-ins$/, '') : list.name;
+          nodes.meta.textContent = [`${visible.length} comics${session.mainEventOnly ? '' : ' with tie-ins'}`,
+            ...catalogGapLabels(list)].join(' · ');
+        }
+        const readCount = visible.filter(readHere).length;
+        const readSummary = readCount
+          ? [el('p', { class: 'preview-read-summary', text: `${readCount} of ${visible.length} read` })] : [];
         let rows;
         if (mode === 'book') {
           rows = eventBookRows(el, eventLayout, order.items, {
@@ -448,7 +471,7 @@ export function createPreviewView({
           const addSteps = (steps = []) => rows.push(...sectionalStepRows(el, steps, {
             className: 'preview-group', heading: 'h4', guideId: list.id, onFollow: onFollowSectional,
           }));
-          order.items.forEach((item, index) => {
+          visible.forEach((item, index) => {
             if (sectional) addSteps(sectional.before.get(item.issueId));
             const edition = typeof item.collectedIn === 'string' ? item.collectedIn || null : null;
             if (edition !== shown) {
@@ -459,8 +482,8 @@ export function createPreviewView({
           });
           if (sectional) addSteps(sectional.after);
         }
-        const controls = eventLayout ? [eventOrderControls(el, mode, (chosen) => show(chosen, undefined, true), 'event-order-preview')] : [];
-        nodes.body.replaceChildren(...notice, ...credit, ...related, ...controls, ...readSummary, el('ol', { class: 'preview-list' }, rows));
+        const controls = eventLayout && !session.mainEventOnly ? [eventOrderControls(el, mode, (chosen) => show(chosen, undefined, true), 'event-order-preview')] : [];
+        nodes.body.replaceChildren(...notice, ...credit, ...related, ...controls, ...(toggle ? [toggle] : []), ...readSummary, el('ol', { class: 'preview-list' }, rows));
         if (at !== undefined) nodes.body.querySelector(`[data-sectional-position="${at}"] a`)?.focus();
         else if (holdMode) nodes.body.querySelector('[data-act="event-order"]')?.focus();
         return true;
@@ -501,7 +524,7 @@ export function createPreviewView({
       notificationToken: null,
     };
     const nodes = elements();
-    if (nodes.about) nodes.about.open = true;
+    if (nodes.about) nodes.about.open = false;
     nodes.paths.replaceChildren();
     nodes.paths.hidden = true;
     paint(list);

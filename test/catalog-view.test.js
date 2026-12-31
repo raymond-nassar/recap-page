@@ -729,7 +729,7 @@ test('a followed path shows its own progress, counting stops finished out of ord
   assert.equal(h.view.refreshProgress(), true);
   await waitForAnnouncement();
   assert.deepEqual(h.paints.at(-1)[1], { kind: 'complete', completed: 3, total: 3 });
-  assert.equal(h.announcements.at(-1), 'Avengers path complete. All 3 stops are complete.');
+  assert.equal(h.announcements.at(-1), 'Avengers path: all 3 stops complete.');
 });
 
 test('search and filters narrow within a long path and keep its numbering', async () => {

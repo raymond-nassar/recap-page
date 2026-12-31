@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { firstSentence, isCriticsPick } from '../src/js/lib/catalog.js';
+import { isCriticsPick } from '../src/js/lib/catalog.js';
 import { criticPickNameOptions, filterByCriticPickName } from '../src/js/lib/criticPickNames.js';
 import { spotlightDescriptionLayer } from './lib/description-revisions.mjs';
 import { parseRoute } from '../src/js/lib/route.js';
@@ -61,9 +61,8 @@ export const criticPicks = {
     const pill = await page.$eval(facet, (option) => ({
       label: option.textContent, visible: option.closest('select').checkVisibility(),
     })).catch(() => null);
-    const count = Number(pill?.label?.match(/\((\d+)\)$/)?.[1]);
-    t.check('the catalog category dropdown offers Critic\'s picks with its count',
-      pill?.visible && /^Critic's picks \(\d+\)$/.test(pill.label) && count > 0 && count <= picked.length, JSON.stringify(pill));
+    t.check('the catalog category dropdown offers Critic\'s picks without a count',
+      pill?.visible && pill.label === "Critic's picks", JSON.stringify(pill));
 
     // Keyboard reach: the category is a native select, so arrow keys change it once it has focus.
     await page.focus('#catalog-category');
@@ -129,6 +128,8 @@ export const criticPicks = {
       credit?.text === creditText(first)
       && JSON.stringify(credit.links) === JSON.stringify(first.recommendedBy.map((p) => [p.title, p.url, '_blank', 'noopener noreferrer'])),
       JSON.stringify(credit));
+    await page.focus('#preview-about summary');
+    await page.keyboard.press('Enter');
     await page.focus('#preview-source .critic-credit a');
     t.check('the credit link is keyboard reachable',
       await page.evaluate(() => document.activeElement.matches('.critic-credit a')));
@@ -281,8 +282,8 @@ export const essentialSpotlights = {
     })));
     for (const entry of affected) {
       const card = cards.find((candidate) => candidate.id === entry.id);
-      t.check(`${entry.id}: actual card has only the approved opening`,
-        card?.description === firstSentence(entry.description), JSON.stringify(card));
+      t.check(`${entry.id}: actual card leaves the description to Preview`,
+        card && !card.description, JSON.stringify(card));
       if (ids.includes(entry.id)) t.check(`${entry.id}: actual card is a Critic's pick`,
         card?.credit === "Critic's pick", JSON.stringify(card));
     }

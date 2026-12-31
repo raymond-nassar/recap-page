@@ -83,7 +83,7 @@ export function createIssueView({
         : result?.failure === 'not-found'
           ? 'Comic search has no details for this comic.'
           : retryable
-            ? 'Comic details could not be loaded. Check your connection or try again shortly. Your saved lists and progress are unchanged.'
+            ? 'Check your connection and try again. Your lists and progress haven’t changed.'
             : 'Comic details could not be loaded. Your saved lists and progress are unchanged.';
       renderBreadcrumbs();
       restoreRetryFocus();
@@ -97,7 +97,7 @@ export function createIssueView({
     nodes.heading.textContent = presentation.title;
     nodes.context.textContent = issueContextText(context, issue.issueId);
     nodes.status.textContent = result.contextStatus === 'stale'
-      ? 'The list or bundled order in this link no longer contains this comic. Showing comic details without that context.'
+      ? 'This comic is no longer in the linked list. Showing the comic on its own.'
       : '';
     nodes.card.hidden = false;
     const variant = issueCoverVariant(nodes.image);

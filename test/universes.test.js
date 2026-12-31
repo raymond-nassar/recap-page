@@ -306,7 +306,7 @@ test('the index searches and sorts locally, keeping native detail links', () => 
 
   h.nodes.index.query.value = 'no such reality';
   h.nodes.index.query.listeners.input();
-  assert.match(h.nodes.index.count.textContent, /No universes match/);
+  assert.match(h.nodes.index.count.textContent, /No matches. Clear or change your search/);
   assert.deepEqual(h.view.indexState(), { universeQuery: 'no such reality', universeSort: 'alphabetical' });
   assert.equal(h.calls.changes, 1);
 });
@@ -360,7 +360,7 @@ test('detail keeps static facts and permits retry when the catalog fails', async
   assert.equal(h.nodes.detail.emptyLink.hidden, true, 'failure is not an empty catalog');
   fail = false;
   await h.nodes.detail.retry.listeners.click();
-  assert.match(h.nodes.detail.status.textContent, /No Reading Lists/);
+  assert.match(h.nodes.detail.status.textContent, /No lists for this universe yet/);
   assert.equal(h.nodes.detail.retry.hidden, true);
   assert.equal(h.nodes.detail.emptyLink.hidden, false);
 });

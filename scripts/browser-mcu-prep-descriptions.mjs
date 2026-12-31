@@ -4,7 +4,6 @@ import {
   addIssuesToList, createEmptyState, createList, setDeferred,
 } from '../src/js/lib/model.js';
 import { currentDescriptionLayers, descriptionRevisions } from './lib/description-revisions.mjs';
-import { firstSentence } from '../src/js/lib/catalog.js';
 import { LIST_HISTORY_FORMAT, LIST_HISTORY_KEY } from '../src/js/lib/listHistory.js';
 import { KEY } from '../src/js/storage.js';
 
@@ -21,7 +20,6 @@ const edits = json('scripts/data/mcu-prep-description-revision.json').entries.ma
 const catalog = json('src/data/catalog.json');
 const orders = new Map(edits.map((edit) => [edit.id, json(`src/data/${edit.file}`)]));
 const companions = catalog.lists.filter((row) => row.type === 'screen-companion');
-const untouched = companions.filter((row) => !edits.some((edit) => edit.id === row.id));
 const retiredOrder = json('src/data/marvel_multiverse.json');
 const cardSelector = (id) => `#marvel-on-screen-results [data-story="list:${id}"]`;
 let previous = createEmptyState();
@@ -121,20 +119,12 @@ export const mcuPrepDescriptions = {
       }
       const cards = await page.$$eval('#marvel-on-screen-results .catalog-card', (nodes) => nodes.map((node) => ({
         id: node.dataset.story.slice('list:'.length),
-        description: node.querySelector('.catalog-card-desc').textContent.trim(),
+        description: node.querySelector('.catalog-card-desc')?.textContent.trim(),
       })));
       t.check(`${surface}: all active MCU choices appear once without the retired owner guide`,
         isDeepStrictEqual(cards.map((row) => row.id).sort(), companions.map((row) => row.id).sort())
         && !cards.some((row) => row.id === 'spider-man-no-way-home-owner-selected'));
-      for (const edit of edits) {
-        const actual = cards.find((row) => row.id === edit.id)?.description;
-        t.check(`${surface}: ${edit.id} shows the exact refreshed first sentence`,
-          actual === firstSentence(edit.after), actual);
-      }
-      for (const entry of untouched) {
-        t.check(`${surface}: ${entry.id} keeps its existing first sentence`,
-          cards.find((row) => row.id === entry.id)?.description === firstSentence(entry.description));
-      }
+      t.check(`${surface}: descriptions stay in Preview`, cards.every((card) => !card.description));
       const fit = await page.evaluate(() => ({
         page: document.documentElement.scrollWidth <= window.innerWidth + 1,
         cards: [...document.querySelectorAll('#marvel-on-screen-results .catalog-card')].every((card) => {

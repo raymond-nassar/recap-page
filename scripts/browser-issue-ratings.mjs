@@ -190,10 +190,11 @@ export const issueRatings = {
       afterNote.act === 'more' && afterNote.key === '-42' && afterNote.shown, JSON.stringify(afterNote));
     await page.setViewport({ width: 1280, height: 900 });
     const wide = await phoneRows();
-    t.check('wider screens keep both prompts in the row and none in More actions',
-      wide.notedRow && wide.unratedRow && wide.ratedRow && wide.emptyNoteRow && !wide.panelShown, JSON.stringify(wide));
+    t.check('wider screens also keep only saved notes and ratings in the row',
+      wide.notedRow && !wide.unratedRow && wide.ratedRow && !wide.emptyNoteRow && !wide.panelShown, JSON.stringify(wide));
     const beforeRow = await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.state.v2')));
-    await click(rowRate(1001));
+    await press('#rows [data-act="more"][data-key="1001"]');
+    await press(panelRate);
     t.check('the row opens the same rating editor for that comic', await page.evaluate(() =>
       document.querySelector('#issue-rating-dialog').open
       && document.querySelector('#issue-rating-comic').textContent === 'Rating fixture #1'));

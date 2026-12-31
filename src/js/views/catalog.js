@@ -199,17 +199,18 @@ export function createCatalogView({
       const progress = timelineProgressText(position);
       return context.visibleStoryKeys.has(position.storyKey)
         ? `You are here: ${position.storyName}. ${progress}`
-        : `Your current timeline stop, ${position.storyName}, is hidden by the current search or filter. ${progress}`;
+        : `Show full timeline to see ${position.storyName}, your current stop. ${progress}`;
     }
-    if (position.kind === 'complete') {
-      const stop = position.total === 1 ? 'timeline stop is' : 'timeline stops are';
-      return `Modern Timeline complete. All ${position.total} ${stop} complete.`;
-    }
+    if (position.kind === 'complete') return completeMessage('Modern Timeline', position);
     if (position.kind === 'unavailable') {
       const entry = position.dropped === 1 ? 'entry is' : 'entries are';
-      return `Your timeline position is unavailable because ${position.dropped} catalog ${entry} incomplete and cannot be shown.`;
+      return `Can’t show your place: ${position.dropped} ${entry} incomplete.`;
     }
     return null;
+  }
+
+  function completeMessage(name, { total }) {
+    return `${name}: ${total === 1 ? '1 stop' : `all ${total} stops`} complete.`;
   }
 
   function followedPositionMessage(position, context) {
@@ -217,14 +218,12 @@ export function createCatalogView({
       const progress = pathProgressText(position);
       return context.visibleStoryKeys.has(position.storyKey)
         ? `You are here: ${position.storyName}, stop ${position.stop} of ${position.total}. ${progress}`
-        : `Your current stop, ${position.storyName}, is hidden by the current search or filter. ${progress}`;
+        : `Clear filters to see ${position.storyName}, your current stop. ${progress}`;
     }
-    if (position.kind === 'complete') {
-      return `${context.follow.name} complete. All ${position.total} stops are complete.`;
-    }
+    if (position.kind === 'complete') return completeMessage(context.follow.name, position);
     if (position.kind === 'unavailable') {
       const entry = position.dropped === 1 ? 'entry is' : 'entries are';
-      return `Your place on this path is unavailable because ${position.dropped} catalog ${entry} incomplete and cannot be shown.`;
+      return `Can’t show your place: ${position.dropped} ${entry} incomplete.`;
     }
     return null;
   }
@@ -256,8 +255,8 @@ export function createCatalogView({
     // Painted on every call, before the signature check: a comic read inside the current stop moves
     // its "2 of 5 read" without moving the position, and the position's signature cannot see that.
     const stops = context.follow ? [] : timelineStops(getState(), context.stories, { isCompleted });
-    presentation.paintTimelineStops?.(context.root, stops);
-    paintNextStop(context.follow ? null : position, stops);
+    const nextKey = paintNextStop(context.follow ? null : position, stops);
+    presentation.paintTimelineStops?.(context.root, stops, nextKey);
     paintTimelineProgress(context.follow ? null : position);
     const signature = timelineSignature(position, context);
     const message = timelinePositionMessage(position, context);
@@ -333,6 +332,7 @@ export function createCatalogView({
     // stops below the bar; measured here it moved the page by one line (22 pixels) otherwise.
     nodes.progress.classList.toggle('is-empty', !(stop.read > 0));
     nodes.progress.textContent = `${stop.read} of ${stop.total} read`;
+    return stop.key;
   }
 
   function hideNextStop() {
@@ -406,7 +406,7 @@ export function createCatalogView({
         el('legend', { class: 'visually-hidden', text: 'Filter the catalog by category' }),
       ]), picker.root);
     }
-    picker.setOptions(options.map(({ key: facet, label, count }) => ({ value: facet, text: `${label} (${count})` })), state.facet);
+    picker.setOptions(options.map(({ key: facet, label }) => ({ value: facet, text: label })), state.facet);
   }
   // The page carries Sort and Show as rows of radios. Each row becomes one dropdown built from its own
   // caption, values and wording, so no choice is renamed, and keeps its group name so the Android sheet

@@ -438,8 +438,8 @@ export const libraryRatingsFailures = {
     await panelShown(page);
     // Its label promises the reading-list categories, so that is where it goes (UX-15, #830).
     t.check('with no ratings both surfaces explain how to rate and offer a next step',
-      shelfEmpty === 'Comics you rate from their Comic details will appear here.'
-        && await page.$eval('#library-rated-results', (n) => n.textContent.includes('Comics you rate will show here.')
+      shelfEmpty === 'Choose Rate this comic in Comic details.'
+        && await page.$eval('#library-rated-results', (n) => n.textContent.includes('To rate a comic, open Comic details and choose Rate this comic.')
           && [...n.querySelectorAll('a.btn')].some((a) => a.textContent === 'Browse Reading Lists' && a.getAttribute('href') === '#/browse')),
       await page.$eval('#library-rated-results', (n) => `${n.textContent} ${n.querySelector('a')?.getAttribute('href')}`));
     await page.$eval('#library-rated-results a.btn', (n) => n.click());

@@ -153,7 +153,7 @@ test('an existing Preview Open keeps its exact list identity and does not Add', 
   assert.deepEqual(h.calls.opened, []);
   assert.equal(h.nodes.add.children[0].onclick(), 1);
   assert.equal(h.calls.added, 0);
-  assert.deepEqual(h.calls.opened, [[list, saved]]);
+  assert.deepEqual(h.calls.opened, [[list, saved, undefined]]);
   await h.close();
   assert.equal(h.calls.closed[0].options.changed, false);
 });

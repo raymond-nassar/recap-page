@@ -1,6 +1,6 @@
 export function offlineActionLabel(offlineState, idleLabel = 'Make available offline') {
   const state = offlineState?.state || 'idle';
-  if (state === 'checking') return 'Checking offline availability...';
+  if (state === 'checking') return 'Checking offline copy...';
   if (state === 'preparing') return offlineState?.cancelling ? 'Cancelling...' : 'Preparing offline copy...';
   if (state === 'ready') return 'Refresh offline copy';
   if (state === 'stale') return 'Update offline copy';
@@ -30,13 +30,13 @@ export function offlineStatusText(offlineState, { published = false, isIos = fal
     const verb = progress.phase === 'write' ? 'Verified' : 'Fetched';
     return `${verb} ${progress.completed} of ${progress.total} offline files.`;
   }
-  if (offlineState.state === 'ready') return 'Offline copy verified and ready on this device.';
+  if (offlineState.state === 'ready') return 'List verified for offline use on this device.';
   if (offlineState.state === 'stale') return offlineState.reason || 'The offline copy needs an update.';
   if (offlineState.state === 'unsupported') {
     if (isIos) return 'Offline preparation is not available in this app.';
     return (!published && offlineState.error) || 'Offline preparation is not supported in this browser.';
   }
-  if (offlineState.state === 'cancelled') return 'Preparation cancelled. Any earlier completed offline copy is unchanged.';
+  if (offlineState.state === 'cancelled') return 'Canceled. Any earlier offline copy is unchanged.';
   if (offlineState.state === 'failed') {
     if (published || offlineState.code === 'unconfirmed') return "We couldn't confirm the offline copy. Try again.";
     return `Offline preparation failed: ${offlineState.error || 'The copy could not be verified.'}`;

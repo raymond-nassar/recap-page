@@ -166,14 +166,13 @@ test('Search groups the destinations the app can actually open', () => {
   }
 });
 
-test('browse screens render safe cover-led cards with one-sentence summaries', () => {
+test('browse cards keep covers, credits and aligned actions', () => {
   const start = catalogPresentation.indexOf('function catalogCard');
   const body = catalogPresentation.slice(
     start,
     catalogPresentation.indexOf('function markOwnedPaths', start),
   );
   assert.match(body, /paintCoverUrl\(img, fallback, catalogCoverUrl\(list\)/);
-  assert.match(body, /const desc = firstSentence\(list\.description\)/);
   assert.match(body, /class: 'catalog-card'/);
   assert.match(body, /attributionLine\(list, \{ compact: true \}\)/, 'Visible source credit left the card');
   assert.doesNotMatch(body, /pathChooser\(/, 'variant radios are still standing on every card');
@@ -314,7 +313,7 @@ test('standing explanations move behind disclosures or become compact labels', (
 test('completion enjoyment controls keep their names and tooltips, and show their words where hover is unsure', () => {
   const wrapup = between(html, 'id="list-wrap-up"', 'id="completion-history-controls"');
   assert.doesNotMatch(wrapup, /id="list-completion-progress"|Your choice stays private/);
-  assert.match(wrapup, /<legend class="visually-hidden">Enjoyment<\/legend>/);
+  assert.match(wrapup, /<legend>Did you enjoy this list\?<\/legend>/);
   for (const [id, label, icon] of [
     ['btn-enjoyed-list', 'Enjoyed', 'enjoyed-list-content'],
     ['btn-disliked-list', 'Did not enjoy', 'disliked-list-content'],

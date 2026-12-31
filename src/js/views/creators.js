@@ -45,7 +45,7 @@ export function createCreatorsView({
     const lists = catalog.lists.filter(isCreatorBrowseList);
     const creators = [...new Set(lists.flatMap((list) => list.writers))];
     if (!creators.includes(creator)) creator = '';
-    nodes.status.textContent = lists.length ? '' : 'No creator runs are bundled with this build.';
+    nodes.status.textContent = lists.length ? '' : 'No creator runs here yet. Browse Reading Lists.';
     nodes.status.hidden = lists.length > 0;
     nodes.emptyHome.hidden = lists.length > 0;
     filter ??= createFilterSelect({

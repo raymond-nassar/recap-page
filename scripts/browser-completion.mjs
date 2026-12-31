@@ -314,7 +314,8 @@ export const completionLifecycle = {
       if (width === 1280) await checkOppositeHover(page, t, hover);
       t.check(`${width}px compact wrap-up keeps healthy status hidden and stays inside the viewport`,
         await page.evaluate(() => document.querySelector('#list-recommendation-status').hidden
-          && document.querySelector('#list-enjoyment legend').classList.contains('visually-hidden')
+          && document.querySelector('#list-enjoyment legend').checkVisibility()
+          && document.querySelector('#list-enjoyment').getBoundingClientRect().bottom <= document.querySelector('#list-recommendations').getBoundingClientRect().top
           && document.documentElement.scrollWidth <= innerWidth));
       for (const [id, name] of [['btn-enjoyed-list', 'Enjoyed'], ['btn-disliked-list', 'Did not enjoy']]) {
         await page.$eval(`#${id}`, (button) => button.focus());
@@ -538,8 +539,8 @@ export const completionRecommendations = {
     t.check('one Start reading card names the next Timeline stop by number, with genre and tone suggestions below it',
       suggested.length === 1 && suggested[0] === 'completion-next'
       && !suggested.includes('completion-source') && !suggested.includes('completion-seen')
-      && /^Stop \d+ of \d+: .+\. Next on the Modern Timeline\.$/.test(reasons.split('Open this list')[0].trim())
-      && await page.$eval('#list-recommendations-h', (node) => node.textContent === 'Start reading')
+      && /^.+ · Modern Timeline stop \d+ of \d+$/.test(reasons.split('Open this list')[0].trim())
+      && await page.$eval('#list-recommendations-h', (node) => node.textContent === 'Up next')
       && await page.$eval('#list-similar-suggestions', (node) => node.textContent.includes('Same genre:')
         && node.textContent.includes('Same tone:')));
     t.check('cards and candidate file loads stay bounded, with an explicit optional failure and retry',
@@ -927,15 +928,8 @@ export const completionEnjoymentOffer = {
     await setup(page);
     await full(page);
     for (const id of [610002, 610003]) await click(page, row(id, 'read'));
-    await page.waitForSelector('#list-wrap-up:not([hidden])');
-    const before = await enjoymentOffer(page);
-    const beforeNames = await exposedNames(page);
-    t.check('an all-read list not yet completed offers no enjoyment choice: the group is hidden and draws nothing',
-      before.wrapup && before.hidden && !before.drawn && before.buttons.length === 0, JSON.stringify(before));
-    t.check('and assistive technology is offered neither choice',
-      !beforeNames.includes('Enjoyed') && !beforeNames.includes('Did not enjoy'), JSON.stringify(beforeNames));
-
-    await complete(page);
+    await page.waitForSelector('#btn-reopen-list:not([hidden])');
+    t.check('the final individual mark records completion without another command', await completedNow(page));
     const completed = await enjoymentOffer(page);
     const completedNames = await exposedNames(page);
     t.check('marking the list completed offers both choices',
@@ -949,6 +943,9 @@ export const completionEnjoymentOffer = {
     const reopened = await enjoymentOffer(page);
     t.check('reopening withdraws the choice again, while the wrap-up stays for the all-read list',
       reopened.wrapup && reopened.hidden && !reopened.drawn && reopened.buttons.length === 0, JSON.stringify(reopened));
+    const afterNames = await exposedNames(page);
+    t.check('and assistive technology is offered neither choice',
+      !afterNames.includes('Enjoyed') && !afterNames.includes('Did not enjoy'), JSON.stringify(afterNames));
     t.check('the offer raises no page errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
   },
 };
@@ -1151,31 +1148,26 @@ export const completionHomes = {
     const deferred = await where();
     const placement = await page.evaluate(() => {
       const [review, complete] = ['#btn-review-deferred', '#btn-complete-list'].map((selector) => document.querySelector(selector).getBoundingClientRect());
-      return { together: review.top < complete.bottom && complete.top < review.bottom, after: complete.left >= review.right };
+      return { together: review.left < complete.right && complete.left < review.right, below: review.height >= 44 && complete.top >= review.bottom };
     });
-    t.check('once nothing is queued and the rest is deferred, it moves into Nothing queued after See skipped comics, and keeps focus',
-      deferred.home === 'nothing-queued' && deferred.shown && deferred.focused && placement.together && placement.after,
+    t.check('once only skipped comics remain, it moves below See skipped comics and keeps focus',
+      deferred.home === 'nothing-queued' && deferred.shown && deferred.focused && placement.together && placement.below,
       JSON.stringify({ deferred, placement }));
 
     await full(page);
     await click(page, row(610003, 'read'));
-    await page.waitForFunction(() => document.querySelector('#btn-complete-list').closest('#list-wrap-up')
-      && !document.querySelector('#list-wrap-up').hidden, { timeout: 5000 }).catch(() => {});
+    await page.waitForSelector('#btn-reopen-list:not([hidden])');
     const allRead = await where();
-    t.check('once every comic is read it moves into the wrap-up, first among its actions',
-      allRead.home === 'wrap-up' && allRead.shown
-      && await page.$eval('#btn-complete-list', (node) => node.parentElement.firstElementChild === node), JSON.stringify(allRead));
+    t.check('the final read leaves no redundant completion command in the wrap-up',
+      allRead.home === 'list-actions' && !allRead.shown && await completedNow(page), JSON.stringify(allRead));
 
-    await page.focus('#btn-complete-list');
-    await page.keyboard.press('Enter');
-    await page.waitForFunction(() => !document.querySelector('#btn-reopen-list').hidden
-      && document.activeElement === document.querySelector('#btn-reopen-list'), { timeout: 5000 }).catch(() => {});
+    await page.focus('#btn-reopen-list');
     await page.keyboard.press('Enter');
     await page.waitForFunction(() => !document.querySelector('#btn-complete-list').hidden
       && document.activeElement === document.querySelector('#btn-complete-list'), { timeout: 5000 }).catch(() => {});
     const roundTrip = await where();
-    t.check('in the wrap-up, Complete hands focus to Reopen and Reopen hands it back, as in Reading List options',
-      roundTrip.home === 'wrap-up' && roundTrip.focused, JSON.stringify(roundTrip));
+    t.check('Reopen hands focus back to the deliberate exception in open Reading List options',
+      roundTrip.home === 'list-actions' && roundTrip.focused && !await completedNow(page), JSON.stringify(roundTrip));
     t.check('the homes raise no page errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
   },
 };
@@ -1282,7 +1274,7 @@ export const completionOffTimeline = {
       && !document.querySelector('#list-recommendation-status').textContent.startsWith('Finding'));
     const found = await recommendationPanel(page);
     t.check('a dated list off the Modern Timeline shows one Start reading card and no Back to the Timeline',
-      found.heading === 'Start reading' && found.headingShown && found.cards.length === 1
+      found.heading === 'Up next' && found.headingShown && found.cards.length === 1
       && ['completion-next', 'completion-writer'].includes(found.cards[0])
       && found.primary === 1 && found.status === null && !found.back, JSON.stringify(found));
 
@@ -1298,7 +1290,7 @@ export const completionOffTimeline = {
     const empty = await recommendationPanel(page);
     t.check('with every candidate read, one plain line and Browse Reading Lists stand in for the card',
       empty.section && !empty.headingShown && empty.cards.length === 0
-      && empty.status === 'We have no suggestion after this one yet. Browse Reading Lists to pick your next read.' && empty.browse,
+      && empty.status === 'No next list suggested.' && empty.browse,
       JSON.stringify(empty));
     t.check('the off-Timeline wrap-up has no uncaught browser errors', page.__completionErrors.length === 0, page.__completionErrors.join('; '));
   },

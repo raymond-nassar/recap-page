@@ -327,7 +327,7 @@ test('exactly the ten irreversible answers ask with danger', async () => {
   }
   assert.ok(asked.length >= 14, `found the confirmations (${asked.length})`);
   assert.deepEqual(asked.filter((entry) => entry.danger).map((entry) => entry.label).sort(), [
-    "'Delete and disconnect'", "'Delete cloud backups'", "'Discard draft'", "'Erase everything'", "'Finish restore'",
+    "'Delete and disconnect'", "'Delete cloud backups'", "'Discard draft'", "'Erase local reading data'", "'Finish restore'",
     "'Keep current data'", "'Remove copy'", "'Restore complete backup'", "'Restore completion history'", "'Restore this backup'",
   ]);
 });
