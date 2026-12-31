@@ -177,8 +177,8 @@ function safePath(urlPath) {
   }
   const rel = normalize(decoded).replace(/^([/\\])+/, '');
   const full = resolve(join(ROOT, rel === '' ? 'index.html' : rel));
-  // Reject anything that escapes src/ regardless of how it was encoded.
-  if (full !== ROOT && !full.startsWith(ROOT + sep)) return null;
+  // Reject anything that escapes src/, however encoded. A compound test here hid this guard from code scanning.
+  if (!full.startsWith(ROOT + sep)) return full === ROOT ? ROOT : null;
   return full;
 }
 
