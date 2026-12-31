@@ -151,7 +151,9 @@ export const homeFrontDoor = {
   async run(page, t) {
     // Owner, 2026-12-28: the Modern Timeline leads Explore as a full-width card on a desktop, its title
     // first with "Recommended journey" beneath, and the guide card no longer repeats it, so Find a
-    // starting point is the guide card's one filled button whether or not anything is saved.
+    // starting point is the guide card's one filled button whether or not anything is saved. Critic's
+    // Picks took the lead on 2026-12-31 (home-category-gateway checks it), so this fixture, which
+    // recommends nothing, holds the Timeline's lead as the layout Home falls back to.
     const readDoor = () => page.evaluate(() => {
       const find = document.querySelector('#home-find-start');
       const lead = document.querySelector('#home-primary-paths [data-category="timeline"]');
@@ -241,9 +243,9 @@ export const timelineNextMutations = [
   {
     id: 'home-lead-card-unspanned',
     breaks: 'home-front-door',
-    why: 'on a desktop the Modern Timeline card must take the full row above the other three',
+    why: 'on a desktop with no picks the Modern Timeline card must take the full row above the other three',
     rewriteStyles: (source) => source.replace(
-      '#home-categories .home-paths-primary > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }',
+      '#home-categories .home-paths-primary:not(:has([data-category="critics-picks"])) > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }',
       '',
     ),
   },

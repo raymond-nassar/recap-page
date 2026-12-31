@@ -4531,7 +4531,8 @@ const SCENARIOS = [
       }
 
       // Owner, 2026-12-31: the Critic's Picks page header wears the card's gold as a 6% wash under a
-      // gold top line, keeps the regular text colors, and its Explore row is the selected one.
+      // gold top line, keeps the regular text colors, and its Explore row is the selected one. In forced
+      // colors it draws the system text color as its line like every other category page header.
       await open(page, '/#/critics-picks');
       await page.waitForFunction(() => document.querySelector('#view-critics-picks')?.hidden === false);
       for (const theme of ['dark', 'light', 'forced']) {
@@ -4548,12 +4549,12 @@ const SCENARIOS = [
           const wash = paint(`rgb(${root.getPropertyValue('--gold-line').trim()} / 6%)`);
           const text = paint('var(--text)');
           const muted = paint('var(--muted)');
-          const highlight = paint('Highlight');
+          const canvasText = paint('CanvasText');
           probe.remove();
           const line = getComputedStyle(head, '::before');
           const current = [...document.querySelectorAll('#explore-nav .ri[aria-current="page"]')].map((row) => row.dataset.view);
           return {
-            gold, wash, text, muted, highlight,
+            gold, wash, text, muted, canvasText,
             background: getComputedStyle(head).backgroundColor,
             line: line.backgroundColor, lineHeight: line.height,
             heading: getComputedStyle(head.querySelector('h1')).color,
@@ -4565,7 +4566,7 @@ const SCENARIOS = [
         });
         const forced = theme === 'forced';
         t.check(`${theme}: the Critic's Picks header keeps regular text on a gold wash under a gold line, and its Explore row is selected first`,
-          (forced ? header.line === header.highlight : header.line === header.gold && header.background === header.wash)
+          (forced ? header.line === header.canvasText : header.line === header.gold && header.background === header.wash)
           && header.lineHeight === '4px'
           && (forced || (header.heading === header.text && header.sub === header.muted))
           && JSON.stringify(header.current) === '["critics-picks"]' && header.firstRow === 'critics-picks'
@@ -8969,10 +8970,11 @@ const SCENARIOS = [
           clientHeight: scroll.clientHeight,
         };
       });
-      // Home's eight sections are listed once under Explore (owner, 2026-12-12); nothing else grows the rail.
+      // Home's sections are listed once under Explore (owner, 2026-12-12), Critic's Picks first (owner,
+      // 2026-12-31); nothing else grows the rail.
       t.check('the rail lists Home\'s sections under Explore and no Add method, saved-list collection, or Library report rows',
         rail.childRows === 0
-        && JSON.stringify(rail.rows.filter((row) => row !== 'continue')) === JSON.stringify(['library', 'add', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about']),
+        && JSON.stringify(rail.rows.filter((row) => row !== 'continue')) === JSON.stringify(['library', 'add', 'critics-picks', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about']),
         JSON.stringify(rail));
       t.check('the fixed rail fits without vertical scrolling at the reference viewport',
         rail.scrollHeight <= rail.clientHeight,
@@ -9169,7 +9171,8 @@ const SCENARIOS = [
         ['catalog', '#form-catalog-search', 'Avengers'],
         ['spotlights', '#form-spotlights-search', 'Spider'],
         ['young-readers', '#form-young-readers-search', 'Spidey'],
-        ['marvel-on-screen', '.mcu-prep-search', 'Thor'],
+        // Scoped to its view: Critic's Picks reuses the form's class, and its page comes first.
+        ['marvel-on-screen', '#view-marvel-on-screen .mcu-prep-search', 'Thor'],
       ]) {
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         const field = `${form} input[type="search"]`;
@@ -20062,18 +20065,18 @@ SCENARIOS.push({
         reference: icon.querySelector('use')?.getAttribute('href'),
       };
     }));
-    t.check('all 32 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
+    t.check('all 33 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
       === JSON.stringify([
         'Collapse sidebar', 'Library', 'Search',
-        'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep', 'Marvel Ages', 'Young readers', 'Universes', 'Creators',
+        'Critic\'s Picks', 'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep', 'Marvel Ages', 'Young readers', 'Universes', 'Creators',
         'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
         'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
         'Modern Timeline', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
-    t.check('all 48 static and generated SVGs are decorative and cannot become keyboard stops',
-      inventory.length === 48 && inventory.every((i) => i.tag === 'svg' && i.decorative));
+    t.check('all 49 static and generated SVGs are decorative and cannot become keyboard stops',
+      inventory.length === 49 && inventory.every((i) => i.tag === 'svg' && i.decorative));
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])

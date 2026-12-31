@@ -281,14 +281,14 @@ export const thirdReviewControls = {
       let done = await prepare(page, { width: 393, route: 'marvel-on-screen', catalog: actualCatalog });
       await page.waitForSelector('#view-marvel-on-screen:not([hidden]) .mcu-prep-sort', { timeout: 15000 });
       const mcu = await page.evaluate(() => {
-        const box = (s) => document.querySelector(s).getBoundingClientRect();
+        const box = (s) => document.querySelector(`#view-marvel-on-screen ${s}`).getBoundingClientRect();
         return { sort: box('.mcu-prep-sort').width, search: box('.mcu-prep-search').width, row: box('.mcu-prep-controls').width };
       });
       t.check('MCU Prep 393px: the stacked sort fills its row like the search', Math.abs(mcu.sort - mcu.row) <= 1 && Math.abs(mcu.search - mcu.row) <= 1, JSON.stringify(mcu));
       await done();
       done = await prepare(page, { width: 1280, route: 'marvel-on-screen', catalog: actualCatalog });
       await page.waitForSelector('#view-marvel-on-screen:not([hidden]) .mcu-prep-sort', { timeout: 15000 });
-      const wide = await page.evaluate(() => document.querySelector('.mcu-prep-sort').getBoundingClientRect().width);
+      const wide = await page.evaluate(() => document.querySelector('#view-marvel-on-screen .mcu-prep-sort').getBoundingClientRect().width);
       t.check('MCU Prep 1280px: beside the search the sort keeps its 15rem', Math.abs(wide - 240) <= 2, String(wide));
       await done();
 
