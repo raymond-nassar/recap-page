@@ -33,6 +33,7 @@ export function createCreatorsView({
       el('div', { class: 'ocard-art' }, [img, fallback]),
       el('div', { class: 'catalog-card-text' }, [
         el('h3', { class: 'catalog-card-title' }, [list.name, ' ']),
+        ...(list.description ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
         el('p', {
           class: 'catalog-card-meta',
           text: `${list.writers.join(', ')} · ${list.count} comic${list.count === 1 ? '' : 's'}`,

@@ -348,7 +348,7 @@ export function createPreviewView({
       nodes.visit.replaceChildren(...visit);
       nodes.visit.hidden = !visit.length;
     }
-    if (nodes.about) nodes.about.hidden = !list.description && !source.length;
+    if (nodes.about) nodes.about.hidden = !source.length;
     paintAdd(list);
     const offline = elements().offline;
     if (offline) {

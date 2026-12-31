@@ -5,7 +5,6 @@ import { characterPagesOf } from '../../lib/characterPages.js';
 import {
   catalogCoverUrl,
   defaultPath,
-  firstSentence,
   isCriticsPick,
   recommendedByEntries,
   sourceLabel,
@@ -221,7 +220,7 @@ export function createCatalogPresentation({
     ]);
     paintCoverUrl(img, fallback, catalogCoverUrl(list), hueOf(title), title);
     const variant = list.variant?.trim();
-    const opening = firstSentence(list.description);
+    const { description } = list;
     const source = attributionLine(list, { compact: true });
 
     const year = storyYear(story);
@@ -242,7 +241,7 @@ export function createCatalogPresentation({
         el('div', { class: 'catalog-card-text' }, [
           el(level, { class: 'catalog-card-title' }, preview),
           eventBadge(badge, surface === 'critics-picks' ? null : list),
-          ...(/\bnot included\b/i.test(opening) ? [el('p', { class: 'catalog-card-desc', text: opening })] : []),
+          ...(description ? [el('p', { class: 'catalog-card-desc', text: description })] : []),
           ...(variant && !title.toLowerCase().includes(variant.toLowerCase())
             ? [el('p', { class: 'catalog-card-variant', text: variant })] : []),
           el('p', {
@@ -330,7 +329,7 @@ export function createCatalogPresentation({
           }, el('span', { text: option.label })),
           eventBadge(null, list),
           el('p', { class: 'catalog-card-meta', text: catalogMeta(list) }),
-          ...(story.sectional && list.description
+          ...(list.description
             ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
           ...(linkText ? [el('p', {
             class: 'catalog-card-links', text: linkText({ ...story, lists: [list] }),
@@ -352,10 +351,7 @@ export function createCatalogPresentation({
     ]);
   }
 
-  // Search answers with rows rather than cards, so six matching lists still leave the comics a
-  // reader asked for within one phone screen (#1083). The row keeps the card's title Preview, its
-  // credit line and its one action. The cover
-  // is a small thumbnail so a list lines up with the series, creators and comics around it (#1204).
+  // The small thumbnail lines up with the series, creators and comics around it (#1204).
   function catalogRow(list, { report, level = 'h3', cover = null }) {
     return el('article', { class: 'result catalog-row search-row', dataset: { story: `list:${list.id}` } }, [
       ...(cover ? [cover(catalogCoverUrl(list, 'portrait_medium'))] : []),
@@ -368,6 +364,7 @@ export function createCatalogPresentation({
           onclick: () => onPreview(list),
         }, el('span', { text: list.name }))),
         eventBadge(null, list),
+        ...(list.description ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
         el('p', {
           class: 'result-meta',
           text: catalogMeta(list),

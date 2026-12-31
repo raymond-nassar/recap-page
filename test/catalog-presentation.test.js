@@ -356,12 +356,13 @@ test('Visit buttons carry the decorative external-link glyph after an unchanged 
 
 // UX-11 (#830): one prominent action per card. The title opens Preview, named by the title it shows
 // and then by what it does.
-test('browse cards leave ordinary summaries to Preview but disclose exclusions before Add', () => {
-  const card = (description) => presentation.catalogCard({ key: list.id, lists: [{ ...list, description }] });
-  assert.ok(!text(card(list.description)).includes(list.description));
-  const notice = 'The MODOK one-shot is not included.';
-  const shown = text(card(`${notice} More about the story.`));
-  assert.ok(shown.includes(notice) && !shown.includes('More about the story.'));
+test('shelves show the full story, including any exclusion notice, before Add', () => {
+  const description = 'The MODOK one-shot is not included. More about the story.';
+  const story = { key: list.id, lists: [{ ...list, description }] };
+  for (const surface of ['catalog', 'genres', 'critics-picks']) {
+    assert.ok(text(presentation.catalogCard(story, { surface })).includes(description));
+  }
+  assert.ok(text(presentation.catalogRow(story.lists[0], { report: '#universe-report' })).includes(description));
 });
 
 test('the title opens Preview once and leaves Add as the only action below the credit', () => {
@@ -586,7 +587,7 @@ test('cards and search rows show the comic count without developer gap notes', (
     assert.equal(text(meta), '157 comics');
   }
   const card = presentation.catalogCard({ key: 'spider-man', lists: [gappy] });
-  assert.ok(!text(card).includes(gappy.description));
+  assert.ok(text(card).includes(gappy.description));
 });
 
 test('a card has three keyboard stops with a linked source and two without one', () => {

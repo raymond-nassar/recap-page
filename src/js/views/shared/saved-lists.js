@@ -31,6 +31,10 @@ export function createSavedListsPresenter({
       el('i', { style: { width: glanceShare(read, total) } }));
   }
 
+  function story(list) {
+    return list.description ? [' ', el('span', { class: 'yours-story', text: list.description })] : [];
+  }
+
   function shelfRow(list, state, read, total, deferred, shelf) {
     const library = shelf === 'library';
     const count = total ? `${read} of ${total} read${deferred ? ` · ${deferred} skipped` : ''}` : '';
@@ -42,6 +46,7 @@ export function createSavedListsPresenter({
       children: [
         ...(total ? [cover(list, state, [0])] : []),
         el('span', { class: 'yours-name', text: list.name }),
+        ...story(list),
         ...(status ? [' ', el('span', { class: 'shelf-status', text: status })] : []),
         ...(library && count ? [' ', el('span', { class: 'yours-count', text: count })] : []),
         ...(!library && !status ? [bar(read, total)] : []),
@@ -60,6 +65,7 @@ export function createSavedListsPresenter({
     const children = [
       cover(list, state, [0, 1, 2]),
       el('span', { class: 'yours-name', text: list.name }),
+      ...story(list),
       ' ',
       bar(read, total),
       el('span', { class: 'yours-count', text: count }),
@@ -89,6 +95,7 @@ export function createSavedListsPresenter({
         class: options.shelf ? 'shelf-row' : null,
         href: formatRoute({ view: 'read', listId: id }),
         'aria-label': row.label,
+        ...(list.description ? { 'aria-description': list.description } : {}),
         onclick: (event) => {
           if (!isPlainNavigation(event)) return;
           event?.preventDefault();

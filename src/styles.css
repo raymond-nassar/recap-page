@@ -2449,7 +2449,8 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   grid-template-rows: 1fr auto auto auto; align-items: baseline;
 }
 .yours .mosaic { grid-column: 1; grid-row: 1 / span 4; align-self: start; margin-inline-end: var(--space-5); }
-.yours :is(.yours-name, .pbar, .yours-detail) { grid-column: 2 / -1; }
+.yours :is(.yours-name, .yours-story, .pbar, .yours-detail) { grid-column: 2 / -1; }
+.yours-story { margin-top: var(--space-3); color: var(--dim); font-size: var(--t-body); line-height: 1.45; overflow-wrap: anywhere; }
 .yours .yours-name { grid-row: 1; align-self: start; }
 .yours .pbar { margin-block: var(--space-3); align-self: center; }
 .yours .yours-count { grid-column: 2; margin-inline-end: var(--space-4); }
@@ -2474,7 +2475,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .yours .shelf-row .mosaic { grid-row: 1 / span 3; align-self: center; margin-inline-end: var(--space-5); }
 body.nocovers .shelf-row .mosaic { display: none; }
 .shelf-row :is(.mosaic-c, .mosaic-i, .mosaic-f) { width: 36px; }
-.yours .shelf-row :is(.yours-name, .pbar, .yours-count, .shelf-status) { grid-column: 2; }
+.yours .shelf-row :is(.yours-name, .yours-story, .pbar, .yours-count, .shelf-status) { grid-column: 2; }
 .yours .shelf-row :is(.yours-count, .shelf-status) {
   margin: var(--space-4) 0 0; color: var(--muted); font-size: var(--t-caption); overflow-wrap: anywhere;
 }

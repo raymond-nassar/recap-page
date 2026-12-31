@@ -1160,7 +1160,7 @@ filtered completion is stated before the narrowed results.
 
 The shared presentation contract removes the previous positional state and paints exactly one
 current label, hidden message, completion state or unavailable message at
-`src/js/views/shared/catalog-presentation.js:381-444`. Only the visible current list receives
+`src/js/views/shared/catalog-presentation.js:378-441`. Only the visible current list receives
 `aria-current="step"`. The controller injects live state and current-view knowledge at
 `src/js/main.js:4779-4834`, while the existing Store-driven render path calls the position-only
 refresh at `src/js/main.js:3715-3750`. That refresh leaves cards, controls, focus and scroll

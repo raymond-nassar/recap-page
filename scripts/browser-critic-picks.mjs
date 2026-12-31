@@ -282,8 +282,8 @@ export const essentialSpotlights = {
     })));
     for (const entry of affected) {
       const card = cards.find((candidate) => candidate.id === entry.id);
-      t.check(`${entry.id}: actual card leaves the description to Preview`,
-        card && !card.description, JSON.stringify(card));
+      t.check(`${entry.id}: actual card shows the complete story`,
+        card && card.description === entry.description, JSON.stringify(card));
       if (ids.includes(entry.id)) t.check(`${entry.id}: actual card is a Critic's pick`,
         card?.credit === "Critic's pick", JSON.stringify(card));
     }

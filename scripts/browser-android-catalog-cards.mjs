@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { labelledName, labelWords, shownName } from '../src/js/lib/accname.js';
 import {
-  catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
+  catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, groupCatalog,
   modernTimelineEntries, modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
   shelfLists, sortSpotlightStories, sourceLabel, titleMatchesFirst, sourceLink, storyYear,
 } from '../src/js/lib/catalog.js';
@@ -971,9 +971,9 @@ export async function catalogCardReadability({
       && item.preview?.key === item.story && item.preview.name === previewName, `${name}: real complete card exists`);
     check(item.android === !profile.desktop && item.body === (profile.desktop ? 14 : 16 * scale)
       && item.theme === profile.theme, `${name}: actual entry, theme and text-token scale`);
-    check(item.title === title && (!desc || desc.text === firstSentence(list.description))
+    check(item.title === title && (desc?.text ?? '') === (list.description ?? '')
       && meta.text === `${list.count} comic${list.count === 1 ? '' : 's'}`,
-    `${name}: exact title, any exclusion notice and count retained`);
+    `${name}: exact title, full story and count retained`);
     if (list.id === 'fall-of-the-hulks') {
       check(desc?.text.includes('MODOK one-shot is not included'), `${name}: omitted comic is disclosed before Add`);
     }
@@ -997,7 +997,7 @@ export async function catalogCardReadability({
       const timeline = item.nodes.length > 0;
       check(item.card.width >= profile.width - 32 - (timeline ? 32 : 0) - 1,
         `${name}: AC02 only one timeline inset (${item.card.width})`);
-      check(meta.bounds.top >= Math.max(item.art.bottom, item.titleBox.bottom) - 1,
+      check((desc ?? meta).bounds.top >= Math.max(item.art.bottom, item.titleBox.bottom) - 1,
         `${name}: prose starts below artwork/title`);
       check(Math.abs(item.art.top - item.titleBox.top) <= 1
         || (item.titleBox.top >= item.art.bottom - 1 && Math.abs(item.titleBox.width - item.content.width) <= 1),
@@ -1046,7 +1046,8 @@ export async function catalogCardReadability({
     evidence.push({ ...item, ax });
   }
   if (profile.id === 'M02') {
-    check(!await page.$(`${primary} .catalog-card-desc`), `${prefix}: ordinary summaries stay in Preview`);
+    check(await page.$eval(`${primary} .catalog-card-desc`, (node) => node.checkVisibility()),
+      `${prefix}: the story is visible without opening Preview`);
   }
   if (profile.id === 'M11') {
     const expected = timelineYearShape(catalog);
