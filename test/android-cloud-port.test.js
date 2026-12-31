@@ -147,6 +147,6 @@ test('the page has one cloud transport, the Windows host unless an app installed
   const main = readFileSync(new URL('../src/js/main.js', import.meta.url), 'utf8');
   assert.match(main, /transport: cloudTransport\(\),/);
   const app = readFileSync(new URL('../packaging/android/web/app.js', import.meta.url), 'utf8');
-  assert.ok(app.indexOf("from './cloud.js'") >= 0 && app.indexOf("from './cloud.js'") < app.indexOf("from '../js/main.js'"),
+  assert.match(app, /import \{ cloudPort \} from '\.\/cloud\.js';[\s\S]*await import\('\.\.\/js\/main\.js'\)/,
     'the Android transport is installed before the page module that reads it is evaluated');
 });

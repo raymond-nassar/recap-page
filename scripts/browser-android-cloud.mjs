@@ -88,7 +88,7 @@ function fixtureAccount({ offerGoogle = false } = {}) {
   };
 }
 
-async function openPage(origin, account) {
+async function openPage(origin, account, { delayStartup = false } = {}) {
   const context = await browser.createBrowserContext();
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
@@ -103,10 +103,21 @@ async function openPage(origin, account) {
     return { status: 200, body: account.handle(message.op, message.body ? JSON.parse(message.body) : {}) };
   });
   await page.setRequestInterception(true);
-  page.on('request', (request) => (new URL(request.url()).origin === origin ? request.continue() : request.respond({
-    status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' },
-    body: JSON.stringify({ status: 'ok', items: [], data: [] }),
-  })));
+  const delayedMain = delayStartup
+    ? `await globalThis.__androidStartupGate;\n${await readFile(join(root, 'js', 'main.js'), 'utf8')}`
+    : null;
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (url.origin === origin) {
+      return delayedMain !== null && url.pathname === '/js/main.js'
+        ? request.respond({ status: 200, contentType: 'text/javascript', body: delayedMain })
+        : request.continue();
+    }
+    return request.respond({
+      status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' },
+      body: JSON.stringify({ status: 'ok', items: [], data: [] }),
+    });
+  });
   const listId = 'android-cloud-fixture';
   let state = createList(createEmptyState(), { id: listId, name: 'Android cloud fixture' });
   state = addIssuesToList(state, listId, [{
@@ -114,23 +125,28 @@ async function openPage(origin, account) {
     seriesName: 'Fixture series (2005)', onSale: '2005-01-01',
     creators: [], digitalId: 710101, hydrated: true, source: 'manual',
   }]).state;
-  await page.evaluateOnNewDocument((saved) => {
+  await page.evaluateOnNewDocument((saved, delayStartup) => {
     if (!localStorage.getItem('mrt.state.v2')) localStorage.setItem('mrt.state.v2', JSON.stringify(saved));
     localStorage.setItem('mrt.settings', JSON.stringify({ covers: false }));
+    let finishStartup;
+    if (delayStartup) globalThis.__androidStartupGate = new Promise((resolve) => { finishStartup = resolve; });
     window.addEventListener('load', () => {
       const channel = new MessageChannel();
       channel.port1.onmessage = async (event) => {
         const message = JSON.parse(event.data);
         if (message.kind === 'save') {
-          channel.port1.postMessage(JSON.stringify({ v: 1, kind: 'save-result', id: message.id, status: 'saved' }));
+          channel.port1.postMessage(JSON.stringify({
+            v: 1, kind: 'save-result', id: message.id, status: delayStartup ? 'cancelled' : 'saved',
+          }));
         } else if (message.kind === 'cloud') {
           const answer = await window.__androidCloud(event.data);
           channel.port1.postMessage(JSON.stringify({ v: 1, kind: 'cloud-result', id: message.id, ...answer }));
         }
       };
       window.dispatchEvent(new MessageEvent('message', { data: 'recap:connect:v1', origin: '', source: null, ports: [channel.port2] }));
-    });
-  }, { writeToken: 'android-cloud-fixture', ...exportBackup(state) });
+      finishStartup?.();
+    }, { once: true });
+  }, { writeToken: 'android-cloud-fixture', ...exportBackup(state) }, delayStartup);
   return { page, context, errors, wire };
 }
 
@@ -175,6 +191,24 @@ try {
   await new Promise((done) => server.listen(0, '127.0.0.1', done));
   const origin = `http://127.0.0.1:${server.address().port}`;
   browser = await puppeteer.launch({ executablePath: edge, headless: true, args: ['--no-first-run', '--no-default-browser-check'] });
+
+  // MainActivity offers the port once. Keep shared startup pending until after that offer.
+  {
+    const { page, context, errors, wire } = await openPage(origin, fixtureAccount(), { delayStartup: true });
+    await page.goto(`${origin}/#/data`);
+    await page.waitForSelector('#view-data:not([hidden])');
+    await page.waitForFunction(() => !document.querySelector('#cloud-backup').hidden, { timeout: 5000 })
+      .catch((error) => { throw new Error('OneDrive status did not reach the page after a delayed start.', { cause: error }); });
+    check(wire.some((raw) => WIRE.test(raw) && JSON.parse(raw).op === 'status'),
+      'OneDrive status uses the original native port after delayed startup');
+    await press(page, '#btn-export-json');
+    await page.waitForFunction(() => document.querySelector('#android-report')?.textContent
+      === 'Download cancelled. Your saved reading data is unchanged.');
+    check(await page.$eval('#android-report', (node) => !node.hidden),
+      'the same port returns Android file picker cancellation to the page');
+    assert.deepEqual(errors, []);
+    await context.close();
+  }
 
   // Dormant: the app as every build is until the release turns cloud backup on.
   {

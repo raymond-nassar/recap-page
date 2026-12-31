@@ -1,6 +1,4 @@
-// First, so the page module finds the Android cloud backup transport when it is evaluated.
 import { cloudPort } from './cloud.js';
-import { arrivalHeading, boot, closeHomeUpdatesPanel } from '../js/main.js';
 import { setDownloadHandler } from '../js/lib/download.js';
 import { createAndroidBackHandler, createAndroidBridge } from './bridge.js';
 import { wireMobileUi } from './mobile-ui.js';
@@ -13,6 +11,7 @@ report.setAttribute('aria-live', 'polite');
 report.hidden = true;
 document.querySelector('.wrap').prepend(report);
 
+let handleBack = () => false;
 const bridge = createAndroidBridge({
   host: window,
   report(message) {
@@ -20,15 +19,18 @@ const bridge = createAndroidBridge({
     report.textContent = message;
     report.scrollIntoView({ block: 'nearest' });
   },
-  handleBack: createAndroidBackHandler({
-    document,
-    isNarrow: () => window.matchMedia('(max-width: 880px)').matches,
-    closeHomeUpdates: closeHomeUpdatesPanel,
-  }),
+  handleBack: () => handleBack(),
   cloud: cloudPort,
 });
 
 setDownloadHandler(bridge.save);
+// Android offers the port once. Start listening before the shared module waits for saved details.
+const { arrivalHeading, boot, closeHomeUpdatesPanel } = await import('../js/main.js');
+handleBack = createAndroidBackHandler({
+  document,
+  isNarrow: () => window.matchMedia('(max-width: 880px)').matches,
+  closeHomeUpdates: closeHomeUpdatesPanel,
+});
 // The APK already contains the offline shell. A service worker could retain files from an older APK.
 // So no worker ever controls this page, and Preview's offline copy could only say it was unavailable:
 // measured at 360 by 800, every curated list's Preview held a disabled "Offline preparation
