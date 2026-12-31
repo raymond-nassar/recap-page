@@ -5,7 +5,7 @@ import { mkdtemp, mkdir, writeFile, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { assertExportRun, assertInvocation, assertProtection, assertRunHistory } from '../scripts/ios-release.mjs';
+import { assertExportRun, assertInvocation, assertProtection, assertRunHistory, historyCandidates, neverStarted } from '../scripts/ios-release.mjs';
 
 // The iOS workflow builds and tests unsigned Simulator builds on every pull request. What makes it
 // safe and useful is cheap to lose in a one-line edit: no path filter, no secret, no signing, a
@@ -1234,6 +1234,58 @@ test('TestFlight refuses replayed export/upload attempts and uploading older all
   assert.throws(() => assertRunHistory([{ id: 122, display_title: 'iOS upload build 2' }], upload, 2), /already attempted/);
   assert.throws(() => assertRunHistory([{ id: 124, display_title: 'iOS upload build 3' }], upload, 2), /newer build/);
   assertRunHistory([{ id: 122, display_title: 'iOS upload build 2' }], upload, 3);
+});
+
+test('TestFlight frees a number only when GitHub records that the earlier deliver job never got a runner', () => {
+  // Shapes copied from GitHub's job records: run 52850279237 (export build 26, never started) and
+  // run 48413220509 (export build 19, which started and failed).
+  const env = { GITHUB_RUN_ID: '200', IOS_MODE: 'export' };
+  const run = { id: 52850279237, display_title: 'iOS export build 26', status: 'completed',
+    conclusion: 'failure', run_attempt: 1 };
+  const preflightJob = { run_id: run.id, run_attempt: 1, name: 'preflight', status: 'completed',
+    conclusion: 'success', runner_id: 1000030189, runner_name: 'GitHub Actions 1000030189', steps: new Array(7).fill({}) };
+  const deliver = { run_id: run.id, run_attempt: 1, name: 'deliver', status: 'completed',
+    conclusion: 'cancelled', runner_id: 0, runner_name: '', steps: [] };
+  const record = (...jobs) => ({ total_count: jobs.length, jobs });
+  const never = record(preflightJob, deliver);
+  assert.equal(neverStarted(run, never), true);
+  assert.equal(neverStarted(run, record(preflightJob, { ...deliver, conclusion: 'skipped' })), true);
+  assertRunHistory([run], env, 26, new Map([[run.id, never]]));
+  const started = record(preflightJob, { ...deliver, conclusion: 'failure', runner_id: 1000027551,
+    runner_name: 'GitHub Actions 1000027551', steps: new Array(15).fill({}) });
+  for (const [label, candidate, jobs] of [
+    ['no job record', run, undefined],
+    ['started and failed', run, started],
+    ['runner only', run, record(preflightJob, { ...deliver, runner_id: 5 })],
+    ['runner name only', run, record(preflightJob, { ...deliver, runner_name: 'GitHub Actions 5' })],
+    ['a step ran', run, record(preflightJob, { ...deliver, steps: [{ name: 'Set up job' }] })],
+    ['steps unreadable', run, record(preflightJob, { ...deliver, steps: undefined })],
+    ['still queued', { ...run, status: 'queued', conclusion: null }, never],
+    ['waiting for approval', run, record(preflightJob, { ...deliver, status: 'waiting', conclusion: null })],
+    ['rejected or failed', run, record(preflightJob, { ...deliver, conclusion: 'failure' })],
+    ['rerun', { ...run, run_attempt: 2 }, never],
+    ['rerun job', run, record(preflightJob, { ...deliver, run_attempt: 2 })],
+    ['another run', run, record(preflightJob, { ...deliver, run_id: 1 })],
+    ['incomplete record', run, { total_count: 3, jobs: never.jobs }],
+    ['no deliver job', run, record(preflightJob)],
+    ['two deliver jobs', run, record(preflightJob, deliver, deliver)],
+    ['run says success', { ...run, conclusion: 'success' }, never],
+    ['runner fields omitted', run, record(preflightJob, (({ runner_id: _runnerId, runner_name: _runnerName, ...rest }) => rest)(deliver))],
+    ['deliver only', run, record(deliver)],
+    ['unknown extra job', run, record(preflightJob, deliver, { ...deliver, name: 'other' })],
+  ]) {
+    assert.equal(neverStarted(candidate, jobs), false, label);
+    assert.throws(() => assertRunHistory([candidate], env, 26, new Map([[run.id, jobs]])), /already attempted/, label);
+  }
+  const upload = { GITHUB_RUN_ID: '200', IOS_MODE: 'upload' };
+  const newer = { ...run, id: 52837365752, display_title: 'iOS upload build 25' };
+  const newerJobs = record({ ...preflightJob, run_id: newer.id }, { ...deliver, run_id: newer.id });
+  assertRunHistory([newer], upload, 24, new Map([[newer.id, newerJobs]]));
+  assert.throws(() => assertRunHistory([newer], upload, 24), /newer build/);
+  assert.deepEqual(historyCandidates([run, newer, { id: 200, display_title: 'iOS upload build 25' },
+    { id: 3, display_title: 'iOS upload build 23' }, { id: 4, display_title: 'iOS export build 25' }], upload, 24)
+    .map((item) => item.id), [newer.id]);
+  assert.match(deliverySource, /for \(const run of historyCandidates\(runs, env, entry\.buildNumber\)\) \{\s+jobsByRun\.set\(run\.id, await github\(`actions\/runs\/\$\{run\.id\}\/jobs\?filter=all&per_page=100`\)\);\s+\}\s+assertRunHistory\(runs, env, entry\.buildNumber, jobsByRun\);/);
 });
 
 test('TestFlight packet selection requires the same build from a successful manual main export of this workflow', () => {

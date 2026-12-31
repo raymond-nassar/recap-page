@@ -552,13 +552,23 @@ same build number and the successful export run ID. Review and approve that depl
 It fetches that run's packet and checks its name, size, hash and source against the current merged
 seal before invoking Apple's altool. No signing or rebuilding happens during upload.
 
-Never rerun either mode or dispatch it twice for the same number. Even failed or uncertain
-attempts block another attempt in that mode. Investigate Apple processing before deciding what
-happened; a failed export consumes its number, and a failed or uncertain upload is not retried
-automatically. Use a fresh reservation for a new build. Upload in allocation order and check
-App Store Connect before approving, especially after an uncertain result. An export whose deliver
-job GitHub canceled before any runner started consumes its number too: build 6 was never signed,
-so build 7 was reserved (#1114).
+Never rerun either mode. Even failed or uncertain attempts block another attempt in that mode.
+Investigate Apple processing before deciding what happened; a failed export consumes its number,
+and a failed or uncertain upload is not retried automatically. Use a fresh reservation for a new
+build. Upload in allocation order and check App Store Connect before approving, especially after
+an uncertain result.
+
+The one exception is a run that provably never started. When GitHub has no free Mac it cancels
+the queued **deliver** job, the only job holding the Apple secrets, with the annotation "The job
+was not acquired by Runner of type hosted even after multiple attempts". Preflight reads GitHub's
+job record for every earlier run of that number and mode, and for every newer upload. It sets a
+run aside only when the run failed or was canceled on its first attempt, its record lists just
+the preflight and deliver jobs, and deliver ended canceled or skipped with no runner and no steps.
+That number is then free for a **new** dispatch in the same mode, with its own approval. A run
+that is queued, waiting for approval, rerun, unreadable, or whose deliver job reached a runner
+still blocks. A second export still cannot replace a merged seal, so only one signed IPA can ever
+be uploaded for a number. The exports of builds 6, 22, 24 and 26 and the uploads of builds 23 and
+25 all have this record; build 6 had been replaced by build 7 under the earlier rule (#1114).
 
 After Apple finishes processing, resolve any compliance questions yourself, add the build to
 your internal group, and install it through TestFlight on the iPad. A successful upload is not
