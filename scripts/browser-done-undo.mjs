@@ -8,6 +8,7 @@
 // All run on the ephemeral port like every scenario not listed for the app origin.
 import { createEmptyState, createList, addIssuesToList, exportBackup } from '../src/js/lib/model.js';
 import { DONE_RESULT_MS } from '../src/js/views/reading.js';
+import { LIST_HISTORY_KEY } from '../src/js/lib/listHistory.js';
 
 const KEY = 'mrt.state.v2';
 const ids = [829101, 829102, 829103, 829104];
@@ -286,6 +287,22 @@ export const doneUndo = {
       narrow.result?.visible && narrow.result.box.left >= 0 && narrow.result.box.right <= 390
       && narrow.result.button.box.height >= 44 && narrow.overflow <= 0
       && narrow.done.top === narrowStart.done.top, JSON.stringify({ narrowStart: narrowStart.done, narrow }));
+    const shared = createList(fixture(), { id: 'short', name: 'Shared comic', itemIds: [ids[1]] });
+    await page.evaluate((key, value) => localStorage.setItem(key, JSON.stringify(value)), KEY, exportBackup(shared));
+    await page.goto(`${page.__origin}/#/read/undo`);
+    await page.reload();
+    await full(page);
+    await click(page, row(ids[1], 'read'));
+    const completed = (key, expected) => Boolean(JSON.parse(localStorage.getItem(key))?.records
+      .some((entry) => entry.listId === 'short' && entry.completedAt)) === expected;
+    await page.waitForFunction(completed, {}, LIST_HISTORY_KEY, true);
+    const sharedUndo = (await observe(page)).result?.button?.text === 'Undo';
+    t.check('a row read offers Undo when only another list finishes', sharedUndo);
+    if (sharedUndo) {
+      await click(page, '#done-result button');
+      await page.waitForFunction(completed, {}, LIST_HISTORY_KEY, false);
+      t.check('Undo reopens the other list and removes the shared mark', !Object.hasOwn((await saved(page)).read, ids[1]));
+    }
     t.check('the journey raises no page errors', errors.length === 0, errors.join(' / '));
   },
 };

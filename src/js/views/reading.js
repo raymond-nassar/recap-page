@@ -1503,7 +1503,7 @@ export function createReadingView({
     if (!ok) return;
     const transition = recordDirectProgressSave({ wasRead, state, issueId: item.issueId });
     const finish = !wasRead && finishRead(before, state, item.issueId);
-    const undo = finish && isCurrent() && finish.includes(activeListId())
+    const undo = finish && isCurrent()
       ? offerDoneUndo(item, 'hero', activeListId(), true, null, '', finish) : '';
     const milestone = readMilestones(before, state, activeListId(), item.issueId);
     const reached = milestone.list ? ' That is the whole order finished.'
@@ -2124,7 +2124,8 @@ export function createReadingView({
           return;
         }
       }
-      const message = `Marked ${result.title} unread. It is up next again.`;
+      const next = queuedIssueIds(state, result.context.listId)[0] === result.issueId;
+      const message = `Marked ${result.title} unread.${next ? ' It is up next again.' : ''}`;
       Object.assign(result, { offered: false, context: doneContext(result.context.listId, result.issueId, getState(), result.surface) });
       paintDoneResult(result, message, 'ok');
       focusDoneLanding(result.surface);

@@ -2348,8 +2348,9 @@ test('largest-text data headings wrap and overflow diagnostics identify heading 
   assert.match(tests, /XCTAssertLessThanOrEqual\(.*?themeSelect\["scrollWidth"\].*?themeSelect\["clientWidth"\]/s);
   assert.match(tests, /text:\s*heading\.textContent\.trim\(\)/);
   assert.match(tests, /textContent\.trim\(\)\.replace\(\/\\\\s\+\/g,\s*' '\)\.slice\(0,\s*100\)/);
-  assert.match(tests, /XCTAssertEqual\(personalization\["overflowWrap"\] as\? String,\s*"anywhere"/);
-  assert.match(tests, /XCTAssertLessThanOrEqual\(.*?personalization\["scrollWidth"\].*?personalization\["clientWidth"\]/s);
+  assert.match(tests, /headings\.first \{ \$0\["text"\] as\? String == "Preferences" \}/);
+  assert.match(tests, /XCTAssertEqual\(preferences\["overflowWrap"\] as\? String,\s*"anywhere"/);
+  assert.match(tests, /XCTAssertLessThanOrEqual\(.*?preferences\["scrollWidth"\].*?preferences\["clientWidth"\]/s);
   assert.match(tests, /dataCardDiagnostics/);
   assert.match(tests, /widestDescendants/);
   assert.match(tests, /overflowingDescendants/);

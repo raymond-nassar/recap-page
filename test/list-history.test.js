@@ -150,6 +150,26 @@ test('a final shared read finishes both underlying lists once and Undo keeps fee
   assert.deepEqual(h.history.getRecord(before, 'c'), earlier);
 });
 
+test('queued final reads accept earlier local finishes but not another tab’s history', async () => {
+  for (const external of [false, true]) {
+    const h = harness({ readerRaw: readerValue(markRead(seedState(), 4, true)) });
+    const finish = (id) => {
+      const before = h.reader.state;
+      const after = h.reader.update((state) => markRead(state, id, true));
+      return h.history.finishRead(before, after, [id]);
+    };
+    const first = finish(2);
+    const second = finish(3);
+    if (external) {
+      h.storage.map.set(LIST_HISTORY_KEY, historyValue([recordFor(h.reader.state, 'a')]));
+      h.history.load();
+    }
+    assert.equal((await first.saved).ok, !external);
+    assert.equal((await second.saved).ok, !external);
+    assert.deepEqual(h.history.completedIds(h.reader.state).sort(), external ? ['a'] : ['a', 'b']);
+  }
+});
+
 test('a pending final mark can be undone, and a later deliberate finish cannot be undone by its receipt', async () => {
   const h = harness();
   const mark = () => {

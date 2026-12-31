@@ -2316,13 +2316,13 @@ final class PresentationUITests: XCTestCase {
                 if category == .accessibilityExtraExtraExtraLarge {
                     let data = try XCTUnwrap(screens.first { $0["view"] as? String == "view-data" })
                     let headings = try XCTUnwrap(data["dataSectionHeadings"] as? [[String: Any]])
-                    let personalization = try XCTUnwrap(
-                        headings.first { $0["text"] as? String == "Personalization" })
-                    XCTAssertEqual(personalization["overflowWrap"] as? String, "anywhere")
+                    let preferences = try XCTUnwrap(
+                        headings.first { $0["text"] as? String == "Preferences" })
+                    XCTAssertEqual(preferences["overflowWrap"] as? String, "anywhere")
                     XCTAssertLessThanOrEqual(
-                        try XCTUnwrap(personalization["scrollWidth"] as? Int),
-                        try XCTUnwrap(personalization["clientWidth"] as? Int),
-                        "the Personalization heading wraps within its section")
+                        try XCTUnwrap(preferences["scrollWidth"] as? Int),
+                        try XCTUnwrap(preferences["clientWidth"] as? Int),
+                        "the Preferences heading wraps within its section")
                     let themeSelect = try XCTUnwrap(data["themeSelect"] as? [String: Any])
                     XCTAssertEqual(themeSelect["whiteSpace"] as? String, "normal")
                     XCTAssertLessThanOrEqual(

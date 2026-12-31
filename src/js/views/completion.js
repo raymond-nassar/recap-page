@@ -412,7 +412,7 @@ export function createCompletionView({
     nodes.status.textContent = !history.known ? history.lastError || 'Completion history is unavailable.'
       : history.writeUnavailable || history.lastError || '';
     nodes.status.hidden = !nodes.status.textContent;
-    nodes.complete.hidden = completed || focused;
+    nodes.complete.hidden = completed || (focused && read < total);
     nodes.reopen.hidden = !completed;
     nodes.ratings.hidden = !completed;
     nodes.feedbackGuide.hidden = !completed;

@@ -2036,7 +2036,7 @@
   },
   "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1495-1516|0": {
     "anchor": "src/js/views/reading.js:1495-1516",
-    "fp": "959094936b8746f2",
+    "fp": "c8a871aada6783b3",
     "head": "function toggleSavedRead(item, stillCurrent = () => true) {"
   },
   "docs/ARCHITECTURE_REFERENCE.md|marking-one-issue-read|src/js/views/reading.js:1862-1878|0": {
@@ -2264,8 +2264,8 @@
     "fp": "ac32d3d991d78be7",
     "head": "try { this.markOwn(`active:${record.id}`); }"
   },
-  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-list-history-v1|src/js/lib/listHistory.js:378-412|0": {
-    "anchor": "src/js/lib/listHistory.js:378-412",
+  "docs/ARCHITECTURE_REFERENCE.md|where-a-reader-s-data-lives#mrt-list-history-v1|src/js/lib/listHistory.js:379-413|0": {
+    "anchor": "src/js/lib/listHistory.js:379-413",
     "fp": "fa3350dfb076e565",
     "head": "saveRecords(records) {"
   },

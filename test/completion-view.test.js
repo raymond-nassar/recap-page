@@ -963,6 +963,19 @@ test('the wrap-up distinguishes current read counts from a recorded finish', asy
   assert.equal(JSON.stringify(h.state), before, 'drawing it writes nothing');
 });
 
+test('focused lists offer manual completion only once the tie-ins are read too', async () => {
+  const h = fixture();
+  const core = [4216, 4313, 4468, 4786, 5075, 5227, 5793];
+  Object.assign(h.state.lists.a, { catalogId: 'civil-war', itemIds: [...core, 2], mainEventOnly: true });
+  for (const id of core) h.state = markRead(h.state, id, true);
+  await h.view.render();
+  assert.equal(h.nodes.complete.hidden, true);
+  h.state = markRead(h.state, 2, true);
+  await h.view.render();
+  assert.equal(h.nodes.complete.hidden, false);
+  assert.ok(h.nodes.listActions.children.includes(h.nodes.complete));
+});
+
 test('Mark as completed stays in options except when the only remaining comics are skipped', async () => {
   const h = fixture();
   const home = () => ['listActions', 'wrapupActions', 'deferredActions']

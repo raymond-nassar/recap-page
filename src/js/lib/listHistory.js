@@ -143,6 +143,7 @@ export class ListHistoryStore {
     this.onChange = onChange;
     this.records = new Map();
     this.automatic = new Map();
+    this.finishBatch = null;
     this.seenRaw = undefined;
     this.known = false;
     this.blocked = false;
@@ -471,7 +472,12 @@ export class ListHistoryStore {
     if (state !== reader.state || !reader.lastUpdateOk || before === state) return null;
     const targets = this.finishingLists(before, ids.filter((id) => isRead(state, id)));
     if (!targets.length) return null;
-    const expected = this.seenRaw;
+    // Reads queued on the same history share a baseline. Only a verified local
+    // finish advances it, never a storage event, restore or manual change.
+    if (!this.finishBatch || this.finishBatch.expected !== this.seenRaw) {
+      this.finishBatch = { expected: this.seenRaw };
+    }
+    const batch = this.finishBatch;
     const lists = targets.map((id) => before.lists[id]);
     const receipt = {
       includes: (id) => targets.includes(id), count: targets.length, token: Symbol(), cancelled: false,
@@ -480,7 +486,7 @@ export class ListHistoryStore {
     const changed = () => this.fail('Reading data changed before list completion could be confirmed. Review your lists.');
     receipt.saved = this.runLocked(() => {
       if (receipt.cancelled) return { ok: true, cancelled: true };
-      const fresh = this.checkFresh(expected);
+      const fresh = this.checkFresh(batch.expected);
       if (!fresh.ok) return fresh;
       const next = new Map(this.records);
       const completedAt = this.clock();
@@ -501,6 +507,7 @@ export class ListHistoryStore {
       if (!result.ok) return this.fail(result.uncertain
         ? 'List completion could not be confirmed. Reopen the app and check your lists before trying again.'
         : 'Couldn’t save list completion. Try Mark as completed in Reading List options.');
+      batch.expected = this.seenRaw;
       receipt.applied = true;
       for (const key of receipt.keys) this.automatic.set(key, receipt.token);
       return result;
