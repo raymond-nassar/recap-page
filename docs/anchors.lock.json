@@ -1624,39 +1624,39 @@
     "fp": "b0a4750ea6767f95",
     "head": "If any failure occurs at or after draft upload, do not rerun the workflow. Inspect Partner Center"
   },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:193-199|0": {
-    "anchor": "docs/RELEASING.md:193-199",
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:100-103|0": {
+    "anchor": "docs/RELEASING.md:100-103",
+    "fp": "0b24286fc02a7373",
+    "head": "Upload and track promotion need separate owner approval. First recheck the latest sealed ledger,"
+  },
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:100-103|1": {
+    "anchor": "docs/RELEASING.md:100-103",
+    "fp": "0b24286fc02a7373",
+    "head": "Upload and track promotion need separate owner approval. First recheck the latest sealed ledger,"
+  },
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:194-200|0": {
+    "anchor": "docs/RELEASING.md:194-200",
     "fp": "32d6e59ef7c50726",
     "head": "**Microsoft Store release is manual-only from the default branch.** GitHub releases, Android tags,"
   },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:206-216|0": {
-    "anchor": "docs/RELEASING.md:206-216",
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:207-217|0": {
+    "anchor": "docs/RELEASING.md:207-217",
     "fp": "0209fd221c84d800",
     "head": "merge; a new manual workflow cannot be dispatched until it exists on the default branch."
   },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:327-334|0": {
-    "anchor": "docs/RELEASING.md:327-334",
+  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:328-335|0": {
+    "anchor": "docs/RELEASING.md:328-335",
     "fp": "7e540905343d132c",
     "head": "Upload mode downloads the packet from the selected successful export run of this workflow on"
-  },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:99-102|0": {
-    "anchor": "docs/RELEASING.md:99-102",
-    "fp": "0b24286fc02a7373",
-    "head": "Upload and track promotion need separate owner approval. First recheck the latest sealed ledger,"
-  },
-  ".github/skills/prepare-release/SKILL.md|preparation-boundary|docs/RELEASING.md:99-102|1": {
-    "anchor": "docs/RELEASING.md:99-102",
-    "fp": "0b24286fc02a7373",
-    "head": "Upload and track promotion need separate owner approval. First recheck the latest sealed ledger,"
   },
   ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#android-build-allocation-or-candidate|docs/ANDROID.md:236-243|0": {
     "anchor": "docs/ANDROID.md:236-243",
     "fp": "d0f6e1e0e12e6c93",
     "head": "## Protected App Bundle candidates"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#android-build-allocation-or-candidate|docs/RELEASING.md:35-60|0": {
-    "anchor": "docs/RELEASING.md:35-60",
-    "fp": "f5f6622be72db352",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#android-build-allocation-or-candidate|docs/RELEASING.md:35-61|0": {
+    "anchor": "docs/RELEASING.md:35-61",
+    "fp": "dd4d1d945873238e",
     "head": "## Android allocation and exact-artifact contract"
   },
   ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#google-play-testing-or-promotion|docs/GOOGLE_PLAY_PUBLISHING.md:1-20|0": {
@@ -1669,8 +1669,8 @@
     "fp": "7a6c30b483abd6cf",
     "head": "## Normal release operations"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#google-play-testing-or-promotion|docs/RELEASING.md:206-216|0": {
-    "anchor": "docs/RELEASING.md:206-216",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#google-play-testing-or-promotion|docs/RELEASING.md:207-217|0": {
+    "anchor": "docs/RELEASING.md:207-217",
     "fp": "0209fd221c84d800",
     "head": "merge; a new manual workflow cannot be dispatched until it exists on the default branch."
   },
@@ -1684,8 +1684,8 @@
     "fp": "a322b4ff173a8e81",
     "head": "### Each build: reserve, export, seal, upload"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/RELEASING.md:274-303|0": {
-    "anchor": "docs/RELEASING.md:274-303",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#ios-build-allocation-testflight-export-or-upload|docs/RELEASING.md:275-304|0": {
+    "anchor": "docs/RELEASING.md:275-304",
     "fp": "64c3e298c8b52c3c",
     "head": "## iOS allocation and exact-artifact contract"
   },
@@ -1699,8 +1699,8 @@
     "fp": "69ee19f753078b7e",
     "head": "## Live-review stop points"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#microsoft-store-handoff-submission-or-live-revie|docs/RELEASING.md:191-199|0": {
-    "anchor": "docs/RELEASING.md:191-199",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work#microsoft-store-handoff-submission-or-live-revie|docs/RELEASING.md:192-200|0": {
+    "anchor": "docs/RELEASING.md:192-200",
     "fp": "8a62df7c6c617d75",
     "head": "## Independent publication gates"
   },
@@ -1709,8 +1709,8 @@
     "fp": "ef88d42bea1c0f8d",
     "head": "## Build controlled proof packages"
   },
-  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work|docs/RELEASING.md:242-255|0": {
-    "anchor": "docs/RELEASING.md:242-255",
+  ".github/skills/prepare-release/SKILL.md|route-platform-specific-work|docs/RELEASING.md:243-256|0": {
+    "anchor": "docs/RELEASING.md:243-256",
     "fp": "f608e6624cff2139",
     "head": "## Delivered release matrix"
   },

@@ -286,7 +286,11 @@ or Candidate dispatch. Candidate is allowed only through that workflow on `main`
 another caller. The normal inputs are `mode=Candidate`, `version_code`, `play_high_water` and
 `play_evidence`. The code must name an unsealed reservation, the high-water must be a genuine
 observed lower Play code, and the evidence must be its public repository issue-comment reference.
-It does not allocate a code or choose a product version.
+It does not allocate a code or choose a product version. A code with an earlier Candidate dispatch
+is refused, even a failed one, unless GitHub's job record for that run shows its first attempt
+failed or was canceled and the signing job ended canceled or skipped with no runner and no steps.
+That record proves the upload key never reached a machine. Never rerun a Candidate; start a new
+dispatch, which needs its own approval.
 
 The executing revision's reviewed ledger determines the application source. Optional `source_sha`
 and `ledger_sha` are checked compatibility pins, not overrides; an omitted ledger pin uses that

@@ -36,8 +36,9 @@ patch, not the reserved fourth component. Windows has no independent version cou
 
 Use `packaging/android/version-codes.json` as the one append-only code ledger for all Android tracks.
 Prototype betas retired codes through `3000002`. Reserve from `3000003`, advance by one and stop
-at Play's `2100000000` limit. Abandoned reservations stay consumed. Never allocate codes from
-product version, time, workflow run number or track.
+at Play's `2100000000` limit. Abandoned reservations stay consumed, and so does any code with an
+earlier Candidate dispatch, except one whose signing job GitHub records as never given a runner.
+Never allocate codes from product version, time, workflow run number or track.
 
 Reserve against a full immutable commit already on main:
 

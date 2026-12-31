@@ -9,7 +9,7 @@ import { syncBuiltinESMExports } from 'node:module';
 import {
   ENVIRONMENT, OFFICIAL_ID, PROTOTYPE_ID, REPOSITORY, PACKET, digest,
   validateInvocation, resolveCandidateInput, resolveNativeMode, executionContext, protectionPolicy, requireApproval, eligibleReservation,
-  requireUnusedCode, requireSourceAncestry, sourceCommand, checkRecord, assertFiles, checkAssets, noNative,
+  requireUnusedCode, candidateNeverStarted, CANDIDATE_JOBS, requireSourceAncestry, sourceCommand, checkRecord, assertFiles, checkAssets, noNative,
   verifyNativeReport, withPrivateDirectory, certificateFingerprint, execute, verifyPolicyResource, verifyDexDefinitions,
 } from '../scripts/android-candidate.mjs';
 import { reserveAndroidBuild, sourceIdentity, artifactRecord, verifyArtifact } from '../scripts/lib/release-identity.mjs';
@@ -234,6 +234,55 @@ test('consumed candidate attempts are rejected and incomplete bounded history ne
   await assert.rejects(requireUnusedCode(async () => { reads += 1; return { total_count: 301, workflow_runs: [] }; },
     '3000003', 123), /bounded read/);
   assert.equal(reads, 3);
+});
+
+test('a Candidate code is freed only when GitHub records that the earlier candidate job never got a runner', async () => {
+  const workflow = await readFile(new URL('../.github/workflows/android-release-candidate.yml', import.meta.url), 'utf8');
+  const lines = workflow.split(/\r?\n/);
+  for (const name of Object.values(CANDIDATE_JOBS)) assert.ok(lines.includes(`    name: ${name}`), name);
+  const producer = await readFile(new URL('../scripts/android-candidate.mjs', import.meta.url), 'utf8');
+  assert.match(producer, /input\.code, context\.runId, \(id\) => github\(`\$\{prefix\}\/actions\/runs\/\$\{id\}\/jobs\?filter=all&per_page=100`\)\);/);
+  const run = { id: 122, status: 'completed', conclusion: 'cancelled', run_attempt: 1,
+    display_title: 'Android Candidate code 3000036 ledger a' };
+  const job = (name, extra) => ({ name, run_id: 122, run_attempt: 1, status: 'completed', ...extra });
+  const preflightJob = job(CANDIDATE_JOBS.preflight, { conclusion: 'success', runner_id: 7, runner_name: 'GitHub Actions 7', steps: [{}] });
+  const rehearsal = job(CANDIDATE_JOBS.rehearsal, { conclusion: 'skipped', runner_id: null, runner_name: null, steps: [] });
+  const candidate = job(CANDIDATE_JOBS.candidate, { conclusion: 'cancelled', runner_id: 0, runner_name: '', steps: [] });
+  const record = (...jobs) => ({ total_count: jobs.length, jobs });
+  const never = record(preflightJob, rehearsal, candidate);
+  const history = (...runs) => async () => ({ total_count: runs.length + 1,
+    workflow_runs: [{ id: 123, display_title: 'Android Candidate code 3000036 ledger b' }, ...runs] });
+  const reader = (jobs) => async (id) => { assert.equal(id, 122); return jobs; };
+
+  assert.equal(candidateNeverStarted(run, never), true);
+  await requireUnusedCode(history(run), '3000036', 123, reader(never));
+  const refusedByPreflight = { ...run, conclusion: 'failure' };
+  const skipped = record({ ...preflightJob, conclusion: 'failure' }, rehearsal,
+    { ...candidate, conclusion: 'skipped', runner_id: null, runner_name: null });
+  await requireUnusedCode(history(refusedByPreflight), '3000036', 123, reader(skipped));
+  await assert.rejects(requireUnusedCode(history(run), '3000036', 123), /earlier dispatch/);
+
+  for (const [label, candidateRun, jobs] of [
+    ['candidate got a runner', run, record(preflightJob, rehearsal, { ...candidate, runner_id: 9, runner_name: 'GitHub Actions 9' })],
+    ['runner id without a name', run, record(preflightJob, rehearsal, { ...candidate, runner_id: 9 })],
+    ['runner name without an id', run, record(preflightJob, rehearsal, { ...candidate, runner_name: 'GitHub Actions 9' })],
+    ['candidate ran a step', run, record(preflightJob, rehearsal, { ...candidate, steps: [{}] })],
+    ['candidate failed', run, record(preflightJob, rehearsal, { ...candidate, conclusion: 'failure' })],
+    ['candidate still waiting', { ...run, status: 'waiting', conclusion: null }, record(preflightJob, rehearsal, { ...candidate, status: 'waiting', conclusion: null })],
+    ['rerun', { ...run, run_attempt: 2 }, never],
+    ['job from a rerun', run, record(preflightJob, rehearsal, { ...candidate, run_attempt: 2 })],
+    ['job from another run', run, record(preflightJob, rehearsal, { ...candidate, run_id: 121 })],
+    ['run says success', { ...run, conclusion: 'success' }, never],
+    ['runner fields omitted', run, record(preflightJob, rehearsal, (({ runner_id: _runnerId, runner_name: _runnerName, ...rest }) => rest)(candidate))],
+    ['incomplete record', run, { total_count: 4, jobs: never.jobs }],
+    ['no candidate job', run, record(preflightJob, rehearsal)],
+    ['two candidate jobs', run, record(preflightJob, candidate, candidate)],
+    ['unknown extra job', run, record(preflightJob, rehearsal, candidate, { ...candidate, name: 'other' })],
+    ['no record', run, undefined],
+  ]) {
+    assert.equal(candidateNeverStarted(candidateRun, jobs), false, label);
+    await assert.rejects(requireUnusedCode(history(candidateRun), '3000036', 123, reader(jobs)), /earlier dispatch/, label);
+  }
 });
 
 test('source-rooted CLI survives different tooling commits and intervening development control', async () => {

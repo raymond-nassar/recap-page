@@ -328,7 +328,30 @@ async function github(path) {
   return response.json();
 }
 
-export async function requireUnusedCode(readPage, code, runId) {
+export const CANDIDATE_JOBS = Object.freeze({
+  preflight: 'Validate source and existing protection without an environment',
+  rehearsal: 'Secret-free same-bundle rehearsal',
+  candidate: 'Build and validate the protected candidate without uploading to Play',
+});
+
+// Only the candidate job holds the upload key, so a run whose candidate job GitHub never gave a
+// runner cannot have signed anything. This is the iOS TestFlight proof (scripts/ios-release.mjs)
+// with this workflow's three job names. All 32 Candidate runs through code 3000035 started, each
+// recording a nonzero runner and 14 steps; a skipped job records a null runner and no steps.
+// Anything else, including a rerun, a job still queued or awaiting approval, or a record that
+// cannot be read in full, stays an attempt.
+export function candidateNeverStarted(run, jobs) {
+  if (run?.status !== 'completed' || run.run_attempt !== 1 || !['failure', 'cancelled'].includes(run.conclusion)
+    || !Array.isArray(jobs?.jobs) || jobs.total_count !== jobs.jobs.length) return false;
+  if (!jobs.jobs.every((job) => job.run_id === run.id && job.run_attempt === 1)
+    || jobs.jobs.map((job) => job.name).sort().join('\n') !== Object.values(CANDIDATE_JOBS).sort().join('\n')) return false;
+  const candidate = jobs.jobs.find((job) => job.name === CANDIDATE_JOBS.candidate);
+  return candidate.status === 'completed' && ['cancelled', 'skipped'].includes(candidate.conclusion)
+    && [0, null].includes(candidate.runner_id) && ['', null].includes(candidate.runner_name)
+    && Array.isArray(candidate.steps) && candidate.steps.length === 0;
+}
+
+export async function requireUnusedCode(readPage, code, runId, readJobs) {
   let currentSeen = false;
   for (let page = 1; page <= 3; page += 1) {
     const result = await readPage(page);
@@ -336,7 +359,8 @@ export async function requireUnusedCode(readPage, code, runId) {
       'candidate attempt history unavailable');
     for (const run of result.workflow_runs) {
       if (run.id === runId) currentSeen = true;
-      requireValue(run.id === runId || !run.display_title?.startsWith(`Android Candidate code ${code} `),
+      if (run.id === runId || !run.display_title?.startsWith(`Android Candidate code ${code} `)) continue;
+      requireValue(candidateNeverStarted(run, readJobs ? await readJobs(run.id) : undefined),
         'this reserved code has an earlier dispatch; allocate a new code, do not retry');
     }
     if (page * 100 >= result.total_count) {
@@ -419,7 +443,7 @@ export async function preflight({ afterApproval = false } = {}) {
         result.policy, context);
     }
     await requireUnusedCode((page) => github(`${prefix}/actions/workflows/${invocation.workflowId}/runs?event=workflow_dispatch&per_page=100&page=${page}`),
-      input.code, context.runId);
+      input.code, context.runId, (id) => github(`${prefix}/actions/runs/${id}/jobs?filter=all&per_page=100`));
   }
   return result;
 }
