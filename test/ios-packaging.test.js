@@ -1334,7 +1334,21 @@ test('iOS presentation checks retain comic-page WebKit accessibility under displ
   assert.match(comic, /app\.terminate\(\)\s*app\.launchEnvironment\.removeValue\(forKey: "RECAP_IOS_SCREENSHOT_SEED"\)\s*app\.launch\(\)[\s\S]*?persistedMarkUnread\.waitForExistence\(timeout: 30\)/);
 });
 
-test('T03 retains ten reviewed positives and accepts only complete passive-text hit-region proofs', () => {
+test('T03 audits the current empty list without exposing hidden progress or obsolete summaries', () => {
+  const open = read('src/index.html').match(/id="btn-chero-open">([^<]+)</)[1];
+  assert.ok(presentationTests.includes(`.containing(.link, identifier: "${open}: iOS presentation fixture")`));
+  for (const [view, label] of [
+    ['home', 'No comics yet.'],
+    ['rated-comics', 'Choose Rate this comic in Comic details.'],
+  ]) {
+    assert.ok(read(`src/js/views/${view}.js`).includes(`'${label}'`));
+    assert.ok(presentationTests.includes(`'${label}'`));
+  }
+  assert.doesNotMatch(presentationTests, /(?:home|library)-lists-summary/);
+  assert.match(presentationTests, /XCTAssertEqual\(state\["emptyProgressHidden"\] as\? Bool, true/);
+});
+
+test('T03 accepts only complete passive-text hit-region proofs', () => {
   assert.doesNotMatch(presentationTests, /NSStringFromCGRect/);
   assert.match(presentationTests, /"nativeFrame": NSCoder\.string\(for: element\.frame\)/);
   assert.match(presentationTests, /"frame": NSCoder\.string\(for: link\.frame\)/);
@@ -1362,15 +1376,12 @@ test('T03 retains ten reviewed positives and accepts only complete passive-text 
   assert.match(presentationTests, /\.containing\(\.staticText, identifier: label\)\.firstMatch/);
   assert.match(presentationTests, /XCTAssertEqual\(unreviewedFindings,\s*0/);
   assert.match(presentationTests, /#sidebar #rail-reading/);
-  assert.match(presentationTests, /#home-continue #chero-count > b\.glance-n/);
   assert.match(presentationTests, /const breadcrumbLabel = matchMedia\('\(min-width: 881px\)'\)\.matches \? \{/);
   for (const key of [
-    'sidebar-app', 'home-count-total', 'home-count-word', 'home-next-caption', 'home-lists-summary',
-    'library-lists-summary', 'library-ratings-caption', 'current-breadcrumb',
+    'sidebar-app', 'home-next-caption', 'library-ratings-caption', 'current-breadcrumb',
   ]) {
     assert.ok(presentationTests.includes(`'${key}'`), `exact reviewed candidate ${key}`);
   }
-  assert.match(presentationTests, /node\.nodeType === Node\.TEXT_NODE && node\.textContent\.trim\(\) === expectedLabel/);
   assert.match(presentationTests, /container\.frame\.contains\(element\.frame\)/);
   assert.match(presentationTests, /interactiveAncestor/);
   assert.match(presentationTests, /tabindex/);
@@ -1950,7 +1961,7 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
     makeControl('back', 'Back'),
     makeControl('btn-chero-read', 'Open in Marvel app', true),
     makeControl('btn-chero-done', 'Mark read', true),
-    makeControl('btn-chero-open', 'Open the list: fixture'),
+    makeControl('btn-chero-open', 'Open list: fixture'),
     makeControl('btn-chero-deferred', 'Deferred comics', true),
     makeControl('preview-copy', 'Use updated copy', true),
     makeControl('preview-link', 'Open Reading List'),
@@ -2335,7 +2346,8 @@ test('native passive fixtures establish hidden and ambiguous geometry under the 
 
 test('native journal recovery reveals its action above navigation before asking for confirmation', () => {
   assert.match(launchTests, /revealNativeTarget\(finish, in: reader\)[\s\S]*?finish\.tap\(\)/);
-  assert.match(launchTests, /"Finish the complete restore\?"/);
+  const finishTitle = read('src/js/views/data.js').match(/title: '(Finish restore\?)'/)[1];
+  assert.ok(launchTests.includes(`reader.staticTexts["${finishTitle}"]`));
   assert.match(launchTests, /"journal-fault-confirmation-missing"/);
 });
 

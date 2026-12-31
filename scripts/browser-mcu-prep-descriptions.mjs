@@ -124,7 +124,8 @@ export const mcuPrepDescriptions = {
       t.check(`${surface}: all active MCU choices appear once without the retired owner guide`,
         isDeepStrictEqual(cards.map((row) => row.id).sort(), companions.map((row) => row.id).sort())
         && !cards.some((row) => row.id === 'spider-man-no-way-home-owner-selected'));
-      t.check(`${surface}: descriptions stay in Preview`, cards.every((card) => !card.description));
+      t.check(`${surface}: cards show the full story`, cards.every((card) =>
+        card.description === companions.find((entry) => entry.id === card.id)?.description));
       const fit = await page.evaluate(() => ({
         page: document.documentElement.scrollWidth <= window.innerWidth + 1,
         cards: [...document.querySelectorAll('#marvel-on-screen-results .catalog-card')].every((card) => {

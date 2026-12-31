@@ -350,6 +350,9 @@ test('Preview puts its visit button outside About on every list, and hides a gen
   nodes.about.open = false;
   view.syncAdd();
   assert.equal(nodes.about.open, false);
+  await view.open({ ...list('story-only'), description: 'A story without a source.' });
+  assert.equal(nodes.description.hidden, false);
+  assert.equal(nodes.about.hidden, true);
   await view.open(list('empty'));
   assert.equal(nodes.about.hidden, true);
   assert.equal(nodes.source.children.length, 0);

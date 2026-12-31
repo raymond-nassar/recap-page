@@ -61,6 +61,12 @@ test('Home keeps the full list count in the link name, Library shows it once, an
   assert.equal(pieces(fresh).at(-1).props.text, 'Not started');
   assert.equal(pieces(empty).at(-1).props.text, 'No comics yet');
   assert.equal(empty.props['aria-label'], 'Empty. No comics yet. Open this list.');
+  state.lists.first.description = 'First story. Second sentence.';
+  for (const [target, shelf] of [[home, 'home'], [library, 'library']]) {
+    const [link] = render(target, shelf);
+    assert.ok(pieces(link).some((part) => part.props.text === state.lists.first.description));
+    assert.equal(link.props['aria-description'], state.lists.first.description);
+  }
   state.lists.first.deferredIssueIds = [2];
   const [blocked] = render(home, 'home');
   assert.equal(pieces(blocked).at(-1).props.text, 'Only skipped issues left');

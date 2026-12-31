@@ -6570,7 +6570,7 @@ const SCENARIOS = [
         && timeline.featureLoose === 0
         && timeline.featureIdentity === 'setup-to-modern-timeline'
         && timeline.featureStory === 'list:setup-to-modern-timeline'
-        && timeline.featureDescription === ''
+        && timeline.featureDescription === setupDescription
         && timeline.featureMeta === '21 comics'
         && JSON.stringify(timeline.featureActions) === JSON.stringify([
           {
@@ -6595,7 +6595,7 @@ const SCENARIOS = [
         && timeline.doom.count === 1
         && timeline.doom.title === 'One World Under Doom'
         && timeline.doom.year === 2025
-        && timeline.doom.description === ''
+        && timeline.doom.description === ACTUAL_CATALOG.lists.find((list) => list.id === 'one-world-under-doom').description
         && timeline.doom.meta === '85 comics'
         && timeline.cardYears.at(-1) === 2026
         && timeline.chapterCards === 78
@@ -6625,7 +6625,7 @@ const SCENARIOS = [
         timeline.doom.count === 1
         && timeline.doom.title === 'One World Under Doom'
         && timeline.doom.year === 2025
-        && timeline.doom.description === '',
+        && timeline.doom.description.includes('Doctor Doom'),
         JSON.stringify(timeline.doom));
       t.check('the chapter years are derived exactly and only 1999 remains empty before 2004',
         timeline.spine[0]?.year === 1998
@@ -6667,9 +6667,13 @@ const SCENARIOS = [
       await page.waitForSelector('#preview .preview-issue-link');
       const doomPreview = await page.evaluate(() => ({
         meta: document.querySelector('#preview-meta')?.textContent ?? '',
+        storyVisible: document.querySelector('#preview-desc').checkVisibility(),
+        sourceVisible: document.querySelector('#preview-source').checkVisibility(),
         description: document.querySelector('#preview-desc')?.textContent ?? '',
         issues: document.querySelectorAll('#preview .preview-issue-link').length,
       }));
+      t.check('Preview shows the full timeline story before expanding source details',
+        doomPreview.storyVisible && !doomPreview.sourceVisible && doomPreview.description === timeline.doom.description);
       t.check('Doom Preview shows all 85 issues, its hand-checked comics and both reviewed source annotations',
         doomPreview.meta.includes('85 comics')
         && doomPreview.meta.includes(
@@ -7016,7 +7020,7 @@ const SCENARIOS = [
         && ageFeature.context.startsWith('New to Marvel?')
         && ageFeature.context.includes('historical context on the characters and events ahead')
         && ageFeature.context.includes('Setup is optional; you can enter this age directly.')
-        && ageFeature.description === ''
+        && ageFeature.description === setupDescription
         && ageFeature.meta === '21 comics'
         && JSON.stringify(ageFeature.actions) === JSON.stringify([
           {
@@ -21807,7 +21811,7 @@ async function responsiveCard(page) {
   const selector = '.catalog-card:has([data-key="avengers-defenders-war"])';
   await page.waitForSelector(selector);
   const title = await responsiveText(page, `${selector} .catalog-card-title`);
-  const prose = await responsiveText(page, `${selector} .catalog-card-meta`);
+  const prose = await responsiveText(page, `${selector} .catalog-card-desc`);
   const anatomy = await page.$eval(selector, (node) => {
     const main = node.querySelector('.catalog-card-main');
     const text = node.querySelector('.catalog-card-text').getBoundingClientRect();
@@ -21832,7 +21836,7 @@ async function responsiveCard(page) {
   });
   const expected = {
     title: 'Avengers/Defenders War',
-    description: null,
+    description: RESPONSIVE_TITLE.description,
     credit: 'Source: Comic Book Reading Orders',
     options: ['Add to library'],
   };
@@ -22062,7 +22066,7 @@ SCENARIOS.push(responsiveOwner({
       options: [...card.querySelectorAll('.catalog-card-actions button')].map((node) => node.textContent),
     }));
     const expected = {
-      description: null,
+      description: RESPONSIVE_TITLE.description,
       credit: 'Source: Comic Book Reading Orders',
       options: ['Add to library'],
     };
@@ -30414,11 +30418,13 @@ SCENARIOS.push({
     const cards = () => page.$$eval('[data-creator-run]', (nodes) => nodes.map((node) => ({
       id: node.dataset.creatorRun, href: node.getAttribute('href'),
       name: node.querySelector('.catalog-card-title').textContent.trim(),
+      description: node.querySelector('.catalog-card-desc')?.innerText,
       meta: node.querySelector('.catalog-card-meta').textContent,
     })));
     t.check('every creator list retains its own names, credits, lengths and native preview destinations',
       JSON.stringify(await cards()) === JSON.stringify(lists.map((list) => ({
         id: list.id, href: `#/preview/${list.id}`, name: list.name,
+        description: list.description,
         meta: `${list.writers.join(', ')} · ${list.count} comic${list.count === 1 ? '' : 's'}`,
       }))));
     t.check('one labelled dropdown offers every credited creator, including the coauthor',
