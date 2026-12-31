@@ -156,7 +156,14 @@ function elementsWithClass(text, tag, className) {
 function headingText(fragment, level) {
   const match = fragment.match(new RegExp(`<h${level}\\b[^>]*>([\\s\\S]*?)</h${level}>`));
   assert.ok(match, `expected an h${level} in:\n${fragment}`);
-  return match[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
+  // Repeated until nothing changes, because removing one tag can join its neighbors into another.
+  let previous;
+  let text = match[1];
+  do {
+    previous = text;
+    text = text.replace(/<[^>]+>/g, '');
+  } while (text !== previous);
+  return text.replace(/&amp;/g, '&').trim();
 }
 
 function idPosition(text, id) {

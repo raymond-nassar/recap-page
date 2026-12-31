@@ -1129,9 +1129,9 @@ function rowScope(line, heading) {
 // claim, and the claim is still printed beside its line.
 function claimSelection(lines, i, at, syntax = PROSE) {
   const flatten = (s) => s.replace(/`/g, '').replace(/\s+/g, ' ').trim();
+  const unclosed = (s) => (syntax.close ? s.replace(syntax.close, '') : s);
   const bare = (s) => (syntax.prose || !syntax.strip
-    ? s
-    : s.replace(syntax.strip, '').replace(syntax.close ?? /(?:)$/, ''));
+    ? s : unclosed(s.replace(syntax.strip, '')));
   const marked = (s) => syntax.open?.test(s) ?? false;
   const ends = (s) => !s.trim() || s.startsWith('|') || (syntax.prose && /^#{1,6}\s/.test(s))
     || (!syntax.prose && (!marked(s) || !flatten(bare(s))));

@@ -47,7 +47,7 @@ function filesUnder(relativeDir, extension) {
 }
 
 const productCopy = [
-  html.replace(/<!--[\s\S]*?-->/g, ''),
+  withoutComments(html),
   main.replace(/^\s*\/\/.*$/gm, ''),
   add.replace(/^\s*\/\/.*$/gm, ''),
   read('src/js/lib/catalog.js').replace(/^\s*\/\/.*$/gm, ''),
@@ -403,4 +403,16 @@ function productJson(key, value) {
   const revisions = JSON.parse(read('scripts/data/mcu-prep-tie-in-revisions.json'));
   const approved = revisions.guides.some(({ id }) => id === this.id);
   return approved && value === revisions.credit.after ? undefined : value;
+}
+
+// Repeated until nothing changes, because removing one comment can join the text either side of it
+// into another. A single pass is what code scanning flagged here.
+function withoutComments(text) {
+  let previous;
+  let stripped = text;
+  do {
+    previous = stripped;
+    stripped = stripped.replace(/<!--[\s\S]*?-->/g, '');
+  } while (stripped !== previous);
+  return stripped;
 }

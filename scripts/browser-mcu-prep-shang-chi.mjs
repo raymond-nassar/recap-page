@@ -113,7 +113,8 @@ export const mcuPrepShangChiActualData = {
       }));
       t.check(`${width}px Home Browse reaches the exact 37-issue MCU Prep card once`,
         discovery.name === name && discovery.text.includes('37 comics')
-        && discovery.sources.includes(source) && discovery.importLabel === `Add to library: ${name}`
+        && discovery.sources.some((href) => href === source)
+        && discovery.importLabel === `Add to library: ${name}`
         && discovery.matches === 1 && discovery.hash === '#/marvel-on-screen' && discovery.fits,
         JSON.stringify(discovery));
 

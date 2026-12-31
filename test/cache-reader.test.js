@@ -273,12 +273,14 @@ test('launchUrl sends nothing for the launch page to resolve when a digitalId is
 });
 
 test('a hostile title cannot escape the query string', () => {
-  const u = new URL(launchUrl({ issueId: 1, title: '"><script>alert(1)</script>' }, 'http://127.0.0.1:8787'));
+  const raw = launchUrl({ issueId: 1, title: '"><script>alert(1)</script>' }, 'http://127.0.0.1:8787');
+  const u = new URL(raw);
   assert.equal(u.origin, 'http://127.0.0.1:8787');
   assert.equal(u.pathname, '/open.html');
   assert.equal(u.searchParams.get('t'), '"><script>alert(1)</script>',
     'it survives as data, having been percent-encoded in the raw URL');
-  assert.doesNotMatch(u.search, /<script>/, 'and is not literal in the emitted URL');
+  // Checked before URL parsing, which would percent-encode these itself and hide an unencoded title.
+  assert.doesNotMatch(raw, /[<>"]/, 'and no angle bracket or quote is literal in the emitted URL');
 });
 
 test('an absurdly long title is truncated rather than blowing up the URL', () => {
