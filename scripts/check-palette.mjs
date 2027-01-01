@@ -179,7 +179,7 @@ export const PAIRS = [
   // The Critic's Picks page header keeps the regular text colors on its gold wash (owner, 2026-12-31).
   ['--text', "the Critic's Picks page header", BODY, "the Critic's Picks heading on its gold wash"],
   ['--muted', "the Critic's Picks page header", BODY, "the Critic's Picks description on its gold wash"],
-  ['--muted', 'the ghost button on the unreadable-data banner', LARGE, 'the border that sets the start-fresh button apart, at `src/styles.css:3027`'],
+  ['--muted', 'the ghost button on the unreadable-data banner', LARGE, 'the border that sets the start-fresh button apart, at `src/styles.css:3031`'],
 
   // Each category card's icon is measured on its card's tint at rest and on hover, the two surfaces it
   // is ever drawn on (#872, #873). Its 3:1 is a request rather than a WCAG duty, since the icon is
@@ -241,7 +241,7 @@ export const SURFACES = {
     layer: '--warn',
     fraction: 0.12,
     on: '--panel',
-    css: 'color-mix(in srgb, var(--warn) 12%, var(--panel)), at `src/styles.css:3003`',
+    css: 'color-mix(in srgb, var(--warn) 12%, var(--panel)), at `src/styles.css:3007`',
   },
   // Built on a surface rather than a token, which is the case the first version of this could not
   // express. A ghost button is a tint over whatever it is dropped onto, so on the banner it is a
@@ -262,8 +262,8 @@ export const SURFACES = {
   "the Critic's Picks page header": { layer: '--gold-line', fraction: 0.06, on: '--bg', css: '--gold-line at 6% over the page' },
   // A category card's tint is a gradient that fades from its first stop, so each card is resolved at
   // that stop, which is where the tint is strongest and the icon has the least contrast: 13% over the
-  // card at rest (`src/styles.css:2568-2570`) and 19% over the raised card on hover
-  // (`src/styles.css:2590-2592`).
+  // card at rest (`src/styles.css:2572-2574`) and 19% over the raised card on hover
+  // (`src/styles.css:2594-2596`).
   ...Object.fromEntries(CATEGORY_CARDS.flatMap(([card, channel]) => [
     [card, { layer: channel, fraction: 0.13, on: '--card', css: `${channel} at 13% over the card` }],
     [`${card} on hover`, { layer: channel, fraction: 0.19, on: '--card-2', css: `${channel} at 19% over the raised card` }],

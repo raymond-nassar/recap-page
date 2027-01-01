@@ -2545,13 +2545,17 @@ body.nocovers .shelf-row .mosaic { display: none; }
    down to 222px cards, but there the 2.75rem emblem and 1rem padding left the emblem short of the
    card's right half, so two columns wait for 8rem a card. Four across broke words at 201px cards with
    doubled text, 170px with 150% and 127px with normal text, so four across waits for 13rem a card,
-   which grows with the text and is 208px at normal size (#1536). */
+   which grows with the text and is 208px at normal size (#1536). The root size does not follow the
+   reader's text size, so the threshold also takes 13em of the gateway's own text: under Critic's
+   Picks' lead the four were measured at 229px cards with 150% and 200% text at 1280px, where
+   "Recommended" and "Publication" ran 10 to 59px past their label boxes, and there they now go two by two.
+   (2026-12-31) */
 #home-categories { container: home-explore / inline-size; }
 .home-paths-primary { grid-template-columns: 1fr; }
 @container home-explore (min-width: calc(2 * 8rem + 1.5rem)) {
   .home-paths-primary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@container home-explore (min-width: calc(4 * 13rem + 3rem)) {
+@container home-explore (min-width: calc(4 * max(13rem, 13em) + 3rem)) {
   .home-paths-primary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* The wash fades out a fixed distance from the corner it starts in rather than at a share of the

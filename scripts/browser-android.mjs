@@ -1941,8 +1941,12 @@ async function categoryLabelReadability(page, label, viewport) {
       check(card.key === category.key && card.name === `${category.heading}. ${categoryLabel}.`
         && JSON.stringify(card.parts.map((part) => part.text.trim())) === JSON.stringify([category.heading, categoryLabel]),
       `${label} ${view}: ${category.key}: exact wording, order and accessible name`);
-      // Four across, the Modern Timeline takes a full-width lead row with its icon at the left.
-      const lead = category.key === 'timeline' && card.box.width > 1.5 * Math.min(...widths);
+      // Four across, the lead takes a full-width row with its icon at the left: Critic's Picks when the
+      // catalog recommends anything (owner, 2026-12-31), the Modern Timeline otherwise. Critic's Picks
+      // spans the row at every column count, so the lead layout is told by the container query it
+      // sits under, 4 * 13rem + 3rem, and a full-row card's width is the container's.
+      const leadKey = categories.some(({ key }) => key === 'critics-picks') ? 'critics-picks' : 'timeline';
+      const lead = category.key === leadKey && card.box.width > 1.5 * Math.min(...widths) && card.box.width >= 4 * 208 + 48;
       // The label is a subtitle at body size rather than a caption-sized eyebrow (owner, 2026-12-28).
       const body = (viewport.desktop ? 14 : 16) * scale;
       // Since #1181 the primary title's floor is the subtitle token, so it grows with the reader's text
@@ -1987,7 +1991,7 @@ async function categoryLabelReadability(page, label, viewport) {
       `${label} ${view}: the ${result.cards.length} categories draw ${result.cards.length} different glyphs ${JSON.stringify(result.cards.map((card) => card.symbol))}`);
     if ([800, 1280].includes(viewport.width)) {
       const rows = new Map();
-      for (const card of result.cards.slice(4)) {
+      for (const card of result.cards.filter((_, index) => categories[index].tier === 'secondary')) {
         const top = Math.round(card.box.top);
         rows.set(top, (rows.get(top) ?? 0) + 1);
       }

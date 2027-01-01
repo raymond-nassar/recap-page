@@ -26868,9 +26868,10 @@ async function runLongCollectionNavigation(page, t) {
     // The eleven 2020s lead-ups (5.4.0) add The Road to X of Swords to Fresh Start and ten to the current era.
     // Queen in Black (#1887) adds one to the current era after Avengers: Armageddon (#1892), and the
     // 20 essentials stops add Cosmic Ghost Rider and Thor after War of the Realms to Fresh Start and
-    // Daredevil after Devil's Reign to the current era.
+    // Daredevil after Devil's Reign to the current era. Tony Stark: Iron Man, split around War of the
+    // Realms (Marvel NOW! 2.0 delivery, 2026-12-31), adds two more to Fresh Start.
     for (const [key, count, last] of [
-      ['fresh-start', 26, 'king-in-black'], ['current', 63, 'queen-in-black'],
+      ['fresh-start', 28, 'king-in-black'], ['current', 63, 'queen-in-black'],
       ['early-modern', 29, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);
