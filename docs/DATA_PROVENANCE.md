@@ -4819,8 +4819,9 @@ and #13 stay only in The War of the Realms, so the run is split on either side o
 
 Each list follows the curated reading-order route, credits "Selected by raymond-nassar for Modern
 Timeline" and links its source guide. Each is typed as an event at the end of the year of its first
-comic, except four that lead into Secret Empire and sit directly before Road to Secret Empire, the
-event's owner-approved lead-up, and none repeats a comic
+comic, except four that lead into Secret Empire. Three sit directly before Road to Secret Empire, the
+event's owner-approved lead-up. Captain America: Sam Wilson #19 to #21 continue that lead-up's closing
+#18, so they sit between it and the event (owner, 2026-12-31). None repeats a comic
 already on the timeline. The 49 lists publish 314 comics, 284 of them from Marvel NOW! 2.0 source positions.
 
 | List | Placed | Source positions | Published |
@@ -4854,7 +4855,7 @@ already on the timeline. The 49 lists publish 314 comics, 284 of them from Marve
 | [Doctor Strange before Secret Empire](../src/data/orders/doctor-strange-before-secret-empire.md) | 2017, before Road to Secret Empire | 262 to 266 | 5 |
 | [U.S.Avengers before Secret Empire](../src/data/orders/us-avengers-before-secret-empire.md) | 2017, before Road to Secret Empire | 14 to 17 | 4 |
 | [Amazing Spider-Man before Secret Empire](../src/data/orders/amazing-spider-man-before-secret-empire.md) | 2017, before Road to Secret Empire | 177 to 179 | 3 |
-| [Captain America: Sam Wilson before Secret Empire](../src/data/orders/sam-wilson-before-secret-empire.md) | 2017, before Road to Secret Empire | 514 to 516 | 3 |
+| [Captain America: Sam Wilson before Secret Empire](../src/data/orders/sam-wilson-before-secret-empire.md) | 2017, between Road to Secret Empire and Secret Empire | 514 to 516 | 3 |
 | [Deadpool the Duck](../src/data/orders/deadpool-the-duck.md) | 2017 | 150 to 154 | 5 |
 | [Deadpool vs. The Punisher](../src/data/orders/deadpool-vs-the-punisher.md) | 2017 | 155 to 159 | 5 |
 | [Spider-Man by Brian Michael Bendis](../src/data/orders/spider-man-miles-morales-2017.md) | 2017 | 185 to 187, 202 to 206 | 8 |

@@ -1314,51 +1314,6 @@
       "updatedAt": "2026-12-31T21:44:38.076Z"
     },
     {
-      "id": "sam-wilson-before-secret-empire",
-      "file": "sam_wilson_before_secret_empire.json",
-      "name": "Captain America: Sam Wilson before Secret Empire",
-      "description": "Sam Wilson's last missions as Captain America before Secret Empire.",
-      "type": "event",
-      "depth": "complete",
-      "storyTypes": [
-        "political"
-      ],
-      "tones": [
-        "street-level"
-      ],
-      "writers": [
-        "Nick Spencer"
-      ],
-      "count": 3,
-      "placeholderCount": 0,
-      "emptyRecordCount": 0,
-      "collections": 0,
-      "characters": [
-        "Captain America",
-        "Sam Wilson",
-        "Falcon"
-      ],
-      "keywords": [
-        "Nick Spencer",
-        "Sam Wilson",
-        "Captain America"
-      ],
-      "group": null,
-      "groupName": null,
-      "variant": null,
-      "beginner": false,
-      "timeline": 2017,
-      "coverIssueId": 60940,
-      "cover": {
-        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/589deaa081df0",
-        "ext": "jpg"
-      },
-      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
-      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
-      "sourceLicense": null,
-      "updatedAt": "2026-12-31T21:44:38.800Z"
-    },
-    {
       "id": "road-to-secret-empire",
       "file": "road_to_secret_empire.json",
       "name": "Road to Secret Empire",
@@ -1489,6 +1444,51 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-11-27T01:52:28.222Z"
+    },
+    {
+      "id": "sam-wilson-before-secret-empire",
+      "file": "sam_wilson_before_secret_empire.json",
+      "name": "Captain America: Sam Wilson before Secret Empire",
+      "description": "Sam Wilson's last missions as Captain America before Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Nick Spencer"
+      ],
+      "count": 3,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Captain America",
+        "Sam Wilson",
+        "Falcon"
+      ],
+      "keywords": [
+        "Nick Spencer",
+        "Sam Wilson",
+        "Captain America"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/589deaa081df0",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:38.800Z"
     },
     {
       "id": "secret-empire-event",

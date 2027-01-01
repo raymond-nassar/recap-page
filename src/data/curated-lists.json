@@ -938,41 +938,6 @@
       "coverIssueId": 60534
     },
     {
-      "id": "sam-wilson-before-secret-empire",
-      "name": "Captain America: Sam Wilson before Secret Empire",
-      "description": "Sam Wilson's last missions as Captain America before Secret Empire.",
-      "type": "event",
-      "depth": "complete",
-      "storyTypes": [
-        "political"
-      ],
-      "tones": [
-        "street-level"
-      ],
-      "beginner": false,
-      "group": null,
-      "groupName": null,
-      "variant": null,
-      "sourceFile": "sam-wilson-before-secret-empire.md",
-      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
-      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
-      "sourceLicense": null,
-      "out": "sam_wilson_before_secret_empire.json",
-      "characters": [
-        "Captain America",
-        "Sam Wilson",
-        "Falcon"
-      ],
-      "keywords": [
-        "Nick Spencer",
-        "Sam Wilson",
-        "Captain America"
-      ],
-      "expect": 3,
-      "timeline": 2017,
-      "coverIssueId": 60940
-    },
-    {
       "id": "road-to-secret-empire",
       "name": "Road to Secret Empire",
       "timeline": 2017,
@@ -1051,6 +1016,41 @@
         "Sam Wilson",
         "Steve Rogers"
       ]
+    },
+    {
+      "id": "sam-wilson-before-secret-empire",
+      "name": "Captain America: Sam Wilson before Secret Empire",
+      "description": "Sam Wilson's last missions as Captain America before Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "beginner": false,
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "sourceFile": "sam-wilson-before-secret-empire.md",
+      "sourcePage": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "out": "sam_wilson_before_secret_empire.json",
+      "characters": [
+        "Captain America",
+        "Sam Wilson",
+        "Falcon"
+      ],
+      "keywords": [
+        "Nick Spencer",
+        "Sam Wilson",
+        "Captain America"
+      ],
+      "expect": 3,
+      "timeline": 2017,
+      "coverIssueId": 60940
     },
     {
       "id": "secret-empire-event",

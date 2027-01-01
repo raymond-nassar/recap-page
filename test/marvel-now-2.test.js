@@ -48,7 +48,7 @@ export const MARVEL_NOW_2_STOPS = [
   ['doctor-strange-before-secret-empire', 2017, span(262, 266), 5, { beforeSecretEmpire: true }],
   ['us-avengers-before-secret-empire', 2017, span(14, 17), 4, { beforeSecretEmpire: true }],
   ['amazing-spider-man-before-secret-empire', 2017, span(177, 179), 3, { beforeSecretEmpire: true }],
-  ['sam-wilson-before-secret-empire', 2017, span(514, 516), 3, { beforeSecretEmpire: true }],
+  ['sam-wilson-before-secret-empire', 2017, span(514, 516), 3, { beforeSecretEmpire: true, afterRoad: true }],
   ['deadpool-the-duck', 2017, span(150, 154), 5],
   ['deadpool-vs-the-punisher', 2017, span(155, 159), 5],
   ['spider-man-miles-morales-2017', 2017, [...span(185, 187), ...span(202, 206)], 8],
@@ -72,6 +72,7 @@ export const MARVEL_NOW_2_STOPS = [
 
 const sourceOf = (row) => (typeof row[4] === 'string' ? row[4] : GUIDE);
 const beforeSecretEmpire = (row) => row.some((value) => value?.beforeSecretEmpire);
+const afterRoad = (row) => row.some((value) => value?.afterRoad);
 
 test('the Marvel NOW! 2.0 stops sit where the placement rule puts them, in the approved order', () => {
   const selected = modernTimelineLists(catalog.lists);
@@ -87,12 +88,20 @@ test('the Marvel NOW! 2.0 stops sit where the placement rule puts them, in the a
       [year, count, sourceOf(row), 'Selected by raymond-nassar for Modern Timeline'], id);
     if (beforeSecretEmpire(row)) {
       // The run passes through Secret Empire, so its earlier issues read just before the event's
-      // owner-approved lead-up, which must stay directly before the event itself.
+      // owner-approved lead-up, which stays directly before the event itself. The one exception is
+      // Captain America: Sam Wilson #19 to #21, which continue Road to Secret Empire's closing #18,
+      // so they read between that lead-up and the event (owner, 2026-12-31, "Option 1").
       const road = at('road-to-secret-empire');
-      assert.equal(road, secretEmpire - 1, 'Road to Secret Empire no longer leads straight into the event');
-      assert.ok(index < road, `${id} leads into Secret Empire`);
-      assert.deepEqual(selected.slice(index + 1, road).filter((other) => !stopIds.has(other.id))
-        .map((other) => other.id), [], `${id} reads straight into Road to Secret Empire`);
+      const between = MARVEL_NOW_2_STOPS.filter(afterRoad).map(([other]) => other);
+      assert.deepEqual(selected.slice(road + 1, secretEmpire).map((other) => other.id), between,
+        'only Sam Wilson #19 to #21 stand between Road to Secret Empire and the event');
+      if (afterRoad(row)) {
+        assert.equal(index, road + 1, `${id} reads straight after Road to Secret Empire`);
+      } else {
+        assert.ok(index < road, `${id} leads into Secret Empire`);
+        assert.deepEqual(selected.slice(index + 1, road).filter((other) => !stopIds.has(other.id))
+          .map((other) => other.id), [], `${id} reads straight into Road to Secret Empire`);
+      }
     } else {
       assert.deepEqual(selected.slice(index + 1).filter((other) => !stopIds.has(other.id) && other.timeline <= year)
         .map((other) => other.id), [], `${id} is read after every earlier stop of ${year}`);
