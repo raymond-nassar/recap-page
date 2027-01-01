@@ -122,9 +122,9 @@ function harness({
     gateways: [firstGateway, secondGateway],
     copyrights: [node()],
   };
-  const list = { id: 'a', name: 'Alpha order', itemIds: [7, 8] };
+  const list = { id: 'a', name: 'Alpha order', itemIds: [7, 8].slice(0, progress.total) };
   const state = {
-    read: {},
+    read: Object.fromEntries(list.itemIds.slice(0, progress.read).map((id) => [id, 1])),
     listOrder: populated ? ['a'] : [],
     lists: populated ? { a: list } : {},
   };
@@ -180,7 +180,6 @@ function harness({
     getState: () => state,
     hueOf: () => 'hue',
     labelledName: (label, context) => `${label}: ${context}`,
-    listProgress: () => progress,
     loadCatalog: catalogLoader ?? (async () => catalog),
     onCatalogDropped: (count) => calls.warnings.push(count),
     onCatalogLoadFailure: (options) => calls.failures.push(options),
@@ -308,7 +307,7 @@ test('Creators exposes loading, catalog retry and a Home destination when empty'
   assert.equal(h.calls.clears, 2);
   const empty = creatorHarness();
   await empty.view.render();
-  assert.equal(empty.nodes.status.textContent, 'No creator runs are bundled with this build.');
+  assert.equal(empty.nodes.status.textContent, 'No creator runs here yet. Browse Reading Lists.');
   assert.equal(empty.nodes.status.hidden, false);
   assert.equal(empty.nodes.emptyHome.hidden, false);
   assert.equal(empty.nodes.filters.children.length, 0);
@@ -332,8 +331,8 @@ test('510 Home distinguishes deferred work from completion and exposes a separat
   h.state.lists.a.deferredIssueIds = [7, 8];
   h.view.wire();
   h.view.render();
-  assert.equal(h.nodes.continueCount.textContent, '1 of 2 comics read. 1 skipped');
-  assert.equal(h.nodes.continueNext.textContent, 'Only skipped comics left. 1 unread comic is skipped.');
+  assert.equal(h.nodes.continueCount.textContent, '1 of 2 comics read');
+  assert.equal(h.nodes.continueNext.textContent, '1 skipped comic left.');
   assert.equal(h.nodes.continueRead.hidden, true);
   assert.equal(h.nodes.continueDeferred.hidden, false);
   assert.equal(h.nodes.continueCount.children[0].textContent, '1');
@@ -388,12 +387,11 @@ test('Home offers the newcomer guide as its own card after saved lists and befor
   assert.equal(links[0][2].replace(/<svg\b[\s\S]*?<\/svg>/, '').trim(), 'Find a starting point');
   assert.match(links[0][1], /class="btn primary\b/);
   assert.match(links[0][1], /data-view="new-to-comics"/);
-  const picks = card.match(/<a href="#\/critics-picks" class="([^"]*)"/);
-  assert.match(picks?.[1] ?? '', /^btn btn-g\b/, "Critic's Picks keeps the secondary button");
+  // The owner moved Critic's Picks to the lead Explore card on 2026-12-31, so the guide card no
+  // longer repeats it and the starting point is its only action.
+  assert.doesNotMatch(card, /#\/critics-picks|home-picks-link/, "Critic's Picks leads Explore instead");
   const css = readFileSync(join(ROOT, 'src/styles.css'), 'utf8');
-  const picksRules = [...css.matchAll(/[^{}]*\.home-picks-link[^{]*\{([^}]*)\}/g)].map(([, body]) => body).join(';');
-  assert.doesNotMatch(picksRules, /background|border-color|color:/,
-    "no fill competes with the starting point, so Critic's Picks reads as the quieter action");
+  assert.doesNotMatch(css, /\.home-picks-link/, 'no rule is left for the removed shortcut');
   const explore = home.slice(home.indexOf('id="home-categories"'));
   assert.match(explore, /<div class="sec-h">\s*<h2 id="home-cat-h">Explore<\/h2>\s*<\/div>/);
 });
@@ -429,7 +427,7 @@ test('the no-list Library state owns the guide link, not an empty saved list', (
     'the zero-list Library state has its guide link');
   // One next step (owner, 2026-12-28): Search stays in the menu rather than in the empty state.
   assert.deepEqual([...empty.matchAll(/class="btn[^"]*"[^>]*>([^<]+)</g)].map((match) => match[1]), ['Browse Reading Lists']);
-  assert.match(empty, /<p>Reading Lists you add will show here\.<\/p>/);
+  assert.doesNotMatch(empty, /Reading Lists you add will show here/);
   const main = readFileSync(join(ROOT, 'src/js/main.js'), 'utf8');
   assert.match(main, /\$\('#library-empty'\)\.hidden = store\.state\.listOrder\.length !== 0;/,
     'the existing saved-list count remains authoritative');
@@ -450,8 +448,8 @@ test('Home view owns focused first-run choices, saved lists, and shared gateways
     assert.equal(gatewayEntry.nodes.primary.children.length, 1);
     assert.equal(gatewayEntry.nodes.secondary.children.length, 1);
     assert.equal(gatewayEntry.nodes.more.hidden, false);
-    assert.equal(gatewayEntry.nodes.status.textContent, '2 ways to read available.');
-    assert.equal(gatewayEntry.nodes.status.classList.contains('visually-hidden'), true);
+    assert.equal(gatewayEntry.nodes.status.textContent, '');
+    assert.equal(gatewayEntry.nodes.status.hidden, true);
   }
   const tile = h.nodes.gateways[0].nodes.primary.children[0].children[0];
   // #905: the title and its subtitle in the order the card shows them, with no count (owner, 2026-12-28).
@@ -543,11 +541,13 @@ test('Home Explore heading stays visible as Reading Lists are added and removed'
   h.state.lists.a = { id: 'a', name: 'Alpha order', itemIds: [] };
   h.view.render();
   assert.equal(h.nodes.categoriesHeading.classList.contains('visually-hidden'), false, 'one saved list');
+  assert.equal(h.nodes.home.classList.contains('has-library'), true);
 
   h.state.listOrder.length = 0;
   delete h.state.lists.a;
   h.view.render();
   assert.equal(h.nodes.categoriesHeading.classList.contains('visually-hidden'), false, 'after removal');
+  assert.equal(h.nodes.home.classList.contains('has-library'), false);
 });
 
 test('453 Home refresh uses effective launchability and saved provenance without repainting gateways', () => {
@@ -680,13 +680,34 @@ test('Home view completion state removes the read action without inventing a nex
   const h = harness({ populated: true, nextIssue: null, progress: { read: 2, total: 2 } });
   h.view.render();
 
-  assert.equal(h.nodes.continueNext.textContent, 'You have read every comic in this Reading List.');
+  assert.equal(h.nodes.continueNext.textContent, 'All comics read.');
   assert.equal(h.nodes.continueRead.hidden, true);
   assert.equal(h.nodes.continueSeries.textContent, 'Alpha order');
   assert.equal(h.nodes.continueNumber.textContent, '');
   assert.equal(h.nodes.continueCount.textContent, '2 of 2 comics read');
   assert.equal(h.nodes.continueFill.style['--glance-share'], '100.0%');
   assert.equal(h.calls.coverFallbacks.length, 1);
+});
+
+test('Continue distinguishes a finished main event from the full list and keeps the list reachable', () => {
+  const h = harness({ populated: true, nextIssue: null });
+  const core = [21034, 21252, 21398, 21572, 21767, 22001, 22332, 22527];
+  Object.assign(h.state.lists.a, {
+    catalogId: 'secret-invasion', itemIds: [...core, 42], mainEventOnly: true, deferredIssueIds: [42],
+  });
+  h.state.read = Object.fromEntries(core.map((id) => [id, 1]));
+  h.view.wire();
+  h.view.render();
+  assert.equal(h.nodes.continueNext.textContent, 'Main event complete');
+  assert.equal(h.nodes.continueCount.textContent, '8 of 8 comics read');
+  assert.equal(h.nodes.continueDeferred.hidden, true);
+  h.nodes.continueOpen.listeners.click();
+  assert.equal(h.calls.open, 1);
+  h.state.lists.a.mainEventOnly = false;
+  h.view.render();
+  assert.equal(h.nodes.continueNext.textContent, '1 skipped comic left.');
+  assert.equal(h.nodes.continueCount.textContent, '8 of 9 comics read');
+  assert.equal(h.nodes.continueDeferred.hidden, false);
 });
 
 test('441 Home describes an empty saved list without claiming completion or changing its contents', () => {
@@ -697,10 +718,10 @@ test('441 Home describes an empty saved list without claiming completion or chan
   h.view.render();
 
   assert.equal(h.nodes.continueSection.hidden, false);
-  assert.equal(h.nodes.continueNext.textContent, 'No comics in this Reading List yet. Open it to add comics.');
+  assert.equal(h.nodes.continueNext.textContent, 'No comics yet.');
   assert.equal(h.nodes.continueSection.classList.contains('continue-empty'), true);
   assert.equal(h.nodes.continueRead.hidden, true);
-  assert.equal(h.nodes.continueCount.textContent, '0 of 0 comics read');
+  assert.equal(h.nodes.continueCount.hidden, true);
   // An empty list has no progress to draw, so its bar goes, as it always has.
   assert.equal(h.nodes.continueFill.style['--glance-share'], '0%');
   assert.equal(h.nodes.continueBar.hidden, true);

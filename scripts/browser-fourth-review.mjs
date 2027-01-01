@@ -206,11 +206,7 @@ export const fourthReviewRows = {
   },
 };
 
-// C2. A saved list is a horizontal spine on Home, in Library and on Completed: covers at the left,
-// title and bar beside them and the count and state on one line below the bar. A desktop shelf holds
-// three to a row where three 18rem cards fit, as on Home, and two in Library's narrower column, with
-// every card in a row the same height. A long title wraps rather than being cut, Completed keeps its
-// dated line, and doubled text takes fewer columns and never runs out of its card.
+// Home uses a bar or status, Library keeps the count, and Completed keeps its dated cards.
 function shelf(page, section) {
   return page.evaluate((id) => {
     const cards = [...document.querySelectorAll(`#${id} .yours a`)].filter((a) => a.getClientRects().length);
@@ -220,13 +216,14 @@ function shelf(page, section) {
       cards: cards.map((a) => {
         const box = r(a), covers = r(a.querySelector('.mosaic')), name = r(a.querySelector('.yours-name')), bar = r(a.querySelector('.pbar'));
         const count = r(a.querySelector('.yours-count')), badge = r(a.querySelector('.badge')), detail = r(a.querySelector('.yours-detail'));
-        const parts = [name, bar, count, badge, detail].filter(Boolean);
+        const status = r(a.querySelector('.shelf-status'));
+        const parts = [name, bar, count, badge, detail, status].filter(Boolean);
         return {
-          left: Math.round(box.left), top: Math.round(box.top), height: Math.round(box.height), barTop: Math.round(bar.top),
+          left: Math.round(box.left),
           beside: parts.every((part) => part.left >= covers.right),
-          barUnderName: Math.abs(bar.left - name.left) < 1 && bar.top >= name.bottom - 1,
-          countLine: count.top >= bar.bottom - 1 && (!badge || Math.abs(badge.top - count.top) < 4),
-          detailBelow: !detail || detail.top >= count.bottom - 1,
+          summary: id === 'home-yours' ? !count && Boolean(bar) !== Boolean(status) : !!count && !bar,
+          aligned: [bar, count, status].filter(Boolean).every((part) => Math.abs(part.left - name.left) < 1 && part.top >= name.bottom - 1),
+          detailBelow: !!detail && !!count && !!bar && detail.top >= count.bottom - 1 && count.top >= bar.bottom - 1,
           inside: parts.concat(covers).every((part) => part.right <= box.right + .5 && part.bottom <= box.bottom + .5),
           clipped: a.querySelector('.yours-name').scrollWidth > a.querySelector('.yours-name').clientWidth + 1,
         };
@@ -243,40 +240,29 @@ function shelfState() {
 
 export const fourthReviewShelf = {
   id: 'fourth-review-shelf',
-  title: 'Saved lists read as a horizontal spine, three to a desktop row at most, with Completed keeping its date',
+  title: 'Home and Library use compact rows, with Completed keeping its date',
   async run(page, t) {
-    const sameBars = (m) => [...new Set(m.cards.map((c) => c.top))]
-      .every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.barTop)).size === 1);
-    const verdict = (label, m, { columns, equalRows = false }) => {
+    const verdict = (label, m) => {
       const lefts = new Set(m.cards.map((c) => c.left));
-      t.check(`${label}: covers lead and the title, bar, count and state sit beside them`,
-        m.cards.length > 0 && m.cards.every((c) => c.beside && c.barUnderName && c.countLine && c.detailBelow), JSON.stringify(m));
-      t.check(`${label}: ${columns} to a row, nothing cut or outside its card, no sideways scroll`,
-        lefts.size === columns && m.cards.every((c) => c.inside && !c.clipped) && m.overflow <= 0, JSON.stringify(m));
-      if (equalRows) {
-        const tops = [...new Set(m.cards.map((c) => c.top))];
-        t.check(`${label}: every card in a row is the same height`,
-          tops.every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.height)).size === 1), JSON.stringify(m));
-        t.check(`${label}: the bars in a row line up, whatever their titles' length`, sameBars(m), JSON.stringify(m));
-      }
+      t.check(`${label}: each cover leads its title and the shelf's progress summary`,
+        m.cards.length > 0 && m.cards.every((c) => c.beside && c.aligned && c.summary), JSON.stringify(m));
+      t.check(`${label}: one column, nothing cut or outside its row, no sideways scroll`,
+        lefts.size === 1 && m.cards.every((c) => c.inside && !c.clipped) && m.overflow <= 0, JSON.stringify(m));
     };
     try {
-      for (const [width, theme, route, section, columns] of [
-        [1280, 'light', 'home', 'home-yours', 3], [1280, 'dark', 'library', 'library-yours', 2],
-        [393, 'light', 'home', 'home-yours', 1], [393, 'forced', 'library', 'library-yours', 1],
+      for (const [width, theme, route, section] of [
+        [1280, 'light', 'home', 'home-yours'], [1280, 'dark', 'library', 'library-yours'],
+        [393, 'light', 'home', 'home-yours'], [393, 'forced', 'library', 'library-yours'],
       ]) {
         const done = await prepare(page, { width, theme, route, state: shelfState() });
         await page.waitForSelector(`#${section} .yours a`, { visible: true, timeout: 15000 });
         await frames(page);
-        verdict(`${route} ${width}px ${theme}`, await shelf(page, section), { columns, equalRows: width > 700 });
+        verdict(`${route} ${width}px ${theme}`, await shelf(page, section));
         if (route === 'home' && width === 1280) {
           // Larger text alone, not the root size, so the cards' floor grows while the page width holds.
           await page.evaluate(() => { document.body.style.fontSize = '200%'; });
           await frames(page);
-          const large = await shelf(page, section);
-          t.check('home 1280px doubled text: the shelf takes fewer, wider columns with nothing cut',
-            new Set(large.cards.map((c) => c.left)).size < 3 && large.cards.every((c) => c.inside && !c.clipped) && large.overflow <= 0 && sameBars(large),
-            JSON.stringify(large));
+          verdict('home 1280px doubled text', await shelf(page, section));
         }
         if (width === 393) {
           await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });

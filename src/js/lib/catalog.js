@@ -1015,7 +1015,7 @@ export const CATALOG_SHELVES = [
     sections: null,
     heading: 'Young readers',
     blurb: 'Stories their sources suggest for younger readers. Each stands on its own, so begin with whichever hero a young reader already likes.',
-    empty: 'No Reading Lists for young readers are bundled with this build.',
+    empty: 'No lists for young readers yet.',
   },
   {
     key: 'spotlights',
@@ -1023,7 +1023,7 @@ export const CATALOG_SHELVES = [
     sections: null,
     heading: 'Character spotlights',
     blurb: 'Everything worth reading about one hero or team, in one place. These stand on their own, so you can begin with whichever character you already like.',
-    empty: 'No character spotlights are bundled with this build.',
+    empty: 'No character spotlights here yet.',
   },
 ];
 
@@ -1702,7 +1702,23 @@ export const MARVEL_AGES_CATEGORY = {
   select: (stories) => publishingAgeGroups(stories).stories,
 };
 
+// Critic's Picks leads Explore on Home and in the navigation, as a full-width card above the four
+// other Explore cards, because its lists are the ones most worth starting with (owner, 2026-12-31).
+const CRITICS_PICKS_CATEGORY = Object.freeze({
+  key: 'critics-picks',
+  route: 'critics-picks',
+  heading: "Critic's Picks",
+  label: 'Recommended by Comic Book Herald',
+  icon: 'medal',
+  tier: 'primary',
+  description: 'Comic Book Herald recommends these stories in its "Best of" lists and guides to essential comics.',
+  // The page promises every pick, regardless of narrowing on another shelf.
+  libraryLinkFilter: false,
+  select: (stories) => catalogEntries(filterByFacet(stories.flatMap((story) => story.lists), 'critics')),
+});
+
 export const HOME_CATEGORIES = [
+  CRITICS_PICKS_CATEGORY,
   {
     key: 'timeline',
     route: 'catalog',
@@ -1791,18 +1807,8 @@ export const LIBRARY_LINKS_CATEGORY = Object.freeze({
   select: (stories) => filterStoriesByLinks(stories, { coverage: 'any', provider: 'either' }),
 });
 
-const CRITICS_PICKS_CATEGORY = Object.freeze({
-  key: 'critics-picks',
-  route: 'critics-picks',
-  heading: "Critic's Picks",
-  description: 'Comic Book Herald recommends these stories in its "Best of" lists and guides to essential comics.',
-  // The Home shortcut promises every pick, regardless of narrowing on another shelf.
-  libraryLinkFilter: false,
-  select: (stories) => catalogEntries(filterByFacet(stories.flatMap((story) => story.lists), 'critics')),
-});
-
 // Every category that owns a routable page, Home's cards and the pages reached another way.
-export const ROUTED_CATEGORIES = Object.freeze([...HOME_CATEGORIES, LIBRARY_LINKS_CATEGORY, CRITICS_PICKS_CATEGORY]);
+export const ROUTED_CATEGORIES = Object.freeze([...HOME_CATEGORIES, LIBRARY_LINKS_CATEGORY]);
 
 export function availableHomeCategories(stories, definitions = HOME_CATEGORIES) {
   const all = Array.isArray(stories) ? stories : [];

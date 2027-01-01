@@ -128,7 +128,7 @@ export function createRatedComicsView({
     const rows = ratedComics(getState());
     const top = topRatedComics(rows);
     if (!rows.length) {
-      shelfStatus.textContent = 'Comics you rate from their Comic details will appear here.';
+      shelfStatus.textContent = 'Choose Rate this comic in Comic details.';
     } else if (!top.length) {
       shelfStatus.textContent = `None of your ${plural(rows.length, 'rated comic is', 'rated comics are')} at 4 stars or higher yet.`;
     } else {
@@ -291,7 +291,7 @@ export function createRatedComicsView({
       if (!all.length) {
         els.results.append(el('div', { class: 'empty-state' }, [
           el('div', { class: 'empty-glyph', 'aria-hidden': 'true', text: '\u2606' }),
-          el('p', { text: 'Comics you rate will show here. To rate one, open Comic details from any comic.' }),
+          el('p', { text: 'To rate a comic, open Comic details and choose Rate this comic.' }),
           // Home's reading-list categories, which the label promises (UX-15, #830).
           emptyAction({ label: 'Browse Reading Lists', view: 'home', at: HOME_CARDS }),
         ]));

@@ -64,7 +64,7 @@ export function createMcuPrepView({
       ]),
       el('p', {
         id: `${ROUTE}-release-help`, class: 'rail-hint mcu-prep-date-help',
-        text: 'U.S. movie releases and series premieres. Guides appear once, at their earliest associated release.',
+        text: 'Each guide appears at its first U.S. movie release or series premiere.',
       }),
       retry,
     ]);

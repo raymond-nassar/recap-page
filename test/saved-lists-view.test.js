@@ -26,6 +26,7 @@ function sectionFixture() {
     section: {
       hidden: false,
       querySelector(selector) {
+        if (selector === 'details .sec-note') return head.note ??= {};
         assert.equal(selector, '.sec-h');
         return head;
       },
@@ -37,6 +38,45 @@ function sectionFixture() {
     },
   };
 }
+
+test('Home keeps the full list count in the link name, Library shows it once, and both warn when blocked', () => {
+  const state = stateFixture();
+  state.lists.empty = { name: 'Empty', itemIds: [] };
+  const covers = [];
+  const presenter = createSavedListsPresenter({
+    el: element, getState: () => state, openList: () => {}, paintCover: (...args) => covers.push(args),
+  });
+  const home = sectionFixture();
+  const library = sectionFixture();
+  const ids = ['first', 'second', 'empty'];
+  const render = (target, shelf) => {
+    presenter.render(target.section, target.results, { shelf, ids });
+    return target.results.children.map((row) => row.children[0]);
+  };
+  const [reading, fresh, empty] = render(home, 'home');
+  assert.equal(home.head.note, null);
+  assert.equal(covers.length, 2);
+  assert.equal(reading.props['aria-label'], 'First list. 1 of 2 read. Open this list.');
+  assert.deepEqual(pieces(reading).map((part) => part.props.class), ['mosaic', 'yours-name', 'pbar']);
+  assert.equal(pieces(fresh).at(-1).props.text, 'Not started');
+  assert.equal(pieces(empty).at(-1).props.text, 'No comics yet');
+  assert.equal(empty.props['aria-label'], 'Empty. No comics yet. Open this list.');
+  state.lists.first.description = 'First story. Second sentence.';
+  for (const [target, shelf] of [[home, 'home'], [library, 'library']]) {
+    const [link] = render(target, shelf);
+    assert.ok(pieces(link).some((part) => part.props.text === state.lists.first.description));
+    assert.equal(link.props['aria-description'], state.lists.first.description);
+  }
+  state.lists.first.deferredIssueIds = [2];
+  const [blocked] = render(home, 'home');
+  assert.equal(pieces(blocked).at(-1).props.text, 'Only skipped issues left');
+  const [counted] = render(library, 'library');
+  assert.equal(pieces(counted).at(-1).props.text, '1 of 2 read · 1 skipped');
+  assert.equal(counted.props['aria-label'], 'First list. Only skipped issues left. 1 of 2 read · 1 skipped. Open this list.');
+  assert.equal(library.head.note.textContent, '3 Reading Lists · 1 in progress · 2 not started');
+  state.read[2] = 1001;
+  assert.equal(pieces(render(home, 'home')[0]).at(-1).props.text, 'All comics read');
+});
 
 function stateFixture() {
   let state = createEmptyState();
@@ -146,7 +186,7 @@ test('shared saved lists never depend on Library and main composes both consumer
   assert.match(main, /openList: openSavedList/);
   assert.match(main, /function selectSavedList[\s\S]*activeListId\(\) === id[\s\S]*setActive\(state, id\)[\s\S]*return store\.lastUpdateOk/);
   assert.match(main, /function openSavedList[\s\S]*!selectSavedList\(id\)[\s\S]*showView\('read', \{ push: true \}\)/);
-  assert.match(main, /renderSavedLists: \(section, results\) => savedLists\.render\(section, results, \{ ids: listHistory\.activeIds\(store\.state\) \}\)/);
+  assert.match(main, /renderSavedLists: \(section, results\) => savedLists\.render\(section, results, \{[^}]*ids: listHistory\.activeIds\(store\.state\)[^}]*\}\)/);
   assert.match(main, /const homeView = createHomeView\(\{/);
   assert.match(main, /function renderLibraryHub\([\s\S]*savedLists\.render\(/);
   assert.doesNotMatch(main, /savedLists\?\.(?:render)|if \(savedLists\)/);

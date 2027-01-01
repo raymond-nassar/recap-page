@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { firstSentence, isCriticsPick } from '../src/js/lib/catalog.js';
+import { isCriticsPick } from '../src/js/lib/catalog.js';
 import { criticPickNameOptions, filterByCriticPickName } from '../src/js/lib/criticPickNames.js';
 import { spotlightDescriptionLayer } from './lib/description-revisions.mjs';
 import { parseRoute } from '../src/js/lib/route.js';
@@ -61,9 +61,8 @@ export const criticPicks = {
     const pill = await page.$eval(facet, (option) => ({
       label: option.textContent, visible: option.closest('select').checkVisibility(),
     })).catch(() => null);
-    const count = Number(pill?.label?.match(/\((\d+)\)$/)?.[1]);
-    t.check('the catalog category dropdown offers Critic\'s picks with its count',
-      pill?.visible && /^Critic's picks \(\d+\)$/.test(pill.label) && count > 0 && count <= picked.length, JSON.stringify(pill));
+    t.check('the catalog category dropdown offers Critic\'s picks without a count',
+      pill?.visible && pill.label === "Critic's picks", JSON.stringify(pill));
 
     // Keyboard reach: the category is a native select, so arrow keys change it once it has focus.
     await page.focus('#catalog-category');
@@ -129,6 +128,8 @@ export const criticPicks = {
       credit?.text === creditText(first)
       && JSON.stringify(credit.links) === JSON.stringify(first.recommendedBy.map((p) => [p.title, p.url, '_blank', 'noopener noreferrer'])),
       JSON.stringify(credit));
+    await page.focus('#preview-about summary');
+    await page.keyboard.press('Enter');
     await page.focus('#preview-source .critic-credit a');
     t.check('the credit link is keyboard reachable',
       await page.evaluate(() => document.activeElement.matches('.critic-credit a')));
@@ -159,10 +160,16 @@ export const criticPicks = {
     await page.removeScriptToEvaluateOnNewDocument(fixture.identifier);
     await page.evaluate(() => localStorage.setItem('mrt.library-links.v1', JSON.stringify({ coverage: 'every', provider: 'libby' })));
     await page.goto(`${page.__origin}/?catalog=actual#/home`, { waitUntil: 'load' });
-    const shortcut = '#home-new-reader a[href="#/critics-picks"]';
+    // Owner, 2026-12-31: Critic's Picks leads Explore, so the guide card no longer carries a shortcut
+    // and the lead card is the next stop after Find a starting point.
+    const shortcut = '#home-primary-paths [data-category="critics-picks"]';
+    await page.waitForSelector(shortcut, { visible: true });
+    t.check('New to comics? offers only Find a starting point, with no Critic\'s Picks shortcut',
+      await page.$$eval('#home-new-reader a[href="#/critics-picks"]', (nodes) => nodes.length) === 0);
     await page.focus('#home-new-reader a[href="#/new-to-comics"]');
     await page.keyboard.press('Tab');
-    t.check('Tab from Find a starting point reaches Critic\'s Picks', await page.$eval(shortcut, (node) => node === document.activeElement));
+    t.check('Tab from Find a starting point reaches the Critic\'s Picks lead card', await page.$eval(shortcut, (node) => node === document.activeElement
+      && node === document.querySelector('#home-primary-paths .home-path')));
     await page.keyboard.press('Enter');
     const cards = '#critics-picks-results .catalog-card';
     const expected = picked.map(({ id }) => id).sort().join();
@@ -170,7 +177,7 @@ export const criticPicks = {
     await page.waitForSelector(cards, { visible: true });
     const hash = await page.evaluate(() => location.hash);
     const idsOnArrival = await shown();
-    t.check('the Home shortcut shows every pick in the full catalog, even with a remembered library-link filter',
+    t.check('the Home lead card shows every pick in the full catalog, even with a remembered library-link filter',
       parseRoute(hash)?.view === 'critics-picks' && idsOnArrival === expected, JSON.stringify({ hash, idsOnArrival, expected }));
     t.check('the page credits the stories to Comic Book Herald\'s best-of lists before the cards',
       picked.every((list) => list.recommendedBy.some(({ site }) => site === 'Comic Book Herald'))
@@ -197,6 +204,19 @@ export const criticPicks = {
     await returnToTop(page, t);
     await page.goBack();
     await page.waitForSelector(shortcut, { visible: true });
+    t.check('Back returns to Home with the lead card in place', await page.evaluate(() => location.hash) === '#/home');
+
+    // A catalog without a recommended list has nothing to lead with, so Home and the side panel both
+    // drop Critic's Picks instead of offering an empty page.
+    await page.goto(`${page.__origin}/?catalog=empty#/home`, { waitUntil: 'load' });
+    await page.waitForSelector('#home-secondary-paths [data-category="universes"]', { visible: true });
+    const none = await page.evaluate(() => ({
+      card: document.querySelectorAll('[data-category="critics-picks"]').length,
+      row: document.querySelector('#explore-nav li[data-section="critics-picks"]')?.hidden ?? null,
+      shortcut: document.querySelectorAll('a[href="#/critics-picks"]:not([hidden])').length,
+    }));
+    t.check('with no picks in the catalog, Home shows no Critic\'s Picks card and the side panel hides its row',
+      none.card === 0 && none.row === true, JSON.stringify(none));
   },
 };
 
@@ -281,8 +301,8 @@ export const essentialSpotlights = {
     })));
     for (const entry of affected) {
       const card = cards.find((candidate) => candidate.id === entry.id);
-      t.check(`${entry.id}: actual card has only the approved opening`,
-        card?.description === firstSentence(entry.description), JSON.stringify(card));
+      t.check(`${entry.id}: actual card shows the complete story`,
+        card && card.description === entry.description, JSON.stringify(card));
       if (ids.includes(entry.id)) t.check(`${entry.id}: actual card is a Critic's pick`,
         card?.credit === "Critic's pick", JSON.stringify(card));
     }

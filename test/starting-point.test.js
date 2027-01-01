@@ -27,8 +27,8 @@ function harness({ load = async () => catalog } = {}) {
   const nodes = {
     familiarity: [control({ value: 'new' }), control({ value: 'experienced' })],
     favorite: control(),
-    hint: control({ textContent: 'Answer a question above to see where to start.' }),
-    starters: control({ textContent: 'Explore the ten starter picks', hidden: true }),
+    hint: control({ textContent: 'Choose either answer to get a suggestion.' }),
+    starters: control({ textContent: 'See 10 starter picks', hidden: true }),
     timeline: control({ textContent: 'Start the Modern Timeline', hidden: true }),
     match: control({ hidden: true }),
     optional: control({ hidden: true }),
@@ -124,7 +124,7 @@ test('each pair of answers shows exactly one result', async () => {
 
   h.answer.familiarity('new');
   assert.deepEqual(h.shown(), ['starters']);
-  assert.equal(h.calls.announce.at(-1), 'Explore the ten starter picks');
+  assert.equal(h.calls.announce.at(-1), 'See 10 starter picks');
 
   h.answer.familiarity('experienced');
   assert.deepEqual(h.shown(), ['timeline']);
@@ -151,7 +151,7 @@ test('a chosen character alone is an answer, and clearing it brings the hint bac
   assert.deepEqual(h.shown(), ['match']);
   h.answer.favorite('');
   assert.deepEqual(h.shown(), ['hint']);
-  assert.equal(h.calls.announce.at(-1), 'Answer a question above to see where to start.');
+  assert.equal(h.calls.announce.at(-1), 'Choose either answer to get a suggestion.');
 });
 
 test('only an explicit new reader gets both optional catalog cards, with or without a favorite', async () => {
@@ -232,11 +232,11 @@ test('the guide asks both questions with the approved words above its one result
     'the popularity cue sits under the selector and describes it');
   const result = section.slice(section.indexOf('id="guide-start-result"'));
   assert.ok(section.indexOf('id="guide-start-favorite"') < section.indexOf('id="guide-start-result"'));
-  assert.match(result, /<p id="guide-start-hint" class="rail-hint">Answer a question above to see where to start\.<\/p>/);
-  assert.match(result, /<p id="guide-start-starters" hidden><a href="#\/genres" class="btn primary" data-view="genres" data-guide-starters>Explore the ten starter picks<\/a><\/p>/);
+  assert.match(result, /<p id="guide-start-hint" class="rail-hint">Choose either answer to get a suggestion\.<\/p>/);
+  assert.match(result, /<p id="guide-start-starters" hidden><a href="#\/genres" class="btn primary" data-view="genres" data-guide-starters>See 10 starter picks<\/a><\/p>/);
   assert.match(result, /<p id="guide-start-timeline" hidden><a href="#\/catalog" class="btn primary" data-view="catalog">Start the Modern Timeline<\/a><\/p>/);
   assert.match(result, /<div id="guide-start-match" class="catalog-grid publishing-grid" hidden><\/div>/);
-  assert.match(result, /<div id="guide-start-optional" hidden>\s*<p>Want the big picture first\?<\/p>/);
+  assert.match(result, /<div id="guide-start-optional" hidden>\s*<p>Optional background<\/p>/);
   assert.ok(markup.indexOf('id="guide-start-h"') < markup.indexOf('id="guide-basics-h"'), 'Find a starting point comes before The basics');
 });
 

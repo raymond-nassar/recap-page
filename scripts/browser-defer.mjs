@@ -107,9 +107,9 @@ export const deferNext = {
     await page.waitForFunction(() => !location.hash.includes('filter=deferred'));
     await click(page, '.brand[data-view="home"]');
     t.check('Home names actual read progress and separate deferred remainder',
-      await page.$eval('#chero-count', (e) => e.textContent.includes('1 of 3 comics read')
-        && e.textContent.includes('2 skipped'))
-      && await page.$eval('#chero-next', (e) => e.textContent.includes('Only skipped comics left')));
+      await page.$eval('#chero-count', (e) => e.checkVisibility() && e.textContent === '1 of 3 comics read')
+      && await page.$eval('#chero-next', (e) => e.checkVisibility() && e.textContent === '2 skipped comics left.')
+      && await page.$eval('#btn-chero-deferred', (e) => e.checkVisibility()));
     await deferredReview(page, t, '#btn-chero-deferred', 'Home');
     await click(page, row(ids[0], 'defer'));
     t.check('Resume returns the original first position, removes filtered row and preserves visible focus',
@@ -247,11 +247,15 @@ export const deferUndo = {
     await page.goto(`${page.__origin}/#/read/defer`, { waitUntil: 'load' });
     await page.waitForSelector('#view-read:not([hidden])');
     const phone = await skipFromHero(page);
-    t.check('390px: both buttons are visible, full height and inside the page, which does not overflow',
-      phone.text === 'Skipped Deferral fixture #2.' && phone.buttons.length === 2
-      && phone.buttons.every((button) => button.visible && button.box.height >= 44
+    const review = await page.$eval('#btn-review-deferred', (button) => ({
+      label: button.textContent, visible: button.checkVisibility(), box: button.getBoundingClientRect().toJSON(),
+    }));
+    t.check('390px: the last skip offers Undo and a single review action in the empty state, both full height and inside the page',
+      phone.text === 'Skipped Deferral fixture #2.' && phone.focus === 'all-deferred-h'
+      && phone.buttons.length === 1 && phone.buttons[0].label === 'Undo' && review.label === 'See skipped comics'
+      && [...phone.buttons, review].every((button) => button.visible && button.box.height >= 44
         && button.box.left >= 0 && button.box.right <= phone.width)
-      && !phone.overflow, JSON.stringify(phone));
+      && !phone.overflow, JSON.stringify({ phone, review }));
 
     await deferredReviewFromResult(page, t);
   },
@@ -259,8 +263,7 @@ export const deferUndo = {
 
 async function deferredReviewFromResult(page, t) {
   const history = await page.evaluate(() => window.history.length);
-  await page.evaluate(() => [...document.querySelectorAll('#done-result button')]
-    .find((button) => button.textContent === 'See skipped comics').click());
+  await click(page, '#btn-review-deferred');
   await page.waitForFunction(() => document.querySelector('#full').open
     && document.querySelector('input[name="filter"][value="deferred"]').checked);
   const review = await page.evaluate(() => ({

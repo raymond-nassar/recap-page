@@ -122,12 +122,14 @@ test('creator display credits correct the approved spelling without changing pro
   assert.deepEqual(source.writers, ['Jed Mackay', 'Other Writer']);
 });
 
-test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep among them, and four secondary gateways', () => {
+test('the current gateway leads with Critic\'s Picks, then four Explore modes, and four secondary gateways', () => {
   const categories = availableHomeCategories(stories, HOME_CATEGORIES);
-  // Marvel Ages and Genres traded places on 2026-12-12, at the owner's request.
+  // Marvel Ages and Genres traded places on 2026-12-12, at the owner's request. Critic's Picks took the
+  // lead on 2026-12-31, also at the owner's request.
   assert.deepEqual(
     categories.map(({ key }) => key),
     [
+      'critics-picks',
       'timeline',
       'marvel-ages',
       'character-spotlights',
@@ -137,8 +139,12 @@ test('the current gateway offers four Explore modes, Marvel Ages and MCU Prep am
   );
   assert.deepEqual(
     categories.map(({ tier }) => tier),
-    ['primary', 'primary', 'primary', 'primary', 'secondary', 'secondary', 'secondary', 'secondary'],
+    ['primary', 'primary', 'primary', 'primary', 'primary', 'secondary', 'secondary', 'secondary', 'secondary'],
   );
+  const picks = categories[0];
+  assert.deepEqual([picks.route, picks.heading, picks.label, picks.icon],
+    ['critics-picks', "Critic's Picks", 'Recommended by Comic Book Herald', 'medal']);
+  assert.equal(picks.count, HOME_CATEGORIES[0].select(stories).reduce((total, story) => total + story.lists.length, 0));
 
   for (const category of categories.filter(({ shelf }) => shelf)) {
     const expected = HOME_CATEGORIES.find(({ key }) => key === category.key).select(stories)
@@ -281,6 +287,13 @@ test('Home recommends its existing Timeline destination without an introduction 
   assert.doesNotMatch(homeSource, /home-first-run|btn-home-add|Where do you want to start/);
 });
 
+// Critic's Picks leads Explore, so New to comics? keeps only its starting point (owner, 2026-12-31).
+test('New to comics? offers the starting point without a second way to Critic\'s Picks', () => {
+  const card = markup.slice(markup.indexOf('id="home-new-reader"'), markup.indexOf('id="home-categories"'));
+  assert.match(card, /id="home-find-start"[^>]*data-view="new-to-comics"/);
+  assert.doesNotMatch(card, /critics-picks|Critic's Picks/);
+});
+
 test('Home keeps returning-reader content first and renders shared discovery for both states', () => {
   const start = homeSource.indexOf('function render()');
   const body = homeSource.slice(start, homeSource.indexOf('function categoryTile', start));
@@ -360,12 +373,7 @@ test('asynchronous category results expose concise polite status updates', () =>
     gatewayStatuses.every(([status]) => /role="status"/.test(status)),
     'Home loading results are not polite live statuses',
   );
-  assert.match(
-    homeSource,
-    /\$\{categories\.length\}.*ways.*to read available/,
-    'loaded gateway results do not leave a concise screen-reader status',
-  );
-  assert.match(homeSource, /status\.classList\.toggle\('visually-hidden', categories\.length > 0\)/);
+  assert.match(homeSource, /status\.textContent = 'Loading ways to read…'/);
   assert.match(
     source,
     /class:\s*'publishing-count[^']*'[\s\S]*role:\s*'status'[\s\S]*text:\s*'Loading Reading Lists'/,
@@ -388,7 +396,7 @@ test('Preview Open closes its modal before navigating to an existing Reading Lis
   assert.notEqual(start, -1, 'the catalog action renderer is missing');
   const body = previewSource.slice(start, previewSource.indexOf('function syncAdd', start));
   assert.match(body, /href: formatRoute\(\{ view: 'read', listId: inLibrary\.id \}\)/);
-  assert.match(body, /isPlainNavigation\(event\)[\s\S]*if \(isCurrent\(previewSession\)\) return onOpen\(list, inLibrary\);/);
+  assert.match(body, /isPlainNavigation\(event\)[\s\S]*if \(isCurrent\(previewSession\)\) return onOpen\(list, inLibrary, previewSession\.mainEventOnly\);/);
   assert.match(
     mainSource,
     /if \(\$\('#preview'\)\.open\) \$\('#preview'\)\.close\(\);\s*showView\('read',\s*\{\s*push:\s*true,\s*capturePosition:\s*false\s*\}\)/,

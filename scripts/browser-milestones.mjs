@@ -1,11 +1,13 @@
 // #874 (UX-37): Reading Journey milestones in a real browser. Finishing a section of the full Reading
 // List, or the whole list, by Done, D or the row toggle is said once in that action's own
-// announcement, drawn on the section heading or as the line the wrap-up card opens with, and taken
-// back by Undo or an unmark. The moment is under half a second, never flashes and does not play with
+// announcement. Undo reverses automatic completion; an unmark updates the count without reopening
+// the list. The moment is under half a second, never flashes and does not play with
 // reduced motion. Runs on the ephemeral port like every scenario not listed for the app origin.
 import { createEmptyState, createList, addIssuesToList, markRead, exportBackup } from '../src/js/lib/model.js';
 import { MILESTONE_MS } from '../src/js/lib/milestones.js';
 import { SAVE_EDUCATION_KEY } from '../src/js/lib/saveEducation.js';
+import { LIST_HISTORY_KEY } from '../src/js/lib/listHistory.js';
+import { ratio } from './check-palette.mjs';
 
 const KEY = 'mrt.state.v2';
 const ids = [874101, 874102, 874103, 874104];
@@ -87,14 +89,15 @@ function act(page, selector) {
 }
 
 function observe(page) {
-  return page.evaluate(() => {
+  return page.evaluate((historyKey) => {
     const heads = [...document.querySelectorAll('#rows .row-group')].map((head) => {
       const badge = head.querySelector('.rg-done');
       return {
         name: head.querySelector('.rg-name').textContent, done: head.classList.contains('is-done'),
         bar: !!head.querySelector('progress'), badge: badge ? badge.textContent : null,
         glyphHidden: badge?.querySelector('[aria-hidden="true"]')?.textContent === '✓',
-        within: badge ? badge.getBoundingClientRect().right <= document.documentElement.clientWidth : null,
+        within: badge?.checkVisibility() && badge.getBoundingClientRect().left >= 0
+          && badge.getBoundingClientRect().right <= document.documentElement.clientWidth,
       };
     });
     const cheer = document.querySelector('#list-wrap-up-cheer');
@@ -110,18 +113,19 @@ function observe(page) {
     return {
       heads,
       cheer: cheer && cheer.checkVisibility() ? {
-        text: cheer.textContent, first: cheer.parentElement.firstElementChild === cheer,
+        text: cheer.textContent, heading: cheer.closest('#list-wrap-up').querySelector('#list-wrap-up-h')?.innerText,
         card: cheer.closest('#list-wrap-up')?.checkVisibility() ?? false,
         left: Math.round(text.box.left), right: Math.round(text.box.right), lines: text.lines,
         cardLeft: Math.round(cheer.closest('#list-wrap-up').getBoundingClientRect().left),
         cardRight: Math.round(cheer.closest('#list-wrap-up').getBoundingClientRect().right),
       } : null,
+      completed: !!JSON.parse(localStorage.getItem(historyKey))?.records.some((record) => record.listId === 'journey' && record.completedAt),
       result: result ? result.querySelector('.grow')?.textContent ?? null : null,
       overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       said: [...window.__said],
       keys: Object.keys(localStorage).sort(),
     };
-  });
+  }, LIST_HISTORY_KEY);
 }
 
 const spoken = (seen, n) => seen.said.filter((text) => text.includes(title(n)));
@@ -137,7 +141,7 @@ async function heard(page, words, { count = 1, match = 'includes' } = {}) {
 
 export const milestones = {
   id: 'milestones',
-  title: 'Finishing a section or the whole list is said once, drawn in words and taken back by Undo or an unmark',
+  title: 'Finishing a section or the whole list is said once; an unmark preserves completion and Undo reverses it',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -198,20 +202,23 @@ export const milestones = {
 
     await act(page, row(ids[2], 'read'));
     await heard(page, `${title(3)} marked read.`, { match: 'equals' });
+    const beforeLast = await observe(page);
     const listMoment = await act(page, row(ids[3], 'read'));
     // The line is what is under test, so a missing one is reported by the check below, not a timeout.
     await page.waitForSelector('#list-wrap-up-cheer:not([hidden])', { timeout: 5000 }).catch(() => {});
     // Measured once the moment has settled, so the scale it starts from is not taken for the layout. A
     // transition replaced before it ends rejects its promise, and has settled all the same.
     await page.evaluate(() => Promise.all(document.getAnimations().map((animation) => animation.finished.catch(() => {}))));
-    await heard(page, `${title(4)} marked read. That is the whole order finished.`, { match: 'equals' });
+    const finalMark = `${title(4)} marked read. That is the whole order finished. Undo is available.`;
+    await heard(page, 'List completed.');
     const finishedList = await observe(page);
     t.check('the row toggle that finishes the list says so once, and that covers the section it finished',
       spoken(finishedList, 3).at(-1) === `${title(3)} marked read.`
-      && spoken(finishedList, 4).length === 1 && spoken(finishedList, 4)[0] === `${title(4)} marked read. That is the whole order finished.`
+      && finishedList.said.slice(beforeLast.said.length).join(' ') === `${finalMark} List completed.`
+      && finishedList.result === `Marked ${title(4)} read.` && finishedList.completed
       && finishedList.heads.every((head) => head.done), JSON.stringify({ three: spoken(finishedList, 3), four: spoken(finishedList, 4) }));
-    t.check('the wrap-up card opens with the All read line, on one line, inside the card',
-      finishedList.cheer?.text === 'All read!' && finishedList.cheer.first && finishedList.cheer.card && finishedList.cheer.lines === 1
+    t.check('the completed card shows its heading and the actual read count on one line of its own',
+      finishedList.cheer?.text === '4 of 4 read' && finishedList.cheer.heading === 'List completed' && finishedList.cheer.card && finishedList.cheer.lines === 1
       && finishedList.cheer.left >= finishedList.cheer.cardLeft && finishedList.cheer.right <= finishedList.cheer.cardRight,
       JSON.stringify(finishedList.cheer));
     t.check('the line and the section it finished each have their moment',
@@ -221,27 +228,32 @@ export const milestones = {
     await act(page, row(ids[3], 'read'));
     await heard(page, `${title(4)} marked unread.`, { match: 'equals' });
     const unmarked = await observe(page);
-    t.check('an unmark takes the line and the heading back and says nothing more than the unmark',
-      unmarked.cheer === null && !unmarked.heads[1].done && unmarked.heads[1].bar
-      && spoken(unmarked, 4).at(-1) === `${title(4)} marked unread.`, JSON.stringify({ heads: unmarked.heads, said: spoken(unmarked, 4) }));
+    t.check('an unmark updates the actual count and section without reopening the completed list',
+      unmarked.completed && unmarked.cheer?.text === '3 of 4 read. 1 unread' && !unmarked.heads[1].done && unmarked.heads[1].bar
+      && unmarked.said.slice(finishedList.said.length).join(' ') === `${title(4)} marked unread.`,
+      JSON.stringify({ heads: unmarked.heads, cheer: unmarked.cheer, said: spoken(unmarked, 4) }));
 
+    await press(page, '#btn-reopen-list');
+    await page.waitForSelector('#btn-hero-done', { visible: true });
+    const reopened = await observe(page);
+    t.check('reopening brings the last unread comic back to the hero and retires the wrap-up',
+      !reopened.completed && reopened.cheer === null && await page.$eval('#hero-title', (node) => node.textContent) === title(4));
     await act(page, '#btn-hero-done');
-    await page.waitForSelector('#list-wrap-up-cheer:not([hidden])', { timeout: 5000 }).catch(() => {});
-    await heard(page, `${title(4)} marked read. That is the whole order finished. Undo is available.`, { match: 'startsWith' });
+    await heard(page, 'List completed.', { count: 2 });
     const doneList = await observe(page);
-    t.check('Done that finishes the list keeps its one announcement and opens the wrap-up with the line',
-      spoken(doneList, 4).at(-1).startsWith(`${title(4)} marked read. That is the whole order finished. Undo is available.`)
-      && doneList.result === `Marked ${title(4)} read.` && doneList.cheer?.text === 'All read!', JSON.stringify(doneList.result));
+    t.check('Done also announces the mark once, saves completion and shows the final count',
+      spoken(doneList, 4).length === 3 && doneList.said.slice(reopened.said.length).join(' ').endsWith(`${finalMark} List completed.`)
+      && doneList.completed && doneList.result === `Marked ${title(4)} read.` && doneList.cheer?.text === '4 of 4 read',
+      JSON.stringify({ result: doneList.result, said: doneList.said, cheer: doneList.cheer }));
     await press(page, '#done-result button');
-    await page.waitForFunction((name) => document.querySelector('#hero-title').textContent === name, {}, title(4));
+    await page.waitForSelector('#btn-hero-done', { visible: true });
     const back = await observe(page);
-    t.check('and Undo takes it back', back.cheer === null && !back.heads[1].done, JSON.stringify(back.heads));
-    // The first saved mark has always recorded that the save explanation was given; that key is the
-    // only one a mark may add. The reading data is compared without the two stamps every write renews.
+    t.check('Undo reverses both the saved completion and the last read mark',
+      !back.completed && back.cheer === null && !back.heads[1].done && !(await saved(page)).read[ids[3]], JSON.stringify(back.heads));
     const added = back.keys.filter((key) => !start.keys.includes(key));
     const fields = (value) => JSON.stringify(Object.keys(value).filter((key) => !['writeToken', 'exportedAt'].includes(key)).sort());
-    t.check('nothing new is saved: no storage key beyond the save explanation, and the reading data keeps its fields',
-      added.join() === SAVE_EDUCATION_KEY && fields(await saved(page)) === fields(before),
+    t.check('only the save explanation and completion history are added; reading data keeps its fields',
+      added.join() === [SAVE_EDUCATION_KEY, LIST_HISTORY_KEY].sort().join() && fields(await saved(page)) === fields(before),
       JSON.stringify({ start: start.keys, now: back.keys, fields: fields(await saved(page)) }));
     t.check('the journey raises no page errors', errors.length === 0, errors.join(' / '));
   },
@@ -278,6 +290,14 @@ export const milestonePreferences = {
         };
         const cheer = style('#list-wrap-up-cheer');
         const badge = style('.rg-done');
+        const background = (selector) => {
+          for (let node = document.querySelector(selector); node; node = node.parentElement) {
+            const paint = getComputedStyle(node);
+            if (paint.backgroundImage !== 'none') return null;
+            if (paint.backgroundColor !== 'rgba(0, 0, 0, 0)') return paint.backgroundColor;
+          }
+          return null;
+        };
         const root = getComputedStyle(document.documentElement);
         const probe = document.createElement('i');
         document.body.append(probe);
@@ -291,17 +311,18 @@ export const milestonePreferences = {
         const bar = getComputedStyle(document.querySelector('#shelf-h'), '::after');
         const band = getComputedStyle(document.querySelector('#list-wrap-up'), '::before');
         return {
-          cheer: cheer && { color: cheer.color, stroke: cheer.webkitTextStrokeWidth, shadow: cheer.textShadow },
-          badge: badge && { color: badge.color, border: badge.borderTopStyle, borderWidth: badge.borderTopWidth },
+          cheer: cheer && { color: cheer.color, background: background('#list-wrap-up-cheer'), stroke: cheer.webkitTextStrokeWidth, shadow: cheer.textShadow },
+          badge: badge && { color: badge.color, background: background('.rg-done'), border: badge.borderTopStyle, borderWidth: badge.borderTopWidth },
           scheme: root.colorScheme, tokens,
           bar: { width: bar.borderTopWidth, color: bar.borderTopColor },
           band: { image: band.backgroundImage, color: band.backgroundColor },
         };
       });
       const moved = sectionMoment.length + listMoment.length;
-      t.check(`${label}: the heading badge and the All read line show, within the screen and without page overflow`,
-        seen.heads.every((head) => head.done && head.badge === '✓Complete' && head.within)
-        && seen.cheer?.text === 'All read!' && seen.cheer.left >= seen.cheer.cardLeft
+      t.check(`${label}: the heading badges and final count show within the screen and without page overflow`,
+        seen.completed && seen.heads.length === 2 && seen.heads.every((head) => head.done && head.badge === '✓Complete' && head.within)
+        && seen.cheer?.text === '4 of 4 read' && seen.cheer.heading === 'List completed' && seen.cheer.left >= seen.cheer.cardLeft
+        && seen.cheer.cardLeft >= 0 && seen.cheer.cardRight <= pass.width
         && seen.cheer.right <= seen.cheer.cardRight && seen.overflow <= 0,
         JSON.stringify({ heads: seen.heads, cheer: seen.cheer, overflow: seen.overflow }));
       t.check(`${label}: ${pass.reduce ? 'nothing moves' : 'each milestone has its moment'}`,
@@ -310,14 +331,20 @@ export const milestonePreferences = {
         : 'the line in its own color and the badge in the positive color'}`,
       !!paint.cheer && !!paint.badge && (pass.forced
         ? paint.cheer.color === paint.tokens.canvasText && paint.cheer.stroke === '0px' && paint.cheer.shadow === 'none'
-          && paint.badge.border === 'solid' && paint.badge.borderWidth === '1px'
-        : paint.cheer.color === paint.tokens.cheer && paint.badge.color === paint.tokens.teal && paint.cheer.shadow !== 'none'),
+          && paint.badge.color === paint.tokens.canvasText && paint.badge.border === 'solid' && paint.badge.borderWidth === '1px'
+        : paint.cheer.color === paint.tokens.cheer && paint.badge.color === paint.tokens.teal && paint.cheer.shadow === 'none'),
       JSON.stringify(paint));
       if (pass.forced) {
         t.check(`${label}: the heading bar and the finished-list band stay as system text color bars`,
           paint.bar.width === '3px' && paint.bar.color === paint.tokens.canvasText
           && paint.band.image === 'none' && paint.band.color === paint.tokens.canvasText,
           JSON.stringify({ bar: paint.bar, band: paint.band }));
+      } else {
+        const rgb = (value) => value?.match(/^rgb\((\d+), (\d+), (\d+)\)$/)?.slice(1).map(Number);
+        const contrast = [paint.cheer, paint.badge].map((part) => rgb(part?.color) && rgb(part.background)
+          ? ratio(rgb(part.color), rgb(part.background)) : 0);
+        t.check(`${label}: the count and badge each clear 4.5:1 against their backgrounds`,
+          contrast.every((value) => value >= 4.5), JSON.stringify({ contrast, paint }));
       }
       await undo();
     }

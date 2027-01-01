@@ -32,6 +32,7 @@ this table, so reusing a glyph for something else fails it.
 | paste | Archived symbol | Retained for older artifacts; Search now links Paste a Reading List as text |
 | issue-add | Archived symbol | Retained for older artifacts; Search now links Add a comic by hand as text |
 | characters | Characters | Characters and the Character spotlights card, both `#/spotlights` |
+| medal | Critic's Picks | The Critic's Picks card, `#/critics-picks` |
 | timeline | Modern Timeline | The Search tile and the Modern Timeline card, both `#/catalog` |
 | storylines | Archived symbol | Retained for older artifacts; the Storylines screen has been replaced by Genres |
 | screen | MCU Prep | The MCU Prep card, `#/marvel-on-screen` |
@@ -55,7 +56,8 @@ adds the two thumbs. Each Home category card has an icon and a destination arrow
 side menu and More draws the same icon. The category
 icons all differ, and each names only its own destination. The hourglass was drawn for Marvel Ages in #873, `series`,
 `creator` and `timeline` for #831, the reader behind an open book for Young readers in #897, and
-the tag for Genres in #1060. The overlapping worlds mark Universes. The left arrow marks Back only when the current history entry has an
+the tag for Genres in #1060. The overlapping worlds mark Universes, and the medal marks Critic's Picks
+(owner, 2026-12-31). The left arrow marks Back only when the current history entry has an
 earlier in-app entry.
 The same category renderer supplies the age and period cards inside Marvel Ages when those screens
 open; each adds an `ages` and `arrow-right` pair. These are not a fixed runtime node count.

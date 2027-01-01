@@ -32,6 +32,8 @@ async function question(page) {
 }
 
 async function action(page, label, input = 'keyboard') {
+  await page.waitForFunction((name) => [...document.querySelectorAll('#app-report button')]
+    .some((button) => button.textContent === name), {}, label);
   const button = await page.evaluateHandle((name) => {
     const buttons = [...document.querySelectorAll('#app-report button')];
     const button = buttons.find((node) => node.textContent === name);
@@ -52,6 +54,11 @@ async function action(page, label, input = 'keyboard') {
     }
   } finally {
     await button.dispose();
+  }
+  if (label === 'Try Undo again') {
+    await page.waitForFunction(() => document.querySelector('#app-report').textContent.includes('Undid marking'));
+  } else if (label !== 'Dismiss Undo') {
+    await page.waitForFunction(() => /Try Undo again|Undid marking/.test(document.querySelector('#app-report').textContent));
   }
 }
 
@@ -75,7 +82,7 @@ async function disabledPaint(page) {
 
 export const bulkRead = {
   id: 'mark-list-read',
-  title: 'list-wide read progress is verified, undoable and separate from completion',
+  title: 'list-wide read progress and the resulting finishes are verified and undoable',
   async run(page, t) {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -119,11 +126,10 @@ export const bulkRead = {
     await page.$eval('#full', (node) => { node.open = true; });
     await page.waitForSelector('#rows .row');
     t.check('read filter hides both unread comics before the whole-list action', await page.$$eval('#rows .row', (rows) => rows.length === 1));
-    const history = await page.evaluate(() => localStorage.getItem('mrt.list-history.v1'));
     await question(page);
     t.check('both actions use Mark all read and confirmation uses the concise shared-progress message',
       await page.$eval('#ask-body', (node) => node.textContent
-        === 'This marks 2 unread comics as read. Read progress is shared with every list containing those comics.')
+        === 'This marks them read in every list they’re in. This can complete 2 lists.')
       && await page.$eval('#ask-ok', (node) => node.textContent === 'Mark all read')
       && await page.$eval('#btn-mark-all-read', (node) => node.textContent === 'Mark all read'));
     await page.keyboard.press('Escape');
@@ -137,7 +143,8 @@ export const bulkRead = {
     await question(page);
     await page.focus('#ask-ok');
     await page.keyboard.press('Enter');
-    await page.waitForFunction(() => document.querySelector('#ring-sub').textContent === 'All read');
+    await page.waitForFunction(() => document.querySelector('#ring-sub').textContent === 'All read'
+      && document.querySelector('#app-report').textContent.includes('Undo mark all read'));
     let state = await saved(page);
     t.check('keyboard confirmation saves hidden and deferred comics, keeping the old read date',
       Object.keys(state.read).length === 3 && state.read[95101] === 123
@@ -239,13 +246,15 @@ export const bulkRead = {
     await question(page);
     await click(page, '#ask-ok');
     await page.waitForFunction(() => document.querySelector('#ring-sub').textContent === 'All read');
-    t.check('touch-sized forced-colors operation leaves completion history unchanged',
-      await page.evaluate(() => localStorage.getItem('mrt.list-history.v1')) === history);
-    await action(page, 'End undo');
+    await page.waitForFunction(() => document.querySelector('#app-report').textContent.includes('2 lists completed'));
+    t.check('touch-sized forced-colors operation finishes both lists',
+      await page.evaluate(() => JSON.parse(localStorage.getItem('mrt.list-history.v1')).records
+        .filter((record) => record.completedAt).map((record) => record.listId).sort().join() === 'bulk,shared'));
+    await action(page, 'Dismiss Undo');
     await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ENDED);
-    t.check('End undo says once that Undo ended, offers only Dismiss, and keeps focus on the page',
+    t.check('Dismiss Undo says once that Undo ended, offers only Dismiss, and keeps focus on the page',
       await endedCount(page) === 1 && await hasButtons(page, 'Dismiss')
-      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'End undo')
+      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'Dismiss Undo')
       && await page.evaluate(() => document.activeElement !== document.body), await reportButtons(page));
     t.check('the ending is spoken with its Dismiss control', await page.waitForFunction((text) => {
       const report = document.querySelector('#app-report');
@@ -258,14 +267,14 @@ export const bulkRead = {
     await question(page);
     await click(page, '#ask-ok');
     await page.waitForFunction(() => document.querySelector('#ring-sub').textContent === 'All read');
-    t.check('a new offer replaces the ended notice and offers End undo', await endedCount(page) === 0
-      && await hasButtons(page, 'Undo mark all read', 'End undo'), await reportButtons(page));
+    t.check('a new offer replaces the ended notice and offers Dismiss Undo', await endedCount(page) === 0
+      && await hasButtons(page, 'Undo mark all read', 'Dismiss Undo'), await reportButtons(page));
     await page.evaluate(() => { location.hash = '#/read/shared'; });
     await page.waitForFunction((text) => document.querySelector('#order-name').textContent === 'Shared fixture'
       && document.querySelector('#app-report').textContent.includes(text), {}, ENDED);
     t.check('opening another list says once that Undo ended, with no Undo left to press',
       await endedCount(page) === 1 && await hasButtons(page, 'Dismiss')
-      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'End undo')
+      && !await hasButtons(page, 'Undo mark all read') && !await hasButtons(page, 'Dismiss Undo')
       && await page.evaluate(() => document.activeElement !== document.body), await reportButtons(page));
     await page.evaluate(() => { location.hash = '#/read/bulk?filter=read'; });
     await page.waitForFunction(() => document.querySelector('#order-name').textContent === 'Already-read fixture');

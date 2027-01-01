@@ -228,7 +228,7 @@ export const decorativeGeneratedText = {
     await page.waitForSelector('#view-home:not([hidden])');
     const notice = '#decorative-notice-probe';
     const text = '#decorative-notice-probe-text';
-    const original = { className: 'notice notice-warn', words: 'Comics you mark read will show here.' };
+    const original = { className: 'notice notice-warn', words: 'Mark a comic read to see it here.' };
     await page.evaluate(({ className, words }) => {
       const probe = document.createElement('p');
       probe.id = 'decorative-notice-probe';

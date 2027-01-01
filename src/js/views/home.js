@@ -2,7 +2,7 @@ import { uiIcon } from '../lib/uiIcon.js';
 import { isLaunchable } from '../reader.js';
 import { readerAction, readerName } from '../lib/readerDestination.js';
 import { appLinkFor } from '../lib/marvelComicsApp.js';
-import { deferredCount } from '../lib/model.js';
+import { listReadingProgress } from '../lib/model.js';
 import { paintGlance } from '../lib/progressGlance.js';
 import { formatRoute, isPlainNavigation } from '../lib/route.js';
 import { shownName } from '../lib/accname.js';
@@ -20,7 +20,6 @@ export function createHomeView({
   getState,
   hueOf,
   labelledName,
-  listProgress,
   loadCatalog,
   onCatalogDropped,
   onCatalogLoadFailure,
@@ -72,16 +71,16 @@ export function createHomeView({
       return;
     }
 
-    const { read, total } = listProgress(getState(), id);
+    const { read, total, deferred } = listReadingProgress(getState(), id);
     nodes.continueSection.classList.toggle('continue-empty', total === 0);
-    const deferred = deferredCount(getState(), id);
     const issue = upNext(getState(), id);
     nodes.continueHeading.textContent = list.name;
     // The count is the card's one reading of its progress (#876). The bar under it repeats the same
     // numbers for the eye and is hidden from assistive technology in the markup, where it used to be a
     // named progress bar that a screen reader read straight before the identical count.
     paintGlance(el, { count: nodes.continueCount, fill: nodes.continueFill }, { read, total },
-      ` of ${total} comic${total === 1 ? '' : 's'} read${deferred ? `. ${deferred} skipped` : ''}`);
+      ` of ${total} comic${total === 1 ? '' : 's'} read${issue && deferred ? `. ${deferred} skipped` : ''}`);
+    nodes.continueCount.hidden = total === 0;
     nodes.continueBar.hidden = total === 0;
     nodes.continueDeferred.hidden = deferred === 0;
 
@@ -100,9 +99,9 @@ export function createHomeView({
       nodes.continueDone.hidden = false;
     } else {
       nodes.continueNext.textContent = total === 0
-        ? 'No comics in this Reading List yet. Open it to add comics.'
-        : deferred ? `Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
-          : 'You have read every comic in this Reading List.';
+        ? 'No comics yet.'
+        : deferred ? `${deferred} skipped comic${deferred === 1 ? '' : 's'} left.`
+          : read === total && total < list.itemIds.length ? 'Main event complete' : 'All comics read.';
       nodes.continueRead.hidden = true;
       nodes.continueDone.hidden = true;
       paintCoverUrl(
@@ -125,6 +124,7 @@ export function createHomeView({
     const nodes = elements();
     if (nodes.home.hidden) return;
     const populated = getState().listOrder.length > 0;
+    nodes.home.classList.toggle('has-library', populated);
     nodes.categoriesHeading.classList.remove('visually-hidden');
     renderContinue(populated);
     renderSavedLists(nodes.yoursSection, nodes.yoursList);
@@ -176,11 +176,9 @@ export function createHomeView({
       secondary.replaceChildren(...secondaryCategories.map(homeTile));
       primary.hidden = primaryCategories.length === 0;
       more.hidden = secondaryCategories.length === 0;
-      const statusText = categories.length
-        ? `${categories.length} ${categories.length === 1 ? 'way' : 'ways'} to read available.`
-        : 'No reading paths are bundled with this build.';
-      status.classList.toggle('visually-hidden', categories.length > 0);
-      status.hidden = false;
+      const statusText = categories.length ? '' : 'No reading paths here yet.';
+      status.classList.remove('visually-hidden');
+      status.hidden = categories.length > 0;
       if (status.textContent !== statusText) status.textContent = statusText;
     }
   }

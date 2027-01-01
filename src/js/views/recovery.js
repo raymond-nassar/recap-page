@@ -102,6 +102,8 @@ export function createRecoveryView({
     const box = elements().salvageList;
     if (!box) return;
     const copies = salvageCopies();
+    const card = box.closest?.('#recovery-copies');
+    if (card) card.hidden = copies?.length === 0;
 
     // Three answers, not two. A browser that will not enumerate its own storage has not told us
     // there is nothing; it has declined to say, and a reader whose copies are all still there must
@@ -118,7 +120,7 @@ export function createRecoveryView({
       return;
     }
     if (copies.length === 0) {
-      box.replaceChildren(el('p', { class: 'rail-hint', text: 'Nothing is being kept aside.' }));
+      box.replaceChildren();
       return;
     }
 
@@ -126,8 +128,7 @@ export function createRecoveryView({
     box.replaceChildren(
       el('p', {
         class: 'rail-hint',
-        text: `${copies.length} ${copies.length === 1 ? 'copy is' : 'copies are'} being kept, `
-          + `taking about ${salvageKb(total)} KB.`,
+        text: `${copies.length} saved, about ${salvageKb(total)} KB.`,
       }),
       el('ul', { class: 'rows' }, copies.map((c) => {
         const when = salvageWhen(c.at);
@@ -136,7 +137,7 @@ export function createRecoveryView({
             el('span', { class: 'salvage-when', text: when ? `Copy taken on ${when}` : 'Copy with no date recorded' }),
             el('span', { class: 'salvage-size', text: `about ${salvageKb(c.chars)} KB` }),
           ]),
-          el('div', { class: 'field-row' }, [
+          el('div', { class: 'stack' }, [
             el('button', {
               type: 'button',
               class: 'btn btn-g',
@@ -214,7 +215,7 @@ export function createRecoveryView({
         notify('#save-report', 'Verified the saved file matches this unreadable data. You can now start fresh.', 'ok', 'recovery-copy');
       } catch {
         if (generation !== verificationGeneration) return;
-        notify('#save-report', 'We couldn\'t check that file, and nothing was cleared. Select the downloaded copy and try again.', 'error', 'recovery-copy');
+        notify('#save-report', 'Couldn’t check the file. Nothing was cleared. Choose your download and try again.', 'error', 'recovery-copy');
       } finally {
         if (generation === verificationGeneration) input.value = '';
       }
@@ -222,9 +223,8 @@ export function createRecoveryView({
 
     nodes.btnStartFresh.addEventListener('click', async () => {
       const yes = await askConfirm({
-        title: 'Start fresh?',
-        body: 'This replaces the unreadable saved data with an empty tracker. '
-          + `${isIos ? 'A recovery copy in this app' : 'An in-browser recovery copy'} or a verified saved file must survive before anything is replaced.`,
+        title: 'Start with an empty library?',
+        body: `We’ll replace unreadable data only if ${isIos ? 'this app' : 'this browser'} keeps a recovery copy or you verify a downloaded file.`,
         confirmLabel: 'Start fresh',
       });
       if (!yes) return;
@@ -276,9 +276,8 @@ export function createRecoveryView({
       }
 
       const yes = await askConfirm({
-        title: 'Remove this copy?',
-        body: `This deletes the copy ${named}. It is a copy of saved data this app could not read, so `
-          + 'there is nothing else to recover it from. Download it first if you are not sure.',
+        title: `Permanently remove the copy ${named}?`,
+        body: `This copy is about ${salvageKb(copy.chars)} KB. It may be the only copy of this unreadable data. Download it first if you are not sure.`,
         confirmLabel: 'Remove copy',
         danger: true,
       });
@@ -288,6 +287,7 @@ export function createRecoveryView({
       notify('#salvage-report', gone
         ? `Removed the copy ${named}, freeing about ${salvageKb(copy.chars)} KB.`
         : 'That copy could not be removed, so it is still being kept.', gone ? 'ok' : 'warn');
+      nodes.salvageList.ownerDocument?.getElementById('salvage-report')?.focus();
     });
   }
 

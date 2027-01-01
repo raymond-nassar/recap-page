@@ -882,7 +882,7 @@ test('the cloud backup sentences from stage 3 are the owner\'s approved words', 
   const html = read('src/index.html');
   for (const state of STATES) {
     assert.equal(section(html, '<p class="rail-hint setgroup-note" id="transfer-summary">', '</p>', state),
-      'Moving to another device: download a complete backup and restore it there. The reading data, completion history and import draft backups below each hold one kind of data, without settings.');
+      'Moving devices? Download a complete backup and restore it on the new device.');
   }
   // F. A record that fails its checks.
   assert.equal(cloudCardStatus({ ...connected, recordUnreadable: true }),

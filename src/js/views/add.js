@@ -45,7 +45,7 @@ export function mergeSearchSelection(state, items, { listId = null, name = '' } 
     return { ...unchanged, error: 'A selected comic has no valid issue ID. Search again before saving.' };
   }
   if (listId && !Object.hasOwn(state.lists, listId)) {
-    return { ...unchanged, error: 'That Reading List no longer exists. Choose another list.' };
+    return { ...unchanged, error: 'List removed. Choose another list.' };
   }
   const listName = String(name).trim();
   if (!listId && (!listName || listName.length > MAX_NAME)) {
@@ -217,10 +217,10 @@ const CBL_INVALID = 'This reading list couldn\'t be opened. Check that it\'s a .
 const CBL_PICKER_UNAVAILABLE = 'The file picker couldn\'t open. You can paste your reading list instead.';
 const CBL_BUSY = 'Finish any open file operation first.';
 const CBL_WARNING = 'The details from this search could be wrong. Check them before choosing a comic.';
-const CBL_CONSENT = 'It will receive the series names and years below, and can see your IP address and normal connection information. It won\'t receive your file, its name, comic numbers, or saved progress.';
+const CBL_CONSENT = 'The site sees your IP address and normal connection details, not your file, filename, comic numbers or progress.';
 const CBL_LIMIT = 'The search stopped at its limit. You can still review the matches it found.';
 const CBL_FAILED = "Search couldn't finish and found no matches. Try again later.";
-const CBL_FAILED_FOUND = "Search couldn't finish. You can still review the matches it found.";
+const CBL_FAILED_FOUND = 'Search incomplete. Review the matches below.';
 const CBL_UNFINISHED = "Comic search couldn't finish. Try again later.";
 const CBL_EMPTY = 'No matches found. Your import is unchanged.';
 
@@ -236,7 +236,9 @@ export function cblSourceSentence({ name, filename }, when = new Date()) {
 }
 
 export function cblSummary(added, waiting) {
-  return `${added} comics added. ${waiting} positions still need a match. Your reading progress is unchanged.`;
+  const saved = added ? `${added} ${added === 1 ? 'comic' : 'comics'} added.` : 'No comics added.';
+  const left = waiting ? ` ${waiting} ${waiting === 1 ? 'entry needs' : 'entries need'} a match.` : '';
+  return `${saved} Draft saved.${left} Your reading progress is unchanged.`;
 }
 
 export function cblRowText(entry, row, outcome) {
@@ -422,7 +424,7 @@ export function createAddView({
       refreshBuilders();
     }
     if (!result.ok) {
-      notify(report, result.uncertain ? result.error : `Nothing was saved. Your selected comics are still here. ${result.error}`, 'error');
+      notify(report, result.uncertain ? result.error : `Not saved. Your selection is still here. ${result.error}`, 'error');
       return;
     }
     for (const item of submitted) {
@@ -471,7 +473,7 @@ export function createAddView({
     }, 'Save selected comics');
     const missing = el('p', {
       class: 'notice notice-warn', hidden: true,
-      text: 'That Reading List no longer exists. Choose another list.',
+      text: 'List removed. Choose another list.',
     });
     const report = el('div', { id: `${prefix}-selection-report`, class: 'results', tabindex: -1 });
     const validation = wireFieldValidation({
@@ -550,11 +552,11 @@ export function createAddView({
     const reason = friendly(status.error);
     if (!loaded) {
       const lead = `Couldn't load the comics. ${reason}`;
-      return { text: `${lead} Search again to try once more.`, spoken: lead };
+      return { text: `${lead} Try searching again.`, spoken: lead };
     }
     const showing = status.total != null ? `Showing ${count(loaded)} of ${count(status.total)}.` : `Showing ${comics(loaded)}.`;
     const lead = `Couldn't load all the comics. ${showing}`;
-    return { text: `${lead} ${reason} Search again to load the rest, or choose from the comics below.`, spoken: lead };
+    return { text: `${lead} ${reason} Choose a result below or search again for the rest.`, spoken: lead };
   }
   // The plain reason replaces the raw error inline, so the raw error is kept one click away rather
   // than dropped. It is not announced.
@@ -597,8 +599,6 @@ export function createAddView({
           label: 'Add a comic by hand',
           onClick: () => showView('add-manual', { push: true }),
         });
-      } else if (!couldNotConnect(status, 0)) {
-        box.append(el('p', { class: 'rail-hint', text: 'No comics to show. Try a different search.' }));
       }
       refreshBuilders();
       if (config.focusResults) resultHeading.focus();
@@ -889,7 +889,7 @@ export function createAddView({
         const box = $(results);
         box.replaceChildren();
         if (!items.length) {
-          notify(results, `No ${many} match “${query}”. Searched all ${count(total)} in the index.`, 'warn');
+          notify(results, `No matches for “${query}” in ${count(total)} ${many}. Try another name.`, 'warn');
           return;
         }
         const summary = matched > items.length
@@ -993,7 +993,7 @@ export function createAddView({
         if (!matches.length) {
           row.append(el('p', {
             class: 'notice notice-warn',
-            text: `No candidates found for “${title}”. This source position is still saved. Try Find match again later.`,
+            text: `No match for “${title}”. Entry saved. Try Find match later.`,
           }));
           announce(`No candidates found for ${title}.`);
           return;
@@ -1061,12 +1061,17 @@ export function createAddView({
   }
 
   function showImportResult(result) {
-    const resolved = importDraft.draft?.occurrences.filter((entry) => entry.applied).length ?? 0;
+    const applied = importDraft.draft?.occurrences.filter((entry) => entry.applied) ?? [];
+    const resolved = new Set(applied.map((entry) => entry.choice?.issueId ?? entry.issueId)).size;
     const added = result.added ?? 0;
     const cblDraft = isCblSource(importDraft.draft?.rawText);
     const waiting = importDraft.draft?.occurrences.filter((entry) => entry.issueId == null && !entry.choice).length ?? 0;
+    const saved = added ? `${comics(added)} added in order.` : 'No comics added.';
+    const existing = resolved > added ? ` ${resolved - added} already in the list.` : '';
+    const unmatched = waiting ? ` ${waiting} ${waiting === 1 ? 'entry needs' : 'entries need'} a match. Choose Find match.` : '';
+    const repeats = applied.length > resolved ? ' Repeated entries stay in the draft.' : '';
     importMessage = !result.ok ? result.error : cblDraft ? cblSummary(added, waiting)
-      : `Imported ${added} comic${added === 1 ? '' : 's'}, ${Math.max(0, resolved - added)} already present. Import source is saved. Resolved comics are in their source positions; gaps and duplicate occurrences remain in this draft.`;
+      : `${saved}${existing} Draft saved.${unmatched}${repeats}`;
     if (result.ok && result.readerSaved && result.added > 0) {
       const transition = onNonEmptyListSave(result);
       importMessage = withSaveEducation(importMessage, transition);
@@ -1075,6 +1080,20 @@ export function createAddView({
     renderImportDraft();
     announce(importMessage);
     $('#import-report').focus();
+  }
+
+  function renderImportTarget() {
+    const field = $('#import-text');
+    const resuming = field.readOnly && field.value === displayedSource;
+    $('#import-target').hidden = resuming || looksLikeCbl(field.value);
+    $('#import-submit').hidden = resuming;
+    if (resuming) return;
+    const { lists } = getState();
+    const id = getActiveListId();
+    const target = Object.hasOwn(lists, id ?? '') ? lists[id] : null;
+    $('#import-existing').hidden = !target;
+    $('#import-existing-name').textContent = target?.name ?? '';
+    if (!target) $('#import-new-list').checked = true;
   }
 
   function renderImportDraft() {
@@ -1098,6 +1117,7 @@ export function createAddView({
       }
       field.readOnly = false;
     }
+    renderImportTarget();
     const box = $('#import-report');
     const stopFocused = Boolean(cblLookup) && cblLookup.stop === globalThis.document?.activeElement;
     const reviewFocused = globalThis.document?.activeElement?.name === 'cbl-review';
@@ -1108,7 +1128,7 @@ export function createAddView({
     if (!draft) return;
     box.append(el('p', {
       class: 'rail-hint',
-      text: `Saved source: ${draft.occurrences.length} positions for ${draft.destination.name}. It stays until you discard it. Complete and cloud backups include it. For other backups, download it in Backup & settings.`,
+      text: `Draft: ${draft.occurrences.length} ${draft.occurrences.length === 1 ? 'entry' : 'entries'} for ${draft.destination.name}. It stays until you discard it. Download it in Backup & settings.`,
     }));
     if (dirty && field.value !== display.replace(/\r\n?/g, '\n')) box.append(el('p', {
       class: 'notice notice-warn',
@@ -1127,7 +1147,7 @@ export function createAddView({
         const expected = importDraft.capture();
         button.disabled = true;
         const yes = await askConfirm({
-          title: 'Discard this import source?',
+          title: 'Discard this draft and its earlier copies?',
           body: draftSourceRemovalQuestion(isIos),
           confirmLabel: 'Discard draft',
           danger: true,
@@ -1168,7 +1188,7 @@ export function createAddView({
       if (!review.attention) cblReviewView = 'all';
       const active = cblReviewView ?? 'attention';
       box.append(el('p', { class: 'rail-hint', 'data-cbl-summary': '',
-        text: `In list: ${review.saved}. Repeated: ${review.repeated}. Needs attention: ${review.attention}.` }));
+        text: `In list: ${review.saved} · Repeats: ${review.repeated} · To review: ${review.attention}` }));
       box.append(el('fieldset', { class: 'filters' }, [
         el('legend', { class: 'filter-legend', text: 'Review import' }),
         ...[['attention', 'Needs attention'], ['all', 'All positions']].map(([value, label]) => el('label', { class: 'fp' }, [
@@ -1256,7 +1276,7 @@ export function createAddView({
       result = await runCblLookup(draft, {
         service: search.cblService,
         confirm: ({ baseUrl, queries }) => askConfirm({
-          title: `Search using ${new URL(baseUrl).host}?`,
+          title: `Send these series and years to ${new URL(baseUrl).host}?`,
           body: `${CBL_CONSENT} ${queries.map(({ series, year }) => `${series} (${year})`).join('; ')}`,
           confirmLabel: 'Search',
         }).then((yes) => {
@@ -1308,12 +1328,12 @@ export function createAddView({
 
   async function importCbl(read) {
     if (importDraft.draft) {
-      showImportResult({ ok: false, error: 'A saved import draft already exists. Resume or export and discard it before starting another.' });
+      showImportResult({ ok: false, error: 'Resume your saved draft, or download and discard it before starting another.' });
       return;
     }
     const answer = await askSyncChoice({
-      title: 'Does this reading list contain only Marvel comics?',
-      body: "Yes adds exact matches from the app's reading lists for you. No lets you pick every match.",
+      title: 'Only Marvel comics in this list?',
+      body: 'Yes adds exact matches from Recap Page. If not or unsure, choose each match yourself.',
       loadLabel: 'Yes, only Marvel comics',
       keepLabel: 'No, or I\'m not sure',
       focusKeep: true,
@@ -1467,13 +1487,13 @@ export function createAddView({
       if (!found.length) {
         notify(
           '#manual-candidates',
-          `Nothing on the wiki matched “${phrase}”. Its pages are named like “X-Men Vol 7 26”, so the series and the comic number usually find it. You can still add the comic without any details.`,
+          'No match. Try “X-Men Vol 7 26” or add the comic without details.',
           'warn',
         );
         return;
       }
       const choices = el('div', { class: 'results' }, [
-        el('p', { class: 'rail-hint', text: 'Pick the comic you meant. Nothing is added until you press Add comic.' }),
+        el('p', { class: 'rail-hint', text: 'Pick a match, then choose Add comic to save it.' }),
       ]);
       for (const candidate of found) {
         choices.append(el('div', { class: 'result' }, [
@@ -1515,7 +1535,7 @@ export function createAddView({
     if (url && (!isSafeMarvelUrl(url) || isReaderUrl(url))) {
       manualUrlValidation.fail(isReaderUrl(url)
         ? 'This link can\'t be used. Use a comic details address or leave it blank.'
-        : 'That URL is not a marvel.com address. Leave it blank if you do not have one.');
+        : 'Enter a marvel.com link or leave this blank.');
       return;
     }
     const wikiId = manualMatch?.marvelIssueId ?? null;
@@ -1528,8 +1548,8 @@ export function createAddView({
       notify(
         '#manual-report',
         holders.length
-          ? `That is the comic you already have in ${holders.join(', ')}, so nothing was added and nothing was changed.`
-          : 'The tracker already holds that comic, so nothing was added and nothing was changed.',
+          ? `Already in ${holders.join(', ')}. Nothing changed.`
+          : 'Already in your library. Nothing changed.',
         'warn',
       );
       return;
@@ -1651,6 +1671,7 @@ export function createAddView({
       } else pastedSource = null;
     });
     $('#import-text').addEventListener('input', (event) => {
+      renderImportTarget();
       if (pastedSource !== null && event.currentTarget.value !== pastedSource.replace(/\r\n?/g, '\n')) pastedSource = null;
     });
     importValidation = wireFieldValidation({
@@ -1698,6 +1719,7 @@ export function createAddView({
   function renderDestination() {
     const text = addDestination();
     for (const target of document.querySelectorAll('.add-target')) target.textContent = text;
+    renderImportTarget();
     refreshBuilders();
     renderImportDraft();
   }

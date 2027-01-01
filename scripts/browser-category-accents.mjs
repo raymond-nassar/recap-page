@@ -234,7 +234,7 @@ async function pageHeaders(page) {
 
 export const categoryPageHeaders = {
   id: 'category-page-headers',
-  title: 'every Home category page, Universes and Creators included, wears its card\'s color as a top bar over a soft wash',
+  title: 'every Home category page, Critic\'s Picks, Universes and Creators included, wears its card\'s color as a top bar over a soft wash',
   async run(page, t) {
     for (const width of [1280, 390]) {
       await open(page, { width });
@@ -242,8 +242,8 @@ export const categoryPageHeaders = {
         await theme(page, name);
         const rows = await pageHeaders(page);
         const keys = rows.map(({ key }) => key);
-        t.check(`${width}px ${name}: Universes and Creators are among the Home category pages checked`,
-          rows.length === 8 && keys.includes('universes') && keys.includes('creators'), JSON.stringify(keys));
+        t.check(`${width}px ${name}: Critic's Picks, Universes and Creators are among the Home category pages checked`,
+          rows.length === 9 && keys.includes('critics-picks') && keys.includes('universes') && keys.includes('creators'), JSON.stringify(keys));
         // The wash is one flat tint of the card's color across the header, not a diagonal fade from
         // its corner, which left a smudge behind the start of the title.
         const wrong = rows.filter(({ channel, edge, edgeHeight, wash, tint }) => !channel
@@ -251,7 +251,7 @@ export const categoryPageHeaders = {
         t.check(`${width}px ${name}: each category page draws its top bar and wash from its own card's color`,
           wrong.length === 0, JSON.stringify(wrong));
         // Five category pages are browsing grids that stop at Home's 72rem, and their headers fill that
-        // span (owner, 2026-12-29); the other three keep the reading column. Within each group the bar
+        // span (owner, 2026-12-29); the other four keep the reading column. Within each group the bar
         // keeps one length, and on a phone every header is the same width.
         const browsing = new Set(['view-genres', 'view-marvel-ages', 'view-marvel-on-screen', 'view-creators', 'view-universes']);
         const groups = [rows.filter(({ view: id }) => browsing.has(id)), rows.filter(({ view: id }) => !browsing.has(id))];
@@ -259,7 +259,7 @@ export const categoryPageHeaders = {
           groups[0].length === 5 && groups.every((group) => new Set(group.map(({ width: w }) => w)).size === 1)
           && (width > 1200 ? groups[0][0].width > groups[1][0].width : groups[0][0].width === groups[1][0].width),
           JSON.stringify(rows.map(({ key, width: w }) => [key, w])));
-        t.check(`${width}px ${name}: the eight category pages show eight different top bars`,
+        t.check(`${width}px ${name}: the nine category pages show nine different top bars`,
           new Set(rows.map(({ edge }) => edge)).size === rows.length, JSON.stringify(rows.map(({ key, edge }) => [key, edge])));
         t.check(`${width}px ${name}: every category page title keeps the text color`,
           rows.every(({ title, text }) => title === text), JSON.stringify(rows.map(({ key, title, text }) => [key, title, text])));
@@ -271,7 +271,7 @@ export const categoryPageHeaders = {
     await open(page, { width: 1280, forced: true });
     const forced = await pageHeaders(page);
     t.check('forced colors give every category page header one system color for its top bar and no wash',
-      forced.length === 8 && new Set(forced.map(({ edge }) => edge)).size === 1 && forced[0].edge !== 'none'
+      forced.length === 9 && new Set(forced.map(({ edge }) => edge)).size === 1 && forced[0].edge !== 'none'
       && forced.every(({ wash }) => wash === 'none'),
       JSON.stringify(forced.map(({ key, edge, wash }) => ({ key, edge, wash }))));
     // Forced colors repaint every background with the system color before it can be read, so the
@@ -286,7 +286,7 @@ export const categoryPageHeaders = {
       return getComputedStyle(head).forcedColorAdjust;
     }));
     t.check('forced colors: every category header can be opted out of the system repaint for reading',
-      optedOut.length >= 8 && optedOut.every((value) => value === 'none'), JSON.stringify(optedOut));
+      optedOut.length >= 9 && optedOut.every((value) => value === 'none'), JSON.stringify(optedOut));
     const authored = await pageHeaders(page);
     const alpha = (color) => {
       if (color === 'transparent') return 0;
@@ -294,7 +294,7 @@ export const categoryPageHeaders = {
       return parts?.length === 4 ? Number(parts[3]) : parts?.length === 3 ? 1 : NaN;
     };
     t.check('forced colors: the stylesheet itself removes each category header\'s tint',
-      authored.length === 8 && authored.every(({ tint }) => alpha(tint) === 0),
+      authored.length === 9 && authored.every(({ tint }) => alpha(tint) === 0),
       JSON.stringify(authored.map(({ key, tint }) => [key, tint])));
     await open(page, { width: 1280 });
   },

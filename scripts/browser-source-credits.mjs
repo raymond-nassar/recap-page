@@ -1,5 +1,4 @@
 import { readFileSync } from 'node:fs';
-import { updatedLabel } from '../src/js/lib/catalog.js';
 
 const catalog = JSON.parse(readFileSync(new URL('../src/data/catalog.json', import.meta.url), 'utf8'));
 const cases = [
@@ -101,17 +100,18 @@ export const sourceCredits = {
       }
       await page.$eval(`${card} [data-act="preview"]`, (button) => button.click());
       await page.waitForSelector('#preview[open]');
+      await page.$eval('#preview-about', (node) => { node.open = true; });
       const preview = await page.$eval('#preview-source', (node) => ({
         text: node.textContent,
         href: node.querySelector('a')?.href,
         visible: node.querySelector('a')?.checkVisibility(),
       }));
-      t.check(`${surface}: Preview keeps full attribution, section and snapshot visible`,
+      t.check(`${surface}: Preview credits the source and section without a snapshot date`,
         preview.visible && preview.href === (expectedUrl ?? list.source)
         && preview.text.includes(expectedOrigin ?? list.sourceOrigin)
         && (!(expectedSection ?? list.sourceSection) || preview.text.includes(`Section: ${expectedSection ?? list.sourceSection}`))
         && (expectedUrl == null || expectedSection !== null || !preview.text.includes('Section:'))
-        && preview.text.includes(`Snapshot taken ${updatedLabel(list)}`), JSON.stringify(preview));
+        && !preview.text.includes('Snapshot taken'), JSON.stringify(preview));
       if (expectedUrl) {
         // The button sits outside About, so it is checked with About closed as well as open.
         const checkVisit = async (about, holder, surfaceName) => {
@@ -183,12 +183,13 @@ export const sourceCredits = {
         && document.activeElement.href === href, maker.picksSource));
     await page.$eval(`${makerCard} [data-act="preview"]`, (button) => button.click());
     await page.waitForSelector('#preview[open]');
+    await page.$eval('#preview-about', (node) => { node.open = true; });
     const makerPreview = await page.$eval('#preview-source', (node, fn) => ({
       text: node.textContent, links: new Function(`return (${fn})`)()(node),
     }), linksOf.toString());
     t.check('two-source Preview keeps full attribution and links both sites',
-      makerPreview.text.startsWith(`Source: ${maker.sourceOrigin}, with picks from Comic Book Reading Orders · `)
-      && makerPreview.text.includes(`Snapshot taken ${updatedLabel(maker)}`)
+      makerPreview.text.startsWith(`Source: ${maker.sourceOrigin}, with picks from Comic Book Reading Orders`)
+      && !makerPreview.text.includes('Snapshot taken')
       && makerPreview.links[0].href === maker.source && makerPreview.links[1].href === maker.picksSource
       && makerPreview.links.slice(0, 2).every((link) => link.fits && link.target === '_blank' && link.rel === 'noopener noreferrer'),
       JSON.stringify(makerPreview));
@@ -231,6 +232,7 @@ export const sourceCredits = {
     }, linksOf.toString(), multi.readingNote);
     const aboutOk = (about) => about.first === 'rail-hint list-reading-note' && about.firstText === multi.readingNote
       && about.noteCount === 1 && about.visible && about.text.startsWith(multiText) && multiLinks(about.links);
+    await page.$eval('#preview-about', (node) => { node.open = true; });
     const preview = await multiAbout('#preview-source');
     const description = await page.$eval('#preview-desc', (node) => node.textContent).catch(() => '');
     t.check('multi-source Preview shows the reading note first, apart from the plot description, then every credit',
@@ -240,6 +242,7 @@ export const sourceCredits = {
     await page.$eval('#preview-add a[data-act="main"]', (link) => link.click());
     await page.waitForFunction((note) => [...document.querySelectorAll('#view-read:not([hidden]) #order-source .list-reading-note')]
       .some((node) => node.textContent === note), {}, multi.readingNote);
+    await page.$eval('#order-desc', (node) => { node.open = true; });
     const saved = await multiAbout('#order-source');
     const catalogId = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).lists)
       .map((list) => list.catalogId));

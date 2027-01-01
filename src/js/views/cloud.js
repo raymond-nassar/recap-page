@@ -59,13 +59,13 @@ const shortTime = (at) => new Date(at).toLocaleTimeString(undefined, { hour: '2-
 // What the backups are doing, for a browser that agreed to back up.
 export function cloudBackupStatus({ phase, code, retryAt, lastUploadAt }, { name = 'OneDrive', when = longTime, at = shortTime, scope } = {}) {
   const last = lastUploadAt ? ` Last backed up ${when(lastUploadAt)}.` : '';
-  if (phase === 'saving') return 'Backing up now.';
+  if (phase === 'saving') return `Backing up now.${last}`;
   if (phase === 'up-to-date') return lastUploadAt ? `Backed up ${when(lastUploadAt)}.` : 'Backed up.';
-  if (phase === 'pending') return `Changes are waiting to be backed up.${last}`;
+  if (phase === 'pending') return `Backup pending.${last}`;
   if (phase === 'waiting') return `${WAITS[code] ?? 'Backups are waiting.'}${last}`;
-  if (phase === 'retrying') return `The last backup did not finish, so it is tried again${retryAt ? ` at ${at(retryAt)}` : ''}.${last}`;
+  if (phase === 'retrying') return `Backup didn’t finish. Retrying${retryAt ? ` at ${at(retryAt)}` : ''}.${last}`;
   if (phase === 'failed') {
-    const stopped = code === 'quota' ? `${name} is full, so backups have stopped. Free some space there, then try again.`
+    const stopped = code === 'quota' ? `Backups stopped. Free space in ${name}, then try again.`
       : code === 'oversize' || code === 'too-large' ? 'Your saved data is larger than a cloud backup can be, so backups have stopped.'
         : code === 'unsupported' ? scope === 'device' ? 'Cloud backup cannot work on this device, so backups have stopped.' : 'This browser cannot make cloud backups, so backups have stopped.'
           : code === 'storage' || code === 'unreadable' ? scope === 'device' ? 'Recap Page could not read its saved data or its cloud backup record, so backups have stopped.' : 'This browser could not read its saved data or its cloud backup record, so backups have stopped.'
@@ -298,6 +298,8 @@ export function cloudEraseOutcome(result) {
 // in the owner's session (P02-T07, step 9).
 export function renderCloudCopy(model, root = globalThis.document) {
   const on = Boolean(model?.shown);
+  const importNote = root?.getElementById?.('import-cloud-note');
+  if (importNote) importNote.hidden = !on;
   for (const node of root?.querySelectorAll?.('[data-cloud-copy="on"], [data-cloud-copy="off"]') ?? []) {
     node.hidden = (node.dataset?.cloudCopy === 'on') !== on;
   }
@@ -308,8 +310,8 @@ export function cloudSyncQuestion(offer, { when = longTime } = {}) {
   const { remote, local } = offer;
   const marked = (time) => time === null ? 'not marked read yet' : `last marked read ${when(time)}`;
   const facts = [
-    `${remote.device} saved progress at ${when(remote.createdAt)}: ${remote.readCount} comics read, ${marked(remote.lastReadAt)}.`,
-    `This device: ${local.readCount} comics read, ${marked(local.lastReadAt)}.`,
+    `${remote.device}: ${plural(remote.readCount, 'comic')} read, ${marked(remote.lastReadAt)}. Backup: ${when(remote.createdAt)}.`,
+    `This device: ${plural(local.readCount, 'comic')} read, ${marked(local.lastReadAt)}.`,
   ];
   const others = offer.othersDiffering > 0
     ? `${plural(offer.othersDiffering, 'other device')} also ${offer.othersDiffering === 1 ? 'has' : 'have'} different progress.` : '';
@@ -320,17 +322,17 @@ export function cloudSyncQuestion(offer, { when = longTime } = {}) {
       ? `Choose which progress to keep using.${offer.keepLocal === false ? '' : ' The other is kept as a copy.'}`
       : `Loading replaces what is on this device.${offer.keepLocal === false ? '' : " A copy of this device's progress is kept, and you can go back to it from Backup & settings."}`;
   return {
-    title: different ? 'Your progress differs between devices' : 'Newer progress found',
+    title: different ? 'Which progress do you want to use?' : `Newer progress on ${remote.device}`,
     body: [...facts, others, warning].filter(Boolean).join('\n\n'),
     keepLabel: "Keep this device's progress",
-    loadLabel: different ? "Load the other device's progress" : 'Load newer progress',
+    loadLabel: different ? `Load progress from ${remote.device}` : 'Load newer progress',
     focusKeep: different || loadDisabled, loadDisabled,
   };
 }
 
 export function cloudSyncDiscardQuestion() {
   return {
-    title: 'Continue without Go back?',
+    title: 'Give up the option to go back?',
     body: "The app will no longer offer Go back for the earlier restore. This does not change this device's progress or delete the cloud copies now. If you later load other progress or go back, the app may remove older kept copies.",
     confirmLabel: 'Continue without Go back',
   };
@@ -576,8 +578,6 @@ export function createCloudBackupView({
   let toggling = null;
   let shownDiscovery = null;
   let opened = false;
-  // The intro as the page wrote it, for when one service is offered.
-  let introText = null;
   // Whether the line under the card says automatic backup is on (true) or off (false) for this browser.
   // It is withdrawn once the switch shows otherwise, as when the folder is deleted or another profile
   // reconnects and this browser is asked again, so the card never says on beside an unticked switch.
@@ -609,7 +609,7 @@ export function createCloudBackupView({
     const rows = [];
     if (device.current) rows.push(copyRow(device, device.current, 'current', from));
     if (device.previous) rows.push(copyRow(device, device.previous, 'previous', from));
-    const heading = device.current || device.previous ? from : 'Backups that could not be read';
+    const heading = device.current || device.previous ? from : 'Unreadable backups';
     return el('section', { class: 'cloud-device' }, [
       el('h4', { text: device.own ? `${heading} (${scope === 'device' ? 'this device' : 'this browser'})` : heading }),
       rows.length ? el('ul', { class: 'cloud-copies' }, rows) : null,
@@ -631,7 +631,9 @@ export function createCloudBackupView({
     if (discovery.state === 'failed') parts.push(el('p', { class: 'rail-hint', text: cloudErrorText(discovery.message, model.scope) }));
     const result = discovery.result;
     if (result) {
-      if (result.devices.length === 0) parts.push(el('p', { class: 'rail-hint', text: `There are no Recap Page backups in this ${name} yet.` }));
+      if (result.devices.length === 0 && discovery.state !== 'failed' && discovery.state !== 'loading') {
+        parts.push(el('p', { class: 'rail-hint', text: 'No Recap Page backups here yet.' }));
+      }
       for (const device of result.devices) parts.push(deviceSection(device, model.scope));
       if (result.omitted > 0) parts.push(el('p', { class: 'rail-hint', text: `${plural(result.omitted, 'more device')} not shown.` }));
       if (result.unrecognized > 0) parts.push(el('p', { class: 'rail-hint', text: `${plural(result.unrecognized, 'other file')} in the folder ${result.unrecognized === 1 ? 'was' : 'were'} left alone.` }));
@@ -679,13 +681,11 @@ export function createCloudBackupView({
     for (const [provider, { button }] of Object.entries(PROVIDERS)) {
       if (nodes[button]) nodes[button].hidden = !choices.includes(provider);
     }
-    if (nodes.intro && introText === null) introText = nodes.intro.textContent;
     if (nodes.intro) {
-      nodes.intro.textContent = choices.length > 0
-        ? `Keep a complete backup in your own ${choices.map((provider) => PROVIDERS[provider].name).join(' or ')}, made automatically as you read.`
-        : introText;
+      const providers = choices.map((provider) => PROVIDERS[provider].name).join(' or ') || own(model.provider)?.name || 'cloud account';
+      nodes.intro.textContent = `Turn on automatic backup to save complete backups to your ${providers}.`;
     }
-    nodes.retry.hidden = !(model.on && (model.backup.phase === 'failed' || model.backup.phase === 'retrying'));
+    nodes.retry.hidden = !(model.on && (model.backup.phase === 'failed' || (model.backup.phase === 'retrying' && !model.backup.retryAt)));
     nodes.primary.hidden = choices.length === 0 && nodes.retry.hidden;
     const agreed = model.agreed && !model.askedAgain;
     nodes.auto.hidden = !(connected || (model.agreed && host !== 'not-connected' && host !== 'signing-in'));
@@ -829,8 +829,8 @@ export function createCloudBackupView({
         return;
       }
       const yes = await askConfirm({
-        title: 'Replace all saved data with this backup?',
-        body: `From ${checked.device}, made ${when(checked.createdAt)}. ${completeRestoreQuestion(checked.summary, { source: 'backup' })}`,
+        title: `Restore the backup from ${checked.device}, ${when(checked.createdAt)}?`,
+        body: completeRestoreQuestion(checked.summary, { source: 'backup' }),
         confirmLabel: 'Restore this backup',
         danger: true,
       });
@@ -887,7 +887,7 @@ export function createCloudBackupView({
       if (choice) {
         const answer = await askConfirmChoice({
           title, body, confirmLabel: 'Disconnect',
-          choiceLabel: 'Also delete this device\'s cloud backups', choiceConfirmLabel: 'Delete and disconnect',
+          choiceLabel: `Also delete this device's backups from ${name}`, choiceConfirmLabel: 'Delete and disconnect',
         });
         if (!answer) return;
         deleteFirst = answer.choice;
@@ -900,8 +900,8 @@ export function createCloudBackupView({
       // One question at a time: should the deletion stop part way, disconnecting is asked again on its own.
       if (deleteFirst && !(await deleteOwnBackups(model))) {
         const anyway = await askConfirm({
-          title: 'Disconnect anyway?',
-          body: `Some of this device's backups are still in ${name}. To delete them later, connect again and use Delete this device's cloud backups, or delete them in ${name} itself.`,
+          title: `Disconnect with backups still in ${name}?`,
+          body: `Reconnect to delete this device's backups later, or delete them in ${name}.`,
           confirmLabel: 'Disconnect anyway',
         });
         if (!anyway) return;
@@ -919,10 +919,10 @@ export function createCloudBackupView({
     return run(async () => {
       const review = getModel().sync?.phase === 'review' ? getModel().sync.review : null;
       const yes = await askConfirm(review ? {
-        title: 'Continue without checking these backups?',
+        title: `Continue with ${plural(review.unchecked.length, 'unchecked backup')}?`,
         body: `${plural(review.unchecked.length, 'backup')} in the list could not be checked. ${
           plural(review.remotes.length, 'device backup')
-        } could be checked. Unchecked backups may contain different progress. Continuing does not delete them or select an older backup. This acknowledgment applies only to this check.`,
+        } could be checked. Unchecked backups may contain newer or different progress. Continuing does not delete them or select an older backup. This acknowledgment applies only to this check.`,
         confirmLabel: 'Continue with unchecked backups',
       } : {
         title: 'Back up this device anyway?',
@@ -939,9 +939,9 @@ export function createCloudBackupView({
   function syncBack() {
     return run(async () => {
       const yes = await askConfirm({
-        title: 'Go back to what was on this device before?',
+        title: 'Restore this device’s earlier progress?',
         body: "Loading the kept copy replaces what is on this device. A separate cloud copy of this device's current progress is kept first.",
-        confirmLabel: 'Go back to what was on this device before',
+        confirmLabel: 'Restore earlier progress',
       });
       if (!yes) return;
       const result = await onSyncBack();

@@ -100,7 +100,7 @@ test('only saved legacy orders offer deliberate offline preparation of their ori
       assert.equal(calls[0][1], expected);
       assert.equal(calls[0][2].legacy, true);
       assert.match(f.get('list-offline-action').textContent, /Refresh.*offline/i);
-      assert.match(f.get('list-offline-status').textContent, /ready/i);
+      assert.match(f.get('list-offline-status').textContent, /verified for offline use/i);
       assert.equal(JSON.stringify(f.state), before);
     }
 
@@ -139,7 +139,7 @@ test('legacy offline preparation can be cancelled and is withdrawn if the saved 
     f.get('list-offline-cancel').click();
     await settle();
     assert.equal(active.signal.aborted, true);
-    assert.match(f.get('list-offline-status').textContent, /earlier completed offline copy is unchanged/i);
+    assert.match(f.get('list-offline-status').textContent, /earlier offline copy is unchanged/i);
     assert.equal(JSON.stringify(f.state), before);
 
     f.get('list-offline-action').click();
@@ -306,7 +306,7 @@ test('failed published-order checks report a retry and recheck once on reopening
       f.get('list-actions').events.toggle();
       await settle();
       assert.equal(checks, 2);
-      assert.equal(f.get('list-offline-status').textContent, 'Offline copy verified and ready on this device.');
+      assert.equal(f.get('list-offline-status').textContent, 'List verified for offline use on this device.');
       assert.equal(JSON.stringify(f.state), before);
     }
 
@@ -367,11 +367,11 @@ test('closing Reading List options withdraws a check and ignores late failures',
       f.get('list-actions').events.toggle();
       await settle();
       assert.equal(checks, 2);
-      assert.equal(f.get('list-offline-status').textContent, 'Offline copy verified and ready on this device.');
+      assert.equal(f.get('list-offline-status').textContent, 'List verified for offline use on this device.');
       if (!beforeToggle) {
         rejectFirst(new Error('internal fixture detail'));
         await settle();
-        assert.equal(f.get('list-offline-status').textContent, 'Offline copy verified and ready on this device.');
+        assert.equal(f.get('list-offline-status').textContent, 'List verified for offline use on this device.');
       }
       f.view.render();
       await settle();
@@ -906,7 +906,7 @@ test('a list switched to book by book is already up to date with its published o
     await settle();
     await settle();
     assert.equal(f.getQuestion(), undefined);
-    assert.equal(f.get('list-revision-status').textContent, 'Your list already includes this published order. Your list is unchanged.');
+    assert.equal(f.get('list-revision-status').textContent, 'This list already includes the published order. Nothing changed.');
     assert.equal(f.getSaves(), 0);
   } finally {
     delete globalThis.document;

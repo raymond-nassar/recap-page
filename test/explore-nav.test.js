@@ -14,13 +14,13 @@ test('Explore lists Home\'s sections in its own approved order, with their card 
   const items = exploreItems({ el, createIcon: (name) => { icons.push(name); return name; }, sections: exploreSections(HOME_CATEGORIES) });
   const links = items.map((item) => item.children[0]);
   assert.deepEqual(links.map((link) => link.children[1].text), [
-    'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep',
+    "Critic's Picks", 'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep',
     'Marvel Ages', 'Young readers', 'Universes', 'Creators',
   ]);
-  const routes = ['catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators'];
+  const routes = ['critics-picks', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators'];
   assert.deepEqual(links.map((link) => link.href), routes.map((route) => `#/${route}`));
   assert.deepEqual(links.map((link) => link.dataset.view), routes);
-  assert.deepEqual(icons, ['timeline', 'story-types', 'characters', 'screen', 'ages', 'reader', 'universes', 'creator']);
+  assert.deepEqual(icons, ['medal', 'timeline', 'story-types', 'characters', 'screen', 'ages', 'reader', 'universes', 'creator']);
 });
 
 test('Explore hides a section Home hides for having no Reading Lists', () => {
@@ -34,9 +34,10 @@ test('Explore hides a section Home hides for having no Reading Lists', () => {
 
 test('a page inside a section is current under that section, and a Home shortcut under none', () => {
   for (const { route } of HOME_CATEGORIES) assert.equal(exploreSectionFor(route, sections), route);
+  assert.equal(exploreSectionFor('critics-picks', sections), 'critics-picks');
   assert.equal(exploreSectionFor('universe', sections), 'universes');
   for (const { route } of PUBLISHING_CATEGORIES) assert.equal(exploreSectionFor(route, sections), 'marvel-ages', route);
-  for (const view of ['home', 'critics-picks', 'library-links', 'new-to-comics', 'library', 'add', 'read', 'data']) {
+  for (const view of ['home', 'library-links', 'new-to-comics', 'library', 'add', 'read', 'data']) {
     assert.equal(exploreSectionFor(view, sections), null, view);
   }
 });

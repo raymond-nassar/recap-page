@@ -150,7 +150,7 @@ export function createGuideComparison({ el, getRoot, getDialog, loadCatalog, loa
       if (side.hasLinkedSections) notes.push(`Comics that are only in sections linked from ${guide.name} aren't counted here.`);
     }
     if (!groups.length) notes.unshift('Neither guide has comics we can compare.');
-    else if (!firstOnly.comics.length && !secondOnly.comics.length) notes.unshift('These guides include the same comics counted here.');
+    else if (!firstOnly.comics.length && !secondOnly.comics.length) notes.unshift('All counted comics match.');
     result.replaceChildren(
       heading,
       el('p', { text: `${firstGuide.name} and ${secondGuide.name}` }),

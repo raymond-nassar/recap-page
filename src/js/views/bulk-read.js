@@ -1,4 +1,4 @@
-import { isRead } from '../lib/model.js';
+import { isRead, readingIssueIds } from '../lib/model.js';
 import { canonicalReaderValue } from '../lib/listHistory.js';
 import { KEY } from '../storage.js';
 
@@ -6,15 +6,16 @@ const NOTICE = 'bulk-read';
 
 function listScope(state, id) {
   const list = state.lists[id];
-  return list ? JSON.stringify([list.id, list.created, list.catalogId, list.itemIds]) : null;
+  return list ? JSON.stringify([list.id, list.created, list.catalogId, readingIssueIds(list)]) : null;
 }
 
 function unreadIds(state, id) {
-  return state.lists[id]?.itemIds.filter((issueId) => !isRead(state, issueId)) ?? [];
+  const list = state.lists[id];
+  return list ? readingIssueIds(list).filter((issueId) => !isRead(state, issueId)) : [];
 }
 
 export function createBulkReadView({
-  store, button, getListId, isCurrent, canSave, askConfirm, notify, clearNotice, reconcile, focusCurrentView, focusRetry,
+  store, history, button, getListId, isCurrent, canSave, askConfirm, notify, clearNotice, reconcile, focusCurrentView, focusRetry,
 }) {
   let pending = false;
   let undo = null;
@@ -29,7 +30,7 @@ export function createBulkReadView({
   }
 
   function holds(record) {
-    return !store.blocked && store.seenToken === record.token
+    return !store.blocked && store.seenToken === record.token && (!record.receipt || history.canUndoFinish(record.receipt))
       && listScope(store.state, record.id) === record.scope;
   }
 
@@ -51,6 +52,8 @@ export function createBulkReadView({
 
   function render() {
     const control = button();
+    const list = store.state.lists[getListId()];
+    control.textContent = list && readingIssueIds(list) !== list.itemIds ? 'Mark main event read' : 'Mark all read';
     control.disabled = !canWrite() || unreadIds(store.state, getListId()).length === 0;
     control.setAttribute('aria-disabled', String(pending || control.disabled));
     if (undo && !settling && !holds(undo)) withdraw();
@@ -69,7 +72,7 @@ export function createBulkReadView({
     const id = ++reported;
     shown = id;
     notify('#app-report', message, kind, NOTICE, action, end
-      ? { label: 'End undo', onClick: () => endUndo(end) }
+      ? { label: 'Dismiss Undo', onClick: () => endUndo(end) }
       : {
         label: 'Dismiss',
         onClick: () => {
@@ -103,14 +106,20 @@ export function createBulkReadView({
   function offer(record, failed = false, error = null) {
     report(failed
       ? (error ?? 'Undo could not be saved. You can try again while your reading data is unchanged.')
-      : `Marked ${record.ids.length} comic${record.ids.length === 1 ? '' : 's'} read in ${record.name}. Undo is available until your next saved reading-data change.`,
-    failed ? 'error' : 'ok', {
-      label: failed ? 'Try Undo again' : 'Undo mark all read',
+      : `Marked ${record.ids.length} comic${record.ids.length === 1 ? '' : 's'} read in ${record.name}.${record.completion} Undo is available until your next saved reading-data change.`,
+    failed || record.failure ? 'error' : 'ok', {
+      label: failed ? 'Try Undo again' : record.focused ? 'Undo mark main event read' : 'Undo mark all read',
       onClick: () => undoRead(record),
     }, { end: record });
   }
 
-  function undoRead(record) {
+  async function undoRead(record) {
+    if (record.receipt && !history.canUndoFinish(record.receipt) && undo === record) {
+      report('Completion history changed or is unavailable. Nothing was undone. Review your completed lists.');
+      undo = null;
+      focusCurrentView();
+      return;
+    }
     if (undo !== record || !holds(record)) {
       // A kept reference to an older offer must not end a newer one it never belonged to.
       if (undo && undo !== record) return;
@@ -146,7 +155,9 @@ export function createBulkReadView({
       return;
     }
     undo = null;
-    report(`Undid marking ${record.ids.length} issue${record.ids.length === 1 ? '' : 's'} read in ${record.name}.`, 'ok');
+    const reversal = record.receipt && await history.undoFinish(record.receipt);
+    if (reversal && !reversal.ok) report(`Comics marked unread. Check your completed lists. ${reversal.error}`);
+    else report(`Undid marking ${record.ids.length} issue${record.ids.length === 1 ? '' : 's'} read in ${record.name}.`, 'ok');
     render();
     focusCurrentView();
   }
@@ -162,22 +173,29 @@ export function createBulkReadView({
       return;
     }
     const scope = listScope(state, id);
+    const focused = readingIssueIds(list) !== list.itemIds;
+    const finishing = () => history?.known ? history.finishingLists(store.state, ids) : [];
+    const targets = finishing();
+    const count = targets.length;
+    const effect = count ? ` This can complete ${count} ${count === 1 ? 'list' : 'lists'}.` : '';
     pending = true;
     render();
     try {
       const yes = await askConfirm({
-        title: `Mark all comics in \u201c${list.name}\u201d as read?`,
-        body: `This marks ${ids.length} unread comic${ids.length === 1 ? '' : 's'} as read. Read progress is shared with every list containing those comics.`,
-        confirmLabel: 'Mark all read',
+        title: `Mark ${ids.length} unread comic${ids.length === 1 ? '' : 's'} in \u201c${list.name}\u201d as read?`,
+        body: `This marks them read in every list they’re in.${focused ? ' Tie-ins are not affected.' : ''}${effect}`,
+        confirmLabel: focused ? 'Mark main event read' : 'Mark all read',
       });
       if (!yes) return;
       if (!isCurrent() || getListId() !== id || !canWrite()
         || listScope(store.state, id) !== scope
+        || JSON.stringify(finishing()) !== JSON.stringify(targets)
         || JSON.stringify(unreadIds(store.state, id)) !== JSON.stringify(ids)) {
         report('The Reading List or its progress changed while the question was open. Review it and choose Mark all read again.');
         return;
       }
       const at = Date.now();
+      const before = store.state;
       const result = save((current) => {
         const read = { ...current.read };
         for (const issueId of ids) read[issueId] = at;
@@ -187,7 +205,18 @@ export function createBulkReadView({
         report(result.storeReported ? 'No comics were marked read.' : result.error);
         return;
       }
-      undo = { id, scope, ids, name: list.name, token: store.seenToken };
+      const token = store.seenToken;
+      const receipt = history?.finishRead(before, result.state, ids);
+      const outcome = receipt && await receipt.saved;
+      const failure = outcome && !outcome.ok;
+      const completion = !receipt ? '' : failure ? ` ${outcome.error}`
+        : ` ${receipt.count} ${receipt.count === 1 ? 'list' : 'lists'} completed.`;
+      undo = { id, scope, ids, name: list.name, token, receipt, completion, failure, focused };
+      if (receipt?.uncertain) {
+        undo = null;
+        report(`Comics marked read.${completion}`);
+        return;
+      }
       offer(undo);
     } finally {
       pending = false;

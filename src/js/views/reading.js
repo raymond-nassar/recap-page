@@ -17,7 +17,8 @@ import {
   upNext,
   coverUrl,
   isDeferred, setDeferred, queuedIssueIds, listReadingProgress, issueRating,
-  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, PROVIDER_GCD_SUPPLEMENT, releaseDateLabel,
+  OWNER_EXTERNAL_SUPPLEMENT, OWNER_GCD_SUPPLEMENT, PROVIDER_GCD_SUPPLEMENT,
+  mainEventIds, readingIssueIds, setMainEventOnly, listProgress,
 } from '../lib/model.js';
 import { localDayString } from '../lib/availability.js';
 import { guardIdentityImport, identityConflicts } from '../lib/identityReconcile.js';
@@ -153,6 +154,7 @@ export function createReadingView({
   isHydrationActive,
   isStateBlocked,
   isCompleted = () => false,
+  history,
   issueFocusAnchor,
   launch: launchSaved,
   loadCatalog = null,
@@ -295,7 +297,7 @@ export function createReadingView({
       showVisit(null);
     }
     if (typeof open === 'boolean') disclosure.open = open;
-    else if (changed || arrival) disclosure.open = true;
+    else if (changed || arrival) disclosure.open = false;
     disclosure.hidden = !list?.description && !aboutHasSource && !hasBookNote;
     if (!list?.catalogId || !loadCatalog || (!changed && !arrival)) return;
     if (aboutRequest?.pending) return;
@@ -324,6 +326,7 @@ export function createReadingView({
         if (!current()) return;
         request.pending = false;
         retry.removeAttribute('aria-disabled');
+        disclosure.open = true;
         status.textContent = `Source credit could not be loaded: ${error.message}. Your saved list is unchanged.`;
         if (!source.contains(retry)) source.append(retry);
         return;
@@ -436,7 +439,17 @@ export function createReadingView({
     }
   }
 
+  function switchScope(enabled) {
+    const id = activeListId();
+    const { ok, state } = updateState((current) => setMainEventOnly(current, id, enabled));
+    if (!ok || !state.lists[id] || Boolean(state.lists[id].mainEventOnly) !== enabled) return;
+    $('#main-event-only').focus();
+    announce(enabled ? 'Showing the main event only.' : 'Showing the main event and tie-ins.');
+  }
+
   function wire() {
+    $('#main-event-only')?.addEventListener('click', () => switchScope(!ownList(activeListId())?.mainEventOnly));
+    $('#show-tie-ins')?.addEventListener('click', () => switchScope(false));
     phoneOverview = globalThis.matchMedia('(max-width: 700px)');
     phoneOverview.addEventListener('change', syncPhoneOverview);
     syncPhoneOverview();
@@ -560,7 +573,7 @@ export function createReadingView({
       if (!list) return;
       const note = await askNote({
         title: `Note on \u201c${list.name}\u201d`,
-        body: 'Only you see this. It is saved on this device and travels in your backup file.',
+        body: 'Notes save on this device and are included in reading-data and complete backups.',
         label: 'Your note about this Reading List',
         value: list.note || '',
       });
@@ -575,7 +588,7 @@ export function createReadingView({
       if (!list) return;
       const yes = await askConfirm({
         title: `Remove \u201c${list.name}\u201d from your library?`,
-        body: 'This removes your library copy, its personal note and custom order. Comic read progress is kept. Bundled Reading Lists are unchanged. You can undo this removal during this session.',
+        body: 'Removes your copy, its note and custom order. Comic progress and the original guide stay. You can undo this during this session.',
         confirmLabel: 'Remove from library',
       });
       if (!yes) return;
@@ -717,9 +730,11 @@ export function createReadingView({
     const scrollContext = doneScrollContext(surface);
     const wasRead = isRead(getState(), issue.issueId);
     let before = null;
-    const { state } = updateState((current) => { before = current; return markRead(current, issue.issueId, true); });
+    const { ok, state } = updateState((current) => { before = current; return markRead(current, issue.issueId, true); });
+    if (!ok) return;
     const transition = recordDirectProgressSave({ wasRead, state, issueId: issue.issueId });
     if (!transition) return;
+    const finish = finishRead(before, state, issue.issueId);
     const next = upNext(getState(), activeListId());
     const { deferred } = listReadingProgress(getState(), activeListId());
     // #874: a section finished by this mark joins the one announcement and Done's result. Finishing
@@ -728,10 +743,10 @@ export function createReadingView({
     const section = milestone.section && !milestone.list ? ` ${sectionSentence(milestone.section.name)}` : '';
     const said = next ? `${issue.title} marked read.${section} Next up: ${next.title}.`
       : deferred ? `${issue.title} marked read.${section} Only skipped comics left. ${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped.`
-        : `${issue.title} marked read. That is the whole order finished.`;
-    announce(withSaveEducation([said, offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, section)].filter(Boolean).join(' '), transition));
+        : `${issue.title} marked read. ${!$('#all-read').hidden ? 'Main event complete.' : 'That is the whole order finished.'}`;
+    announce(withSaveEducation([said, offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, section, finish)].filter(Boolean).join(' '), transition));
     celebrate(milestone, issue.issueId);
-    if (!next) focusDoneLanding(surface);
+    if (!next) focusDoneLanding(surface, finish?.includes(listId));
   }
 
   function render() {
@@ -758,15 +773,14 @@ export function createReadingView({
     }
 
     const { read, total, deferred } = listReadingProgress(getState(), id);
-    const seriesCount = new Set(
-      list.itemIds.map((issueId) => getState().issues[issueId]?.seriesName).filter(Boolean),
-    ).size;
+    const scope = $('#main-event-only');
+    if (scope) {
+      scope.hidden = !mainEventIds(list.catalogId, list.itemIds);
+      scope.setAttribute('aria-pressed', String(!!list.mainEventOnly));
+    }
 
     $('#order-name').textContent = list.name;
-    $('#order-sub').textContent = [
-      `${total} comic${total === 1 ? '' : 's'}`,
-      seriesCount ? `${seriesCount} series` : null,
-    ].filter(Boolean).join(' · ');
+    $('#order-sub').textContent = scope && !scope.hidden && !list.mainEventOnly ? 'Includes tie-ins' : '';
     renderAbout();
 
     const pct = total ? read / total : 0;
@@ -795,9 +809,10 @@ export function createReadingView({
     placeListOptions();
     syncReadingProgress();
     $('#reading-empty').hidden = !empty;
-    $('#all-read').hidden = true;
+    const full = listProgress(getState(), id);
+    $('#all-read').hidden = completed || !!issue || !!deferred || full.read === full.total;
     $('#all-deferred').hidden = completed || !!issue || deferred === 0;
-    $('#all-deferred-count').textContent = `${deferred} unread comic${deferred === 1 ? ' is' : 's are'} skipped in this Reading List.`;
+    $('#all-deferred-count').textContent = `${deferred} skipped comic${deferred === 1 ? '' : 's'} left.`;
     // Arriving at a list renders the hero alone, so it may only hide Coming up. Showing it is
     // renderShelf's call, or an empty "0 comics" heading returns under the last comic (#1243).
     if (!issue) $('#shelf-sec').hidden = true;
@@ -830,7 +845,7 @@ export function createReadingView({
     $('#hero-by').hidden = echoesTitle(presentation.byline, issue.title);
     $('#hero-desc').hidden = !presentation.description;
     $('#hero-desc').textContent = presentation.description;
-    const cardFacts = presentation.facts.filter((item) => !item.detailsOnly);
+    const cardFacts = presentation.facts.filter(({ key }) => key === 'Pages' || key === 'Released');
     $('#hero-facts').replaceChildren(...cardFacts.map((item) => fact(item.key, item.value, item.className, item.hint)));
     // #1241: an empty list kept its margins, leaving a blank band on comics with no credits, pages or date.
     $('#hero-facts').hidden = !cardFacts.length;
@@ -927,7 +942,7 @@ export function createReadingView({
               el('div', { class: 'ph' }, [img, fb]),
               el('div', { class: 'lab' }, [
                 el('b', { text: short }),
-                year,
+                year ? el('span', { class: 'visually-hidden', text: year }) : null,
               ]),
             ],
           }),
@@ -964,7 +979,9 @@ export function createReadingView({
       const list = getState().lists[id];
       if (!list) { commitRows(rows, desired); return; }
 
-      const all = listItems(getState(), id);
+      const visible = list.mainEventOnly && new Set(readingIssueIds(list));
+      const saved = listItems(getState(), id);
+      const all = visible ? saved.filter((item) => visible.has(item.issueId)) : saved;
       const empty = all.length === 0;
       const eventLayout = eventReadingLayout(list.catalogId, all);
       if (!eventLayout) {
@@ -1156,7 +1173,7 @@ export function createReadingView({
         if (headingKey) headingKeyOf.set(item.issueId, headingKey);
 
         const rating = issueRating(getState(), item.issueId);
-        const rowKey = `${rowCacheKey(item, currentId, today, getSettings().covers)}|${rating}|${isStateBlocked()}`;
+        const rowKey = `${rowCacheKey(item, currentId, today, getSettings().covers)}|${rating}|${isStateBlocked()}|${!!visible}`;
         const readerKey = JSON.stringify(readerPresentation(item, 'saved'));
         const entry = rowCache.get(item.issueId);
         const cached = entry?.readerKey === readerKey && entry.catalogId === list.catalogId ? entry : null;
@@ -1204,11 +1221,9 @@ export function createReadingView({
             el('div', { class: 'rm' }, [
               item.deferred ? el('span', { class: 'badge badge-unknown' }, item.read
                 ? 'Read. Stays skipped if marked unread' : 'Skipped') : null,
-              item.seriesName ? el('span', { text: seriesOnly(item.seriesName) }) : null,
               tieInRatingLabels(el, list.catalogId, item),
               detailsBadge(el, item),
               item.source === 'manual' ? el('span', { class: 'badge badge-unknown' }, 'by hand') : null,
-              ymd(item.onSale) ? el('span', { text: releaseDateLabel(item.onSale) }) : null,
             ]),
             collectedEditionLabels(el, list.catalogId, item),
             el('button', {
@@ -1398,7 +1413,7 @@ export function createReadingView({
           }, 'View on marvel.com')
           : null,
       ], { hidden: !reader.launchable && !detailUrl(item) && !optionsRoot }),
-      group('Order', [
+      !ownList(listId)?.mainEventOnly && group('Order', [
         el('button', {
           type: 'button',
           class: 'mini has-tooltip',
@@ -1420,9 +1435,7 @@ export function createReadingView({
           el('span', { class: 'mini-label', text: 'Move down' }),
         ]),
       ]),
-      // S1 (owner, 2026-12-12): on a phone the empty Add a note and Rate this comic prompts gave every
-      // row two extra lines before anything was written. There they live here instead, and a saved
-      // note or rating stays in the row, where it is read and edited. Wider screens never show this.
+      // Keep saved notes and ratings in the row, but offer empty prompts only on demand.
       !item.note || rating === null ? group(null, [
         item.note ? null : el('button', {
           type: 'button', class: 'mini',
@@ -1470,8 +1483,17 @@ export function createReadingView({
     return options;
   }
 
-  function toggleSavedRead(item, isCurrent = () => true) {
-    if (!item || savedReaderIssue(getState(), item.issueId) !== item || !isCurrent()) {
+  function finishRead(before, state, issueId) {
+    const receipt = history?.finishRead(before, state, [issueId]);
+    if (receipt) void receipt.saved.then((result) => {
+      if (!result.ok || receipt.cancelled) return;
+      announce(receipt.count === 1 ? 'List completed.' : `${receipt.count} lists completed.`);
+    });
+    return receipt;
+  }
+
+  function toggleSavedRead(item, stillCurrent = () => true) {
+    if (!item || savedReaderIssue(getState(), item.issueId) !== item || !stillCurrent()) {
       announce('That saved comic changed. Open its current details before marking progress.');
       return;
     }
@@ -1480,11 +1502,14 @@ export function createReadingView({
     const { ok, state } = updateState((current) => { before = current; return toggleRead(current, item.issueId); });
     if (!ok) return;
     const transition = recordDirectProgressSave({ wasRead, state, issueId: item.issueId });
+    const finish = !wasRead && finishRead(before, state, item.issueId);
+    const undo = finish && isCurrent()
+      ? offerDoneUndo(item, 'hero', activeListId(), true, null, '', finish) : '';
     const milestone = readMilestones(before, state, activeListId(), item.issueId);
     const reached = milestone.list ? ' That is the whole order finished.'
       : milestone.section ? ` ${sectionSentence(milestone.section.name)}` : '';
     announce(withSaveEducation(
-      `${item.title} ${isRead(state, item.issueId) ? 'marked read' : 'marked unread'}.${reached}`,
+      `${item.title} ${isRead(state, item.issueId) ? 'marked read' : 'marked unread'}.${reached}${undo ? ` ${undo}` : ''}`,
       transition,
     ));
     celebrate(milestone, item.issueId);
@@ -1535,13 +1560,13 @@ export function createReadingView({
     }
     const note = await askNote({
       title: `Note on \u201c${held.title}\u201d`,
-      body: 'Only you see this. It is saved on this device and travels in your backup file.',
+      body: 'Notes save on this device and are included in reading-data and complete backups.',
       label: 'Your note about this comic',
       value: getState().notes[held.issueId] || '',
     });
     if (note === null) return;
     if (savedReaderIssue(getState(), held.issueId) !== held || !isCurrent()) {
-      announce('The saved comic or details context changed. Your note was not saved; open its current details to try again.');
+      announce('Note not saved. Reopen this comic’s details and try again.');
       return;
     }
     const { ok } = updateState((state) => setIssueNote(state, held.issueId, note));
@@ -1681,6 +1706,7 @@ export function createReadingView({
         title: current.issues[issueId]?.title ?? `Issue ${issueId}`,
         collectedIn: list.collectedIn?.[issueId],
         deferred: isDeferred(current, listId, issueId),
+        mainEventOnly: list.mainEventOnly,
         itemIds: next.lists[listId].itemIds,
         editions: next.lists[listId].collectedIn,
       };
@@ -1837,14 +1863,16 @@ export function createReadingView({
     const list = state.lists[listId];
     return {
       surface, listId, issueId, itemIds: list?.itemIds, deferred: list?.deferredIssueIds,
-      readAt: state.read[issueId], queued: queuedIssueIds(state, listId).join(),
+      readAt: state.read[issueId], queued: queuedIssueIds(state, listId).join(), scope: list?.mainEventOnly,
     };
   }
 
   function doneContextHolds(context, state = getState()) {
     const now = doneContext(context.listId, context.issueId, state);
     return !isStateBlocked() && DONE_SURFACES[context.surface].current() && state.active === context.listId
-      && !!now.itemIds && !isCompleted(state, context.listId)
+      && !!now.itemIds && now.scope === context.scope
+      && (!context.finish || history.canUndoFinish(context.finish))
+      && (!isCompleted(state, context.listId) || context.finish?.includes(context.listId))
       && now.itemIds === context.itemIds && now.deferred === context.deferred
       && now.readAt === context.readAt && now.queued === context.queued;
   }
@@ -1855,16 +1883,16 @@ export function createReadingView({
   // result goes after its command group, so nothing above the pressed control moves, as with the
   // reader hint; when Done finished the queue the hero is gone, and the heading that replaced it,
   // which already takes focus, is where the reader is looking. Home's Continue reading has a Done of
-  // its own for the same list. Its card keeps the command row when nothing is next, so the result
-  // stays under the row while Done hides with Read and the card's heading takes focus. Each offer
+  // its own for the same list. Auto-completion can hide that card on the next repaint, so the result
+  // goes outside it and focus goes to the Home heading rather than the disappearing card. Each offer
   // stands only while the view it was made in is showing.
   const DONE_SURFACES = {
     hero: {
       button: '#btn-hero-done',
       current: () => isCurrent(),
-      anchor: () => [['#hero', '#hero-primary-actions'], ['#all-deferred', '#all-deferred-h'], ['#list-wrap-up', '#list-wrap-up-h']]
+      anchor: () => [['#hero', '#hero-primary-actions'], ['#all-deferred', '#all-deferred-h'], ['#all-read', '#all-read-h'], ['#list-wrap-up', '#list-wrap-up-h']]
         .find(([section]) => !$(section).hidden)?.[1],
-      landing: () => [['#hero', '#btn-hero-done'], ['#all-deferred', '#all-deferred-h'], ['#list-wrap-up', '#list-wrap-up-h']]
+      landing: () => [['#hero', '#btn-hero-done'], ['#all-deferred', '#all-deferred-h'], ['#all-read', '#all-read-h'], ['#list-wrap-up', '#list-wrap-up-h']]
         .find(([section]) => !$(section).hidden)?.[1],
     },
     home: {
@@ -1891,10 +1919,11 @@ export function createReadingView({
   // Only a saved mark is offered back: a refused write has been reported already, and its rollback
   // left nothing for Undo to reverse. What this returns joins Done's own announcement, because the
   // result is deliberately not a live region and that announcement is the one thing said.
-  function offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, reached = '') {
+  function offerDoneUndo(issue, surface, listId, surfaceWasCurrent, scrollContext, reached = '', finish = null) {
     if (!isRead(getState(), issue.issueId) || activeListId() !== listId) return '';
     const result = { issueId: issue.issueId, title: issue.title, offered: true, surface };
     result.context = doneContext(listId, issue.issueId, getState(), surface);
+    result.context.finish = finish;
     // A route change during insertion can otherwise leave an offer after its repaint has passed.
     if ((surfaceWasCurrent && !doneResultHolds(result))
       || !paintDoneResult(result, `Marked ${issue.title} read.${reached}`, 'ok', 'Undo')) return '';
@@ -1902,7 +1931,7 @@ export function createReadingView({
       if (doneResult === result) retireDoneResult();
       return '';
     }
-    revealCoveredDone(result, scrollContext);
+    if (scrollContext) revealCoveredDone(result, scrollContext);
     return 'Undo is available.';
   }
 
@@ -1931,7 +1960,7 @@ export function createReadingView({
         type: 'button', class: 'quiet', 'aria-label': `Undo, put ${result.title} back in line`,
         onclick: () => undoSkip(result),
       }, label),
-      el('button', { type: 'button', class: 'quiet', onclick: openDeferred }, 'See skipped comics'),
+      ...($('#all-deferred').hidden ? [el('button', { type: 'button', class: 'quiet', onclick: openDeferred }, 'See skipped comics')] : []),
     ];
   }
 
@@ -1981,7 +2010,9 @@ export function createReadingView({
   // place, unless the hero or end state it stood in has since been hidden.
   function paintDoneResult(result, msg, kind, label = null) {
     const inPlace = result.node?.isConnected && result.node.getClientRects().length > 0;
-    const anchor = inPlace ? null : doneResultAnchor(result.surface);
+    const anchor = inPlace ? null
+      : result.surface === 'home' && result.context.finish?.includes(result.context.listId)
+        ? $('#home-continue') : doneResultAnchor(result.surface);
     if (!inPlace && !anchor) {
       if (doneResult === result) retireDoneResult();
       return false;
@@ -2051,8 +2082,8 @@ export function createReadingView({
   // The Done that was pressed, which always shows a comic again after a successful Undo, and
   // otherwise the heading Done itself sends focus to: the end state's in the reading view, the
   // card's on Home.
-  function focusDoneLanding(surface) {
-    const target = DONE_SURFACES[surface].landing();
+  function focusDoneLanding(surface, finishing = false) {
+    const target = surface === 'home' && finishing ? null : DONE_SURFACES[surface].landing();
     if (target) $(target).focus({ preventScroll: true });
     else focusCurrentView();
   }
@@ -2061,7 +2092,7 @@ export function createReadingView({
   // and withdraw the result mid-transaction, so the result is marked as settling until the outcome
   // is known. The context is checked inside the transaction, against the state the write replaces,
   // and only the saved state proves success, as with removal Undo.
-  function undoDone(result) {
+  async function undoDone(result) {
     if (doneResult !== result || !result.offered) {
       announce(`Undo is no longer available for ${result.title}.`);
       return;
@@ -2081,7 +2112,20 @@ export function createReadingView({
     }
     const { ok, state } = outcome;
     if (ok && undone && state === getState() && !isRead(state, result.issueId)) {
-      const message = `Marked ${result.title} unread. It is up next again.`;
+      if (result.context.finish) {
+        result.offered = false;
+        result.settling = true;
+        const reversed = await history.undoFinish(result.context.finish);
+        result.settling = false;
+        if (result !== doneResult) return;
+        if (!reversed.ok || state !== getState() || activeListId() !== result.context.listId) {
+          retireDoneResult();
+          if (!reversed.ok) announce('Marked unread. Check your completed lists before continuing.');
+          return;
+        }
+      }
+      const next = queuedIssueIds(state, result.context.listId)[0] === result.issueId;
+      const message = `Marked ${result.title} unread.${next ? ' It is up next again.' : ''}`;
       Object.assign(result, { offered: false, context: doneContext(result.context.listId, result.issueId, getState(), result.surface) });
       paintDoneResult(result, message, 'ok');
       focusDoneLanding(result.surface);

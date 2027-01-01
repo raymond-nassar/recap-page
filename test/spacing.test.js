@@ -222,7 +222,7 @@ test('a shadow is a whole elevation token or a ring drawn with stroke widths, an
     '.x { box-shadow: inset 0 calc(-1 * var(--stroke-3)) 0 currentColor; }',
     '.x { box-shadow: 0 0 0 var(--stroke-node-halo) var(--bg); }',
     '.x { box-shadow: none; text-shadow: none; }',
-    '.x { text-shadow: var(--text-shadow-offset); }',
+    '.x { text-shadow: var(--text-shadow-art); }',
   ]) assert.deepEqual(rawFindings(rule), [], rule);
 
   // A role token stands for a surface that already plays that role with a shadow scaled by

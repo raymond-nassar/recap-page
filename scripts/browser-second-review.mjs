@@ -239,8 +239,11 @@ export const secondReviewPreview = {
           };
         });
         const label = `${width}px ${theme}`;
-        // This harness has no offline store, so the action first shows its longest state. That state
-        // and its explanation must take full rows rather than squeeze beside Add.
+        // The transient checking label can fit beside Add. Exercise the longer unsupported state explicitly.
+        await page.evaluate(() => {
+          document.querySelector('#preview-offline [data-act="offline"]').textContent = 'Offline preparation unavailable';
+          document.querySelector('#preview-offline-status [role="status"]').textContent = 'Offline preparation is not supported in this browser.';
+        });
         const long = await measure();
         if (width === 393) {
           t.check(`${label}: a long offline state stacks, each action a full row at least 44px tall`,
@@ -252,7 +255,7 @@ export const secondReviewPreview = {
           const action = document.querySelector('#preview-offline [data-act="offline"]');
           action.textContent = 'Make available offline';
           action.disabled = false;
-          for (const status of document.querySelectorAll('#preview-offline [role="status"]')) status.textContent = '';
+          document.querySelector('#preview-offline-status [role="status"]').textContent = '';
         });
         await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         const m = await measure();

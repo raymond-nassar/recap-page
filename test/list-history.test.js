@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { Store, KEY } from '../src/js/storage.js';
 import {
   MAX_LISTS, SCHEMA_VERSION, createEmptyState, createList, addIssuesToList,
-  deleteList, restoreList, duplicateList, exportBackup,
+  deleteList, restoreList, duplicateList, exportBackup, markRead,
 } from '../src/js/lib/model.js';
 import {
   LIST_HISTORY_KEY, LIST_HISTORY_FORMAT, LIST_HISTORY_COPY_FORMAT, MAX_HISTORY_BYTES,
@@ -125,6 +125,89 @@ function harness({ readerRaw = readerValue(), historyRaw = null, locks = serialL
   history.load();
   return fixture;
 }
+
+test('a final shared read finishes both underlying lists once and Undo keeps feedback and earlier completions', async () => {
+  let state = markRead(markRead(seedState(), 3, true), 4, true);
+  state = createList(state, { id: 'c', name: 'Finished earlier', itemIds: [2] });
+  state = createList(state, { id: 'd', name: 'Already all read', itemIds: [1] });
+  state = createList(state, { id: 'empty', name: 'Empty' });
+  const earlier = recordFor(state, 'c', { completedAt: 800, rating: 'down' });
+  const h = harness({ readerRaw: readerValue(state), historyRaw: historyValue([earlier]) });
+  const before = h.reader.state;
+  assert.equal(h.history.finishRead(before, before, [1]), null);
+  const after = h.reader.update((current) => markRead(current, 2, true));
+  const receipt = h.history.finishRead(before, after, [2]);
+  assert.equal((await receipt.saved).ok, true);
+  assert.equal(h.storage.writes.filter((key) => key === LIST_HISTORY_KEY).length, 1);
+  assert.deepEqual(h.history.completedIds(after).sort(), ['a', 'b', 'c']);
+  assert.deepEqual(h.history.getRecord(after, 'c'), earlier);
+  await h.history.rate('a', 'up');
+  assert.equal(h.history.canUndoFinish(receipt), true);
+  h.reader.update((current) => markRead(current, 2, false));
+  assert.equal((await h.history.undoFinish(receipt)).ok, true);
+  assert.deepEqual(h.history.completedIds(before), ['c']);
+  assert.equal(h.history.getRecord(before, 'a').rating, 'up');
+  assert.deepEqual(h.history.getRecord(before, 'c'), earlier);
+});
+
+test('queued final reads accept earlier local finishes but not another tab’s history', async () => {
+  for (const external of [false, true]) {
+    const h = harness({ readerRaw: readerValue(markRead(seedState(), 4, true)) });
+    const finish = (id) => {
+      const before = h.reader.state;
+      const after = h.reader.update((state) => markRead(state, id, true));
+      return h.history.finishRead(before, after, [id]);
+    };
+    const first = finish(2);
+    const second = finish(3);
+    if (external) {
+      h.storage.map.set(LIST_HISTORY_KEY, historyValue([recordFor(h.reader.state, 'a')]));
+      h.history.load();
+    }
+    assert.equal((await first.saved).ok, !external);
+    assert.equal((await second.saved).ok, !external);
+    assert.deepEqual(h.history.completedIds(h.reader.state).sort(), external ? ['a'] : ['a', 'b']);
+  }
+});
+
+test('a pending final mark can be undone, and a later deliberate finish cannot be undone by its receipt', async () => {
+  const h = harness();
+  const mark = () => {
+    const before = h.reader.state;
+    const after = h.reader.update((current) => markRead(markRead(current, 2, true), 3, true));
+    return h.history.finishRead(before, after, [2, 3]);
+  };
+  const pending = mark();
+  h.reader.update((current) => markRead(current, 3, false));
+  await h.history.undoFinish(pending);
+  assert.equal(h.history.isCompleted(h.reader.state, 'a'), false);
+  const receipt = mark();
+  await receipt.saved;
+  await h.history.reopen('a');
+  h.history.load();
+  assert.equal(h.history.isCompleted(h.reader.state, 'a'), false);
+  await h.history.complete('a');
+  assert.equal(h.history.canUndoFinish(receipt), false);
+  assert.equal((await h.history.undoFinish(receipt)).ok, false);
+  assert.equal(h.history.isCompleted(h.reader.state, 'a'), true);
+});
+
+test('an unconfirmed reader save never completes; a refused history write keeps the confirmed comic mark', async () => {
+  const h = harness();
+  const before = h.reader.state;
+  const mark = (current) => markRead(markRead(current, 2, true), 3, true);
+  assert.equal(h.history.finishRead(before, mark(before), [2, 3]), null);
+  const after = h.reader.update(mark);
+  h.storage.failWrites.add(LIST_HISTORY_KEY);
+  const receipt = h.history.finishRead(before, after, [2, 3]);
+  const result = await receipt.saved;
+  assert.equal(result.ok, false);
+  assert.match(result.error, /couldn.t save list completion/i);
+  assert.equal(h.history.isCompleted(after, 'a'), false);
+  h.reader.load();
+  assert.ok(h.reader.state.read[3]);
+  assert.equal(h.history.canUndoFinish(receipt), true);
+});
 
 test('iOS completion-history failures name app storage and other app copies', () => {
   const previous = globalThis.document;

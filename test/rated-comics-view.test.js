@@ -133,7 +133,7 @@ const issue = (id, title, extra = {}) => ({ issueId: id, title, ...extra });
 test('the shelf reports no ratings, none high enough, and only the six highest of many', () => {
   const h = harness();
   h.view.renderShelf();
-  assert.match(h.els.shelfStatus.textContent, /Comics you rate/);
+  assert.equal(h.els.shelfStatus.textContent, 'Choose Rate this comic in Comic details.');
   assert.equal(h.els.shelfList.children.length, 0);
 
   h.state.ratings = { 1: 3, 2: 2 };

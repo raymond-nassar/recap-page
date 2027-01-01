@@ -246,7 +246,7 @@ test('a filtered sibling cannot take the current owned choice marker', async () 
   assert.equal(position.storyKey, 'list:full');
   assert.deepEqual([...options.visibleStoryKeys], ['list:fast']);
   assert.equal(options.visibleStoryKeys.has(position.storyKey), false);
-  assert.match(options.message, /Complete Hickman Saga to Secret Wars.*hidden/);
+  assert.match(options.message, /Show full timeline to see Complete Hickman Saga to Secret Wars, your current stop/);
 });
 
 test('each card binds Add or Open and Preview to its own exact list', () => {

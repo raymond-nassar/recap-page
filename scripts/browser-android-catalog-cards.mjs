@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { labelledName, labelWords, shownName } from '../src/js/lib/accname.js';
 import {
-  catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, firstSentence, groupCatalog,
+  catalogCoverUrl, catalogEntryKey, defaultPath, eraSections, filterBySpotlightKind, groupCatalog,
   modernTimelineEntries, modernTimelineFeaturedCard, modernTimelineLists, parseCatalog, searchCatalog,
   shelfLists, sortSpotlightStories, sourceLabel, titleMatchesFirst, sourceLink, storyYear,
 } from '../src/js/lib/catalog.js';
@@ -620,7 +620,6 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
       const label = `${name} ${entry.list.id}`;
       const meaningful = item.meaningful;
       const title = entry.story.name ?? entry.list.name;
-      const description = firstSentence(entry.list.description);
       const metadata = `${entry.list.count} comic${entry.list.count === 1 ? '' : 's'}`;
       const preview = shownName([title], 'Preview');
       const sourceName = entry.compactSource
@@ -628,7 +627,7 @@ async function catalogPlaceholderAccessibility({ page, profile, catalog, rawCata
       const expected = [
         // The whole timeline's count sits under the page heading, not on the card (owner, 2026-12-29).
         ...(entry.position ? [['StaticText', 'YOU ARE HERE']] : []),
-        ['heading', preview], ['button', preview], ['StaticText', description], ['StaticText', metadata],
+        ['heading', preview], ['button', preview], ['StaticText', metadata],
         ...(creditsOnlyOwnSite(entry.list) ? [] : [[entry.compactSource ? 'link' : 'StaticText', sourceName]]),
         ['button', labelledName('Add to library', entry.list.name)],
       ];
@@ -966,19 +965,17 @@ export async function catalogCardReadability({
     const meta = item.parts.find((part) => part.className === 'catalog-card-meta');
     const source = item.parts.find((part) => part.className === 'result-source');
     const name = `${prefix} ${list.id}`;
-    // The title is the card's Preview (UX-11, #830), named by the title it shows and then by what it
-    // does. Add is its first other action and a visible Preview (E4.9) its second.
     const previewName = shownName([title], 'Preview');
-    check(item.card.width > 0 && item.art.width > 0 && item.actions.length === 2
-      && item.actions[1].act === 'preview' && item.actions[1].key === item.story
+    check(item.card.width > 0 && item.art.width > 0 && item.actions.length === 1
+      && item.actions[0].act === 'import' && item.actions[0].key === list.id
       && item.preview?.key === item.story && item.preview.name === previewName, `${name}: real complete card exists`);
     check(item.android === !profile.desktop && item.body === (profile.desktop ? 14 : 16 * scale)
       && item.theme === profile.theme, `${name}: actual entry, theme and text-token scale`);
-    check(item.title === title && desc.text === firstSentence(list.description)
+    check(item.title === title && (desc?.text ?? '') === (list.description ?? '')
       && meta.text === `${list.count} comic${list.count === 1 ? '' : 's'}`,
-    `${name}: exact title, description and count retained, with no gap notes`);
+    `${name}: exact title, full story and count retained`);
     if (list.id === 'fall-of-the-hulks') {
-      check(desc.text.includes('MODOK one-shot is not included'), `${name}: omitted comic is disclosed before Add`);
+      check(desc?.text.includes('MODOK one-shot is not included'), `${name}: omitted comic is disclosed before Add`);
     }
     check(item.source === (creditsOnlyOwnSite(list) ? null : sourceLink(list)) && !source?.text.includes('Snapshot taken'),
       `${name}: source destination retained, with the snapshot date left to Preview`);
@@ -1000,7 +997,7 @@ export async function catalogCardReadability({
       const timeline = item.nodes.length > 0;
       check(item.card.width >= profile.width - 32 - (timeline ? 32 : 0) - 1,
         `${name}: AC02 only one timeline inset (${item.card.width})`);
-      check(desc.bounds.top >= Math.max(item.art.bottom, item.titleBox.bottom) - 1,
+      check((desc ?? meta).bounds.top >= Math.max(item.art.bottom, item.titleBox.bottom) - 1,
         `${name}: prose starts below artwork/title`);
       check(Math.abs(item.art.top - item.titleBox.top) <= 1
         || (item.titleBox.top >= item.art.bottom - 1 && Math.abs(item.titleBox.width - item.content.width) <= 1),
@@ -1024,7 +1021,7 @@ export async function catalogCardReadability({
       ...(item.marker ? [ax.findIndex((node) => node.name.toLowerCase() === 'you are here')] : []),
       ax.findIndex((node) => node.role === 'heading' && node.name === previewName),
       ax.findIndex((node) => node.role === 'button' && node.name === previewName),
-      ax.findIndex((node) => node.role === 'StaticText' && node.name === desc.text),
+      ...(desc ? [ax.findIndex((node) => node.role === 'StaticText' && node.name === desc.text)] : []),
       ax.findIndex((node) => node.role === 'StaticText' && node.name === meta.text),
       ...(creditsOnlyOwnSite(list) ? [] : [ax.findIndex((node) => item.source
         ? node.role === 'link' && node.name.startsWith(`Source of ${list.name}:`)
@@ -1049,11 +1046,8 @@ export async function catalogCardReadability({
     evidence.push({ ...item, ax });
   }
   if (profile.id === 'M02') {
-    check(await page.$eval(`${primary} .catalog-card-desc`, (node) => {
-      const wasHidden = node.hidden;
-      try { node.hidden = true; return node.getClientRects().length === 0; }
-      finally { node.hidden = wasHidden; }
-    }), `${prefix}: hidden description retains zero layout rectangles`);
+    check(await page.$eval(`${primary} .catalog-card-desc`, (node) => node.checkVisibility()),
+      `${prefix}: the story is visible without opening Preview`);
   }
   if (profile.id === 'M11') {
     const expected = timelineYearShape(catalog);
@@ -1073,7 +1067,7 @@ export async function catalogCardReadability({
     check(!evidence[0].android && evidence[0].art.width === 92
       && evidence[0].composition.display === 'flex' && evidence[0].composition.wrap === 'nowrap'
       && evidence[0].composition.text === 'block'
-      && Math.abs(evidence[0].parts.find((part) => part.className === 'catalog-card-desc').bounds.left - evidence[0].art.right - 12) <= 1,
+      && Math.abs(evidence[0].parts.find((part) => part.className === 'catalog-card-meta').bounds.left - evidence[0].art.right - 12) <= 1,
     `${prefix}: actual desktop keeps original artwork and side-column geometry`);
   }
   if (process.env.MRT_CATALOG_EVIDENCE) {
@@ -1082,7 +1076,7 @@ export async function catalogCardReadability({
   }
   console.log(`CATALOG ${prefix}: ${JSON.stringify(evidence.filter((item) => item.story).map((item) => ({
     story: item.story, card: item.card.width, height: item.card.height,
-    prose: item.parts.find((part) => part.className === 'catalog-card-desc').bounds.width,
+    prose: item.parts.find((part) => part.className === 'catalog-card-meta').bounds.width,
     art: item.art.width, label: item.label, body: item.body,
   })))}`);
 
@@ -1092,7 +1086,7 @@ export async function catalogCardReadability({
       const item = await geometry(page, primary);
       check(!item.overflow, `${prefix}: ${width}px breakpoint has no overflow`);
       check(width === 700
-        ? Math.abs(item.parts.find((part) => part.className === 'catalog-card-desc').bounds.width - item.content.width) <= 1
+        ? Math.abs(item.parts.find((part) => part.className === 'catalog-card-meta').bounds.width - item.content.width) <= 1
         : item.art.width === 92, `${prefix}: ${width}px expected compact boundary`);
     }
   }

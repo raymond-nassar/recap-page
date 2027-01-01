@@ -533,7 +533,7 @@ final class LaunchUITests: XCTestCase {
         XCTAssertTrue(finish.waitForExistence(timeout: 30))
         revealNativeTarget(finish, in: reader)
         finish.tap()
-        let question = reader.staticTexts["Finish the complete restore?"]
+        let question = reader.staticTexts["Finish restore?"]
         let questionVisible = question.waitForExistence(timeout: 15)
         if !questionVisible {
             try record("journal-fault-confirmation-missing", ["nativeHierarchy": reader.debugDescription])

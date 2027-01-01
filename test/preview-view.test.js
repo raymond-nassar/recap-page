@@ -315,10 +315,10 @@ test('Preview rejects an older issue response after a newer selection opens', as
   });
 
   const first = view.open({ ...list('one'), file: 'one.json' });
-  assert.equal(nodes.about.open, true);
-  nodes.about.open = false;
+  assert.equal(nodes.about.open, false);
+  nodes.about.open = true;
   const second = view.open({ ...list('two'), file: 'two.json' });
-  assert.equal(nodes.about.open, true, 'each Preview arrival resets expansion');
+  assert.equal(nodes.about.open, false, 'each Preview arrival resets expansion');
   pending.get('two.json')({ items: [{ issueId: 2, title: 'Two' }] });
   await second;
   pending.get('one.json')({ items: [{ issueId: 1, title: 'One' }] });
@@ -350,6 +350,9 @@ test('Preview puts its visit button outside About on every list, and hides a gen
   nodes.about.open = false;
   view.syncAdd();
   assert.equal(nodes.about.open, false);
+  await view.open({ ...list('story-only'), description: 'A story without a source.' });
+  assert.equal(nodes.description.hidden, false);
+  assert.equal(nodes.about.hidden, true);
   await view.open(list('empty'));
   assert.equal(nodes.about.hidden, true);
   assert.equal(nodes.source.children.length, 0);

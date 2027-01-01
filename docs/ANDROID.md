@@ -830,3 +830,15 @@ represented; it does not establish that a newly added checksum is trustworthy.
 Run the Java checks together with `policyTest cloudTest`, as in the development command above.
 Those checks have Java entry points rather than JUnit tests; `testDebugUnitTest` is not their
 runner. A dependency-maintenance check does not authorize a release build or distribution.
+
+## Backup startup check
+
+The Android page starts listening for the app's connection before it waits for saved comic
+details. Android offers that connection once per page, and both cloud backup and file exports
+use it. The shared app still waits for saved details before using them.
+
+Run `node scripts/browser-android-cloud.mjs` to check that a single simulated connection reaches
+the page even during delayed startup. The check covers OneDrive status and a canceled file
+export without calling Microsoft. For an Android update, also verify with a real phone that
+already has saved comic details and OneDrive backup enabled: open Backup & settings, confirm
+the card is shown and a backup completes, then open and cancel a local export.

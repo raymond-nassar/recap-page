@@ -268,9 +268,21 @@ test('restore confirms captured replacement, cancels safely and restores focus a
   assert.equal(calls[2].text, 'backup');
   yes = false;
   await nodes.undoRestore._fire();
-  assert.match(calls.at(-1).body, /intervening edits/);
+  assert.match(calls.at(-1).body, /replaces edits made since the restore/);
   assert.equal(nodes.undoRestore.focused, true);
   assert.equal(nodes.undoRestore.disabled, false);
+});
+
+test('only a verified empty restore offer hides the saved-copy summary', () => {
+  const nodes = { ...stubElements(), restoreCopySummary: stubNode() };
+  let offer = { ok: true, available: false };
+  const view = createDataView(stubDeps({ elements: () => nodes, getRestoreOffer: () => offer }));
+  view.renderRestoreOffer();
+  assert.equal(nodes.restoreCopySummary.hidden, true);
+  offer = { ok: false, available: false, errors: ['Cannot check copies.'] };
+  view.renderRestoreOffer();
+  assert.equal(nodes.restoreCopySummary.hidden, false);
+  assert.equal(nodes.restoreCopySummary.textContent, offer.errors[0]);
 });
 
 test('a saved copy that cannot be restored says only why, with Restore disabled and Download still offered', () => {
@@ -534,13 +546,17 @@ test('main retains API replacement and service rebinding in the onApiBaseSubmit 
   assert.doesNotMatch(src, /synopsisRunner|sessionSynopsis/, 'story summaries are no longer loaded (#1789)');
 });
 
-test('a restored import draft sends the reader to Search to resume it', async () => {
+test('the resume link follows the verified restored draft and disappears when it changes', async () => {
   const notices = [];
-  const nodes = { ...stubElements(), restoreDraft: stubNode() };
+  const resume = { hidden: true };
+  const nodes = { ...stubElements(), restoreDraft: stubNode({ ownerDocument: {
+    getElementById: (id) => id === 'resume-restored-draft' ? resume : null,
+  } }) };
+  let draft = 'draft-1';
   const view = createDataView(stubDeps({
     elements: () => nodes,
     askConfirm: async () => true,
-    captureDraft: () => 'draft-1',
+    captureDraft: () => draft,
     draftFileRefusal: () => null,
     onRestoreDraft: async () => ({ ok: true }),
     notify: (selector, message, tone) => notices.push([selector, message, tone]),
@@ -548,9 +564,11 @@ test('a restored import draft sends the reader to Search to resume it', async ()
   view.wire();
   const field = { files: [{ text: async () => '{}' }], value: 'draft.json', focus() {} };
   await nodes.restoreDraft._fire({ target: field });
-  // The page that resumes a draft is named Search everywhere now (#831, #924).
-  assert.deepEqual(notices.at(-1), ['#draft-transfer-report',
-    'Import draft restored. Reading data was not changed. Review Resume saved import in Search.', 'ok']);
+  assert.deepEqual(notices.at(-1), ['#draft-transfer-report', 'Import draft restored. No comics added.', 'ok']);
+  assert.equal(resume.hidden, false);
+  draft = null;
+  view.renderRestoreOffer();
+  assert.equal(resume.hidden, true);
 });
 
 // -- the cloud backup card (#810, P02-T05) --
@@ -639,18 +657,18 @@ test('cloud choices name both progress snapshots and do not invent a missing tim
     local: { readCount: 0, lastReadAt: null }, othersDiffering: 1,
   };
   const newer = cloudSyncQuestion(offer, { when });
-  assert.equal(newer.title, 'Newer progress found');
-  assert.match(newer.body, /Phone saved progress at T123: 2 comics read, last marked read T100\./);
+  assert.equal(newer.title, 'Newer progress on Phone');
+  assert.match(newer.body, /Phone: 2 comics read, last marked read T100\. Backup: T123\./);
   assert.match(newer.body, /This device: 0 comics read, not marked read yet\./);
   assert.match(newer.body, /1 other device/);
   assert.equal(newer.focusKeep, false);
   const late = cloudSyncQuestion({ ...offer, quiet: true }, { when });
-  assert.equal(late.title, 'Your progress differs between devices');
-  assert.ok(late.body.startsWith('Phone saved progress at T123:'));
+  assert.equal(late.title, 'Which progress do you want to use?');
+  assert.ok(late.body.startsWith('Phone: 2 comics read, last marked read T100. Backup: T123.'));
   assert.doesNotMatch(late.body, /Both this device and Phone changed since they last matched\./);
   assert.equal(late.focusKeep, true);
-  assert.equal(late.loadLabel, "Load the other device's progress");
-  assert.ok(cloudSyncQuestion({ ...offer, kind: 'first-match' }, { when }).body.startsWith('Phone saved progress at T123:'));
+  assert.equal(late.loadLabel, 'Load progress from Phone');
+  assert.ok(cloudSyncQuestion({ ...offer, kind: 'first-match' }, { when }).body.startsWith('Phone: 2 comics read, last marked read T100. Backup: T123.'));
   assert.doesNotMatch(cloudSyncQuestion({ ...offer, kind: 'both-changed' }, { when }).body,
     /Both this device and Phone changed since they last matched\./,
     'the stored match does not identify which device it came from');
@@ -999,7 +1017,7 @@ test('the kept-copy confirmation uses the owner-approved action label', async ()
   card.state.answers.push(true);
   card.nodes.syncBack._fire();
   await settled();
-  assert.equal(card.state.asked[0].confirmLabel, 'Go back to what was on this device before');
+  assert.equal(card.state.asked[0].confirmLabel, 'Restore earlier progress');
 });
 
 test('an unconfirmed cloud hold does not claim that every upload is paused', () => {
@@ -1067,7 +1085,9 @@ test('the cloud card shows only what each state allows, and nothing at all in a 
   assert.equal(card.nodes.autoInput.checked, true);
   card.show({ ...on, backup: { phase: 'failed', code: 'quota', retryAt: null, lastUploadAt: 500 } });
   assert.ok(card.shown().includes('retry'));
-  assert.match(card.nodes.status.textContent, /OneDrive is full, so backups have stopped\. .* Last backed up T500\.$/);
+  assert.match(card.nodes.status.textContent, /Backups stopped\. Free space in OneDrive, then try again\. Last backed up T500\.$/);
+  card.show({ ...on, backup: { phase: 'retrying', retryAt: 900, lastUploadAt: 500 } });
+  assert.equal(card.nodes.retry.hidden, true);
 
   card.show({ ...on, host: 'needs-sign-in' });
   assert.deepEqual(card.shown(), ['status', 'primary', 'signIn', 'auto', 'actions', 'disconnect'], 'sign in again, or turn off, or disconnect');
@@ -1191,7 +1211,7 @@ test('the card announces each change a person must hear once, as it happens, and
   assert.deepEqual([spoken.at(-1), warned()], ['Microsoft asked for the sign-in to be made again, so backups have stopped. Sign in to carry on.', true]);
   card.show({ ...on, backup: { phase: 'failed', code: 'quota', retryAt: null, lastUploadAt: 5 } });
   card.show({ ...on, backup: { phase: 'failed', code: 'quota', retryAt: null, lastUploadAt: 5 } });
-  assert.deepEqual([/OneDrive is full, so backups have stopped/.test(spoken.at(-1)), warned()], [true, true]);
+  assert.deepEqual([/Backups stopped\. Free space in OneDrive/.test(spoken.at(-1)), warned()], [true, true]);
   card.show({ ...on, backup: { phase: 'saving', code: null, retryAt: null, lastUploadAt: 5 } });
   assert.equal(warned(), false, 'backing up again is no warning');
   card.show({ ...CLOUD, agreed: true, askedAgain: true });
@@ -1260,12 +1280,12 @@ test('recorded copies needing attention are visible, counted, and announced once
 
 test('what backups are doing is said in words for every state the coordinator reports', () => {
   const said = (phase, code = null, retryAt = null, lastUploadAt = 7) => cloudBackupStatus({ phase, code, retryAt, lastUploadAt }, { when, at: when });
-  assert.equal(said('saving'), 'Backing up now.');
+  assert.equal(said('saving'), 'Backing up now. Last backed up T7.');
   assert.equal(said('up-to-date'), 'Backed up T7.');
-  assert.equal(said('pending'), 'Changes are waiting to be backed up. Last backed up T7.');
+  assert.equal(said('pending'), 'Backup pending. Last backed up T7.');
   assert.equal(said('waiting', 'offline'), 'Backups wait for a network connection. Last backed up T7.');
   assert.equal(said('waiting', 'paused', null, null), 'Backups wait for the restore to finish.');
-  assert.equal(said('retrying', 'timeout', 99), 'The last backup did not finish, so it is tried again at T99. Last backed up T7.');
+  assert.equal(said('retrying', 'timeout', 99), 'Backup didn’t finish. Retrying at T99. Last backed up T7.');
   for (const code of ['oversize', 'too-large']) assert.match(said('failed', code), /^Your saved data is larger than a cloud backup can be/);
   assert.match(said('failed', 'storage'), /could not read its saved data or its cloud backup record/);
   assert.match(said('failed', 'hash'), /^A backup could not be made, so backups have stopped until your data changes or you try again\./);
@@ -1298,8 +1318,9 @@ test('restoring a backup from the account reads it again and asks with the dange
   await settled();
   assert.deepEqual(card.state.calls.map(([name]) => name), ['fetch'], 'read and checked again first');
   const [question] = card.state.asked;
-  assert.deepEqual([question.title, question.confirmLabel, question.danger], ['Replace all saved data with this backup?', 'Restore this backup', true]);
-  assert.ok(question.body.startsWith('From Phone, made T900. This replaces your reading data with this backup\'s 2 lists,'), question.body);
+  assert.deepEqual([question.title, question.confirmLabel, question.danger], ['Restore the backup from Phone, T900?', 'Restore this backup', true]);
+  assert.ok(question.body.startsWith('This backup replaces reading data (2 lists), completion history (3 records)'), question.body);
+  assert.match(question.body, /Deletes any current import draft: this backup has none/);
   assert.ok(!question.body.includes('file'), 'a backup from the account is never called a file');
 
   card.state.answers.push(true);
@@ -1368,7 +1389,7 @@ test('disconnecting offers deleting this device\'s backups as an unchecked choic
   await settled();
   const [question] = plain.state.asked;
   assert.deepEqual([question.title, question.confirmLabel, question.choiceLabel, question.choiceConfirmLabel],
-    ['Disconnect OneDrive?', 'Disconnect', 'Also delete this device\'s cloud backups', 'Delete and disconnect']);
+    ['Disconnect OneDrive?', 'Disconnect', 'Also delete this device\'s backups from OneDrive', 'Delete and disconnect']);
   assert.match(question.body, /for every browser profile on this Windows account/);
   assert.deepEqual(plain.state.calls.map(([name]) => name), ['disconnect'], 'the box left unchecked deletes nothing');
 
@@ -1376,7 +1397,7 @@ test('disconnecting offers deleting this device\'s backups as an unchecked choic
   stuck.state.answers.push({ choice: true }, false);
   stuck.nodes.disconnect._fire();
   await settled();
-  assert.deepEqual(stuck.state.asked.map((asked) => asked.title), ['Disconnect OneDrive?', 'Disconnect anyway?'], 'one question at a time');
+  assert.deepEqual(stuck.state.asked.map((asked) => asked.title), ['Disconnect OneDrive?', 'Disconnect with backups still in OneDrive?'], 'one question at a time');
   assert.equal(stuck.state.asked[1].danger, undefined, 'disconnecting can be undone by signing in again');
   assert.deepEqual(stuck.state.calls, [], 'declined: still connected');
   stuck.state.answers.push({ choice: true }, true);
@@ -1426,7 +1447,7 @@ test('the erase question names cloud backup only while erasing changes it', asyn
   }));
   view.wire();
   await nodes.btnWipe._fire();
-  assert.ok(asked[0].body.endsWith(' Cloud backup is disconnected too, for every browser profile on this Windows account. Backups already in OneDrive stay there.'), asked[0].body);
+  assert.ok(asked[0].body.includes('\n\nCloud backup is disconnected too, for every browser profile on this Windows account. Backups already in OneDrive stay there.\n\nBack up first.'), asked[0].body);
 });
 
 test('the cloud card imports nothing that stores, sends or restores', () => {
@@ -1443,8 +1464,10 @@ test('the cloud card imports nothing that stores, sends or restores', () => {
 // where cloud backup is, so a switch reaching past the two variants hid every one of them (P02-T07, step 9).
 test('the privacy sentences take their cloud variant only where cloud backup is, and Restore buttons stay shown', () => {
   const nodes = ['off', 'on', 'off', 'on', 'current', 'previous'].map((cloudCopy) => ({ dataset: { cloudCopy }, hidden: cloudCopy === 'on' }));
+  const importNote = { hidden: true };
   // Matched as the page matches them, so a selector wider than the two variants reaches the buttons here too.
   const root = {
+    getElementById: (id) => id === 'import-cloud-note' ? importNote : null,
     querySelectorAll: (selector) => {
       const wanted = selector.split(',').map((part) => {
         const found = /^\s*\[data-cloud-copy(?:="(\w+)")?\]\s*$/.exec(part);
@@ -1458,10 +1481,12 @@ test('the privacy sentences take their cloud variant only where cloud backup is,
   renderCloudCopy({ ...CLOUD, shown: false }, root);
   assert.deepEqual(hidden(), [false, true, false, true, false, false], 'a build without cloud backup keeps its own words');
   renderCloudCopy({ ...CLOUD, host: 'not-connected', account: null }, root);
+  assert.equal(importNote.hidden, false);
   assert.deepEqual(hidden(), [true, false, true, false, false, false], 'a build with cloud backup says so before anyone connects');
   renderCloudCopy({ ...CLOUD }, root);
   assert.deepEqual(hidden(), [true, false, true, false, false, false], 'and with backups listed, every Restore button is still shown');
   renderCloudCopy({ ...CLOUD, shown: false }, root);
+  assert.equal(importNote.hidden, true);
   assert.deepEqual(hidden(), [false, true, false, true, false, false], 'and switches back when the host stops answering for it');
   renderCloudCopy(null, root);
   assert.deepEqual(hidden(), [false, true, false, true, false, false], 'no model reads as no cloud backup');
