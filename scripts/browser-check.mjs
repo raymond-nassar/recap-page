@@ -413,6 +413,15 @@ const PUBLISHING_CATALOG = {
   ],
 };
 const EMPTY_CATALOG = { lists: [], paths: [] };
+// Home shows Critic's Picks only when a list carries a recommendation, so the gateway scenario reads
+// this copy, in which one Best of spotlight is recommended, and every other scenario keeps the base.
+const CRITICS_CATALOG = {
+  ...CATALOG,
+  lists: CATALOG.lists.map((list) => (list.id === 'spotlight-best-1' ? {
+    ...list,
+    recommendedBy: [{ site: 'Comic Book Herald', title: 'Fixture Best Of', url: 'https://example.com/fixture-best-of' }],
+  } : list)),
+};
 const INCOMPLETE_POSITION_CATALOG = {
   ...CATALOG,
   lists: [
@@ -4118,6 +4127,7 @@ const SCENARIOS = [
               beforeExplore: Boolean(card && explore
                 && card.compareDocumentPosition(explore) & Node.DOCUMENT_POSITION_FOLLOWING),
               otherEntries: document.querySelectorAll('#home-categories a[href="#/new-to-comics"]').length,
+              picks: card?.querySelectorAll('a[href="#/critics-picks"]').length ?? -1,
               linkHeight: linkBox?.height ?? 0,
               category: Boolean(link?.closest('#home-primary-paths, #home-more-paths')),
               icons: link?.querySelectorAll('svg').length ?? 0 };
@@ -4131,7 +4141,7 @@ const SCENARIOS = [
           && card.text === 'Find a starting point' && card.name === card.text
           && card.heading === 'New to comics?'
           && card.paragraphs === 1
-          && card.headingVisible && card.beforeExplore && card.otherEntries === 0 && card.linkHeight >= 44
+          && card.headingVisible && card.beforeExplore && card.otherEntries === 0 && card.picks === 0 && card.linkHeight >= 44
           && !card.category && card.icons === 1;
         await open(guidePage, '/?local-catalog=pending#/home');
         await guidePage.waitForFunction(() => window.__mrtLocalPending.catalog.length === 1);
@@ -4211,7 +4221,9 @@ const SCENARIOS = [
         await guideContext.close();
       }
       await open(page, '/');
-      await page.waitForSelector('#home-primary-paths .home-path', { timeout: 15000 });
+      await page.evaluate(() => localStorage.setItem('mrt.catalog.fixture', 'critics'));
+      await open(page, '/');
+      await page.waitForSelector('#home-primary-paths [data-category="critics-picks"]', { timeout: 15000 });
       const settleLayout = () => page.evaluate(() => new Promise((resolve) => {
         requestAnimationFrame(() => requestAnimationFrame(resolve));
       }));
@@ -4264,9 +4276,11 @@ const SCENARIOS = [
         JSON.stringify(context.sectionHeadings) === JSON.stringify(['Explore', 'Discover more']),
         JSON.stringify(context.sectionHeadings));
       // #1617: MCU Prep moved from Discover More into Explore, once, with its own words. Owner,
-      // 2026-12-28: no card shows a count; the category page shows it beside the lists.
-      t.check('the four Explore paths carry compact titles and labels and no counts',
+      // 2026-12-28: no card shows a count; the category page shows it beside the lists. Owner,
+      // 2026-12-31: Critic's Picks leads Explore.
+      t.check('the five Explore paths carry compact titles and labels and no counts',
         JSON.stringify(context.paths) === JSON.stringify([
+          { key: 'critics-picks', label: 'Recommended by Comic Book Herald', title: "Critic's Picks" },
           { key: 'timeline', label: 'Recommended journey', title: 'Modern Timeline' },
           { key: 'marvel-ages', label: 'Publication history', title: 'Marvel Ages' },
           { key: 'character-spotlights', label: 'Browse heroes and teams', title: 'Character spotlights' },
@@ -4280,8 +4294,8 @@ const SCENARIOS = [
           { key: 'creators', label: 'Browse by creator', title: 'Creators' },
         ]),
         JSON.stringify(context.secondary));
-      t.check('on a desktop the Modern Timeline leads its own row and the other three are equal choices beneath it',
-        context.tops.length === 4
+      t.check("on a desktop Critic's Picks leads its own row and the other four are equal choices beneath it",
+        context.tops.length === 5
         && context.tops[1] > context.tops[0]
         && new Set(context.tops.slice(1)).size === 1
         && Math.max(...context.heights.slice(1)) - Math.min(...context.heights.slice(1)) <= 1,
@@ -4304,9 +4318,10 @@ const SCENARIOS = [
           && Math.max(...cards.map(({ height }) => height)) - Math.min(...cards.map(({ height }) => height)) <= 1,
           JSON.stringify(cards));
       }
-      // #1617: Explore holds four cards, so it shows them two by two or in one column and never leaves one
-      // alone on a row (#1536), except where the four-across room lets the Modern Timeline lead its own
-      // full row above the other three (owner, 2026-12-28). At 640px doubled text leaves too little room for two.
+      // #1617: Explore never leaves one card alone on a row beneath the others (#1536). Since
+      // 2026-12-31 Critic's Picks leads its own full row at every width, so the other four sit four
+      // across where there is room, two by two below that, and in one column when narrow (owner). At
+      // 640px doubled text leaves too little room for two.
       for (const width of [1440, 1280, 1024, 640, 620]) {
         for (const text of ['100%', '200%']) {
           await page.setViewport({ width, height: 900 });
@@ -4320,9 +4335,9 @@ const SCENARIOS = [
             }
             return [...counts.values()];
           });
-          const expected = width <= 620 || (width === 640 && text === '200%') ? [1, 1, 1, 1]
-            : width >= 1280 && text === '100%' ? [1, 3] : [2, 2];
-          t.check(`${width}px at ${text} text: Explore lays its four cards out in rows of ${JSON.stringify(expected)}`,
+          const expected = width <= 620 || (width === 640 && text === '200%') ? [1, 1, 1, 1, 1]
+            : width >= 1280 && text === '100%' ? [1, 4] : [1, 2, 2];
+          t.check(`${width}px at ${text} text: Explore lays its five cards out in rows of ${JSON.stringify(expected)}`,
             JSON.stringify(rows) === JSON.stringify(expected), JSON.stringify(rows));
         }
       }
@@ -4370,8 +4385,8 @@ const SCENARIOS = [
         await page.evaluate((name) => { document.documentElement.dataset.theme = name; }, theme);
         const { home, elsewhere } = await accents();
         const purple = home.find(({ key }) => key === 'timeline')?.edge;
-        t.check(`${theme}: the eight Home cards show eight different hues, each icon in its own card's hue`,
-          home.length === 8 && new Set(home.map(({ edge }) => edge)).size === 8
+        t.check(`${theme}: the nine Home cards show nine different hues, each icon in its own card's hue`,
+          home.length === 9 && new Set(home.map(({ edge }) => edge)).size === 9
           && home.every(({ gap }) => gap <= 10),
           JSON.stringify(home));
         t.check(`${theme}: MCU Prep, Marvel Ages and Young readers leave the brand purple to Modern Timeline`,
@@ -4380,7 +4395,7 @@ const SCENARIOS = [
             return card && card.edge !== purple;
           }),
           JSON.stringify({ purple, home }));
-        t.check(`${theme}: Home's eight cards are the only category cards, so no second copy can drift from their hues`,
+        t.check(`${theme}: Home's nine cards are the only category cards, so no second copy can drift from their hues`,
           elsewhere === 0, String(elsewhere));
       }
       const forcedClient = await page.createCDPSession();
@@ -4389,7 +4404,7 @@ const SCENARIOS = [
       await forcedClient.send('Emulation.setEmulatedMedia', { features: [] });
       await forcedClient.detach();
       t.check('forced colors keep one system color for every card edge and every card icon',
-        forced.home.length === 8 && new Set(forced.home.map(({ edge }) => edge)).size === 1
+        forced.home.length === 9 && new Set(forced.home.map(({ edge }) => edge)).size === 1
         && new Set(forced.home.map(({ icon }) => icon)).size === 1,
         JSON.stringify(forced.home));
       await page.evaluate((value) => {
@@ -4399,7 +4414,7 @@ const SCENARIOS = [
 
       // #873: each category's icon is its card's emblem, clearly larger than the 1.45rem glyph it
       // replaces and at the card's top right, with the title, label and arrow beneath it. Four across,
-      // the Modern Timeline leads its own row with the icon at its left instead (owner, 2026-12-28).
+      // the lead card, now Critic's Picks (owner, 2026-12-31), draws the icon at its left instead.
       // Held at every width and text size the Issue names, on Home's one gateway, in both themes and
       // forced colors: nothing overlaps, no line leaves the card's content box, and the page never
       // scrolls sideways.
@@ -4444,7 +4459,7 @@ const SCENARIOS = [
               symbol: card.querySelector('.home-path-icon use')?.getAttribute('href'),
               icon: marks.icon, arrow: marks.arrow, content,
               topRight: lead
-                ? card.dataset.category === 'timeline' && Math.abs(marks.icon.left - content.left) <= 1
+                ? card.dataset.category === 'critics-picks' && Math.abs(marks.icon.left - content.left) <= 1
                 : Math.abs(marks.icon.right - content.right) <= 1 && marks.icon.top <= content.top + 1
                   && marks.icon.left >= (outer.left + outer.right) / 2,
               above: lead
@@ -4460,10 +4475,10 @@ const SCENARIOS = [
       const emblemClient = await page.createCDPSession();
       for (const width of [1440, 1280, 1024, 640, 390]) {
         await page.setViewport({ width, height: 900 });
-        // #1536: 1024px measures all eight, because doubled text there pushed the three Explore
+        // #1536: 1024px measures all nine, because doubled text there pushed the three Explore
         // cards' icons and arrows 8.67px into their padding while Discover More stayed whole.
         const secondaryOnly = width === 1440;
-        const cardCount = secondaryOnly ? 4 : 8;
+        const cardCount = secondaryOnly ? 4 : 9;
         for (const text of ['100%', '200%']) {
           await page.evaluate((size) => { document.documentElement.style.fontSize = size === '100%' ? '' : size; }, text);
           const failures = [];
@@ -4502,6 +4517,7 @@ const SCENARIOS = [
       await settleLayout();
 
       for (const [category, view] of [
+        ['critics-picks', 'critics-picks'],
         ['timeline', 'catalog'],
         ['genres', 'genres'],
         ['character-spotlights', 'spotlights'],
@@ -4513,6 +4529,57 @@ const SCENARIOS = [
         await open(page, '/');
         await page.waitForSelector('#home-primary-paths .home-path', { timeout: 15000 });
       }
+
+      // Owner, 2026-12-31: the Critic's Picks page header wears the card's gold as a 6% wash under a
+      // gold top line, keeps the regular text colors, and its Explore row is the selected one. In forced
+      // colors it draws the system text color as its line like every other category page header.
+      await open(page, '/#/critics-picks');
+      await page.waitForFunction(() => document.querySelector('#view-critics-picks')?.hidden === false);
+      for (const theme of ['dark', 'light', 'forced']) {
+        await page.evaluate((name) => { document.documentElement.dataset.theme = name; }, theme === 'forced' ? 'light' : theme);
+        await page.emulateMediaFeatures([{ name: 'forced-colors', value: theme === 'forced' ? 'active' : 'none' }]);
+        await settleLayout();
+        const header = await page.evaluate(() => {
+          const head = document.querySelector('#view-critics-picks > .head');
+          const root = getComputedStyle(document.documentElement);
+          const probe = document.createElement('i');
+          document.body.append(probe);
+          const paint = (value) => { probe.style.color = value; return getComputedStyle(probe).color; };
+          const gold = paint(`rgb(${root.getPropertyValue('--gold-line').trim()})`);
+          const wash = paint(`rgb(${root.getPropertyValue('--gold-line').trim()} / 6%)`);
+          const text = paint('var(--text)');
+          const muted = paint('var(--muted)');
+          const canvasText = paint('CanvasText');
+          probe.remove();
+          const line = getComputedStyle(head, '::before');
+          const current = [...document.querySelectorAll('#explore-nav .ri[aria-current="page"]')].map((row) => row.dataset.view);
+          return {
+            gold, wash, text, muted, canvasText,
+            background: getComputedStyle(head).backgroundColor,
+            line: line.backgroundColor, lineHeight: line.height,
+            heading: getComputedStyle(head.querySelector('h1')).color,
+            sub: getComputedStyle(head.querySelector('.sub')).color,
+            current,
+            firstRow: document.querySelector('#explore-nav .ri')?.dataset.view ?? null,
+            overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
+          };
+        });
+        const forced = theme === 'forced';
+        t.check(`${theme}: the Critic's Picks header keeps regular text on a gold wash under a gold line, and its Explore row is selected first`,
+          (forced ? header.line === header.canvasText : header.line === header.gold && header.background === header.wash)
+          && header.lineHeight === '4px'
+          && (forced || (header.heading === header.text && header.sub === header.muted))
+          && JSON.stringify(header.current) === '["critics-picks"]' && header.firstRow === 'critics-picks'
+          && !header.overflow,
+          JSON.stringify(header));
+      }
+      await page.emulateMediaFeatures([]);
+      await page.evaluate((value) => {
+        if (value === null) document.documentElement.removeAttribute('data-theme');
+        else document.documentElement.setAttribute('data-theme', value);
+      }, chosenTheme);
+      await open(page, '/');
+      await page.waitForSelector('#home-primary-paths .home-path', { timeout: 15000 });
 
       // #1617: MCU Prep follows Character spotlights in Explore's keyboard order and opens from Enter.
       await page.focus('#home-primary-paths [data-category="character-spotlights"]');
@@ -4581,8 +4648,8 @@ const SCENARIOS = [
         return { top: Math.round(box.top), width: Math.round(box.width) };
       }));
       t.check('a narrow window stacks full-width paths without horizontal clipping',
-        narrow.length === 4
-        && new Set(narrow.map(({ top }) => top)).size === 4
+        narrow.length === 5
+        && new Set(narrow.map(({ top }) => top)).size === 5
         && narrow.every(({ width }) => width > 400 && width < 620),
         JSON.stringify(narrow));
     },
@@ -8903,10 +8970,11 @@ const SCENARIOS = [
           clientHeight: scroll.clientHeight,
         };
       });
-      // Home's eight sections are listed once under Explore (owner, 2026-12-12); nothing else grows the rail.
+      // Home's sections are listed once under Explore (owner, 2026-12-12), Critic's Picks first (owner,
+      // 2026-12-31); nothing else grows the rail.
       t.check('the rail lists Home\'s sections under Explore and no Add method, saved-list collection, or Library report rows',
         rail.childRows === 0
-        && JSON.stringify(rail.rows.filter((row) => row !== 'continue')) === JSON.stringify(['library', 'add', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about']),
+        && JSON.stringify(rail.rows.filter((row) => row !== 'continue')) === JSON.stringify(['library', 'add', 'critics-picks', 'catalog', 'genres', 'spotlights', 'marvel-on-screen', 'marvel-ages', 'young-readers', 'universes', 'creators', 'data', 'about']),
         JSON.stringify(rail));
       t.check('the fixed rail fits without vertical scrolling at the reference viewport',
         rail.scrollHeight <= rail.clientHeight,
@@ -9103,7 +9171,8 @@ const SCENARIOS = [
         ['catalog', '#form-catalog-search', 'Avengers'],
         ['spotlights', '#form-spotlights-search', 'Spider'],
         ['young-readers', '#form-young-readers-search', 'Spidey'],
-        ['marvel-on-screen', '.mcu-prep-search', 'Thor'],
+        // Scoped to its view: Critic's Picks reuses the form's class, and its page comes first.
+        ['marvel-on-screen', '#view-marvel-on-screen .mcu-prep-search', 'Thor'],
       ]) {
         await page.evaluate((hash) => { location.hash = hash; }, `#/${route}`);
         const field = `${form} input[type="search"]`;
@@ -19996,18 +20065,18 @@ SCENARIOS.push({
         reference: icon.querySelector('use')?.getAttribute('href'),
       };
     }));
-    t.check('all 32 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
+    t.check('all 33 static controls retain their meaningful names', JSON.stringify(inventory.filter((i) => !i.gateway).map((i) => i.name))
       === JSON.stringify([
         'Collapse sidebar', 'Library', 'Search',
-        'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep', 'Marvel Ages', 'Young readers', 'Universes', 'Creators',
+        'Critic\'s Picks', 'Modern Timeline', 'Genres', 'Character spotlights', 'MCU Prep', 'Marvel Ages', 'Young readers', 'Universes', 'Creators',
         'Backup & settings', 'About this app', 'Find a starting point',
         'Enjoyed', 'Did not enjoy',
         'Everything read', 'Your ratings', 'Progress by series', 'Added by hand', 'Modern Timeline', 'Marvel Ages', 'Look up comics',
         'Modern Timeline', 'Characters', 'Series', 'Creators', 'Genres', 'Marvel Ages', 'Universes',
         'Find a series', 'Find a creator',
       ]), JSON.stringify(inventory));
-    t.check('all 48 static and generated SVGs are decorative and cannot become keyboard stops',
-      inventory.length === 48 && inventory.every((i) => i.tag === 'svg' && i.decorative));
+    t.check('all 49 static and generated SVGs are decorative and cannot become keyboard stops',
+      inventory.length === 49 && inventory.every((i) => i.tag === 'svg' && i.decorative));
     t.check('the one gateway preserves eight labelled category destinations and their icon/arrow pairs',
       await page.evaluate(() => [...document.querySelectorAll('[data-primary-paths], [data-secondary-paths]')]
         .flatMap((root) => [...root.querySelectorAll('a.home-path')])
@@ -21267,6 +21336,7 @@ async function preparePage(page, origin, mutation, scenarioId = null) {
     {
       publishing: PUBLISHING_CATALOG,
       empty: EMPTY_CATALOG,
+      critics: CRITICS_CATALOG,
       'position-incomplete': INCOMPLETE_POSITION_CATALOG,
       'multiple-first-stops': MULTI_FIRST_STOP_CATALOG,
       'selectable-first-stop': SELECTABLE_FIRST_STOP_CATALOG,
@@ -26798,9 +26868,10 @@ async function runLongCollectionNavigation(page, t) {
     // The eleven 2020s lead-ups (5.4.0) add The Road to X of Swords to Fresh Start and ten to the current era.
     // Queen in Black (#1887) adds one to the current era after Avengers: Armageddon (#1892), and the
     // 20 essentials stops add Cosmic Ghost Rider and Thor after War of the Realms to Fresh Start and
-    // Daredevil after Devil's Reign to the current era.
+    // Daredevil after Devil's Reign to the current era. Tony Stark: Iron Man, split around War of the
+    // Realms (Marvel NOW! 2.0 delivery, 2026-12-31), adds two more to Fresh Start.
     for (const [key, count, last] of [
-      ['fresh-start', 26, 'king-in-black'], ['current', 63, 'queen-in-black'],
+      ['fresh-start', 28, 'king-in-black'], ['current', 63, 'queen-in-black'],
       ['early-modern', 29, 'operation-zero-tolerance'],
     ]) {
       await ageReady(key);

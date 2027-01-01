@@ -2602,12 +2602,20 @@ final class PresentationUITests: XCTestCase {
             ])
             XCTAssertEqual(namedLinks.count, 1, "Home draws exactly one guide button")
             XCTAssertTrue(found, "the New to comics? card holds the guide button")
-            let picksName = "Critic's Picks"
-            let picksLinks = card.links.matching(NSPredicate(format: "label == %@", picksName))
-            XCTAssertEqual(picksLinks.count, 1, "the Home card has one Critic's Picks link")
-            let picks = picksLinks.firstMatch
+            // Critic's Picks leads Explore, so this card no longer repeats it (owner, 2026-12-31). The
+            // lead card is the one way to it on Home, held to one native target like the guide button.
+            XCTAssertEqual(card.links.matching(NSPredicate(format: "label BEGINSWITH %@", "Critic's Picks")).count, 0,
+                           "the New to comics? card has no Critic's Picks link")
+            let picksName = "Critic's Picks. Recommended by Comic Book Herald."
+            let picks = firstRunExploreSection(in: app).links.matching(NSPredicate(format: "label == %@", picksName)).firstMatch
+            XCTAssertTrue(picks.waitForExistence(timeout: 30), "Critic's Picks leads Explore as one native link")
             revealNativeTarget(picks, in: app, precise: true)
-            assertNoSeparateTextTarget([picksName], in: card, within: picks, for: "critics-picks")
+            let picksPieces = ["Critic's Picks", "Recommended by Comic Book Herald"]
+            if runsOnIOS27OrLater {
+                _ = exposedLinkPieces(picksPieces, in: app.webViews.firstMatch, within: picks)
+            } else {
+                assertNoSeparateTextTarget(picksPieces, in: app.webViews.firstMatch, within: picks, for: "critics-picks")
+            }
             XCTAssertGreaterThanOrEqual(picks.frame.width, 44)
             XCTAssertGreaterThanOrEqual(picks.frame.height, 44)
             XCTAssertTrue(picks.isHittable)

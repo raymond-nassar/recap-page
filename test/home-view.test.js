@@ -387,12 +387,11 @@ test('Home offers the newcomer guide as its own card after saved lists and befor
   assert.equal(links[0][2].replace(/<svg\b[\s\S]*?<\/svg>/, '').trim(), 'Find a starting point');
   assert.match(links[0][1], /class="btn primary\b/);
   assert.match(links[0][1], /data-view="new-to-comics"/);
-  const picks = card.match(/<a href="#\/critics-picks" class="([^"]*)"/);
-  assert.match(picks?.[1] ?? '', /^btn btn-g\b/, "Critic's Picks keeps the secondary button");
+  // The owner moved Critic's Picks to the lead Explore card on 2026-12-31, so the guide card no
+  // longer repeats it and the starting point is its only action.
+  assert.doesNotMatch(card, /#\/critics-picks|home-picks-link/, "Critic's Picks leads Explore instead");
   const css = readFileSync(join(ROOT, 'src/styles.css'), 'utf8');
-  const picksRules = [...css.matchAll(/[^{}]*\.home-picks-link[^{]*\{([^}]*)\}/g)].map(([, body]) => body).join(';');
-  assert.doesNotMatch(picksRules, /background|border-color|color:/,
-    "no fill competes with the starting point, so Critic's Picks reads as the quieter action");
+  assert.doesNotMatch(css, /\.home-picks-link/, 'no rule is left for the removed shortcut');
   const explore = home.slice(home.indexOf('id="home-categories"'));
   assert.match(explore, /<div class="sec-h">\s*<h2 id="home-cat-h">Explore<\/h2>\s*<\/div>/);
 });

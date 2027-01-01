@@ -425,18 +425,18 @@ orders: **null means nobody granted anything for this file, not that the file is
 
 ### Reading orders, pinned
 
-There are 530 pinned reading-order payloads under
-[`src/data/`](../src/data): 524 active visible catalog files, two active internal parents,
+There are 609 pinned reading-order payloads under
+[`src/data/`](../src/data): 603 active visible catalog files, two active internal parents,
 the retired No Way Home (18 originals) and withdrawn Marvel Multiverse (2 comics) payloads, and the
 two earlier X-Men Silver Age to Claremont orders (274 and 404 comics), which no longer appear in
-discovery but stay readable for saved lists and offline copies. The 556 active files hold
-50,128 issue records covering 23,589 distinct tracked identities. The visible files hold 48,738 of those records;
+discovery but stay readable for saved lists and offline copies. The 605 active files hold
+50,442 issue records covering 23,590 distinct tracked identities. The visible files hold 49,052 of those records;
 the extra 1,390 come from the retained Marvel Knights to Planet X and Civil War to Secret Invasion
 parents, whose children partition the same vectors. Records use these fields:
 `issueId`, `title`,
 `number`, `url`, `seriesId`, `seriesName`, `onSale`, `mu`, `digitalId`, `pageCount`, a `cover`
-object of `path` and `ext`, and `creators` of `name` and `role`. Across the 556 active payloads, 42,795
-records carry a cover URL and 40,315 carry creator credits. The retired No Way Home payload and both
+object of `path` and `ext`, and `creators` of `name` and `role`. Across the 605 active payloads, 43,108
+records carry a cover URL and 40,628 carry creator credits. The retired No Way Home payload and both
 earlier X-Men payloads remain byte-exact; no retired payload contributes to active discovery or this
 active census.
 
@@ -1048,7 +1048,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1513-1517`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1512-1516`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1220,10 +1220,10 @@ the book id out of an address the reader pastes.
 
 The generated catalog currently publishes four independent Reading Paths with 104 stops: three
 authored paths with 10, 12 and 4 stops from the curated manifest at
-`src/data/curated-lists.json:17480-17531`, plus the 78-stop Marvel Knights to Planet X path generated
+`src/data/curated-lists.json:19173-19224`, plus the 78-stop Marvel Knights to Planet X path generated
 from its owner chapter ledger at
 `scripts/data/marvel-knights-to-planet-x-lists.json:28-40`. The generated result keeps all four at
-`src/data/catalog.json:29606-29743`.
+`src/data/catalog.json:31893-32030`.
 
 A path carries its own id, name, description, source statement and ordered Reading List ids. It
 does not copy issue rows, rewrite list identities, or enter saved reader state. The runtime resolves
@@ -4795,6 +4795,103 @@ stronger-model review approved the comparisons of the three extended lead-ups wi
 recorded in their ledgers, and the comparisons of the 15 new lists, recorded in
 [their relationship record](../scripts/data/cbh-20-essentials-relationships.json). Every list that
 shares comics with another is kept in both. Existing saved data is unchanged.
+
+### Marvel NOW! 2.0 runs on the Modern Timeline
+
+On 2026-12-31 the repository owner asked for the Modern Timeline to cover
+[Comic Book Herald's Marvel Now 2.0 guide](https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/), retrieved on 2026-12-31, after noticing that
+Infamous Iron Man and other direct follow-ups to Civil War II were missing. The guide names 518 issue
+positions, numbered here in page order, and 99 of them were already on the timeline. The owner chose
+to add the guide's runs that are already in the app, each as its own owner-selected run stop under
+[the placement rule](BATCH_READING_LIST_DELIVERY.md#gate-modern-timeline-placement-before-authoring),
+and approved the lists' names, descriptions and placement. Gamora (2016) #1 to #5, source positions
+125 to 129, were set aside by the owner's choice. The Unbeatable Squirrel Girl (2016) #12 to #26 and
+The Unbelievable Gwenpool #16 to #20 stay on hold under an earlier exclusion. The 76 positions whose
+comics are not in the app are outside this delivery.
+
+The same day the owner asked for Tony Stark's story to read on without a break, from his absence to
+his return. Invincible Iron Man (2016) #7 to #11, #593 to #600 and Tony Stark: Iron Man (2018) #1 to
+#11 and #14 to #19 come from
+[Comic Book Herald's Iron Man guide](https://www.comicbookherald.com/iron-man-reading-order/),
+retrieved on 2026-08-26, with exact identities from this project's Iron Man spotlight. They are
+credited to the owner's selection and carry no Marvel NOW! 2.0 position. Tony Stark: Iron Man #12
+and #13 stay only in The War of the Realms, so the run is split on either side of it.
+
+Each list follows the curated reading-order route, credits "Selected by raymond-nassar for Modern
+Timeline" and links its source guide. Each is typed as an event at the end of the year of its first
+comic, except four that lead into Secret Empire. Three sit directly before Road to Secret Empire, the
+event's owner-approved lead-up. Captain America: Sam Wilson #19 to #21 continue that lead-up's closing
+#18, so they sit between it and the event (owner, 2026-12-31). None repeats a comic
+already on the timeline. The 49 lists publish 314 comics, 284 of them from Marvel NOW! 2.0 source positions.
+
+| List | Placed | Source positions | Published |
+|---|---|---|---|
+| [Avengers by Mark Waid](../src/data/orders/avengers-by-mark-waid.md) | 2016 | 1 to 6 | 6 |
+| [Occupy Avengers](../src/data/orders/occupy-avengers.md) | 2016 | 8 to 13 | 6 |
+| [Great Lakes Avengers](../src/data/orders/great-lakes-avengers-2016.md) | 2016 | 20 to 25 | 6 |
+| [The Unworthy Thor](../src/data/orders/unworthy-thor.md) | 2016 | 26 to 30 | 5 |
+| [The Mighty Captain Marvel](../src/data/orders/mighty-captain-marvel-before-secret-empire.md) | 2016 | 31 to 35 | 5 |
+| [Champions by Mark Waid](../src/data/orders/champions-by-mark-waid.md) | 2016 | 43 to 48 | 6 |
+| [Infamous Iron Man](../src/data/orders/infamous-iron-man.md) | 2016 | 49 to 54, 255 to 260 | 12 |
+| [Invincible Iron Man: Ironheart](../src/data/orders/invincible-iron-man-ironheart.md) | 2016 | 55 to 60, plus #7 to #11 from the Iron Man guide | 11 |
+| [Ghost Rider (2016)](../src/data/orders/ghost-rider-2016.md) | 2016 | 79 to 83 | 5 |
+| [Venom (2016)](../src/data/orders/venom-2016.md) | 2016 | 90 to 95 | 6 |
+| [Nova (2016)](../src/data/orders/nova-2016.md) | 2016 | 102 to 106 | 5 |
+| [Thanos by Jeff Lemire](../src/data/orders/thanos-by-jeff-lemire.md) | 2016 | 113 to 118, 330 to 334 | 11 |
+| [Star-Lord (2016)](../src/data/orders/star-lord-2016.md) | 2016 | 119 to 124 | 6 |
+| [Thunderbolts before Secret Empire](../src/data/orders/thunderbolts-before-secret-empire.md) | 2016 | 170 to 172 | 3 |
+| [Carnage (2015)](../src/data/orders/carnage-2015.md) | 2016 | 196 to 201 | 6 |
+| [Black Panther: World of Wakanda](../src/data/orders/black-panther-world-of-wakanda.md) | 2016 | 221 to 226 | 6 |
+| [Totally Awesome Hulk after Civil War II](../src/data/orders/totally-awesome-hulk-after-civil-war-ii.md) | 2016 | 227 to 232 | 6 |
+| [Black Widow by Mark Waid](../src/data/orders/black-widow-by-mark-waid.md) | 2016 | 239 to 244 | 6 |
+| [Scarlet Witch (2015)](../src/data/orders/scarlet-witch-2015.md) | 2016 | 267 to 270 | 4 |
+| [Deadpool before Secret Empire](../src/data/orders/deadpool-before-secret-empire.md) | 2016 | 282 to 288, 391 to 394, 412 | 12 |
+| [Guardians of the Galaxy after Civil War II](../src/data/orders/guardians-of-the-galaxy-after-civil-war-ii.md) | 2016 | 314 to 318 | 5 |
+| [Silver Surfer (2016)](../src/data/orders/silver-surfer-2016.md) | 2016 | 324 to 329 | 6 |
+| [Moon Girl and Devil Dinosaur (2016)](../src/data/orders/moon-girl-and-devil-dinosaur-2016.md) | 2016 | 363 to 374 | 12 |
+| [Spider-Man/Deadpool (2016)](../src/data/orders/spider-man-deadpool-2016.md) | 2016 | 385 to 390, 407 to 411 | 11 |
+| [Doctor Strange/Punisher: Magic Bullets](../src/data/orders/doctor-strange-punisher-magic-bullets.md) | 2016 | 495 to 498 | 4 |
+| [Rocket Raccoon (2016)](../src/data/orders/rocket-raccoon-2016.md) | 2016 | 319 to 323 | 5 |
+| [Doctor Strange before Secret Empire](../src/data/orders/doctor-strange-before-secret-empire.md) | 2017, before Road to Secret Empire | 262 to 266 | 5 |
+| [U.S.Avengers before Secret Empire](../src/data/orders/us-avengers-before-secret-empire.md) | 2017, before Road to Secret Empire | 14 to 17 | 4 |
+| [Amazing Spider-Man before Secret Empire](../src/data/orders/amazing-spider-man-before-secret-empire.md) | 2017, before Road to Secret Empire | 177 to 179 | 3 |
+| [Captain America: Sam Wilson before Secret Empire](../src/data/orders/sam-wilson-before-secret-empire.md) | 2017, between Road to Secret Empire and Secret Empire | 514 to 516 | 3 |
+| [Deadpool the Duck](../src/data/orders/deadpool-the-duck.md) | 2017 | 150 to 154 | 5 |
+| [Deadpool vs. The Punisher](../src/data/orders/deadpool-vs-the-punisher.md) | 2017 | 155 to 159 | 5 |
+| [Spider-Man by Brian Michael Bendis](../src/data/orders/spider-man-miles-morales-2017.md) | 2017 | 185 to 187, 202 to 206 | 8 |
+| [Old Man Logan (2016)](../src/data/orders/old-man-logan-2017.md) | 2017 | 345 to 346 | 2 |
+| [Moon Knight by Jeff Lemire](../src/data/orders/moon-knight-by-jeff-lemire.md) | 2017 | 352 to 356 | 5 |
+| [Daredevil by Charles Soule](../src/data/orders/daredevil-by-charles-soule.md) | 2017 | 357 to 362, 402 to 406 | 11 |
+| [Doctor Strange and the Sorcerers Supreme](../src/data/orders/doctor-strange-sorcerers-supreme.md) | 2017 | 413 to 417 | 5 |
+| [Defenders (2017)](../src/data/orders/defenders-2017.md) | 2017 | 431 to 436 | 6 |
+| [Iron Fist (2017)](../src/data/orders/iron-fist-2017.md) | 2017 | 442 to 446 | 5 |
+| [All-New Guardians of the Galaxy](../src/data/orders/all-new-guardians-of-the-galaxy.md) | 2017 | 447 to 452, 454 to 459 | 12 |
+| [America (2017)](../src/data/orders/america-2017.md) | 2017 | 460 to 465 | 6 |
+| [Royals](../src/data/orders/royals-2017.md) | 2017 | 466 to 470 | 5 |
+| [Spider-Men II](../src/data/orders/spider-men-ii.md) | 2017 | 478 to 482 | 5 |
+| [Peter Parker: The Spectacular Spider-Man](../src/data/orders/spectacular-spider-man-2017.md) | 2017 | 483 to 488 | 6 |
+| [Ben Reilly: Scarlet Spider](../src/data/orders/ben-reilly-scarlet-spider.md) | 2017 | 489 to 494 | 6 |
+| [Invincible Iron Man: The Search for Tony Stark](../src/data/orders/invincible-iron-man-search-for-tony-stark.md) | 2017 | none (Iron Man guide) | 8 |
+| [Black Panther and the Crew](../src/data/orders/black-panther-and-the-crew.md) | 2017 | 499 to 504 | 6 |
+| [Tony Stark: Iron Man before War of the Realms](../src/data/orders/tony-stark-iron-man-before-war-of-the-realms.md) | 2018 | none (Iron Man guide) | 11 |
+| [Tony Stark: Iron Man after War of the Realms](../src/data/orders/tony-stark-iron-man-after-war-of-the-realms.md) | 2019 | none (Iron Man guide) | 6 |
+
+Deadpool (2015) #27, at source position 289, already opens Secret Empire, so Deadpool before Secret
+Empire does not repeat it, and position 290 prints Deadpool (2015) #21 a second time. Deadpool (2015)
+#28 to #30 and Deadpool & the Mercs for Money (2016) #9 and #10 come before Secret Empire's later
+Deadpool chapters, so they stay in the same stop. Doctor Strange/Punisher: Magic Bullets (2016) #4,
+source position 498, has no record at the metadata provider and is published as a placeholder in its
+source position; [#1922](https://github.com/raymond-nassar/recap-page/issues/1922) tracks it.
+
+Comic identities and details come from [the metadata provider](https://marvel.emreparker.com/v1). The
+first 9 lists were read offline from responses retrieved in owner-approved windows on 2026-12-15 and
+2026-12-29. For the other 40 the owner approved 246 new requests on 2026-12-31, all of which
+succeeded; 6 further comics reuse earlier responses. No marvel.com or read.marvel.com page was read,
+and no Grand Comics Database record was used. An independent review approved the comparisons of the
+49 new lists with the whole library, recorded in
+[their relationship record](../scripts/data/marvel-now-2-relationships.json). Every list that shares
+comics with another is kept in both. Existing saved data is unchanged.
+
 ## Modern Timeline lead-ups to Infinity and Secret Wars
 
 The owner asked on 2026-12-12 for reading that builds up to the Modern Timeline's major events,

@@ -1,0 +1,140 @@
+{
+  "id": "scarlet-witch-2015",
+  "name": "Scarlet Witch (2015)",
+  "description": "Wanda Maximoff travels the world repairing the damage to witchcraft.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:32.490Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 57107,
+      "title": "Scarlet Witch (2015) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/57107/scarlet_witch_2015_11",
+      "seriesId": 20854,
+      "seriesName": "Scarlet Witch (2015 - 2017)",
+      "onSale": "2016-10-05T00:00:00+0000",
+      "mu": "2017-04-10T00:00:00+0000",
+      "digitalId": 42797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/57e59342cf706",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Leila Del Duca",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 57108,
+      "title": "Scarlet Witch (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/57108/scarlet_witch_2015_12",
+      "seriesId": 20854,
+      "seriesName": "Scarlet Witch (2015 - 2017)",
+      "onSale": "2016-11-02T00:00:00+0000",
+      "mu": "2017-05-08T00:00:00+0000",
+      "digitalId": 43173,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/58052854c0f37",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Annapaola Martello",
+          "role": "penciler"
+        },
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60028,
+      "title": "Scarlet Witch (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/60028/scarlet_witch_2015_13",
+      "seriesId": 20854,
+      "seriesName": "Scarlet Witch (2015 - 2017)",
+      "onSale": "2016-12-07T00:00:00+0000",
+      "mu": "2017-06-12T00:00:00+0000",
+      "digitalId": 43446,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/d0/583da3fc94707",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Jonathan Marks",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60029,
+      "title": "Scarlet Witch (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/60029/scarlet_witch_2015_14",
+      "seriesId": 20854,
+      "seriesName": "Scarlet Witch (2015 - 2017)",
+      "onSale": "2017-01-04T00:00:00+0000",
+      "mu": "2017-07-10T00:00:00+0000",
+      "digitalId": 43835,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/585c12d377abf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Aja",
+          "role": "penciler"
+        },
+        {
+          "name": "Shawn Crystal",
+          "role": "penciler"
+        },
+        {
+          "name": "James Robinson",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

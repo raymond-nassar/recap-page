@@ -1,0 +1,198 @@
+{
+  "id": "carnage-2015",
+  "name": "Carnage (2015)",
+  "description": "Cletus Kasady hunts for the Darkhold while a task force struggles to stop him.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T20:41:17.086Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 56612,
+      "title": "Carnage (2015) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/56612/carnage_2015_11",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-08-31T00:00:00+0000",
+      "mu": "2017-03-06T00:00:00+0000",
+      "digitalId": 42335,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/57bb65ec36faf",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Del Mundo",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 56613,
+      "title": "Carnage (2015) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/56613/carnage_2015_12",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-09-21T00:00:00+0000",
+      "mu": "2017-03-27T00:00:00+0000",
+      "digitalId": 42662,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/57d2c2c906bb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61364,
+      "title": "Carnage (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/61364/carnage_2015_13",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-10-19T00:00:00+0000",
+      "mu": "2017-04-24T00:00:00+0000",
+      "digitalId": 42914,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/f0/57fe4b9e2cfce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61365,
+      "title": "Carnage (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/61365/carnage_2015_14",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-11-16T00:00:00+0000",
+      "mu": "2017-05-22T00:00:00+0000",
+      "digitalId": 43218,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/5820b748c51c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61366,
+      "title": "Carnage (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/61366/carnage_2015_15",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43409,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/584b0daf6ce87",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62506,
+      "title": "Carnage (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/62506/carnage_2015_16",
+      "seriesId": 20720,
+      "seriesName": "Carnage (2015 - 2017)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43886,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/5878fb6f9b2ed",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Gerry Conway",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

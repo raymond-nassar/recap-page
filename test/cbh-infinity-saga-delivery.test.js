@@ -267,8 +267,8 @@ test('Infinity Saga pinned payload and catalog preserve historical Storylines me
   assert.ok(!Object.hasOwn(entry, 'spotlightKind'));
   assert.equal(entry.source, ledger.sourceUrl);
   // The 6.0.0 batch adds Queen in Black to the events and 28 spotlights to the character runs, and the
-  // 20 essentials since Secret Wars article adds fifteen Modern Timeline stops to the events.
-  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 276 + 1 + 15); // X-Men Red (2022) joins the events, then the three Hickman Avengers lead-ups, seven more event lead-ups, eleven 2020s event lead-ups and eight Comic Book Reading Orders events from the 1990s.
+  // 20 essentials since Secret Wars article adds fifteen Modern Timeline stops to the events. The Marvel NOW! 2.0 runs add forty-nine more.
+  assert.equal(catalog.lists.filter((row) => row.type === 'event').length, 276 + 1 + 15 + 49); // X-Men Red (2022) joins the events, then the three Hickman Avengers lead-ups, seven more event lead-ups, eleven 2020s event lead-ups and eight Comic Book Reading Orders events from the 1990s.
   assert.equal(catalog.lists.filter((row) => row.type === 'era').length,
     // Three later Comic Book Herald best-of pages are each delivered as one era list.
     20 + installmentPartIds.length + installmentStorylineIds.length);

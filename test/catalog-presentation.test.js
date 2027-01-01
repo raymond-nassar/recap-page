@@ -138,7 +138,9 @@ test('Road remains an Era and draws one direct unbadged timeline stop before Sec
   const ids = order.flatMap((story) => story.lists.map((entry) => entry.id));
   const roadAt = ids.indexOf(road.id);
   assert.ok(roadAt >= 0, 'the Era guide must survive the real timeline selector');
-  assert.deepEqual(ids.slice(roadAt, roadAt + 3), [road.id, event.id, 'venomverse']);
+  // Road leads into the event; the one stop between them is Captain America: Sam Wilson #19 to #21,
+  // which continue Road's closing #18 (owner, 2026-12-31).
+  assert.deepEqual(ids.slice(roadAt, roadAt + 4), [road.id, 'sam-wilson-before-secret-empire', event.id, 'venomverse']);
   assert.equal(ids.filter((id) => id === road.id).length, 1);
   assert.ok(!ids.includes('unrelated-era'));
   assert.deepEqual(timelineCheckpointTargets(order, order).map(({ key, start, before }) => ({ key, start, before })),

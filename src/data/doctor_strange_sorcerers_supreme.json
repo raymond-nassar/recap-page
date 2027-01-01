@@ -1,0 +1,183 @@
+{
+  "id": "doctor-strange-sorcerers-supreme",
+  "name": "Doctor Strange and the Sorcerers Supreme",
+  "description": "Sorcerers from across time team up to protect magic.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:42.293Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61470,
+      "title": "Doctor Strange and the Sorcerers Supreme (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61470/doctor_strange_and_the_sorcerers_supreme_2016_6",
+      "seriesId": 22560,
+      "seriesName": "Doctor Strange and the Sorcerers Supreme (2016 - 2017)",
+      "onSale": "2017-03-08T00:00:00+0000",
+      "mu": "2017-09-11T00:00:00+0000",
+      "digitalId": 44281,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/58b84e9b1a6cd",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61471,
+      "title": "Doctor Strange and the Sorcerers Supreme (2016) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/61471/doctor_strange_and_the_sorcerers_supreme_2016_7",
+      "seriesId": 22560,
+      "seriesName": "Doctor Strange and the Sorcerers Supreme (2016 - 2017)",
+      "onSale": "2017-04-12T00:00:00+0000",
+      "mu": "2017-10-16T00:00:00+0000",
+      "digitalId": 44497,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/50/58e7e14d81f86",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Guillermo Ortego",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61472,
+      "title": "Doctor Strange and the Sorcerers Supreme (2016) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/61472/doctor_strange_and_the_sorcerers_supreme_2016_8",
+      "seriesId": 22560,
+      "seriesName": "Doctor Strange and the Sorcerers Supreme (2016 - 2017)",
+      "onSale": "2017-05-24T00:00:00+0000",
+      "mu": "2017-11-27T00:00:00+0000",
+      "digitalId": 44746,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/591c9d39434c1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61473,
+      "title": "Doctor Strange and the Sorcerers Supreme (2016) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/61473/doctor_strange_and_the_sorcerers_supreme_2016_9",
+      "seriesId": 22560,
+      "seriesName": "Doctor Strange and the Sorcerers Supreme (2016 - 2017)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 44972,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/00/594c297499657",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Frank Brunner",
+          "role": "penciler (cover)"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61474,
+      "title": "Doctor Strange and the Sorcerers Supreme (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/61474/doctor_strange_and_the_sorcerers_supreme_2016_10",
+      "seriesId": 22560,
+      "seriesName": "Doctor Strange and the Sorcerers Supreme (2016 - 2017)",
+      "onSale": "2017-07-12T00:00:00+0000",
+      "mu": "2018-01-15T00:00:00+0000",
+      "digitalId": 45249,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/595ea665680b9",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alvaro Lopez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Nathan Stockman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Javier Rodriguez",
+          "role": "penciler"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

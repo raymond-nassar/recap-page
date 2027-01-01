@@ -140,7 +140,7 @@ a named release means that known complete set, not a new list assembled from arb
 ## Gate non-MCU regression compatibility early
 
 Before writing data, name the current roster, census and reciprocal relationship check owners in
-the actual delivery plan. `test/helpers/current-reading-library.mjs:25-210` retains the immutable
+the actual delivery plan. `test/helpers/current-reading-library.mjs:25-229` retains the immutable
 baseline, keeps owner deliveries distinct from local curated additions, and counts explicitly
 registered Modern Timeline events separately from MCU additions. Later owner-peer checks in
 `test/helpers/owner-delivery-contract.mjs:342-371` require registered contracts, current approval
@@ -191,6 +191,13 @@ so approval does not sign itself. The report digest covers every report field ex
 `reportDigest` and binds the ledger digest; the separately signed approval and disposition bind
 both. Record the actual reviewer's decision verbatim, and obtain a new review if either digest
 changes. This does not convert the guide to an owner authoring contract or re-sign an earlier one.
+
+Modern Timeline stops chosen from an article keep no ledger. Their selection's approved
+relationship record, such as the Marvel NOW! 2.0 record, is the reciprocal authority instead.
+The updater reads it as a publication input and applies the same bar: the record's approval
+digest and the stop's report digest must hold, and exactly one approved `human` or
+`stronger-model` disposition must name the earlier guide with the exact inverse relationship and
+shared IDs.
 
 The maintained capture is [the baseline registration tool](../scripts/register-cbh-owner-baselines.mjs);
 its [eligibility checks](../test/older-owner-guides.test.js) bind the proposed

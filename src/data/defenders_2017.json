@@ -1,0 +1,186 @@
+{
+  "id": "defenders-2017",
+  "name": "Defenders (2017)",
+  "description": "Daredevil, Jessica Jones, Luke Cage and Iron Fist team up against a new crime boss.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:43.017Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62923,
+      "title": "Defenders (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62923/defenders_2017_1",
+      "seriesId": 23074,
+      "seriesName": "Defenders (2017 - 2018)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-06-14T00:00:00+0000",
+      "digitalId": 44970,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/593992be172f7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63230,
+      "title": "Defenders (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/63230/defenders_2017_2",
+      "seriesId": 23074,
+      "seriesName": "Defenders (2017 - 2018)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 45682,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/594c28c2e7ec0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63692,
+      "title": "Defenders (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/63692/defenders_2017_3",
+      "seriesId": 23074,
+      "seriesName": "Defenders (2017 - 2018)",
+      "onSale": "2017-07-12T00:00:00+0000",
+      "mu": "2018-01-15T00:00:00+0000",
+      "digitalId": 45248,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/595ea68d1ecc2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64138,
+      "title": "Defenders (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/64138/defenders_2017_4",
+      "seriesId": 23074,
+      "seriesName": "Defenders (2017 - 2018)",
+      "onSale": "2017-08-09T00:00:00+0000",
+      "mu": "2018-02-12T00:00:00+0000",
+      "digitalId": 45447,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/20/597794d2914ac",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64527,
+      "title": "Defenders (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/64527/defenders_2017_5",
+      "seriesId": 23074,
+      "seriesName": "Defenders (2017 - 2018)",
+      "onSale": "2017-09-13T00:00:00+0000",
+      "mu": "2018-03-19T00:00:00+0000",
+      "digitalId": 45729,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/b/b0/59b04cef11cc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64794,
+      "title": "Defenders (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/64794/defenders_2017_6",
+      "seriesId": 23074,
+      "seriesName": "Defenders (2017 - 2018)",
+      "onSale": "2017-10-11T00:00:00+0000",
+      "mu": "2018-04-16T00:00:00+0000",
+      "digitalId": 45984,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/59d53db490158",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "David Marquez",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        },
+        {
+          "name": "Robbie Thompson",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

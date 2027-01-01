@@ -1428,19 +1428,35 @@ async function paintedPixel(page, x, y) {
 // the one :focus-visible paints for keyboard users. The ring is sampled in the gap-plus-half-width band
 // below the button and compared with the same pixel unfocused, which is what it has to stand out from.
 async function guidePillContrast(page, mode) {
-  await page.$eval(guideButton, (node) => node.scrollIntoView({ block: 'center' }));
-  const box = await page.$eval(guideButton, (node) => {
+  // The page can re-place its scroll while it settles: measured at 320x640, scrollY moved from 699 to
+  // 1393 after the button was centered, leaving its text at -422px, and the pixel sampled at the
+  // earlier coordinates landed on another card (1.17:1). So every reading is taken from one settled,
+  // on-screen geometry, re-centered if the page moved, and the background sample must land on the
+  // guide card itself.
+  const measure = () => page.$eval(guideButton, (node) => {
     const rect = node.getBoundingClientRect();
     const range = document.createRange();
     range.selectNodeContents(node);
     const text = [...range.getClientRects()].find((part) => part.width && part.height);
     const css = getComputedStyle(document.documentElement);
     const ring = parseFloat(css.getPropertyValue('--focus-offset')) + parseFloat(css.getPropertyValue('--focus-width')) / 2;
-    return { left: rect.left, top: rect.top, width: rect.width, height: rect.height, textLeft: text.left, textTop: text.top, ring };
+    return { left: rect.left, top: rect.top, width: rect.width, height: rect.height, textLeft: text.left, textTop: text.top,
+      ring, visible: rect.top >= 0 && rect.bottom + ring + 1 <= innerHeight };
   });
-  const ringPoint = { x: box.left + box.width / 2, y: box.top + box.height + box.ring };
-  const unfocusedRing = mode === 'focus' ? await paintedPixel(page, ringPoint.x, ringPoint.y) : null;
-  await page.mouse.move(mode === 'hover' ? box.left + box.width / 2 : 0, mode === 'hover' ? box.top + box.height / 2 : 0);
+  const point = (box) => (mode === 'hover' ? { x: box.left + box.width / 2, y: box.top + box.height / 2 } : { x: 0, y: 0 });
+  const place = async () => {
+    let box;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      await page.$eval(guideButton, (node) => node.scrollIntoView({ block: 'center' }));
+      await settle(page);
+      box = await measure();
+      if (box.visible) break;
+    }
+    const at = point(box);
+    await page.mouse.move(at.x, at.y);
+    await settle(page);
+    return measure();
+  };
   let focus = null;
   if (mode === 'focus') {
     await page.$eval(guideButton, (node) => {
@@ -1451,18 +1467,33 @@ async function guidePillContrast(page, mode) {
       stop.focus();
     });
     await page.keyboard.press('Tab');
+  }
+  let box = await place();
+  if (!box.visible) box = await place();
+  if (mode === 'focus') {
     focus = await page.$eval(guideButton, (node) => ({ active: document.activeElement === node,
       visible: node.matches(':focus-visible'), outline: getComputedStyle(node).outlineStyle }));
   }
-  await settle(page);
-  const colour = await page.$eval(guideButton, (node) => getComputedStyle(node).color);
-  const background = await paintedPixel(page, box.textLeft - 3, box.textTop + 1);
-  const text = colour.match(/\d+/g).slice(0, 3).map(Number);
-  const row = { mode, text, background, ratio: Math.round(ratio(text, background) * 100) / 100 };
+  const state = await page.$eval(guideButton, (node) => ({ hovered: node.matches(':hover'), colour: getComputedStyle(node).color }));
+  const sample = { x: box.textLeft - 3, y: box.textTop + 1 };
+  const onGuide = await page.evaluate(({ x, y }) => Boolean(document.elementFromPoint(x, y)?.closest('#home-new-reader')), sample);
+  const background = await paintedPixel(page, sample.x, sample.y);
+  const text = state.colour.match(/\d+/g).slice(0, 3).map(Number);
+  const row = { mode, text, background, onGuide, visible: box.visible, hovered: state.hovered,
+    ratio: onGuide && box.visible && (mode !== 'hover' || state.hovered) ? Math.round(ratio(text, background) * 100) / 100 : 0 };
   if (mode === 'focus') {
+    // The ring and the same pixel unfocused are read at one geometry: focused first, then blurred in
+    // place, and the comparison only counts if the button has not moved in between.
+    const ringPoint = { x: box.left + box.width / 2, y: box.top + box.height + box.ring };
     const ring = await paintedPixel(page, ringPoint.x, ringPoint.y);
-    Object.assign(row, { focus, ring, unfocusedRing, ringRatio: Math.round(ratio(ring, unfocusedRing) * 100) / 100 });
-    await page.evaluate(() => { document.activeElement?.blur(); document.getElementById('guide-focus-stop')?.remove(); });
+    await page.evaluate(() => { document.activeElement?.blur(); });
+    await settle(page);
+    const after = await measure();
+    const unfocusedRing = await paintedPixel(page, ringPoint.x, ringPoint.y);
+    const still = Math.abs(after.top - box.top) < 0.5 && Math.abs(after.left - box.left) < 0.5;
+    Object.assign(row, { focus, ring, unfocusedRing, still,
+      ringRatio: still ? Math.round(ratio(ring, unfocusedRing) * 100) / 100 : 0 });
+    await page.evaluate(() => document.getElementById('guide-focus-stop')?.remove());
   }
   await page.mouse.move(0, 0);
   return row;

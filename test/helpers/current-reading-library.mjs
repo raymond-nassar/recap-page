@@ -100,11 +100,23 @@ const cbh20Relationships = JSON.parse(readFileSync(
   new URL('../../scripts/data/cbh-20-essentials-relationships.json', import.meta.url), 'utf8',
 ));
 const cbh20StopIds = Object.freeze(cbh20Relationships.candidates.map(({ candidateId }) => candidateId));
-export const laterReviewedIds = Object.freeze([...cbroSpotlightBatchIds, ...laterCbhIds, ...cbh20StopIds]);
+// The Marvel NOW! 2.0 stops of 2026-12-31 came after those, recorded the same way.
+const marvelNow2Relationships = JSON.parse(readFileSync(
+  new URL('../../scripts/data/marvel-now-2-relationships.json', import.meta.url), 'utf8',
+));
+export const marvelNow2StopIds = Object.freeze(marvelNow2Relationships.candidates.map(({ candidateId }) => candidateId));
+export const laterReviewedIds = Object.freeze([
+  ...cbroSpotlightBatchIds, ...laterCbhIds, ...cbh20StopIds, ...marvelNow2StopIds,
+]);
 export function laterReviewedComparison(laterId, orderId) {
   if (cbh20StopIds.includes(laterId)) {
     assert.equal(cbh20Relationships.status, 'approved', 'the 20 essentials stops await their relationship review');
     return cbh20Relationships.candidates.find(({ candidateId }) => candidateId === laterId)
+      .report.comparisons.find((entry) => entry.orderId === orderId);
+  }
+  if (marvelNow2StopIds.includes(laterId)) {
+    assert.equal(marvelNow2Relationships.status, 'approved', 'the Marvel NOW! 2.0 stops await their relationship review');
+    return marvelNow2Relationships.candidates.find(({ candidateId }) => candidateId === laterId)
       .report.comparisons.find((entry) => entry.orderId === orderId);
   }
   if (!laterCbhIds.includes(laterId)) return cbroSpotlightBatchComparison(laterId, orderId);
@@ -113,6 +125,13 @@ export function laterReviewedComparison(laterId, orderId) {
   ));
   return report.comparisons.find((entry) => entry.orderId === orderId);
 }
+// Doctor Strange/Punisher: Magic Bullets #4 has no provider record (#1922), so it is the one
+// Marvel NOW! 2.0 row published as a source-position placeholder; derive it from the registry.
+const marvelNow2Guides = registeredCuratedGuides.filter(({ id }) => marvelNow2StopIds.includes(id));
+export const marvelNow2Placeholders = Object.freeze({
+  rows: marvelNow2Guides.reduce((total, guide) => total + (guide.placeholderRowCount ?? 0), 0),
+  entries: marvelNow2Guides.filter((guide) => Object.hasOwn(guide, 'placeholderRowCount')).length,
+});
 const baselineRegistrations = registrations.filter((entry) => Object.hasOwn(entry, 'baselineRowCount'));
 const baselineOwnerIds = new Set(baselineRegistrations.map(({ id }) => id));
 for (const registration of baselineRegistrations) {

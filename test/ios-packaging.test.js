@@ -2109,9 +2109,12 @@ test('iOS web controls expose one accessible target without changing visible lay
   assert.match(tests, /let displacement = frame\.midY - usableFrame\.midY/);
   assert.match(tests, /press\(forDuration: 0\.1, thenDragTo: end\)/);
   for (const selector of ['#sidebar-nav a.ri[data-view=', '#btn-chero-open', '.app-footer > a[data-view=', '.home-guide-link',
-    '#home-new-reader a[href="#/new-to-comics"]', '.home-picks-link']) {
+    '#home-new-reader a[href="#/new-to-comics"]']) {
     assert.ok(controller.includes(selector), `reviewed parent control ${selector}`);
   }
+  // The New to comics? Critic's Picks shortcut left Home when Critic's Picks began leading Explore.
+  assert.ok(!controller.includes('.home-picks-link'), 'a removed Home shortcut is still adapted');
+  assert.match(presentationTests, /"Critic's Picks\. Recommended by Comic Book Herald\."/);
 });
 
 test('iOS hidden Continue actions leave the native tree and return when shown', () => {

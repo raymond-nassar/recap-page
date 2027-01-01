@@ -1,0 +1,186 @@
+{
+  "id": "spectacular-spider-man-2017",
+  "name": "Peter Parker: The Spectacular Spider-Man",
+  "description": "Peter Parker returns to the street level, where his secret is at risk.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:47.256Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 63085,
+      "title": "Peter Parker: The Spectacular Spider-Man (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/63085/peter_parker_the_spectacular_spider-man_2017_1",
+      "seriesId": 23101,
+      "seriesName": "Peter Parker: The Spectacular Spider-Man (2017 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44990,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5941aaad594a6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Goran Parlov",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63855,
+      "title": "Peter Parker: The Spectacular Spider-Man (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/63855/peter_parker_the_spectacular_spider-man_2017_2",
+      "seriesId": 23101,
+      "seriesName": "Peter Parker: The Spectacular Spider-Man (2017 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45316,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/5967f45f3e413",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64257,
+      "title": "Peter Parker: The Spectacular Spider-Man (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/64257/peter_parker_the_spectacular_spider-man_2017_3",
+      "seriesId": 23101,
+      "seriesName": "Peter Parker: The Spectacular Spider-Man (2017 - 2018)",
+      "onSale": "2017-08-23T00:00:00+0000",
+      "mu": "2018-02-26T00:00:00+0000",
+      "digitalId": 45548,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/20/5988e10ad4c01",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64589,
+      "title": "Peter Parker: The Spectacular Spider-Man (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/64589/peter_parker_the_spectacular_spider-man_2017_4",
+      "seriesId": 23101,
+      "seriesName": "Peter Parker: The Spectacular Spider-Man (2017 - 2018)",
+      "onSale": "2017-09-20T00:00:00+0000",
+      "mu": "2018-03-26T00:00:00+0000",
+      "digitalId": 45797,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/59b9408c2f170",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64942,
+      "title": "Peter Parker: The Spectacular Spider-Man (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/64942/peter_parker_the_spectacular_spider-man_2017_5",
+      "seriesId": 23101,
+      "seriesName": "Peter Parker: The Spectacular Spider-Man (2017 - 2018)",
+      "onSale": "2017-10-18T00:00:00+0000",
+      "mu": "2018-04-23T00:00:00+0000",
+      "digitalId": 46072,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/04/59dfdd3f9f0f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Adam Kubert",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65091,
+      "title": "Peter Parker: The Spectacular Spider-Man (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/65091/peter_parker_the_spectacular_spider-man_2017_6",
+      "seriesId": 23101,
+      "seriesName": "Peter Parker: The Spectacular Spider-Man (2017 - 2018)",
+      "onSale": "2017-11-01T00:00:00+0000",
+      "mu": "2018-05-07T00:00:00+0000",
+      "digitalId": 46362,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/59f1071a996cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Michael Walsh",
+          "role": "cover artist"
+        },
+        {
+          "name": "Paulo Siqueira",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

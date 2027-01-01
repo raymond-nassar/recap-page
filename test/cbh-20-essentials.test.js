@@ -6,8 +6,9 @@ import { fileURLToPath } from 'node:url';
 import { modernTimelineLists, parseCatalog } from '../src/js/lib/catalog.js';
 import { beforeCbh20IssueIds, beforeCbh20ManifestEntry } from './helpers/cbh-20-essentials-history.mjs';
 import { buildComparisonReport } from '../scripts/lib/cbh-overlap.mjs';
-import { loadCurrentOwnerLibrary } from '../scripts/lib/owner-current-library.mjs';
 import { curatedRelationshipReportDigestFor } from '../scripts/lib/owner-guide.mjs';
+import { marvelNow2StopIds } from './helpers/current-reading-library.mjs';
+import { beforeMarvelNow2OwnerLibrary } from './helpers/marvel-now-2-history.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
@@ -27,7 +28,8 @@ const RUNS = [
 test('the 20 essentials runs sit at the end of their years and the lead-in sits before Civil War II', () => {
   const selected = modernTimelineLists(catalog.lists);
   const at = (id) => selected.findIndex((entry) => entry.id === id);
-  const runIds = new Set(RUNS.map(([id]) => id));
+  // The Marvel NOW! 2.0 runs came later under the same rule, so they follow these in their years.
+  const runIds = new Set([...RUNS.map(([id]) => id), ...marvelNow2StopIds]);
   for (const [id, year, count] of RUNS) {
     const index = at(id);
     assert.ok(index >= 0, `${id} is on the timeline`);
@@ -65,7 +67,7 @@ test('every 20 essentials relationship report matches the current library it was
     const id = candidate.candidateId;
     const entry = catalog.lists.find((list) => list.id === id);
     const issueIds = read(`src/data/${entry.file}`).items.map((item) => item.issueId);
-    const library = await loadCurrentOwnerLibrary(id);
+    const library = await beforeMarvelNow2OwnerLibrary(id);
     assert.equal(candidate.libraryDigest, library.libraryDigest, `${id}: library digest`);
     const report = {
       candidateId: id, ledgerDigest: null,

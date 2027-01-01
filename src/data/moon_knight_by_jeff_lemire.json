@@ -1,0 +1,151 @@
+{
+  "id": "moon-knight-by-jeff-lemire",
+  "name": "Moon Knight by Jeff Lemire",
+  "description": "Marc Spector faces the gods and identities that share his mind.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:40.899Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 55586,
+      "title": "Moon Knight (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/55586/moon_knight_2016_10",
+      "seriesId": 20488,
+      "seriesName": "Moon Knight (2016 - 2018)",
+      "onSale": "2017-01-04T00:00:00+0000",
+      "mu": "2017-07-10T00:00:00+0000",
+      "digitalId": 43824,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/585c10bee79a5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55587,
+      "title": "Moon Knight (2016) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/55587/moon_knight_2016_11",
+      "seriesId": 20488,
+      "seriesName": "Moon Knight (2016 - 2018)",
+      "onSale": "2017-02-01T00:00:00+0000",
+      "mu": "2017-08-07T00:00:00+0000",
+      "digitalId": 44041,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/03/588b74a390622",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55588,
+      "title": "Moon Knight (2016) #12",
+      "number": "12",
+      "url": "https://www.marvel.com/comics/issue/55588/moon_knight_2016_12",
+      "seriesId": 20488,
+      "seriesName": "Moon Knight (2016 - 2018)",
+      "onSale": "2017-03-01T00:00:00+0000",
+      "mu": "2017-09-04T00:00:00+0000",
+      "digitalId": 44299,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/03/58b085727521d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55589,
+      "title": "Moon Knight (2016) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/55589/moon_knight_2016_13",
+      "seriesId": 20488,
+      "seriesName": "Moon Knight (2016 - 2018)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44527,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/e0/58ee70050ba3d",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Smallwood",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 55590,
+      "title": "Moon Knight (2016) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/55590/moon_knight_2016_14",
+      "seriesId": 20488,
+      "seriesName": "Moon Knight (2016 - 2018)",
+      "onSale": "2017-05-31T00:00:00+0000",
+      "mu": "2017-12-04T00:00:00+0000",
+      "digitalId": 44760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/5925b4fd9aeb5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Greg Smallwood",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

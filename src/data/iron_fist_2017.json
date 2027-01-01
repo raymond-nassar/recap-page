@@ -1,0 +1,171 @@
+{
+  "id": "iron-fist-2017",
+  "name": "Iron Fist (2017)",
+  "description": "Danny Rand, cut off from K'un-Lun, enters a deadly fighting tournament.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:43.705Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62650,
+      "title": "Iron Fist (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62650/iron_fist_2017_1",
+      "seriesId": 22993,
+      "seriesName": "Iron Fist (2017 - 2018)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44378,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/58cb03bf6deda",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61564,
+      "title": "Iron Fist (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61564/iron_fist_2017_2",
+      "seriesId": 22993,
+      "seriesName": "Iron Fist (2017 - 2018)",
+      "onSale": "2017-04-05T00:00:00+0000",
+      "mu": "2017-10-09T00:00:00+0000",
+      "digitalId": 44478,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/30/58dec9cd09000",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61565,
+      "title": "Iron Fist (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61565/iron_fist_2017_3",
+      "seriesId": 22993,
+      "seriesName": "Iron Fist (2017 - 2018)",
+      "onSale": "2017-05-03T00:00:00+0000",
+      "mu": "2017-11-06T00:00:00+0000",
+      "digitalId": 44818,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/5903a364b14f4",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61566,
+      "title": "Iron Fist (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61566/iron_fist_2017_4",
+      "seriesId": 22993,
+      "seriesName": "Iron Fist (2017 - 2018)",
+      "onSale": "2017-06-07T00:00:00+0000",
+      "mu": "2017-12-11T00:00:00+0000",
+      "digitalId": 45049,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/5930638b8bf34",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Mike Perkins",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63719,
+      "title": "Iron Fist (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/63719/iron_fist_2017_5",
+      "seriesId": 22993,
+      "seriesName": "Iron Fist (2017 - 2018)",
+      "onSale": "2017-07-05T00:00:00+0000",
+      "mu": "2018-01-08T00:00:00+0000",
+      "digitalId": 45220,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/03/595538be75141",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Perkins",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jeff Dekal",
+          "role": "penciler"
+        },
+        {
+          "name": "Ed Brisson",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

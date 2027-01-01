@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:44:53.522Z",
+  "generatedAt": "2026-12-31T22:02:44.817Z",
   "lists": [
     {
       "id": "x-men-age-of-x",
@@ -1182,6 +1182,138 @@
       "updatedAt": "2026-08-22T05:47:30.518Z"
     },
     {
+      "id": "doctor-strange-before-secret-empire",
+      "file": "doctor_strange_before_secret_empire.json",
+      "name": "Doctor Strange before Secret Empire",
+      "description": "The last stretch of Doctor Strange's 2015 series, read before Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Strange"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Doctor Strange"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60967,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/589ddc541f40b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T22:02:44.817Z"
+    },
+    {
+      "id": "us-avengers-before-secret-empire",
+      "file": "us_avengers_before_secret_empire.json",
+      "name": "U.S.Avengers before Secret Empire",
+      "description": "Roberto da Costa's company-funded Avengers team, up to Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "U.S.Avengers",
+        "Sunspot",
+        "Roberto da Costa"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "U.S.Avengers",
+        "Roberto da Costa"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 61723,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/58669c8ecc51a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:37.396Z"
+    },
+    {
+      "id": "amazing-spider-man-before-secret-empire",
+      "file": "amazing_spider_man_before_secret_empire.json",
+      "name": "Amazing Spider-Man before Secret Empire",
+      "description": "Peter Parker's global company faces new trouble in the issues just before Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure",
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Dan Slott"
+      ],
+      "count": 3,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Peter Parker"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Spider-Man",
+        "Peter Parker"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/80/58e4fcb68d220",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:38.076Z"
+    },
+    {
       "id": "road-to-secret-empire",
       "file": "road_to_secret_empire.json",
       "name": "Road to Secret Empire",
@@ -1312,6 +1444,51 @@
       "sourceOrigin": "Compiled for this project from Comic Book Herald's guide",
       "sourceLicense": null,
       "updatedAt": "2026-11-27T01:52:28.222Z"
+    },
+    {
+      "id": "sam-wilson-before-secret-empire",
+      "file": "sam_wilson_before_secret_empire.json",
+      "name": "Captain America: Sam Wilson before Secret Empire",
+      "description": "Sam Wilson's last missions as Captain America before Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Nick Spencer"
+      ],
+      "count": 3,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Captain America",
+        "Sam Wilson",
+        "Falcon"
+      ],
+      "keywords": [
+        "Nick Spencer",
+        "Sam Wilson",
+        "Captain America"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60940,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/50/589deaa081df0",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:38.800Z"
     },
     {
       "id": "secret-empire-event",
@@ -1596,6 +1773,773 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-29T17:42:03.950Z"
+    },
+    {
+      "id": "deadpool-the-duck",
+      "file": "deadpool_the_duck.json",
+      "name": "Deadpool the Duck",
+      "description": "An accident fuses Deadpool and Howard the Duck into one body.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Stuart Moore"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Howard the Duck"
+      ],
+      "keywords": [
+        "Stuart Moore",
+        "Deadpool",
+        "Howard the Duck"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60617,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/e0/585c07fcccfd8",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:19.352Z"
+    },
+    {
+      "id": "deadpool-vs-the-punisher",
+      "file": "deadpool_vs_the_punisher.json",
+      "name": "Deadpool vs. The Punisher",
+      "description": "Deadpool and the Punisher clash over how to deal with the same gang of criminals.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "comedy"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Fred Van Lente"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool",
+        "Punisher"
+      ],
+      "keywords": [
+        "Fred Van Lente",
+        "Deadpool",
+        "Punisher"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62707,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58e7de41b8cc7",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:20.057Z"
+    },
+    {
+      "id": "spider-man-miles-morales-2017",
+      "file": "spider_man_miles_morales_2017.json",
+      "name": "Spider-Man by Brian Michael Bendis",
+      "description": "Miles Morales juggles school, family and being Spider-Man.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 8,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Miles Morales"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Miles Morales",
+        "Spider-Man"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 55706,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/60/585c248ef3e9f",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:39.492Z"
+    },
+    {
+      "id": "old-man-logan-2017",
+      "file": "old_man_logan_2017.json",
+      "name": "Old Man Logan (2016)",
+      "description": "An older Logan from a ruined future keeps fighting in the present.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jeff Lemire"
+      ],
+      "count": 2,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Old Man Logan",
+        "Wolverine"
+      ],
+      "keywords": [
+        "Jeff Lemire",
+        "Old Man Logan",
+        "Wolverine"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 60738,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/00/589dec65265d1",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:40.190Z"
+    },
+    {
+      "id": "moon-knight-by-jeff-lemire",
+      "file": "moon_knight_by_jeff_lemire.json",
+      "name": "Moon Knight by Jeff Lemire",
+      "description": "Marc Spector faces the gods and identities that share his mind.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "thriller",
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jeff Lemire"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Moon Knight",
+        "Marc Spector"
+      ],
+      "keywords": [
+        "Jeff Lemire",
+        "Greg Smallwood",
+        "Moon Knight"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 55586,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/585c10bee79a5",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:40.899Z"
+    },
+    {
+      "id": "daredevil-by-charles-soule",
+      "file": "daredevil_by_charles_soule.json",
+      "name": "Daredevil by Charles Soule",
+      "description": "Matt Murdock, now a prosecutor in New York, takes on new cases and old enemies.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Charles Soule"
+      ],
+      "count": 11,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Daredevil",
+        "Matt Murdock"
+      ],
+      "keywords": [
+        "Charles Soule",
+        "Daredevil",
+        "Matt Murdock"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 56724,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/10/586eb49c12478",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:41.597Z"
+    },
+    {
+      "id": "doctor-strange-sorcerers-supreme",
+      "file": "doctor_strange_sorcerers_supreme.json",
+      "name": "Doctor Strange and the Sorcerers Supreme",
+      "description": "Sorcerers from across time team up to protect magic.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Robbie Thompson"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Strange",
+        "Sorcerers Supreme"
+      ],
+      "keywords": [
+        "Robbie Thompson",
+        "Doctor Strange",
+        "Sorcerers Supreme"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 61470,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/58b84e9b1a6cd",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:42.293Z"
+    },
+    {
+      "id": "defenders-2017",
+      "file": "defenders_2017.json",
+      "name": "Defenders (2017)",
+      "description": "Daredevil, Jessica Jones, Luke Cage and Iron Fist team up against a new crime boss.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Defenders",
+        "Daredevil",
+        "Jessica Jones",
+        "Luke Cage",
+        "Iron Fist"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "David Marquez",
+        "Defenders"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62923,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/593992be172f7",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:43.017Z"
+    },
+    {
+      "id": "iron-fist-2017",
+      "file": "iron_fist_2017.json",
+      "name": "Iron Fist (2017)",
+      "description": "Danny Rand, cut off from K'un-Lun, enters a deadly fighting tournament.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "martial-arts"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Ed Brisson"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Iron Fist",
+        "Danny Rand"
+      ],
+      "keywords": [
+        "Ed Brisson",
+        "Iron Fist",
+        "Danny Rand"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62650,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/20/58cb03bf6deda",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:43.705Z"
+    },
+    {
+      "id": "all-new-guardians-of-the-galaxy",
+      "file": "all_new_guardians_of_the_galaxy.json",
+      "name": "All-New Guardians of the Galaxy",
+      "description": "The Guardians go their own ways after Secret Empire and keep getting pulled back together.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Gerry Duggan"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Guardians of the Galaxy",
+        "Star-Lord",
+        "Gamora",
+        "Rocket Raccoon",
+        "Groot",
+        "Drax"
+      ],
+      "keywords": [
+        "Gerry Duggan",
+        "Guardians of the Galaxy"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 61513,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/5900a84360ddf",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:44.423Z"
+    },
+    {
+      "id": "america-2017",
+      "file": "america_2017.json",
+      "name": "America (2017)",
+      "description": "America Chavez goes to college and searches for her family's past.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Gabby Rivera"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "America Chavez",
+        "Miss America"
+      ],
+      "keywords": [
+        "Gabby Rivera",
+        "America Chavez"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62656,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/30/58af131e0365f",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:45.130Z"
+    },
+    {
+      "id": "royals-2017",
+      "file": "royals_2017.json",
+      "name": "Royals",
+      "description": "The Inhuman royal family leaves Earth to search for a way to save their people.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Al Ewing"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Inhumans",
+        "Medusa",
+        "Black Bolt"
+      ],
+      "keywords": [
+        "Al Ewing",
+        "Inhumans",
+        "Royals"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62753,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/58da890dbff9c",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:45.815Z"
+    },
+    {
+      "id": "spider-men-ii",
+      "file": "spider_men_ii.json",
+      "name": "Spider-Men II",
+      "description": "Peter Parker and Miles Morales investigate a mystery tied to another Miles Morales.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "Miles Morales"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Sara Pichelli",
+        "Spider-Men"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 63766,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/595ea83c1df85",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:46.534Z"
+    },
+    {
+      "id": "spectacular-spider-man-2017",
+      "file": "spectacular_spider_man_2017.json",
+      "name": "Peter Parker: The Spectacular Spider-Man",
+      "description": "Peter Parker returns to the street level, where his secret is at risk.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Peter Parker",
+        "J. Jonah Jameson"
+      ],
+      "keywords": [
+        "Chip Zdarsky",
+        "Spectacular Spider-Man",
+        "Peter Parker"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 63085,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/40/5941aaad594a6",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:47.256Z"
+    },
+    {
+      "id": "ben-reilly-scarlet-spider",
+      "file": "ben_reilly_scarlet_spider.json",
+      "name": "Ben Reilly: Scarlet Spider",
+      "description": "Ben Reilly, back from the dead, tries to make a life in Las Vegas.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Peter David"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Scarlet Spider",
+        "Ben Reilly"
+      ],
+      "keywords": [
+        "Peter David",
+        "Ben Reilly",
+        "Scarlet Spider"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62726,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/c0/58f798921783b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:47.944Z"
+    },
+    {
+      "id": "invincible-iron-man-search-for-tony-stark",
+      "file": "invincible_iron_man_search_for_tony_stark.json",
+      "name": "Invincible Iron Man: The Search for Tony Stark",
+      "description": "Tony Stark has vanished from his hospital bed. His friends set out to find him.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 8,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Iron Man",
+        "Tony Stark",
+        "Ironheart",
+        "Doctor Doom"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Tony Stark",
+        "Iron Man"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 64913,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/59dfda8cc956b",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/iron-man-reading-order/",
+      "sourceSection": "X) All-New All-Different Iron Man",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T22:02:42.933Z"
+    },
+    {
+      "id": "black-panther-and-the-crew",
+      "file": "black_panther_and_the_crew.json",
+      "name": "Black Panther and the Crew",
+      "description": "Black Panther, Storm, Luke Cage and Misty Knight look into a death in Harlem.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "crime-noir",
+        "political"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Ta-Nehisi Coates",
+        "Yona Harvey"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Panther",
+        "Storm",
+        "Luke Cage",
+        "Misty Knight",
+        "Manifold"
+      ],
+      "keywords": [
+        "Ta-Nehisi Coates",
+        "Yona Harvey",
+        "Black Panther",
+        "The Crew"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2017,
+      "coverIssueId": 62721,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/58e6a93071998",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:50.768Z"
     },
     {
       "id": "infinity-countdown-wars",
@@ -2069,6 +3013,52 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-29T17:42:05.026Z"
+    },
+    {
+      "id": "tony-stark-iron-man-before-war-of-the-realms",
+      "file": "tony_stark_iron_man_before_war_of_the_realms.json",
+      "name": "Tony Stark: Iron Man before War of the Realms",
+      "description": "Tony returns to the armor and brings a new team together at Stark Unlimited.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Dan Slott",
+        "Jim Zub"
+      ],
+      "count": 11,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Iron Man",
+        "Tony Stark"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Tony Stark",
+        "Iron Man"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2018,
+      "coverIssueId": 69957,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/80/5b21860a5e0ca",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/iron-man-reading-order/",
+      "sourceSection": "Marvel Fresh Start – Iron Man Comics",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T22:02:43.550Z"
     },
     {
       "id": "age-of-x-man",
@@ -2763,6 +3753,55 @@
       "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
       "sourceLicense": null,
       "updatedAt": "2026-12-29T17:42:06.093Z"
+    },
+    {
+      "id": "tony-stark-iron-man-after-war-of-the-realms",
+      "file": "tony_stark_iron_man_after_war_of_the_realms.json",
+      "name": "Tony Stark: Iron Man after War of the Realms",
+      "description": "Tony faces Ultron as the line between people and machines begins to blur.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Dan Slott",
+        "Jim Zub",
+        "Christos Gage"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Iron Man",
+        "Tony Stark",
+        "Ultron"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Tony Stark",
+        "Iron Man",
+        "Ultron"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2019,
+      "coverIssueId": 70798,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/5d2c926187c93",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/iron-man-reading-order/",
+      "sourceSection": "Marvel Fresh Start – Iron Man Comics and Latest Additions",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T22:02:44.184Z"
     },
     {
       "id": "iron-man-2020",
@@ -6355,7 +7394,8 @@
         "Greg Pak"
       ],
       "contains": [
-        "planet-hulk"
+        "planet-hulk",
+        "totally-awesome-hulk-after-civil-war-ii"
       ],
       "count": 107,
       "placeholderCount": 0,
@@ -7098,6 +8138,7 @@
         "marvel-knights-to-planet-x-50",
         "avengers-ultron-unlimited",
         "avengers-disassembled",
+        "avengers-by-mark-waid",
         "avengers-by-kurt-busiek"
       ],
       "count": 497,
@@ -7214,6 +8255,7 @@
         "science-fiction"
       ],
       "contains": [
+        "amazing-spider-man-before-secret-empire",
         "the-night-gwen-stacy-died",
         "marvel-knights-to-planet-x-21",
         "marvel-knights-to-planet-x-24",
@@ -7277,7 +8319,8 @@
         "Doug Moench"
       ],
       "contains": [
-        "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings"
+        "mcu-prep-shang-chi-and-the-legend-of-the-ten-rings",
+        "totally-awesome-hulk-after-civil-war-ii"
       ],
       "count": 298,
       "placeholderCount": 8,
@@ -7332,6 +8375,9 @@
       ],
       "tones": [
         "dark"
+      ],
+      "contains": [
+        "thunderbolts-before-secret-empire"
       ],
       "count": 258,
       "placeholderCount": 1,
@@ -7518,6 +8564,7 @@
         "avengers-defenders-war",
         "avengers-disassembled",
         "hawkeye-by-kelly-thompson",
+        "occupy-avengers",
         "hawkeye-by-matt-fraction"
       ],
       "count": 663,
@@ -9311,8 +10358,11 @@
         "epic"
       ],
       "contains": [
+        "all-new-guardians-of-the-galaxy",
         "guardians-of-the-galaxy-before-the-last-annihilation",
-        "thanos-imperative"
+        "thanos-imperative",
+        "champions-by-mark-waid",
+        "nova-2016"
       ],
       "count": 371,
       "placeholderCount": 2,
@@ -9531,6 +10581,7 @@
         "dark"
       ],
       "contains": [
+        "deadpool-vs-the-punisher",
         "marvel-knights-to-planet-x-02",
         "marvel-knights-to-planet-x-13",
         "marvel-knights-to-planet-x-19",
@@ -9593,6 +10644,9 @@
       "writers": [
         "Andy Lanning",
         "Dan Abnett"
+      ],
+      "contains": [
+        "rocket-raccoon-2016"
       ],
       "count": 75,
       "placeholderCount": 0,
@@ -9709,7 +10763,8 @@
       ],
       "contains": [
         "revolutionary-war",
-        "damnation"
+        "damnation",
+        "infamous-iron-man"
       ],
       "count": 556,
       "placeholderCount": 5,
@@ -9830,6 +10885,7 @@
       ],
       "contains": [
         "avengers-defenders-war",
+        "silver-surfer-2016",
         "silver-surfer-by-dan-slott"
       ],
       "count": 295,
@@ -9936,6 +10992,7 @@
         "magic-supernatural"
       ],
       "contains": [
+        "defenders-2017",
         "avengers-defenders-war"
       ],
       "count": 259,
@@ -10104,7 +11161,9 @@
         "epic"
       ],
       "contains": [
-        "ultimates-2"
+        "black-panther-and-the-crew",
+        "ultimates-2",
+        "black-panther-world-of-wakanda"
       ],
       "count": 364,
       "placeholderCount": 0,
@@ -10211,6 +11270,9 @@
       ],
       "writers": [
         "Robbie Thompson"
+      ],
+      "contains": [
+        "totally-awesome-hulk-after-civil-war-ii"
       ],
       "count": 74,
       "placeholderCount": 7,
@@ -10335,6 +11397,10 @@
         "Andy Lanning",
         "Dan Abnett"
       ],
+      "contains": [
+        "all-new-guardians-of-the-galaxy",
+        "star-lord-2016"
+      ],
       "count": 99,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -10387,7 +11453,12 @@
       ],
       "contains": [
         "generations",
-        "marvel-knights-to-planet-x-68"
+        "invincible-iron-man-search-for-tony-stark",
+        "tony-stark-iron-man-before-war-of-the-realms",
+        "tony-stark-iron-man-after-war-of-the-realms",
+        "marvel-knights-to-planet-x-68",
+        "infamous-iron-man",
+        "invincible-iron-man-ironheart"
       ],
       "count": 811,
       "placeholderCount": 0,
@@ -10519,7 +11590,9 @@
         "thanos-war",
         "silver-surfer-thanos-quest",
         "infinity-war",
-        "blood-and-thunder"
+        "blood-and-thunder",
+        "unworthy-thor",
+        "thanos-by-jeff-lemire"
       ],
       "count": 272,
       "placeholderCount": 0,
@@ -10637,7 +11710,8 @@
         "house-of-m-essential",
         "civil-war-essential",
         "secret-invasion-essential",
-        "captain-america-reading-order-modern-marvel-era"
+        "captain-america-reading-order-modern-marvel-era",
+        "thunderbolts-before-secret-empire"
       ],
       "count": 484,
       "placeholderCount": 3,
@@ -10842,6 +11916,7 @@
         "marvel-knights-to-planet-x-43",
         "marvel-knights-to-planet-x-54",
         "marvel-knights-to-planet-x-65",
+        "totally-awesome-hulk-after-civil-war-ii",
         "hulk-by-peter-david"
       ],
       "count": 1149,
@@ -10898,7 +11973,8 @@
         "dark"
       ],
       "contains": [
-        "bloodties"
+        "bloodties",
+        "black-widow-by-mark-waid"
       ],
       "count": 567,
       "placeholderCount": 0,
@@ -10955,6 +12031,8 @@
         "dark"
       ],
       "contains": [
+        "daredevil-by-charles-soule",
+        "defenders-2017",
         "daredevil-before-devils-reign",
         "daredevil-after-devils-reign",
         "dead-mans-hand",
@@ -11025,6 +12103,8 @@
         "street-level"
       ],
       "contains": [
+        "defenders-2017",
+        "iron-fist-2017",
         "damnation"
       ],
       "count": 414,
@@ -11221,7 +12301,8 @@
         "queen-in-black",
         "venom-best-of",
         "maximum-carnage",
-        "marvel-knights-to-planet-x-64"
+        "marvel-knights-to-planet-x-64",
+        "venom-2016"
       ],
       "count": 643,
       "placeholderCount": 0,
@@ -12028,6 +13109,7 @@
         "myth-fantasy"
       ],
       "contains": [
+        "all-new-guardians-of-the-galaxy",
         "avengers-defenders-war"
       ],
       "count": 656,
@@ -12132,6 +13214,7 @@
         "dark"
       ],
       "contains": [
+        "moon-knight-by-jeff-lemire",
         "damnation",
         "mcu-prep-moon-knight"
       ],
@@ -12188,7 +13271,9 @@
       ],
       "contains": [
         "x-men-trial-of-jean-grey",
-        "guardians-of-the-galaxy-before-the-last-annihilation"
+        "all-new-guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-before-the-last-annihilation",
+        "guardians-of-the-galaxy-after-civil-war-ii"
       ],
       "count": 312,
       "placeholderCount": 0,
@@ -12243,6 +13328,8 @@
         "magic-supernatural"
       ],
       "contains": [
+        "doctor-strange-before-secret-empire",
+        "doctor-strange-sorcerers-supreme",
         "damnation",
         "doctor-strange-before-the-death-of-doctor-strange",
         "doctor-strange-life",
@@ -12302,6 +13389,7 @@
       ],
       "contains": [
         "black-bolt-2017",
+        "royals-2017",
         "inhumans-1998",
         "silent-war"
       ],
@@ -12355,6 +13443,7 @@
         "coming-of-age"
       ],
       "contains": [
+        "america-2017",
         "hawkeye-by-kelly-thompson"
       ],
       "count": 169,
@@ -12808,7 +13897,8 @@
         "avengers-enemy-within",
         "captain-marvel-re-entry",
         "kree-skrull-war",
-        "marvel-super-heroes-secret-wars"
+        "marvel-super-heroes-secret-wars",
+        "mighty-captain-marvel-before-secret-empire"
       ],
       "count": 527,
       "placeholderCount": 0,
@@ -12867,7 +13957,8 @@
       ],
       "contains": [
         "ms-marvel-by-g-willow-wilson",
-        "ms-marvel-after-civil-war-ii"
+        "ms-marvel-after-civil-war-ii",
+        "champions-by-mark-waid"
       ],
       "count": 192,
       "placeholderCount": 5,
@@ -13058,7 +14149,8 @@
         "epic"
       ],
       "contains": [
-        "marvel-super-heroes-secret-wars"
+        "marvel-super-heroes-secret-wars",
+        "infamous-iron-man"
       ],
       "count": 105,
       "placeholderCount": 0,
@@ -13365,7 +14457,8 @@
         "Gerry Conway"
       ],
       "contains": [
-        "maximum-carnage"
+        "maximum-carnage",
+        "carnage-2015"
       ],
       "count": 55,
       "placeholderCount": 0,
@@ -13792,6 +14885,9 @@
       "writers": [
         "Jeff Lemire"
       ],
+      "contains": [
+        "moon-knight-by-jeff-lemire"
+      ],
       "count": 28,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -13996,6 +15092,9 @@
       "spotlightKind": "best-of",
       "storyTypes": [
         "magic-supernatural"
+      ],
+      "contains": [
+        "scarlet-witch-2015"
       ],
       "count": 73,
       "placeholderCount": 0,
@@ -20375,9 +21474,11 @@
         "street-level"
       ],
       "contains": [
+        "sam-wilson-before-secret-empire",
         "house-of-m-essential",
         "civil-war-essential",
-        "captain-america-reading-order-modern-marvel-era"
+        "captain-america-reading-order-modern-marvel-era",
+        "avengers-by-mark-waid"
       ],
       "count": 494,
       "placeholderCount": 0,
@@ -20437,6 +21538,7 @@
         "epic"
       ],
       "contains": [
+        "spectacular-spider-man-2017",
         "reckoning-war",
         "fantastic-four-whatever-happened",
         "reed-richards-and-sue-storms-wedding",
@@ -20445,6 +21547,8 @@
         "marvel-knights-to-planet-x-62",
         "doomwar",
         "fantastic-four-and-power-pack",
+        "infamous-iron-man",
+        "guardians-of-the-galaxy-after-civil-war-ii",
         "fantastic-four-by-john-byrne",
         "fantastic-four-by-mark-waid"
       ],
@@ -21665,6 +22769,12 @@
       "writers": [
         "Mark Waid"
       ],
+      "contains": [
+        "us-avengers-before-secret-empire",
+        "avengers-by-mark-waid",
+        "occupy-avengers",
+        "great-lakes-avengers-2016"
+      ],
       "count": 92,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -22032,8 +23142,12 @@
         "Brian Michael Bendis"
       ],
       "contains": [
+        "spider-man-miles-morales-2017",
+        "old-man-logan-2017",
+        "spider-men-ii",
         "miles-morales-straight-out-of-brooklyn",
         "miles-morales-best-of",
+        "champions-by-mark-waid",
         "ultimate-comics-spider-man-by-brian-michael-bendis"
       ],
       "count": 385,
@@ -22091,6 +23205,10 @@
         "street-level"
       ],
       "contains": [
+        "amazing-spider-man-before-secret-empire",
+        "spider-men-ii",
+        "spectacular-spider-man-2017",
+        "ben-reilly-scarlet-spider",
         "miles-morales-straight-out-of-brooklyn",
         "the-death-of-ms-marvel",
         "spider-man-before-gang-war",
@@ -22111,7 +23229,8 @@
         "marvel-knights-to-planet-x-64",
         "marvel-knights-to-planet-x-76",
         "spider-man-identity-crisis",
-        "secret-war"
+        "secret-war",
+        "spider-man-deadpool-2016"
       ],
       "count": 2144,
       "placeholderCount": 7,
@@ -24443,6 +25562,9 @@
       "writers": [
         "Brandon Montclare"
       ],
+      "contains": [
+        "moon-girl-and-devil-dinosaur-2016"
+      ],
       "count": 47,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -25104,11 +26226,13 @@
         "Chip Zdarsky"
       ],
       "contains": [
+        "spectacular-spider-man-2017",
         "daredevil-before-devils-reign",
         "daredevil-after-devils-reign",
         "captain-america-2025-our-secret-wars",
         "captain-america-2025-dooms-shadow",
-        "captain-america-2025-hells-angel"
+        "captain-america-2025-hells-angel",
+        "star-lord-2016"
       ],
       "count": 176,
       "placeholderCount": 0,
@@ -25160,6 +26284,8 @@
         "Dan Slott"
       ],
       "contains": [
+        "amazing-spider-man-before-secret-empire",
+        "silver-surfer-2016",
         "silver-surfer-by-dan-slott"
       ],
       "count": 347,
@@ -26002,6 +27128,1153 @@
       "updatedAt": "2026-12-29T17:42:00.698Z"
     },
     {
+      "id": "avengers-by-mark-waid",
+      "file": "avengers_by_mark_waid.json",
+      "name": "Avengers by Mark Waid",
+      "description": "After Civil War II, the Avengers face Kang the Conqueror in a war fought across time.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Avengers",
+        "Kang the Conqueror"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Avengers"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61373,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/20/580e547031c2f",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:14.177Z"
+    },
+    {
+      "id": "occupy-avengers",
+      "file": "occupy_avengers.json",
+      "name": "Occupy Avengers",
+      "description": "Hawkeye takes to the road with Red Wolf to help towns the big teams overlook.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "adventure"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "David Walker"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hawkeye",
+        "Red Wolf"
+      ],
+      "keywords": [
+        "David F. Walker",
+        "Clint Barton",
+        "Hawkeye",
+        "Red Wolf"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61648,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/5894fabe8e5c9",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:23.380Z"
+    },
+    {
+      "id": "great-lakes-avengers-2016",
+      "file": "great_lakes_avengers_2016.json",
+      "name": "Great Lakes Avengers",
+      "description": "The least famous Avengers reunite in Detroit and try to be taken seriously.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Zac Gorman"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Great Lakes Avengers",
+        "Squirrel Girl"
+      ],
+      "keywords": [
+        "Zac Gorman",
+        "Great Lakes Avengers"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61497,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/b0/57f54c9badb5e",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:24.138Z"
+    },
+    {
+      "id": "unworthy-thor",
+      "file": "unworthy_thor.json",
+      "name": "The Unworthy Thor",
+      "description": "Odinson, no longer worthy to lift his hammer, races to claim a second Mjolnir left behind by a lost world.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "myth-fantasy",
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Jason Aaron"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thor"
+      ],
+      "keywords": [
+        "Jason Aaron",
+        "Odinson",
+        "Thor"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61718,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/5804f628f039a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:14.904Z"
+    },
+    {
+      "id": "mighty-captain-marvel-before-secret-empire",
+      "file": "mighty_captain_marvel_before_secret_empire.json",
+      "name": "The Mighty Captain Marvel",
+      "description": "Carol Danvers commands Alpha Flight in orbit while she lives with what Civil War II cost.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Margaret Stohl"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Captain Marvel",
+        "Carol Danvers"
+      ],
+      "keywords": [
+        "Margaret Stohl",
+        "Carol Danvers",
+        "Alpha Flight"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 62427,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/40/584edac072fdb",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:24.852Z"
+    },
+    {
+      "id": "champions-by-mark-waid",
+      "file": "champions_by_mark_waid.json",
+      "name": "Champions by Mark Waid",
+      "description": "Ms. Marvel, Nova and Miles Morales quit the Avengers after Civil War II and start a team of young heroes of their own.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ms. Marvel",
+        "Kamala Khan",
+        "Miles Morales",
+        "Nova"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Champions"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61442,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/57e5844f2b80c",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:15.659Z"
+    },
+    {
+      "id": "infamous-iron-man",
+      "file": "infamous_iron_man.json",
+      "name": "Infamous Iron Man",
+      "description": "Victor von Doom takes up the Iron Man armor and tries to do good in Tony Stark's absence.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Doom",
+        "Iron Man"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Victor von Doom",
+        "Iron Man"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61547,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/60/57fe4e5edaea0",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:25.540Z"
+    },
+    {
+      "id": "invincible-iron-man-ironheart",
+      "file": "invincible_iron_man_ironheart.json",
+      "name": "Invincible Iron Man: Ironheart",
+      "description": "Riri Williams builds her own armor and steps up as Iron Man's successor.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "coming-of-age"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 11,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ironheart",
+        "Riri Williams",
+        "Iron Man"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Riri Williams",
+        "Ironheart",
+        "Iron Man"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 55536,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/5813bcab80333",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:26.225Z"
+    },
+    {
+      "id": "ghost-rider-2016",
+      "file": "ghost_rider_2016.json",
+      "name": "Ghost Rider (2016)",
+      "description": "Robbie Reyes, the Ghost Rider who drives a haunted car, teams up with Amadeus Cho and Laura Kinney against a new threat.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Ghost Rider"
+      ],
+      "keywords": [
+        "Felipe Smith",
+        "Robbie Reyes",
+        "Ghost Rider"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57157,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/5835b106e44c1",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:16.368Z"
+    },
+    {
+      "id": "venom-2016",
+      "file": "venom_2016.json",
+      "name": "Venom (2016)",
+      "description": "The Venom symbiote finds a new host in a down-and-out army veteran.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Mike Costa"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Venom"
+      ],
+      "keywords": [
+        "Mike Costa",
+        "Lee Price",
+        "Venom"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61739,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/20/582cadb5dbb29",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:26.924Z"
+    },
+    {
+      "id": "nova-2016",
+      "file": "nova_2016.json",
+      "name": "Nova (2016)",
+      "description": "Richard Rider returns and shares the Nova name with Sam Alexander.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Jeff Loveness"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Nova",
+        "Richard Rider",
+        "Sam Alexander"
+      ],
+      "keywords": [
+        "Jeff Loveness",
+        "Ramon Perez",
+        "Nova"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61632,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/f0/583da33068aca",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:27.607Z"
+    },
+    {
+      "id": "thanos-by-jeff-lemire",
+      "file": "thanos_by_jeff_lemire.json",
+      "name": "Thanos by Jeff Lemire",
+      "description": "A dying Thanos fights to keep his throne, leading up to Thanos Wins.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jeff Lemire"
+      ],
+      "count": 11,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thanos"
+      ],
+      "keywords": [
+        "Jeff Lemire",
+        "Thanos"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61697,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/582382b737a22",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:28.302Z"
+    },
+    {
+      "id": "star-lord-2016",
+      "file": "star_lord_2016.json",
+      "name": "Star-Lord (2016)",
+      "description": "Peter Quill, stranded on Earth, tries to fit in among ordinary people.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Star-Lord",
+        "Peter Quill"
+      ],
+      "keywords": [
+        "Chip Zdarsky",
+        "Star-Lord",
+        "Peter Quill"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61681,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/584b12a0a17b5",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:28.993Z"
+    },
+    {
+      "id": "thunderbolts-before-secret-empire",
+      "file": "thunderbolts_before_secret_empire.json",
+      "name": "Thunderbolts before Secret Empire",
+      "description": "Winter Soldier's Thunderbolts on the run, picking up after Avengers: Standoff! and leading into Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "espionage"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Jim Zub"
+      ],
+      "count": 3,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Thunderbolts",
+        "Winter Soldier",
+        "Bucky Barnes"
+      ],
+      "keywords": [
+        "Jim Zub",
+        "Thunderbolts",
+        "Winter Soldier"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57242,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/40/582cbfa010986",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:29.688Z"
+    },
+    {
+      "id": "carnage-2015",
+      "file": "carnage_2015.json",
+      "name": "Carnage (2015)",
+      "description": "Cletus Kasady hunts for the Darkhold while a task force struggles to stop him.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "horror"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "Gerry Conway"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Carnage"
+      ],
+      "keywords": [
+        "Gerry Conway",
+        "Carnage"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56612,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/a0/57bb65ec36faf",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:17.086Z"
+    },
+    {
+      "id": "black-panther-world-of-wakanda",
+      "file": "black_panther_world_of_wakanda.json",
+      "name": "Black Panther: World of Wakanda",
+      "description": "Two of the Dora Milaje fall in love while Wakanda changes around them.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "political"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Roxane Gay",
+        "Ta-Nehisi Coates"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Panther",
+        "Dora Milaje"
+      ],
+      "keywords": [
+        "Roxane Gay",
+        "Ta-Nehisi Coates",
+        "Dora Milaje",
+        "Wakanda"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 61406,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/40/581767174ecf7",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:30.394Z"
+    },
+    {
+      "id": "totally-awesome-hulk-after-civil-war-ii",
+      "file": "totally_awesome_hulk_after_civil_war_ii.json",
+      "name": "Totally Awesome Hulk after Civil War II",
+      "description": "Amadeus Cho keeps the Hulk in check after the events of Civil War II.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "science-fiction",
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Greg Pak"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Hulk",
+        "Amadeus Cho"
+      ],
+      "keywords": [
+        "Greg Pak",
+        "Amadeus Cho",
+        "Hulk"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56095,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/5834ce7f2765a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:31.091Z"
+    },
+    {
+      "id": "black-widow-by-mark-waid",
+      "file": "black_widow_by_mark_waid.json",
+      "name": "Black Widow by Mark Waid",
+      "description": "Natasha Romanoff confronts the program that trained her as a spy.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "espionage"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "Mark Waid"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Black Widow",
+        "Natasha Romanoff"
+      ],
+      "keywords": [
+        "Mark Waid",
+        "Chris Samnee",
+        "Black Widow"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 55381,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/70/57fe93da1fd2a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:31.772Z"
+    },
+    {
+      "id": "scarlet-witch-2015",
+      "file": "scarlet_witch_2015.json",
+      "name": "Scarlet Witch (2015)",
+      "description": "Wanda Maximoff travels the world repairing the damage to witchcraft.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural"
+      ],
+      "tones": [
+        "dark"
+      ],
+      "writers": [
+        "James Robinson"
+      ],
+      "count": 4,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Scarlet Witch",
+        "Wanda Maximoff"
+      ],
+      "keywords": [
+        "James Robinson",
+        "Scarlet Witch",
+        "Wanda Maximoff"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 57107,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/f0/57e59342cf706",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:32.490Z"
+    },
+    {
+      "id": "deadpool-before-secret-empire",
+      "file": "deadpool_before_secret_empire.json",
+      "name": "Deadpool before Secret Empire",
+      "description": "Deadpool's life as a hero for hire comes apart, marriage included, on the way into Secret Empire.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Gerry Duggan"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Deadpool"
+      ],
+      "keywords": [
+        "Gerry Duggan",
+        "Deadpool"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 56844,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/10/57f54bd061062",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:17.803Z"
+    },
+    {
+      "id": "guardians-of-the-galaxy-after-civil-war-ii",
+      "file": "guardians_of_the_galaxy_after_civil_war_ii.json",
+      "name": "Guardians of the Galaxy after Civil War II",
+      "description": "The Guardians head back into space after Civil War II, and the team splits.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "epic"
+      ],
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Guardians of the Galaxy",
+        "Star-Lord",
+        "Gamora",
+        "Rocket Raccoon"
+      ],
+      "keywords": [
+        "Brian Michael Bendis",
+        "Guardians of the Galaxy"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 55478,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/c0/5845cc75c9f89",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:33.188Z"
+    },
+    {
+      "id": "silver-surfer-2016",
+      "file": "silver_surfer_2016.json",
+      "name": "Silver Surfer (2016)",
+      "description": "Norrin Radd and Dawn Greenwood try to make a life together on Earth.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Dan Slott"
+      ],
+      "count": 6,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Silver Surfer",
+        "Dawn Greenwood"
+      ],
+      "keywords": [
+        "Dan Slott",
+        "Michael Allred",
+        "Silver Surfer"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 55664,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/57f54f514d77a",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:33.871Z"
+    },
+    {
+      "id": "moon-girl-and-devil-dinosaur-2016",
+      "file": "moon_girl_and_devil_dinosaur_2016.json",
+      "name": "Moon Girl and Devil Dinosaur (2016)",
+      "description": "Lunella Lafayette, a young genius, and her dinosaur friend take on heroes and villains.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "coming-of-age"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Brandon Montclare"
+      ],
+      "count": 12,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Moon Girl",
+        "Devil Dinosaur",
+        "Lunella Lafayette"
+      ],
+      "keywords": [
+        "Brandon Montclare",
+        "Amy Reeder",
+        "Moon Girl",
+        "Devil Dinosaur"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 60711,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/582a3092b0bd8",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:34.598Z"
+    },
+    {
+      "id": "spider-man-deadpool-2016",
+      "file": "spider_man_deadpool_2016.json",
+      "name": "Spider-Man/Deadpool (2016)",
+      "description": "Spider-Man and Deadpool keep teaming up, whether Spider-Man likes it or not.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Joe Kelly",
+        "Joshua Corin"
+      ],
+      "count": 11,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "keywords": [
+        "Joe Kelly",
+        "Spider-Man",
+        "Deadpool"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 52567,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/57dc369570dcd",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T20:41:18.608Z"
+    },
+    {
+      "id": "doctor-strange-punisher-magic-bullets",
+      "file": "doctor_strange_punisher_magic_bullets.json",
+      "name": "Doctor Strange/Punisher: Magic Bullets",
+      "description": "Doctor Strange and the Punisher join forces against magic-fueled crime.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "magic-supernatural",
+        "crime-noir"
+      ],
+      "tones": [
+        "street-level"
+      ],
+      "writers": [
+        "John Barber"
+      ],
+      "count": 4,
+      "placeholderCount": 1,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Doctor Strange",
+        "Punisher"
+      ],
+      "keywords": [
+        "John Barber",
+        "Doctor Strange",
+        "Punisher"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 58705,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/58949581bf1c7",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:35.300Z"
+    },
+    {
+      "id": "rocket-raccoon-2016",
+      "file": "rocket_raccoon_2016.json",
+      "name": "Rocket Raccoon (2016)",
+      "description": "Rocket is framed for murder and has to clear his name on Earth.",
+      "type": "event",
+      "depth": "complete",
+      "storyTypes": [
+        "space-opera",
+        "comedy"
+      ],
+      "tones": [
+        "lighthearted"
+      ],
+      "writers": [
+        "Matthew Rosenberg"
+      ],
+      "count": 5,
+      "placeholderCount": 0,
+      "emptyRecordCount": 0,
+      "collections": 0,
+      "characters": [
+        "Rocket Raccoon"
+      ],
+      "keywords": [
+        "Matthew Rosenberg",
+        "Rocket Raccoon"
+      ],
+      "group": null,
+      "groupName": null,
+      "variant": null,
+      "beginner": false,
+      "timeline": 2016,
+      "coverIssueId": 62061,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/585aa9a9dc495",
+        "ext": "jpg"
+      },
+      "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+      "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+      "sourceLicense": null,
+      "updatedAt": "2026-12-31T21:44:35.975Z"
+    },
+    {
       "id": "daredevil-by-frank-miller",
       "file": "daredevil_by_frank_miller.json",
       "name": "Frank Miller's Daredevil",
@@ -26507,6 +28780,9 @@
       "writers": [
         "Dan Slott"
       ],
+      "contains": [
+        "silver-surfer-2016"
+      ],
       "count": 29,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -26830,7 +29106,8 @@
         "Jason Aaron"
       ],
       "contains": [
-        "thor-after-war-of-the-realms"
+        "thor-after-war-of-the-realms",
+        "unworthy-thor"
       ],
       "count": 123,
       "placeholderCount": 0,
@@ -27056,7 +29333,8 @@
       "contains": [
         "damnation",
         "midnight-massacre",
-        "rise-of-the-midnight-sons"
+        "rise-of-the-midnight-sons",
+        "ghost-rider-2016"
       ],
       "count": 298,
       "placeholderCount": 0,
@@ -27122,7 +29400,11 @@
         "lighthearted"
       ],
       "contains": [
-        "deadpool-blood-bond"
+        "deadpool-the-duck",
+        "deadpool-vs-the-punisher",
+        "deadpool-blood-bond",
+        "deadpool-before-secret-empire",
+        "spider-man-deadpool-2016"
       ],
       "count": 540,
       "placeholderCount": 0,
@@ -27246,6 +29528,9 @@
       "tones": [
         "epic"
       ],
+      "contains": [
+        "avengers-by-mark-waid"
+      ],
       "count": 215,
       "placeholderCount": 0,
       "emptyRecordCount": 0,
@@ -27361,7 +29646,8 @@
       "contains": [
         "minimum-carnage",
         "maximum-carnage",
-        "axis"
+        "axis",
+        "carnage-2015"
       ],
       "count": 258,
       "placeholderCount": 0,
@@ -27949,7 +30235,8 @@
         "marvel-knights-to-planet-x-29",
         "marvel-knights-to-planet-x-32",
         "marvel-knights-to-planet-x-42",
-        "inhumans-vs-x-men"
+        "inhumans-vs-x-men",
+        "champions-by-mark-waid"
       ],
       "count": 525,
       "placeholderCount": 0,

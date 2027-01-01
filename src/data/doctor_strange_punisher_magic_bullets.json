@@ -1,0 +1,134 @@
+{
+  "id": "doctor-strange-punisher-magic-bullets",
+  "name": "Doctor Strange/Punisher: Magic Bullets",
+  "description": "Doctor Strange and the Punisher join forces against magic-fueled crime.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:35.300Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 4,
+  "collections": 0,
+  "placeholders": 1,
+  "unresolved": [
+    {
+      "title": "Doctor Strange/Punisher: Magic Bullets (2016) #4",
+      "url": null,
+      "read": false,
+      "index": 3,
+      "section": null,
+      "sourceKey": "498"
+    }
+  ],
+  "items": [
+    {
+      "issueId": 58705,
+      "title": "Doctor Strange/Punisher: Magic Bullets (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/58705/doctor_strangepunisher_magic_bullets_2016_1",
+      "seriesId": 21424,
+      "seriesName": "Doctor Strange/Punisher: Magic Bullets (2016 - 2017)",
+      "onSale": "2016-12-14T00:00:00+0000",
+      "mu": "2016-12-09T17:41:00+0000",
+      "digitalId": 43981,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/58949581bf1c7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Andrea Broccardo",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "John Barber",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 58706,
+      "title": "Doctor Strange/Punisher: Magic Bullets (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/58706/doctor_strangepunisher_magic_bullets_2016_2",
+      "seriesId": 21424,
+      "seriesName": "Doctor Strange/Punisher: Magic Bullets (2016 - 2017)",
+      "onSale": "2017-01-11T00:00:00+0000",
+      "mu": "2017-01-09T13:52:00+0000",
+      "digitalId": 44445,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/589495681bee1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 40,
+      "creators": [
+        {
+          "name": "Andrea Broccardo",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "John Barber",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62771,
+      "title": "Doctor Strange/Punisher: Magic Bullets (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62771/doctor_strangepunisher_magic_bullets_2016_3",
+      "seriesId": 21424,
+      "seriesName": "Doctor Strange/Punisher: Magic Bullets (2016 - 2017)",
+      "onSale": "2017-02-08T00:00:00+0000",
+      "mu": "2017-02-03T09:08:00+0000",
+      "digitalId": 44651,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/40/58949177571d0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 0,
+      "creators": [
+        {
+          "name": "Andrea Broccardo",
+          "role": "penciler"
+        },
+        {
+          "name": "Michael Walsh",
+          "role": "penciler"
+        },
+        {
+          "name": "John Barber",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": -2143123516,
+      "title": "Doctor Strange/Punisher: Magic Bullets (2016) #4",
+      "number": "4",
+      "url": null,
+      "seriesId": null,
+      "seriesName": null,
+      "onSale": null,
+      "mu": null,
+      "digitalId": null,
+      "cover": null,
+      "description": null,
+      "pageCount": null,
+      "creators": [],
+      "placeholder": true
+    }
+  ]
+}

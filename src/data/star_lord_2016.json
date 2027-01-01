@@ -1,0 +1,182 @@
+{
+  "id": "star-lord-2016",
+  "name": "Star-Lord (2016)",
+  "description": "Peter Quill, stranded on Earth, tries to fit in among ordinary people.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:28.993Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61681,
+      "title": "Star-Lord (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61681/star-lord_2016_1",
+      "seriesId": 22652,
+      "seriesName": "Star-Lord (2016 - 2017)",
+      "onSale": "2016-12-21T00:00:00+0000",
+      "mu": "2017-06-26T00:00:00+0000",
+      "digitalId": 43451,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/80/584b12a0a17b5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61682,
+      "title": "Star-Lord (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61682/star-lord_2016_2",
+      "seriesId": 22652,
+      "seriesName": "Star-Lord (2016 - 2017)",
+      "onSale": "2017-01-18T00:00:00+0000",
+      "mu": "2017-07-24T00:00:00+0000",
+      "digitalId": 43847,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/00/58750b5bb8ab0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61683,
+      "title": "Star-Lord (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61683/star-lord_2016_3",
+      "seriesId": 22652,
+      "seriesName": "Star-Lord (2016 - 2017)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44095,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/589dec89b23f2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61684,
+      "title": "Star-Lord (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61684/star-lord_2016_4",
+      "seriesId": 22652,
+      "seriesName": "Star-Lord (2016 - 2017)",
+      "onSale": "2017-03-15T00:00:00+0000",
+      "mu": "2017-09-18T00:00:00+0000",
+      "digitalId": 44321,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/58c2ca990605b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61685,
+      "title": "Star-Lord (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61685/star-lord_2016_5",
+      "seriesId": 22652,
+      "seriesName": "Star-Lord (2016 - 2017)",
+      "onSale": "2017-03-29T00:00:00+0000",
+      "mu": "2017-10-02T00:00:00+0000",
+      "digitalId": 44322,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/58d16c6810c84",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61686,
+      "title": "Star-Lord (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61686/star-lord_2016_6",
+      "seriesId": 22652,
+      "seriesName": "Star-Lord (2016 - 2017)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44534,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/c0/58ee79d992bc7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Walden Wong",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Chip Zdarsky",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

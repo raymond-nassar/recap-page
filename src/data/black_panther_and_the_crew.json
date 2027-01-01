@@ -1,0 +1,254 @@
+{
+  "id": "black-panther-and-the-crew",
+  "name": "Black Panther and the Crew",
+  "description": "Black Panther, Storm, Luke Cage and Misty Knight look into a death in Harlem.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:50.768Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 6,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62721,
+      "title": "Black Panther and the Crew (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62721/black_panther_and_the_crew_2017_1",
+      "seriesId": 23017,
+      "seriesName": "Black Panther and the Crew (2017)",
+      "onSale": "2017-04-12T00:00:00+0000",
+      "mu": "2017-04-12T00:00:00+0000",
+      "digitalId": 44578,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/80/58e6a93071998",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62815,
+      "title": "Black Panther and the Crew (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62815/black_panther_and_the_crew_2017_2",
+      "seriesId": 23017,
+      "seriesName": "Black Panther and the Crew (2017)",
+      "onSale": "2017-05-10T00:00:00+0000",
+      "mu": "2017-11-13T00:00:00+0000",
+      "digitalId": 44802,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/60/5908c05340925",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        },
+        {
+          "name": "Yona Harvey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63114,
+      "title": "Black Panther and the Crew (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/63114/black_panther_and_the_crew_2017_3",
+      "seriesId": 23017,
+      "seriesName": "Black Panther and the Crew (2017)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-12-18T00:00:00+0000",
+      "digitalId": 45041,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/a0/5939925217113",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Mack Chater",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63671,
+      "title": "Black Panther and the Crew (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/63671/black_panther_and_the_crew_2017_4",
+      "seriesId": 23017,
+      "seriesName": "Black Panther and the Crew (2017)",
+      "onSale": "2017-07-12T00:00:00+0000",
+      "mu": "2018-01-15T00:00:00+0000",
+      "digitalId": 45246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/595ea6137ee0b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        },
+        {
+          "name": "Yona Harvey",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64207,
+      "title": "Black Panther and the Crew (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/64207/black_panther_and_the_crew_2017_5",
+      "seriesId": 23017,
+      "seriesName": "Black Panther and the Crew (2017)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45469,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/20/597bba974f4d5",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Stephen Thompson",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64277,
+      "title": "Black Panther and the Crew (2017) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/64277/black_panther_and_the_crew_2017_6",
+      "seriesId": 23017,
+      "seriesName": "Black Panther and the Crew (2017)",
+      "onSale": "2017-08-30T00:00:00+0000",
+      "mu": "2018-03-05T00:00:00+0000",
+      "digitalId": 45537,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/b0/59934cb41b349",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mack Chater",
+          "role": "cover artist"
+        },
+        {
+          "name": "Scott Hanna",
+          "role": "cover artist"
+        },
+        {
+          "name": "Butch Guice",
+          "role": "penciler"
+        },
+        {
+          "name": "John Cassaday",
+          "role": "penciler"
+        },
+        {
+          "name": "Ta-Nehisi Coates",
+          "role": "writer"
+        },
+        {
+          "name": "Yona Harvey",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

@@ -2529,8 +2529,6 @@ body.nocovers .shelf-row .mosaic { display: none; }
 #view-home.has-library #home-new-reader .btn {
   color: var(--accent-text); background: transparent; border-color: transparent; text-decoration: underline; padding-inline: 0;
 }
-/* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action.
-   Both are one size, so the pair reads as a choice rather than a headline and a footnote. */
 #home-new-reader .btn { min-height: var(--target-touch); }
 /* Darken only the fill: the shared brightness filter also changes the label and arrow. */
 #home-new-reader .primary:hover { background: color-mix(in srgb, var(--accent) 90%, black); filter: none; }
@@ -2547,13 +2545,17 @@ body.nocovers .shelf-row .mosaic { display: none; }
    down to 222px cards, but there the 2.75rem emblem and 1rem padding left the emblem short of the
    card's right half, so two columns wait for 8rem a card. Four across broke words at 201px cards with
    doubled text, 170px with 150% and 127px with normal text, so four across waits for 13rem a card,
-   which grows with the text and is 208px at normal size (#1536). */
+   which grows with the text and is 208px at normal size (#1536). The root size does not follow the
+   reader's text size, so the threshold also takes 13em of the gateway's own text: under Critic's
+   Picks' lead the four were measured at 229px cards with 150% and 200% text at 1280px, where
+   "Recommended" and "Publication" ran 10 to 59px past their label boxes, and there they now go two by two.
+   (2026-12-31) */
 #home-categories { container: home-explore / inline-size; }
 .home-paths-primary { grid-template-columns: 1fr; }
 @container home-explore (min-width: calc(2 * 8rem + 1.5rem)) {
   .home-paths-primary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@container home-explore (min-width: calc(4 * 13rem + 3rem)) {
+@container home-explore (min-width: calc(4 * max(13rem, 13em) + 3rem)) {
   .home-paths-primary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* The wash fades out a fixed distance from the corner it starts in rather than at a share of the
@@ -2577,6 +2579,8 @@ body.nocovers .shelf-row .mosaic { display: none; }
   content: ''; position: absolute; inset: 0 0 auto; height: 4px;
   background: rgb(var(--home-path-line));
 }
+/* Critic's Picks wears the gold of the Golden Age tile for its edge, tint and medal (owner, 2026-12-31). */
+.home-path[data-category="critics-picks"] { --home-path-line: var(--gold-line); }
 .home-path[data-category="timeline"] { --home-path-ink: var(--accent-text); }
 .home-path[data-category="genres"] { --home-path-line: var(--amber-line); --home-path-ink: var(--amber); }
 .home-path[data-category="character-spotlights"] { --home-path-line: var(--teal-line); --home-path-ink: var(--teal); }
@@ -2637,22 +2641,25 @@ body.nocovers .shelf-row .mosaic { display: none; }
 @container home-explore (max-width: 10em) {
   [data-category-gateway] .home-path { grid-template-rows: 1fr auto auto auto; grid-template-areas: ". icon" "title title" "label label" ". arrow"; }
 }
-/* Four across, the Modern Timeline, the recommended start, takes a full-width lead row with the
-   other three beneath it, so the one card Home recommends reads first instead of as one of four
-   equals (owner, 2026-12-28). It keeps the four-across threshold, so two-up and phone stacking are
-   unchanged. */
+/* Critic's Picks leads Explore in a full-width row of its own, with the other four as equals beneath
+   it: four across, two by two, or stacked (owner, 2026-12-31). Spanning the row at every column count
+   is what keeps a fifth card from standing alone. Four across it lays out as the lead the Modern
+   Timeline used to be, icon at its left, so two-up and phone stacking keep the gateway's own layout. */
+#home-categories .home-paths-primary > li:has(> [data-category="critics-picks"]) { grid-column: 1 / -1; }
 @container home-explore (min-width: calc(4 * 13rem + 3rem)) {
-  #home-categories .home-paths-primary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  #home-categories .home-paths-primary > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }
-  [data-category-gateway] .home-path[data-category="timeline"] {
+  /* A catalog with no picks, such as an empty one, keeps the lead the Modern Timeline held before,
+     over the other three, rather than falling back to four equals. */
+  #home-categories .home-paths-primary:not(:has([data-category="critics-picks"])) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #home-categories .home-paths-primary:not(:has([data-category="critics-picks"])) > li:has(> [data-category="timeline"]) { grid-column: 1 / -1; }
+  [data-category-gateway] :is(.home-path[data-category="critics-picks"], .home-paths-primary:not(:has([data-category="critics-picks"])) .home-path[data-category="timeline"]) {
     min-height: 9rem; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto;
     grid-template-areas: "icon title arrow" "icon label arrow"; column-gap: var(--space-7); align-content: center;
   }
-  [data-category-gateway] .home-path[data-category="timeline"] .home-path-icon {
+  [data-category-gateway] :is(.home-path[data-category="critics-picks"], .home-paths-primary:not(:has([data-category="critics-picks"])) .home-path[data-category="timeline"]) .home-path-icon {
     justify-self: start; align-self: center; width: 4rem; height: 4rem;
   }
-  [data-category-gateway] .home-path[data-category="timeline"] .home-path-arrow { align-self: center; }
-  [data-category-gateway] .home-path[data-category="timeline"] .home-path-title { font-size: var(--t-title-lg); }
+  [data-category-gateway] :is(.home-path[data-category="critics-picks"], .home-paths-primary:not(:has([data-category="critics-picks"])) .home-path[data-category="timeline"]) .home-path-arrow { align-self: center; }
+  [data-category-gateway] :is(.home-path[data-category="critics-picks"], .home-paths-primary:not(:has([data-category="critics-picks"])) .home-path[data-category="timeline"]) .home-path-title { font-size: var(--t-title-lg); }
 }
 
 .publishing-periods { margin-top: var(--space-6); }
@@ -3793,7 +3800,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 #view-young-readers { --page-line: var(--green-line); }
 #view-universes { --page-line: var(--copper-line); }
 #view-creators { --page-line: var(--cyan-line); }
-:is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head {
+#view-critics-picks { --page-line: var(--gold-line); }
+:is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators, #view-critics-picks) > .head {
   position: relative; padding: var(--space-6) var(--space-6) var(--space-5); border-radius: var(--radius-feature);
   /* Bleeds into the page gutter, never narrower than this padding, so the title keeps the left
      edge every other view's heading starts at (UX-21). */
@@ -3804,12 +3812,12 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 /* The five browsing pages whose grid runs past the reading column stop at Home's 72rem instead, and
    their header fills that span with the same bleed. At 1600px the tint ended at 908px over a grid
    reaching 1284, so the header and the cards beneath it no longer shared a right edge (owner,
-   2026-12-29). The other three category pages keep the reading column. */
+   2026-12-29). The other four category pages keep the reading column. */
 :is(#view-genres, #view-marvel-ages, #view-marvel-on-screen, #view-creators, #view-universes) { max-width: 72rem; }
 :is(#view-genres, #view-marvel-ages, #view-marvel-on-screen, #view-creators, #view-universes) > .head {
   max-width: calc(72rem + 2 * var(--space-6));
 }
-:is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head::before {
+:is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators, #view-critics-picks) > .head::before {
   content: ""; position: absolute; inset: 0 0 auto; height: 4px;
   border-radius: var(--radius-feature) var(--radius-feature) 0 0; background: rgb(var(--page-line));
 }
@@ -3844,8 +3852,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
   #view-data .setgroup > h2, #view-data .setgroup-disclosure > summary > h2, #view-about .card-static h3 { border-inline-start-color: CanvasText; }
   .empty-state { border-color: CanvasText; }
   .empty-state .empty-glyph { color: CanvasText; }
-  :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head { background: none; }
-  :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators) > .head::before { background: CanvasText; }
+  :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators, #view-critics-picks) > .head { background: none; }
+  :is(#view-catalog, #view-genres, #view-spotlights, #view-marvel-on-screen, #view-marvel-ages, #view-young-readers, #view-universes, #view-creators, #view-critics-picks) > .head::before { background: CanvasText; }
   /* The full selector, because a shorter one loses to the band's own rule and leaves its gradient,
      which forced colors compute to none. */
   #list-wrap-up:has(#list-wrap-up-cheer:not([hidden])):not(:has(#list-completion-status:not([hidden])))::before { background: CanvasText; }

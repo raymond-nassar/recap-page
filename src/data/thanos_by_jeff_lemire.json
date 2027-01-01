@@ -1,0 +1,333 @@
+{
+  "id": "thanos-by-jeff-lemire",
+  "name": "Thanos by Jeff Lemire",
+  "description": "A dying Thanos fights to keep his throne, leading up to Thanos Wins.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:28.302Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 11,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 61697,
+      "title": "Thanos (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/61697/thanos_2016_1",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2016-11-16T00:00:00+0000",
+      "mu": "2017-05-22T00:00:00+0000",
+      "digitalId": 43227,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/582382b737a22",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61698,
+      "title": "Thanos (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/61698/thanos_2016_2",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2016-12-21T00:00:00+0000",
+      "mu": "2017-06-26T00:00:00+0000",
+      "digitalId": 43452,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/03/584b1408a6621",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61699,
+      "title": "Thanos (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/61699/thanos_2016_3",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43848,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/30/58825d9c50629",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61700,
+      "title": "Thanos (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/61700/thanos_2016_4",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44127,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/58a4884fedb45",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61701,
+      "title": "Thanos (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/61701/thanos_2016_5",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-03-29T00:00:00+0000",
+      "mu": "2017-10-02T00:00:00+0000",
+      "digitalId": 44323,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/03/58d1821d68231",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61702,
+      "title": "Thanos (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/61702/thanos_2016_6",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-10-30T00:00:00+0000",
+      "digitalId": 44565,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/10/58f7a425c9e81",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61703,
+      "title": "Thanos (2016) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/61703/thanos_2016_7",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-05-31T00:00:00+0000",
+      "mu": "2017-12-04T00:00:00+0000",
+      "digitalId": 44777,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/1/40/5925b5c296982",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato Jr.",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61704,
+      "title": "Thanos (2016) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/61704/thanos_2016_8",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-06-14T00:00:00+0000",
+      "mu": "2017-12-18T00:00:00+0000",
+      "digitalId": 45003,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/50/593993f7f063b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61705,
+      "title": "Thanos (2016) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/61705/thanos_2016_9",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-07-26T00:00:00+0000",
+      "mu": "2018-01-29T00:00:00+0000",
+      "digitalId": 45232,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/c0/596d182fcffc0",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61706,
+      "title": "Thanos (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/61706/thanos_2016_10",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-08-30T00:00:00+0000",
+      "mu": "2018-03-05T00:00:00+0000",
+      "digitalId": 45436,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/a0/5993503c1d3d8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 61707,
+      "title": "Thanos (2016) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/61707/thanos_2016_11",
+      "seriesId": 22653,
+      "seriesName": "Thanos (2016 - 2018)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2018-04-02T00:00:00+0000",
+      "digitalId": 45712,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/d0/59c289f776f44",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "German Peralta",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Jeff Lemire",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

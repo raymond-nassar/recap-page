@@ -1,0 +1,163 @@
+{
+  "id": "royals-2017",
+  "name": "Royals",
+  "description": "The Inhuman royal family leaves Earth to search for a way to save their people.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:45.815Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62753,
+      "title": "Royals (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62753/royals_2017_1",
+      "seriesId": 23026,
+      "seriesName": "Royals (2017)",
+      "onSale": "2017-04-05T00:00:00+0000",
+      "mu": "2017-04-05T00:00:00+0000",
+      "digitalId": 44616,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/58da890dbff9c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62715,
+      "title": "Royals (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62715/royals_2017_2",
+      "seriesId": 23026,
+      "seriesName": "Royals (2017)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44530,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/80/58f1171518138",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Jonboy Meyers",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62833,
+      "title": "Royals (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62833/royals_2017_3",
+      "seriesId": 23026,
+      "seriesName": "Royals (2017)",
+      "onSale": "2017-05-17T00:00:00+0000",
+      "mu": "2017-05-17T00:00:00+0000",
+      "digitalId": 44822,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/5912204ac8305",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Thony Silas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Will Robson",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonboy Meyers",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63097,
+      "title": "Royals (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/63097/royals_2017_4",
+      "seriesId": 23026,
+      "seriesName": "Royals (2017)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 44992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/60/5941aa258e552",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Thony Silas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jonboy Meyers",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63858,
+      "title": "Royals (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/63858/royals_2017_5",
+      "seriesId": 23026,
+      "seriesName": "Royals (2017)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45317,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/03/5967f53073a00",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Thony Silas",
+          "role": "cover artist"
+        },
+        {
+          "name": "Kris Anka",
+          "role": "penciler"
+        },
+        {
+          "name": "Al Ewing",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

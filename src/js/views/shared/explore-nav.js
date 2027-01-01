@@ -13,8 +13,9 @@ export const CATEGORY_ICONS = Object.freeze({
 
 // Explore's order, approved with the navigation on 2026-12-12. Home's card order changed after that and
 // Explore was not to follow it, so the menu sorts by this list; a section it does not name goes last.
+// Critic's Picks went first on 2026-12-31, leading here as it leads Home (owner).
 export const EXPLORE_ORDER = Object.freeze([
-  'timeline', 'genres', 'character-spotlights', 'marvel-on-screen',
+  'critics-picks', 'timeline', 'genres', 'character-spotlights', 'marvel-on-screen',
   'marvel-ages', 'young-readers', 'universes', 'creators',
 ]);
 
@@ -29,7 +30,7 @@ export function categoryIcon(icon) {
 
 // The Explore link a page sits under, or null when the page belongs to no section of Home. A single
 // universe sits under Universes and a publishing period under Marvel Ages, as their breadcrumbs say.
-// Critic's Picks, Library links and Find a starting point are Home shortcuts with no Explore row,
+// Library links and Find a starting point are reached from other pages and have no Explore row,
 // so Home stays their parent.
 export function exploreSectionFor(view, { sections, periods = [] }) {
   if (sections.some(({ route }) => route === view)) return view;

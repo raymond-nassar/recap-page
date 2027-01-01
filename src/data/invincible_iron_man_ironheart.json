@@ -1,0 +1,333 @@
+{
+  "id": "invincible-iron-man-ironheart",
+  "name": "Invincible Iron Man: Ironheart",
+  "description": "Riri Williams builds her own armor and steps up as Iron Man's successor.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:26.225Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 11,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 55536,
+      "title": "Invincible Iron Man (2016) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/55536/invincible_iron_man_2016_1",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2016-11-09T00:00:00+0000",
+      "mu": "2017-05-15T00:00:00+0000",
+      "digitalId": 43258,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/5813bcab80333",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62430,
+      "title": "Invincible Iron Man (2016) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62430/invincible_iron_man_2016_2",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2016-12-21T00:00:00+0000",
+      "mu": "2017-06-26T00:00:00+0000",
+      "digitalId": 43532,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/5854234087f4c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62510,
+      "title": "Invincible Iron Man (2016) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62510/invincible_iron_man_2016_3",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-01-18T00:00:00+0000",
+      "mu": "2017-07-24T00:00:00+0000",
+      "digitalId": 43891,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/60/587400cd2d55f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62587,
+      "title": "Invincible Iron Man (2016) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/62587/invincible_iron_man_2016_4",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-02-15T00:00:00+0000",
+      "mu": "2017-08-21T00:00:00+0000",
+      "digitalId": 44149,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/589deacd72af1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62651,
+      "title": "Invincible Iron Man (2016) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/62651/invincible_iron_man_2016_5",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44379,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/b0/58cb02c3b5405",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62714,
+      "title": "Invincible Iron Man (2016) #6",
+      "number": "6",
+      "url": "https://www.marvel.com/comics/issue/62714/invincible_iron_man_2016_6",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-04-19T00:00:00+0000",
+      "mu": "2017-10-23T00:00:00+0000",
+      "digitalId": 44526,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/30/58ee4719e4814",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62829,
+      "title": "Invincible Iron Man (2016) #7",
+      "number": "7",
+      "url": "https://www.marvel.com/comics/issue/62829/invincible_iron_man_2016_7",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-05-17T00:00:00+0000",
+      "mu": "2017-11-20T00:00:00+0000",
+      "digitalId": 44817,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/03/59121ef202674",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63184,
+      "title": "Invincible Iron Man (2016) #8",
+      "number": "8",
+      "url": "https://www.marvel.com/comics/issue/63184/invincible_iron_man_2016_8",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-06-21T00:00:00+0000",
+      "mu": "2017-12-25T00:00:00+0000",
+      "digitalId": 45655,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/20/5941a8d1a0cf6",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63849,
+      "title": "Invincible Iron Man (2016) #9",
+      "number": "9",
+      "url": "https://www.marvel.com/comics/issue/63849/invincible_iron_man_2016_9",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-07-19T00:00:00+0000",
+      "mu": "2018-01-22T00:00:00+0000",
+      "digitalId": 45312,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/30/5967f1bf9bb56",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Daniel Acuna",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64281,
+      "title": "Invincible Iron Man (2016) #10",
+      "number": "10",
+      "url": "https://www.marvel.com/comics/issue/64281/invincible_iron_man_2016_10",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45551,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/30/597bbaeb86c88",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64602,
+      "title": "Invincible Iron Man (2016) #11",
+      "number": "11",
+      "url": "https://www.marvel.com/comics/issue/64602/invincible_iron_man_2016_11",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-09-20T00:00:00+0000",
+      "mu": "2018-03-26T00:00:00+0000",
+      "digitalId": 45826,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/7/30/59b93d7709de2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Taki Soma",
+          "role": "cover artist"
+        },
+        {
+          "name": "Jesus Saiz",
+          "role": "penciler"
+        },
+        {
+          "name": "Kasia Nie",
+          "role": "penciler"
+        },
+        {
+          "name": "Kiichi Mizushima",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

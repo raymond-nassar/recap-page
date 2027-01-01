@@ -1,0 +1,179 @@
+{
+  "id": "spider-men-ii",
+  "name": "Spider-Men II",
+  "description": "Peter Parker and Miles Morales investigate a mystery tied to another Miles Morales.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:46.534Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 63766,
+      "title": "Spider-Men II (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/63766/spider-men_ii_2017_1",
+      "seriesId": 23251,
+      "seriesName": "Spider-Men II (2017)",
+      "onSale": "2017-07-12T00:00:00+0000",
+      "mu": "2018-01-15T00:00:00+0000",
+      "digitalId": 45261,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/00/595ea83c1df85",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64152,
+      "title": "Spider-Men II (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/64152/spider-men_ii_2017_2",
+      "seriesId": 23251,
+      "seriesName": "Spider-Men II (2017)",
+      "onSale": "2017-08-16T00:00:00+0000",
+      "mu": "2018-02-19T00:00:00+0000",
+      "digitalId": 45478,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/c0/597bbcd0ebd97",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64575,
+      "title": "Spider-Men II (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/64575/spider-men_ii_2017_3",
+      "seriesId": 23251,
+      "seriesName": "Spider-Men II (2017)",
+      "onSale": "2017-09-20T00:00:00+0000",
+      "mu": "2018-03-26T00:00:00+0000",
+      "digitalId": 45800,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/0/04/59b93efc6ce5b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 64963,
+      "title": "Spider-Men II (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/64963/spider-men_ii_2017_4",
+      "seriesId": 23251,
+      "seriesName": "Spider-Men II (2017)",
+      "onSale": "2017-11-15T00:00:00+0000",
+      "mu": "2018-05-21T00:00:00+0000",
+      "digitalId": 46075,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/00/5a034a8b47fea",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65103,
+      "title": "Spider-Men II (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/65103/spider-men_ii_2017_5",
+      "seriesId": 23251,
+      "seriesName": "Spider-Men II (2017)",
+      "onSale": "2017-12-27T00:00:00+0000",
+      "mu": "2018-07-02T00:00:00+0000",
+      "digitalId": 46433,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/8/10/5a31a312d5bb2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Elisabetta D'AMICO",
+          "role": "cover artist"
+        },
+        {
+          "name": "John Dell",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mark Bagley",
+          "role": "penciler"
+        },
+        {
+          "name": "Sara Pichelli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

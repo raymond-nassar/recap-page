@@ -1,0 +1,171 @@
+{
+  "id": "deadpool-vs-the-punisher",
+  "name": "Deadpool vs. The Punisher",
+  "description": "Deadpool and the Punisher clash over how to deal with the same gang of criminals.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T20:41:20.057Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 5,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 62707,
+      "title": "Deadpool Vs. the Punisher (2017) #1",
+      "number": "1",
+      "url": "https://www.marvel.com/comics/issue/62707/deadpool_vs_the_punisher_2017_1",
+      "seriesId": 23072,
+      "seriesName": "Deadpool Vs. the Punisher (2017)",
+      "onSale": "2017-04-12T00:00:00+0000",
+      "mu": "2017-10-16T00:00:00+0000",
+      "digitalId": 44495,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/f0/58e7de41b8cc7",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62708,
+      "title": "Deadpool Vs. the Punisher (2017) #2",
+      "number": "2",
+      "url": "https://www.marvel.com/comics/issue/62708/deadpool_vs_the_punisher_2017_2",
+      "seriesId": 23072,
+      "seriesName": "Deadpool Vs. the Punisher (2017)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-10-30T00:00:00+0000",
+      "digitalId": 44496,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/a/10/58f790fa3ec38",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62816,
+      "title": "Deadpool Vs. the Punisher (2017) #3",
+      "number": "3",
+      "url": "https://www.marvel.com/comics/issue/62816/deadpool_vs_the_punisher_2017_3",
+      "seriesId": 23072,
+      "seriesName": "Deadpool Vs. the Punisher (2017)",
+      "onSale": "2017-05-17T00:00:00+0000",
+      "mu": "2017-11-20T00:00:00+0000",
+      "digitalId": 44804,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/59121f7527e27",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 62817,
+      "title": "Deadpool Vs. the Punisher (2017) #4",
+      "number": "4",
+      "url": "https://www.marvel.com/comics/issue/62817/deadpool_vs_the_punisher_2017_4",
+      "seriesId": 23072,
+      "seriesName": "Deadpool Vs. the Punisher (2017)",
+      "onSale": "2017-05-31T00:00:00+0000",
+      "mu": "2017-12-04T00:00:00+0000",
+      "digitalId": 44805,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/90/5925b5fcc72f1",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 63228,
+      "title": "Deadpool Vs. the Punisher (2017) #5",
+      "number": "5",
+      "url": "https://www.marvel.com/comics/issue/63228/deadpool_vs_the_punisher_2017_5",
+      "seriesId": 23072,
+      "seriesName": "Deadpool Vs. the Punisher (2017)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 45681,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/90/594c290c448b3",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Pere Perez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Declan Shalvey",
+          "role": "penciler"
+        },
+        {
+          "name": "Fred Van Lente",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

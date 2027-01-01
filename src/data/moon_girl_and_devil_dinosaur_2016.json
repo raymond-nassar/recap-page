@@ -1,0 +1,376 @@
+{
+  "id": "moon-girl-and-devil-dinosaur-2016",
+  "name": "Moon Girl and Devil Dinosaur (2016)",
+  "description": "Lunella Lafayette, a young genius, and her dinosaur friend take on heroes and villains.",
+  "source": "https://www.comicbookherald.com/the-complete-marvel-reading-order-guide/marvel-now-2-0/",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T21:44:34.598Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 12,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 60711,
+      "title": "Moon Girl and Devil Dinosaur (2015) #13",
+      "number": "13",
+      "url": "https://www.marvel.com/comics/issue/60711/moon_girl_and_devil_dinosaur_2015_13",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2016-11-23T00:00:00+0000",
+      "mu": "2017-05-29T00:00:00+0000",
+      "digitalId": 43246,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/f0/582a3092b0bd8",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60712,
+      "title": "Moon Girl and Devil Dinosaur (2015) #14",
+      "number": "14",
+      "url": "https://www.marvel.com/comics/issue/60712/moon_girl_and_devil_dinosaur_2015_14",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2016-12-28T00:00:00+0000",
+      "mu": "2017-07-03T00:00:00+0000",
+      "digitalId": 43434,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/f0/585aa8c239e57",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60713,
+      "title": "Moon Girl and Devil Dinosaur (2015) #15",
+      "number": "15",
+      "url": "https://www.marvel.com/comics/issue/60713/moon_girl_and_devil_dinosaur_2015_15",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-01-25T00:00:00+0000",
+      "mu": "2017-07-31T00:00:00+0000",
+      "digitalId": 43823,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/d0/587902e66cc51",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60714,
+      "title": "Moon Girl and Devil Dinosaur (2015) #16",
+      "number": "16",
+      "url": "https://www.marvel.com/comics/issue/60714/moon_girl_and_devil_dinosaur_2015_16",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-02-22T00:00:00+0000",
+      "mu": "2017-08-28T00:00:00+0000",
+      "digitalId": 44119,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/60/58a22dc9df06c",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "penciler"
+        }
+      ]
+    },
+    {
+      "issueId": 60715,
+      "title": "Moon Girl and Devil Dinosaur (2015) #17",
+      "number": "17",
+      "url": "https://www.marvel.com/comics/issue/60715/moon_girl_and_devil_dinosaur_2015_17",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-03-22T00:00:00+0000",
+      "mu": "2017-09-25T00:00:00+0000",
+      "digitalId": 44298,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/00/58cb052d73413",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60716,
+      "title": "Moon Girl and Devil Dinosaur (2015) #18",
+      "number": "18",
+      "url": "https://www.marvel.com/comics/issue/60716/moon_girl_and_devil_dinosaur_2015_18",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-04-26T00:00:00+0000",
+      "mu": "2017-04-26T00:00:00+0000",
+      "digitalId": 44559,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/4/80/58f79b2f89054",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "cover artist"
+        },
+        {
+          "name": "Amy Reeder",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60717,
+      "title": "Moon Girl and Devil Dinosaur (2015) #19",
+      "number": "19",
+      "url": "https://www.marvel.com/comics/issue/60717/moon_girl_and_devil_dinosaur_2015_19",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-05-24T00:00:00+0000",
+      "mu": "2017-11-27T00:00:00+0000",
+      "digitalId": 44762,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/20/591c9cef1c0b2",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60718,
+      "title": "Moon Girl and Devil Dinosaur (2015) #20",
+      "number": "20",
+      "url": "https://www.marvel.com/comics/issue/60718/moon_girl_and_devil_dinosaur_2015_20",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-06-28T00:00:00+0000",
+      "mu": "2018-01-01T00:00:00+0000",
+      "digitalId": 44984,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/03/594c298c53071",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60719,
+      "title": "Moon Girl and Devil Dinosaur (2015) #21",
+      "number": "21",
+      "url": "https://www.marvel.com/comics/issue/60719/moon_girl_and_devil_dinosaur_2015_21",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-07-26T00:00:00+0000",
+      "mu": "2018-01-29T00:00:00+0000",
+      "digitalId": 45285,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/80/596d16ba5b6ce",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60720,
+      "title": "Moon Girl and Devil Dinosaur (2015) #22",
+      "number": "22",
+      "url": "https://www.marvel.com/comics/issue/60720/moon_girl_and_devil_dinosaur_2015_22",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-08-30T00:00:00+0000",
+      "mu": "2018-03-05T00:00:00+0000",
+      "digitalId": 45489,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/d0/59934fee081cb",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60721,
+      "title": "Moon Girl and Devil Dinosaur (2015) #23",
+      "number": "23",
+      "url": "https://www.marvel.com/comics/issue/60721/moon_girl_and_devil_dinosaur_2015_23",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-09-27T00:00:00+0000",
+      "mu": "2017-09-27T00:00:00+0000",
+      "digitalId": 45760,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/3/c0/59c2888aa0554",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 60722,
+      "title": "Moon Girl and Devil Dinosaur (2015) #24",
+      "number": "24",
+      "url": "https://www.marvel.com/comics/issue/60722/moon_girl_and_devil_dinosaur_2015_24",
+      "seriesId": 20839,
+      "seriesName": "Moon Girl and Devil Dinosaur (2015 - 2019)",
+      "onSale": "2017-10-25T00:00:00+0000",
+      "mu": "2018-04-30T00:00:00+0000",
+      "digitalId": 46008,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/a0/59e7b03ae95cc",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Dominike “Domo\" Stanton",
+          "role": "cover artist"
+        },
+        {
+          "name": "Felipe Smith",
+          "role": "cover artist"
+        },
+        {
+          "name": "Michael Shelfer",
+          "role": "cover artist"
+        },
+        {
+          "name": "Ray-Anthony Height",
+          "role": "cover artist"
+        },
+        {
+          "name": "Natacha Bustos",
+          "role": "penciler"
+        },
+        {
+          "name": "Brandon Montclare",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}

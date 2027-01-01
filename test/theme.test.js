@@ -498,7 +498,10 @@ test('every declared surface is one a pair actually renders on', () => {
 test('the category cards on Home take different hues in every theme', () => {
   // #872: MCU Prep, Marvel Ages and Reading paths all wore the brand purple of Modern Timeline. Hues
   // are compared as OKLCH angles, so two purples a few units apart cannot pass as two colours. Every
-  // category remains at least 30 degrees from every other category, including Genres.
+  // category remains at least 30 degrees from every other category, including Genres. The one
+  // exception is the owner's choice of gold for Critic's Picks on 2026-12-31, measured 7.6 degrees
+  // from the Genres amber in the dark theme and 7.0 in the light one. The owner kept the gold for that
+  // one pair only, as the medal, the lead position and the full-width card tell the two apart.
   const channel = new Map([...css.matchAll(/\.home-path\[data-category="([\w-]+)"\] \{([^}]*)\}/g)]
     .map(([, key, body]) => [key, body.match(/--home-path-line: var\((--[\w-]+)\)/)?.[1]])
     .filter(([, token]) => token));
@@ -515,7 +518,8 @@ test('the category cards on Home take different hues in every theme', () => {
     const bAxis = 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s;
     return (Math.atan2(bAxis, a) * 180 / Math.PI + 360) % 360;
   };
-  assert.equal(HOME_CATEGORIES.length, 8);
+  assert.equal(HOME_CATEGORIES.length, 9);
+  const nearPair = new Set(['critics-picks:genres']);
   for (const selector of [DARK, LIGHT_ATTR, LIGHT_MEDIA]) {
     const tokens = tokensIn(css, selector);
     const cards = HOME_CATEGORIES.map(({ key }) => {
@@ -527,7 +531,8 @@ test('the category cards on Home take different hues in every theme', () => {
     for (const [index, first] of cards.entries()) {
       for (const second of cards.slice(index + 1)) {
         const apart = Math.abs(first.hue - second.hue);
-        assert.ok(Math.min(apart, 360 - apart) >= 30,
+        const floor = nearPair.has(`${first.key}:${second.key}`) ? 5 : 30;
+        assert.ok(Math.min(apart, 360 - apart) >= floor,
           `${first.key} and ${second.key} are ${Math.min(apart, 360 - apart).toFixed(0)} degrees apart in ${selector}`);
       }
     }
@@ -619,11 +624,13 @@ test('each Marvel era tile is tinted from the channel the palette gate measures 
     assert.ok(PAIRS.some(([fg, bg, floor]) => fg === channel && bg === `${tile} on hover` && floor === 3), `${tile} on hover`);
   }
   // Dimming an era's channel toward its tile is a finding, in the theme it was dimmed in and no other.
+  // Critic's Picks shares the gold channel, so its card is reported with the tile.
   const declaration = '  --gold-line: 141 109 5;';
   assert.ok(css.includes(declaration), 'the light gold channel moved; this fixture needs its new value');
   const dimmed = unresolved(css.replace(declaration, '  --gold-line: 214 196 140;')).fresh;
   assert.deepEqual(dimmed.map(({ themeName, fgName, bgName }) => `${themeName}:${fgName}:${bgName}`),
-    ['light:--gold-line:the Golden Age tile', 'light:--gold-line:the Golden Age tile on hover']);
+    ["light:--gold-line:the Critic's Picks card", "light:--gold-line:the Critic's Picks card on hover",
+      'light:--gold-line:the Golden Age tile', 'light:--gold-line:the Golden Age tile on hover']);
 });
 
 test('each Marvel era tile wears an accent apart from every other era in its list, in every theme', () => {

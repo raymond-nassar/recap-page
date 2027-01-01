@@ -1,0 +1,301 @@
+{
+  "id": "invincible-iron-man-search-for-tony-stark",
+  "name": "Invincible Iron Man: The Search for Tony Stark",
+  "description": "Tony Stark has vanished from his hospital bed. His friends set out to find him.",
+  "source": "https://www.comicbookherald.com/iron-man-reading-order/",
+  "sourceSection": "X) All-New All-Different Iron Man",
+  "sourceOrigin": "Selected by raymond-nassar for Modern Timeline",
+  "sourceLicense": null,
+  "generatedAt": "2026-12-31T22:02:42.933Z",
+  "apiBase": "https://marvel.emreparker.com/v1",
+  "count": 8,
+  "collections": 0,
+  "placeholders": 0,
+  "unresolved": [],
+  "items": [
+    {
+      "issueId": 64913,
+      "title": "Invincible Iron Man (2016) #593",
+      "number": "593",
+      "url": "https://www.marvel.com/comics/issue/64913/invincible_iron_man_2016_593",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-10-18T00:00:00+0000",
+      "mu": "2018-04-23T00:00:00+0000",
+      "digitalId": 46058,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/2/04/59dfda8cc956b",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Adi Granov",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65080,
+      "title": "Invincible Iron Man (2016) #594",
+      "number": "594",
+      "url": "https://www.marvel.com/comics/issue/65080/invincible_iron_man_2016_594",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-11-22T00:00:00+0000",
+      "mu": "2018-05-28T00:00:00+0000",
+      "digitalId": 46419,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/6/c0/5a0c6b948f843",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65288,
+      "title": "Invincible Iron Man (2016) #595",
+      "number": "595",
+      "url": "https://www.marvel.com/comics/issue/65288/invincible_iron_man_2016_595",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2017-12-27T00:00:00+0000",
+      "mu": "2018-07-02T00:00:00+0000",
+      "digitalId": 46818,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/f/90/5a31a22705706",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 65911,
+      "title": "Invincible Iron Man (2016) #596",
+      "number": "596",
+      "url": "https://www.marvel.com/comics/issue/65911/invincible_iron_man_2016_596",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2018-01-31T00:00:00+0000",
+      "mu": "2018-08-06T00:00:00+0000",
+      "digitalId": 47102,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/c/b0/5a68ecca9083f",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Mike Deodato",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66284,
+      "title": "Invincible Iron Man (2016) #597",
+      "number": "597",
+      "url": "https://www.marvel.com/comics/issue/66284/invincible_iron_man_2016_597",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2018-02-28T00:00:00+0000",
+      "mu": "2018-09-03T00:00:00+0000",
+      "digitalId": 47336,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/d/70/5a8de85ed6d87",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "R.B. Silva",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66542,
+      "title": "Invincible Iron Man (2016) #598",
+      "number": "598",
+      "url": "https://www.marvel.com/comics/issue/66542/invincible_iron_man_2016_598",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2018-03-28T00:00:00+0000",
+      "mu": "2018-10-01T00:00:00+0000",
+      "digitalId": 47582,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/e/b0/5ab2aafca1874",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Ryan Stegman",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Alex Maleev",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 66913,
+      "title": "Invincible Iron Man (2016) #599",
+      "number": "599",
+      "url": "https://www.marvel.com/comics/issue/66913/invincible_iron_man_2016_599",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2018-04-25T00:00:00+0000",
+      "mu": "2018-10-29T00:00:00+0000",
+      "digitalId": 47807,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/9/70/5ad7adf495143",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 32,
+      "creators": [
+        {
+          "name": "Alex Maleev",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    },
+    {
+      "issueId": 67350,
+      "title": "Invincible Iron Man (2016) #600",
+      "number": "600",
+      "url": "https://www.marvel.com/comics/issue/67350/invincible_iron_man_2016_600",
+      "seriesId": 22928,
+      "seriesName": "Invincible Iron Man (2016 - 2018)",
+      "onSale": "2018-05-23T00:00:00+0000",
+      "mu": "2018-11-26T00:00:00+0000",
+      "digitalId": 47992,
+      "cover": {
+        "path": "https://i.annihil.us/u/prod/marvel/i/mg/5/60/5afc7fed6a4da",
+        "ext": "jpg"
+      },
+      "description": null,
+      "pageCount": 56,
+      "creators": [
+        {
+          "name": "David Marquez",
+          "role": "cover artist"
+        },
+        {
+          "name": "Karl Story",
+          "role": "cover artist"
+        },
+        {
+          "name": "Chris Sprouse",
+          "role": "penciler"
+        },
+        {
+          "name": "Stefano Caselli",
+          "role": "penciler"
+        },
+        {
+          "name": "Brian Michael Bendis",
+          "role": "writer"
+        }
+      ]
+    }
+  ]
+}
