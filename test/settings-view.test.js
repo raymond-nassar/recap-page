@@ -282,8 +282,8 @@ test('normal reading, history and draft transfers precede exceptional recovery w
     assert.ok(idPosition(VIEW, order[i - 1]) < idPosition(VIEW, order[i]), `${order[i - 1]} precedes ${order[i]}`);
   }
   const summary = sliceElement(VIEW, 'p', openingTags(VIEW, 'p').find((entry) => getAttribute(entry.open, 'id') === 'transfer-summary').start);
-  assert.ok(summary.includes('<strong>Moving devices?</strong>'), summary);
-  assert.ok(summary.includes('Download a complete backup and restore it on the new device.'), summary);
+  assert.ok(summary.includes('Moving devices? Download a complete backup and restore it on the new device.'),
+    'Keep the iPad static text label in one text node for the passive hit-region audit.');
   assert.match(VIEW, /Other backups<\/h2>\s*<p[^>]*>Each saves one part, without settings\./);
   assert.match(VIEW, /Restoring reading data keeps the draft, but you review it before adding more comics\./);
   const details = sliceElement(HTML, 'details', openingTags(HTML, 'details')
