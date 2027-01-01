@@ -18,6 +18,7 @@ import assert from 'node:assert/strict';
 
 import { withoutSynopsis, MarvelApi } from '../src/js/api.js';
 import {
+  CACHE_PURGE_DONE_PREFIX,
   CACHE_PURGE_KEY,
   cachePurgeMark,
   cacheCleanupFailureMessage,
@@ -224,20 +225,28 @@ test('every request carries no-store, so the browser keeps no copy either', asyn
 const okCache = () => ({ cleared: 0, async clear() { this.cleared += 1; return true; } });
 const brokenCache = () => ({ cleared: 0, async clear() { this.cleared += 1; return false; } });
 
-function memoryStorage(initial = {}, { failWrite = false, ignoreWrite = false } = {}) {
+function memoryStorage(initial = {}, { failWrite = false, ignoreWrite = false, failKey = false } = {}) {
   const values = new Map(Object.entries(initial));
   return {
     writes: [],
+    values,
+    get length() { return values.size; },
+    key(index) {
+      if (failKey) throw new Error('enumeration denied');
+      return [...values.keys()][index] ?? null;
+    },
     getItem(key) {
       return values.has(key) ? values.get(key) : null;
     },
     setItem(key, value) {
       this.writes.push([key, value]);
-      if (failWrite) throw new Error('storage full');
-      if (!ignoreWrite) values.set(key, value);
+      if (failWrite === true || failWrite === key) throw new Error('storage full');
+      if (ignoreWrite !== true && ignoreWrite !== key) values.set(key, value);
     },
   };
 }
+
+const done = (generation) => `${CACHE_PURGE_DONE_PREFIX}${generation}`;
 
 function cleanupCache({ active = true, legacy = { status: 'deleted', blocked: false } } = {}) {
   const activeResults = Array.isArray(active) ? [...active] : null;
@@ -324,14 +333,14 @@ function serialLocks() {
   };
 }
 
-test('writing the dedicated marker migrates legacy state and never moves backwards', async () => {
+test('writing the marker migrates legacy state into a completion record and never moves backwards', async () => {
   const storage = memoryStorage({ 'mrt.settings': JSON.stringify({ cachePurge: 3 }) });
   const locks = serialLocks();
   assert.equal(await writeCachePurgeMark(storage, 1, locks), 3);
-  assert.deepEqual(storage.writes, [[CACHE_PURGE_KEY, '3']]);
+  assert.deepEqual(storage.writes, [[done(3), '1'], [CACHE_PURGE_KEY, '3']]);
 
   assert.equal(await writeCachePurgeMark(storage, 2, locks), 3);
-  assert.equal(storage.writes.length, 1, 'an idempotent lower write touched storage again');
+  assert.equal(storage.writes.length, 2, 'an idempotent lower write touched storage again');
   assert.deepEqual(locks.names, [CACHE_PURGE_KEY, CACHE_PURGE_KEY]);
 });
 
@@ -343,6 +352,81 @@ test('current tabs serialize marker updates so a lower generation cannot win a r
     writeCachePurgeMark(storage, 1, locks),
   ]);
   assert.equal(storage.getItem(CACHE_PURGE_KEY), '5');
+  assert.equal(cachePurgeMark(storage), 5);
+});
+
+// #1927: a Web Lock orders the callbacks but does not refresh another renderer's view of
+// localStorage. Measured in Edge 159, the lower writer still read 1 after the higher one wrote 5,
+// and its compatibility value durably replaced 5 with 3. The completion record for 5 is never
+// rewritten or removed, so a writer with that stale view cannot lower what the reader answers.
+test('a writer that cannot see a higher completion still leaves the higher generation authoritative', async () => {
+  const storage = memoryStorage();
+  await writeCachePurgeMark(storage, 5, serialLocks());
+  // This renderer's own map: it has not received 5, but it sees its own writes at once.
+  const seen = new Map([[CACHE_PURGE_KEY, '1'], [done(1), '1']]);
+  const view = {
+    get length() { return seen.size; },
+    key: (index) => [...seen.keys()][index] ?? null,
+    getItem: (key) => seen.get(key) ?? null,
+    setItem: (key, value) => { seen.set(key, value); storage.setItem(key, value); },
+  };
+  assert.equal(await writeCachePurgeMark(view, 3, serialLocks()), 3);
+  assert.equal(storage.getItem(CACHE_PURGE_KEY), '3', 'the compatibility value is where the stale write lands');
+  assert.equal(storage.getItem(done(5)), '1');
+  assert.equal(cachePurgeMark(storage), 5);
+});
+
+test('a lower request adds no record once a higher completion is visible', async () => {
+  const storage = memoryStorage({ [done(5)]: '1', [CACHE_PURGE_KEY]: '5' });
+  assert.equal(await writeCachePurgeMark(storage, 3, serialLocks()), 5);
+  assert.deepEqual(storage.writes, []);
+});
+
+test('a high compatibility value alone is read and made a durable completion', async () => {
+  const storage = memoryStorage({ [CACHE_PURGE_KEY]: '7' });
+  assert.equal(cachePurgeMark(storage), 7);
+  assert.equal(await writeCachePurgeMark(storage, 1, serialLocks()), 7);
+  assert.deepEqual(storage.writes, [[done(7), '1']]);
+});
+
+test('completion records count only with a canonical safe suffix and the exact value 1', () => {
+  for (const [key, value] of [
+    [done(0), '1'], [done('07'), '1'], [done('1.5'), '1'], [done('-3'), '1'], [done(''), '1'],
+    [done('9e3'), '1'], [done(String(Number.MAX_SAFE_INTEGER + 1)), '1'], [`${done(4)} `, '1'],
+    [done(4), 'true'], [done(4), '4'], [done(4), ''], [done(4), ' 1'],
+  ]) {
+    assert.equal(cachePurgeMark(memoryStorage({ [key]: value })), 0, `accepted ${JSON.stringify([key, value])}`);
+  }
+  assert.equal(cachePurgeMark(memoryStorage({ [done(Number.MAX_SAFE_INTEGER)]: '1' })), Number.MAX_SAFE_INTEGER);
+  assert.equal(cachePurgeMark(memoryStorage({ [done(2)]: '1', [done(6)]: '1', 'mrt.cache-purge.donex.9': '1' })), 6);
+});
+
+test('a storage that refuses enumeration falls back to the values it can read', () => {
+  const storage = memoryStorage({ [CACHE_PURGE_KEY]: '2', [done(9)]: '1' }, { failKey: true });
+  assert.equal(cachePurgeMark(storage), 2);
+});
+
+test('a completion record that cannot be read is a failure, not a missing record', async () => {
+  const storage = memoryStorage({ [done(4)]: '1' });
+  const read = storage.getItem.bind(storage);
+  storage.getItem = (key) => {
+    if (key === done(4)) throw new Error('read denied');
+    return read(key);
+  };
+  assert.throws(() => cachePurgeMark(storage), /read denied/);
+  await assert.rejects(() => writeCachePurgeMark(storage, 1, serialLocks()), /read denied/);
+  assert.deepEqual(storage.writes, []);
+});
+
+test('a failed or unverified completion record is surfaced before the compatibility value', async () => {
+  const full = memoryStorage({}, { failWrite: done(1) });
+  await assert.rejects(() => writeCachePurgeMark(full, 1, serialLocks()), /storage full/);
+  assert.deepEqual(full.writes, [[done(1), '1']]);
+  const ignored = memoryStorage({}, { ignoreWrite: done(1) });
+  await assert.rejects(() => writeCachePurgeMark(ignored, 1, serialLocks()), /could not be verified/i);
+  assert.equal(ignored.getItem(CACHE_PURGE_KEY), null);
+  const mirror = memoryStorage({}, { ignoreWrite: CACHE_PURGE_KEY });
+  await assert.rejects(() => writeCachePurgeMark(mirror, 1, serialLocks()), /could not be verified/i);
 });
 
 test('a missing lock and a failed or ineffective marker write are surfaced', async () => {
