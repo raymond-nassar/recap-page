@@ -184,10 +184,10 @@ final class WebViewController: UIViewController, WKUIDelegate {
         + '.app-back, #btn-chero-read, #btn-chero-done, #btn-chero-open, #btn-chero-deferred, '
         + '#preview-secondary button, #preview-secondary a, '
         + '.app-footer > a[data-view="about"], #home-yours .sec-h a[data-view="library"], '
-        + '.breadcrumb a, #library-rated-shelf .btn, #view-library .search-hub-card, '
+        + '.breadcrumb a, #library-yours summary, #library-rated-shelf .btn, #view-library .search-hub-card, '
         + '#view-add .search-hub-card, #view-add summary, #view-data summary, #view-data .backup-restore-label, '
-        + '#form-search label[for="search-q"], #search-browse .search-quiet-links a, #library-add .search-quiet-links a, '
-        + '#search-lists-results .result-source a, '
+        + '#view-data [data-settings-jump], #resume-restored-draft, #form-search label[for="search-q"], '
+        + '#search-browse .search-quiet-links a, #library-add .search-quiet-links a, #search-lists-results .result-source a, '
         + '.mobile-link[data-view="add"], .home-guide-link, #home-new-reader a[href="#/new-to-comics"], .home-picks-link';
       const applyAccessibleTargets = () => {
         for (const control of document.querySelectorAll(
