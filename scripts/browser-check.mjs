@@ -28080,6 +28080,14 @@ SCENARIOS.push({
       const cloudListeners = audit.inventory?.filter((entry) => entry.script === '/js/main.js'
         && entry.enclosingFunction === 'boot' && ['pointerdown', 'keydown'].includes(entry.type)) ?? [];
       t.check('the prepared iOS page passes the exact passive-audit global inventory', audit.valid === true, JSON.stringify(audit));
+      const transfer = await actual.$eval('#transfer-summary', (summary) => {
+        const label = summary.textContent.trim();
+        const matches = window.__recapPassiveGuard.candidates().filter((candidate) =>
+          candidate.container === 'view-data' && candidate.label === label);
+        return { label, matches: matches.length };
+      });
+      t.check('the whole backup tip iPad announces has one visible passive text owner',
+        transfer.matches === 1, JSON.stringify(transfer));
       t.check('the passive audit records both exact cloud activity listeners',
         cloudListeners.length === 2 && cloudListeners.some((entry) => entry.type === 'pointerdown'
           && entry.target === 'document' && entry.capture && entry.passive === true && !entry.once)

@@ -1934,7 +1934,7 @@ test('iOS Back, Continue and Preview inline controls retain token-sized native l
   assert.match(overlay, /:root \.app-back::before\s*\{[^}]*content:\s*"\u2039"\s*\/\s*"";/s);
 });
 
-test('iOS Back, Continue and Preview actions expose their named parent and track hidden state', () => {
+test('iOS actions expose their named parent and track hidden Back, Continue and Preview controls', () => {
   const controller = appSource('WebViewController');
   const script = controller.match(/private static let accessibleTargetScript = #"""([\s\S]*?)"""#/)[1];
   const visualChild = () => ({
@@ -1957,6 +1957,23 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
       removeAttribute: (key) => attributes.delete(key),
     };
   };
+  const textControl = (selector, label) => {
+    const control = makeControl('', label);
+    control.selector = selector;
+    control.removeAttribute('aria-label');
+    control.children = [];
+    control.childNodes = [{
+      nodeType: 3, textContent: label,
+      replaceWith(span) { control.children = control.childNodes = [span]; },
+    }];
+    return control;
+  };
+  const staticTargets = [
+    textControl('#home-yours .sec-h a[data-view="library"]', 'View library'),
+    textControl('#library-yours summary', 'Library summary'),
+    textControl('#view-data [data-settings-jump]', 'Other backups'),
+    textControl('#resume-restored-draft', 'Resume saved import'),
+  ];
   const controls = [
     makeControl('back', 'Back'),
     makeControl('btn-chero-read', 'Open in Marvel app', true),
@@ -1971,8 +1988,8 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
     document: {
       documentElement: {},
       createElement: visualChild,
-      querySelectorAll: (selector) => controls.filter((control) =>
-        selector.split(',').some((part) => part.trim() === `#${control.id}`
+      querySelectorAll: (selector) => [...staticTargets, ...controls].filter((control) =>
+        selector.split(',').some((part) => part.trim() === (control.selector ?? `#${control.id}`)
           || (control.id === 'back' && part.trim() === '.app-back')
           || (control.id === 'preview-copy' && part.trim() === '#preview-secondary button')
           || (control.id === 'preview-link' && part.trim() === '#preview-secondary a'))),
@@ -1983,11 +2000,12 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
       observe(_root, options) { assert.deepEqual(Array.from(options.attributeFilter), ['hidden']); }
     },
   });
-  for (const control of controls) {
-    assert.equal(control.dataset.iosAccessibleTarget, 'true', control.id);
-    assert.equal(control.getAttribute('aria-label'), control.innerText, control.id);
-    assert.equal(control.children[0]['aria-hidden'], 'true', control.id);
-    assert.equal(control.getAttribute('aria-hidden'), control.hidden ? 'true' : null, control.id);
+  for (const control of [...staticTargets, ...controls]) {
+    const name = control.selector ?? control.id;
+    assert.equal(control.dataset.iosAccessibleTarget, 'true', name);
+    assert.equal(control.getAttribute('aria-label'), control.innerText, name);
+    assert.equal(control.children[0]['aria-hidden'], 'true', name);
+    assert.equal(control.getAttribute('aria-hidden'), control.hidden ? 'true' : null, name);
   }
   for (const control of controls.slice(1)) {
     control.hidden = !control.hidden;

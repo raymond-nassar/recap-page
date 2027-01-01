@@ -65,14 +65,15 @@ test('Home keeps the full list count in the link name, Library shows it once, an
   for (const [target, shelf] of [[home, 'home'], [library, 'library']]) {
     const [link] = render(target, shelf);
     assert.ok(pieces(link).some((part) => part.props.text === state.lists.first.description));
-    assert.equal(link.props['aria-description'], state.lists.first.description);
+    assert.equal(link.props['aria-label'], 'First list. First story. Second sentence. 1 of 2 read. Open this list.');
+    assert.equal(link.props['aria-description'], undefined);
   }
   state.lists.first.deferredIssueIds = [2];
   const [blocked] = render(home, 'home');
   assert.equal(pieces(blocked).at(-1).props.text, 'Only skipped issues left');
   const [counted] = render(library, 'library');
   assert.equal(pieces(counted).at(-1).props.text, '1 of 2 read · 1 skipped');
-  assert.equal(counted.props['aria-label'], 'First list. Only skipped issues left. 1 of 2 read · 1 skipped. Open this list.');
+  assert.equal(counted.props['aria-label'], 'First list. First story. Second sentence. Only skipped issues left. 1 of 2 read · 1 skipped. Open this list.');
   assert.equal(library.head.note.textContent, '3 Reading Lists · 1 in progress · 2 not started');
   state.read[2] = 1001;
   assert.equal(pieces(render(home, 'home')[0]).at(-1).props.text, 'All comics read');
@@ -130,6 +131,9 @@ test('completed-list presentation overrides status and details without falsifyin
   assert.equal(button.props['aria-label'],
     'First list. 1 / 2. 1 skipped. Completed. Enjoyed. Completed today. 1 of 2 comics read. Open this list.');
   assert.equal(target.head.note.textContent, '1 completed list');
+  state.lists.first.description = 'First story.';
+  presenter.render(target.section, target.results, { ids: ['first'] });
+  assert.ok(target.results.children[0].children[0].props['aria-label'].startsWith('First list. First story. 1 / 2.'));
 });
 
 test('one saved-list presenter paints Home and Library and delegates opening', () => {

@@ -42,7 +42,7 @@ export function createSavedListsPresenter({
       : deferred && read + deferred === total ? 'Only skipped issues left'
         : library ? '' : read === total ? 'All comics read' : !read ? 'Not started' : '';
     return {
-      label: shownName([list.name, status, count], 'Open this list'),
+      label: shownName([list.name, list.description, status, count], 'Open this list'),
       children: [
         ...(total ? [cover(list, state, [0])] : []),
         el('span', { class: 'yours-name', text: list.name }),
@@ -77,7 +77,7 @@ export function createSavedListsPresenter({
       ...(detail ? [' ', el('span', { class: 'yours-detail', text: detail })] : []),
     ];
     return {
-      label: shownName([list.name, count, badge, detail],
+      label: shownName([list.name, list.description, count, badge, detail],
         `${read} of ${total} comic${total === 1 ? '' : 's'} read. Open this list`),
       children,
     };
@@ -95,7 +95,6 @@ export function createSavedListsPresenter({
         class: options.shelf ? 'shelf-row' : null,
         href: formatRoute({ view: 'read', listId: id }),
         'aria-label': row.label,
-        ...(list.description ? { 'aria-description': list.description } : {}),
         onclick: (event) => {
           if (!isPlainNavigation(event)) return;
           event?.preventDefault();
