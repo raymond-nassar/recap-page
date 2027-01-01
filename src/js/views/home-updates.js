@@ -6,6 +6,9 @@ const IOS_FEATURE_COPY = new Map([
     'Use clearer phone layouts and screen reader labels.'],
   ['iPhone and iPad: you can now back up your reading progress to your own iCloud Drive. Open the backup card, choose Connect iCloud and turn on automatic backup; backups appear in a Recap Page folder in the Files app. Recap Page uploads nothing until you turn it on, and the project never receives your backups. If iCloud has not finished uploading a backup, checking for or restoring that backup says so and asks you to try again once iCloud has uploaded it.',
     'You can now back up your reading progress to your own iCloud Drive. Open the backup card, choose Connect iCloud and turn on automatic backup; backups appear in a Recap Page folder in the Files app. Recap Page uploads nothing until you turn it on, and the project never receives your backups. If iCloud has not finished uploading a backup, checking for or restoring that backup says so and asks you to try again once iCloud has uploaded it.'],
+  // Owner-approved 2027-01-01 for 6.1.0: the backup steps changed on every platform, the reconnect only on Android.
+  ['Backup steps are clearer. Android cloud backup can connect again at startup.',
+    'Backup steps are clearer.'],
 ]);
 // Lines with no part an iPhone or iPad reader can use, reviewed and approved for omission there.
 export const IOS_OMITTED_FEATURES = new Set([

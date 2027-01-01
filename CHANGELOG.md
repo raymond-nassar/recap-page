@@ -13,6 +13,47 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 ## Unreleased
 
+## 6.1.0
+
+### What's new for readers
+
+- Explore 49 new Modern Timeline lists, including Ironheart and Tony Stark’s return.
+- Find Critic’s Picks first on Home and in Explore.
+- Read story descriptions on every shelf and in previews.
+- Follow just the main story in 29 events without losing your place in tie-ins.
+- Finish a list automatically when you mark its last unread comic read. Undo reopens it.
+- Backup steps are clearer. Android cloud backup can connect again at startup.
+- Your saved progress carries over.
+
+### Release scope
+
+This is a minor release. The local reading schema, storage keys, list history and the reading,
+complete and cloud backup formats are unchanged. A saved list can carry an optional
+`mainEventOnly` setting, kept only for the 29 supported event orders and dropped otherwise;
+6.0.0 ignores it and shows the full order. Finishing a list from its last unread comic writes the
+existing list history record. The catalog grows from 554 to 603 lists, with none removed.
+Doctor Strange/Punisher: Magic Bullets #4 stays listed in place without details, tracked in
+[#1922](https://github.com/raymond-nassar/recap-page/issues/1922).
+
+The merged records are [#1918](https://github.com/raymond-nassar/recap-page/pull/1918) (Android
+cloud backup connects before saved details load),
+[#1921](https://github.com/raymond-nassar/recap-page/pull/1921) (simpler reading and backup
+screens, finishing fully read lists, a main-story focus for 29 events and story descriptions) and
+[#1924](https://github.com/raymond-nassar/recap-page/pull/1924) (49 Marvel NOW! 2.0 Modern
+Timeline lists and Critic's Picks first on Home and in Explore).
+
+[#1912](https://github.com/raymond-nassar/recap-page/pull/1912) and
+[#1914](https://github.com/raymond-nassar/recap-page/pull/1914) reserve and seal iOS build 26 for
+6.0.0, [#1913](https://github.com/raymond-nassar/recap-page/pull/1913) and
+[#1915](https://github.com/raymond-nassar/recap-page/pull/1915) free a build number or Android
+code only when GitHub proves its protected run never started, and
+[#1917](https://github.com/raymond-nassar/recap-page/pull/1917) resolves eight code scanning
+alerts; none changes the app.
+
+This record prepares shared app version 6.1.0 and Windows package version 6.1.0.0. Android and
+iOS build numbers, exact packages, channel availability, and publication approvals are separate.
+
+
 ## 6.0.0
 
 ### What's new for readers
