@@ -1957,6 +1957,13 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
       removeAttribute: (key) => attributes.delete(key),
     };
   };
+  const library = makeControl('view-library', 'View library');
+  library.removeAttribute('aria-label');
+  library.children = [];
+  library.childNodes = [{
+    nodeType: 3, textContent: library.innerText,
+    replaceWith(span) { library.children = library.childNodes = [span]; },
+  }];
   const controls = [
     makeControl('back', 'Back'),
     makeControl('btn-chero-read', 'Open in Marvel app', true),
@@ -1971,8 +1978,9 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
     document: {
       documentElement: {},
       createElement: visualChild,
-      querySelectorAll: (selector) => controls.filter((control) =>
+      querySelectorAll: (selector) => [library, ...controls].filter((control) =>
         selector.split(',').some((part) => part.trim() === `#${control.id}`
+          || (control === library && part.trim() === '#home-yours .sec-h a[data-view="library"]')
           || (control.id === 'back' && part.trim() === '.app-back')
           || (control.id === 'preview-copy' && part.trim() === '#preview-secondary button')
           || (control.id === 'preview-link' && part.trim() === '#preview-secondary a'))),
@@ -1983,7 +1991,7 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
       observe(_root, options) { assert.deepEqual(Array.from(options.attributeFilter), ['hidden']); }
     },
   });
-  for (const control of controls) {
+  for (const control of [library, ...controls]) {
     assert.equal(control.dataset.iosAccessibleTarget, 'true', control.id);
     assert.equal(control.getAttribute('aria-label'), control.innerText, control.id);
     assert.equal(control.children[0]['aria-hidden'], 'true', control.id);

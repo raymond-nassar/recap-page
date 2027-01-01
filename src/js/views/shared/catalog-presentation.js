@@ -352,7 +352,7 @@ export function createCatalogPresentation({
   }
 
   // The small thumbnail lines up with the series, creators and comics around it (#1204).
-  function catalogRow(list, { report, level = 'h3', cover = null }) {
+  function catalogRow(list, { report, level = 'h3', cover = null, compact = false }) {
     return el('article', { class: 'result catalog-row search-row', dataset: { story: `list:${list.id}` } }, [
       ...(cover ? [cover(catalogCoverUrl(list, 'portrait_medium'))] : []),
       el('div', { class: 'result-main' }, [
@@ -364,7 +364,7 @@ export function createCatalogPresentation({
           onclick: () => onPreview(list),
         }, el('span', { text: list.name }))),
         eventBadge(null, list),
-        ...(list.description ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
+        ...(!compact && list.description ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
         el('p', {
           class: 'result-meta',
           text: catalogMeta(list),
