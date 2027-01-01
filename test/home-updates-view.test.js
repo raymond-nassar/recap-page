@@ -68,14 +68,17 @@ function harness({
   };
 }
 
-test('iOS and web show every shared highlight in the current release', () => {
+test('iOS keeps the shared half of the Android backup highlight and web shows every highlight', () => {
   const sourceFeatures = homeUpdatesContent.batch.features.slice();
+  const backup = 'Backup steps are clearer. Android cloud backup can connect again at startup.';
+  assert.ok(sourceFeatures.includes(backup));
   const h = harness({ content: homeUpdatesContent, isIos: true });
   h.view.wire();
   const features = walk(h.nodes.content).find((item) => item.dataset.homeUpdatesSection === 'features');
   const rendered = walk(features).filter((item) => item.tag === 'li').map((item) => item.textContent);
-  assert.deepEqual(rendered, sourceFeatures,
-    'every current highlight applies on iPhone and iPad');
+  // Owner-approved iPhone and iPad projection, 2027-01-01: the backup steps changed everywhere.
+  assert.deepEqual(rendered, sourceFeatures.map((feature) => (feature === backup ? 'Backup steps are clearer.' : feature)),
+    'every current highlight applies on iPhone and iPad, the backup one without its Android half');
   assert.deepEqual(homeUpdatesContent.batch.features, sourceFeatures);
   const web = harness({ content: homeUpdatesContent });
   web.view.wire();

@@ -1,6 +1,6 @@
 {
   "name": "recap-page",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "private": true,
   "type": "module",
   "description": "Local, private reading-order tracker.",
