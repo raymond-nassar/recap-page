@@ -125,7 +125,7 @@ export function createIssueRatingView({ elements, getState, isBlocked, blockedMe
     const nodes = elements();
     const value = clear ? null : nodes.input.value === '' ? NaN : Number(nodes.input.value);
     if (!clear && !isIssueRating(value)) {
-      error('Choose a rating from 0.5 to 5 in half-star increments.');
+      error('Use half-star steps, like 3.5.');
       return;
     }
     saving = true;
@@ -185,7 +185,7 @@ export function createIssueRatingView({ elements, getState, isBlocked, blockedMe
     });
     nodes.input.addEventListener('input', () => {
       error(nodes.input.value !== '' && !isIssueRating(Number(nodes.input.value))
-        ? 'Choose a rating from 0.5 to 5 in half-star increments.' : '');
+        ? 'Use half-star steps, like 3.5.' : '');
       paintDraft();
     });
     for (const radio of nodes.radios) {

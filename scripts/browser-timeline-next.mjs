@@ -78,9 +78,9 @@ export const timelineNextStop = {
       && partial.stop === `Stop 1 of ${total}: Browser Check Order`
       && partial.progress === '1 of 3 read' && partial.go === 'Go to this stop',
       JSON.stringify(partial));
-    t.check('the current card says how much of it is read, and no other card carries status',
-      partialStops.find((stop) => stop.current)?.status === '1 of 3 read'
-      && partialStops.filter((stop) => stop.status).length === 1, JSON.stringify(partialStops.slice(0, 3)));
+    t.check('the current stop stays marked without repeating the next-stop progress on cards',
+      partialStops.filter((stop) => stop.current).length === 1 && partialStops[0].current
+      && partialStops.every((stop) => !stop.status), JSON.stringify(partialStops.slice(0, 3)));
 
     await page.$eval('#catalog-next-go', (button) => button.click());
     await page.waitForFunction((selector) => document.activeElement?.closest(selector), {}, current);

@@ -63,7 +63,7 @@ export function createOtherGuides({ el, getRoot, loadIndex, loadCatalog, isSaved
           if (current() && root.ownerDocument.activeElement === summary) target.focus();
         }
       } else {
-        status.textContent = 'No other guides to preview for this comic. You can keep reading or browse for guides.';
+        status.textContent = 'No unsaved guides found for this comic.';
         results.replaceChildren(el('a', { class: 'btn btn-g', href: browseHref }, 'Browse guides'));
       }
     } catch (error) {

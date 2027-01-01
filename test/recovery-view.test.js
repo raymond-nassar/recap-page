@@ -177,7 +177,7 @@ test('file verification grants permission only for exact locally readable incide
     assert.equal(input.value, '', 'the same file can be selected for another check');
     const failed = ['invalid-utf8', 'unreadable'].includes(outcome);
     const message = failed
-      ? 'We couldn\'t check that file, and nothing was cleared. Select the downloaded copy and try again.'
+      ? 'Couldn’t check the file. Nothing was cleared. Choose your download and try again.'
       : outcome === 'exact'
         ? 'Verified the saved file matches this unreadable data. You can now start fresh.'
         : 'That file doesn\'t match your saved data. Download a new copy and try again; nothing was cleared.';
@@ -220,10 +220,19 @@ test('late file verification cannot confirm changed incidents or replace a newer
   assert.equal(starts.at(-1).verifiedCopyRaw, 'incident');
 });
 
-test('empty recovery inventory makes no claim about previous readability', () => {
+test('only a confirmed empty recovery inventory hides the card', () => {
   const nodes = recoveryNodes();
-  makeView({ elements: () => nodes }).renderSalvage();
-  assert.equal(nodes.salvageList.children[0].props.text, 'Nothing is being kept aside.');
+  const card = {};
+  nodes.salvageList.closest = () => card;
+  let copies = [];
+  const view = makeView({ elements: () => nodes, salvageCopies: () => copies });
+  view.renderSalvage();
+  assert.equal(card.hidden, true);
+  assert.equal(nodes.salvageList.children.length, 0);
+  copies = null;
+  view.renderSalvage();
+  assert.equal(card.hidden, false);
+  assert.match(nodes.salvageList.children[0].props.text, /cannot be shown/);
 });
 
 test('renderSalvage shows null-storage message when copies is null', () => {
@@ -259,7 +268,7 @@ test('wire refreshes and reports a salvage action whose target is no longer pres
 
   assert.equal(reads, 2, 'the action read and the refresh each ask storage again');
   assert.match(notifications[0][1], /no longer there/);
-  assert.match(nodes.salvageList.children[0].props.text, /Nothing is being kept aside/);
+  assert.equal(nodes.salvageList.children.length, 0);
 });
 
 // -- failure behavior --

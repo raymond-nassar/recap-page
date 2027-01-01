@@ -45,6 +45,10 @@ const emptyLists = () => Object.create(null);
 const cloneLists = (lists) => Object.assign(Object.create(null), lists);
 const withList = (lists, id, list) => {
   const next = cloneLists(lists);
+  if (list.mainEventOnly && !mainEventIds(list.catalogId, list.itemIds)) {
+    list = { ...list };
+    delete list.mainEventOnly;
+  }
   next[id] = list;
   return next;
 };
@@ -972,7 +976,7 @@ export function issueRating(state, issueId) {
 export function setIssueRating(state, issueId, value) {
   const id = Number(issueId);
   if (!Number.isSafeInteger(id) || id === 0) throw new TypeError('A rating needs a valid issue ID.');
-  if (value !== null && !isIssueRating(value)) throw new TypeError('Choose a rating from 0.5 to 5 in half-star increments.');
+  if (value !== null && !isIssueRating(value)) throw new TypeError('Use half-star steps, like 3.5.');
   const ratings = { ...state.ratings };
   if (value === null) delete ratings[id];
   else ratings[id] = value;
@@ -1270,6 +1274,7 @@ function coerce(raw, { legacy = false, withRatings = true } = {}) {
       note: normalizeNote(v.note),
       created: Number(v.created) || Date.now(),
       catalogId: typeof v.catalogId === 'string' && v.catalogId ? v.catalogId.slice(0, MAX_NAME) : null,
+      ...(v.mainEventOnly === true && mainEventIds(v.catalogId, itemIds) ? { mainEventOnly: true } : {}),
       itemIds,
       // Rebuilt rather than carried across, so a hand-edited backup cannot name issues the
       // list does not hold. A list saved before trade orders existed simply has none, which is
@@ -1562,7 +1567,7 @@ export function heldCount(state, items) {
 }
 
 // Membership is the only lost data: adding through addIssuesToList would also merge old metadata.
-export function restoreRemovedIssue(state, listId, issueId, { index, collectedIn, deferred = false } = {}) {
+export function restoreRemovedIssue(state, listId, issueId, { index, collectedIn, deferred = false, mainEventOnly = false } = {}) {
   const list = state.lists[listId];
   const id = Number(issueId);
   if (!list || !Number.isInteger(id) || id === 0 || list.itemIds.includes(id)
@@ -1577,7 +1582,8 @@ export function restoreRemovedIssue(state, listId, issueId, { index, collectedIn
   );
   return {
     ...state,
-    lists: withList(state.lists, listId, { ...list, itemIds, collectedIn: editions, deferredIssueIds }),
+    lists: withList(state.lists, listId, { ...list, itemIds, collectedIn: editions, deferredIssueIds,
+      ...(mainEventOnly ? { mainEventOnly: true } : {}) }),
   };
 }
 
@@ -1609,14 +1615,74 @@ export function setDeferred(state, listId, issueId, value = true) {
   return { ...state, lists: withList(state.lists, listId, { ...list, deferredIssueIds }) };
 }
 
+// Pin the main runs by issue ID. Series names split mid-run in Secret Wars, and
+// Original Sin's decimal issues are tie-ins even though they share its series.
+const mainEvents = new Map([
+  ['avengers-disassembled-tie-ins', [532, 767, 845, 923, 90]],
+  ['house-of-m', [2092, 2093, 2198, 2199, 2316, 14511, 2427, 2428]],
+  ['civil-war', [4216, 4313, 4468, 4786, 5075, 5227, 5793]],
+  ['world-war-hulk', [15873, 15984, 16168, 16557, 16560]],
+  ['secret-invasion', [21034, 21252, 21398, 21572, 21767, 22001, 22332, 22527]],
+  ['siege-tie-ins', [30468, 30469, 30470, 30471]],
+  ['chaos-war', [34517, 36280, 34535, 34523, 36278]],
+  ['fear-itself', [39849, 38928, 38043, 38042, 38029, 38045, 38028]],
+  ['avengers-vs-x-men', [42332, 41188, 41191, 41187, 41193, 41190, 41189, 41192, 41275, 41277, 41276, 41279, 41278]],
+  ['age-of-ultron', [47001, 47003, 37405, 37406, 37407, 45904, 45905, 45906, 45907, 45908]],
+  ['infinity', [47120, 47123, 47124, 47125, 47126, 47127]],
+  ['original-sin', [50642, 49491, 49498, 49505, 49512, 49518, 49522, 49526, 49530]],
+  ['axis', [50599, 50601, 50602, 50603, 50604, 50605, 50606, 50607, 51168]],
+  ['secret-wars-2015-event-tie-ins', [52447, 52450, 52451, 52452, 52453, 52454, 52455, 52456, 57620]],
+  ['civil-war-ii', [59386, 58676, 58679, 58680, 58681, 58682, 58683, 59847, 62349]],
+  ['inhumans-vs-x-men', [61593, 61594, 61595, 61596, 61597, 61598, 61982]],
+  ['monsters-unleashed', [60625, 60626, 60627, 60628, 60629]],
+  ['secret-empire-event', [62725, 63296, 62835, 62836, 63191, 63125, 63753, 63869, 64166, 64259, 64285]],
+  ['infinity-countdown-wars', [66283, 66416, 66684, 67022, 68653, 68656, 67349, 67145, 67147, 67148, 67149, 67150, 67151]],
+  ['war-of-the-realms', [71271, 71273, 71274, 71275, 71276, 71277]],
+  ['absolute-carnage', [76012, 76014, 76015, 76016, 78960]],
+  ['empyre', [82360, 82361, 82362, 82363, 82364, 82365]],
+  ['king-in-black', [85649, 85650, 85651, 85652, 85653]],
+  ['heroes-reborn-2021', [92793, 93048, 93049, 93050, 93051, 93052, 93053, 92794]],
+  ['devils-reign', [96212, 96213, 96214, 96215, 96216, 98681]],
+  ['judgment-day', [100366, 100367, 100368, 100369, 100370, 102807]],
+  ['blood-hunt', [113011, 113012, 113013, 113014, 113015]],
+  ['one-world-under-doom', [113858, 113859, 113860, 113861, 119482, 127112, 127113, 127114, 127115]],
+  ['avengers-armageddon', [134097, 134098, 134099, 134100, 134101]],
+]);
+
+export function mainEventIds(catalogId, ids) {
+  const core = mainEvents.get(catalogId);
+  return core && ids.length > core.length && core.every((id) => ids.includes(id)) ? [...core] : null;
+}
+
+export function readingIssueIds(list) {
+  const core = list.mainEventOnly && mainEventIds(list.catalogId, list.itemIds);
+  return core ? list.itemIds.filter((id) => core.includes(id)) : list.itemIds;
+}
+
+export function setMainEventOnly(state, listId, enabled) {
+  const list = state.lists[listId];
+  if (!list || Boolean(list.mainEventOnly) === enabled || (enabled && !mainEventIds(list.catalogId, list.itemIds))) return state;
+  const updated = { ...list };
+  if (enabled) updated.mainEventOnly = true;
+  else delete updated.mainEventOnly;
+  return { ...state, lists: withList(state.lists, listId, updated) };
+}
+
 export function queuedIssueIds(state, listId) {
   const list = state.lists[listId];
   if (!list) return [];
   const deferred = new Set(list.deferredIssueIds ?? []);
-  return list.itemIds.filter((id) => !isRead(state, id) && !deferred.has(id));
+  return readingIssueIds(list).filter((id) => !isRead(state, id) && !deferred.has(id));
 }
 
 export function listReadingProgress(state, listId) {
+  const list = state.lists[listId];
+  if (list?.mainEventOnly) {
+    const ids = readingIssueIds(list);
+    const read = ids.filter((id) => isRead(state, id)).length;
+    const deferred = ids.filter((id) => !isRead(state, id) && isDeferred(state, listId, id)).length;
+    return { read, total: ids.length, deferred, queued: ids.length - read - deferred };
+  }
   const progress = listProgress(state, listId);
   const deferred = deferredCount(state, listId);
   return { ...progress, deferred, queued: progress.total - progress.read - deferred };

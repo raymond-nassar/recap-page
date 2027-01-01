@@ -27,7 +27,7 @@ const two = [copy('mrt.state.salvage'), copy('mrt.state.salvage.1700000000000')]
 const oneLive = [copy('mrt.state.salvage', true)];
 const twoOneLive = [copy('mrt.state.salvage', true), copy('mrt.state.salvage.1700000000000')];
 
-const HEADING = 'Copies kept after a failed read';
+const HEADING = 'Recovery copies';
 
 function deferred() {
   let resolve;
@@ -240,7 +240,7 @@ test('post-erase newer reader data and unconfirmed history or cache cleanup neve
   assert.doesNotMatch(changed, /newer data is still saved/);
   assert.match(changed, /may still be here/);
   assert.match(changed, /saved reading-data copy controls/);
-  assert.match(changed, /Copies kept after a failed read/);
+  assert.match(changed, /Recovery copies/);
   assert.doesNotMatch(changed, /All local data erased/);
   const cache = eraseOutcome(false, [], { cacheFailure: "Couldn't clear saved comic details." });
   assert.match(cache, /Couldn't clear saved comic details/);
@@ -287,7 +287,7 @@ test('the saved reading-data copy an erase removes is named apart from the copie
     for (const copies of [[], one, oneLive, null]) {
       const body = eraseDialogBody(copies, { completionHistory: true, savedCopy });
       const at = body.indexOf(said);
-      const settings = body.indexOf(' Your settings are kept.');
+      const settings = body.indexOf('\n\nYour settings are kept.');
       assert.ok(at > body.indexOf('Completion and enjoyment history will also be erased.'), body);
       assert.ok(at !== -1 && at + said.length === settings, `the saved copy is named last among what is erased: ${body}`);
       const after = body.slice(settings);
@@ -427,7 +427,7 @@ test('the erase dialog is built by the policy, not by a literal at the button', 
   const at = dataSrc.indexOf(lead);
   assert.ok(policy !== -1 && next > policy, 'the two policies must both still be there, in order');
   assert.ok(at > policy && at < next, 'and the lead has to sit inside the policy that composes it');
-  assert.match(dataSrc, /body: `\$\{eraseDialogBody\(getSalvageCopies\(\), \{ completionHistory: eraseHistory, savedCopy: savedCopyState\(\) \}\)\}/);
+  assert.match(dataSrc, /body: eraseDialogBody\(getSalvageCopies\(\), \{\s+completionHistory: eraseHistory, savedCopy: savedCopyState\(\), isIos, recovery, cloud: getCloudEraseNote\?\.\(\),\s+\}\)/);
   assert.match(dataSrc, /export function eraseDialogBody/);
   assert.match(mainSrc, /import.*eraseOutcome.*from.*views\/data\.js/);
 });

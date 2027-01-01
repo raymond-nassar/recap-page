@@ -5,6 +5,7 @@ import {
   createEmptyState, createList, addIssuesToList, markRead, setDeferred, setListNote, exportBackup, setActive, upsertIssue,
 } from '../src/js/lib/model.js';
 import { createBulkReadView } from '../src/js/views/bulk-read.js';
+import { ListHistoryStore, LIST_HISTORY_KEY } from '../src/js/lib/listHistory.js';
 
 const ENDED = 'You can no longer undo marking all comics read in “Already read”. You can still mark comics unread in Full Reading List.';
 const UNCONFIRMED = 'We couldn\'t confirm whether Undo was saved for “Already read”. Undo is no longer available, so check your reading progress before making more changes.';
@@ -26,7 +27,7 @@ function readerData(state) {
   return data;
 }
 
-function harness(t, initial = fixture(), answer = async () => true) {
+function harness(t, initial = fixture(), answer = async () => true, withHistory = false) {
   const data = new Map([[KEY, JSON.stringify(exportBackup(initial))], ['mrt.list-history.v1', 'history witness']]);
   const storage = {
     mode: null, writes: 0, failReads: false,
@@ -47,6 +48,12 @@ function harness(t, initial = fixture(), answer = async () => true) {
   };
   const store = new Store({ storage });
   store.load();
+  let history;
+  if (withHistory) {
+    data.delete(LIST_HISTORY_KEY);
+    history = new ListHistoryStore({ readerStore: store, locks: { request: async (_, run) => run() } });
+    history.load();
+  }
   const documentBefore = globalThis.document;
   const body = { isConnected: true };
   globalThis.document = { activeElement: body, body };
@@ -63,7 +70,7 @@ function harness(t, initial = fixture(), answer = async () => true) {
   let active = 'bulk';
   let canSave = true;
   const view = createBulkReadView({
-    store, button: () => control, getListId: () => active, isCurrent: () => current,
+    store, history, button: () => control, getListId: () => active, isCurrent: () => current,
     canSave: () => canSave,
     askConfirm: async (question) => { calls.asks.push(question); return answer(question); },
     notify: (_selector, message, kind, key, action, dismiss, options = {}) => {
@@ -83,13 +90,51 @@ function harness(t, initial = fixture(), answer = async () => true) {
   store.onChange = paint;
   paint();
   return {
-    store, storage, data, view, control, calls, notices,
+    store, history, storage, data, view, control, calls, notices,
     notice: () => notices.get('bulk-read'),
     setCurrent: (value) => { current = value; },
     setActive: (id) => { active = id; },
     setCanSave: (value) => { canSave = value; },
   };
 }
+
+test('bulk read previews shared finishes and Undo reverses both while leaving confirmed old marks alone', async (t) => {
+  const h = harness(t, fixture(), undefined, true);
+  await h.view.markAllRead();
+  assert.match(h.calls.asks[0].body, /complete 2 lists/);
+  assert.match(h.notice().message, /2 lists completed/);
+  assert.equal(h.history.completedIds(h.store.state).length, 2);
+  await h.notice().action.onClick();
+  assert.deepEqual(h.history.completedIds(h.store.state), []);
+  assert.deepEqual(h.store.state.read, { 1: 123 });
+});
+
+test('main-event bulk marks leave tie-ins unread and do not complete a partial list', async (t) => {
+  const ids = [2092, 2093, 2198, 2199, 2316, 14511, 2427, 2428];
+  const state = createList(createEmptyState(), {
+    id: 'bulk', name: 'Main event', catalogId: 'house-of-m', itemIds: [...ids, 3],
+  });
+  state.lists.bulk.mainEventOnly = true;
+  const h = harness(t, state, undefined, true);
+  await h.view.markAllRead();
+  assert.equal(h.calls.asks[0].confirmLabel, 'Mark main event read');
+  assert.match(h.calls.asks[0].body, /Tie-ins are not affected/);
+  assert.ok(ids.every((id) => h.store.state.read[id]));
+  assert.equal(h.store.state.read[3], undefined);
+  assert.equal(h.history.isCompleted(h.store.state, 'bulk'), false);
+  await h.notice().action.onClick();
+  assert.deepEqual(h.store.state.read, {});
+});
+
+test('a later completion-history replacement blocks bulk Undo before any mark changes', async (t) => {
+  const h = harness(t, fixture(), undefined, true);
+  await h.view.markAllRead();
+  await h.history.restore(h.history.exportBackup());
+  await h.notice().action.onClick();
+  assert.match(h.notice().message, /Nothing was undone/);
+  assert.equal(Object.keys(h.store.state.read).length, 3);
+  assert.equal(h.history.completedIds(h.store.state).length, 2);
+});
 
 test('bulk read saves every unread comic once, preserving existing dates and unrelated data; Undo is exact', async (t) => {
   const h = harness(t);
@@ -103,8 +148,8 @@ test('bulk read saves every unread comic once, preserving existing dates and unr
   assert.deepEqual(readerData(h.store.state), expected);
   assert.equal(h.store.state.lists.shared.itemIds[0], 2);
   assert.equal(h.data.get('mrt.list-history.v1'), 'history witness');
-  assert.equal(h.calls.asks[0].body,
-    'This marks 2 unread comics as read. Read progress is shared with every list containing those comics.');
+  assert.match(h.calls.asks[0].title, /Mark 2 unread comics/);
+  assert.equal(h.calls.asks[0].body, 'This marks them read in every list they’re in.');
   assert.equal(h.calls.asks[0].confirmLabel, 'Mark all read');
   assert.equal(h.control['aria-disabled'], 'true');
   const reloaded = new Store({ storage: h.storage });
@@ -131,8 +176,7 @@ test('cancel is write-free, and confirmation blocks duplicate activation', async
   assert.equal(h.control['aria-disabled'], 'true');
   await h.view.markAllRead();
   assert.equal(h.calls.asks.length, 1);
-  assert.equal(h.calls.asks[0].body,
-    'This marks 1 unread comic as read. Read progress is shared with every list containing those comics.');
+  assert.match(h.calls.asks[0].title, /Mark 1 unread comic in/);
   resolve(false);
   await pending;
   assert.equal(h.storage.writes, 0);
@@ -306,10 +350,10 @@ test('opening another list, background details, a block and a scope change each 
   assert.equal(h.notice().message, ENDED);
 });
 
-test('End undo ends the offer with one ending notice; its Dismiss never touches a newer offer', async (t) => {
+test('Dismiss Undo ends the offer with one ending notice; its Dismiss never touches a newer offer', async (t) => {
   const h = harness(t, fixture(4));
   await h.view.markAllRead();
-  assert.equal(h.notice().dismiss.label, 'End undo');
+  assert.equal(h.notice().dismiss.label, 'Dismiss Undo');
   const undo = h.notice().action;
   h.notice().dismiss.onClick();
   assert.equal(h.notice().message, ENDED);
@@ -357,7 +401,7 @@ test('failed Undo retains a safe retry and silent Undo repaints saved progress',
     } else {
       assert.equal(Object.keys(h.calls.paints.at(-1).read).length, 3);
       assert.equal(h.notice().action.label, 'Try Undo again');
-      assert.equal(h.notice().dismiss.label, 'End undo');
+      assert.equal(h.notice().dismiss.label, 'Dismiss Undo');
       if (mode === 'silent') {
         assert.equal(h.notice().message, "That change wasn't saved. Try again.");
       }

@@ -392,7 +392,7 @@ test('Issue view validates stale context before decoration and delegates route c
   assert.equal(h.view.result().contextStatus, 'stale');
   assert.equal(h.view.result().breadcrumbShelf, 'validated-shelf');
   assert.deepEqual(h.calls.stale, [route]);
-  assert.match(h.nodes.status.textContent, /no longer contains this comic/);
+  assert.match(h.nodes.status.textContent, /no longer in the linked list/);
 });
 
 test('Issue view offers in-place Retry for a transient positive lookup failure', async () => {
@@ -402,7 +402,7 @@ test('Issue view offers in-place Retry for a transient positive lookup failure',
   assert.equal(h.view.result().source, 'unavailable');
   assert.equal(h.nodes.heading.textContent, 'Comic unavailable');
   assert.equal(h.nodes.card.hidden, true);
-  assert.match(h.nodes.status.textContent, /could not be loaded/);
+  assert.match(h.nodes.status.textContent, /Check your connection and try again/);
   assert.equal(h.calls.breadcrumbs, 1);
   assert.equal(h.nodes.retry.hidden, false);
   assert.equal(h.nodes.retry.textContent, 'Retry');

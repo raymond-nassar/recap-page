@@ -5,14 +5,12 @@ import { characterPagesOf } from '../../lib/characterPages.js';
 import {
   catalogCoverUrl,
   defaultPath,
-  firstSentence,
   isCriticsPick,
   recommendedByEntries,
   sourceLabel,
   sourceLink,
   picksLink,
   storyYear,
-  updatedLabel,
 } from '../../lib/catalog.js';
 const CATALOG_ADD = 'Add to library';
 const CRITIC_LABEL = "Critic's pick";
@@ -75,9 +73,8 @@ export function createCatalogPresentation({
     }, addContent(CATALOG_ADD, createIcon));
   }
 
-  // Readers want the description and how many comics a guide covers. The gap and hand-check counts
-  // served only the guide's maintainer, so the owner asked for them off every card and search row
-  // (#1601); Preview still states them for a reader who opens a guide's details.
+  // Readers want to know how many comics a guide covers. The gap and hand-check counts
+  // served only the guide's maintainer, so keep them off the reader's card and search row.
   function catalogMeta(list) {
     const saved = isInLibrary(list.id);
     const savedCount = Array.isArray(saved?.itemIds) ? saved.itemIds.length : null;
@@ -150,9 +147,8 @@ export function createCatalogPresentation({
     const section = !compact && typeof list.sourceSection === 'string' && list.sourceSection.trim()
       ? list.sourceSection.trim()
       : null;
-    const updated = compact ? null : updatedLabel(list);
     const credits = Array.isArray(list.sourceCredits) ? list.sourceCredits : null;
-    if (!label && !section && !updated && !credits) return null;
+    if (!label && !section && !credits) return null;
     if (compact && creditsOnlyOwnSite(list)) return null;
 
     const parts = [];
@@ -191,7 +187,6 @@ export function createCatalogPresentation({
       }, picksLabel));
     }
     if (section) parts.push(el('span', { text: `${label || credits ? ' · ' : ''}Section: ${section}` }));
-    if (updated) parts.push(el('span', { text: `${label || credits || section ? ' · ' : ''}Snapshot taken ${updated}` }));
     return el('p', { class: 'result-meta result-source' }, parts);
   }
 
@@ -224,7 +219,8 @@ export function createCatalogPresentation({
       el('span', { class: 'ofs', text: shortTitle(title) }),
     ]);
     paintCoverUrl(img, fallback, catalogCoverUrl(list), hueOf(title), title);
-    const desc = firstSentence(list.description);
+    const variant = list.variant?.trim();
+    const { description } = list;
     const source = attributionLine(list, { compact: true });
 
     const year = storyYear(story);
@@ -236,16 +232,6 @@ export function createCatalogPresentation({
         ? { href: previewHref, dataset: { ...previewData, previewId: list.id } }
         : { type: 'button', dataset: previewData, onclick: () => onPreview(list) }),
     }, el('span', { id: titleId, text: title }));
-    // The title alone did not read as a control to readers scanning for buttons (E4.9), so the card
-    // also offers Preview beside its Add or Open. It previews exactly what the title does, through the
-    // same route or handler, and keeps the title's data-act so a Back to this stop still finds a Preview.
-    const previewAction = el(previewHref ? 'a' : 'button', {
-      class: 'btn btn-g catalog-card-preview-action',
-      'aria-label': `Preview ${title}`,
-      ...(previewHref
-        ? { href: previewHref, dataset: { ...previewData, previewId: list.id } }
-        : { type: 'button', dataset: previewData, onclick: () => onPreview(list) }),
-    }, 'Preview');
     return el('article', {
       class: 'catalog-card',
       dataset: { story: story.key, year: year ?? '' },
@@ -254,8 +240,10 @@ export function createCatalogPresentation({
         el('div', { class: 'ocard-art' }, [img, fallback]),
         el('div', { class: 'catalog-card-text' }, [
           el(level, { class: 'catalog-card-title' }, preview),
-          eventBadge(badge, list),
-          desc ? el('p', { class: 'catalog-card-desc', text: desc }) : el('p', { class: 'catalog-card-desc', hidden: true }),
+          eventBadge(badge, surface === 'critics-picks' ? null : list),
+          ...(description ? [el('p', { class: 'catalog-card-desc', text: description })] : []),
+          ...(variant && !title.toLowerCase().includes(variant.toLowerCase())
+            ? [el('p', { class: 'catalog-card-variant', text: variant })] : []),
           el('p', {
             class: 'catalog-card-meta',
             text: catalogMeta(list),
@@ -269,7 +257,7 @@ export function createCatalogPresentation({
           ...(source ? [el('div', { class: 'result-source' }, [source])] : []),
         ]),
       ]),
-      el('div', { class: 'catalog-card-actions' }, [primaryButton(list, reportTarget), previewAction]),
+      el('div', { class: 'catalog-card-actions' }, [primaryButton(list, reportTarget)]),
     ]);
   }
 
@@ -341,7 +329,7 @@ export function createCatalogPresentation({
           }, el('span', { text: option.label })),
           eventBadge(null, list),
           el('p', { class: 'catalog-card-meta', text: catalogMeta(list) }),
-          ...(story.sectional && list.description
+          ...(list.description
             ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
           ...(linkText ? [el('p', {
             class: 'catalog-card-links', text: linkText({ ...story, lists: [list] }),
@@ -363,11 +351,8 @@ export function createCatalogPresentation({
     ]);
   }
 
-  // Search answers with rows rather than cards, so six matching lists still leave the comics a
-  // reader asked for within one phone screen (#1083). The row keeps the card's title Preview, its
-  // credit line and its one action, and drops only the description, which Preview shows. The cover
-  // is a small thumbnail so a list lines up with the series, creators and comics around it (#1204).
-  function catalogRow(list, { report, level = 'h3', cover = null }) {
+  // The small thumbnail lines up with the series, creators and comics around it (#1204).
+  function catalogRow(list, { report, level = 'h3', cover = null, compact = false }) {
     return el('article', { class: 'result catalog-row search-row', dataset: { story: `list:${list.id}` } }, [
       ...(cover ? [cover(catalogCoverUrl(list, 'portrait_medium'))] : []),
       el('div', { class: 'result-main' }, [
@@ -379,6 +364,7 @@ export function createCatalogPresentation({
           onclick: () => onPreview(list),
         }, el('span', { text: list.name }))),
         eventBadge(null, list),
+        ...(!compact && list.description ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
         el('p', {
           class: 'result-meta',
           text: catalogMeta(list),
@@ -457,7 +443,7 @@ export function createCatalogPresentation({
   // Each stop's number and, once the reader has started it, a word for how far they are: "Read" with
   // a check, or "2 of 5 read". An unstarted stop says nothing, so two hundred cards do not repeat
   // "Not started", and the number stays fixed under a search, so "Stop 12" means one stop everywhere.
-  function paintTimelineStops(root, stops) {
+  function paintTimelineStops(root, stops, nextKey) {
     if (!root) return;
     for (const line of root.querySelectorAll('[data-timeline-stop]')) line.remove();
     if (!stops?.length) return;
@@ -478,7 +464,7 @@ export function createCatalogPresentation({
       const numbered = cards.get(stop.numberKey);
       if (numbered) line(numbered).append(el('span', { class: 'timeline-stop-number', text: `Stop ${stop.number}` }));
       const followed = cards.get(stop.key);
-      if (!followed || (!stop.done && !(stop.read > 0))) continue;
+      if (!followed || stop.key === nextKey || (!stop.done && !(stop.read > 0))) continue;
       line(followed).append(stop.done
         ? el('span', { class: 'timeline-stop-status is-read' }, [
           ...(createIcon ? [createIcon('check', 'gi')] : []), 'Read',

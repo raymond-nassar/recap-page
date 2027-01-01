@@ -1015,7 +1015,7 @@ export const CATALOG_SHELVES = [
     sections: null,
     heading: 'Young readers',
     blurb: 'Stories their sources suggest for younger readers. Each stands on its own, so begin with whichever hero a young reader already likes.',
-    empty: 'No Reading Lists for young readers are bundled with this build.',
+    empty: 'No lists for young readers yet.',
   },
   {
     key: 'spotlights',
@@ -1023,7 +1023,7 @@ export const CATALOG_SHELVES = [
     sections: null,
     heading: 'Character spotlights',
     blurb: 'Everything worth reading about one hero or team, in one place. These stand on their own, so you can begin with whichever character you already like.',
-    empty: 'No character spotlights are bundled with this build.',
+    empty: 'No character spotlights here yet.',
   },
 ];
 

@@ -359,12 +359,7 @@ test('asynchronous category results expose concise polite status updates', () =>
     gatewayStatuses.every(([status]) => /role="status"/.test(status)),
     'Home loading results are not polite live statuses',
   );
-  assert.match(
-    homeSource,
-    /\$\{categories\.length\}.*ways.*to read available/,
-    'loaded gateway results do not leave a concise screen-reader status',
-  );
-  assert.match(homeSource, /status\.classList\.toggle\('visually-hidden', categories\.length > 0\)/);
+  assert.match(homeSource, /status\.textContent = 'Loading ways to read…'/);
   assert.match(
     source,
     /class:\s*'publishing-count[^']*'[\s\S]*role:\s*'status'[\s\S]*text:\s*'Loading Reading Lists'/,
@@ -387,7 +382,7 @@ test('Preview Open closes its modal before navigating to an existing Reading Lis
   assert.notEqual(start, -1, 'the catalog action renderer is missing');
   const body = previewSource.slice(start, previewSource.indexOf('function syncAdd', start));
   assert.match(body, /href: formatRoute\(\{ view: 'read', listId: inLibrary\.id \}\)/);
-  assert.match(body, /isPlainNavigation\(event\)[\s\S]*if \(isCurrent\(previewSession\)\) return onOpen\(list, inLibrary\);/);
+  assert.match(body, /isPlainNavigation\(event\)[\s\S]*if \(isCurrent\(previewSession\)\) return onOpen\(list, inLibrary, previewSession\.mainEventOnly\);/);
   assert.match(
     mainSource,
     /if \(\$\('#preview'\)\.open\) \$\('#preview'\)\.close\(\);\s*showView\('read',\s*\{\s*push:\s*true,\s*capturePosition:\s*false\s*\}\)/,

@@ -1048,7 +1048,7 @@ The first is that displaying a description and shipping a copy of one are differ
 those terms rather than two degrees of one act. Using Content inside an App is what the licence is
 for, on a condition the attribution page states plainly: "You must attribute Marvel as the source
 of data whenever you display any results from the Marvel Comics API". The app now names both the
-Marvel origin and its actual route in About at `src/index.html:1500-1504`. Redistributing Content outside an App, and sublicensing it onward, are the
+Marvel origin and its actual route in About at `src/index.html:1513-1517`. Redistributing Content outside an App, and sublicensing it onward, are the
 two things sections 4 and 5 name. An MIT grant is a sublicence to everyone who receives a copy, and
 offers them "sublicense, and/or sell".
 
@@ -1092,8 +1092,8 @@ read back rather than guessed at. 675 of those 1,473 records already carried no 
 app encounters that state rather than hypothetically. At removal, 606 carried a series or digital
 id and 69 held neither. Since #1789 the app loads no summary at all, so the description slot shows
 only why a comic has no details, and is hidden otherwise. The shared presentation reaches the
-interface in the reading hero at `src/js/views/reading.js:814` and the issue-details view at
-`src/js/views/issue.js:95`. The function behind both is at `src/js/views/reading.js:122-132`,
+interface in the reading hero at `src/js/views/reading.js:829` and the issue-details view at
+`src/js/views/issue.js:95`. The function behind both is at `src/js/views/reading.js:123-133`,
 with a test asserting what it returns. It is also reversible:
 the project this repository fetched from still serves the field,
 the contract check having run on 2026-08-15 with 33 of 33 assumptions holding, so the vendoring
@@ -3231,12 +3231,12 @@ holds a supplemented curated ledger row's item to the same rule (`test/modern-ti
 
 The app carries only the optional `identityEvidenceKind` marker in the existing normalized issue
 record so the reading view can distinguish an owner-confirmed identity from an ordinary missing
-provider record after import and reload (`src/js/lib/model.js:274-276`,
-`src/js/views/reading.js:74-77`, `src/js/views/reading.js:88-99`). It keeps `metadataSourceKind` the
+provider record after import and reload (`src/js/lib/model.js:278-280`,
+`src/js/views/reading.js:75-78`, `src/js/views/reading.js:89-100`). It keeps `metadataSourceKind` the
 same way, only as one of the closed values and only beside an owner-confirmed identity, so a
 supplemented comic's badge hint, gap sentence and catalog label credit marvel.com and whichever
 outside source supplied its details instead of claiming it has no cover. The actor, date, URL and confirmation
-comment stay in the repository evidence (`src/js/lib/model.js:278-282`). These additive markers do
+comment stay in the repository evidence (`src/js/lib/model.js:282-286`). These additive markers do
 not change saved-data version 4;
 existing saves need no migration, and older builds may discard the markers without changing reading
 progress or issue identity.

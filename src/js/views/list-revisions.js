@@ -276,7 +276,7 @@ export function createListRevisions({ $, el, getState, activeListId, isCurrent, 
       const difference = compareListOrders(currentList().itemIds, items.map(({ issueId }) => issueId));
       const added = difference.added.length;
       if (!added && !difference.reordered) {
-        status('Your list already includes this published order. Your list is unchanged.');
+        status('This list already includes the published order. Nothing changed.');
         return;
       }
       status('');

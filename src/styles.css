@@ -59,8 +59,7 @@
   --elev-selection-bar: 0 -6px 20px rgb(var(--shadow-rgb) / calc(30% * var(--shadow-alpha)));
   --elev-done-bar: 0 8px 24px rgb(var(--shadow-rgb) / 24%);
   --elev-cover: 0 18px 46px rgb(var(--shadow-rgb) / calc(53.333% * var(--shadow-alpha)));
-  /* Text shadows for the wrap-up cheer and initials on a cover placeholder. */
-  --text-shadow-offset: .0625em .0625em 0 var(--accent);
+  /* Initials on a cover placeholder. */
   --text-shadow-art: .055em .055em 0 rgb(var(--shadow-rgb) / 45%);
   /* Motion. #827's scale is 150, 200 and 300ms on a decelerating curve. Step one keeps today's `ease`
      and uses the first step alone; the two durations off the scale keep tokens named for what moves. */
@@ -903,8 +902,13 @@ main { min-width: 0; }
 .list-actions { min-width: 0; flex: 0 1 auto; }
 .list-actions[open] { flex-basis: 100%; }
 .list-actions > summary { min-height: var(--target); width: fit-content; max-width: 100%; display: flex; align-items: center; cursor: pointer; padding: var(--space-3) var(--space-4); border: var(--stroke-1) solid var(--line-2); border-radius: var(--radius-md); }
-.list-actions-body, .list-work { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-1); }
-.list-actions-body { margin-top: var(--space-3); padding: var(--space-3); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-md); }
+.list-actions-body, .list-work { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-5); }
+.list-actions-body { margin-top: var(--space-4); padding: var(--space-5); border: var(--stroke-1) solid var(--line); border-radius: var(--radius-md); }
+.list-actions-body > .quiet-danger { color: var(--red-fg); }
+.event-focus { margin-block: var(--space-4); min-height: var(--target); }
+.btn.event-focus[aria-pressed="true"] { border-color: var(--teal); box-shadow: inset 0 0 0 var(--stroke-1) var(--teal); }
+.event-focus[aria-pressed="true"]::before { content: ""; width: var(--space-3); height: var(--space-5); border: solid currentColor; border-width: 0 var(--stroke-2) var(--stroke-2) 0; transform: rotate(45deg); }
+#order-sub:empty, .row-info > .rm:empty { display: none; }
 #list-revision-chooser { flex: 1 1 100%; min-width: 0; }
 #list-revision-select { min-width: 0; }
 .list-work { margin-bottom: var(--space-4); overflow-wrap: anywhere; }
@@ -1107,7 +1111,8 @@ body.nocovers .fallback, .fallback.show { display: flex; }
 .facts dd.ok { color: var(--teal); }
 .facts dd.warn { color: var(--amber); }
 
-.cta { display: flex; gap: var(--space-4); flex-wrap: wrap; }
+.cta { display: flex; gap: var(--space-5); flex-wrap: wrap; align-items: center; }
+.all-deferred-actions { flex-direction: column; }
 .btn {
   border: var(--stroke-1) solid transparent; border-radius: var(--radius-lg); padding: var(--space-5) var(--space-7);
   background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: var(--t-body);
@@ -1416,7 +1421,7 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 /* UX-13 (#830): each group is a row of equal columns, and a hairline sets every group after the
    first shown apart, so Remove from list stands alone and last. A rule with 6px either side still sets
    groups further apart than the 8px between commands within one. */
-.ract-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.ract-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); }
 .ract-group[hidden] { display: none; }
 .ract-group:not([hidden]) ~ .ract-group { border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-3); }
 .row-actions .ract-group > .rail-hint { grid-column: 1 / -1; margin: 0; text-align: left; }
@@ -1435,11 +1440,8 @@ body.nocovers .row .rf, .row .rf.show { display: flex; }
 .row-actions .mini-label { display: inline; }
 @media (max-width: 620px) {
   .ract-group { grid-template-columns: minmax(0, 1fr); }
-  .row-info > .rnote:not(.has-note), .row-info > .rrate:not(.is-rated) { display: none; }
 }
-@media (min-width: 621px) {
-  .ract > .ract-prompts { display: none; }
-}
+.row-info > .rnote:not(.has-note), .row-info > .rrate:not(.is-rated) { display: none; }
 /* At 640x450 the historical note pushed Remove under the bottom navigation. Sharing the first
    row keeps both named groups intact and every command between the filters and navigation. */
 @media (min-width: 621px) {
@@ -1671,7 +1673,7 @@ input[type="file"]::file-selector-button:hover { background: rgb(var(--tint-base
    placed directly inside a `.card` that is not also `.card-static` would pick up
    `0 1.1rem`, where the old scoped selector out-ranked that at 0,2,0. None exists, and
    the guard is deliberately not written speculatively. */
-.field-row { display: flex; gap: var(--space-4); align-items: center; flex-wrap: wrap; }
+.field-row { display: flex; gap: var(--space-5); align-items: center; flex-wrap: wrap; }
 /* A series or creator result count kept wrapping its information button onto a line of its own;
    in these two headers the count wraps instead and the button stays beside it (fourth review). */
 :is(#series-results, #creator-results) > .field-row:first-child { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
@@ -1792,7 +1794,7 @@ code { background: rgb(var(--tint-base) / 5.098%); border-radius: var(--radius-c
 .action-disclosure[open] > summary::after { transform: rotate(90deg); }
 .progress-method { margin: 0 0 var(--space-5); }
 /* The two reading-history troubleshooting actions were 32px tall; they keep the full target. */
-#btn-copy-history, #btn-retry-history { min-height: var(--target); }
+:where(#btn-copy-history, #btn-retry-history).quiet { min-height: var(--target); }
 .library-sort {
   margin: 0 0 var(--space-5); color: var(--muted); font-size: var(--t-caption); font-weight: 600;
 }
@@ -2152,8 +2154,9 @@ button.search-hub-card { appearance: none; text-decoration: underline; }
 /* Preview repeats what the title already opens, and on the Timeline it is drawn on every card, so it
    keeps its outline, which is what reads as a button (E4.9), but drops the fill that made it the
    equal of Add. Its fill returns on hover, so the cue under the pointer is the same as Add's. */
-.catalog-card-actions .catalog-card-preview-action { background: transparent; }
-.catalog-card-actions .catalog-card-preview-action:hover { background: rgb(var(--tint-base) / 5.882%); filter: none; }
+.catalog-card-title .catalog-card-preview { text-decoration-color: currentColor; }
+.catalog-card-variant { margin: 0 0 var(--space-4); color: var(--dim); overflow-wrap: anywhere; }
+.catalog-card-actions .btn-g:not(:hover) { background: transparent; }
 /* One timeline card offering several existing readings of the same event. Each reading keeps the
    card title's Preview cue and its own Add or Open, so a saved copy is continued from its row. */
 .placement-card .catalog-card-text { padding: var(--space-5) var(--space-5) 0; }
@@ -2446,7 +2449,8 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   grid-template-rows: 1fr auto auto auto; align-items: baseline;
 }
 .yours .mosaic { grid-column: 1; grid-row: 1 / span 4; align-self: start; margin-inline-end: var(--space-5); }
-.yours :is(.yours-name, .pbar, .yours-detail) { grid-column: 2 / -1; }
+.yours :is(.yours-name, .yours-story, .pbar, .yours-detail) { grid-column: 2 / -1; }
+.yours-story { margin-top: var(--space-3); color: var(--dim); font-size: var(--t-body); line-height: 1.45; overflow-wrap: anywhere; }
 .yours .yours-name { grid-row: 1; align-self: start; }
 .yours .pbar { margin-block: var(--space-3); align-self: center; }
 .yours .yours-count { grid-column: 2; margin-inline-end: var(--space-4); }
@@ -2456,6 +2460,35 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .yours :is(.yours-count, .badge) { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .yours .yours-detail { margin-block-start: var(--space-2); }
 .yours a:hover { background: var(--card-2); }
+:is(#home-yours-list, #library-yours-list) { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 48rem; }
+.yours a.shelf-row {
+  grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto auto;
+  align-content: center; padding: var(--space-6) var(--space-2);
+  border: 0; border-bottom: var(--stroke-1) solid var(--line); border-radius: 0; background: transparent;
+}
+.yours a.shelf-row:hover { background: var(--card-2); }
+.shelf-row::after {
+  content: ""; grid-column: 3; grid-row: 1 / span 3; align-self: center;
+  width: var(--space-4); height: var(--space-4); margin-inline: var(--space-5) var(--space-2);
+  border: solid var(--line-2); border-width: var(--stroke-2) var(--stroke-2) 0 0; transform: rotate(45deg);
+}
+.yours .shelf-row .mosaic { grid-row: 1 / span 3; align-self: center; margin-inline-end: var(--space-5); }
+body.nocovers .shelf-row .mosaic { display: none; }
+.shelf-row :is(.mosaic-c, .mosaic-i, .mosaic-f) { width: 36px; }
+.yours .shelf-row :is(.yours-name, .yours-story, .pbar, .yours-count, .shelf-status) { grid-column: 2; }
+.yours .shelf-row :is(.yours-count, .shelf-status) {
+  margin: var(--space-4) 0 0; color: var(--muted); font-size: var(--t-caption); overflow-wrap: anywhere;
+}
+.yours .shelf-row .pbar {
+  height: var(--space-3); margin: var(--space-5) 0 0; max-width: none;
+}
+.shelf-row .pbar i { background: var(--accent-text); }
+#home-yours .sec-h a { display: inline-flex; align-items: center; min-height: var(--target-touch); text-decoration: underline; }
+#library-yours summary { min-height: var(--target-touch); padding-block: var(--space-5); }
+@media (forced-colors: active) {
+  .shelf-row .pbar i { background: Highlight; }
+  .shelf-row::after { border-color: LinkText; }
+}
 .yours .yt { display: flex; justify-content: space-between; gap: var(--space-6); align-items: baseline; }
 /* The name is the thing being chosen and the thing being clicked, so it carries the weight. It
    used to be muted while the count beside it was full brightness, which put the emphasis on how
@@ -2492,7 +2525,10 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
   .home-guide-link { color: LinkText; }
 }
 #home-new-reader .btn { flex: none; max-inline-size: 100%; }
-#home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+#home-new-reader p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-5); }
+#view-home.has-library #home-new-reader .btn {
+  color: var(--accent-text); background: transparent; border-color: transparent; text-decoration: underline; padding-inline: 0;
+}
 /* Critic's Picks keeps the secondary treatment so the starting point stays the one primary action.
    Both are one size, so the pair reads as a choice rather than a headline and a footnote. */
 #home-new-reader .btn { min-height: var(--target-touch); }
@@ -2811,7 +2847,7 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
   .rating-badge::before { display: none; }
 }
 .edition-attribution { list-style: none; }
-.preview-foot { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-6); }
+.preview-foot { display: flex; align-items: center; gap: var(--space-5); flex-wrap: wrap; border-top: var(--stroke-1) solid var(--line); padding-top: var(--space-6); }
 .preview-foot .btn { min-height: var(--target); scroll-margin: var(--space-3); }
 /* On a phone the two foot actions stacked unevenly against the left edge, leaving a strip of empty
    foot that still covered the list. They now share one row when both labels fit and each takes a
@@ -2833,7 +2869,12 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
 
 .ask h2 { margin: 0 0 var(--space-4); font-size: var(--t-subtitle); font-weight: 600; }
 .ask p { margin: 0 0 var(--space-6); max-width: 52ch; }
-#ask[data-question="sync"] #ask-body { white-space: pre-line; }
+#ask-body { white-space: pre-line; }
+:is(.stack, .checkbox, .field-row, .setting)[hidden] { display: none; }
+#import-target { margin: 0; border: 0; padding: 0; min-width: 0; }
+:where(#import-target) .checkbox { min-height: var(--target); gap: var(--space-5); }
+#import-existing-name { overflow-wrap: anywhere; }
+#view-data h2[tabindex], #complete-restore-recovery { scroll-margin-top: var(--space-7); }
 .ask label { display: block; font-size: var(--t-body); color: var(--muted); margin-bottom: var(--space-2); }
 /* The shared input rule already carries the colours and the border. Only the box needs
    saying here: inside a dialog the field is the whole width, and it has to clear the 44px
@@ -2843,7 +2884,11 @@ body.nocovers .ocard-art .of, .ocard-art .of.show { display: flex; }
    colours, border and radius, but it also sets monospace, which is right for the paste box it
    was written for and wrong for a note, which is prose. */
 .ask textarea { box-sizing: border-box; font-family: inherit; font-size: var(--t-body); min-height: 6rem; }
-.ask-foot { display: flex; justify-content: flex-end; gap: var(--space-4); flex-wrap: wrap; }
+.ask-foot { display: flex; justify-content: flex-end; gap: var(--space-5); flex-wrap: wrap; }
+#ask-cancel { margin-inline-end: auto; }
+@media (max-width: 480px) {
+  #ask:not([data-question="sync"]) .ask-foot .btn { flex: 1 1 100%; justify-content: center; }
+}
 .ask-foot .btn { min-height: var(--target); }
 #ask[data-question="sync"] .ask-foot .btn { min-height: var(--target-touch); line-height: 1.2; padding-inline: var(--space-4); }
 @media (max-width: 420px) {
@@ -3519,7 +3564,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .completion-wrapup.is-completed { border-color: var(--teal); }
 .completion-actions { flex-wrap: wrap; }
 .completion-actions .btn, .completion-enjoyment .btn { min-height: var(--target); white-space: normal; }
-.completion-enjoyment { border: 0; margin: var(--space-6) 0 0; display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.completion-enjoyment { border: 0; padding: 0; margin: var(--space-7) 0; display: flex; flex-wrap: wrap; gap: var(--space-5); }
 .completion-enjoyment[hidden] { display: none; }
 .completion-enjoyment legend { color: var(--dim); margin-bottom: var(--space-4); }
 .completion-enjoyment button[aria-pressed="true"] { --control-rest-shadow: inset 0 0 0 var(--stroke-1) var(--teal); border-color: var(--teal); box-shadow: inset 0 0 0 var(--stroke-1) var(--teal); }
@@ -3539,7 +3584,7 @@ select, input[type="search"], input[type="text"], input[type="url"] {
 .recommendation-cover > :is(img, .rcov-f) { width: 100%; }
 .recommendation-card h3 { margin-top: 0; overflow-wrap: anywhere; }
 .recommendation-reasons { padding-left: var(--space-7); color: var(--dim); }
-.recommendation-card .btn { white-space: normal; min-height: var(--target); }
+.recommendation-card .btn { white-space: normal; min-height: var(--target); align-self: end; }
 /* The Start reading card is one sentence and one button, so its sentence carries the card's weight. */
 .recommendation-line { margin-top: 0; font-weight: 600; overflow-wrap: anywhere; }
 .completion-back { margin: var(--space-7) 0 0; }
@@ -3568,12 +3613,8 @@ select, input[type="search"], input[type="text"], input[type="url"] {
    seams the masthead met there (#870), so it is twice the masthead's width to show as much outside. */
 .rg-done { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 600; }
 .wrapup-cheer {
-  margin: 0 0 var(--space-5); color: var(--cheer-fill);
-  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
-  font-size: var(--t-title-lg); font-weight: 900; letter-spacing: .035em; line-height: 1;
-  text-transform: uppercase; transform: skew(-6deg) rotate(-1deg); transform-origin: left center;
-  -webkit-text-stroke: 2px var(--cheer-stroke); paint-order: stroke fill;
-  text-shadow: var(--text-shadow-offset); overflow-wrap: normal;
+  margin: var(--space-5) 0; color: var(--cheer-fill); font-size: var(--t-body);
+  font-weight: 600; font-variant-numeric: tabular-nums;
 }
 @media (forced-colors: active) {
   .wrapup-cheer { color: CanvasText; -webkit-text-stroke: 0; text-shadow: none; }

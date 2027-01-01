@@ -6,7 +6,7 @@
 // replaced by a typographic tile.
 
 import {
-  createList, copyName, setActive, addIssuesToList, isRead, upNext, listProgress, listItems, exportBackup, migrate,
+  createList, copyName, setActive, addIssuesToList, isRead, upNext, listProgress, listItems, exportBackup, migrate, setMainEventOnly,
   coverUrl, listForCatalogId, SCHEMA_VERSION, MAX_BACKUP_BYTES, MAX_READER_BYTES, orderGapSentences,
 } from './lib/model.js';
 import { chooseMarkdownExport } from './views/markdown-export.js';
@@ -1492,6 +1492,8 @@ async function restoreUniverseOpener(destination) {
   const link = [...(section?.querySelectorAll('[data-universe-id]') ?? [])]
     .find((candidate) => candidate.dataset.universeId === opener.id
       && (!opener.key || candidate.dataset.key === opener.key));
+  const about = link?.closest('#preview-about, #order-desc');
+  if (about && !about.hidden) about.open = true;
   if (link?.isConnected && link.checkVisibility()) link.focus({ preventScroll: true });
   else focusViewHeading(destination);
 }
@@ -1665,7 +1667,7 @@ function wireNav() {
 async function newEmptyList() {
   const name = await askText({
     title: 'New Reading List',
-    label: 'Name for the new list',
+    label: 'List name',
     value: DEFAULT_LIST_NAME,
     confirmLabel: 'Create list',
   });
@@ -2063,7 +2065,7 @@ function showView(next, {
     // Asked every time Backup & settings or About opens: one request, which a build without cloud backup
     // answers 404, so the card stays hidden and the privacy copy keeps its local words (#810, P02-T06).
     void cloudBackup.enter();
-  } else if (next === 'about') void cloudBackup.refresh();
+  } else if (next === 'about' || next === 'add-import') void cloudBackup.refresh();
   if (homeAt) $('#home-categories').scrollIntoView({ block: 'start' });
   else window.scrollTo({ top: 0 });
   revealMobileNavigation();
@@ -2077,7 +2079,9 @@ function showView(next, {
   renderBreadcrumbs();
 
   if (!focus) return;
-  focusViewHeading(next, arrivalHeading()?.id);
+  const interrupted = next === 'data' && $('#complete-restore-recovery:not([hidden])');
+  focusViewHeading(next, interrupted ? 'complete-restore-recovery-h' : arrivalHeading()?.id);
+  if (interrupted) interrupted.scrollIntoView({ block: 'start' });
   if (sectionalOpener) {
     const ready = next === 'read' ? readingView.aboutReady() : shelfReady;
     void restoreSectionalOpener(sectionalOpener, ready, $(`#view-${next}`));
@@ -2274,7 +2278,7 @@ async function loadGuidePreview(previewId, token, options) {
   status.hidden = true;
   const list = catalog.lists.find((entry) => entry.id === previewId);
   if (!list) {
-    notify('#guide-preview-report', 'That Reading List is not in this catalog. Choose another starting point.',
+    notify('#guide-preview-report', 'Guide not found. Choose another starting point.',
       'warn', GUIDE_PREVIEW_NOTICE, null, { label: 'Return to guide', onClick: leaveGuidePreview });
     return;
   }
@@ -2512,7 +2516,7 @@ let importing = null;
 // the app that stopped the page to report a failure, and the one place a reader could not read
 // the reason and the catalog at the same time.
 async function importCurated(list, btn, {
-  navigate = true, report = '#catalog-report', asCopy = false, isCurrent = () => true,
+  navigate = true, report = '#catalog-report', asCopy = false, isCurrent = () => true, mainEventOnly = false,
 } = {}) {
   if (importing) return null;
   const file = list.file;
@@ -2579,7 +2583,9 @@ async function importCurated(list, btn, {
     });
     const whole = (s) => {
       const next = shell(s);
-      return addCuratedIssues(next, next.listOrder[next.listOrder.length - 1]);
+      const id = next.listOrder.at(-1);
+      const populated = addCuratedIssues(next, id);
+      return mainEventOnly ? setMainEventOnly(populated, id, true) : populated;
     };
     const refuseConflict = () => {
       notify(report, refusal, 'error', importKey);
@@ -2653,7 +2659,7 @@ async function importCurated(list, btn, {
           return;
         }
         return importCurated(list, navigate ? btn : $('#preview-add [data-act="main"]'), {
-          navigate, report: navigate ? report : '#preview-report',
+          navigate, mainEventOnly, report: navigate ? report : '#preview-report',
         });
       },
     });
@@ -3243,7 +3249,7 @@ async function reportBundledLoadFailure({
 }) {
   const result = await runLocalConnectionProbe();
   if (!isCurrent()) return false;
-  const retryLabel = key === CATALOG_LOAD ? 'Retry catalog' : 'Try again';
+  const retryLabel = key === CATALOG_LOAD ? 'Try loading list names again' : 'Try again';
   if (!result.current || result.status === LOCAL_SERVER_STATUS.READY) {
     notify(report, failure, 'error', key,
       key === CATALOG_LOAD || retryWhenReady ? localRecoveryAction(retryLabel, key, retry) : null);
@@ -3462,7 +3468,7 @@ function ensurePublishingViews() {
 
 function renderLibraryHub() {
   const yours = $('#library-yours');
-  savedLists.render(yours, $('#library-yours-list'), { ids: listHistory.activeIds(store.state) });
+  savedLists.render(yours, $('#library-yours-list'), { ids: listHistory.activeIds(store.state), shelf: 'library' });
   $('#library-empty').hidden = store.state.listOrder.length !== 0;
   const empty = store.state.listOrder.length === 0;
   // The empty state's Browse is the one filled button, so New empty list steps back to outlined
@@ -3488,7 +3494,7 @@ function renderPublishingIndex(category, allStories) {
   box.replaceChildren();
   box.append(el('p', {
     class: 'rail-hint',
-    text: 'Choose a publishing period. The Modern Timeline is a guided route through later stories; Modern Age lets you choose a period instead.',
+    text: 'Choose a period, or follow the Modern Timeline for a guided route.',
   }));
   if (count === 0) {
     box.append(el('p', { class: 'rail-hint publishing-empty', text: 'No Reading Lists are published by age yet.' }));
@@ -3592,7 +3598,7 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
   if (PUBLISHING_CATEGORIES.some((candidate) => candidate.route === route)) {
     box.before(el('p', {
       class: 'rail-hint publishing-scope',
-      text: 'Reading Lists begin in this period and may continue into later years.',
+      text: 'Lists begin in this period and may continue beyond it.',
     }));
     for (const old of [...box.parentElement.querySelectorAll('.publishing-scope')].slice(0, -1)) old.remove();
   }
@@ -3617,7 +3623,7 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
     showLinks(false);
     box.replaceChildren(el('p', {
       class: 'rail-hint',
-      text: 'Choose a period within Modern Age. For a guided starting route, browse the Modern Timeline.',
+      text: 'Choose a period, or follow the Modern Timeline for a guided route.',
     }));
     periodList.replaceChildren(...children.map((child) => homeView.categoryTile({
       ...child,
@@ -3649,7 +3655,7 @@ async function renderPublishingCategory(route, { isCurrent = () => view === rout
     }
     box.append(el('p', {
       class: 'rail-hint publishing-empty',
-      text: isPublishingCategory ? 'No Reading Lists are published for this period yet.' : `No Reading Lists in ${category.heading}.`,
+      text: isPublishingCategory ? 'No lists for this period yet.' : `No Reading Lists in ${category.heading}.`,
     }));
     if (isPublishingCategory) box.append(el('a', {
       class: 'btn btn-g',
@@ -4129,6 +4135,7 @@ function wireSeriesCredits() {
 
 const bulkReadView = createBulkReadView({
   store,
+  history: listHistory,
   canSave: () => completeRestore.writable(),
   button: () => $('#btn-mark-all-read'),
   getListId: activeListId,
@@ -4164,6 +4171,7 @@ const readingOrderSwitch = createReadingOrderSwitch({
 
 const readingView = createReadingView({
   $,
+  history: listHistory,
   activeListId,
   announce,
   announceIfSaved,
@@ -4403,7 +4411,6 @@ const homeView = createHomeView({
   hueOf,
   readerPresentation,
   labelledName,
-  listProgress,
   loadCatalog,
   onCatalogDropped: (count) => {
     const report = '#home-cat-report';
@@ -4431,7 +4438,7 @@ const homeView = createHomeView({
   },
   paintCover,
   paintCoverUrl,
-  renderSavedLists: (section, results) => savedLists.render(section, results, { ids: listHistory.activeIds(store.state) }),
+  renderSavedLists: (section, results) => savedLists.render(section, results, { ids: listHistory.activeIds(store.state), shelf: 'home' }),
   seriesOnly,
   shortTitle,
   upNext,
@@ -4866,11 +4873,13 @@ const previewView = createPreviewView({
     const key = `import-copy:${list.id}`;
     if (notices.has(key)) clearNotice(key);
   },
-  onAdd: (list, button) => importCurated(list, button, {
+  onAdd: (list, button, mainEventOnly) => importCurated(list, button, {
     navigate: false,
+    mainEventOnly,
     report: '#preview-report',
   }),
-  onAddCopy: (list, button, { isCurrent }) => importCurated(list, button, {
+  onAddCopy: (list, button, { isCurrent, mainEventOnly }) => importCurated(list, button, {
+    mainEventOnly,
     navigate: false,
     report: '#preview-report',
     asCopy: true,
@@ -4926,7 +4935,17 @@ const previewView = createPreviewView({
       action: { label: 'Try again', onClick: () => { void retry(); } },
     }));
   },
-  onOpen: (list, saved) => openSavedCatalogList(list, saved, '#preview-report'),
+  onOpen: (list, saved, mainEventOnly) => {
+    if (mainEventOnly !== undefined && Boolean(saved.mainEventOnly) !== mainEventOnly) {
+      const state = store.update((current) => setMainEventOnly(current, saved.id, mainEventOnly));
+      if (!store.lastUpdateOk || Boolean(state.lists[saved.id]?.mainEventOnly) !== mainEventOnly) {
+        notify('#preview-report', 'Couldn’t switch views. Check your saved list and try again.', 'warn', 'event-focus');
+        return;
+      }
+      saved = state.lists[saved.id];
+    }
+    return openSavedCatalogList(list, saved, '#preview-report');
+  },
   presentation: catalogPresentation,
   restoreFocus,
 });

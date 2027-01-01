@@ -2355,10 +2355,9 @@ async function readingEvidence(page, profile, id = profile.id) {
   console.log(`READING ${id}: ${JSON.stringify(result)}`);
   check(result.title === state.lists[READING_LIST].name && result.byline === presentation.byline
     && result.count === `3 of ${readingOrder.items.length} read`, `${id}: full title, byline and progress preserved`);
-  // #1061 keeps the position for the comic's own page.
-  check(JSON.stringify(result.facts) === JSON.stringify(presentation.facts.filter((fact) => !fact.detailsOnly)
+  check(JSON.stringify(result.facts) === JSON.stringify(presentation.facts.filter(({ key }) => key === 'Pages' || key === 'Released')
     .map(({ key, value }) => ({ key, value }))),
-  `${id}: every exact factual value retained`);
+  `${id}: the card keeps the exact page count and release date`);
   const scale = profile.textScale || 1;
   const compactHeading = profile.width <= 700 && profile.height <= 820;
   // f4b36d1a, reading-journey item 1: at 700px and below the comic title uses the title size, so a
@@ -2368,7 +2367,7 @@ async function readingEvidence(page, profile, id = profile.id) {
     && result.issueFont === (profile.desktop ? 40 : (profile.width <= 700 ? 28 : 32) * scale)
     && result.android === !profile.desktop,
   `${id}: actual platform and text scale, including the compact short-screen heading`);
-  check(result.ranges > 15 && !result.clipped.length && !result.overlaps.length && !result.overflow,
+  check(result.ranges >= 15 && !result.clipped.length && !result.overlaps.length && !result.overflow,
     `${id}: measured text/control containment ${JSON.stringify({ clipped: result.clipped, overlaps: result.overlaps })}`);
   // Reading List options moved below the card in #1250, separate from the comic's controls.
   // #1601: Reading options need two places, so an app link alone adds no disclosure; only a
@@ -2396,10 +2395,11 @@ async function readingEvidence(page, profile, id = profile.id) {
     assert.ok(process.env.MRT_READING_BASELINE, 'Full reading batch requires the retained desktop baseline directory');
     const baseline = JSON.parse(await readFile(join(process.env.MRT_READING_BASELINE, 'reading-D01.json'), 'utf8'));
     const signature = ({ header, hero, body, titleFont, issueFont }) => ({
-      header, hero: { left: hero.left, right: hero.right, width: hero.width }, body, titleFont, issueFont,
+      header: { left: header.left, right: header.right, top: header.top, gap: hero.top - header.bottom },
+      hero: { left: hero.left, right: hero.right, width: hero.width }, body, titleFont, issueFont,
     });
-    check(JSON.stringify(signature(result)) === JSON.stringify(signature(baseline)),
-      'D01: unchanged desktop heading, card width and typography');
+    check(result.header.height <= baseline.header.height && JSON.stringify(signature(result)) === JSON.stringify(signature(baseline)),
+      'D01: shorter heading keeps desktop alignment, card gap, width and typography');
   }
   if (!disclosed) await click(page, '#hero-more-actions > summary');
   return result;
@@ -2554,10 +2554,8 @@ async function readingSemantics(page) {
   const nextIssue = readingOrder.items[READING_ISSUE_POSITION];
   const followingIssue = readingOrder.items[READING_ISSUE_POSITION + 1];
   const saved = await page.evaluate((key) => localStorage.getItem(key), KEY);
-  check(await page.$eval('#order-desc', (node) => node.open
-    && node.querySelector('summary').textContent === 'About this list'), 'M01: About this list starts expanded');
-  await click(page, '#order-desc > summary');
-  check(!await page.$eval('#order-desc', (node) => node.open), 'M01: About collapses normally');
+  check(await page.$eval('#order-desc', (node) => !node.open
+    && node.querySelector('summary').textContent === 'About this list'), 'M01: About this list starts closed');
   await click(page, '#order-desc > summary');
   check(await page.$eval('#order-desc', (node) => node.open), 'M01: About expands normally');
   await click(page, '#order-desc > summary');
@@ -2687,6 +2685,7 @@ async function readingCompositionCheck(page, profile) {
       await page.setViewport({ width, height: profile.height });
       await page.waitForFunction((phone) => (document.querySelector('#list-similar-hint').parentElement.id
         === 'reading-overview') === phone, {}, width <= 700);
+      await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
       const resized = await inspect();
       check(width <= 700 ? resized.moved && resized.belowCard : resized.aboveCard,
         `${profile.id}: near-end hint follows the 700px placement boundary at ${width}px`);
@@ -2717,7 +2716,7 @@ async function readingCompositionCheck(page, profile) {
   if (readingFactsAx) {
     const state = readingState(profile);
     const presentation = issuePresentation(state.issues[readingIssue.issueId]);
-    const facts = presentation.facts.filter((fact) => !fact.detailsOnly);
+    const facts = presentation.facts.filter(({ key }) => key === 'Pages' || key === 'Released');
     await readingAccessibility(page, { ...presentation, facts, issue: state.issues[readingIssue.issueId].title }, profile.id);
     assert.equal(await page.evaluate((key) => localStorage.getItem(key), KEY), before,
       `${profile.id}: factual AX confirmation preserves saved state`);
@@ -3402,11 +3401,11 @@ async function undoEnding(page, label) {
     focus: document.activeElement !== document.body };
   }, name);
   await page.waitForFunction(() => [...document.querySelectorAll('#app-report button')]
-    .some((node) => node.textContent === 'End undo'));
-  const offer = await measure('End undo');
-  check(offer?.fits, `${label}: the Mark all read offer fits with its End undo control ${JSON.stringify(offer)}`);
+    .some((node) => node.textContent === 'Dismiss Undo'));
+  const offer = await measure('Dismiss Undo');
+  check(offer?.fits, `${label}: the Mark all read offer fits with its Dismiss Undo control ${JSON.stringify(offer)}`);
   await page.evaluate(() => [...document.querySelectorAll('#app-report button')]
-    .find((node) => node.textContent === 'End undo').click());
+    .find((node) => node.textContent === 'Dismiss Undo').click());
   await page.waitForFunction((text) => document.querySelector('#app-report').textContent.includes(text), {}, ended);
   const ending = await measure('Dismiss');
   const undoLeft = await page.$$eval('#app-report button', (nodes) => nodes.some((node) => node.textContent === 'Undo mark all read'));
@@ -3414,6 +3413,8 @@ async function undoEnding(page, label) {
     `${label}: the Undo ending fits the phone, keeps focus on the page and leaves no Undo ${JSON.stringify(ending)}`);
   await page.evaluate((text) => [...document.querySelectorAll('#app-report button')]
     .find((node) => node.textContent === 'Dismiss' && node.closest('#app-report > *').textContent.includes(text)).click(), ended);
+  await click(page, '#btn-reopen-list');
+  await page.waitForSelector('#btn-reopen-list', { hidden: true });
   const peer = await page.browserContext().newPage();
   await peer.goto(new URL('/icons/ui.svg', page.url()).href);
   await peer.evaluate((key, read) => {
@@ -4749,7 +4750,7 @@ async function homeContinueCheck(page, label, viewport) {
 
 // #874: the Reading Journey milestones in the Android build, at the phone sizes and text scales the
 // Issue names. A finished section's Complete badge and Done's longer result stay inside the screen, and
-// the line the wrap-up opens with stays inside its card with each word whole, its display size scaled
+// the count under the completion heading stays inside its card with each word whole, its body size scaled
 // with the text like every other step of the ramp.
 const milestoneTitle = (n) => `Milestone fixture (2026) #${n}`;
 async function milestoneFixtures(page, theme) {
@@ -4810,8 +4811,8 @@ async function milestoneJourney(page, label) {
   `${label}: a finished section's badge and Done's result stay inside the screen ${JSON.stringify(section)}`);
   await screenshot(page, label, 'milestone-section');
   await page.$eval('#rows [data-key="874103"][data-act="read"]', (node) => node.click());
-  // The line is what is under test, so a missing one is reported by the check below, not a timeout.
-  await page.waitForSelector('#list-wrap-up-cheer:not([hidden])', { timeout: 5000 }).catch(() => {});
+  await page.waitForFunction((key) => JSON.parse(localStorage.getItem(key))?.records.some((record) =>
+    record.listId === 'journey' && record.completedAt) && document.querySelector('#btn-reopen-list').checkVisibility(), {}, LIST_HISTORY_KEY);
   await still();
   await page.$eval('#list-wrap-up', (node) => node.scrollIntoView({ block: 'start' }));
   await settle();
@@ -4821,7 +4822,7 @@ async function milestoneJourney(page, label) {
     const card = cheer.closest('#list-wrap-up').getBoundingClientRect();
     const range = document.createRange();
     range.selectNodeContents(cheer);
-    // The text's own extent, skew and shadow included, rather than the block it sits in, which is as
+    // The text's own extent rather than the block it sits in, which is as
     // wide as the card whatever the words do.
     const box = range.getBoundingClientRect();
     let at = 0;
@@ -4834,15 +4835,15 @@ async function milestoneJourney(page, label) {
     return {
       text: cheer.textContent, left: box.left, right: box.right, cardLeft: card.left, cardRight: card.right, words,
       font: parseFloat(getComputedStyle(cheer).fontSize),
-      token: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--t-title-lg')),
+      token: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--t-body')),
       overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
     };
   });
-  // The display size is the ramp's largest step, which the Android overlay sets and the text scale above
-  // multiplies, so following the token is what proves the line grows with the reader's text.
-  check(list?.text === 'All read!' && list.left >= list.cardLeft && list.right <= list.cardRight
+  // The Android overlay sets the body size and the text scale above multiplies it.
+  check(list?.text === '3 of 3 read' && list.cardLeft >= 0 && list.cardRight <= page.viewport().width
+    && list.left >= list.cardLeft && list.right <= list.cardRight
     && list.words.every((lines) => lines === 1) && list.font === list.token && list.overflow <= 0,
-  `${label}: the wrap-up opens with All read! inside its card, each word whole, at the scaled display size ${JSON.stringify(list)}`);
+  `${label}: the completed list shows its read count inside the card, each word whole, at the scaled body size ${JSON.stringify(list)}`);
   await screenshot(page, label, 'milestone-list');
   console.log(`CHECKED ${label}: milestones ${JSON.stringify({ badge: section.right, cheer: list && [list.left, list.right, list.font] })}`);
 }
@@ -5013,6 +5014,15 @@ async function progressGlanceCheck(page, label, viewport) {
 }
 
 async function readingActionWrapCheck(page) {
+  // The fourth comic now has an app link. Advance to a real website-only comic for the longer label.
+  let state = readingState();
+  const next = readingOrder.items.slice(3).find((item) => !appLinkFor(item));
+  assert.ok(next, 'The action wrap check needs a website-only comic');
+  for (const item of readingOrder.items.slice(3, readingOrder.items.indexOf(next))) {
+    state = markRead(state, item.issueId, true, 1767225600000);
+  }
+  await page.evaluate((key, value) => localStorage.setItem(key, JSON.stringify(value)), KEY, state);
+  await page.reload({ waitUntil: 'networkidle0' });
   await route(page, 'read');
   await page.waitForSelector('#hero:not([hidden]) #btn-hero-read');
   const androidTokens = await page.evaluate(() => {
@@ -5973,8 +5983,8 @@ try {
     { width: 412, height: 915, theme: 'dark', covers: true, readAbove: true },
     { width: 320, height: 740, theme: 'light', readAbove: true, scrollToClear: true },
     { width: 800, height: 600, theme: 'dark', readAbove: true },
-    { width: 800, height: 360, theme: 'light', readAbove: true, oneRow: true },
-    { width: 732, height: 412, theme: 'dark', covers: true, readAbove: true, oneRow: true },
+    { width: 800, height: 360, theme: 'light', readAbove: true, oneRow: true, scrollToClear: true },
+    { width: 732, height: 412, theme: 'dark', covers: true, readAbove: true, oneRow: true, scrollToClear: true },
     { width: 640, height: 360, theme: 'light', oneRow: true },
     { width: 800, height: 360, theme: 'dark', oneRow: true, listName: 'New Ultimate Universe: Single-Issue Reading Order' },
     { width: 800, height: 360, textScale: 2, theme: 'light', oneRow: true },

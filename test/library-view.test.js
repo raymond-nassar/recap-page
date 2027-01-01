@@ -33,7 +33,7 @@ test('Library owns empty, grouped, paged, focused issue presentation', () => {
     value: 'library-read',
     label: 'Everything read',
     sort: 'Newest first',
-    empty: 'Comics you mark read will show here.',
+    empty: 'Mark a comic read to see it here.',
     emptyAction: { label: 'Browse Reading Lists', view: 'catalog' },
     markHandAdded: true,
     select: () => rows,
@@ -210,7 +210,7 @@ test('missing details renders an empty state and pages grouped results', () => {
   });
   library.render();
   assert.equal(heading.textContent, 'Missing details');
-  assert.equal(results.children[0].children[0].props.text, 'All your comics have their details.');
+  assert.equal(results.children[0].children[0].props.text, 'No missing details.');
 
   for (let id = 1; id <= 13; id += 1) {
     state.lists.saved.itemIds.push(id);

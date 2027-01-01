@@ -237,7 +237,7 @@ export function createSearchListsView({
       return node;
     };
     group.grid.replaceChildren(...rows.map((item) => {
-      if (kind === 'lists') return presentation.catalogRow(item, { report: '#search-lists-report', level: 'h3', cover });
+      if (kind === 'lists') return presentation.catalogRow(item, { report: '#search-lists-report', level: 'h3', cover, compact: true });
       if (kind === 'universes') return universeRow(item);
       return nameRow(kind, item);
     }));

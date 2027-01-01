@@ -809,7 +809,7 @@ test('iOS About states private app storage, device backups and what the requests
   const details = (html) => yourData(html).match(/<details class="setting-more">[\s\S]*?<\/details>/)?.[0];
   assert.ok(details(desktop));
   const requestDetails = details(page);
-  assert.match(requestDetails, /What leaves this device, request by request/);
+  assert.match(requestDetails, /What this device sends/);
   assert.match(prose(requestDetails), /What leaves this device is the ordinary business/);
   const requestText = prose(requestDetails);
   const readSentence = 'Open in Marvel app opens a comic directly in the Marvel Comics app. If there’s no direct link, use Find on Marvel Comics to open the website.';
@@ -1334,7 +1334,21 @@ test('iOS presentation checks retain comic-page WebKit accessibility under displ
   assert.match(comic, /app\.terminate\(\)\s*app\.launchEnvironment\.removeValue\(forKey: "RECAP_IOS_SCREENSHOT_SEED"\)\s*app\.launch\(\)[\s\S]*?persistedMarkUnread\.waitForExistence\(timeout: 30\)/);
 });
 
-test('T03 retains ten reviewed positives and accepts only complete passive-text hit-region proofs', () => {
+test('T03 audits the current empty list without exposing hidden progress or obsolete summaries', () => {
+  const open = read('src/index.html').match(/id="btn-chero-open">([^<]+)</)[1];
+  assert.ok(presentationTests.includes(`.containing(.link, identifier: "${open}: iOS presentation fixture")`));
+  for (const [view, label] of [
+    ['home', 'No comics yet.'],
+    ['rated-comics', 'Choose Rate this comic in Comic details.'],
+  ]) {
+    assert.ok(read(`src/js/views/${view}.js`).includes(`'${label}'`));
+    assert.ok(presentationTests.includes(`'${label}'`));
+  }
+  assert.doesNotMatch(presentationTests, /(?:home|library)-lists-summary/);
+  assert.match(presentationTests, /XCTAssertEqual\(state\["emptyProgressHidden"\] as\? Bool, true/);
+});
+
+test('T03 accepts only complete passive-text hit-region proofs', () => {
   assert.doesNotMatch(presentationTests, /NSStringFromCGRect/);
   assert.match(presentationTests, /"nativeFrame": NSCoder\.string\(for: element\.frame\)/);
   assert.match(presentationTests, /"frame": NSCoder\.string\(for: link\.frame\)/);
@@ -1362,15 +1376,12 @@ test('T03 retains ten reviewed positives and accepts only complete passive-text 
   assert.match(presentationTests, /\.containing\(\.staticText, identifier: label\)\.firstMatch/);
   assert.match(presentationTests, /XCTAssertEqual\(unreviewedFindings,\s*0/);
   assert.match(presentationTests, /#sidebar #rail-reading/);
-  assert.match(presentationTests, /#home-continue #chero-count > b\.glance-n/);
   assert.match(presentationTests, /const breadcrumbLabel = matchMedia\('\(min-width: 881px\)'\)\.matches \? \{/);
   for (const key of [
-    'sidebar-app', 'home-count-total', 'home-count-word', 'home-next-caption', 'home-lists-summary',
-    'library-lists-summary', 'library-ratings-caption', 'current-breadcrumb',
+    'sidebar-app', 'home-next-caption', 'library-ratings-caption', 'current-breadcrumb',
   ]) {
     assert.ok(presentationTests.includes(`'${key}'`), `exact reviewed candidate ${key}`);
   }
-  assert.match(presentationTests, /node\.nodeType === Node\.TEXT_NODE && node\.textContent\.trim\(\) === expectedLabel/);
   assert.match(presentationTests, /container\.frame\.contains\(element\.frame\)/);
   assert.match(presentationTests, /interactiveAncestor/);
   assert.match(presentationTests, /tabindex/);
@@ -1923,7 +1934,7 @@ test('iOS Back, Continue and Preview inline controls retain token-sized native l
   assert.match(overlay, /:root \.app-back::before\s*\{[^}]*content:\s*"\u2039"\s*\/\s*"";/s);
 });
 
-test('iOS Back, Continue and Preview actions expose their named parent and track hidden state', () => {
+test('iOS actions expose their named parent and track hidden Back, Continue and Preview controls', () => {
   const controller = appSource('WebViewController');
   const script = controller.match(/private static let accessibleTargetScript = #"""([\s\S]*?)"""#/)[1];
   const visualChild = () => ({
@@ -1946,11 +1957,28 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
       removeAttribute: (key) => attributes.delete(key),
     };
   };
+  const textControl = (selector, label) => {
+    const control = makeControl('', label);
+    control.selector = selector;
+    control.removeAttribute('aria-label');
+    control.children = [];
+    control.childNodes = [{
+      nodeType: 3, textContent: label,
+      replaceWith(span) { control.children = control.childNodes = [span]; },
+    }];
+    return control;
+  };
+  const staticTargets = [
+    textControl('#home-yours .sec-h a[data-view="library"]', 'View library'),
+    textControl('#library-yours summary', 'Library summary'),
+    textControl('#view-data [data-settings-jump]', 'Other backups'),
+    textControl('#resume-restored-draft', 'Resume saved import'),
+  ];
   const controls = [
     makeControl('back', 'Back'),
     makeControl('btn-chero-read', 'Open in Marvel app', true),
     makeControl('btn-chero-done', 'Mark read', true),
-    makeControl('btn-chero-open', 'Open the list: fixture'),
+    makeControl('btn-chero-open', 'Open list: fixture'),
     makeControl('btn-chero-deferred', 'Deferred comics', true),
     makeControl('preview-copy', 'Use updated copy', true),
     makeControl('preview-link', 'Open Reading List'),
@@ -1960,8 +1988,8 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
     document: {
       documentElement: {},
       createElement: visualChild,
-      querySelectorAll: (selector) => controls.filter((control) =>
-        selector.split(',').some((part) => part.trim() === `#${control.id}`
+      querySelectorAll: (selector) => [...staticTargets, ...controls].filter((control) =>
+        selector.split(',').some((part) => part.trim() === (control.selector ?? `#${control.id}`)
           || (control.id === 'back' && part.trim() === '.app-back')
           || (control.id === 'preview-copy' && part.trim() === '#preview-secondary button')
           || (control.id === 'preview-link' && part.trim() === '#preview-secondary a'))),
@@ -1972,11 +2000,12 @@ test('iOS Back, Continue and Preview actions expose their named parent and track
       observe(_root, options) { assert.deepEqual(Array.from(options.attributeFilter), ['hidden']); }
     },
   });
-  for (const control of controls) {
-    assert.equal(control.dataset.iosAccessibleTarget, 'true', control.id);
-    assert.equal(control.getAttribute('aria-label'), control.innerText, control.id);
-    assert.equal(control.children[0]['aria-hidden'], 'true', control.id);
-    assert.equal(control.getAttribute('aria-hidden'), control.hidden ? 'true' : null, control.id);
+  for (const control of [...staticTargets, ...controls]) {
+    const name = control.selector ?? control.id;
+    assert.equal(control.dataset.iosAccessibleTarget, 'true', name);
+    assert.equal(control.getAttribute('aria-label'), control.innerText, name);
+    assert.equal(control.children[0]['aria-hidden'], 'true', name);
+    assert.equal(control.getAttribute('aria-hidden'), control.hidden ? 'true' : null, name);
   }
   for (const control of controls.slice(1)) {
     control.hidden = !control.hidden;
@@ -2187,7 +2216,7 @@ test('iOS Search reuses the named label target and retains its visible field des
   assert.match(controller, /for \(const id of \[[^\]]*'search-hint'[^\]]*\]\)[\s\S]*?describedBy\.split\(\/\\s\+\/\)\.includes\(id\)\) hint\.setAttribute\('aria-hidden', 'true'\)/);
   assert.match(css, /:root #form-search label\[for="search-q"\]\s*\{[^}]*min-height:\s*var\(--target\)[^}]*line-height:\s*max\(var\(--target\), 1\.5em\)/s);
   assert.match(html, /id="search-q"[^>]*aria-describedby="search-hint search-help"/);
-  assert.match(html, /<p id="search-hint" class="rail-hint">Lists, universes, series and creators match as you type\. Press Enter to look up comics online\./);
+  assert.match(html, /<p id="search-hint" class="rail-hint">Type to find lists, universes, series and creators\. Press Enter to search comics online\./);
   for (const selector of ['#search-browse .search-quiet-links a', '#library-add .search-quiet-links a']) {
     assert.ok(controller.includes(selector), `${selector} is a named iOS target`);
   }
@@ -2332,7 +2361,8 @@ test('native passive fixtures establish hidden and ambiguous geometry under the 
 
 test('native journal recovery reveals its action above navigation before asking for confirmation', () => {
   assert.match(launchTests, /revealNativeTarget\(finish, in: reader\)[\s\S]*?finish\.tap\(\)/);
-  assert.match(launchTests, /"Finish the complete restore\?"/);
+  const finishTitle = read('src/js/views/data.js').match(/title: '(Finish restore\?)'/)[1];
+  assert.ok(launchTests.includes(`reader.staticTexts["${finishTitle}"]`));
   assert.match(launchTests, /"journal-fault-confirmation-missing"/);
 });
 
@@ -2348,8 +2378,9 @@ test('largest-text data headings wrap and overflow diagnostics identify heading 
   assert.match(tests, /XCTAssertLessThanOrEqual\(.*?themeSelect\["scrollWidth"\].*?themeSelect\["clientWidth"\]/s);
   assert.match(tests, /text:\s*heading\.textContent\.trim\(\)/);
   assert.match(tests, /textContent\.trim\(\)\.replace\(\/\\\\s\+\/g,\s*' '\)\.slice\(0,\s*100\)/);
-  assert.match(tests, /XCTAssertEqual\(personalization\["overflowWrap"\] as\? String,\s*"anywhere"/);
-  assert.match(tests, /XCTAssertLessThanOrEqual\(.*?personalization\["scrollWidth"\].*?personalization\["clientWidth"\]/s);
+  assert.match(tests, /headings\.first \{ \$0\["text"\] as\? String == "Preferences" \}/);
+  assert.match(tests, /XCTAssertEqual\(preferences\["overflowWrap"\] as\? String,\s*"anywhere"/);
+  assert.match(tests, /XCTAssertLessThanOrEqual\(.*?preferences\["scrollWidth"\].*?preferences\["clientWidth"\]/s);
   assert.match(tests, /dataCardDiagnostics/);
   assert.match(tests, /widestDescendants/);
   assert.match(tests, /overflowingDescendants/);

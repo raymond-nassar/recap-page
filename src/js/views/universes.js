@@ -59,7 +59,7 @@ export function createUniversesView({
     const matches = resolver.sortUniverses(resolver.searchUniverses(universeQuery), universeSort);
     nodes.count.textContent = matches.length
       ? `${matches.length} ${matches.length === 1 ? 'universe' : 'universes'}`
-      : 'No universes match. Clear or change your search.';
+      : 'No matches. Clear or change your search.';
     nodes.results.replaceChildren(...matches.map(indexCard));
     if (announceChange) {
       announceTimer = setTimer(() => {
@@ -197,7 +197,7 @@ export function createUniversesView({
         ? `${relations.length} ${relations.length === 1 ? 'Reading List' : 'Reading Lists'}.`
         : catalog.dropped
           ? 'No matching Reading Lists could be confirmed.'
-          : 'No Reading Lists are associated with this universe yet.';
+          : 'No lists for this universe yet.';
       nodes.status.textContent = catalog.dropped
         ? `${count} ${catalog.dropped} incomplete catalog ${catalog.dropped === 1 ? 'entry was' : 'entries were'} omitted, so these results may be incomplete.`
         : count;

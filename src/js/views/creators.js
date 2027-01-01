@@ -33,6 +33,7 @@ export function createCreatorsView({
       el('div', { class: 'ocard-art' }, [img, fallback]),
       el('div', { class: 'catalog-card-text' }, [
         el('h3', { class: 'catalog-card-title' }, [list.name, ' ']),
+        ...(list.description ? [el('p', { class: 'catalog-card-desc', text: list.description })] : []),
         el('p', {
           class: 'catalog-card-meta',
           text: `${list.writers.join(', ')} · ${list.count} comic${list.count === 1 ? '' : 's'}`,
@@ -45,7 +46,7 @@ export function createCreatorsView({
     const lists = catalog.lists.filter(isCreatorBrowseList);
     const creators = [...new Set(lists.flatMap((list) => list.writers))];
     if (!creators.includes(creator)) creator = '';
-    nodes.status.textContent = lists.length ? '' : 'No creator runs are bundled with this build.';
+    nodes.status.textContent = lists.length ? '' : 'No creator runs here yet. Browse Reading Lists.';
     nodes.status.hidden = lists.length > 0;
     nodes.emptyHome.hidden = lists.length > 0;
     filter ??= createFilterSelect({

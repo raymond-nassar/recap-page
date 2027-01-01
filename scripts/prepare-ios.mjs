@@ -230,7 +230,6 @@ function iosStaticCopy(html, iCloudBackup, oneDrive) {
     ['Close other Recap Page tabs before restoring.', 'Close other copies of Recap Page before restoring.'],
     ['Undo is offered once, until you reload; after that, download the saved copy instead.',
       'Undo is offered once, until you close and reopen the app; after that, download the saved copy instead.'],
-    ['What leaves this machine, request by request', 'What leaves this device, request by request'],
     ['What does leave this machine is the ordinary business', 'What leaves this device is the ordinary business'],
   ];
   for (const [source, replacement] of copy) index = replaceIosCopy(index, source, replacement);

@@ -285,10 +285,11 @@ test('comic details put Read before artwork and destination help without retired
   assert.match(issue, /id="btn-issue-summary"[^>]*>\s*Story summary\s*</);
 });
 
-test('a completed list has a Browse action without replacing deferred continuation', () => {
+test('completed lists offer Browse, while a finished main event offers the remaining tie-ins', () => {
   const reading = view('read');
   const completed = reading.slice(reading.indexOf('<div id="all-read"'), reading.indexOf('<section id="all-deferred"'));
-  assert.match(completed, /<a href="#\/browse" class="btn" data-view="home" data-at="categories">Browse Reading Lists<\/a>/);
+  assert.match(completed, /id="show-tie-ins">Show tie-ins/);
+  assert.match(html, /href="#\/browse" id="btn-recommendation-browse"[^>]*>Browse Reading Lists<\/a>/);
   assert.doesNotMatch(completed, /id="btn-review-deferred"/);
   assert.match(reading, /id="all-deferred"[\s\S]*?id="btn-review-deferred">See skipped comics/);
 });
@@ -394,7 +395,7 @@ test('backup and restore precede optional exports while reports and recovery sta
   assert.ok(settings.indexOf('id="restore-file"') < settings.indexOf('id="backup-export-options"'));
   assert.match(exporting, /id="btn-export-md-2"/);
   assert.match(exporting, /id="btn-export-order-2"[^>]*aria-describedby="export-order-hint"/);
-  assert.match(exporting, /The order-only export leaves out notes, summaries and progress\./);
+  assert.match(exporting, /Order only leaves out notes, summaries and progress\./);
   for (const id of ['restore-report', 'btn-undo-restore', 'salvage-list', 'salvage-report', 'api-report', 'cache-report', 'btn-wipe']) {
     assert.ok(settings.includes(`id="${id}"`));
     assert.ok(!exporting.includes(`id="${id}"`) && !advanced.includes(`id="${id}"`), `${id} must not be hidden by optional configuration`);

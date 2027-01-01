@@ -1,4 +1,4 @@
-import { listReadingProgress } from '../lib/model.js';
+import { listProgress, listReadingProgress } from '../lib/model.js';
 import { listHistoryIdentity, parseListHistory } from '../lib/listHistory.js';
 import { uiIcon } from '../lib/uiIcon.js';
 import { labelledName } from '../lib/accname.js';
@@ -139,7 +139,7 @@ export function createCompletionView({
   function finishedReading() {
     const list = currentList();
     if (getView() !== 'read' || !list) return false;
-    const { read, total } = listReadingProgress(getState(), list.id);
+    const { read, total } = listProgress(getState(), list.id);
     return history.isCompleted(getState(), list.id) || (total > 0 && read === total);
   }
 
@@ -183,7 +183,7 @@ export function createCompletionView({
     const stop = suggestion.reasons.find((reason) => reason.type === 'modern-timeline');
     const sentence = (text) => (/[.!?]$/.test(text) ? text : `${text}.`);
     const line = stop
-      ? `${Number.isInteger(stop.position) && Number.isInteger(stop.total) ? `Stop ${stop.position} of ${stop.total}: ` : ''}${suggestion.name}. Next on the Modern Timeline.`
+      ? `${suggestion.name} · Modern Timeline${Number.isInteger(stop.position) && Number.isInteger(stop.total) ? ` stop ${stop.position} of ${stop.total}` : ''}`
       : [suggestion.name, ...suggestion.reasons.map((reason) => reason.text)].map(sentence).join(' ');
     const href = suggestion.savedListId ? formatRoute({ view: 'read', listId: suggestion.savedListId }) : null;
     return el('li', { class: 'recommendation-card recommendation-start' }, [
@@ -280,12 +280,12 @@ export function createCompletionView({
         // The resolver looks only at stops after this one, so the last line never says every stop is
         // read: a stop skipped earlier may still be waiting, and Back to the Timeline shows it.
         const caughtUp = timeline && !continuation && failures.length === 0;
-        nodes.recommendationHeading.textContent = caughtUp ? 'That was the last stop so far' : 'Start reading';
+        nodes.recommendationHeading.textContent = caughtUp ? 'Last stop for now' : 'Up next';
         nodes.recommendationHeading.hidden = !continuation && !caughtUp;
         nodes.recommendationStatus.textContent = failures.length
           ? `Some suggestions could not be checked. ${failures.join(' ')}`
-          : caughtUp ? 'The Modern Timeline ends here for now. Browse Reading Lists to keep reading.'
-            : continuation ? '' : 'We have no suggestion after this one yet. Browse Reading Lists to pick your next read.';
+          : caughtUp ? 'No later stops on the Modern Timeline.'
+            : continuation ? '' : 'No next list suggested.';
         nodes.recommendationStatus.hidden = !nodes.recommendationStatus.textContent;
         nodes.recommendationRetry.hidden = failures.length === 0;
         placeBrowse(!continuation);
@@ -294,7 +294,7 @@ export function createCompletionView({
         nodes.recommendationHeading.hidden = true;
         nodes.suggestions.replaceChildren();
         nextIds = new Set();
-        nodes.recommendationStatus.textContent = 'We could not look up what to read next. Try again, or browse Reading Lists.';
+        nodes.recommendationStatus.textContent = 'Couldn’t load suggestions.';
         nodes.recommendationStatus.hidden = false;
         nodes.recommendationRetry.hidden = false;
         placeBrowse(true);
@@ -314,10 +314,10 @@ export function createCompletionView({
     const nodes = elements();
     const list = currentList();
     const state = getState();
-    const progress = getView() === 'read' && list ? listReadingProgress(state, list.id) : null;
+    const progress = getView() === 'read' && list ? listProgress(state, list.id) : null;
     const completed = !!progress && history.isCompleted(state, list.id);
     const finished = completed || (!!progress && progress.total > 0 && progress.read === progress.total);
-    const nearEnd = !finished && !!progress && nearEndOf(progress);
+    const nearEnd = !finished && !!progress && !list.mainEventOnly && nearEndOf(progress);
     // While Start reading is still resolving, its card is unknown, so a similar card could
     // repeat it; the section waits for it to settle rather than reshuffle in front of the reader.
     const waiting = finished && request && !request.settled;
@@ -350,16 +350,16 @@ export function createCompletionView({
       nodes.similarSuggestions.replaceChildren();
     }
     nodes.similar.hidden = !finished || waiting || picks.length === 0;
-    // "If you liked this" reads oddly over picks for a reader who said they did not, and the answer is
+    // "More like this" reads oddly over picks for a reader who said they did not, and the answer is
     // already in the record this view reads, so the heading follows it.
     if (nodes.similarHeading) {
       nodes.similarHeading.textContent = list && history.getRecord(state, list.id)?.rating === 'down'
-        ? 'Other lists to try' : 'If you liked this';
+        ? 'Other lists to try' : 'More like this';
     }
     if (nearEnd && picks.length) {
       const [pick] = picks;
       nodes.similarHint.replaceChildren(
-        'Nearly finished. For a similar story, try ',
+        'Similar story: ',
         el('button', {
           type: 'button', class: 'btn btn-link',
           dataset: { similar: pick.catalogId },
@@ -374,15 +374,12 @@ export function createCompletionView({
     }
   }
 
-  // UX-19 (#830): Mark as Completed sits in Reading List options while comics are queued, so Read comes before
-  // it, and an empty list keeps it there. Once nothing is queued it moves beside the hero: into the
-  // wrap-up when every comic is read, or into Nothing queued when the rest are deferred. It stays one
-  // element, so the focus-while-saving contract of #858 and #864 holds in every home, and a move while
-  // it holds focus hands focus to it again, or to the view heading where its new home is closed.
-  function placeComplete({ read, total, queued }) {
+  // Reopen and imported 100% lists stay open. The deliberate exception lives in options,
+  // except when the only decision left is whether to read skipped comics.
+  function placeComplete(skippedOnly) {
     const nodes = elements();
-    const home = queued > 0 || total === 0 ? nodes.listActions
-      : read === total ? nodes.wrapupActions : nodes.deferredActions;
+    const home = skippedOnly ? nodes.deferredActions : nodes.listActions;
+    nodes.complete.textContent = skippedOnly ? 'Finish anyway' : 'Mark as completed';
     if (nodes.complete.parentElement === home) return;
     const focused = nodes.complete.ownerDocument?.activeElement === nodes.complete;
     if (home === nodes.deferredActions) home.append(nodes.complete);
@@ -401,20 +398,25 @@ export function createCompletionView({
     }
     const record = history.getRecord(getState(), list.id);
     const completed = record?.completedAt != null;
-    const { read, total, queued } = listReadingProgress(getState(), list.id);
-    if (cheer) cheer.hidden = !(total > 0 && read === total);
+    const { read, total } = listProgress(getState(), list.id);
+    const scoped = listReadingProgress(getState(), list.id);
+    const focused = scoped.total !== total;
+    if (cheer) {
+      cheer.hidden = !completed && !(total > 0 && read === total);
+      cheer.textContent = `${read} of ${total} read${completed && read < total ? `. ${total - read} unread` : ''}`;
+    }
     nodes.wrapup.hidden = !completed && !(total > 0 && read === total)
       && history.known && !history.writeUnavailable && !history.lastError;
     nodes.wrapup.classList.toggle('is-completed', completed);
-    nodes.wrapupHeading.textContent = completed ? 'Reading List completed' : 'Wrap up this Reading List';
+    nodes.wrapupHeading.textContent = completed ? 'List completed' : total && read === total ? 'All comics read' : 'List completion';
     nodes.status.textContent = !history.known ? history.lastError || 'Completion history is unavailable.'
       : history.writeUnavailable || history.lastError || '';
     nodes.status.hidden = !nodes.status.textContent;
-    nodes.complete.hidden = completed;
+    nodes.complete.hidden = completed || (focused && read < total);
     nodes.reopen.hidden = !completed;
     nodes.ratings.hidden = !completed;
     nodes.feedbackGuide.hidden = !completed;
-    placeComplete({ read, total, queued });
+    placeComplete(!focused && read < total && scoped.queued === 0);
     // #858, #864: the pressed command keeps keyboard focus while its save is in flight. Disabling it
     // did not: measured in Edge 155, a focused button disabled across a rendered frame sends focus to
     // the page for good, and the save spans frames whenever the history lock is not granted at once.
@@ -617,8 +619,8 @@ export function createCompletionView({
     nodes.icons.replaceChildren(createIcon('thumb-up', 'gi'));
     nodes.downIcons.replaceChildren(createIcon('thumb-down', 'gi'));
     nodes.listActions.prepend(nodes.complete);
-    cheer = el('p', { id: 'list-wrap-up-cheer', class: 'wrapup-cheer', hidden: true, text: 'All read!' });
-    nodes.wrapup.prepend(cheer);
+    cheer = el('p', { id: 'list-wrap-up-cheer', class: 'wrapup-cheer', hidden: true });
+    nodes.wrapup.insertBefore(cheer, nodes.status);
     nodes.readBody.prepend(nodes.wrapup);
     (nodes.backupHistory || nodes.dataSafety).append(nodes.historyControls);
     nodes.complete.addEventListener('click', () => { void change('complete', null, nodes.complete); });

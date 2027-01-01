@@ -183,7 +183,7 @@
                   </div>
                   <div id="home-updates-content"></div>
                   <p id="home-updates-status" role="status" aria-live="polite" hidden></p>
-                  <button id="home-updates-retry" class="btn btn-g" type="button" hidden>Retry catalog</button>
+                  <button id="home-updates-retry" class="btn btn-g" type="button" hidden>Try loading list names again</button>
                 </section>
               </details>
             </div>
@@ -237,7 +237,7 @@
                     <div class="chero-primary-actions">
                       <button type="button" class="btn" id="btn-chero-read">Open in Marvel app</button><button type="button" class="btn btn-g" id="btn-chero-done">Mark read</button>
                     </div>
-                    <a href="#/read" class="btn btn-g" id="btn-chero-open">Open the list</a>
+                    <a href="#/read" class="btn btn-g" id="btn-chero-open">Open list</a>
                     <button type="button" class="btn btn-g" id="btn-chero-deferred" hidden>See skipped comics</button>
                   </div>
                 </div>
@@ -246,7 +246,7 @@
 
             <!-- State B only: everything already in the library, with progress. -->
             <section class="sec" id="home-yours" hidden aria-labelledby="yours-h">
-              <div class="sec-h"><h2 id="yours-h">Your Reading Lists</h2></div>
+              <div class="sec-h"><h2 id="yours-h">Your Reading Lists</h2><a href="#/library" data-view="library">View library</a></div>
               <ul class="yours" id="home-yours-list"></ul>
             </section>
 
@@ -297,12 +297,12 @@
                 </div>
               </div>
               <div id="guide-start-result">
-                <p id="guide-start-hint" class="rail-hint">Answer a question above to see where to start.</p>
-                <p id="guide-start-starters" hidden><a href="#/genres" class="btn primary" data-view="genres" data-guide-starters>Explore the ten starter picks</a></p>
+                <p id="guide-start-hint" class="rail-hint">Choose either answer to get a suggestion.</p>
+                <p id="guide-start-starters" hidden><a href="#/genres" class="btn primary" data-view="genres" data-guide-starters>See 10 starter picks</a></p>
                 <p id="guide-start-timeline" hidden><a href="#/catalog" class="btn primary" data-view="catalog">Start the Modern Timeline</a></p>
                 <div id="guide-start-match" class="catalog-grid publishing-grid" hidden></div>
                 <div id="guide-start-optional" hidden>
-                  <p>Want the big picture first?</p>
+                  <p>Optional background</p>
                   <div id="guide-start-optional-cards" class="catalog-grid publishing-grid"></div>
                 </div>
               </div>
@@ -353,6 +353,7 @@
               <div class="head-left">
                 <h1 id="order-name">Recap Page</h1>
                 <div class="sub" id="order-sub">Curated Reading Lists, tracked locally.</div>
+                <button type="button" class="btn btn-g event-focus" id="main-event-only" aria-pressed="false" hidden>Main event only</button>
                 <!-- Outside About, so the way to the list's own website survives a closed disclosure. -->
                 <div class="list-visit" id="order-visit" hidden></div>
                 <!-- Only lists whose source publishes both orders over the same comics show this. -->
@@ -371,7 +372,7 @@
                 </div>
                 <!-- The order's own blurb. It used to be welded onto the end of the subtitle above,
                      which is a line with room for a fact and not for three sentences. -->
-                <details class="setting-more order-desc" id="order-desc" open hidden>
+                <details class="setting-more order-desc" id="order-desc" hidden>
                   <summary>About this list</summary>
                   <p class="rail-hint" id="order-desc-text"></p>
                   <p class="rail-hint" id="order-book-note" hidden></p>
@@ -475,15 +476,13 @@
 
               <section id="reading-empty" class="empty-state" hidden aria-labelledby="reading-empty-h">
                 <h2 id="reading-empty-h">No comics yet</h2>
-                <p>Comics you add to this Reading List will show here.</p>
                 <a href="#/add" class="btn" id="btn-empty-add" data-view="add">Search for comics</a>
               </section>
 
               <div id="all-read" class="empty-state" hidden>
                 <div class="empty-glyph" aria-hidden="true">✓</div>
-                <h2 id="all-read-h" tabindex="-1">Every comic marked read</h2>
-                <p>Every comic in this list is marked read.</p>
-                <a href="#/browse" class="btn" data-view="home" data-at="categories">Browse Reading Lists</a>
+                <h2 id="all-read-h" tabindex="-1">Main event complete</h2>
+                <button type="button" class="btn" id="show-tie-ins">Show tie-ins</button>
               </div>
 
               <section id="all-deferred" class="empty-state" hidden aria-labelledby="all-deferred-h">
@@ -519,7 +518,7 @@
                       <button type="button" class="quiet" id="btn-rename-list">Rename</button>
                       <button type="button" class="quiet" id="btn-list-note">Note</button>
                       <button type="button" class="quiet" id="btn-duplicate-list">Duplicate</button>
-                      <button type="button" class="quiet" id="list-revision-check">Compare with the latest published order</button>
+                      <button type="button" class="quiet" id="list-revision-check">Compare published order</button>
                       <button type="button" class="quiet" id="list-offline-action" hidden>Make published order available offline</button>
                       <button type="button" class="quiet" id="btn-mark-all-read">Mark all read</button>
                       <details id="list-export">
@@ -562,7 +561,7 @@
               <section class="sec" id="shelf-sec" aria-labelledby="shelf-h">
                 <div class="sec-h">
                   <h2 id="shelf-h">Coming up</h2>
-                  <span id="shelf-note">4 comics</span>
+                  <span id="shelf-note" class="visually-hidden"></span>
                 </div>
                 <ol class="shelf" id="shelf"></ol>
               </section>
@@ -673,12 +672,12 @@
 
             <section class="sec" id="library-yours" aria-labelledby="library-yours-h">
               <div class="sec-h"><h2 id="library-yours-h">Your Reading Lists</h2></div>
+              <details class="field-disclosure action-disclosure"><summary>Library summary</summary><p class="sec-note"></p></details>
               <ul class="yours" id="library-yours-list"></ul>
             </section>
 
             <section class="empty-state" id="library-empty" hidden>
               <h2>No Reading Lists yet</h2>
-              <p>Reading Lists you add will show here.</p>
               <a href="#/browse" class="btn primary" data-view="home" data-at="categories">Browse Reading Lists</a>
               <p class="empty-state-guide"><a href="#/new-to-comics" class="home-guide-link" data-view="new-to-comics">New to comics? Start here</a></p>
             </section>
@@ -765,7 +764,7 @@
           <!-- ---------------------------------------- ratings browser -->
           <section id="view-library-rated" class="view view-wide" hidden aria-labelledby="library-rated-h">
             <div class="head"><div class="head-left"><h1 id="library-rated-h">Your ratings</h1></div></div>
-            <p class="rail-hint" id="library-rated-help">Every comic you have rated, from any list. A Character guide match means the comic is in a reading guide tagged with that character, not that the character appears in it.</p>
+            <p class="rail-hint" id="library-rated-help">Your ratings across all lists. A guide match does not guarantee the character appears in the comic.</p>
             <form class="rated-controls" id="library-rated-form" aria-describedby="library-rated-help" novalidate>
               <div class="rated-field">
                 <label for="rated-min">Minimum rating</label>
@@ -918,7 +917,7 @@
               </details>
             </div>
             <form id="form-catalog-search" class="stack" role="search">
-              <label for="catalog-q">Search the catalog by title or character</label>
+              <label for="catalog-q">Search by title or character</label>
               <div class="field-row">
                 <input type="search" id="catalog-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
               </div>
@@ -969,7 +968,7 @@
             </div>
             <div id="spotlights-report" class="report"></div>
             <form id="form-spotlights-search" class="stack" role="search" hidden>
-              <label for="spotlights-q">Search the catalog by title or character</label>
+              <label for="spotlights-q">Search by title or character</label>
               <div class="field-row">
                 <input type="search" id="spotlights-q" placeholder="e.g. Secret Wars, Black Panther" autocomplete="off" />
               </div>
@@ -986,7 +985,7 @@
             <div class="head"><div class="head-left"><h1 id="young-readers-h">Young readers</h1></div></div>
             <div id="young-readers-report" class="report"></div>
             <form id="form-young-readers-search" class="stack" role="search" hidden>
-              <label for="young-readers-q">Search the catalog by title or character</label>
+              <label for="young-readers-q">Search by title or character</label>
               <div class="field-row">
                 <input type="search" id="young-readers-q" placeholder="e.g. Spidey, Squirrel Girl" autocomplete="off" />
               </div>
@@ -1003,14 +1002,14 @@
             <div class="head"><div class="head-left"><h1 id="add-h">Search</h1></div></div>
 
             <section class="card card-static addpri add-page search-page" data-scope="top">
-              <p id="search-help" class="visually-hidden">Select comics, then create a Reading List or choose one to add to. Searching changes no saved lists.</p>
+              <p id="search-help" class="visually-hidden">Choose a list or create one. Nothing changes until you save.</p>
               <form id="form-search" class="stack">
                 <label for="search-q">Search Reading Lists, universes, series, creators and comics</label>
                 <div class="field-row">
                   <input type="search" id="search-q" name="issue-query" placeholder="e.g. Avengers…" autocomplete="off" aria-describedby="search-hint search-help" />
-                  <button type="submit" class="btn btn-g btn-icon has-tooltip" data-tooltip="Select comics, then create a Reading List or choose one to add to. Searching changes no saved lists." aria-label="Look up comics" aria-describedby="search-help"><svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#search"/></svg></button>
+                  <button type="submit" class="btn btn-g btn-icon has-tooltip" data-tooltip="Choose a list or create one. Nothing changes until you save." aria-label="Look up comics" aria-describedby="search-help"><svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#search"/></svg></button>
                 </div>
-                <p id="search-hint" class="rail-hint">Lists, universes, series and creators match as you type. Press Enter to look up comics online.</p>
+                <p id="search-hint" class="rail-hint">Type to find lists, universes, series and creators. Press Enter to search comics online.</p>
               </form>
               <!--
                 A "Show results for" dropdown, filled by the Search view, replaced the pressed-state
@@ -1101,12 +1100,12 @@
           <section id="view-add-series" class="view" hidden aria-labelledby="add-series-h">
             <div class="head"><div class="head-left"><h1 id="add-series-h">Find a series</h1></div></div>
             <section class="card card-static addpri add-page" id="sec-series">
-                <p id="series-help" class="visually-hidden">Select comics, then create a Reading List or choose one to add to. Searching changes no saved lists.</p>
+                <p id="series-help" class="visually-hidden">Choose a list or create one. Nothing changes until you save.</p>
                 <form id="form-series" class="stack">
                   <label for="series-q">Find a series</label>
                   <div class="field-row">
                     <input type="search" id="series-q" name="series-query" placeholder="e.g. New Avengers (2013)…" autocomplete="off" aria-describedby="series-help" />
-                    <button type="submit" class="btn btn-g btn-icon has-tooltip" data-tooltip="Select comics, then create a Reading List or choose one to add to. Searching changes no saved lists." aria-label="Find a series" aria-describedby="series-help"><svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#search"/></svg></button>
+                    <button type="submit" class="btn btn-g btn-icon has-tooltip" data-tooltip="Choose a list or create one. Nothing changes until you save." aria-label="Find a series" aria-describedby="series-help"><svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#search"/></svg></button>
                   </div>
                 </form>
                 <div id="series-results" class="results"></div>
@@ -1116,12 +1115,12 @@
           <section id="view-add-creator" class="view" hidden aria-labelledby="add-creator-h">
             <div class="head"><div class="head-left"><h1 id="add-creator-h">Browse a creator</h1></div></div>
             <section class="card card-static addpri add-page" id="sec-creator">
-                <p id="creator-help" class="visually-hidden">Select comics, then create a Reading List or choose one to add to. Searching changes no saved lists.</p>
+                <p id="creator-help" class="visually-hidden">Choose a list or create one. Nothing changes until you save.</p>
                 <form id="form-creator" class="stack">
                   <label for="creator-q">Find a creator</label>
                   <div class="field-row">
                     <input type="search" id="creator-q" name="creator-query" placeholder="e.g. Brubaker…" autocomplete="off" aria-describedby="creator-help" />
-                    <button type="submit" class="btn btn-g btn-icon has-tooltip" data-tooltip="Select comics, then create a Reading List or choose one to add to. Searching changes no saved lists." aria-label="Find a creator" aria-describedby="creator-help"><svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#search"/></svg></button>
+                    <button type="submit" class="btn btn-g btn-icon has-tooltip" data-tooltip="Choose a list or create one. Nothing changes until you save." aria-label="Find a creator" aria-describedby="creator-help"><svg class="gi" aria-hidden="true" focusable="false"><use href="./icons/ui.svg#search"/></svg></button>
                   </div>
                 </form>
                 <div id="creator-results" class="results"></div>
@@ -1131,13 +1130,12 @@
           <section id="view-add-import" class="view" hidden aria-labelledby="add-import-h">
             <div class="head"><div class="head-left"><h1 id="add-import-h">Import a Reading List</h1></div></div>
             <section class="card card-static addpri add-page" id="sec-import">
-                <p class="add-destination add-target"></p>
-                <p id="import-disclosure" class="rail-hint">Recap Page reads the file on this device. Complete and cloud backups include it and any unfinished import.</p>
+                <p id="import-disclosure" class="rail-hint">Read on this device. Complete backups include the file and unfinished import. <span id="import-cloud-note" hidden>Cloud backups include them too.</span></p>
                 <div class="field-row">
                   <button type="button" class="btn btn-g" id="btn-import-cbl">Choose a .cbl file</button>
                   <input type="file" id="import-cbl-file" accept=".cbl" class="visually-hidden" tabindex="-1" aria-hidden="true" />
                 </div>
-                <p class="rail-hint">Or paste your reading list below.</p>
+                <p class="rail-hint">Or paste your list below. A .cbl file always creates a new list.</p>
                 <div class="import-guide" aria-labelledby="import-guide-h">
                   <h2 id="import-guide-h">Markdown checklist</h2>
                   <pre tabindex="0" aria-labelledby="import-guide-h"><code>- [ ] [Secret Wars (2015) #1](https://www.marvel.com/comics/issue/49201/)
@@ -1147,10 +1145,14 @@
                 <form id="form-import" class="stack">
                   <label for="import-text">Reading List</label>
                   <textarea id="import-text" rows="8" spellcheck="false" aria-describedby="import-report"></textarea>
-                  <div class="field-row">
-                    <button type="submit" class="btn">Import</button>
-                    <label class="checkbox"><input type="checkbox" id="import-new-list" checked /> Into a new list</label>
-                  </div>
+                  <fieldset id="import-target">
+                    <legend>Add to</legend>
+                    <div class="field-row">
+                      <label class="checkbox"><input type="radio" name="import-list" id="import-new-list" checked /> New list</label>
+                      <span id="import-existing" hidden><label class="checkbox"><input type="radio" name="import-list" /><span id="import-existing-name"></span></label></span>
+                    </div>
+                  </fieldset>
+                  <button type="submit" class="btn" id="import-submit">Import</button>
                 </form>
                 <div id="import-report" class="results" tabindex="-1"></div>
             </section>
@@ -1161,7 +1163,7 @@
             <section class="card card-static addpri add-page" id="sec-manual">
                 <p class="add-destination add-target"></p>
                 <p class="rail-hint">
-                  For comics missing from search, including post-2025 releases.
+                  Search ends in 2025. Add newer or missing comics here.
                 </p>
                 <form id="form-manual" class="stack">
                   <label for="manual-title">Title</label>
@@ -1198,9 +1200,14 @@
               <div class="sub"><span data-cloud-copy="off">Your reading progress lives in this browser, at this exact address, and is never sent anywhere.</span><span data-cloud-copy="on" hidden>Your reading progress lives in this browser, at this exact address, and is sent only to your own OneDrive, if you turn on cloud backup below.</span></div>
             </div></div>
 
+            <div class="field-row" role="group" aria-label="Jump to settings">
+              <button type="button" class="btn btn-g" data-settings-jump="other-backups">Other backups</button>
+              <button type="button" class="btn btn-g" data-settings-jump="preferences">Preferences</button>
+              <button type="button" class="btn btn-g" data-settings-jump="connection">Connection</button>
+            </div>
             <section class="setgroup">
-              <h2>Data safety</h2>
-              <p class="rail-hint setgroup-note" id="transfer-summary"><strong>Moving to another device:</strong> download a complete backup and restore it there. The reading data, completion history and import draft backups below each hold one kind of data, without settings.</p>
+              <h2>Backups</h2>
+              <p class="rail-hint setgroup-note" id="transfer-summary">Moving devices? Download a complete backup and restore it on the new device.</p>
               <div class="card card-static addpri" id="complete-backup">
                 <h3>Complete backup</h3>
                 <div class="field-row">
@@ -1216,11 +1223,11 @@
                 <section id="complete-restore-recovery" aria-labelledby="complete-restore-recovery-h" hidden>
                   <h4 id="complete-restore-recovery-h">Complete restore needs a choice</h4>
                   <p class="rail-hint" id="complete-restore-recovery-status"></p>
-                  <div class="field-row">
-                    <button type="button" id="btn-complete-prior-copy" class="btn btn-g">Download exact prior copy</button>
+                  <div class="stack">
+                    <button type="button" id="btn-complete-prior-copy" class="btn btn-g">Download data from before the restore</button>
                     <button type="button" id="btn-complete-finish" class="btn btn-g">Finish restore</button>
                     <button type="button" id="btn-complete-restore-prior" class="btn btn-g">Restore prior data</button>
-                    <button type="button" id="btn-complete-keep" class="btn btn-g">Keep the data that is here now</button>
+                    <button type="button" id="btn-complete-keep" class="btn btn-g">Keep current data</button>
                   </div>
                 </section>
                 <details class="setting-more">
@@ -1246,28 +1253,36 @@
                 </div>
                 <label class="checkbox setting-ctl" id="cloud-auto" hidden><input type="checkbox" id="opt-cloud-auto" /> Back up this browser automatically</label>
                 <div id="cloud-sync-review" hidden></div>
-                <div class="field-row" id="cloud-sync-actions" hidden>
-                  <button type="button" class="btn btn-g" id="btn-cloud-sync-check" hidden>Check now</button>
-                  <button type="button" class="btn btn-g" id="btn-cloud-sync-override" hidden>Back up this device anyway</button>
-                  <button type="button" class="btn btn-g" id="btn-cloud-sync-back" hidden>Go back to what was on this device before</button>
-                  <button type="button" class="btn btn-g" id="btn-cloud-sync-discard" hidden>Continue without Go back</button>
+                <div id="cloud-sync-actions" hidden>
+                  <div class="stack">
+                    <button type="button" class="btn btn-g" id="btn-cloud-sync-check" hidden>Check now</button>
+                    <button type="button" class="btn btn-g" id="btn-cloud-sync-override" hidden>Back up this device anyway</button>
+                    <button type="button" class="btn btn-g" id="btn-cloud-sync-back" hidden>Restore earlier progress</button>
+                    <button type="button" class="btn btn-g" id="btn-cloud-sync-discard" hidden>Continue without Go back</button>
+                  </div>
                 </div>
                 <details class="setting-more" id="cloud-discovery" hidden>
                   <summary id="cloud-discovery-summary">Backups in this OneDrive</summary>
                   <div id="cloud-discovery-list"></div>
                 </details>
-                <div class="field-row" id="cloud-backup-actions">
-                  <button type="button" id="btn-cloud-delete" class="btn btn-g" hidden>Delete this device's cloud backups</button>
-                  <button type="button" id="btn-cloud-disconnect" class="btn btn-g" hidden>Disconnect</button>
+                <div id="cloud-backup-actions">
+                  <div class="stack">
+                    <button type="button" id="btn-cloud-delete" class="btn btn-g" hidden>Delete this device's cloud backups</button>
+                    <button type="button" id="btn-cloud-disconnect" class="btn btn-g" hidden>Disconnect</button>
+                  </div>
                 </div>
                 <div id="cloud-backup-report" class="results" tabindex="-1"></div>
                 <details class="setting-more">
                   <summary>About cloud backup</summary>
                   <p class="rail-hint">A backup is made shortly after you make changes, and when you leave Recap Page. The two newest from this browser are kept, and older ones go to OneDrive's recycle bin. Restoring one replaces everything it holds.</p>
-                  <p class="rail-hint" id="cloud-sync-about" hidden>When automatic backup is on, the app checks other devices for different progress. Before loading it, the app keeps a separate cloud copy of this device's progress. It aims to keep the newest three recorded copies for this connection; older or unconfirmed copies may remain. Go back to what was on this device before offers the most recently kept copy.</p>
+                  <p class="rail-hint" id="cloud-sync-about" hidden>When automatic backup is on, the app checks other devices for different progress. Before loading it, the app keeps a separate cloud copy of this device's progress. It aims to keep the newest three recorded copies for this connection; older or unconfirmed copies may remain. Restore earlier progress offers the most recently kept copy.</p>
                   <p class="rail-hint" id="cloud-backup-privacy">Backups go to Recap Page's own folder in your OneDrive, the only part of it the app can reach. Recap Page does not encrypt them, so they are as private as anything else you keep there, and Recap Page's developer has no access to them. Disconnecting stops cloud backup in every browser profile on this Windows account; backups already in OneDrive stay until you delete them here or in OneDrive.</p>
                 </details>
               </div>
+            </section>
+            <section class="setgroup">
+              <h2 id="other-backups" tabindex="-1">Other backups</h2>
+              <p class="rail-hint setgroup-note">Each saves one part, without settings.</p>
               <div class="card card-static addpri">
                 <h3>Reading data</h3>
                 <div class="field-row">
@@ -1277,24 +1292,26 @@
                 <p class="rail-hint" id="restore-file-hint">Restoring replaces all reading data after confirmation and keeps a saved copy of what it replaces.</p>
                 <div class="field-row">
                   <input type="file" id="restore-file" accept="application/json,.json" aria-describedby="restore-file-hint restore-report" />
+                </div>
+                <div id="restore-report" class="results" tabindex="-1"></div>
+                <p id="restore-copy-summary" class="rail-hint" hidden></p>
+                <div class="field-row">
                   <button type="button" id="btn-undo-restore" class="btn btn-g" aria-describedby="restore-copy-summary" hidden>Undo last restore</button>
                   <button type="button" id="btn-export-restore-copy" class="btn btn-g" hidden>Download saved reading-data copy</button>
                 </div>
-                <p id="restore-copy-summary" class="rail-hint"></p>
-                <div id="restore-report" class="results" tabindex="-1"></div>
                 <details class="setting-more">
                   <summary>About reading-data backups</summary>
                   <p class="rail-hint" id="backup-contents"></p>
                   <p class="rail-hint">Undo is offered once, until you reload; after that, download the saved copy instead. Restoring leaves completion and enjoyment history unchanged.</p>
                 </details>
                 <details class="field-disclosure action-disclosure" id="backup-export-options">
-                  <summary>Checklist and sharing options</summary>
+                  <summary>Share a list or export a checklist</summary>
                   <div class="stack">
                     <div class="field-row">
                       <button type="button" id="btn-export-md-2" class="btn btn-g">Export personal checklist</button>
                       <button type="button" id="btn-export-order-2" class="btn btn-g" aria-describedby="export-order-hint">Export order only</button>
                     </div>
-                    <p class="rail-hint" id="export-order-hint">The order-only export leaves out notes, summaries and progress. The personal checklist includes notes and read marks, but notes do not import back.</p>
+                    <p class="rail-hint" id="export-order-hint">Order only leaves out notes, summaries and progress. A personal checklist includes read marks by default. Notes are optional and don’t import back.</p>
                   </div>
                 </details>
               </div>
@@ -1311,17 +1328,15 @@
                   <input type="file" id="restore-draft" accept="application/json,.json" aria-describedby="draft-transfer-report" />
                 </div>
                 <div id="draft-transfer-report" class="results" tabindex="-1"></div>
+                <a href="#/add-import" data-view="add-import" class="btn btn-g" id="resume-restored-draft" hidden>Resume saved import</a>
                 <details class="setting-more">
                   <summary>About import-draft backups</summary>
                   <p class="rail-hint">It holds your pasted lists and chosen matches, and never expires. Only this backup and a complete backup include it. Restoring reading data keeps the draft, but you review it before adding more comics.</p>
                 </details>
               </div>
 
-              <div class="card card-static setting">
-                <h3>Copies kept after a failed read</h3>
-                <p class="rail-hint setting-desc">
-                  Recovery copies appear here only when saved data cannot be read.
-                </p>
+              <div class="card card-static" id="recovery-copies" hidden>
+                <h3>Recovery copies</h3>
                 <details class="setting-more">
                   <summary>Where these copies live</summary>
                   <p class="rail-hint">
@@ -1329,18 +1344,15 @@
                   </p>
                 </details>
                 <div id="salvage-list"></div>
-                <div id="salvage-report" class="results"></div>
               </div>
+              <div id="salvage-report" class="results" tabindex="-1"></div>
             </section>
 
             <section class="setgroup">
-              <h2>Personalization</h2>
+              <h2 id="preferences" tabindex="-1">Preferences</h2>
               <div class="card card-static setting">
                 <h3>Reading shortcut</h3>
-                <label class="checkbox setting-ctl"><input type="checkbox" id="opt-reading-shortcut" aria-describedby="reading-shortcut-help reading-shortcut-storage-help" /> Enable D to mark as read and continue</label>
-                <p id="reading-shortcut-help" class="rail-hint setting-desc">
-                  Turn this off to avoid marking a comic read by pressing D.
-                </p>
+                <label class="checkbox setting-ctl"><input type="checkbox" id="opt-reading-shortcut" aria-describedby="reading-shortcut-storage-help" /> Press D to mark read and continue</label>
                 <details class="setting-more">
                   <summary>About this preference</summary>
                   <p class="rail-hint" id="reading-shortcut-storage-help">You can still select Mark read. Only a complete backup includes this choice.</p>
@@ -1372,7 +1384,7 @@
                   <option value="light">Light</option>
                 </select>
                 <details class="setting-more">
-                  <summary>What the choice affects</summary>
+                  <summary>About themes</summary>
                   <p class="rail-hint">
                     <span data-cloud-copy="off">The choice is stored in this browser alongside your other
                     settings and is never sent anywhere.</span><span data-cloud-copy="on" hidden>The choice
@@ -1385,7 +1397,7 @@
             </section>
 
             <section class="setgroup">
-              <h2>Connectivity</h2>
+              <h2 id="connection" tabindex="-1">Connection</h2>
               <div class="card card-static setting" id="pwa-install" hidden>
                 <h3>App window</h3>
                 <p class="rail-hint setting-desc" id="pwa-install-help">Open Recap Page in its own window, using this browser's saved progress.</p>
@@ -1408,9 +1420,10 @@
                 <details class="setting-more">
                   <summary>If the connection needs attention</summary>
                   <p id="local-connection-help" class="rail-hint">
-                    Leave this window open. If you installed Recap Page from the Microsoft Store, choose
-                    Reconnect. Otherwise start Recap Page from the copy you downloaded, then return here
-                    and check again. A browser-installed app cannot start the downloaded copy itself.
+                    Keep this window open.<br />
+                    Microsoft Store: Choose Reconnect.<br />
+                    Downloaded copy: Start Recap Page, then choose Check connection here.
+                    A browser-installed app cannot start the downloaded copy itself.
                   </p>
                 </details>
                 <div id="local-connection-report" class="results"></div>
@@ -1431,9 +1444,9 @@
                       <button type="submit" class="btn btn-g">Save address</button>
                     </form>
                     <details class="setting-more">
-                      <summary>Why this can be changed</summary>
+                      <summary>About the search address</summary>
                       <p class="rail-hint">
-                        If this free comic search goes away, point the app at your own copy.
+                        You can use your own comic search service.
                       </p>
                     </details>
                   </div>
@@ -1446,7 +1459,7 @@
                 <button type="button" id="btn-clear-cache" class="btn btn-g setting-ctl setting-action">Clear saved comic details</button>
                 <details class="setting-more">
                   <summary>What clearing removes</summary>
-                  <p class="rail-hint">Clearing the cache never touches your lists or reading progress.</p>
+                  <p class="rail-hint">Clearing details keeps your lists and progress.</p>
                 </details>
                 <div id="cache-report" class="results"></div>
               </div>
@@ -1458,7 +1471,7 @@
                 <summary><h2>Danger zone</h2></summary>
                 <div class="setting">
                   <p class="rail-hint setting-desc" id="erase-contents"></p>
-                  <button type="button" id="btn-wipe" class="btn btn-danger setting-ctl setting-action">Erase all local data</button>
+                  <button type="button" id="btn-wipe" class="btn btn-danger setting-ctl setting-action">Erase local reading data</button>
                 </div>
               </details>
             </div>
@@ -1472,7 +1485,7 @@
               <div class="about-lockup">
                 <img class="about-icon" src="./icons/icon.svg" alt="" aria-hidden="true" width="72" height="72" />
                 <img class="about-wm about-wm--light" src="./icons/wordmark.svg" alt="" aria-hidden="true" width="1000" height="168" /><img class="about-wm about-wm--dark" src="./icons/wordmark-dark.svg" alt="" aria-hidden="true" width="1000" height="168" />
-                <p class="about-mission">Our mission is to make Marvel reading orders easier to follow, so you can keep your place and enjoy the story.</p>
+                <p class="about-mission">Follow Marvel Reading Lists and keep your place.</p>
                 <p class="about-home">
                   <a id="about-home-link" href="https://raymond-nassar.github.io/recap-page/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Visit the Recap Page website (opens in your browser)</a>
                 </p>
@@ -1551,7 +1564,7 @@
                 <a href="https://raymond-nassar.github.io/recap-page/privacy.html" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Privacy policy (opens in your browser)</a>
               </p>
               <details class="setting-more">
-                <summary>What leaves this machine, request by request</summary>
+                <summary>What this device sends</summary>
                 <p class="rail-hint">
                   What does leave this machine is the ordinary business of fetching what is on
                   screen. Opening the app checks that the comic search service above is working.
@@ -1633,16 +1646,21 @@
             <a href="#/data" id="completed-data" class="btn btn-g" data-view="data" hidden>Backup &amp; settings</a>
           </section>
           <section id="list-wrap-up" class="completion-wrapup card card-static" hidden aria-labelledby="list-wrap-up-h">
-            <h2 id="list-wrap-up-h" tabindex="-1">Wrap up this Reading List</h2>
+            <h2 id="list-wrap-up-h" tabindex="-1">List completion</h2>
             <p id="list-completion-status" class="rail-hint" hidden></p>
+            <fieldset id="list-enjoyment" class="completion-enjoyment" hidden>
+              <legend>Did you enjoy this list?</legend>
+              <button type="button" id="btn-enjoyed-list" class="btn btn-g btn-icon has-tooltip" data-tooltip="Enjoyed" aria-label="Enjoyed" aria-pressed="false"><span id="enjoyed-list-content"></span><span class="enjoyment-label">Enjoyed</span></button>
+              <button type="button" id="btn-disliked-list" class="btn btn-g btn-icon has-tooltip" data-tooltip="Did not enjoy" aria-label="Did not enjoy" aria-pressed="false"><span id="disliked-list-content"></span><span class="enjoyment-label">Did not enjoy</span></button>
+            </fieldset>
             <section id="list-recommendations" class="completion-recommendations" hidden aria-labelledby="list-recommendations-h">
               <h3 id="list-recommendations-h">Start reading</h3>
               <p id="list-recommendation-status" class="rail-hint" role="status"></p>
               <ul id="list-suggestions" class="recommendation-grid"></ul>
-              <div class="cta"><button type="button" id="btn-retry-recommendations" class="btn btn-g" hidden>Try suggestions again</button><a href="#/browse" id="btn-recommendation-browse" class="quiet">Browse Reading Lists</a></div>
+              <div class="cta"><button type="button" id="btn-retry-recommendations" class="btn btn-g" hidden>Try again</button><a href="#/browse" id="btn-recommendation-browse" class="quiet">Browse Reading Lists</a></div>
             </section>
             <section id="list-similar" class="completion-recommendations" hidden aria-labelledby="list-similar-h">
-              <h3 id="list-similar-h">If you liked this</h3>
+              <h3 id="list-similar-h">More like this</h3>
               <ul id="list-similar-suggestions" class="recommendation-grid"></ul>
             </section>
             <p id="list-timeline-back" class="completion-back" hidden><a href="#/catalog" id="btn-back-to-timeline" class="btn btn-g">Back to the Timeline</a></p>
@@ -1657,11 +1675,6 @@
                 </div>
               </details>
             </div>
-            <fieldset id="list-enjoyment" class="completion-enjoyment" hidden>
-              <legend class="visually-hidden">Enjoyment</legend>
-              <button type="button" id="btn-enjoyed-list" class="btn btn-g btn-icon has-tooltip" data-tooltip="Enjoyed" aria-label="Enjoyed" aria-pressed="false"><span id="enjoyed-list-content"></span><span class="enjoyment-label">Enjoyed</span></button>
-              <button type="button" id="btn-disliked-list" class="btn btn-g btn-icon has-tooltip" data-tooltip="Did not enjoy" aria-label="Did not enjoy" aria-pressed="false"><span id="disliked-list-content"></span><span class="enjoyment-label">Did not enjoy</span></button>
-            </fieldset>
           </section>
           <section id="completion-history-controls" class="card card-static" aria-labelledby="completion-history-h">
             <h3 id="completion-history-h">Completion history</h3>
@@ -1708,10 +1721,10 @@
         <button type="button" class="quiet" id="preview-close">Close</button>
       </div>
       <p class="result-meta" id="preview-meta"></p>
+      <p class="rail-hint preview-desc" id="preview-desc"></p>
       <div class="list-visit" id="preview-visit"></div>
-      <details class="setting-more order-desc" id="preview-about" open>
+      <details class="setting-more order-desc" id="preview-about">
         <summary>About this list</summary>
-        <p class="rail-hint" id="preview-desc"></p>
         <div id="preview-source"></div>
       </details>
       <!-- Where a story can be read more than one way, the choice between its paths lives here
@@ -1822,7 +1835,7 @@
           <span aria-hidden="true">/ 5</span>
           <button type="button" class="btn btn-g" id="issue-rating-increase" aria-label="Increase by half a star">+</button>
         </div>
-        <p class="rating-hint" id="issue-rating-hint">Choose a star, then fine-tune by half a star.</p>
+        <p class="rating-hint" id="issue-rating-hint">Choose 0.5 to 5 stars in half-star steps.</p>
         <p class="rating-privacy">Your rating only. It won't change reading progress.</p>
         <p id="issue-rating-error" class="report" role="status" aria-live="polite"></p>
         <div class="rating-footer dialog-foot">

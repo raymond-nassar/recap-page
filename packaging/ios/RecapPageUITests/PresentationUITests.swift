@@ -960,24 +960,20 @@ final class PresentationUITests: XCTestCase {
     });
     const fontContext = document.createElement('canvas').getContext('2d');
     if (!fontContext) throw new Error('Font geometry canvas unavailable');
-    const evidence = (key, selector, containerSelector, containerLabel, expectedLabel, directText = false) => {
+    const evidence = (key, selector, containerSelector, containerLabel, expectedLabel) => {
       const element = document.querySelector(selector);
       if (!element) return { key, selector, safe: false, visible: false,
         error: `Missing reviewed passive text: ${selector}` };
-      const textNode = directText ? [...element.childNodes].find((node) =>
-        node.nodeType === Node.TEXT_NODE && node.textContent.trim() === expectedLabel) : null;
-      if (directText && !textNode) return { key, selector, safe: false, visible: false,
-        error: `Missing reviewed direct text: ${expectedLabel}` };
       const ancestors = [];
       for (let node = element; node; node = node.parentElement) ancestors.push(describe(node));
       const range = document.createRange();
-      range.selectNodeContents(textNode || element);
-      const rect = textNode ? range.getBoundingClientRect() : element.getBoundingClientRect();
+      range.selectNodeContents(element);
+      const rect = element.getBoundingClientRect();
       const style = getComputedStyle(element);
       fontContext.font = [style.fontStyle, style.fontWeight, style.fontSize, style.fontFamily].join(' ');
-      const metrics = fontContext.measureText((textNode || element).textContent.trim());
+      const label = element.textContent.trim();
+      const metrics = fontContext.measureText(label);
       const interactiveAncestor = element.closest(interactiveSelector);
-      const label = (textNode || element).textContent.trim();
       const interactiveDescendant = element.querySelector(interactiveSelector);
       const safe = !interactiveAncestor && !interactiveDescendant && ancestors.every((node) =>
         node.tabindex === null && node.inlineHandlers.length === 0
@@ -1218,25 +1214,19 @@ final class PresentationUITests: XCTestCase {
           dom: await window.__recapPassiveGuard.domDigest(),
           viewportWidth: document.documentElement.clientWidth,
         } : { valid: false, error: 'Document-start passive guard missing' },
+        emptyProgressHidden: ['chero-count', 'chero-bar'].every(id => {
+          const node = document.getElementById(id);
+          return node?.hidden && !node.getClientRects().length;
+        }),
         cases: [
           evidence('sidebar-reading', '#sidebar #rail-reading', '#sidebar-nav', 'Main', 'Reading'),
           evidence('sidebar-app', '#sidebar-nav > .nav-foot > h2.rail-h', '#sidebar-nav', 'Main', 'App'),
-          evidence('home-read-count', '#home-continue #chero-count > b.glance-n',
-            '#home-continue', document.getElementById('chero-h').textContent.trim(), '0'),
-          evidence('home-count-total', '#home-continue #chero-count',
-            '#home-continue', document.getElementById('chero-h').textContent.trim(), 'of 0 comics', true),
-          evidence('home-count-word', '#home-continue #chero-count > .glance-end',
-            '#home-continue', document.getElementById('chero-h').textContent.trim(), 'read'),
           evidence('home-next-caption', '#home-continue #chero-next',
             '#home-continue', document.getElementById('chero-h').textContent.trim(),
-            'No comics in this Reading List yet. Open it to add comics.'),
-          evidence('home-lists-summary', '#home-yours > .sec-h > .sec-note',
-            '#home-yours', 'Your Reading Lists', '1 Reading List · 1 not started'),
-          evidence('library-lists-summary', '#library-yours > .sec-h > .sec-note',
-            '#library-yours', 'Your Reading Lists', '1 Reading List · 1 not started'),
+            'No comics yet.'),
           evidence('library-ratings-caption', '#library-rated-shelf-status',
             '#library-rated-shelf', 'Your top-rated comics',
-            'Comics you rate from their Comic details will appear here.'),
+            'Choose Rate this comic in Comic details.'),
           ...(breadcrumbLabel ? [
             evidence('current-breadcrumb', '.view:not([hidden]) > .breadcrumb [aria-current="page"]',
               '.breadcrumb', 'Breadcrumb', breadcrumbLabel),
@@ -1471,20 +1461,11 @@ final class PresentationUITests: XCTestCase {
             XCTAssertNil(item["error"], "the exact reviewed DOM node remains present: \(item)")
         }
         var accepted: [XCUIElement] = []
-        let homeCountKeys = ["home-read-count", "home-count-total", "home-count-word"]
-        var mergedHomeCount = false
-        if homeVisible && runsOnIOS27OrLater {
-            mergedHomeCount = try verifyMergedHomeCount(cases.filter {
-                homeCountKeys.contains($0["key"] as? String ?? "") && $0["visible"] as? Bool == true
-            }, in: app)
-        }
         for item in cases where item["visible"] as? Bool == true {
             let key = try XCTUnwrap(item["key"] as? String)
-            if mergedHomeCount && homeCountKeys.contains(key) { continue }
             XCTAssertTrue([
-                "sidebar-reading", "sidebar-app", "home-read-count", "home-count-total",
-                "home-count-word", "home-next-caption", "home-lists-summary",
-                "library-lists-summary", "library-ratings-caption", "current-breadcrumb",
+                "sidebar-reading", "sidebar-app", "home-next-caption",
+                "library-ratings-caption", "current-breadcrumb",
             ].contains(key), "only enumerated reviewed cases are tested")
             XCTAssertEqual(item["safe"] as? Bool, true, "the exact DOM node and ancestry remain passive: \(item)")
             let containerLabel = try XCTUnwrap(item["containerLabel"] as? String)
@@ -1511,46 +1492,11 @@ final class PresentationUITests: XCTestCase {
             accepted.append(element)
         }
         if homeVisible {
-            XCTAssertTrue(cases.contains { $0["key"] as? String == "home-read-count" && $0["visible"] as? Bool == true },
-                          "the deterministic Home count fixture exercises the accepted count case")
+            XCTAssertEqual(state["emptyProgressHidden"] as? Bool, true)
+            XCTAssertTrue(cases.contains { $0["key"] as? String == "home-next-caption" && $0["visible"] as? Bool == true },
+                          "the empty list shows its caption instead of progress")
         }
         return accepted
-    }
-
-    // iOS 26 exposed Home's count as three texts, "0", "of 0 comics" and "read"; iOS 27.2 exposes the
-    // one phrase "0 of 0 comics read" (run 47370971744, iPhone and iPad). The phrase is held to the
-    // same container and to a tap that changes nothing. It is not added to the accepted texts, so an
-    // audit finding on it still fails the audit. Returns false when the three separate texts are
-    // shown instead, so the caller checks them as before.
-    private func verifyMergedHomeCount(_ pieces: [[String: Any]], in app: XCUIApplication) throws -> Bool {
-        XCTAssertEqual(pieces.count, 3, "the three Home count pieces are visible in the DOM")
-        let labels = pieces.compactMap { $0["label"] as? String }
-        guard pieces.count == 3, labels.count == 3,
-              let containerLabel = pieces[0]["containerLabel"] as? String else { return false }
-        for piece in pieces {
-            XCTAssertEqual(piece["safe"] as? Bool, true, "the exact DOM node and ancestry remain passive: \(piece)")
-        }
-        let phrase = labels.joined(separator: " ")
-        let container = app.webViews.firstMatch.otherElements.matching(
-            NSPredicate(format: "label == %@ OR label == %@ OR label == %@",
-                        containerLabel, "\(containerLabel), navigation", "\(containerLabel), region"))
-            .containing(.staticText, identifier: phrase).firstMatch
-        guard container.waitForExistence(timeout: 30) else { return false }
-        let element = container.staticTexts.matching(NSPredicate(format: "label == %@", phrase)).firstMatch
-        XCTAssertTrue(element.waitForExistence(timeout: 30), "the Home count is one passive StaticText")
-        XCTAssertEqual(element.elementType, .staticText)
-        try revealPassiveAuditTarget(element, in: app)
-        XCTAssertTrue(container.frame.contains(element.frame), "the Home count stays within its named AX container")
-        let before = try freshPassiveState(of: app)
-        element.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
-        let after = try freshPassiveState(of: app)
-        XCTAssertEqual(after["view"] as? String, before["view"] as? String, "tapping the Home count stays on its view")
-        XCTAssertEqual(after["href"] as? String, before["href"] as? String, "tapping the Home count changes no route")
-        try record("t03-passive-home-count-phrase", [
-            "label": element.label, "nativeFrame": NSCoder.string(for: element.frame),
-            "pieces": labels, "route": [before["href"] ?? NSNull(), after["href"] ?? NSNull()],
-        ])
-        return true
     }
 
     private func freshPassiveState(of app: XCUIApplication) throws -> [String: Any] {
@@ -2316,13 +2262,13 @@ final class PresentationUITests: XCTestCase {
                 if category == .accessibilityExtraExtraExtraLarge {
                     let data = try XCTUnwrap(screens.first { $0["view"] as? String == "view-data" })
                     let headings = try XCTUnwrap(data["dataSectionHeadings"] as? [[String: Any]])
-                    let personalization = try XCTUnwrap(
-                        headings.first { $0["text"] as? String == "Personalization" })
-                    XCTAssertEqual(personalization["overflowWrap"] as? String, "anywhere")
+                    let preferences = try XCTUnwrap(
+                        headings.first { $0["text"] as? String == "Preferences" })
+                    XCTAssertEqual(preferences["overflowWrap"] as? String, "anywhere")
                     XCTAssertLessThanOrEqual(
-                        try XCTUnwrap(personalization["scrollWidth"] as? Int),
-                        try XCTUnwrap(personalization["clientWidth"] as? Int),
-                        "the Personalization heading wraps within its section")
+                        try XCTUnwrap(preferences["scrollWidth"] as? Int),
+                        try XCTUnwrap(preferences["clientWidth"] as? Int),
+                        "the Preferences heading wraps within its section")
                     let themeSelect = try XCTUnwrap(data["themeSelect"] as? [String: Any])
                     XCTAssertEqual(themeSelect["whiteSpace"] as? String, "normal")
                     XCTAssertLessThanOrEqual(
@@ -2868,8 +2814,11 @@ final class PresentationUITests: XCTestCase {
                     let region = app.webViews.firstMatch.otherElements.matching(
                         NSPredicate(format: "label == %@ OR label == %@",
                                     "iOS presentation fixture", "iOS presentation fixture, region"))
-                        .containing(.link, identifier: "Open the list: iOS presentation fixture").firstMatch
+                        .containing(.link, identifier: "Open list: iOS presentation fixture").firstMatch
                     XCTAssertTrue(region.exists)
+                    for label in ["0", "of 0 comics", "read", "0 of 0 comics read"] {
+                        XCTAssertFalse(region.staticTexts[label].exists, "empty progress stays out of the native tree")
+                    }
                     XCTAssertEqual(region.buttons.count, 0, "hidden Continue actions have no native Button nodes")
                 }
                 let skipTarget = try XCTUnwrap(screen["skipLink"] as? [String: Any])

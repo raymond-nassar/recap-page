@@ -786,20 +786,20 @@ function harness(overrides = {}) {
   };
 }
 
-test('About starts open on arrival, preserves collapse on redraw and resets on return or list switch', () => {
+test('About starts closed, preserves expansion on redraw and resets on return or list switch', () => {
   const h = harness();
   try {
     h.view.render();
-    assert.equal(h.nodes.orderDesc.open, true);
-    h.nodes.orderDesc.open = false;
-    h.view.render();
     assert.equal(h.nodes.orderDesc.open, false);
-    h.view.enterAbout();
+    h.nodes.orderDesc.open = true;
+    h.view.render();
     assert.equal(h.nodes.orderDesc.open, true);
-    h.nodes.orderDesc.open = false;
+    h.view.enterAbout();
+    assert.equal(h.nodes.orderDesc.open, false);
+    h.nodes.orderDesc.open = true;
     h.setActive('list-b');
     h.view.render();
-    assert.equal(h.nodes.orderDesc.open, true);
+    assert.equal(h.nodes.orderDesc.open, false);
   } finally { h.restore(); }
 });
 
@@ -1042,6 +1042,7 @@ test('phone reading context follows the comic and returns to the heading without
     assert.deepEqual(h.nodes.readingOverview.childNodes.map((entry) => entry.id),
       ['order-sub', 'order-visit', 'ring-wrap', 'hero-progress', 'order-desc', 'list-note', 'list-similar-hint']);
 
+    h.nodes.orderDesc.open = true;
     h.nodes.orderDescSummary.focus();
     h.setPhone(false);
     // The reading order switch never moves to the phone overview, and returns under the list's links.
@@ -1535,7 +1536,7 @@ test('completed direct hero actions are guarded while manual rows and honest lib
     assert.ok(h.state().read[2]);
     await h.nodes.btnDeleteList.fire('click');
     assert.equal(confirmation.confirmLabel, 'Remove from library');
-    assert.match(confirmation.body, /personal note and custom order.*read progress is kept.*Bundled Reading Lists are unchanged/);
+    assert.match(confirmation.body, /note and custom order.*Comic progress and the original guide stay/);
   } finally { h.restore(); }
 });
 
