@@ -184,6 +184,22 @@ test('native restore confirms the current reading-data dialog before checking su
   assert.doesNotMatch(restore, /includes\('Restored\.'\)/);
 });
 
+// Android Candidate 53244797544 failed here: the reading-list check still waited for the Marvel
+// question and summary from before their approved rewording, which the browser check had adopted.
+test('native reading-list import waits for the app\'s own Marvel question and summary', async () => {
+  const { cblSummary } = await import('../src/js/views/add.js');
+  const source = readFileSync(INSTRUMENTATION_SOURCE, 'utf8');
+  const cbl = between(source, '// #1433: a .cbl chosen through Android', 'measurements.put("providerReadingLists"');
+  const add = readFileSync(new URL('../src/js/views/add.js', import.meta.url), 'utf8');
+  const asked = between(add, 'async function importCbl(', 'focusKeep: true');
+  const title = cbl?.match(/#ask-title'\)\.textContent"\s*\+\s*" === '([^']*)'"/)?.[1];
+  assert.ok(title && asked?.includes(`title: '${title}',`), `Android waits for the question ${title}`);
+  // The fixture's one book matches nothing: no comics added and one entry left to match.
+  const summary = `r.includes('${cblSummary(0, 1)}')`;
+  assert.ok(cbl?.includes(summary), `Android waits for ${summary}`);
+  assert.match(cbl, /tap\(web, "#ask-alternate"\);[\s\S]*r\.includes\('No comics added[^']*'\)"\s*\+ " && r\.includes\('Position 1: Fixture \(2021\) #2\.'\)/);
+});
+
 test('native Back journey reveals auto-hidden navigation before the trusted More tap', () => {
   const source = readFileSync(new URL('../packaging/android/app/src/androidTest/java/io/github/raymondnassar/recappage/prototype/NativeIntegrationTest.java', import.meta.url), 'utf8');
   const back = source.slice(source.indexOf('public void backAndRecreation()'), source.indexOf('public void fontRotationAndKeyboard()'));

@@ -503,7 +503,7 @@ public final class NativeIntegrationTest {
             waitFor(CBL_MARKER + ": the chosen reading list did not open the Marvel question", WAIT_MS,
                     () -> truth(web, "!!document.querySelector('#ask[open]')"
                             + " && document.querySelector('#ask-title').textContent"
-                            + " === 'Does this reading list contain only Marvel comics?'"));
+                            + " === 'Only Marvel comics in this list?'"));
         } catch (AssertionError failure) {
             // #1661: two release candidates failed here with nothing else in the log, so the failure
             // carries enough page and picker state to tell a refused chooser from a page that never asked.
@@ -512,7 +512,7 @@ public final class NativeIntegrationTest {
         tap(web, "#ask-alternate");
         waitFor("The import summary names the unmatched position", WAIT_MS,
                 () -> truth(web, "(() => {const r=document.querySelector('#import-report').textContent;"
-                        + "return r.includes('0 comics added. 1 positions still need a match.')"
+                        + "return r.includes('No comics added. Draft saved. 1 entry needs a match. Your reading progress is unchanged.')"
                         + " && r.includes('Position 1: Fixture (2021) #2.');})()"));
         assertTrue("The draft keeps the chosen file name", truth(web,
                 "JSON.parse(localStorage.getItem('mrt.import.draft.v1')).rawText.includes('Synthetic.cbl')"));
