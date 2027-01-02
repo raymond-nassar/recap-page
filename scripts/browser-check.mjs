@@ -583,12 +583,28 @@ const MUTATIONS = [
     id: 'cache-marker-lock-off',
     breaks: 'cache-generations',
     why: 'the purge marker read-max-write step runs while another current tab holds its origin-wide lock',
-    script: () => {
-      Object.defineProperty(Navigator.prototype, 'locks', {
-        configurable: true,
-        get: () => ({ request: (_name, callback) => Promise.resolve(callback()) }),
-      });
-    },
+    rewriteMain: (source) => source.replace(
+      'return locks.request(CACHE_PURGE_KEY, () => {',
+      "return locks.request('test.unrelated-cache-marker-lock', () => {",
+    ),
+  },
+  {
+    id: 'cache-marker-completions-ignored',
+    breaks: 'cache-generations',
+    why: 'the reader trusts only the compatibility value, which a writer with a stale view can lower',
+    rewriteMain: (source) => source.replace(
+      '  const completed = completedPurgeMark(storage);',
+      '  const completed = 0;',
+    ),
+  },
+  {
+    id: 'cache-marker-completion-unwritten',
+    breaks: 'cache-generations',
+    why: 'cleanup records only the compatibility value, so the higher generation has no durable record',
+    rewriteMain: (source) => source.replace(
+      '    if (marks.completed < next) {',
+      '    if (false && marks.completed < next) {',
+    ),
   },
   {
     id: 'cache-marker-coercion-return',
@@ -2506,17 +2522,20 @@ const SCENARIOS = [
     title: 'An earlier launch without saved reading data still offers updated highlights',
     async run(page, t) {
       if (!homeUpdatesContent.batch) return;
-      for (const legacy of [false, true]) {
-        const preload = await page.evaluateOnNewDocument((key, useLegacy) => {
+      for (const mark of ['dedicated', 'legacy', 'completion']) {
+        const preload = await page.evaluateOnNewDocument((key, mark) => {
           localStorage.removeItem('mrt.state.v2');
           localStorage.removeItem(key);
-          localStorage.removeItem('mrt.cache-purge.v1');
+          for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.')) localStorage.removeItem(name);
           localStorage.removeItem('mrt.settings');
-          if (useLegacy) localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
+          // A completion record alone is what an earlier launch leaves when its compatibility write failed.
+          if (mark === 'legacy') localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
+          else if (mark === 'completion') localStorage.setItem('mrt.cache-purge.done.1', '1');
           else localStorage.setItem('mrt.cache-purge.v1', '1');
           window.__mrtBlockExternal = true;
-        }, HOME_UPDATES_SEEN_KEY, legacy);
-        await open(page, '/?catalog=actual#/home');
+        }, HOME_UPDATES_SEEN_KEY, mark);
+        // A hash-only goto after the first variant would keep the earlier document and its answer.
+        await openFresh(page, '/?catalog=actual#/home');
         await page.waitForSelector('#home-primary-paths [data-category="timeline"]');
         await page.evaluate((key) => navigator.locks.request(key, () => {}), HOME_UPDATES_SEEN_KEY);
         const result = await page.evaluate((key) => ({
@@ -2525,7 +2544,7 @@ const SCENARIOS = [
           reading: localStorage.getItem('mrt.state.v2'),
           seen: localStorage.getItem(key),
         }), HOME_UPDATES_SEEN_KEY);
-        t.check(`${legacy ? 'legacy settings' : 'dedicated mark'}: an earlier launch offers highlights without saving an opening`,
+        t.check(`${{ dedicated: 'dedicated mark', legacy: 'legacy settings', completion: 'completion record only' }[mark]}: an earlier launch offers highlights without saving an opening`,
           result.offered && result.fresh && result.reading === null && result.seen === null, JSON.stringify(result));
         await page.removeScriptToEvaluateOnNewDocument(preload.identifier);
       }
@@ -10257,10 +10276,12 @@ const SCENARIOS = [
     title: 'an old tab and current code use separate cache generations',
     async run(page, t) {
       const legacy = await page.browserContext().newPage();
-      await legacy.setViewport({ width: 1280, height: 900 });
+      // Prepared like the main page, so a mutation of main.js reaches this writer too.
+      await preparePage(legacy, page.__origin, page.__mutation);
       await legacy.goto(`${page.__origin}/open.html`, { waitUntil: 'load' });
       await legacy.evaluate(async () => {
         localStorage.removeItem('mrt.cache-purge.v1');
+        for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.done.')) localStorage.removeItem(name);
         localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 0 }));
         window.__legacyDb = await new Promise((resolve, reject) => {
           const request = indexedDB.open('mrt-cache', 1);
@@ -10413,6 +10434,7 @@ const SCENARIOS = [
       const invalidMarker = await page.evaluate(async () => {
         const { cachePurgeMark } = await import('/js/main.js');
         localStorage.removeItem('mrt.cache-purge.v1');
+        for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.done.')) localStorage.removeItem(name);
         localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: true }));
         const marker = cachePurgeMark(localStorage);
         localStorage.setItem('mrt.cache-purge.v1', '1');
@@ -10439,6 +10461,7 @@ const SCENARIOS = [
           names,
           current: await current.get('/current'),
           marker: localStorage.getItem('mrt.cache-purge.v1'),
+          completion: localStorage.getItem('mrt.cache-purge.done.1'),
         };
       });
       t.check('legacy cleanup completes after the old connection closes',
@@ -10448,6 +10471,8 @@ const SCENARIOS = [
         JSON.stringify(afterClose));
       t.check('the completed cleanup leaves the authoritative marker current',
         afterClose.marker === '1', afterClose.marker);
+      t.check('startup cleanup records its generation as a completion through the app storage wrapper',
+        afterClose.completion === '1', JSON.stringify(afterClose));
       const markerAfterOldWrite = await legacy.evaluate(() => {
         localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 0, theme: 'dark' }));
         return localStorage.getItem('mrt.cache-purge.v1');
@@ -10455,36 +10480,7 @@ const SCENARIOS = [
       t.check('an old settings write cannot lower the dedicated marker',
         markerAfterOldWrite === '1', markerAfterOldWrite);
 
-      await legacy.evaluate(async () => {
-        window.__markerLockHeld = new Promise((resolve) => {
-          navigator.locks.request('mrt.cache-purge.v1', async () => {
-            window.__markerLockEntered = true;
-            await new Promise((release) => { window.__releaseMarkerLock = release; });
-            resolve();
-          });
-        });
-      });
-      await legacy.waitForFunction(() => window.__markerLockEntered === true, { timeout: 15000 });
-      const lowerWrite = page.evaluate(async () => {
-        window.__lowerMarkerWriteStarted = true;
-        const { writeCachePurgeMark } = await import('/js/main.js');
-        return writeCachePurgeMark(localStorage, 3);
-      });
-      const higherWrite = legacy.evaluate(async () => {
-        window.__higherMarkerWriteStarted = true;
-        const { writeCachePurgeMark } = await import('/js/main.js');
-        return writeCachePurgeMark(localStorage, 5);
-      });
-      await page.waitForFunction(() => window.__lowerMarkerWriteStarted === true, { timeout: 15000 });
-      await legacy.waitForFunction(() => window.__higherMarkerWriteStarted === true, { timeout: 15000 });
-      const whileLocked = await page.evaluate(() => localStorage.getItem('mrt.cache-purge.v1'));
-      t.check('current marker writes wait while another tab holds the origin-wide lock',
-        whileLocked === '1', whileLocked);
-      await legacy.evaluate(() => window.__releaseMarkerLock());
-      await Promise.all([lowerWrite, higherWrite, legacy.evaluate(() => window.__markerLockHeld)]);
-      const afterConcurrentMarkers = await page.evaluate(() => localStorage.getItem('mrt.cache-purge.v1'));
-      t.check('concurrent current tabs leave the maximum marker authoritative',
-        afterConcurrentMarkers === '5', afterConcurrentMarkers);
+      await checkConcurrentCacheMarkers(page, legacy, t);
 
       await legacy.evaluate(async () => {
         window.__legacyDb = await new Promise((resolve, reject) => {
@@ -10538,6 +10534,7 @@ const SCENARIOS = [
       await preparePage(unavailable, page.__origin, page.__mutation);
       await unavailable.evaluateOnNewDocument(() => {
         localStorage.removeItem('mrt.cache-purge.v1');
+        for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.done.')) localStorage.removeItem(name);
         localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
         const denied = () => {
           throw new DOMException('Storage access denied by the browser.', 'SecurityError');
@@ -10569,6 +10566,7 @@ const SCENARIOS = [
       await preparePage(heldBack, page.__origin, page.__mutation);
       await heldBack.evaluateOnNewDocument((state) => {
         localStorage.removeItem('mrt.cache-purge.v1');
+        for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.done.')) localStorage.removeItem(name);
         localStorage.setItem('mrt.settings', JSON.stringify({ cachePurge: 1 }));
         localStorage.setItem('mrt.state.v2', state);
         const denied = () => {
@@ -10586,12 +10584,13 @@ const SCENARIOS = [
       ).then(() => true, () => false);
       const heldState = await heldBack.evaluate(() => ({
         marker: localStorage.getItem('mrt.cache-purge.v1'),
+        completions: Object.keys(localStorage).filter((name) => name.startsWith('mrt.cache-purge.done.')),
         description: Object.values(JSON.parse(localStorage.getItem('mrt.state.v2')).issues)
           .some((issue) => Object.hasOwn(issue, 'description')),
         report: document.querySelector('#cache-report').textContent,
       }));
       t.check('an unreadable journal with saved descriptions leaves the marker unwritten and the state untouched',
-        !markedAnyway && heldState.marker === null && heldState.description
+        !markedAnyway && heldState.marker === null && heldState.completions.length === 0 && heldState.description
         && !/could not|unavailable/i.test(heldState.report), JSON.stringify(heldState));
       await heldBackContext.close();
 
@@ -10599,6 +10598,7 @@ const SCENARIOS = [
       await preparePage(partlyDenied, page.__origin, page.__mutation);
       await partlyDenied.evaluateOnNewDocument(() => {
         localStorage.removeItem('mrt.cache-purge.v1');
+        for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.done.')) localStorage.removeItem(name);
         localStorage.setItem('mrt.settings', '{}');
         const real = indexedDB;
         Object.defineProperty(globalThis, 'indexedDB', {
@@ -10618,12 +10618,42 @@ const SCENARIOS = [
       ).then(() => true, () => false);
       const partialDenial = await partlyDenied.evaluate(() => ({
         marker: localStorage.getItem('mrt.cache-purge.v1'),
+        completions: Object.keys(localStorage).filter((name) => name.startsWith('mrt.cache-purge.done.')),
         report: document.querySelector('#cache-report').textContent,
       }));
       t.check('a successful legacy delete cannot hide an active-cache clear failure',
-        activeFailureReported && partialDenial.marker === null,
+        activeFailureReported && partialDenial.marker === null && partialDenial.completions.length === 0,
         JSON.stringify({ activeFailureReported, ...partialDenial }));
       await partlyDenied.close();
+
+      // A launch whose compatibility write failed leaves only its completion record. Startup reads it
+      // through the app's storage wrapper, so the cleanup counts as done and current metadata stays.
+      const recordedContext = await page.browser().createBrowserContext();
+      const recorded = await recordedContext.newPage();
+      await preparePage(recorded, page.__origin, page.__mutation);
+      await recorded.goto(`${page.__origin}/open.html`, { waitUntil: 'load' });
+      await recorded.evaluate(async () => {
+        for (const name of Object.keys(localStorage)) if (name.startsWith('mrt.cache-purge.')) localStorage.removeItem(name);
+        localStorage.setItem('mrt.settings', '{}');
+        localStorage.setItem('mrt.cache-purge.done.1', '1');
+        const { ResponseCache } = await import('/js/cache.js');
+        await new ResponseCache({ baseUrl: 'https://example.test/v1', schemaVersion: 2 }).set('/kept', { id: 'kept' });
+      });
+      await open(recorded, '/#/settings');
+      const recordedMarked = await recorded.waitForFunction(
+        () => localStorage.getItem('mrt.cache-purge.v1') === '1',
+        { polling: 100, timeout: 15000 },
+      ).then(() => true, () => false);
+      const recordedState = await recorded.evaluate(async () => {
+        const { ResponseCache } = await import('/js/cache.js');
+        return {
+          kept: await new ResponseCache({ baseUrl: 'https://example.test/v1', schemaVersion: 2 }).get('/kept'),
+          report: document.querySelector('#cache-report').textContent,
+        };
+      });
+      t.check('a completion record alone marks cleanup done at startup and keeps current metadata',
+        recordedMarked && recordedState.kept?.id === 'kept', JSON.stringify({ recordedMarked, ...recordedState }));
+      await recordedContext.close();
     },
   },
   {
@@ -27888,6 +27918,136 @@ async function settleWithin(promise, ms) {
     return await Promise.race([promise.catch((err) => ({ error: String(err?.message ?? err) })), expired]);
   } finally {
     clearTimeout(timer);
+  }
+}
+
+async function checkConcurrentCacheMarkers(low, high, t) {
+  const key = 'mrt.cache-purge.v1';
+  const context = low.browserContext();
+  const url = `${low.__origin}/open.html`;
+  const wait = { polling: 25, timeout: 15000 };
+  const observer = await context.newPage();
+  const sample = (tab) => tab.evaluate((key) => ({
+    marker: localStorage.getItem(key), ...window.__markerTrial,
+  }), key);
+  try {
+    await observer.goto(url, { waitUntil: 'load' });
+    for (const order of [[3, 5], [5, 3]]) {
+      const label = order.join(' then ');
+      const writers = order.map((generation) => ({
+        generation, tab: generation === 3 ? low : high,
+        barrier: `test.cache-marker.${order[0]}.${generation}`,
+      }));
+      const barriers = writers.map(({ barrier }) => barrier);
+      await observer.evaluate((key, barriers) => {
+        window.__markerEvents = [];
+        window.onstorage = ({ key: name, oldValue, newValue }) => {
+          if (name === key || barriers.includes(name)) window.__markerEvents.push({ name, oldValue, newValue });
+        };
+        for (const name of Object.keys(localStorage)) if (/^mrt\.cache-purge\.done\.[35]$/.test(name)) localStorage.removeItem(name);
+        localStorage.setItem(key, '1');
+      }, key, barriers);
+      for (const { tab } of writers) {
+        await tab.waitForFunction((key) => localStorage.getItem(key) === '1'
+          && localStorage.getItem('mrt.cache-purge.done.3') === null
+          && localStorage.getItem('mrt.cache-purge.done.5') === null, wait, key);
+      }
+      await observer.evaluate((key) => new Promise((entered, reject) => {
+        window.__markerLock = navigator.locks.request(key, () => new Promise((release) => {
+          window.__releaseMarkerLock = release;
+          entered();
+        }));
+        window.__markerLock.catch(reject);
+      }), key);
+      const queues = [];
+      const started = [];
+      let whileLocked;
+      try {
+        for (const { tab, generation, barrier } of writers) {
+          await tab.evaluate(async (key, generation, barrier) => {
+            const { writeCachePurgeMark } = await import('/js/main.js');
+            const trace = [];
+            const trial = { generation, trace, result: null };
+            window.__markerTrial = trial;
+            const storage = {
+              get length() { return localStorage.length; },
+              key: (index) => localStorage.key(index),
+              getItem(name) {
+                const value = localStorage.getItem(name);
+                if (name.startsWith('mrt.cache-purge.')) trace.push(['read', name, value]);
+                return value;
+              },
+              setItem(name, value) {
+                if (name.startsWith('mrt.cache-purge.')) trace.push(['write', name, value]);
+                localStorage.setItem(name, value);
+              },
+            };
+            window.__markerDone = writeCachePurgeMark(storage, generation).then((value) => {
+              localStorage.setItem(barrier, 'seen');
+              trial.result = { value };
+            }).catch((err) => { trial.result = { error: String(err) }; });
+          }, key, generation, barrier);
+          started.push(tab);
+          const queued = await tab.waitForFunction(async (key, count) => {
+            const { held, pending } = await navigator.locks.query();
+            const clients = (locks) => locks.filter((lock) => lock.name === key).map((lock) => lock.clientId);
+            const queue = { held: clients(held), pending: clients(pending), result: window.__markerTrial.result };
+            return (queue.held.length === 1 && queue.pending.length === count) || queue.result ? queue : false;
+          }, wait, key, started.length);
+          queues.push(await queued.jsonValue());
+          await queued.dispose();
+          if (queues.at(-1).result) break;
+        }
+        whileLocked = await Promise.all(started.map(sample));
+      } finally {
+        await observer.evaluate(async () => {
+          window.__releaseMarkerLock();
+          await window.__markerLock;
+        });
+        await Promise.all(started.map((tab) => tab.evaluate(() => window.__markerDone)));
+      }
+      const afterWrites = await Promise.all(started.map(sample));
+      const inOrder = queues.length === 2
+        && queues.every((queue, i) => !queue.result && queue.pending.length === i + 1
+          && queue.held.length === 1 && queue.held[0] === queues[0].held[0])
+        && queues[0].pending[0] === queues[1].pending[0]
+        && new Set([...queues[1].held, ...queues[1].pending]).size === 3;
+      const waited = inOrder && whileLocked.every(({ marker, trace, result }) => marker === '1' && !trace.length && !result);
+      const trace = { label, queues, whileLocked, afterWrites };
+      t.check(`marker writers queue in order and wait for the origin-wide lock (${label})`,
+        waited, JSON.stringify(trace));
+      if (!waited) continue;
+      const completed = afterWrites.every(({ generation, result }) => result?.value >= generation);
+      t.check(`both marker writers complete (${label})`, completed, JSON.stringify(trace));
+      if (!completed) continue;
+
+      // Web Locks do not make another renderer's localStorage cache current. Each sentinel follows
+      // its writer's marker operation on the same storage channel, including when no write was needed.
+      await observer.waitForFunction((barriers) => barriers.every((barrier) =>
+        window.__markerEvents.some(({ name, newValue }) => name === barrier && newValue === 'seen')), wait, barriers);
+      const observed = await observer.evaluate((key) => ({
+        marker: localStorage.getItem(key), events: window.__markerEvents,
+      }), key);
+      const fresh = await context.newPage();
+      try {
+        await preparePage(fresh, low.__origin, low.__mutation);
+        await fresh.goto(url, { waitUntil: 'load' });
+        await fresh.waitForFunction((barriers) => barriers.every((barrier) =>
+          localStorage.getItem(barrier) === 'seen'), wait, barriers);
+        const result = await fresh.evaluate(async (key, done) => {
+          const { cachePurgeMark } = await import('/js/main.js');
+          return { reader: cachePurgeMark(localStorage), mirror: localStorage.getItem(key), done5: localStorage.getItem(done) };
+        }, key, 'mrt.cache-purge.done.5');
+        const evidence = JSON.stringify({ ...trace, observed, fresh: result });
+        console.log(`CACHE-MARKER ${evidence}`);
+        t.check(`a fresh tab's app reader answers exactly 5 after both marker writers (${label})`,
+          result.reader === 5 && result.done5 === '1', evidence);
+      } finally {
+        await fresh.close();
+      }
+    }
+  } finally {
+    await observer.close();
   }
 }
 

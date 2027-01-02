@@ -117,6 +117,13 @@ import { shouldRevealMobileNavigation } from './lib/mobileNavigation.js';
 import { wirePressFeedback } from './lib/pressFeedback.js';
 import { removeRetiredDeviceKeys } from './lib/retiredKeys.js';
 export const CACHE_PURGE_KEY = 'mrt.cache-purge.v1';
+// #1927: one record per completed generation, only ever added. A Web Lock orders writers but does
+// not refresh another renderer's view of localStorage: measured in Edge 159, a writer granted the
+// lock after another wrote 5 still read 1 and durably replaced 5 with 3. A stale writer can add
+// only its own lower record, so the highest one survives. CACHE_PURGE_KEY is still written for
+// builds that read nothing else. Declared here because the first-launch check below reads it
+// while this module is still initializing.
+export const CACHE_PURGE_DONE_PREFIX = 'mrt.cache-purge.done.';
 const iosApp = isIosApp();
 // Made before any owner of saved data, so the first write any of them attempts already passes its
 // guard. Static, so the offline copy of the app always holds the recovery path a crash may need.
@@ -500,14 +507,42 @@ function legacyPurgeMark(raw) {
   }
 }
 
+// Bounded by the keys actually stored, never by a stored value. Only a storage that refuses to list
+// its keys answers from the other marks, which repeats a cleanup rather than skipping one; a failed
+// read of a record is a failure the caller reports.
+function completedPurgeMark(storage) {
+  let keys;
+  try {
+    const total = storage.length;
+    keys = Array.from({ length: Number.isSafeInteger(total) && total > 0 ? total : 0 }, (_, i) => storage.key(i));
+  } catch {
+    return 0;
+  }
+  let maximum = 0;
+  for (const key of keys) {
+    if (typeof key !== 'string' || !key.startsWith(CACHE_PURGE_DONE_PREFIX)) continue;
+    const generation = purgeMarkOf(key.slice(CACHE_PURGE_DONE_PREFIX.length));
+    if (generation > maximum && storage.getItem(key) === '1') maximum = generation;
+  }
+  return maximum;
+}
+
 function cachePurgeMarks(storage) {
   const dedicated = purgeMarkOf(storage.getItem(CACHE_PURGE_KEY));
   const legacy = legacyPurgeMark(storage.getItem(SETTINGS_KEY));
-  return { dedicated, legacy, maximum: Math.max(dedicated, legacy) };
+  const completed = completedPurgeMark(storage);
+  return { dedicated, completed, maximum: Math.max(dedicated, legacy, completed) };
 }
 
 export function cachePurgeMark(storage = globalThis.localStorage) {
   return cachePurgeMarks(storage).maximum;
+}
+
+function writeVerified(storage, key, value, verified) {
+  storage.setItem(key, value);
+  if (!verified(storage.getItem(key))) {
+    throw new Error('The cache cleanup marker write could not be verified.');
+  }
 }
 
 export async function writeCachePurgeMark(
@@ -523,10 +558,11 @@ export async function writeCachePurgeMark(
   return locks.request(CACHE_PURGE_KEY, () => {
     const marks = cachePurgeMarks(storage);
     const next = Math.max(marks.maximum, purgeMarkOf(marker));
-    if (marks.dedicated >= next) return next;
-    storage.setItem(CACHE_PURGE_KEY, String(next));
-    if (purgeMarkOf(storage.getItem(CACHE_PURGE_KEY)) < next) {
-      throw new Error('The cache cleanup marker write could not be verified.');
+    if (marks.completed < next) {
+      writeVerified(storage, `${CACHE_PURGE_DONE_PREFIX}${next}`, '1', (value) => value === '1');
+    }
+    if (marks.dedicated < next) {
+      writeVerified(storage, CACHE_PURGE_KEY, String(next), (value) => purgeMarkOf(value) >= next);
     }
     return next;
   });
