@@ -8816,7 +8816,7 @@ const SCENARIOS = [
           first: {
             id: 'first',
             name: 'First Browser List',
-            description: '',
+            description: 'A browser story for the first list.',
             note: '',
             created: 1,
             catalogId: null,
@@ -8842,22 +8842,35 @@ const SCENARIOS = [
       }, state);
       await open(page, '/');
       await click(page, '.brand[data-view="home"]');
-      const home = await page.$eval('#home-yours', (section) => ({
+      const story = 'A browser story for the first list.';
+      const home = await page.$eval('#home-yours', (section, text) => ({
         summary: section.querySelector('.sec-note')?.textContent.trim(),
+        headingLinks: section.querySelectorAll('.sec-h a').length,
+        story: section.textContent.includes(text),
+        covers: [...section.querySelectorAll('#home-yours-list a')].map((a) => a.querySelectorAll('.mosaic-c').length),
         tiles: [...section.querySelectorAll('#home-yours-list a')]
           .map((button) => button.getAttribute('aria-label')),
-      }));
+      }), story);
 
       await click(page, '.ri[data-view="library"]');
-      const library = await page.$eval('#library-yours', (section) => ({
+      const library = await page.$eval('#library-yours', (section, text) => ({
         summary: section.querySelector('.sec-note')?.textContent.trim(),
+        story: [...section.querySelectorAll('#library-yours-list .yours-story')].map((node) => node.textContent === text),
         tiles: [...section.querySelectorAll('#library-yours-list a')]
           .map((button) => button.getAttribute('aria-label')),
-      }));
-      t.check('Home and Library name the same lists and progress without repeating the Home status in Library',
-        !home.summary && home.tiles.length === 2 && home.tiles[1].includes('Not started.')
-          && JSON.stringify(home.tiles.map((label) => label.replace('Not started. ', ''))) === JSON.stringify(library.tiles),
+      }), story);
+      t.check('Home shows compact cards with the list count, a percent and no story, count, state or Library link',
+        home.summary === '2 Reading Lists' && home.headingLinks === 0 && !home.story
+          && JSON.stringify(home.covers) === '[3,3]'
+          && JSON.stringify(home.tiles) === JSON.stringify([
+            'First Browser List. 50%. Open this list.',
+            'Second Browser List. 0%. Open this list.',
+          ]),
         JSON.stringify({ home, library }));
+      t.check('Library keeps the story, shown and in the link name, for the same list',
+        JSON.stringify(library.story) === '[true]' && library.tiles.length === 2
+          && library.tiles[0] === `First Browser List. ${story} 1 of 2 read. Open this list.`,
+        JSON.stringify(library));
       t.check('and count them as Reading Lists, the word the rest of the app uses (UX-25)',
         /^2 Reading Lists(?: · |$)/.test(library.summary ?? ''), JSON.stringify(library.summary));
 

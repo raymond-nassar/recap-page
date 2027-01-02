@@ -35,12 +35,10 @@ export function createSavedListsPresenter({
     return list.description ? [' ', el('span', { class: 'yours-story', text: list.description })] : [];
   }
 
-  function shelfRow(list, state, read, total, deferred, shelf) {
-    const library = shelf === 'library';
+  function shelfRow(list, state, read, total, deferred) {
     const count = total ? `${read} of ${total} read${deferred ? ` · ${deferred} skipped` : ''}` : '';
     const status = !total ? 'No comics yet'
-      : deferred && read + deferred === total ? 'Only skipped issues left'
-        : library ? '' : read === total ? 'All comics read' : !read ? 'Not started' : '';
+      : deferred && read + deferred === total ? 'Only skipped issues left' : '';
     return {
       label: shownName([list.name, list.description, status, count], 'Open this list'),
       children: [
@@ -48,8 +46,31 @@ export function createSavedListsPresenter({
         el('span', { class: 'yours-name', text: list.name }),
         ...story(list),
         ...(status ? [' ', el('span', { class: 'shelf-status', text: status })] : []),
-        ...(library && count ? [' ', el('span', { class: 'yours-count', text: count })] : []),
-        ...(!library && !status ? [bar(read, total)] : []),
+        ...(count ? [' ', el('span', { class: 'yours-count', text: count })] : []),
+      ],
+    };
+  }
+
+  // A whole percent for Home's cards. It is rounded, except that a list with anything read never
+  // shows 0% and a list with anything left never shows 100%, so the figure cannot claim either end
+  // early. An empty list has nothing to divide by and shows 0%.
+  function wholeShare(read, total) {
+    if (!total) return '0%';
+    const share = Math.round((read / total) * 100);
+    return `${read && !share ? 1 : read < total && share === 100 ? 99 : share}%`;
+  }
+
+  // The owner's Home card (2027-01-01): covers, title, a thin bar and the percent, nothing more.
+  function compactCard(list, state, read, total) {
+    const share = wholeShare(read, total);
+    return {
+      label: shownName([list.name, share], 'Open this list'),
+      children: [
+        cover(list, state, [0, 1, 2]),
+        el('span', { class: 'yours-name', text: list.name }),
+        ' ',
+        bar(read, total),
+        el('span', { class: 'yours-count', text: share }),
       ],
     };
   }
@@ -89,8 +110,9 @@ export function createSavedListsPresenter({
       const { read, total } = listProgress(state, id);
       const deferred = deferredCount(state, id);
       const row = options.shelf
-        ? shelfRow(list, state, read, total, deferred, options.shelf)
-        : tile(list, state, read, total, deferred, options);
+        ? shelfRow(list, state, read, total, deferred)
+        : options.compact ? compactCard(list, state, read, total)
+          : tile(list, state, read, total, deferred, options);
       return el('li', {}, el('a', {
         class: options.shelf ? 'shelf-row' : null,
         href: formatRoute({ view: 'read', listId: id }),
@@ -105,9 +127,8 @@ export function createSavedListsPresenter({
   }
 
   function writeSummary(section, state, ids, options) {
-    if (options.shelf === 'home') return;
     const head = section.querySelector('.sec-h');
-    const note = options.shelf === 'library' ? section.querySelector('details .sec-note')
+    const note = options.shelf ? section.querySelector('details .sec-note')
       : head.querySelector('.sec-note')
       ?? head.appendChild(el('span', { class: 'sec-note' }));
     if (options.summary) {
@@ -118,9 +139,12 @@ export function createSavedListsPresenter({
     const summary = orderStates(ids.map((id) => listProgress(state, id)));
     // Counted in the app's own word for the thing (UX-25, #830).
     const parts = [`${summary.orders} ${summary.orders === 1 ? 'Reading List' : 'Reading Lists'}`];
-    if (summary.active) parts.push(`${summary.active} in progress`);
-    if (summary.done) parts.push(`${summary.done} finished`);
-    if (summary.unstarted) parts.push(`${summary.unstarted} not started`);
+    // Home's heading gives the count alone, as its cards give no state (owner, 2027-01-01).
+    if (!options.compact) {
+      if (summary.active) parts.push(`${summary.active} in progress`);
+      if (summary.done) parts.push(`${summary.done} finished`);
+      if (summary.unstarted) parts.push(`${summary.unstarted} not started`);
+    }
     note.textContent = parts.join(' · ');
   }
 

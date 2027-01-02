@@ -2460,7 +2460,7 @@ body.nocovers .chero .art img, .chero .art img[hidden] { display: none; }
 .yours :is(.yours-count, .badge) { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .yours .yours-detail { margin-block-start: var(--space-2); }
 .yours a:hover { background: var(--card-2); }
-:is(#home-yours-list, #library-yours-list) { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 48rem; }
+#library-yours-list { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 48rem; }
 .yours a.shelf-row {
   grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto auto;
   align-content: center; padding: var(--space-6) var(--space-2);
@@ -2483,7 +2483,6 @@ body.nocovers .shelf-row .mosaic { display: none; }
   height: var(--space-3); margin: var(--space-5) 0 0; max-width: none;
 }
 .shelf-row .pbar i { background: var(--accent-text); }
-#home-yours .sec-h a { display: inline-flex; align-items: center; min-height: var(--target-touch); text-decoration: underline; }
 #library-yours summary { min-height: var(--target-touch); padding-block: var(--space-5); }
 @media (forced-colors: active) {
   .shelf-row .pbar i { background: Highlight; }

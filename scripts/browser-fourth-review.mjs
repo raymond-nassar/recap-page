@@ -206,7 +206,12 @@ export const fourthReviewRows = {
   },
 };
 
-// Home uses a bar or status, Library keeps the count, and Completed keeps its dated cards.
+// C2. On Home and Completed a saved list is a horizontal spine: covers at the left, title and bar
+// beside them. Home's card ends on the percent below the bar (owner, 2027-01-01) and Completed's on
+// its count, state and dated line. A desktop Home holds three to a row
+// where three 18rem cards fit, every card in a row the same height, and doubled text takes fewer
+// columns. Library keeps one column of compact rows with the count and no bar. A long title wraps
+// rather than being cut, and Completed keeps its dated line.
 function shelf(page, section) {
   return page.evaluate((id) => {
     const cards = [...document.querySelectorAll(`#${id} .yours a`)].filter((a) => a.getClientRects().length);
@@ -219,10 +224,12 @@ function shelf(page, section) {
         const status = r(a.querySelector('.shelf-status'));
         const parts = [name, bar, count, badge, detail, status].filter(Boolean);
         return {
-          left: Math.round(box.left),
+          left: Math.round(box.left), top: Math.round(box.top), height: Math.round(box.height), barTop: bar ? Math.round(bar.top) : null,
           beside: parts.every((part) => part.left >= covers.right),
-          summary: id === 'home-yours' ? !count && Boolean(bar) !== Boolean(status) : !!count && !bar,
-          aligned: [bar, count, status].filter(Boolean).every((part) => Math.abs(part.left - name.left) < 1 && part.top >= name.bottom - 1),
+          spine: !!bar && !!count && !badge && !status && Math.abs(bar.left - name.left) < 1 && bar.top >= name.bottom - 1
+            && count.top >= bar.bottom - 1 && /^\d{1,3}%$/.test(a.querySelector('.yours-count').textContent),
+          row: id === 'library-yours' && !!count && !bar && !badge
+            && [count, status].filter(Boolean).every((part) => Math.abs(part.left - name.left) < 1 && part.top >= name.bottom - 1),
           detailBelow: !!detail && !!count && !!bar && detail.top >= count.bottom - 1 && count.top >= bar.bottom - 1,
           inside: parts.concat(covers).every((part) => part.right <= box.right + .5 && part.bottom <= box.bottom + .5),
           clipped: a.querySelector('.yours-name').scrollWidth > a.querySelector('.yours-name').clientWidth + 1,
@@ -240,29 +247,42 @@ function shelfState() {
 
 export const fourthReviewShelf = {
   id: 'fourth-review-shelf',
-  title: 'Home and Library use compact rows, with Completed keeping its date',
+  title: 'Home keeps compact cards with a percent, three to a desktop row at most, Library uses compact rows, Completed keeps its date',
   async run(page, t) {
-    const verdict = (label, m) => {
+    const sameBars = (m) => [...new Set(m.cards.map((c) => c.top))]
+      .every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.barTop)).size === 1);
+    const verdict = (label, m, columns) => {
       const lefts = new Set(m.cards.map((c) => c.left));
-      t.check(`${label}: each cover leads its title and the shelf's progress summary`,
-        m.cards.length > 0 && m.cards.every((c) => c.beside && c.aligned && c.summary), JSON.stringify(m));
-      t.check(`${label}: one column, nothing cut or outside its row, no sideways scroll`,
-        lefts.size === 1 && m.cards.every((c) => c.inside && !c.clipped) && m.overflow <= 0, JSON.stringify(m));
+      const home = label.startsWith('home');
+      t.check(home ? `${label}: covers lead and the title, bar and percent sit beside them`
+        : `${label}: each cover leads its title and the count beneath it`,
+      m.cards.length > 0 && m.cards.every((c) => c.beside && (home ? c.spine : c.row)), JSON.stringify(m));
+      t.check(`${label}: ${columns} to a row, nothing cut or outside its card, no sideways scroll`,
+        lefts.size === columns && m.cards.every((c) => c.inside && !c.clipped) && m.overflow <= 0, JSON.stringify(m));
+      if (home && columns > 1) {
+        const tops = [...new Set(m.cards.map((c) => c.top))];
+        t.check(`${label}: every card in a row is the same height`,
+          tops.every((top) => new Set(m.cards.filter((c) => c.top === top).map((c) => c.height)).size === 1), JSON.stringify(m));
+        t.check(`${label}: the bars in a row line up, whatever their titles' length`, sameBars(m), JSON.stringify(m));
+      }
     };
     try {
-      for (const [width, theme, route, section] of [
-        [1280, 'light', 'home', 'home-yours'], [1280, 'dark', 'library', 'library-yours'],
-        [393, 'light', 'home', 'home-yours'], [393, 'forced', 'library', 'library-yours'],
+      for (const [width, theme, route, section, columns] of [
+        [1280, 'light', 'home', 'home-yours', 3], [1280, 'dark', 'library', 'library-yours', 1],
+        [393, 'light', 'home', 'home-yours', 1], [393, 'forced', 'library', 'library-yours', 1],
       ]) {
         const done = await prepare(page, { width, theme, route, state: shelfState() });
         await page.waitForSelector(`#${section} .yours a`, { visible: true, timeout: 15000 });
         await frames(page);
-        verdict(`${route} ${width}px ${theme}`, await shelf(page, section));
+        verdict(`${route} ${width}px ${theme}`, await shelf(page, section), columns);
         if (route === 'home' && width === 1280) {
           // Larger text alone, not the root size, so the cards' floor grows while the page width holds.
           await page.evaluate(() => { document.body.style.fontSize = '200%'; });
           await frames(page);
-          verdict('home 1280px doubled text', await shelf(page, section));
+          const large = await shelf(page, section);
+          t.check('home 1280px doubled text: the shelf takes fewer, wider columns with nothing cut',
+            new Set(large.cards.map((c) => c.left)).size < 3 && large.cards.every((c) => c.inside && !c.clipped) && large.overflow <= 0 && sameBars(large),
+            JSON.stringify(large));
         }
         if (width === 393) {
           await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });

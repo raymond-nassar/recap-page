@@ -39,9 +39,10 @@ function sectionFixture() {
   };
 }
 
-test('Home keeps the full list count in the link name, Library shows it once, and both warn when blocked', () => {
+test('Home shows compact cards with a percent and no stories while Library rows keep them, and Library warns when blocked', () => {
   const state = stateFixture();
   state.lists.empty = { name: 'Empty', itemIds: [] };
+  state.lists.first.description = 'First story. Second sentence.';
   const covers = [];
   const presenter = createSavedListsPresenter({
     el: element, getState: () => state, openList: () => {}, paintCover: (...args) => covers.push(args),
@@ -49,34 +50,45 @@ test('Home keeps the full list count in the link name, Library shows it once, an
   const home = sectionFixture();
   const library = sectionFixture();
   const ids = ['first', 'second', 'empty'];
-  const render = (target, shelf) => {
-    presenter.render(target.section, target.results, { shelf, ids });
+  const render = (target, options) => {
+    presenter.render(target.section, target.results, { ids, ...options });
     return target.results.children.map((row) => row.children[0]);
   };
-  const [reading, fresh, empty] = render(home, 'home');
-  assert.equal(home.head.note, null);
-  assert.equal(covers.length, 2);
-  assert.equal(reading.props['aria-label'], 'First list. 1 of 2 read. Open this list.');
-  assert.deepEqual(pieces(reading).map((part) => part.props.class), ['mosaic', 'yours-name', 'pbar']);
-  assert.equal(pieces(fresh).at(-1).props.text, 'Not started');
-  assert.equal(pieces(empty).at(-1).props.text, 'No comics yet');
-  assert.equal(empty.props['aria-label'], 'Empty. No comics yet. Open this list.');
-  state.lists.first.description = 'First story. Second sentence.';
-  for (const [target, shelf] of [[home, 'home'], [library, 'library']]) {
-    const [link] = render(target, shelf);
-    assert.ok(pieces(link).some((part) => part.props.text === state.lists.first.description));
-    assert.equal(link.props['aria-label'], 'First list. First story. Second sentence. 1 of 2 read. Open this list.');
-    assert.equal(link.props['aria-description'], undefined);
-  }
+  const [reading, fresh, empty] = render(home, { compact: true });
+  assert.equal(home.head.note.textContent, '3 Reading Lists');
+  assert.equal(covers.length, 9);
+  assert.equal(reading.props.class, null);
+  assert.deepEqual(pieces(reading).map((part) => part.props.class), ['mosaic', 'yours-name', 'pbar', 'yours-count']);
+  assert.equal(pieces(reading)[0].children.length, 3);
+  assert.equal(pieces(reading)[2].children[0].props.style.width, '50.0%');
+  assert.ok(!JSON.stringify(reading).includes('First story'));
+  assert.equal(pieces(reading)[3].props.text, '50%');
+  assert.equal(reading.props['aria-label'], 'First list. 50%. Open this list.');
+  assert.equal(fresh.props['aria-label'], 'Second list. 0%. Open this list.');
+  assert.equal(empty.props['aria-label'], 'Empty. 0%. Open this list.');
+  const [listed] = render(library, { shelf: 'library' });
+  assert.equal(listed.props.class, 'shelf-row');
+  assert.ok(pieces(listed).some((part) => part.props.text === state.lists.first.description));
+  assert.equal(listed.props['aria-label'], 'First list. First story. Second sentence. 1 of 2 read. Open this list.');
+  assert.equal(listed.props['aria-description'], undefined);
   state.lists.first.deferredIssueIds = [2];
-  const [blocked] = render(home, 'home');
-  assert.equal(pieces(blocked).at(-1).props.text, 'Only skipped issues left');
-  const [counted] = render(library, 'library');
+  const [blocked] = render(home, { compact: true });
+  assert.equal(blocked.props['aria-label'], 'First list. 50%. Open this list.');
+  const [counted] = render(library, { shelf: 'library' });
   assert.equal(pieces(counted).at(-1).props.text, '1 of 2 read · 1 skipped');
   assert.equal(counted.props['aria-label'], 'First list. First story. Second sentence. Only skipped issues left. 1 of 2 read · 1 skipped. Open this list.');
   assert.equal(library.head.note.textContent, '3 Reading Lists · 1 in progress · 2 not started');
   state.read[2] = 1001;
-  assert.equal(pieces(render(home, 'home')[0]).at(-1).props.text, 'All comics read');
+  assert.equal(pieces(render(home, { compact: true })[0]).at(-1).props.text, '100%');
+  // A whole percent never reads as finished, or as untouched, when it is not.
+  const share = (read, total) => {
+    state.lists.big = { name: 'Big', itemIds: Array.from({ length: total }, (_, i) => 5000 + i) };
+    state.read = Object.fromEntries(state.lists.big.itemIds.slice(0, read).map((id) => [id, 1]));
+    presenter.render(home.section, home.results, { ids: ['big'], compact: true });
+    return pieces(home.results.children[0].children[0]).at(-1).props.text;
+  };
+  assert.deepEqual([share(1, 300), share(299, 300), share(36, 300), share(300, 300)], ['1%', '99%', '12%', '100%']);
+  assert.equal(home.head.note.textContent, '1 Reading List');
 });
 
 function stateFixture() {
@@ -191,6 +203,13 @@ test('shared saved lists never depend on Library and main composes both consumer
   assert.match(main, /function selectSavedList[\s\S]*activeListId\(\) === id[\s\S]*setActive\(state, id\)[\s\S]*return store\.lastUpdateOk/);
   assert.match(main, /function openSavedList[\s\S]*!selectSavedList\(id\)[\s\S]*showView\('read', \{ push: true \}\)/);
   assert.match(main, /renderSavedLists: \(section, results\) => savedLists\.render\(section, results, \{[^}]*ids: listHistory\.activeIds\(store\.state\)[^}]*\}\)/);
+  // The owner's 6.0.0 Home: cards in the responsive grid with a heading summary, no stories and no
+  // link to Library beside the heading. Library keeps its rows.
+  const homeCall = main.match(/renderSavedLists: \(section, results\) => savedLists\.render\(section, results, \{([^}]*)\}\)/)[1];
+  assert.match(homeCall, /compact: true/);
+  assert.doesNotMatch(homeCall, /shelf:/);
+  const html = readFileSync(join(ROOT, 'src/index.html'), 'utf8');
+  assert.match(html, /<div class="sec-h"><h2 id="yours-h">Your Reading Lists<\/h2><\/div>/);
   assert.match(main, /const homeView = createHomeView\(\{/);
   assert.match(main, /function renderLibraryHub\([\s\S]*savedLists\.render\(/);
   assert.doesNotMatch(main, /savedLists\?\.(?:render)|if \(savedLists\)/);

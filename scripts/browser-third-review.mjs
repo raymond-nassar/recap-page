@@ -238,11 +238,15 @@ export const thirdReviewLibrary = {
         const m = await page.evaluate((selector) => {
           const head = document.querySelector(`${selector} > .sec-h`);
           const h2 = head.querySelector('h2').getBoundingClientRect(), count = head.querySelector('span');
-          return { wraps: getComputedStyle(head).flexWrap, h2: [h2.width, h2.right], head: head.getBoundingClientRect().right,
+          const words = document.createRange();
+          words.selectNodeContents(head.querySelector('h2'));
+          const lines = new Set([...words.getClientRects()].map((rect) => Math.round(rect.top))).size;
+          return { wraps: getComputedStyle(head).flexWrap, h2: [h2.width, h2.right], head: head.getBoundingClientRect().right, lines,
             count: count ? count.getBoundingClientRect().top >= h2.bottom - 1 : null, overflow: document.documentElement.scrollWidth - innerWidth };
         }, section);
+        // Home's count is short enough to sit beside an unbroken heading, which is not a squeeze.
         t.check(`${route} 360px doubled text: the saved-list heading wraps its count instead of squeezing`,
-          m.wraps === 'wrap' && m.h2[1] <= m.head + 1 && m.count !== false && m.overflow <= 0, JSON.stringify(m));
+          m.wraps === 'wrap' && m.h2[1] <= m.head + 1 && (m.count !== false || m.lines === 1) && m.overflow <= 0, JSON.stringify(m));
         await done();
       }
     } finally {

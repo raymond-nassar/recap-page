@@ -1937,6 +1937,8 @@ test('iOS Back, Continue and Preview inline controls retain token-sized native l
 test('iOS actions expose their named parent and track hidden Back, Continue and Preview controls', () => {
   const controller = appSource('WebViewController');
   const script = controller.match(/private static let accessibleTargetScript = #"""([\s\S]*?)"""#/)[1];
+  // Home's saved lists have no heading link since the owner restored the 6.0.0 layout.
+  assert.doesNotMatch(script, /#home-yours \.sec-h a/);
   const visualChild = () => ({
     setAttribute(key, value) { this[key] = value; },
     getAttribute(key) { return this[key] ?? null; },
@@ -1969,7 +1971,7 @@ test('iOS actions expose their named parent and track hidden Back, Continue and 
     return control;
   };
   const staticTargets = [
-    textControl('#home-yours .sec-h a[data-view="library"]', 'View library'),
+    textControl('#sidebar-nav a.ri[data-view="library"]', 'Library'),
     textControl('#library-yours summary', 'Library summary'),
     textControl('#view-data [data-settings-jump]', 'Other backups'),
     textControl('#resume-restored-draft', 'Resume saved import'),
