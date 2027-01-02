@@ -4474,7 +4474,7 @@ const homeView = createHomeView({
   },
   paintCover,
   paintCoverUrl,
-  renderSavedLists: (section, results) => savedLists.render(section, results, { ids: listHistory.activeIds(store.state), shelf: 'home' }),
+  renderSavedLists: (section, results) => savedLists.render(section, results, { ids: listHistory.activeIds(store.state), compact: true }),
   seriesOnly,
   shortTitle,
   upNext,
