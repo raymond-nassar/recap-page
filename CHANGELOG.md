@@ -19,7 +19,7 @@ Releases are tagged `v<version>`. Quote the version shown under **About this app
 
 - Explore 49 new Modern Timeline lists, including Ironheart and Tony Stark’s return.
 - Find Critic’s Picks first on Home and in Explore.
-- Read story descriptions on every shelf and in previews.
+- Read story descriptions in Library and previews.
 - Follow just the main story in 29 events without losing your place in tie-ins.
 - Finish a list automatically when you mark its last unread comic read. Undo reopens it.
 - Backup steps are clearer. Android cloud backup can connect again at startup.
